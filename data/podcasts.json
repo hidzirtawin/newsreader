@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:06:15.494Z",
+  "updatedAt": "2026-11-28T20:21:31.826Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -458,6 +458,18 @@
       "description": "The biggest stories of the day, explained by the journalists reporting them.",
       "episodes": [
         {
+          "id": "art-39cbc2c9540f",
+          "showId": "the-daily",
+          "showName": "The Daily",
+          "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+          "description": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present. Thoughts? Email us at theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytime",
+          "pubDate": "2026-11-28T10:00:00.000Z",
+          "duration": 3732,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9d97bb88-b972-4928-9d52-b0f042958a59/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9d97bb88-b972-4928-9d52-b0f042958a59&feed=Sl5CSM3S",
+          "imageUrl": "https://image.simplecastcdn.com/images/082bdd7f-2cfd-41ac-b245-e50a79e0e871/86be1e3f-4584-4c6e-a084-6779a3704b30/3000x3000/28theinterview_pascal_applespotify.jpg?aid=rss_feed",
+          "link": "https://www.nytimes.com/the-daily"
+        },
+        {
           "id": "art-23e2d2754eb0",
           "showId": "the-daily",
           "showName": "The Daily",
@@ -875,18 +887,6 @@
           "duration": 2601,
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9180f736-fc34-4d0a-9e91-2c950688d797/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9180f736-fc34-4d0a-9e91-2c950688d797&feed=Sl5CSM3S",
           "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/118124e3-c6d3-44b5-8cf2-b8c4e10b4956/3000x3000/03thedaily_30songwriters_spotifyapple.jpg?aid=rss_feed",
-          "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "art-5480bd345a9d",
-          "showId": "the-daily",
-          "showName": "The Daily",
-          "title": "Daniel Radcliffe, Mariska Hargitay and the Happiest List on Earth",
-          "description": "With war, political wrangling and price hikes jockeying for headlines, it’s a rare thing to sit for an hour with a large group of strangers and focus on the small pleasures in life. But that’s what the show “Every Brilliant Thing” is all about. Since 2013, Duncan Macmillan’s audience-participation-heavy play has been performed in dozens of languages in hundreds of locations across the globe. It revolves around a cent",
-          "pubDate": "2026-04-26T10:00:00.000Z",
-          "duration": 2468,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6fbefa58-4114-4059-945d-6efa75f94257/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=6fbefa58-4114-4059-945d-6efa75f94257&feed=Sl5CSM3S",
-          "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/b65754e0-8176-43d3-9a32-bea180383bf7/3000x3000/everybrilliantthing73000x3000.jpg?aid=rss_feed",
           "link": "https://www.nytimes.com/the-daily"
         }
       ]
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-7c172c943c88",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "The Happy Pod: Why birdwatching is good for the brain",
+          "description": "A new study reveals the simple act of birdwatching is good news for our brains and slows down signs of ageing. We hear from a professor who recently discovered that the activity of spotting and identifying birds can help slow down cognitive decline, and from a young birdwatcher who is passionate about it. Also in this edition, the six rubbish collectors who saved a man's life. Jack was taking out his trash when he ac",
+          "pubDate": "2026-11-28T12:00:00.000Z",
+          "duration": 1589,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8lhl.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pq8n45.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0pq8mwm"
+        },
+        {
           "id": "art-c2452a0bc723",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmgrp4.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pmgsdz.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0pmgsdd"
-        },
-        {
-          "id": "art-5c6079104b28",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "US soldier arrested in UK on suspicion of spying for Russia",
-          "description": "A senior American soldier is in custody at a London police station after being arrested on suspicion of spying for Russia. The 41-year-old man was held during a counter-terrorism operation involving the US military and the FBI, and is understood to have been stationed at Imjin Barracks in Gloucestershire - the headquarters of NATO's Allied Rapid Reaction Corps. Also: US Republicans block efforts to impeach the defenc",
-          "pubDate": "2026-11-11T05:27:00.000Z",
-          "duration": 1640,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmcsh6.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pmcskn.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pmcskb"
         }
       ]
     },
@@ -3573,6 +3573,18 @@
       "description": "The three stories you need to start your day.",
       "episodes": [
         {
+          "id": "art-5c9a86a0156e",
+          "showId": "up-first",
+          "showName": "Up First",
+          "title": "Congress Investigates NVIDIA, Schools Clash with Google, How to Store Leftovers",
+          "description": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington next week facing tough questions from lawmakers. School districts using Google are pushing back against AI features that come with Google products. A breakdown of the safest way to store and cook your holiday leftovers. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. ",
+          "pubDate": "2026-11-28T13:44:15.000Z",
+          "duration": 862,
+          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/05ff6b5d-36fd-41f4-aefe-0e92b0dd24d5/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=05ff6b5d-36fd-41f4-aefe-0e92b0dd24d5&feed=HMwRVgVt&t=podcast&e=nx-s1-6055721&p=510318&d=862&size=13793950",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6055721/congress-investigates-nvidia-schools-clash-with-google-how-to-store-leftovers"
+        },
+        {
           "id": "art-eca4f70a586b",
           "showId": "up-first",
           "showName": "Up First",
@@ -3991,18 +4003,6 @@
           "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/bdfdcc4d-c29f-4d2f-9216-c9b40222a2d3/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=bdfdcc4d-c29f-4d2f-9216-c9b40222a2d3&feed=HMwRVgVt&t=podcast&e=nx-s1-6016798&p=510318&d=803&size=12859394",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
           "link": "https://www.npr.org/2026/10/26/nx-s1-6016798/gop-redistricting-bust-lula-wins-brazil-election-protest-spread-in-europe"
-        },
-        {
-          "id": "art-447b4a360d2f",
-          "showId": "up-first",
-          "showName": "Up First",
-          "title": "Pinching pennies, casting ballots: a midterms dispatch from the Midwest",
-          "description": "The Midwest used to be known as an affordable place to live. Lately, though, many people there are having a hard time making ends meet. In this episode of The Sunday Story , Holly Edgell and Daniel Wheaton from NPR’s Midwest Newsroom bring us the voices of Midwesterners. We hear about how people in the region are struggling financially, and how the affordability crisis is impacting their votes in the midterms. You ca",
-          "pubDate": "2026-10-25T07:00:00.000Z",
-          "duration": 1479,
-          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/62f160ad-ecff-40a2-9568-91cda604d9dc/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=62f160ad-ecff-40a2-9568-91cda604d9dc&feed=HMwRVgVt&t=podcast&e=nx-s1-6014758&p=510318&d=1479&size=23677474",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4284x4284+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F9e%2F60%2Fb49b61774d3eb4ae9cf66ee8d7ad%2Ff541cde9-8067-49b3-bffd-e02cfdcc70f8.jpeg",
-          "link": "https://www.npr.org/2026/10/25/nx-s1-6014758/pinching-pennies-casting-ballots-a-midterms-dispatch-from-the-midwest"
         }
       ]
     },
