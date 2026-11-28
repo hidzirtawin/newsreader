@@ -1,92 +1,92 @@
 {
   "sky-news": {
     "id": "sky-news",
-    "videoId": "Un05HAAmrog",
+    "videoId": "XyNpGu7mm8o",
     "isLive": true,
-    "at": "2026-11-28T17:05:00.400Z"
+    "at": "2026-11-28T22:45:36.129Z"
   },
   "al-jazeera": {
     "id": "al-jazeera",
-    "videoId": "xibD6ocsUrc",
+    "videoId": "fGNqaRLYUpo",
     "isLive": true,
-    "at": "2026-11-28T17:05:00.559Z"
+    "at": "2026-11-28T22:45:36.215Z"
   },
   "dw-news": {
     "id": "dw-news",
-    "videoId": "lsPJo3UpKHM",
+    "videoId": "el7_qR7qHgw",
     "isLive": true,
-    "at": "2026-11-28T17:05:00.568Z"
+    "at": "2026-11-28T22:45:36.250Z"
   },
   "france-24": {
     "id": "france-24",
-    "videoId": "ulzFd0XvWGQ",
+    "videoId": "SLZ6j9PRoqw",
     "isLive": true,
-    "at": "2026-11-28T17:05:00.572Z"
+    "at": "2026-11-28T22:45:36.169Z"
   },
   "abc-news": {
     "id": "abc-news",
-    "videoId": "KQhNZQ_Uag8",
+    "videoId": "-sNkgsG3qPU",
     "isLive": true,
-    "at": "2026-11-28T17:05:01.128Z"
+    "at": "2026-11-28T22:45:37.085Z"
   },
   "nbc-news": {
     "id": "nbc-news",
-    "videoId": "IRbLJ-asqIU",
+    "videoId": "EDqEztv-PxE",
     "isLive": true,
-    "at": "2026-11-28T17:05:01.072Z"
+    "at": "2026-11-28T22:45:36.823Z"
   },
   "cbs-news": {
     "id": "cbs-news",
     "videoId": "z1BQg3rAJQc",
     "isLive": false,
-    "at": "2026-11-28T17:05:00.798Z"
+    "at": "2026-11-28T22:45:36.504Z"
   },
   "cnn": {
     "id": "cnn",
     "videoId": "GotlA1KKWoo",
     "isLive": true,
-    "at": "2026-11-28T17:05:01.451Z"
+    "at": "2026-11-28T22:45:37.130Z"
   },
   "fox-news": {
     "id": "fox-news",
     "videoId": "3xUKT4JLhsU",
     "isLive": true,
-    "at": "2026-11-28T17:05:01.787Z"
+    "at": "2026-11-28T22:45:37.275Z"
   },
   "cnbc": {
     "id": "cnbc",
-    "videoId": "3MH7cywBUJk",
+    "videoId": "RBmOgQi4Fr0",
     "isLive": true,
-    "at": "2026-11-28T17:05:01.795Z"
+    "at": "2026-11-28T22:45:37.808Z"
   },
   "bloomberg": {
     "id": "bloomberg",
-    "videoId": "dZKohph6YYs",
+    "videoId": "EDqEztv-PxE",
     "isLive": true,
-    "at": "2026-11-28T17:05:02.262Z"
+    "at": "2026-11-28T22:45:37.780Z"
   },
   "bbc-news": {
     "id": "bbc-news",
-    "videoId": "EDqEztv-PxE",
+    "videoId": "9Ry4lv_qD4w",
     "isLive": true,
-    "at": "2026-11-28T17:05:02.046Z"
+    "at": "2026-11-28T22:45:37.793Z"
   },
   "reuters": {
     "id": "reuters",
     "videoId": "UjKx31gXXUs",
     "isLive": true,
-    "at": "2026-11-28T17:05:02.441Z"
+    "at": "2026-11-28T22:45:37.516Z"
   },
   "pbs": {
     "id": "pbs",
     "videoId": "beasdZ4SomA",
     "isLive": false,
-    "at": "2026-11-28T17:05:02.092Z"
+    "at": "2026-11-28T22:45:37.783Z"
   },
   "astro-awani": {
     "id": "astro-awani",
-    "videoId": "IZ9tWaAdQ-c",
+    "videoId": "XG7cDLELaI8",
     "isLive": true,
-    "at": "2026-11-28T17:05:02.801Z"
+    "at": "2026-11-28T22:45:38.520Z"
   }
 }
