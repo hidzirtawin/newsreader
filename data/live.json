@@ -3,90 +3,168 @@
     "id": "sky-news",
     "videoId": "y1gs8O0sDOY",
     "isLive": true,
-    "at": "2026-11-29T13:27:13.151Z"
+    "at": "2026-11-29T13:37:26.031Z"
   },
   "al-jazeera": {
     "id": "al-jazeera",
     "videoId": "gCNeDWCI0vo",
     "isLive": true,
-    "at": "2026-11-29T13:27:12.958Z"
+    "at": "2026-11-29T13:37:26.398Z"
   },
   "dw-news": {
     "id": "dw-news",
     "videoId": "LuKwFajn37U",
     "isLive": true,
-    "at": "2026-11-29T13:27:12.924Z"
+    "at": "2026-11-29T13:37:25.903Z"
   },
   "france-24": {
     "id": "france-24",
     "videoId": "HvZt-nh9sGg",
     "isLive": true,
-    "at": "2026-11-29T13:27:13.106Z"
+    "at": "2026-11-29T13:37:25.995Z"
   },
   "abc-news": {
     "id": "abc-news",
     "videoId": "uckBy26QsOw",
     "isLive": true,
-    "at": "2026-11-29T13:27:13.908Z"
+    "at": "2026-11-29T13:37:26.746Z"
   },
   "nbc-news": {
     "id": "nbc-news",
     "videoId": "0vNukUbpBbU",
     "isLive": true,
-    "at": "2026-11-29T13:27:15.547Z"
+    "at": "2026-11-29T13:37:26.807Z"
   },
   "cbs-news": {
     "id": "cbs-news",
     "videoId": "z1BQg3rAJQc",
     "isLive": false,
-    "at": "2026-11-29T13:27:13.523Z"
+    "at": "2026-11-29T13:37:26.407Z"
   },
   "cnn": {
     "id": "cnn",
     "videoId": "W_SDUJKscv8",
     "isLive": true,
-    "at": "2026-11-29T13:27:13.904Z"
+    "at": "2026-11-29T13:37:27.233Z"
   },
   "fox-news": {
     "id": "fox-news",
     "videoId": "wcY4K5CNVx4",
     "isLive": true,
-    "at": "2026-11-29T13:27:14.398Z"
+    "at": "2026-11-29T13:37:27.295Z"
   },
   "cnbc": {
     "id": "cnbc",
     "videoId": "9NyxcX3rhQs",
     "isLive": true,
-    "at": "2026-11-29T13:27:14.779Z"
+    "at": "2026-11-29T13:37:27.541Z"
   },
   "bloomberg": {
     "id": "bloomberg",
     "videoId": "ISFLe4s81_0",
     "isLive": true,
-    "at": "2026-11-29T13:27:14.729Z"
+    "at": "2026-11-29T13:37:27.762Z"
   },
   "bbc-news": {
     "id": "bbc-news",
     "videoId": "jC-lIQDrCdE",
     "isLive": true,
-    "at": "2026-11-29T13:27:16.035Z"
+    "at": "2026-11-29T13:37:28.325Z"
   },
   "reuters": {
     "id": "reuters",
     "videoId": "UjKx31gXXUs",
     "isLive": true,
-    "at": "2026-11-29T13:27:15.822Z"
+    "at": "2026-11-29T13:37:28.471Z"
   },
   "pbs": {
     "id": "pbs",
     "videoId": "beasdZ4SomA",
     "isLive": false,
-    "at": "2026-11-29T13:27:15.333Z"
+    "at": "2026-11-29T13:37:28.370Z"
   },
   "astro-awani": {
     "id": "astro-awani",
     "videoId": "mkVyNaGee8A",
     "isLive": true,
-    "at": "2026-11-29T13:27:16.357Z"
+    "at": "2026-11-29T13:37:28.329Z"
+  },
+  "tv3-malaysia": {
+    "id": "tv3-malaysia",
+    "videoId": "YV_lTTaZK0Q",
+    "isLive": false,
+    "at": "2026-11-29T13:37:28.709Z"
+  },
+  "tv9-malaysia": {
+    "id": "tv9-malaysia",
+    "videoId": "YkfAIpW3HuY",
+    "isLive": false,
+    "at": "2026-11-29T13:37:28.810Z"
+  },
+  "berita-rtm": {
+    "id": "berita-rtm",
+    "videoId": "mVboHERRZRQ",
+    "isLive": true,
+    "at": "2026-11-29T13:37:29.331Z"
+  },
+  "rtm-tv": {
+    "id": "rtm-tv",
+    "videoId": "AkyJcCLgj3Q",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.000Z"
+  },
+  "tv2-live": {
+    "id": "tv2-live",
+    "videoId": "9TcFARSwv4g",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.197Z"
+  },
+  "bernama-tv": {
+    "id": "bernama-tv",
+    "videoId": "",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.074Z"
+  },
+  "tv-alhijrah": {
+    "id": "tv-alhijrah",
+    "videoId": "y54xCUGStqs",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.387Z"
+  },
+  "buletin-tv3": {
+    "id": "buletin-tv3",
+    "videoId": "BZBcBzLRGvk",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.520Z"
+  },
+  "sinar-harian-tv": {
+    "id": "sinar-harian-tv",
+    "videoId": "_4RDn83JyrE",
+    "isLive": true,
+    "at": "2026-11-29T13:37:29.861Z"
+  },
+  "malaysia-gazette": {
+    "id": "malaysia-gazette",
+    "videoId": "iIdzpssJurY",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.864Z"
+  },
+  "kompas-tv": {
+    "id": "kompas-tv",
+    "videoId": "OvMNhl5AWoE",
+    "isLive": true,
+    "at": "2026-11-29T13:37:30.148Z"
+  },
+  "metro-tv": {
+    "id": "metro-tv",
+    "videoId": "NxM6CJns7SA",
+    "isLive": false,
+    "at": "2026-11-29T13:37:29.856Z"
+  },
+  "tvone-news": {
+    "id": "tvone-news",
+    "videoId": "SrnRaeKs8oc",
+    "isLive": true,
+    "at": "2026-11-29T13:37:30.573Z"
   }
 }

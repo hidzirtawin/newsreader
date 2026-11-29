@@ -1072,6 +1072,19 @@ export const LIVE_TV_CHANNELS = [
   { id: 'reuters', name: 'Reuters', region: 'Global', channelId: 'UChqUTb7kYRX8-EiaN3XFrSQ' },
   { id: 'pbs', name: 'PBS NewsHour', region: 'United States', channelId: 'UC6ZFN9Tx6xh-skXCuRHCDpQ' },
   { id: 'astro-awani', name: 'Astro Awani', region: 'Malaysia', channelId: 'UC5dYmq91e5_g54krpO06NJw' },
+  { id: 'tv3-malaysia', name: 'TV3 Malaysia', region: 'Malaysia', channelId: 'UCCduNupcztaN9sFrHV-fDIg' },
+  { id: 'tv9-malaysia', name: 'TV9 Malaysia', region: 'Malaysia', channelId: 'UCAdpT1exVeNevSfoHbeZ1CQ' },
+  { id: 'berita-rtm', name: 'Berita RTM', region: 'Malaysia', channelId: 'UCjUxj4cyy_F0tVCT8WfmdZQ' },
+  { id: 'rtm-tv', name: 'Radio Televisyen Malaysia', region: 'Malaysia', channelId: 'UCF4KdUqyxJ5Cb0NTGhZXt9g' },
+  { id: 'tv2-live', name: 'TV2 Live', region: 'Malaysia', channelId: 'UCXKriAdOZHO8AfEELHfQCxA' },
+  { id: 'bernama-tv', name: 'Bernama TV', region: 'Malaysia', channelId: 'UCQ1n_oMrSRW4YenC4XlMYDQ' },
+  { id: 'tv-alhijrah', name: 'TV AlHijrah', region: 'Malaysia', channelId: 'UCa5Go98H_EQOqwjYgx5-suw' },
+  { id: 'buletin-tv3', name: 'Buletin TV3', region: 'Malaysia', channelId: 'UC2p8wkJVSjsMsRv0MjTikgA' },
+  { id: 'sinar-harian-tv', name: 'Sinar Harian TV', region: 'Malaysia', channelId: 'UCY4WxCgJjIJghSQifLSs3yg' },
+  { id: 'malaysia-gazette', name: 'MalaysiaGazette TV', region: 'Malaysia', channelId: 'UC-zwAo_0PsviX7-H71mbHYg' },
+  { id: 'kompas-tv', name: 'Kompas TV', region: 'Indonesia', channelId: 'UC5BMIWZe9isJXLZZWPWvBlg' },
+  { id: 'metro-tv', name: 'Metro TV', region: 'Indonesia', channelId: 'UCkbPntO_8G2BF2HmLcrsZXA' },
+  { id: 'tvone-news', name: 'tvOne', region: 'Indonesia', channelId: 'UCER4rvDnRBPr_ncYW4UCZjg' },
 ];
 
 export const LIVE_VIDEO_CHANNELS = [
