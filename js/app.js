@@ -346,6 +346,7 @@ const state = {
   piperStartedAt: 0,
   piperVoiceId: 'browser',
   piperRate: 1,
+  playlistStationId: '',
   fishingSpotId: 'melbourne',
   fishingData: null,
   fishingError: '',
@@ -439,13 +440,16 @@ function openVideo(article) {
   }
   const id = article.videoId || youtubeId(article.url || '');
   const liveChannel = article.channelId || '';
-  if (!id && !liveChannel) {
+  const playlistId = article.playlistId || '';
+  if (!id && !liveChannel && !playlistId) {
     openArticle(article);
     return;
   }
-  const src = liveChannel
-    ? `https://www.youtube-nocookie.com/embed/live_stream?channel=${encodeURIComponent(liveChannel)}&autoplay=1`
-    : `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
+  const src = playlistId
+    ? `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlistId)}&autoplay=1&rel=0&playsinline=1`
+    : liveChannel
+      ? `https://www.youtube-nocookie.com/embed/live_stream?channel=${encodeURIComponent(liveChannel)}&autoplay=1`
+      : `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
   els.videoFrame.src = src;
   els.videoKicker.textContent = article.source || 'Video';
   els.videoTitle.textContent = article.title || '';
@@ -466,11 +470,16 @@ function openLiveVideo(channel) {
 }
 
 function closeVideo() {
-  if (!els.videoModal || els.videoModal.hidden) return;
+  if (!els.videoModal || els.videoModal.hidden) {
+    state.playlistStationId = '';
+    return;
+  }
   els.videoModal.hidden = true;
   if (els.videoFrame) els.videoFrame.src = 'about:blank';
   document.body.classList.remove('video-open');
   state.videoOpen = false;
+  state.playlistStationId = '';
+  updatePlayingCards();
 }
 
 function liveVideoMarkup() {
@@ -2511,25 +2520,107 @@ function closeModal(modal) {
 /* Topics bar                                                          */
 /* ------------------------------------------------------------------ */
 
+const NAV_CATEGORIES = [
+  { id: 'top', label: 'TOP', topics: ['top', 'briefing'] },
+  { id: 'news', label: 'NEWS', topics: ['world', 'asia', 'europe', 'middle-east', 'africa', 'latin-america', 'us', 'uk', 'canada', 'australia', 'singapore', 'malaysia', 'indonesia', 'china', 'india', 'russia', 'politics'] },
+  { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
+  { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
+  { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'comedy', 'magazine', 'horology', 'islam'] },
+  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'live-tv', 'podcasts', 'radio'] },
+];
+
+function navVisibleTopics() {
+  const settings = getSettings();
+  const hidden = new Set(settings.hiddenTopics || []);
+  return getAllTopics().filter((topic) => topic && !topic.hiddenFromBar && !hidden.has(topic.id));
+}
+
+function navCategoryOf(topicId) {
+  const match = NAV_CATEGORIES.find((category) => category.topics.includes(topicId));
+  if (match) return match.id;
+  if (getTopic(topicId)?.health) return 'life';
+  return '';
+}
+
+function navTopicsForCategory(categoryId) {
+  const category = NAV_CATEGORIES.find((item) => item.id === categoryId);
+  if (!category) return [];
+  const visible = new Map(navVisibleTopics().map((topic) => [topic.id, topic]));
+  return category.topics.map((id) => visible.get(id)).filter(Boolean);
+}
+
+function navTopicLabel(topic) {
+  if (!topic) return '';
+  if (topic.id === 'top') return 'TOP STORIES';
+  if (topic.id === 'sports') return 'ALL SPORT';
+  if (topic.id === 'health') return 'ALL HEALTH';
+  if (topic.id === 'entertainment') return 'ALL ENTERTAINMENT';
+  return topic.label;
+}
+
 function renderTopicsBar() {
-  const topics = getVisibleTopics();
-  if (!topics.length) {
-    els.topicsBar.innerHTML = '<span class="feed-status-line">No topics visible. Open Customize to add one.</span>';
-    return;
-  }
   const current = getTopic(state.topicId);
   const country = getCountryDesk(state.countryCode);
-  const countryActive = Boolean(country && current && current.id === country.topic);
-  const countryPill = country
-    ? `<button type="button" class="topic-pill country-pill${countryActive ? ' active' : ''}" data-country-tab="1" title="Your country: ${esc(country.name)}">YOUR COUNTRY</button>`
-    : '';
-  els.topicsBar.innerHTML = countryPill + topics.map((topic) => {
-    const active = topic.id === state.topicId || (topic.id === 'sports' && current?.sports) || (topic.id === 'health' && current?.health) || (topic.id === 'entertainment' && current?.entertainment);
-    return `<button type="button" class="topic-pill${active ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(topic.label)}</button>`;
-  }).join('');
-  if (!current?.sports && !current?.country && !topics.some((topic) => topic.id === state.topicId)) {
-    loadTopic(topics[0].id);
+  const countryActive = Boolean(current?.country);
+  const activeCategory = countryActive
+    ? 'country'
+    : navCategoryOf(current?.id) || safeGet('newsreader_nav_category') || 'top';
+  const categoryTopics = navTopicsForCategory(activeCategory);
+  const countryPill = `<button type="button" class="nav-category country-category${countryActive ? ' active' : ''}" data-country-tab="1" title="Your country: ${esc(country?.name || 'choose a country')}">YOUR COUNTRY</button>`;
+  const categoryPills = NAV_CATEGORIES.map((category) => (
+    `<button type="button" class="nav-category${category.id === activeCategory ? ' active' : ''}" data-nav-category="${esc(category.id)}" aria-pressed="${category.id === activeCategory}">${esc(category.label)}</button>`
+  )).join('');
+  const morePill = '<button type="button" class="nav-category nav-more" data-nav-more="1">ALL DESKS</button>';
+  let topicPills = '';
+  if (countryActive) {
+    const deskName = country?.name || 'Your country';
+    topicPills = `<button type="button" class="nav-topic active" data-country-tab="1">${esc(deskName.toUpperCase())}</button><button type="button" class="nav-topic nav-topic-quiet" data-change-country="1">CHANGE COUNTRY</button>`;
+  } else {
+    topicPills = categoryTopics.map((topic) => (
+      `<button type="button" class="nav-topic${topic.id === state.topicId || (topic.id === 'health' && current?.health) ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(navTopicLabel(topic))}</button>`
+    )).join('');
+    if (activeCategory === 'news') {
+      topicPills += '<button type="button" class="nav-topic nav-topic-quiet" data-change-country="1">ALL COUNTRIES</button>';
+    }
   }
+  els.topicsBar.innerHTML = `<div class="nav-category-row" role="tablist" aria-label="Desk groups">${countryPill}${categoryPills}${morePill}</div><div class="nav-topic-row" aria-label="Desks">${topicPills}</div>`;
+  if (!current) loadTopic(categoryTopics[0]?.id || 'top');
+}
+
+function renderDesksModal(filter = '') {
+  const list = document.getElementById('desksList');
+  if (!list) return;
+  const query = String(filter || '').trim().toLowerCase();
+  const matches = (topic) => !query || `${topic.label} ${topic.title || ''} ${topic.id}`.toLowerCase().includes(query);
+  const visible = navVisibleTopics().filter((topic) => !topic.country && matches(topic));
+  const sections = NAV_CATEGORIES.map((category) => {
+    const ids = new Set(category.topics);
+    const items = visible.filter((topic) => ids.has(topic.id));
+    if (!items.length) return '';
+    return `<section class="desks-group"><h3>${esc(category.label)}</h3><div class="desks-grid">${items.map((topic) => `<button type="button" class="desk-item${topic.id === state.topicId ? ' active' : ''}" data-desk-topic="${esc(topic.id)}"><span>${esc(navTopicLabel(topic))}</span></button>`).join('')}</div></section>`;
+  }).join('');
+  const listed = new Set(NAV_CATEGORIES.flatMap((category) => category.topics));
+  const extras = visible.filter((topic) => !listed.has(topic.id));
+  const extraSection = extras.length
+    ? `<section class="desks-group"><h3>MORE DESKS</h3><div class="desks-grid">${extras.map((topic) => `<button type="button" class="desk-item${topic.id === state.topicId ? ' active' : ''}" data-desk-topic="${esc(topic.id)}"><span>${esc(navTopicLabel(topic))}</span></button>`).join('')}</div></section>`
+    : '';
+  list.innerHTML = sections + extraSection || '<p class="desks-empty">No desks match that search.</p>';
+  const countrySelect = document.getElementById('desksCountrySelect');
+  if (countrySelect) {
+    const selected = countrySelect.value || state.countryCode || 'US';
+    countrySelect.innerHTML = COUNTRY_DESKS.map((desk) => `<option value="${esc(desk.code)}">${esc(desk.name)}</option>`).join('');
+    countrySelect.value = selected;
+  }
+}
+
+function openDesksModal() {
+  const modal = document.getElementById('desksModal');
+  if (!modal) return;
+  renderDesksModal('');
+  const search = document.getElementById('desksSearch');
+  if (search) search.value = '';
+  openModal(modal);
 }
 
 function detectCountryCode() {
@@ -3266,13 +3357,12 @@ function updateTopicHeader(topic) {
   }
   const listen = topic.type === 'radio' || topic.type === 'podcasts' || topic.type === 'livetv';
   els.editorialActions.hidden = listen;
-  renderSportsNav(topic);
   renderHealthNav(topic);
-  renderEntertainmentNav(topic);
-  const active = els.topicsBar.querySelector('.topic-pill.active');
+  const active = els.topicsBar.querySelector('.nav-topic.active, .nav-category.active');
   if (active) {
-    const left = active.offsetLeft - (els.topicsBar.clientWidth / 2) + (active.clientWidth / 2);
-    els.topicsBar.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+    const row = active.parentElement;
+    const left = active.offsetLeft - (row.clientWidth / 2) + (active.clientWidth / 2);
+    row.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
   }
 }
 
@@ -3604,7 +3694,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const visible = state.hideLocked ? curated.filter((article) => article.status !== 'locked') : curated;
   const researchMode = Boolean(activeTopic?.research);
@@ -3661,7 +3751,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video', excludeDomains: topic?.video ? [] : ['youtube.com'] });
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: topic?.video ? [] : ['youtube.com'] });
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic);
   if (!topic?.research) return filtered.length;
@@ -4243,6 +4333,8 @@ function playerIcon(playing) {
 }
 
 function isRadioPlaying(id) {
+  if (!id) return false;
+  if (state.playlistStationId === id && state.videoOpen) return true;
   return state.player.type === 'radio' && state.player.id === id && state.player.playing;
 }
 
@@ -4375,7 +4467,7 @@ function renderRadioView() {
       </div>
       ${playing
         ? '<span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>'
-        : '<span class="station-live">Live</span>'}
+        : station.playlistId ? '<span class="station-live">Playlist</span>' : '<span class="station-live">Live</span>'}
     </div>`;
   };
 
@@ -4708,10 +4800,21 @@ function togglePlayback() {
 }
 
 function playStation(station) {
+  if (station.playlistId) {
+    if (state.playlistStationId === station.id && state.videoOpen) {
+      closeVideo();
+      return;
+    }
+    state.playlistStationId = station.id;
+    updatePlayingCards();
+    openVideo({ title: station.name, source: `${station.region} · YouTube playlist`, playlistId: station.playlistId, video: true });
+    return;
+  }
   if (state.player.type === 'radio' && state.player.id === station.id) {
     togglePlayback();
     return;
   }
+  state.playlistStationId = '';
   startPlayback({
     type: 'radio',
     id: station.id,
@@ -5258,6 +5361,15 @@ document.addEventListener('touchstart', (event) => {
   };
 }, { passive: true });
 
+function navSwipeTopics() {
+  const current = getTopic(state.topicId);
+  if (current?.country) return getVisibleTopics();
+  if (current?.health) return getAllTopics().filter((topic) => topic.id === 'health' || topic.health);
+  const category = navCategoryOf(current?.id);
+  const items = category ? navTopicsForCategory(category) : [];
+  return items.length ? items : getVisibleTopics();
+}
+
 document.addEventListener('touchend', (event) => {
   if (!topicSwipe) return;
   const touch = event.changedTouches[0];
@@ -5266,7 +5378,7 @@ document.addEventListener('touchend', (event) => {
   const elapsed = Date.now() - topicSwipe.time;
   topicSwipe = null;
   if (elapsed > 900 || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.35) return;
-  const topics = getVisibleTopics();
+  const topics = navSwipeTopics();
   if (!topics.length) return;
   const index = topics.findIndex((topic) => topic.id === state.topicId);
   const direction = dx < 0 ? 1 : -1;
@@ -5279,6 +5391,23 @@ document.addEventListener('touchend', (event) => {
 }, { passive: false });
 
 els.topicsBar.addEventListener('click', (event) => {
+  const categoryBtn = event.target.closest('[data-nav-category]');
+  if (categoryBtn) {
+    const categoryId = categoryBtn.dataset.navCategory;
+    safeSet('newsreader_nav_category', categoryId);
+    const first = navTopicsForCategory(categoryId)[0];
+    if (first && first.id !== state.topicId) loadTopic(first.id);
+    else renderTopicsBar();
+    return;
+  }
+  if (event.target.closest('[data-nav-more]')) {
+    openDesksModal();
+    return;
+  }
+  if (event.target.closest('[data-change-country]')) {
+    openLocationPrompt();
+    return;
+  }
   if (event.target.closest('[data-country-tab]')) {
     if (!safeGet('newsreader_country_v1')) {
       openLocationPrompt();
@@ -5461,6 +5590,28 @@ function openRules() {
 
 els.openRulesBtn.addEventListener('click', openRules);
 els.closeRulesBtn.addEventListener('click', () => closeModal(els.rulesModal));
+
+const desksModal = document.getElementById('desksModal');
+document.getElementById('closeDesksBtn')?.addEventListener('click', () => closeModal(desksModal));
+document.getElementById('closeDesksDoneBtn')?.addEventListener('click', () => closeModal(desksModal));
+document.getElementById('desksSearch')?.addEventListener('input', (event) => renderDesksModal(event.target.value));
+document.getElementById('desksCountryOpen')?.addEventListener('click', () => {
+  const select = document.getElementById('desksCountrySelect');
+  const code = select?.value;
+  if (!code) return;
+  closeModal(desksModal);
+  openCountryDesk(code);
+});
+document.getElementById('desksCountryPrompt')?.addEventListener('click', () => {
+  closeModal(desksModal);
+  openLocationPrompt();
+});
+document.getElementById('desksList')?.addEventListener('click', (event) => {
+  const item = event.target.closest('[data-desk-topic]');
+  if (!item) return;
+  closeModal(desksModal);
+  loadTopic(item.dataset.deskTopic);
+});
 els.closeRulesDoneBtn.addEventListener('click', () => closeModal(els.rulesModal));
 els.rulesSearch.addEventListener('input', renderRulesList);
 

@@ -369,6 +369,11 @@ function normalizeUrlForCompare(value) {
     for (const key of [...url.searchParams.keys()]) {
       if (/^(utm_|fbclid|gclid|mc_|ref|source)/i.test(key)) url.searchParams.delete(key);
     }
+    const host = url.hostname.replace(/^www\./, '').toLowerCase();
+    if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtu.be') {
+      const videoId = host === 'youtu.be' ? url.pathname.slice(1) : url.searchParams.get('v');
+      if (videoId) return `youtube.com/watch?v=${videoId}`;
+    }
     return `${url.origin}${url.pathname}`.replace(/\/$/, '').toLowerCase();
   } catch {
     return String(value || '').split('?')[0].replace(/\/$/, '').toLowerCase();
@@ -388,13 +393,13 @@ function titleSimilarity(a, b) {
   return (2 * shared) / (left.size + right.size);
 }
 
-export function dedupeArticles(articles) {
+export function dedupeArticles(articles, { titleMatch = true } = {}) {
   const seenUrls = new Set();
   const output = [];
   for (const article of articles) {
     const urlKey = normalizeUrlForCompare(article.url);
     if (!urlKey || seenUrls.has(urlKey)) continue;
-    const duplicate = output.some((existing) => titleSimilarity(existing.title, article.title) >= 0.72);
+    const duplicate = titleMatch && output.some((existing) => titleSimilarity(existing.title, article.title) >= 0.72);
     if (duplicate) continue;
     seenUrls.add(urlKey);
     output.push(article);
@@ -548,11 +553,11 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
 
   const results = await runWithConcurrency(tasks, 6);
   const allArticles = results.flatMap((result) => result.articles);
-  let articles = dedupeArticles(allArticles).map((article) => applyRule(article));
+  let articles = dedupeArticles(allArticles, { titleMatch: !topic.video }).map((article) => applyRule(article));
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video', excludeDomains: topic.video ? [] : ['youtube.com'] });
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: topic.video ? [] : ['youtube.com'] });
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -602,7 +607,7 @@ export async function getSnapshotForTopic(topic) {
       source: article.source || getFeedById(article.feedId)?.name || 'News',
     }));
   return {
-    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video', excludeDomains: topic.video ? [] : ['youtube.com'] }),
+    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: topic.video ? [] : ['youtube.com'] }),
     updatedAt: entry.updatedAt || '',
     results: entry.results || [],
     fromSnapshot: true,

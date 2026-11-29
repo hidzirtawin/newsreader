@@ -204,6 +204,11 @@ function normalizeUrl(url) {
     for (const key of [...parsed.searchParams.keys()]) {
       if (/^(utm_|fbclid|gclid|mc_|ref|source)/i.test(key)) parsed.searchParams.delete(key);
     }
+    const host = parsed.hostname.replace(/^www\./, '').toLowerCase();
+    if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtu.be') {
+      const videoId = host === 'youtu.be' ? parsed.pathname.slice(1) : parsed.searchParams.get('v');
+      if (videoId) return `youtube.com/watch?v=${videoId}`;
+    }
     return `${parsed.origin}${parsed.pathname}`.replace(/\/$/, '').toLowerCase();
   } catch {
     return String(url || '').split('?')[0].replace(/\/$/, '').toLowerCase();
@@ -223,13 +228,13 @@ function similarity(left, right) {
   return (2 * shared) / (a.size + b.size);
 }
 
-function dedupe(articles) {
+function dedupe(articles, { titleMatch = true } = {}) {
   const seen = new Set();
   const output = [];
   for (const article of articles) {
     const key = normalizeUrl(article.url);
     if (!key || seen.has(key)) continue;
-    if (output.some((existing) => similarity(existing.title, article.title) >= 0.74)) continue;
+    if (titleMatch && output.some((existing) => similarity(existing.title, article.title) >= 0.74)) continue;
     seen.add(key);
     output.push(article);
   }
@@ -774,9 +779,9 @@ async function refreshTopicsOnly(topicIds) {
     const filtered = topic.magazine || topic.video
       ? topicArticles
       : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
-    const sorted = dedupe(filtered).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
+    const sorted = dedupe(filtered, { titleMatch: !topic.video }).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
     const articles = balanceBySource(
-      topic.id === 'nusantara-video' ? sorted : freshArticles(sorted),
+      topic.id === 'nusantara-video' || topic.id === 'islam' ? sorted : freshArticles(sorted),
       topicLimit,
       Boolean(topic.magazine || topic.video),
     );
