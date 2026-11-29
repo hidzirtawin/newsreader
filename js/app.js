@@ -2,7 +2,7 @@
  * app.js — UI orchestration for Tawin Newsreader.
  */
 
-import { piperSupports, piperWav, setPiperStatusHandler } from './piperVoice.js';
+import { PIPER_VOICES, piperSupports, piperVoiceFor, piperWav, setPiperStatusHandler } from './piperVoice.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -209,6 +209,8 @@ const els = {
   listenNextBtn: $('#listenNextBtn'),
   listenStopBtn: $('#listenStopBtn'),
   listenAutoNext: $('#listenAutoNext'),
+  listenVoiceSelect: $('#listenVoiceSelect'),
+  listenRateSelect: $('#listenRateSelect'),
   listenStoriesBtn: $('#listenStoriesBtn'),
   readerToolbarSource: $('#readerToolbarSource'),
   readerToolbarState: $('#readerToolbarState'),
@@ -315,6 +317,7 @@ const state = {
   readerSpeechIndex: 0,
   readerSpeechLang: 'en-US',
   readerSpeechMode: '',
+  readerSpeechVoice: '',
   readerSpeechToken: 0,
   readerSpeechCache: new Map(),
   readerReady: false,
@@ -329,6 +332,8 @@ const state = {
   piperBuffer: null,
   piperOffset: 0,
   piperStartedAt: 0,
+  piperVoiceId: PIPER_VOICES[0].id,
+  piperRate: 1,
   readerToken: 0,
   readerArticle: null,
   readerStack: [],
@@ -1460,6 +1465,17 @@ function updateListenUi() {
     if (els.listenBarTitle) els.listenBarTitle.textContent = state.readerArticle?.title || 'Tawin Newsreader';
     if (els.listenPlayBtn) els.listenPlayBtn.textContent = state.listeningPaused ? 'Resume' : 'Pause';
     if (els.listenAutoNext) els.listenAutoNext.checked = state.listeningAutoNext;
+    if (els.listenVoiceSelect) {
+      const chinese = /^zh/i.test(state.readerSpeechLang);
+      els.listenVoiceSelect.disabled = chinese || state.readerSpeechMode === 'browser';
+      els.listenVoiceSelect.title = chinese
+        ? 'Chinese articles use the Mandarin Piper voice'
+        : state.readerSpeechMode === 'browser'
+          ? 'Voice selection applies to Piper voices'
+          : '';
+      if (!chinese) els.listenVoiceSelect.value = state.piperVoiceId;
+    }
+    if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
     if (els.listenBarKicker && !els.listenBarKicker.textContent) {
       els.listenBarKicker.textContent = state.readerSpeechMode === 'piper' ? 'Piper voice' : 'Browser voice';
     }
@@ -1519,22 +1535,24 @@ function playPiperBuffer(buffer, token, offset = 0) {
     state.piperOffset = 0;
     speakNextChunk();
   };
+  const rate = Math.max(0.5, Math.min(2.5, Number(state.piperRate) || 1));
+  source.playbackRate.value = rate;
   const startAt = Math.max(0, Math.min(offset, buffer.duration - 0.02));
   source.start(0, startAt);
   state.piperSource = source;
   state.piperBuffer = buffer;
   state.piperOffset = startAt;
-  state.piperStartedAt = ctx.currentTime - startAt;
+  state.piperStartedAt = ctx.currentTime - startAt / rate;
   return true;
 }
 
 async function getPiperBuffer(text, token) {
-  const key = `${state.readerSpeechLang}|${text}`;
+  const key = `${state.readerSpeechVoice}|${text}`;
   if (state.readerSpeechCache.has(key)) return state.readerSpeechCache.get(key);
   const ctx = ensurePiperContext();
   if (!ctx) throw new Error('Audio playback is not available');
   const promise = (async () => {
-    const blob = await piperWav(text, state.readerSpeechLang);
+    const blob = await piperWav(text, state.readerSpeechVoice);
     if (token !== state.readerSpeechToken) return null;
     const data = await blob.arrayBuffer();
     return ctx.decodeAudioData(data);
@@ -1564,7 +1582,7 @@ function speakBrowserChunk(chunk, token) {
   }
   const utterance = new SpeechSynthesisUtterance(chunk);
   utterance.lang = state.readerSpeechLang;
-  utterance.rate = state.readerSpeechLang.startsWith('zh') ? 0.95 : 1;
+  utterance.rate = Math.max(0.5, Math.min(2.5, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
   utterance.pitch = 1;
   const voices = window.speechSynthesis.getVoices?.() || [];
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
@@ -1656,7 +1674,8 @@ function startReaderSpeech() {
   resetSpeechPlayback();
   state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
   const canPiper = piperSupports(state.readerSpeechLang) && Boolean(window.AudioContext || window.webkitAudioContext);
-  state.readerSpeechMode = canPiper ? 'piper' : 'browser';
+  state.readerSpeechVoice = canPiper ? piperVoiceFor(state.readerSpeechLang, state.piperVoiceId) : '';
+  state.readerSpeechMode = state.readerSpeechVoice ? 'piper' : 'browser';
   state.readerSpeaking = true;
   state.listeningActive = true;
   state.listeningPaused = false;
@@ -1770,7 +1789,7 @@ function toggleListeningPause() {
   } else {
     if (state.readerSpeechMode === 'piper' && state.piperSource) {
       const ctx = ensurePiperContext();
-      state.piperOffset = Math.max(0, ctx.currentTime - state.piperStartedAt);
+      state.piperOffset = Math.max(0, (ctx.currentTime - state.piperStartedAt) * state.piperRate);
       state.piperSource.onended = null;
       try { state.piperSource.stop(); } catch { /* already stopped */ }
       state.piperSource = null;
@@ -1779,6 +1798,45 @@ function toggleListeningPause() {
     }
     state.listeningPaused = true;
     updateMediaSessionPlayback('paused');
+  }
+  updateListenUi();
+}
+
+function initPiperControls() {
+  const savedVoice = safeGet('newsreader_piper_voice');
+  if (PIPER_VOICES.some((voice) => voice.id === savedVoice)) state.piperVoiceId = savedVoice;
+  const savedRate = Number(safeGet('newsreader_piper_rate'));
+  if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 2.5) state.piperRate = savedRate;
+  if (els.listenVoiceSelect) {
+    els.listenVoiceSelect.innerHTML = PIPER_VOICES
+      .map((voice) => `<option value="${esc(voice.id)}">${esc(voice.label)}</option>`)
+      .join('');
+    els.listenVoiceSelect.value = state.piperVoiceId;
+  }
+  if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
+}
+
+function setPiperVoice(voiceId) {
+  if (!PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
+  state.piperVoiceId = voiceId;
+  safeSet('newsreader_piper_voice', voiceId);
+  if (state.readerSpeaking && state.readerSpeechMode === 'piper') {
+    startReaderSpeech();
+    return;
+  }
+  updateListenUi();
+}
+
+function setPiperRate(rate) {
+  const value = Math.max(0.5, Math.min(2.5, Number(rate) || 1));
+  const previous = state.piperRate;
+  state.piperRate = value;
+  safeSet('newsreader_piper_rate', String(value));
+  if (state.piperSource && state.piperContext) {
+    const elapsed = state.piperContext.currentTime - state.piperStartedAt;
+    const offset = Math.max(0, elapsed * previous);
+    state.piperStartedAt = state.piperContext.currentTime - offset / value;
+    state.piperSource.playbackRate.value = value;
   }
   updateListenUi();
 }
@@ -5227,6 +5285,8 @@ els.listenStopBtn?.addEventListener('click', stopReaderSpeech);
 els.listenAutoNext?.addEventListener('change', () => {
   state.listeningAutoNext = Boolean(els.listenAutoNext.checked);
 });
+els.listenVoiceSelect?.addEventListener('change', () => setPiperVoice(els.listenVoiceSelect.value));
+els.listenRateSelect?.addEventListener('change', () => setPiperRate(Number(els.listenRateSelect.value)));
 els.listenStoriesBtn?.addEventListener('click', () => {
   closeMenu();
   const first = visibleArticleList()[0];
@@ -5408,6 +5468,8 @@ function boot() {
   els.selectRuleStrategy.innerHTML = strategyOptions('direct');
   fillPresets();
   scheduleAutoRefresh();
+
+  initPiperControls();
 
   const savedVolume = Number(safeGet('newsreader_volume'));
   els.dockVolume.value = String(Number.isFinite(savedVolume) && savedVolume > 0 ? savedVolume : 0.8);

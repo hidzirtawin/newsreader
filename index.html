@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=76">
+  <link rel="stylesheet" href="./css/styles.css?v=77">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -489,6 +489,22 @@
           <span>Auto-next</span>
         </label>
         <button id="listenStopBtn" class="listen-stop" type="button">Stop</button>
+      </div>
+      <div class="listen-bar-options">
+        <label class="listen-select" title="Piper voice">
+          <span>Voice</span>
+          <select id="listenVoiceSelect" aria-label="Piper voice"></select>
+        </label>
+        <label class="listen-select" title="Voice speed">
+          <span>Speed</span>
+          <select id="listenRateSelect" aria-label="Voice speed">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
       </div>
     </div>
     <div class="reader-progress" aria-hidden="true"><span id="readerProgressBar"></span></div>

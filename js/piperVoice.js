@@ -7,10 +7,15 @@
  */
 
 const PIPER_CDN = 'https://cdn.jsdelivr.net/npm/@jtsage/piper-tts-web@1.2.0/+esm';
-const VOICES = {
-  en: 'en_US-hfc_female-medium',
-  zh: 'zh_CN-huayan-medium',
-};
+const ZH_VOICE = 'zh_CN-huayan-medium';
+
+export const PIPER_VOICES = [
+  { id: 'en_US-hfc_female-medium', label: 'American female' },
+  { id: 'en_US-hfc_male-medium', label: 'American male' },
+  { id: 'en_GB-jenny_dioco-medium', label: 'British female' },
+  { id: 'en_GB-alan-medium', label: 'British male' },
+  { id: 'en_GB-northern_english_male-medium', label: 'British male (northern)' },
+];
 
 let modulePromise = null;
 let session = null;
@@ -27,9 +32,11 @@ function status(message) {
   try { statusHandler?.(message); } catch { /* optional */ }
 }
 
-export function piperVoiceFor(lang) {
-  if (/^zh/i.test(lang || '')) return VOICES.zh;
-  if (/^en/i.test(lang || '')) return VOICES.en;
+export function piperVoiceFor(lang, voiceId = '') {
+  if (/^zh/i.test(lang || '')) return ZH_VOICE;
+  if (/^en/i.test(lang || '')) {
+    return PIPER_VOICES.some((voice) => voice.id === voiceId) ? voiceId : PIPER_VOICES[0].id;
+  }
   return '';
 }
 
@@ -47,9 +54,8 @@ async function getModule() {
   return modulePromise;
 }
 
-async function getSession(lang) {
-  const voice = piperVoiceFor(lang);
-  if (!voice) throw new Error('No Piper voice for this language');
+async function getSession(voice) {
+  if (!voice) throw new Error('No Piper voice selected');
   if (session && sessionVoice === voice) return session;
   if (sessionPromise) return sessionPromise;
 
@@ -71,22 +77,22 @@ async function getSession(lang) {
   return sessionPromise;
 }
 
-export async function warmPiper(lang) {
+export async function warmPiper(lang, voiceId = '') {
   try {
-    await getSession(lang);
+    await getSession(piperVoiceFor(lang, voiceId));
     return true;
   } catch {
     return false;
   }
 }
 
-export async function piperWav(text, lang) {
+export async function piperWav(text, voice) {
   const clean = String(text || '').trim();
   if (!clean) throw new Error('Nothing to read');
   // Piper uses one ONNX session; run one inference at a time so playback
   // prefetching cannot collide with the current sentence.
   const run = inferenceChain.then(async () => {
-    const voiceSession = await getSession(lang);
+    const voiceSession = await getSession(voice);
     status('Synthesising');
     return voiceSession.predict(clean);
   });
