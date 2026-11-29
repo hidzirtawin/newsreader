@@ -1085,6 +1085,14 @@ export const LIVE_TV_CHANNELS = [
   { id: 'kompas-tv', name: 'Kompas TV', region: 'Indonesia', channelId: 'UC5BMIWZe9isJXLZZWPWvBlg' },
   { id: 'metro-tv', name: 'Metro TV', region: 'Indonesia', channelId: 'UCkbPntO_8G2BF2HmLcrsZXA' },
   { id: 'tvone-news', name: 'tvOne', region: 'Indonesia', channelId: 'UCER4rvDnRBPr_ncYW4UCZjg' },
+  { id: 'abc-news-au-tv', name: 'ABC News Australia', region: 'Australia', channelId: 'UCVgO39Bk5sMo66-6o6Spn6Q' },
+  { id: 'nine-news-au', name: '9 News Australia', region: 'Australia', channelId: 'UCIYLOcEUX6TbBo7HQVF2PKA' },
+  { id: 'seven-news-au', name: '7NEWS Australia', region: 'Australia', channelId: 'UC5T7D-Dh1eDGtsAFCuwv_Sw' },
+  { id: 'sbs-news-tv', name: 'SBS News', region: 'Australia', channelId: 'UCuuTCooIMbBFHNbPcSS70uw' },
+  { id: 'ten-news-au', name: '10 News', region: 'Australia', channelId: 'UC64A-bbH15b5kN5A32CErOA' },
+  { id: 'today-show-au', name: 'Today', region: 'Australia', channelId: 'UCY4f_XW797DUS9dQJX4VXNw' },
+  { id: 'a-current-affair', name: 'A Current Affair', region: 'Australia', channelId: 'UCX15yQQOgUllNFd8wNRV1KQ' },
+  { id: 'the-project-au', name: 'The Project', region: 'Australia', channelId: 'UCorruoVYwGGyND4SZVtrVDQ' },
 ];
 
 export const LIVE_VIDEO_CHANNELS = [

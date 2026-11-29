@@ -206,6 +206,9 @@ const els = {
   listenBar: $('#listenBar'),
   listenBarKicker: $('#listenBarKicker'),
   listenBarTitle: $('#listenBarTitle'),
+  listenProgress: $('#listenProgress'),
+  listenProgressBar: $('#listenProgressBar'),
+  listenProgressText: $('#listenProgressText'),
   listenPrevBtn: $('#listenPrevBtn'),
   listenPlayBtn: $('#listenPlayBtn'),
   listenNextBtn: $('#listenNextBtn'),
@@ -347,6 +350,13 @@ const state = {
   piperVoiceId: 'browser',
   piperRate: 1,
   playlistStationId: '',
+  listenProgressTimer: null,
+  listenProgressTotal: 0,
+  listenProgressBase: 0,
+  listenProgressChars: 0,
+  listenProgressStart: 0,
+  listenProgressLoading: false,
+  listenProgressPauseAt: 0,
   fishingSpotId: 'melbourne',
   fishingData: null,
   fishingError: '',
@@ -1595,6 +1605,87 @@ function isMobileDevice() {
   }
 }
 
+function listenProgressShow() {
+  if (els.listenProgress) els.listenProgress.hidden = false;
+}
+
+function listenProgressPaint(percent) {
+  if (!els.listenProgressBar) return;
+  const pct = Math.max(0, Math.min(100, Number(percent) || 0));
+  els.listenProgressBar.style.width = `${pct}%`;
+  if (els.listenProgressText) {
+    els.listenProgressText.textContent = state.listenProgressLoading ? '' : `${Math.round(pct)}%`;
+  }
+}
+
+function listenProgressLoading(label = 'Preparing voice…') {
+  if (!els.listenProgress) return;
+  state.listenProgressLoading = true;
+  listenProgressShow();
+  els.listenProgress.classList.add('loading');
+  if (els.listenProgressText) els.listenProgressText.textContent = label;
+  if (els.listenProgressBar) els.listenProgressBar.style.width = '';
+}
+
+function listenProgressActivate(base = 0, chars = 0) {
+  state.listenProgressLoading = false;
+  state.listenProgressBase = Math.max(0, Number(base) || 0);
+  state.listenProgressChars = Math.max(0, Number(chars) || 0);
+  state.listenProgressStart = Date.now();
+  if (els.listenProgress) {
+    els.listenProgress.hidden = false;
+    els.listenProgress.classList.remove('loading');
+  }
+  listenProgressPaint(state.listenProgressTotal ? (state.listenProgressBase / state.listenProgressTotal) * 100 : 0);
+  if (state.listenProgressTimer) clearInterval(state.listenProgressTimer);
+  state.listenProgressTimer = setInterval(() => {
+    if (!state.readerSpeaking || state.listeningPaused) return;
+    const total = state.listenProgressTotal;
+    if (!total) return;
+    let done = state.listenProgressBase;
+    const chars = state.listenProgressChars;
+    if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
+      done += chars * Math.min(1, els.piperAudio.currentTime / els.piperAudio.duration);
+    } else {
+      const elapsed = (Date.now() - state.listenProgressStart) / 1000;
+      done += Math.min(chars, elapsed * 14 * Math.max(0.5, state.piperRate));
+    }
+    listenProgressPaint(Math.min(99, (done / total) * 100));
+  }, 450);
+}
+
+function listenProgressStart(total = 0, base = 0, chars = 0) {
+  state.listenProgressTotal = Math.max(0, Number(total) || 0);
+  listenProgressActivate(base, chars);
+}
+
+function listenProgressFinish() {
+  if (state.listenProgressTimer) clearInterval(state.listenProgressTimer);
+  state.listenProgressTimer = null;
+  if (els.listenProgress) els.listenProgress.classList.remove('loading');
+  listenProgressPaint(100);
+  setTimeout(() => {
+    if (!state.listeningActive) listenProgressHide();
+  }, 900);
+}
+
+function listenProgressHide() {
+  if (state.listenProgressTimer) clearInterval(state.listenProgressTimer);
+  state.listenProgressTimer = null;
+  state.listenProgressTotal = 0;
+  state.listenProgressLoading = false;
+  if (els.listenProgressBar) els.listenProgressBar.style.width = '0%';
+  if (els.listenProgressText) els.listenProgressText.textContent = '';
+  if (els.listenProgress) {
+    els.listenProgress.classList.remove('loading');
+    els.listenProgress.hidden = true;
+  }
+}
+
+function listenCharsBefore(index) {
+  return (state.readerSpeechQueue || []).slice(0, Math.max(0, index)).reduce((sum, chunk) => sum + chunk.length, 0);
+}
+
 function setListenKicker(message) {
   if (els.listenBarKicker && message) els.listenBarKicker.textContent = message;
 }
@@ -1678,6 +1769,7 @@ function stopReaderSpeech() {
     state.listeningRetryTimer = null;
   }
   resetSpeechPlayback();
+  listenProgressHide();
   state.listeningActive = false;
   state.listeningArticleId = '';
   state.listeningPaused = false;
@@ -1728,6 +1820,10 @@ function switchToBrowserVoice(message) {
 function playPiperUrl(url, token) {
   const audio = els.piperAudio;
   if (!audio || !url) return false;
+  audio.onplaying = () => {
+    if (token !== state.readerSpeechToken) return;
+    listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), state.readerSpeechQueue[state.readerSpeechIndex]?.length || 0);
+  };
   audio.onended = () => {
     if (token !== state.readerSpeechToken || state.listeningPaused) return;
     state.readerSpeechIndex += 1;
@@ -1801,6 +1897,12 @@ function speakBrowserChunk(chunk, token, immediate = false) {
   let advanced = false;
   let watchdog = null;
   let stalls = 0;
+  utterance.onboundary = (event) => {
+    if (typeof event.charIndex !== 'number' || token !== state.readerSpeechToken) return;
+    const total = state.listenProgressTotal;
+    if (!total) return;
+    listenProgressPaint(((state.listenProgressBase + event.charIndex) / total) * 100);
+  };
   const advance = () => {
     if (advanced) return;
     advanced = true;
@@ -1858,6 +1960,7 @@ async function speakNextChunk(firstImmediate = false) {
   }
   const token = state.readerSpeechToken;
   if (state.readerSpeechMode !== 'piper') {
+    listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), chunk.length);
     speakBrowserChunk(chunk, token, firstImmediate);
     return;
   }
@@ -1876,6 +1979,7 @@ async function speakNextChunk(firstImmediate = false) {
 }
 
 function finishReaderSpeech() {
+  listenProgressFinish();
   state.readerSpeaking = false;
   state.listeningPaused = false;
   state.readerSpeechQueue = [];
@@ -1977,6 +2081,8 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   if (current.trim()) chunks.push(current.trim());
   state.readerSpeechQueue = chunks.filter(Boolean);
   state.readerSpeechIndex = 0;
+  state.readerSpeechTotalChars = state.readerSpeechQueue.reduce((sum, chunk) => sum + chunk.length, 0);
+  state.listenProgressTotal = state.readerSpeechTotalChars;
   if (!els.audioDock.hidden) closeAudioDock();
   setListenKicker(state.readerSpeechMode === 'piper' ? 'Piper voice · starting' : 'Browser voice');
   updateListenUi();
@@ -1986,6 +2092,11 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
     // end playback. Keep it under a safe length.
     speakMobileBrowserText(text.slice(0, 12000), state.readerSpeechToken);
     return;
+  }
+  if (state.readerSpeechMode === 'browser') {
+    listenProgressStart(state.readerSpeechTotalChars, 0, state.readerSpeechQueue[0]?.length || 0);
+  } else {
+    listenProgressLoading('Preparing voice…');
   }
   if (state.readerSpeechMode === 'piper') {
     const piperToken = state.readerSpeechToken;
@@ -2003,6 +2114,7 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
    Everything after that is chained from onend without cancel() or timers. */
 function speakMobileBrowserText(text, token) {
   if (!text || token !== state.readerSpeechToken || !state.readerSpeaking) return;
+  listenProgressStart(text.length, 0, text.length);
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = state.readerSpeechLang;
   utterance.rate = Math.max(0.5, Math.min(2.5, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
@@ -2014,6 +2126,11 @@ function speakMobileBrowserText(text, token) {
   if (voice) utterance.voice = voice;
   let started = false;
   utterance.onstart = () => { started = true; };
+  utterance.onboundary = (event) => {
+    if (typeof event.charIndex === 'number' && token === state.readerSpeechToken) {
+      listenProgressPaint((event.charIndex / Math.max(1, text.length)) * 100);
+    }
+  };
   utterance.onend = () => {
     if (token !== state.readerSpeechToken) return;
     finishReaderSpeech();
@@ -2205,6 +2322,11 @@ function startBrowserPrelude(article) {
     }
     finish();
   }, 4000);
+  // Some engines never fire onend for the headline. Queue the article after a
+  // generous wait instead of leaving the reader stuck on the loading bar.
+  setTimeout(() => {
+    if (!done) finish();
+  }, 9000);
   try {
     window.speechSynthesis.speak(utterance);
   } catch {
@@ -2240,6 +2362,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
+  listenProgressLoading(useBrowser ? 'Preparing voice…' : 'Preparing audio…');
 
   if (useBrowser) {
     // Phones need the very first utterance inside the tap. On a phone the
@@ -2281,6 +2404,10 @@ function toggleListeningPause() {
   if (!state.readerSpeaking) return;
   if (state.listeningPaused) {
     state.listeningPaused = false;
+    if (state.listenProgressPauseAt) {
+      state.listenProgressStart += Date.now() - state.listenProgressPauseAt;
+      state.listenProgressPauseAt = 0;
+    }
     if (state.readerSpeechMode === 'piper' && els.piperAudio?.src) {
       els.piperAudio.play().catch(() => {
         switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
@@ -2297,6 +2424,7 @@ function toggleListeningPause() {
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.pause();
     }
+    state.listenProgressPauseAt = Date.now();
     state.listeningPaused = true;
     updateMediaSessionPlayback('paused');
   }

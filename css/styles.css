@@ -4358,6 +4358,7 @@ body.reader-open {
 }
 
 .listen-bar {
+  position: relative;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -4365,6 +4366,43 @@ body.reader-open {
   padding: 8px 16px;
   background: var(--bg-subtle);
   border-bottom: 1px solid var(--border-color);
+}
+
+.listen-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  overflow: hidden;
+  background: var(--border-color);
+}
+
+.listen-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--highlight-green);
+  transition: width 240ms linear;
+}
+
+.listen-progress.loading .listen-progress-bar {
+  width: 38%;
+  transition: none;
+  animation: listen-progress-sweep 1.15s ease-in-out infinite;
+}
+
+@keyframes listen-progress-sweep {
+  0% { transform: translateX(-105%); }
+  100% { transform: translateX(270%); }
+}
+
+.listen-progress-text {
+  margin-top: 1px;
+  color: var(--text-muted);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .listen-bar[hidden] {

@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=105">
+  <link rel="stylesheet" href="./css/styles.css?v=106">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -504,9 +504,13 @@
       <button id="readerCloseBtn" class="reader-close-btn" type="button" aria-label="Close reader">&times;</button>
     </header>
     <div id="listenBar" class="listen-bar" hidden>
+      <div class="listen-progress" id="listenProgress" aria-hidden="true">
+        <span class="listen-progress-bar" id="listenProgressBar"></span>
+      </div>
       <div class="listen-bar-info">
         <span id="listenBarKicker" class="listen-bar-kicker" role="status" aria-live="polite">Browser voice</span>
         <span id="listenBarTitle" class="listen-bar-title"></span>
+        <span class="listen-progress-text" id="listenProgressText" aria-hidden="true"></span>
       </div>
       <div class="listen-bar-actions">
         <button id="listenPrevBtn" class="listen-nav" type="button" aria-label="Previous article" title="Previous article">‹</button>
