@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v113';
+const VERSION = 'newsreader-v114';
 const SHELL = [
   './',
   './index.html',
@@ -44,6 +44,8 @@ self.addEventListener('activate', (event) => {
     const keys = await caches.keys();
     await Promise.all(keys.filter((key) => key !== VERSION).map((key) => caches.delete(key)));
     await self.clients.claim();
+    const clients = await self.clients.matchAll({ type: 'window' });
+    clients.forEach((client) => client.postMessage({ type: 'sw-updated', version: VERSION }));
   })());
 });
 

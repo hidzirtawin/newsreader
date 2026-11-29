@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh-podcasts
+  group: refresh-editions
   cancel-in-progress: false
 
 jobs:
@@ -33,7 +33,15 @@ jobs:
           git add data/news.json data/version.json data/podcasts.json data/image-cache.json data/publisher-url-cache.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
-          else
-            git commit -m "Refresh audio and news editions"
-            git push
+            exit 0
           fi
+          git commit -m "Refresh audio and news editions"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || true
+            if git push; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Could not push refreshed editions after 3 attempts." >&2
+          exit 1

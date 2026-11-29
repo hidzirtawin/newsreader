@@ -352,6 +352,7 @@ const state = {
   piperRate: 1,
   playlistStationId: '',
   skipWarm: false,
+  updatePending: false,
   listenProgressTimer: null,
   listenProgressTotal: 0,
   listenProgressBase: 0,
@@ -2675,6 +2676,12 @@ function openReader(article, { fromLink = false } = {}) {
   loadReaderContent(article);
 }
 
+function applyPendingUpdate() {
+  if (!state.updatePending) return;
+  if (state.readerOpen || state.listeningActive || state.readerSpeaking || anyModalOpen()) return;
+  location.reload();
+}
+
 function finalizeReaderClose() {
   if (!state.readerOpen) return;
   stopReaderSpeech();
@@ -2689,6 +2696,7 @@ function finalizeReaderClose() {
   }
   document.title = state.readerPreviousTitle || document.title;
   state.readerLastFocus?.focus?.({ preventScroll: true });
+  setTimeout(applyPendingUpdate, 200);
 }
 
 function closeReader() {
@@ -6812,18 +6820,31 @@ window.addEventListener('pageshow', checkDueRefresh);
 /* ------------------------------------------------------------------ */
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  let controllerSeen = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.register('./sw.js')
-    .then(async () => {
+    .then(async (registration) => {
       await navigator.serviceWorker.ready;
-      if (!navigator.serviceWorker.controller && !sessionStorage.getItem('newsreader_sw_reloaded')) {
-        sessionStorage.setItem('newsreader_sw_reloaded', '1');
-        setTimeout(() => {
-          // Never reload while an article is open, audio is playing or a
-          // dialog is up. The new worker takes over on the next navigation.
-          if (state.readerOpen || state.listeningActive || state.readerSpeaking || anyModalOpen()) return;
-          location.reload();
-        }, 1200);
-      }
+      const checkForUpdate = () => registration.update().catch(() => {});
+      // Look for a new app version without needing a desktop or a manual reload.
+      setInterval(checkForUpdate, 30 * 60 * 1000);
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) checkForUpdate();
+      });
+      window.addEventListener('online', checkForUpdate);
+      navigator.serviceWorker.addEventListener('message', (event) => {
+        if (event.data?.type !== 'sw-updated') return;
+        // The first install is already running the newest files.
+        if (!controllerSeen) {
+          controllerSeen = true;
+          return;
+        }
+        state.updatePending = true;
+        if (!state.readerOpen && !state.listeningActive && !state.readerSpeaking && !anyModalOpen()) {
+          setTimeout(() => location.reload(), 900);
+        } else {
+          showToast('A new edition is ready. It will update when you close this story.');
+        }
+      });
     })
     .catch((error) => {
       console.warn('Service worker registration failed', error);
