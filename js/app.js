@@ -3783,6 +3783,7 @@ const BRIEFING_GROUP_LABELS = {
   General: 'WORLD', Wires: 'WORLD', 'United Kingdom': 'WORLD', 'United States': 'WORLD',
   Australia: 'WORLD', Europe: 'WORLD', Asia: 'WORLD', 'Middle East': 'WORLD',
   Africa: 'WORLD', 'Latin America': 'WORLD', Canada: 'WORLD', Singapore: 'WORLD',
+  Cars: 'LIFE', Luxury: 'LIFE', Fragrance: 'LIFE',
   Malaysia: 'WORLD', Indonesia: 'WORLD', China: 'WORLD', India: 'WORLD', Russia: 'WORLD',
 };
 const BRIEFING_GROUP_ORDER = ['WORLD', 'POLITICS', 'BUSINESS', 'TECHNOLOGY', 'AI', 'SCIENCE', 'HEALTH', 'SPORT', 'CULTURE', 'COMEDY', 'LIFE'];

@@ -301,6 +301,7 @@ export const PROMO_MARKERS = [
   'best deals', 'deal of the day', 'discount code', 'promo code', 'coupon', 'on sale',
   'price drop', 'buy now', 'where to buy', 'pre-order', 'preorder', 'black friday',
   'cyber monday', 'prime day', 'gift guide', 'gifts for', 'best gifts', 'holiday gift', 'stocking filler', 'shop now', 'clearance', 'sale event',
+  'cigarette', 'e-cigarette', 'cigar', 'tobacco', 'vaping', 'vape', 'nicotine', 'hookah', 'shisha', 'smoking', 'smoker',
   'sponsored', 'affiliate', 'paid partnership', 'advertisement', 'we may earn',
 ];
 
@@ -685,7 +686,7 @@ export const TOPICS = [
   { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', entertainment: true, feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture', 'indiewire', 'deadline-film', 'slashfilm', 'the-playlist', 'firstshowing', 'pitchfork', 'nme', 'consequence', 'stereogum', 'diy-mag', 'line-of-best-fit', 'djmag'] },
   { id: 'politics', label: 'POLITICS', title: 'Politics', feeds: ['npr-politics', 'guardian-politics', 'cbc-politics', 'scmp-china', 'politico', 'the-hill', 'nyt-politics', 'bloomberg-politics'] },
   { id: 'finance', label: 'FINANCE', title: 'Finance', feeds: ['cnbc', 'bloomberg-markets', 'investing', 'economist', 'ft-home', 'business-times-sg', 'guardian-business', 'nyt-business'] },
-  { id: 'lifestyle', label: 'LIFESTYLE', title: 'Lifestyle', feeds: ['guardian-life', 'refinery29', 'billboard', 'rollingstone'] },
+  { id: 'lifestyle', label: 'LIFESTYLE', title: 'Lifestyle', feeds: ['guardian-life', 'refinery29', 'lifehacker', 'bon-appetit', 'motor1', 'car-and-driver', 'road-and-track', 'autocar', 'carscoops', 'jalopnik', 'carexpert', 'drive-au', 'top-gear', 'robbreport-cars', 'robbreport', 'gq', 'esquire', 'luxury-daily', 'fashionbeans', 'the-manual', 'ape-to-gentleman', 'monocle', 'now-smell-this', 'cafleurebon', 'australian-perfume-junkies', 'perfume-society', 'fragrantica'] },
 ];
 
 export const TOPIC_PRESETS = [
@@ -959,6 +960,36 @@ const MUSIC_FEEDS = [
   { id: 'npr-music', name: 'NPR Music', domain: 'npr.org', group: 'Music', url: 'https://feeds.npr.org/1039/rss.xml' },
 ];
 FEEDS.push(...MUSIC_FEEDS);
+
+const LIFESTYLE_FEEDS = [
+  // Cars and vehicles
+  { id: 'motor1', name: 'Motor1', domain: 'motor1.com', group: 'Cars', url: 'https://www.motor1.com/rss/news/all/' },
+  { id: 'car-and-driver', name: 'Car and Driver', domain: 'caranddriver.com', group: 'Cars', url: 'https://www.caranddriver.com/rss/all.xml/' },
+  { id: 'road-and-track', name: 'Road & Track', domain: 'roadandtrack.com', group: 'Cars', url: 'https://www.roadandtrack.com/rss/all.xml/' },
+  { id: 'autocar', name: 'Autocar', domain: 'autocar.co.uk', group: 'Cars', url: 'https://www.autocar.co.uk/rss' },
+  { id: 'carscoops', name: 'Carscoops', domain: 'carscoops.com', group: 'Cars', url: 'https://www.carscoops.com/feed/' },
+  { id: 'jalopnik', name: 'Jalopnik', domain: 'jalopnik.com', group: 'Cars', url: 'https://jalopnik.com/rss' },
+  { id: 'carexpert', name: 'CarExpert', domain: 'carexpert.com.au', group: 'Cars', url: 'https://www.carexpert.com.au/feed/' },
+  { id: 'drive-au', name: 'Drive', domain: 'drive.com.au', group: 'Cars', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Adrive.com.au+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'top-gear', name: 'Top Gear', domain: 'topgear.com', group: 'Cars', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atopgear.com+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen' },
+  { id: 'robbreport-cars', name: 'Robb Report Cars', domain: 'robbreport.com', group: 'Cars', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Arobbreport.com+cars+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Luxury, style and prestige
+  { id: 'robbreport', name: 'Robb Report', domain: 'robbreport.com', group: 'Luxury', url: 'https://robbreport.com/feed/' },
+  { id: 'gq', name: 'GQ', domain: 'gq.com', group: 'Luxury', url: 'https://www.gq.com/feed/rss' },
+  { id: 'esquire', name: 'Esquire', domain: 'esquire.com', group: 'Luxury', url: 'https://www.esquire.com/rss/all.xml/' },
+  { id: 'luxury-daily', name: 'Luxury Daily', domain: 'luxurydaily.com', group: 'Luxury', url: 'https://www.luxurydaily.com/feed/' },
+  { id: 'fashionbeans', name: 'FashionBeans', domain: 'fashionbeans.com', group: 'Luxury', url: 'https://www.fashionbeans.com/feed/' },
+  { id: 'the-manual', name: 'The Manual', domain: 'themanual.com', group: 'Luxury', url: 'https://www.themanual.com/feed/' },
+  { id: 'ape-to-gentleman', name: 'Ape to Gentleman', domain: 'apetogentleman.com', group: 'Luxury', url: 'https://www.apetogentleman.com/feed/' },
+  { id: 'monocle', name: 'Monocle', domain: 'monocle.com', group: 'Luxury', url: 'https://monocle.com/feed/' },
+  // Fragrance
+  { id: 'now-smell-this', name: 'Now Smell This', domain: 'nstperfume.com', group: 'Fragrance', url: 'https://www.nstperfume.com/feed/' },
+  { id: 'cafleurebon', name: 'ÇaFleureBon', domain: 'cafleurebon.com', group: 'Fragrance', url: 'https://cafleurebon.com/feed/' },
+  { id: 'australian-perfume-junkies', name: 'Australian Perfume Junkies', domain: 'australianperfumejunkies.com', group: 'Fragrance', url: 'https://australianperfumejunkies.com/feed/' },
+  { id: 'perfume-society', name: 'The Perfume Society', domain: 'perfumesociety.org', group: 'Fragrance', url: 'https://perfumesociety.org/feed/' },
+  { id: 'fragrantica', name: 'Fragrantica', domain: 'fragrantica.com', group: 'Fragrance', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afragrantica.com+when%3A180d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...LIFESTYLE_FEEDS);
 
 const MOVIES_TOPIC = {
   id: 'movies',
