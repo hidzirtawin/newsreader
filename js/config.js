@@ -1175,6 +1175,11 @@ export const LIVE_TV_CHANNELS = [
   { id: 'eman-channel', name: 'Eman Channel', region: 'United Kingdom', channelId: 'UCCif7uiJJKqzDDGPsSVzJSw' },
   { id: 'ahlul-bayt-tv', name: 'Ahlul Bayt TV', region: 'United Kingdom', channelId: 'UCk8PIVTbhZOEvmAYYE4_svA' },
   { id: 'deen-tv', name: 'Deen TV', region: 'United Kingdom', channelId: 'UCTK1vQoMkZGq5msgX6ofCUg' },
+  { id: 'al-quran-al-kareem', name: 'Al Quran Al Kareem', region: 'Saudi Arabia', channelId: 'UCos52azQNBgW63_9uDJoPDA' },
+  { id: 'iqraa-quran', name: 'Iqraa Quran', region: 'Saudi Arabia', channelId: 'UCw1_jh1vZ1pgVSh_u5KbEJw' },
+  { id: 'al-sunnah-al-nabawiyah', name: 'Al Sunnah Al Nabawiyah', region: 'Saudi Arabia', channelId: 'UCROKYPep-UuODNwyipe6JMw' },
+  { id: 'al-saudiya', name: 'Al Saudiya', region: 'Saudi Arabia', channelId: 'UC2mWeEHv9IY6i74okFMkGPw' },
+  { id: 'bahrain-quran', name: 'Bahrain Quran', region: 'Bahrain', channelId: 'UCKBog-DrQwCNALoXwtHDJRA' },
 ];
 
 export const LIVE_VIDEO_CHANNELS = [
