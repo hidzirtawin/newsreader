@@ -335,6 +335,8 @@ const state = {
   listenPreludeActive: false,
   listenReadyPending: false,
   listenPreludeToken: 0,
+  listenPreludeStarted: false,
+  audioFallbackTried: false,
   piperContext: null,
   piperSource: null,
   piperBuffer: null,
@@ -1614,6 +1616,11 @@ function updatePiperMediaPosition() {
 }
 
 function switchToBrowserVoice(message) {
+  if (state.audioFallbackTried) {
+    stopReaderSpeech();
+    showToast('No speech voice is available on this device. Try the browser voice or reload the app.');
+    return;
+  }
   releasePiper();
   state.piperVoiceId = 'browser';
   safeSet('newsreader_piper_voice', 'browser');
@@ -1914,13 +1921,35 @@ function listeningStep(direction, { auto = false } = {}) {
   startListening(next);
 }
 
+function usePiperFallback(message) {
+  if (state.audioFallbackTried) return false;
+  state.audioFallbackTried = true;
+  state.listenPreludeActive = false;
+  state.listenReadyPending = false;
+  state.piperVoiceId = PIPER_VOICES[0].id;
+  safeSet('newsreader_piper_voice', state.piperVoiceId);
+  state.readerSpeechMode = 'piper';
+  state.readerSpeechVoice = piperVoiceFor(state.readerSpeechLang, state.piperVoiceId);
+  state.readerSpeaking = true;
+  setListenKicker('Piper voice');
+  showToast(message || 'Browser voice is unavailable. Trying Piper voice.');
+  startReaderSpeech({ allowSummary: true });
+  return true;
+}
+
 function finishBrowserPrelude(token) {
   if (token !== state.listenPreludeToken) return;
   if (state.listenPreludeActive && 'speechSynthesis' in window) {
     try { window.speechSynthesis.cancel(); } catch { /* optional */ }
   }
+  const started = state.listenPreludeStarted;
+  state.listenPreludeStarted = false;
   state.listenPreludeActive = false;
   if (!state.listeningActive) return;
+  if (!started && !state.audioFallbackTried) {
+    usePiperFallback('Browser voice is not starting on this device. Trying Piper voice.');
+    return;
+  }
   if (state.listenReadyPending) {
     state.listenReadyPending = false;
     setTimeout(() => startReaderSpeech({ allowSummary: true }), 120);
@@ -1932,6 +1961,7 @@ function startBrowserPrelude(article) {
   state.listenPreludeToken += 1;
   const token = state.listenPreludeToken;
   state.listenPreludeActive = true;
+  state.listenPreludeStarted = false;
   state.listenReadyPending = false;
   state.readerSpeechMode = 'browser';
   state.readerSpeechLang = detectSpeechLang(article?.title || '');
@@ -1947,6 +1977,7 @@ function startBrowserPrelude(article) {
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
     || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
   if (voice) utterance.voice = voice;
+  utterance.onstart = () => { state.listenPreludeStarted = true; };
   let done = false;
   const finish = () => {
     if (done) return;
@@ -1973,10 +2004,11 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
     return;
   }
   const useBrowser = state.piperVoiceId === 'browser';
+  state.audioFallbackTried = false;
   const same = state.readerOpen && state.readerArticle?.id === target.id;
   if (!same) openReader(target);
-  if (useBrowser) startBrowserPrelude(target);
-  else unlockPiperAudio();
+  const browserPrelude = useBrowser ? startBrowserPrelude(target) : false;
+  if (!useBrowser) unlockPiperAudio();
   state.listeningToken += 1;
   state.listeningStartAttempts = 0;
   if (state.listeningRetryTimer) {
@@ -1993,9 +2025,15 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
+  if (useBrowser && !browserPrelude) {
+    setTimeout(() => {
+      if (state.listeningActive) usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
+    }, 100);
+  }
   const ready = useBrowser || (same && state.readerReady) ? Promise.resolve() : waitForReaderReady(12000);
   ready.then(() => {
     if (token !== state.listeningToken || !state.listeningActive) return;
+    if (useBrowser && state.audioFallbackTried) return;
     if (useBrowser && state.listenPreludeActive) {
       state.listenReadyPending = true;
       return;

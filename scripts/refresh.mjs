@@ -733,6 +733,61 @@ async function refreshMagazineOnly() {
   console.log(`MAGAZINE: ${articles.length} stories from ${new Set(articles.map((article) => article.source)).size} sources`);
 }
 
+async function refreshTopicsOnly(topicIds) {
+  const wanted = new Set(topicIds);
+  const topics = TOPICS.filter((topic) => wanted.has(topic.id) && !topic.type);
+  if (!topics.length) throw new Error('No matching topics');
+  const newsPath = path.join(DATA, 'news.json');
+  const versionPath = path.join(DATA, 'version.json');
+  const snapshot = JSON.parse(await readFile(newsPath, 'utf8'));
+  let publisherCache = {};
+  try { publisherCache = JSON.parse(await readFile(PUBLISHER_CACHE, 'utf8')); } catch { /* first run */ }
+  const feeds = [...new Set(topics.flatMap((topic) => topic.feeds))]
+    .map((id) => FEEDS.find((feed) => feed.id === id))
+    .filter(Boolean);
+  const feedResults = new Map();
+  await pool(feeds, 6, async (feed) => {
+    try {
+      const articles = await fetchFeed(feed);
+      feedResults.set(feed.id, { ok: true, articles });
+      console.log(`  ${feed.name}: ${articles.length}`);
+    } catch (error) {
+      feedResults.set(feed.id, { ok: false, articles: [], error: error?.message || 'Unavailable' });
+      console.warn(`  ${feed.name}: ${error?.message || 'failed'}`);
+    }
+  });
+  await resolveGoogleFeedArticles(feedResults, publisherCache);
+  await writeJson(PUBLISHER_CACHE, publisherCache);
+  for (const topic of topics) {
+    const topicArticles = [];
+    const results = [];
+    for (const feedId of topic.feeds) {
+      const feed = FEEDS.find((item) => item.id === feedId);
+      if (!feed) continue;
+      const result = feedResults.get(feedId) || { ok: false, articles: [], error: 'Not fetched' };
+      const usable = (result.articles || []).filter((article) => !article.discard);
+      topicArticles.push(...usable);
+      results.push({ feedId, name: feed.name, ok: result.ok, count: usable.length, error: result.error });
+    }
+    const topicLimit = Number(topic.limit) > 0 ? Math.min(Number(topic.limit), TOPIC_LIMIT) : TOPIC_LIMIT;
+    const filtered = topic.magazine || topic.video
+      ? topicArticles
+      : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
+    const articles = balanceBySource(
+      freshArticles(dedupe(filtered).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0))),
+      topicLimit,
+      Boolean(topic.magazine || topic.video),
+    );
+    snapshot[topic.id] = { updatedAt: new Date().toISOString(), results, articles };
+    console.log(`${topic.label}: ${articles.length} stories from ${new Set(articles.map((article) => article.source)).size} sources`);
+  }
+  await writeJson(newsPath, snapshot);
+  let version = {};
+  try { version = JSON.parse(await readFile(versionPath, 'utf8')); } catch { /* first run */ }
+  version.news = new Date().toISOString();
+  await writeJson(versionPath, version);
+}
+
 async function refreshPodcastsOnly() {
   const shows = [];
   for (const show of PODCAST_SHOWS) {
@@ -762,6 +817,12 @@ async function refreshPodcastsOnly() {
 
 async function main() {
   await mkdir(DATA, { recursive: true });
+  const topicsArg = process.argv.find((arg) => arg.startsWith('--topics-only='));
+  if (topicsArg) {
+    const ids = topicsArg.split('=')[1].split(',').map((id) => id.trim()).filter(Boolean);
+    await refreshTopicsOnly(ids);
+    return;
+  }
   if (process.argv.includes('--podcasts-only')) {
     await refreshPodcastsOnly();
     return;
