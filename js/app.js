@@ -77,6 +77,7 @@ const els = {
 
   topicsBar: $('#topicsBar'),
   sportsSubnav: $('#sportsSubnav'),
+  healthSubnav: $('#healthSubnav'),
   researchSubnav: $('#researchSubnav'),
   researchFormatNav: $('#researchFormatNav'),
   calculatorModal: $('#calculatorModal'),
@@ -344,6 +345,11 @@ const state = {
   piperStartedAt: 0,
   piperVoiceId: 'browser',
   piperRate: 1,
+  fishingSpotId: 'melbourne',
+  fishingData: null,
+  fishingError: '',
+  fishingLoading: false,
+  fishingFetchedAt: 0,
   readerToken: 0,
   readerArticle: null,
   readerStack: [],
@@ -2314,7 +2320,7 @@ function renderTopicsBar() {
     ? `<button type="button" class="topic-pill country-pill${countryActive ? ' active' : ''}" data-country-tab="1" title="Your country: ${esc(country.name)}">YOUR COUNTRY</button>`
     : '';
   els.topicsBar.innerHTML = countryPill + topics.map((topic) => {
-    const active = topic.id === state.topicId || (topic.id === 'sports' && current?.sports);
+    const active = topic.id === state.topicId || (topic.id === 'sports' && current?.sports) || (topic.id === 'health' && current?.health);
     return `<button type="button" class="topic-pill${active ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(topic.label)}</button>`;
   }).join('');
   if (!current?.sports && !current?.country && !topics.some((topic) => topic.id === state.topicId)) {
@@ -2451,6 +2457,28 @@ const MARKET_CLOSED = [
   '2027-11-25', '2027-12-24',
 ];
 const MARKET_HALF_DAYS = { '2026-11-27': 13, '2026-12-24': 13, '2027-11-26': 13 };
+
+function renderHealthNav(topic = null) {
+  const current = topic || getTopic(state.topicId);
+  const show = current?.id === 'health' || Boolean(current?.health);
+  if (!show || !els.healthSubnav) {
+    if (els.healthSubnav) {
+      els.healthSubnav.hidden = true;
+      els.healthSubnav.innerHTML = '';
+    }
+    return;
+  }
+  const items = getAllTopics().filter((item) => item.id === 'health' || item.health);
+  els.healthSubnav.innerHTML = items.map((item) => (
+    `<button type="button" class="sports-pill${item.id === current.id ? ' active' : ''}" data-health-topic="${esc(item.id)}">${esc(item.id === 'health' ? 'All health' : item.label)}</button>`
+  )).join('');
+  els.healthSubnav.hidden = false;
+  const active = els.healthSubnav.querySelector('.sports-pill.active');
+  if (active) {
+    const left = active.offsetLeft - (els.healthSubnav.clientWidth / 2) + (active.clientWidth / 2);
+    els.healthSubnav.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+  }
+}
 
 function createTradingViewWidget(container, kind, config) {
   if (!container) return;
@@ -3013,6 +3041,7 @@ function updateTopicHeader(topic) {
   const listen = topic.type === 'radio' || topic.type === 'podcasts' || topic.type === 'livetv';
   els.editorialActions.hidden = listen;
   renderSportsNav(topic);
+  renderHealthNav(topic);
   const active = els.topicsBar.querySelector('.topic-pill.active');
   if (active) {
     const left = active.offsetLeft - (els.topicsBar.clientWidth / 2) + (active.clientWidth / 2);
@@ -3114,6 +3143,234 @@ function headlineListMarkup(articles) {
   return `${note}<div class="headline-list">${rows}</div>`;
 }
 
+const FISHING_SPOTS = [
+  { id: 'melbourne', name: 'Melbourne / Port Phillip', region: 'Victoria', lat: -37.85, lon: 144.95 },
+  { id: 'st-kilda', name: 'St Kilda Pier', region: 'Victoria', lat: -37.87, lon: 144.97 },
+  { id: 'williamstown', name: 'Williamstown', region: 'Victoria', lat: -37.87, lon: 144.90 },
+  { id: 'werribee', name: 'Werribee South', region: 'Victoria', lat: -37.98, lon: 144.70 },
+  { id: 'mornington', name: 'Mornington Pier', region: 'Victoria', lat: -38.22, lon: 145.04 },
+  { id: 'queenscliff', name: 'Queenscliff', region: 'Victoria', lat: -38.27, lon: 144.66 },
+  { id: 'geelong', name: 'Geelong', region: 'Victoria', lat: -38.15, lon: 144.36 },
+  { id: 'phillip-island', name: 'Phillip Island', region: 'Victoria', lat: -38.48, lon: 145.23 },
+  { id: 'lakes-entrance', name: 'Lakes Entrance', region: 'Victoria', lat: -37.88, lon: 148.00 },
+  { id: 'apollo-bay', name: 'Apollo Bay', region: 'Victoria', lat: -38.75, lon: 143.67 },
+];
+
+const FISHING_CACHE_MS = 20 * 60 * 1000;
+
+function fishingSpot() {
+  return FISHING_SPOTS.find((spot) => spot.id === state.fishingSpotId) || FISHING_SPOTS[0];
+}
+
+function melbourneHourKey() {
+  try {
+    return new Intl.DateTimeFormat('sv-SE', {
+      timeZone: 'Australia/Melbourne', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false,
+    }).format(new Date()).replace(' ', 'T');
+  } catch {
+    return new Date().toISOString().slice(0, 13);
+  }
+}
+
+function fishingHourIndex(times) {
+  const now = melbourneHourKey();
+  const index = times.findIndex((time) => time >= now);
+  return index < 0 ? Math.max(0, times.length - 1) : index;
+}
+
+function windCompass(degrees) {
+  const dirs = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+  return dirs[Math.round(((Number(degrees) || 0) % 360) / 22.5) % 16];
+}
+
+function moonInfo() {
+  const synodic = 29.53058867;
+  const knownNew = Date.UTC(2000, 0, 6, 18, 14);
+  let age = ((Date.now() - knownNew) / 86400000) % synodic;
+  if (age < 0) age += synodic;
+  const phase = age / synodic;
+  const illumination = Math.round(((1 - Math.cos(2 * Math.PI * phase)) / 2) * 100);
+  const names = [
+    ['New moon', '🌑'], ['Waxing crescent', '🌒'], ['First quarter', '🌓'], ['Waxing gibbous', '🌔'],
+    ['Full moon', '🌕'], ['Waning gibbous', '🌖'], ['Last quarter', '🌗'], ['Waning crescent', '🌘'],
+  ];
+  const index = Math.round(phase * 8) % 8;
+  return { age: age.toFixed(1), illumination, name: names[index][0], emoji: names[index][1], phase };
+}
+
+function tideExtremes(times, heights, startIndex) {
+  const points = [];
+  const end = Math.min(times.length - 1, startIndex + 25);
+  for (let i = Math.max(1, startIndex); i < end; i += 1) {
+    const previous = heights[i - 1];
+    const current = heights[i];
+    const next = heights[i + 1];
+    if (!Number.isFinite(previous) || !Number.isFinite(current) || !Number.isFinite(next)) continue;
+    if (current > previous && current >= next) points.push({ time: times[i], height: current, type: 'High' });
+    if (current < previous && current <= next) points.push({ time: times[i], height: current, type: 'Low' });
+    if (points.length >= 4) break;
+  }
+  return points;
+}
+
+function tideChartSvg(times, heights, startIndex) {
+  const values = heights.slice(startIndex, startIndex + 24);
+  if (!values.length || values.every((value) => !Number.isFinite(value))) return '';
+  const min = Math.min(...values.filter(Number.isFinite));
+  const max = Math.max(...values.filter(Number.isFinite));
+  const range = max - min || 1;
+  const width = 600;
+  const height = 110;
+  const step = values.length > 1 ? width / (values.length - 1) : width;
+  const points = values.map((value, index) => {
+    const x = index * step;
+    const y = 94 - ((Number(value) - min) / range) * 76;
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  });
+  const area = `M0 105 L${points.join(' L')} L${width} 105 Z`;
+  return `<svg class="fishing-tide-chart" viewBox="0 0 600 110" role="img" aria-label="Tide height for the next 24 hours">
+    <path d="${area}" fill="var(--highlight-green-light)" opacity="0.55"></path>
+    <polyline points="${points.join(' ')}" fill="none" stroke="var(--highlight-green)" stroke-width="2.5" stroke-linejoin="round"></polyline>
+    <line x1="0" y1="105" x2="600" y2="105" stroke="var(--border-color)" stroke-width="1"></line>
+  </svg>`;
+}
+
+function fishingNowTime(fetchedAt) {
+  try {
+    return new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Melbourne', hour: 'numeric', minute: '2-digit', day: 'numeric', month: 'short' }).format(new Date(fetchedAt));
+  } catch { return ''; }
+}
+
+function fishingPanelInner() {
+  const spot = fishingSpot();
+  const selector = `<label class="fishing-spot-picker"><span>Spot</span><select id="fishingSpotSelect" aria-label="Fishing location">${FISHING_SPOTS.map((item) => `<option value="${esc(item.id)}"${item.id === spot.id ? ' selected' : ''}>${esc(item.name)}</option>`).join('')}</select></label>`;
+  const head = `<div class="fishing-head"><div><span class="fishing-kicker">Fishing conditions · Victoria</span><h2>${esc(spot.name)}</h2><p>${esc(spot.region)} · ${state.fishingData ? `updated ${esc(fishingNowTime(state.fishingFetchedAt))}` : 'live marine and weather data'}</p></div>${selector}</div>`;
+  if (state.fishingLoading && !state.fishingData) {
+    return `${head}<div class="fishing-loading"><span class="fishing-spinner" aria-hidden="true"></span> Loading tide, wind and moon data…</div>`;
+  }
+  if (state.fishingError && !state.fishingData) {
+    return `${head}<div class="fishing-loading"><p>${esc(state.fishingError)}</p><button type="button" class="form-btn" data-fishing-retry>Try again</button></div>`;
+  }
+  const data = state.fishingData;
+  if (!data) return head;
+  const marine = data.marine?.hourly || {};
+  const weather = data.weather?.hourly || {};
+  const daily = data.weather?.daily || {};
+  const marineIndex = fishingHourIndex(marine.time || []);
+  const weatherIndex = fishingHourIndex(weather.time || []);
+  const tides = tideExtremes(marine.time || [], marine.sea_level_height_msl || [], marineIndex);
+  const windSpeed = weather.wind_speed_10m?.[weatherIndex];
+  const windGust = weather.wind_gusts_10m?.[weatherIndex];
+  const windDirection = weather.wind_direction_10m?.[weatherIndex];
+  const pressure = weather.pressure_msl?.[weatherIndex];
+  const pressureEarlier = weather.pressure_msl?.[Math.max(0, weatherIndex - 3)];
+  const pressureDelta = Number.isFinite(pressure) && Number.isFinite(pressureEarlier) ? pressure - pressureEarlier : null;
+  const cloud = weather.cloud_cover?.[weatherIndex];
+  const precip = weather.precipitation_probability?.[weatherIndex];
+  const airTemp = weather.temperature_2m?.[weatherIndex];
+  const waterTemp = marine.sea_surface_temperature?.[marineIndex];
+  const waveHeight = marine.wave_height?.[marineIndex];
+  const wavePeriod = marine.wave_period?.[marineIndex];
+  const sunrise = daily.sunrise?.[0];
+  const sunset = daily.sunset?.[0];
+  const moon = moonInfo();
+  const tideRange = tides.length ? Math.abs(Number(tides[0].height) - Number(tides[1]?.height || tides[0].height)) : 0;
+  let score = 0;
+  const reasons = [];
+  if (Number.isFinite(windSpeed)) {
+    if (windSpeed <= 15) { score += 2; reasons.push('Light wind'); }
+    else if (windSpeed <= 25) { score += 1; reasons.push('Workable wind'); }
+    else if (windSpeed > 35) { score -= 2; reasons.push('Strong wind'); }
+  }
+  if (pressureDelta !== null) {
+    if (Math.abs(pressureDelta) <= 1.5) { score += 1; reasons.push('Steady pressure'); }
+    else if (pressureDelta < -1.5) { score -= 1; reasons.push('Falling pressure'); }
+  }
+  if (tideRange > 0.35) { score += 1; reasons.push('Good tide movement'); }
+  if (Number.isFinite(cloud) && cloud >= 30 && cloud <= 85) { score += 1; reasons.push('Useful cloud cover'); }
+  const outlook = score >= 4 ? 'Excellent' : score >= 2 ? 'Good' : score >= 0 ? 'Fair' : 'Tough';
+  const tideRows = tides.length
+    ? tides.map((tide) => `<div class="fishing-tide-row"><span>${tide.type}</span><strong>${esc(tide.time.slice(11, 16))}</strong><span>${Number(tide.height).toFixed(2)} m</span></div>`).join('')
+    : '<p class="fishing-muted">Tide extremes unavailable.</p>';
+  return `${head}
+    <div class="fishing-grid">
+      <article class="fishing-card fishing-card-wide">
+        <div class="fishing-card-title"><h3>Tide · next 24 hours</h3><span>${tides.length ? `${tides[0].type} ${tides[0].height.toFixed(2)} m` : 'Open-Meteo marine'}</span></div>
+        ${tideChartSvg(marine.time || [], marine.sea_level_height_msl || [], marineIndex)}
+        <div class="fishing-tide-list">${tideRows}</div>
+      </article>
+      <article class="fishing-card fishing-moon-card">
+        <div class="fishing-card-title"><h3>Moon</h3><span>${moon.illumination}%</span></div>
+        <div class="fishing-moon-icon" aria-hidden="true">${moon.emoji}</div>
+        <strong>${esc(moon.name)}</strong>
+        <p>${moon.illumination}% illuminated · day ${moon.age}</p>
+      </article>
+      <article class="fishing-card">
+        <div class="fishing-card-title"><h3>Wind</h3><span>${Number.isFinite(windSpeed) ? `${Math.round(windSpeed)} km/h` : '—'}</span></div>
+        <strong>${Number.isFinite(windDirection) ? `${windCompass(windDirection)} ${Math.round(windDirection)}°` : '—'}</strong>
+        <p>Gusts ${Number.isFinite(windGust) ? `${Math.round(windGust)} km/h` : '—'} · ${Number.isFinite(cloud) ? `${Math.round(cloud)}% cloud` : '—'}</p>
+      </article>
+      <article class="fishing-card">
+        <div class="fishing-card-title"><h3>Pressure</h3><span>${Number.isFinite(pressure) ? `${Math.round(pressure)} hPa` : '—'}</span></div>
+        <strong>${pressureDelta === null ? '—' : pressureDelta > 1.5 ? 'Rising' : pressureDelta < -1.5 ? 'Falling' : 'Steady'}</strong>
+        <p>${pressureDelta === null ? 'Trend unavailable' : `${pressureDelta > 0 ? '+' : ''}${pressureDelta.toFixed(1)} hPa over 3 h`}</p>
+      </article>
+      <article class="fishing-card">
+        <div class="fishing-card-title"><h3>Water</h3><span>${Number.isFinite(waterTemp) ? `${waterTemp.toFixed(1)} °C` : '—'}</span></div>
+        <strong>${Number.isFinite(waveHeight) ? `${waveHeight.toFixed(1)} m swell` : '—'}</strong>
+        <p>${Number.isFinite(wavePeriod) ? `${wavePeriod.toFixed(1)} s period` : ''}${Number.isFinite(precip) ? ` · ${Math.round(precip)}% rain` : ''}</p>
+      </article>
+      <article class="fishing-card">
+        <div class="fishing-card-title"><h3>Sun</h3><span>${Number.isFinite(airTemp) ? `${airTemp.toFixed(1)} °C` : '—'}</span></div>
+        <strong>${sunrise ? esc(sunrise.slice(11, 16)) : '—'} → ${sunset ? esc(sunset.slice(11, 16)) : '—'}</strong>
+        <p>Sunrise · sunset</p>
+      </article>
+      <article class="fishing-card fishing-score-card">
+        <div class="fishing-card-title"><h3>Fishing outlook</h3><span>${esc(outlook)}</span></div>
+        <div class="fishing-score">${Math.max(0, Math.min(6, score))}/6</div>
+        <p>${esc(reasons.slice(0, 3).join(' · ') || 'Check local advice')}</p>
+      </article>
+    </div>
+    <p class="fishing-note">Tide, wave and water data from Open-Meteo Marine; wind, pressure and sun from Open-Meteo. Outlook is a rough guide only — check official Victorian safety and fishing advice before heading out.</p>`;
+}
+
+function renderFishingPanel() {
+  return `<section id="fishingPanel" class="fishing-panel">${fishingPanelInner()}</section>`;
+}
+
+function updateFishingPanel() {
+  const panel = document.getElementById('fishingPanel');
+  if (panel) panel.innerHTML = fishingPanelInner();
+}
+
+async function loadFishingConditions(force = false) {
+  const spot = fishingSpot();
+  if (state.fishingLoading) return;
+  if (!force && state.fishingData && state.fishingSpotId === state.fishingData.spot.id && Date.now() - state.fishingFetchedAt < FISHING_CACHE_MS) {
+    updateFishingPanel();
+    return;
+  }
+  state.fishingLoading = true;
+  state.fishingError = '';
+  if (!state.fishingData || state.fishingData.spot.id !== spot.id) state.fishingData = null;
+  updateFishingPanel();
+  try {
+    const marineUrl = `https://marine-api.open-meteo.com/v1/marine?latitude=${spot.lat}&longitude=${spot.lon}&hourly=wave_height,wave_direction,wave_period,sea_surface_temperature,sea_level_height_msl&timezone=Australia%2FMelbourne&forecast_days=2`;
+    const weatherUrl = `https://api.open-meteo.com/v1/forecast?latitude=${spot.lat}&longitude=${spot.lon}&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m&daily=sunrise,sunset&timezone=Australia%2FMelbourne&forecast_days=2`;
+    const [marineResponse, weatherResponse] = await Promise.all([fetch(marineUrl), fetch(weatherUrl)]);
+    if (!marineResponse.ok || !weatherResponse.ok) throw new Error('Fishing conditions are unavailable right now.');
+    const [marine, weather] = await Promise.all([marineResponse.json(), weatherResponse.json()]);
+    if (state.fishingSpotId !== spot.id) return;
+    state.fishingData = { spot, marine, weather };
+    state.fishingFetchedAt = Date.now();
+  } catch (error) {
+    state.fishingError = error?.message || 'Fishing conditions are unavailable right now.';
+  } finally {
+    state.fishingLoading = false;
+    updateFishingPanel();
+  }
+}
+
 function renderFeed() {
   hideFeedStates();
   setRefreshSpinning(false);
@@ -3161,10 +3418,12 @@ function renderFeed() {
   els.feedList.hidden = false;
   const listMode = Boolean(activeTopic?.country) && state.countryLayout === 'list';
   const liveMarkup = activeTopic?.id === 'video' ? liveVideoMarkup() : '';
+  const fishingMarkup = activeTopic?.id === 'sport-fishing' ? renderFishingPanel() : '';
   const bodyMarkup = researchMode
     ? researchListMarkup(researchVisible)
     : listMode ? headlineListMarkup(visible) : buildLayout(visible);
-  els.feedList.innerHTML = liveMarkup + bodyMarkup;
+  els.feedList.innerHTML = liveMarkup + fishingMarkup + bodyMarkup;
+  if (activeTopic?.id === 'sport-fishing') loadFishingConditions();
 
   const count = researchMode ? researchVisible.length : visible.length;
   els.feedUpdateStatus.hidden = false;
@@ -4529,7 +4788,17 @@ els.feedList.addEventListener('click', (event) => {
 
 els.feedList.addEventListener('change', (event) => {
   const select = event.target.closest('[data-podcast-show-select]');
-  if (select) applyPodcastSelection(select.value);
+  if (select) {
+    applyPodcastSelection(select.value);
+    return;
+  }
+  const fishingSelect = event.target.closest('#fishingSpotSelect');
+  if (fishingSelect) {
+    state.fishingSpotId = fishingSelect.value;
+    safeSet('newsreader_fishing_spot', state.fishingSpotId);
+    state.fishingData = null;
+    loadFishingConditions(true);
+  }
 });
 
 
@@ -4657,6 +4926,11 @@ els.feedList.addEventListener('click', (event) => {
     state.suppressClickUntil = 0;
     return;
   }
+  if (event.target.closest('[data-fishing-retry]')) {
+    event.preventDefault();
+    loadFishingConditions(true);
+    return;
+  }
   const badge = event.target.closest('[data-badge-for]');
   if (badge) {
     event.preventDefault();
@@ -4743,7 +5017,7 @@ els.feedList.addEventListener('error', (event) => {
 let topicSwipe = null;
 
 function isSwipeExcluded(target) {
-  return Boolean(target.closest('.topics-bar, .sports-subnav, .research-subnav, .reader-view, .modal-overlay, .audio-dock, .video-modal, input, select, textarea'));
+  return Boolean(target.closest('.topics-bar, .sports-subnav, .health-subnav, .research-subnav, .reader-view, .modal-overlay, .audio-dock, .video-modal, input, select, textarea'));
 }
 
 document.addEventListener('touchstart', (event) => {
@@ -4800,6 +5074,12 @@ els.sportsSubnav.addEventListener('click', (event) => {
   const pill = event.target.closest('[data-sport-topic]');
   if (!pill || pill.dataset.sportTopic === state.topicId) return;
   loadTopic(pill.dataset.sportTopic);
+});
+
+els.healthSubnav?.addEventListener('click', (event) => {
+  const pill = event.target.closest('[data-health-topic]');
+  if (!pill) return;
+  loadTopic(pill.dataset.healthTopic);
 });
 
 els.researchSubnav?.addEventListener('click', (event) => {
@@ -5752,6 +6032,9 @@ function boot() {
   scheduleAutoRefresh();
 
   initPiperControls();
+
+  const savedFishingSpot = safeGet('newsreader_fishing_spot');
+  if (FISHING_SPOTS.some((spot) => spot.id === savedFishingSpot)) state.fishingSpotId = savedFishingSpot;
 
   const savedVolume = Number(safeGet('newsreader_volume'));
   els.dockVolume.value = String(Number.isFinite(savedVolume) && savedVolume > 0 ? savedVolume : 0.8);

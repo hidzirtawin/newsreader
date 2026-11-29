@@ -10,7 +10,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, normalizeDomain } from '../js/config.js';
+import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, isPromotionalArticle, normalizeDomain } from '../js/config.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -419,16 +419,17 @@ async function requestFeed(feed, userAgent) {
 }
 
 async function fetchFeed(feed) {
+  const editorial = (articles) => (articles || []).filter((article) => !isPromotionalArticle(article));
   let firstError = null;
   try {
     const articles = await requestFeed(feed, USER_AGENT);
-    if (articles.length) return articles;
+    if (articles.length) return editorial(articles);
   } catch (error) {
     firstError = error;
   }
   // Some publishers only serve RSS to curl-style clients. Retry quietly.
   try {
-    return await requestFeed(feed, 'curl/8.7.1');
+    return editorial(await requestFeed(feed, 'curl/8.7.1'));
   } catch (error) {
     throw firstError || error;
   }

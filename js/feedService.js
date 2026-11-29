@@ -12,6 +12,7 @@ import {
   WALLHOP_DOMAINS,
   FEED_LIMIT,
   TOPIC_ARTICLE_LIMIT,
+  isPromotionalArticle,
   getFeedById,
   normalizeDomain,
 } from './config.js';
@@ -454,7 +455,8 @@ function balanceBySource(sorted, limit, oneEach = false) {
 }
 
 export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false } = {}) {
-  const sorted = sortByDate(articles, sort === 'oldest' ? 'oldest' : 'newest');
+  const editorial = (articles || []).filter((article) => !isPromotionalArticle(article));
+  const sorted = sortByDate(editorial, sort === 'oldest' ? 'oldest' : 'newest');
   if (sort === 'oldest') return sorted.slice(0, TOPIC_ARTICLE_LIMIT);
   return balanceBySource(skipFresh ? sorted : freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
 }

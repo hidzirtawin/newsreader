@@ -297,6 +297,21 @@ export const BRIEF_ONLY_DOMAINS = [
   'rollingstone.com',
 ];
 
+export const PROMO_MARKERS = [
+  'best deals', 'deal of the day', 'discount code', 'promo code', 'coupon', 'on sale',
+  'price drop', 'buy now', 'where to buy', 'pre-order', 'preorder', 'black friday',
+  'cyber monday', 'prime day', 'gift guide', 'shop now', 'clearance', 'sale event',
+  'sponsored', 'affiliate', 'paid partnership', 'advertisement', 'we may earn',
+];
+
+export function isPromotionalArticle(article) {
+  const title = String(article?.title || '').toLowerCase();
+  const text = `${title} ${String(article?.summary || '').toLowerCase()}`;
+  if (PROMO_MARKERS.some((marker) => text.includes(marker))) return true;
+  if (/\b(best|top)\b[^.!?]{0,60}\b(ai tools|ai apps|software|gadgets|headphones|laptops|phones|deals)\b/.test(text)) return true;
+  return false;
+}
+
 // These publishers currently yield full readable text through WallHop.
 export const WALLHOP_DOMAINS = [
   'nytimes.com',
@@ -344,6 +359,19 @@ export const FEEDS = [
   { id: 'ars', name: 'Ars Technica', domain: 'arstechnica.com', group: 'Technology', url: 'https://feeds.arstechnica.com/arstechnica/index' },
   { id: 'verge', name: 'The Verge', domain: 'theverge.com', group: 'Technology', url: 'https://www.theverge.com/rss/index.xml' },
   { id: 'verge-ai', name: 'The Verge AI', domain: 'theverge.com', group: 'AI', url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml' },
+  { id: 'mit-tr-ai', name: 'MIT Technology Review AI', domain: 'technologyreview.com', group: 'AI', url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed' },
+  { id: 'ieee-ai', name: 'IEEE Spectrum AI', domain: 'spectrum.ieee.org', group: 'AI', url: 'https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss' },
+  { id: 'the-decoder', name: 'The Decoder', domain: 'the-decoder.com', group: 'AI', url: 'https://the-decoder.com/feed/' },
+  { id: 'wired-ai', name: 'WIRED AI', domain: 'wired.com', group: 'AI', url: 'https://www.wired.com/feed/tag/ai/latest/rss' },
+  { id: 'nature-ai', name: 'Nature Machine Intelligence', domain: 'nature.com', group: 'AI', url: 'https://www.nature.com/natmachintell.rss' },
+  { id: 'ai-research-news', name: 'AI Research', domain: 'news.google.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=AI+research+breakthrough+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'ai-safety-news', name: 'AI Safety & Regulation', domain: 'news.google.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=AI+safety+regulation+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'ai-economy-news', name: 'AI Economy & Work', domain: 'news.google.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=AI+economy+jobs+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'ml-research-news', name: 'Machine Learning Research', domain: 'news.google.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=machine+learning+research+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'stanford-hai-news', name: 'Stanford HAI', domain: 'hai.stanford.edu', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahai.stanford.edu+AI+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'deepmind-news', name: 'Google DeepMind', domain: 'deepmind.google', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Adeepmind.google+AI+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'openai-research', name: 'OpenAI Research', domain: 'openai.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aopenai.com+research+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'anthropic-research', name: 'Anthropic Research', domain: 'anthropic.com', group: 'AI', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aanthropic.com+research+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'techcrunch', name: 'TechCrunch', domain: 'techcrunch.com', group: 'Technology', url: 'https://techcrunch.com/feed/' },
   { id: 'techcrunch-ai', name: 'TechCrunch AI', domain: 'techcrunch.com', group: 'AI', url: 'https://techcrunch.com/category/artificial-intelligence/feed/' },
   { id: 'mit-tr', name: 'MIT Technology Review', domain: 'technologyreview.com', group: 'AI', url: 'https://www.technologyreview.com/feed/' },
@@ -514,6 +542,16 @@ export const FEEDS = [
   { id: 'iron-magazine', name: 'Iron Magazine', domain: 'ironmagazine.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aironmagazine.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'muscle-strength', name: 'Muscle & Strength', domain: 'muscleandstrength.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amuscleandstrength.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'bodybuilding-com', name: 'Bodybuilding.com', domain: 'bodybuilding.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abodybuilding.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Fishing
+  { id: 'fishing-world', name: 'Fishing World', domain: 'fishingworld.com.au', group: 'Fishing', url: 'https://www.fishingworld.com.au/feed/' },
+  { id: 'sport-fishing', name: 'Sport Fishing', domain: 'sportfishingmag.com', group: 'Fishing', url: 'https://www.sportfishingmag.com/feed/' },
+  { id: 'on-the-water', name: 'On The Water', domain: 'onthewater.com', group: 'Fishing', url: 'https://www.onthewater.com/feed/' },
+  { id: 'salt-water-sportsman', name: 'Salt Water Sportsman', domain: 'saltwatersportsman.com', group: 'Fishing', url: 'https://www.saltwatersportsman.com/feed/' },
+  { id: 'vfa-vic', name: 'Victorian Fisheries Authority', domain: 'vfa.vic.gov.au', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Avfa.vic.gov.au+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'outdoor-life-fishing', name: 'Outdoor Life Fishing', domain: 'outdoorlife.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aoutdoorlife.com+fishing+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'field-stream-fishing', name: 'Field & Stream Fishing', domain: 'fieldandstream.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afieldandstream.com+fishing+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'meateater-fishing', name: 'MeatEater Fishing', domain: 'themeateater.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Athemeateater.com+fishing+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'fishing-booker', name: 'FishingBooker', domain: 'fishingbooker.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afishingbooker.com+blog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
 
   // Additional country and regional desks
   { id: 'bbc-africa', name: 'BBC Africa', domain: 'bbc.com', group: 'Africa', url: 'https://feeds.bbci.co.uk/news/world/africa/rss.xml' },
@@ -598,7 +636,7 @@ export const TOPICS = [
     title: 'Technology',
     feeds: ['verge', 'ars', 'techcrunch', 'engadget', 'bbc-tech', 'cbc-tech', 'nyt-tech', 'wired'],
   },
-  { id: 'ai', label: 'AI', title: 'Artificial Intelligence', feeds: ['verge-ai', 'techcrunch-ai', 'mit-tr', 'ars', 'wired', 'verge'] },
+  { id: 'ai', label: 'AI', title: 'Artificial Intelligence', feeds: ['mit-tr-ai', 'ieee-ai', 'the-decoder', 'wired-ai', 'nature-ai', 'ai-research-news', 'ai-safety-news', 'ai-economy-news', 'ml-research-news', 'stanford-hai-news', 'deepmind-news', 'openai-research', 'anthropic-research', 'verge-ai', 'techcrunch-ai', 'mit-tr', 'ars', 'wired', 'verge'] },
   { id: 'sports', label: 'SPORTS', title: 'Sports', feeds: ['espn', 'bbc-sport', 'guardian-sport', 'cbc-sports', 'cbssports'] },
   { id: 'sport-football', label: 'FOOTBALL', title: 'Football', sports: true, feeds: ['bbc-football', 'guardian-football'] },
   { id: 'sport-cricket', label: 'CRICKET', title: 'Cricket', sports: true, feeds: ['bbc-cricket', 'guardian-cricket', 'espncricinfo', 'toi-cricket'] },
@@ -614,6 +652,7 @@ export const TOPICS = [
   { id: 'sport-nfl', label: 'NFL', title: 'NFL', sports: true, feeds: ['cbs-nfl'] },
   { id: 'sport-running', label: 'RUNNING', title: 'Running & Marathon', sports: true, feeds: ['running-magazine', 'trail-runner', 'letsrun', 'runners-world', 'athletics-weekly', 'hyrox-news', 'world-athletics', 'world-marathon-majors', 'outside-running'] },
   { id: 'sport-bodybuilding', label: 'BODYBUILDING', title: 'Bodybuilding', sports: true, feeds: ['muscle-fitness', 'generation-iron', 'fitness-volt', 'npc-news', 'barbend', 't-nation', 'iron-magazine', 'muscle-strength', 'bodybuilding-com'] },
+  { id: 'sport-fishing', label: 'FISHING', title: 'Fishing', sports: true, fishing: true, feeds: ['fishing-world', 'sport-fishing', 'on-the-water', 'salt-water-sportsman', 'vfa-vic', 'outdoor-life-fishing', 'field-stream-fishing', 'meateater-fishing', 'fishing-booker'] },
   { id: 'science', label: 'SCIENCE', title: 'Science', feeds: ['sciencedaily', 'nature', 'nasa', 'space', 'guardian-science'] },
   { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture'] },
   { id: 'politics', label: 'POLITICS', title: 'Politics', feeds: ['npr-politics', 'guardian-politics', 'cbc-politics', 'scmp-china', 'politico', 'the-hill', 'nyt-politics', 'bloomberg-politics'] },
@@ -850,6 +889,24 @@ const MAGAZINE_FEEDS = [
 ];
 FEEDS.push(...MAGAZINE_FEEDS);
 
+const HOROLOGY_FEEDS = [
+  { id: 'hodinkee', name: 'HODINKEE', domain: 'hodinkee.com', group: 'Horology', url: 'https://www.hodinkee.com/articles.rss' },
+  { id: 'monochrome', name: 'Monochrome Watches', domain: 'monochrome-watches.com', group: 'Horology', url: 'https://monochrome-watches.com/feed/' },
+  { id: 'fratello', name: 'Fratello Watches', domain: 'fratellowatches.com', group: 'Horology', url: 'https://www.fratellowatches.com/feed/' },
+  { id: 'ablogtowatch', name: 'aBlogtoWatch', domain: 'ablogtowatch.com', group: 'Horology', url: 'https://www.ablogtowatch.com/feed/' },
+  { id: 'time-and-tide', name: 'Time+Tide Watches', domain: 'timeandtidewatches.com', group: 'Horology', url: 'https://timeandtidewatches.com/feed/' },
+  { id: 'sjx-watches', name: 'SJX Watches', domain: 'watchesbysjx.com', group: 'Horology', url: 'https://watchesbysjx.com/feed/' },
+  { id: 'quill-and-pad', name: 'Quill & Pad', domain: 'quillandpad.com', group: 'Horology', url: 'https://quillandpad.com/feed/' },
+  { id: 'revolution-watch', name: 'Revolution Watch', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/feed/' },
+  { id: 'worn-and-wound', name: 'Worn & Wound', domain: 'wornandwound.com', group: 'Horology', url: 'https://wornandwound.com/feed/' },
+  { id: 'rolex-news', name: 'Rolex News', domain: 'rolex.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=Rolex+watch+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'grand-seiko-news', name: 'Grand Seiko News', domain: 'grand-seiko.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%22Grand+Seiko%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'watch-brands-news', name: 'Watch Brands', domain: 'news.google.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Omega+OR+%22Patek+Philippe%22+OR+%22Audemars+Piguet%22+OR+%22Vacheron+Constantin%22+OR+Tudor+OR+Breitling+OR+%22TAG+Heuer%22%29+watches+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'seiko-citizen-casio-news', name: 'Seiko / Citizen / Casio', domain: 'news.google.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Seiko+OR+Citizen+OR+Casio+OR+%22G-Shock%22%29+watch+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'watch-auctions', name: 'Watch Auctions', domain: 'news.google.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=watch+auction+Phillips+Christie+Sotheby+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...HOROLOGY_FEEDS);
+
 const VIDEO_TOPIC = {
   id: 'video',
   label: 'VIDEO',
@@ -891,6 +948,16 @@ const MAGAZINE_TOPIC = {
 };
 const magazineIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(magazineIndex === -1 ? TOPICS.length : magazineIndex, 0, MAGAZINE_TOPIC);
+
+const HOROLOGY_TOPIC = {
+  id: 'horology',
+  label: 'HOROLOGY',
+  title: 'Horology & Watches',
+  limit: 60,
+  feeds: HOROLOGY_FEEDS.map((feed) => feed.id),
+};
+const horologyIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
+TOPICS.splice(horologyIndex === -1 ? TOPICS.length : horologyIndex, 0, HOROLOGY_TOPIC);
 
 const NUSANTARA_VIDEO_TOPIC = {
   id: 'nusantara-video',
@@ -1054,14 +1121,49 @@ FEEDS.push({
   url: 'https://www.sciencedaily.com/rss/health_medicine.xml',
 });
 
+const HEALTH_FEEDS = [
+  { id: 'diet-doctor', name: 'Diet Doctor', domain: 'dietdoctor.com', group: 'Health', url: 'https://www.dietdoctor.com/feed' },
+  { id: 'ruled-me', name: 'Ruled.me', domain: 'ruled.me', group: 'Health', url: 'https://www.ruled.me/feed/' },
+  { id: 'perfect-keto', name: 'Perfect Keto', domain: 'perfectketo.com', group: 'Health', url: 'https://perfectketo.com/feed/' },
+  { id: 'precision-nutrition', name: 'Precision Nutrition', domain: 'precisionnutrition.com', group: 'Health', url: 'https://www.precisionnutrition.com/feed' },
+  { id: 'weight-loss-news', name: 'Weight Loss News', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=weight+loss+breakthrough+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'keto-news', name: 'Keto News', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=keto+diet+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'glp1-news', name: 'GLP-1 & Obesity Drugs', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=GLP-1+weight+loss+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'obesity-news', name: 'Obesity Treatment', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=obesity+treatment+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'healthline-weight', name: 'Healthline Weight Loss', domain: 'healthline.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+weight+loss+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'medicalnews-weight', name: 'Medical News Today Weight Loss', domain: 'medicalnewstoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+weight+loss+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mental-health-news', name: 'Mental Health News', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=mental+health+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'anxiety-therapy-news', name: 'Anxiety & Therapy', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=anxiety+depression+therapy+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'healthline-mental', name: 'Healthline Mental Health', domain: 'healthline.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'medicalnews-mental', name: 'Medical News Today Mental Health', domain: 'medicalnewstoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'verywellmind-mental', name: 'Verywell Mind', domain: 'verywellmind.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Averywellmind.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'psychologytoday-mental', name: 'Psychology Today', domain: 'psychologytoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Apsychologytoday.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'sexual-health-news', name: 'Sexual Health News', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=sexual+health+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'healthline-sexual', name: 'Healthline Sexual Health', domain: 'healthline.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'medicalnews-sexual', name: 'Medical News Today Sexual Health', domain: 'medicalnewstoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'plannedparenthood-sexual', name: 'Planned Parenthood', domain: 'plannedparenthood.org', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aplannedparenthood.org+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'looks-news', name: 'Looks & Grooming', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=skincare+grooming+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'beauty-trends-news', name: 'Beauty Trends', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=beauty+trends+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...HEALTH_FEEDS);
+
 const HEALTH_TOPIC = {
   id: 'health',
   label: 'HEALTH',
   title: 'Health',
-  feeds: ['sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news'],
+  health: true,
+  feeds: ['sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news', 'weight-loss-news', 'mental-health-news', 'sexual-health-news', 'looks-news'],
 };
 const scienceIndex = TOPICS.findIndex((topic) => topic.id === 'science');
 TOPICS.splice(scienceIndex === -1 ? TOPICS.length : scienceIndex, 0, HEALTH_TOPIC);
+
+const HEALTH_SUBTOPICS = [
+  { id: 'health-weightloss', label: 'WEIGHT LOSS', title: 'Weight Loss & Keto', health: true, feeds: ['diet-doctor', 'ruled-me', 'perfect-keto', 'precision-nutrition', 'weight-loss-news', 'keto-news', 'glp1-news', 'obesity-news', 'healthline-weight', 'medicalnews-weight'] },
+  { id: 'health-mental', label: 'MENTAL HEALTH', title: 'Mental Health', health: true, feeds: ['mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental'] },
+  { id: 'health-sexual', label: 'SEXUAL HEALTH', title: 'Sexual Health', health: true, feeds: ['sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual'] },
+  { id: 'health-looks', label: 'LOOKS', title: 'Looks & Grooming', health: true, feeds: ['looks-news', 'beauty-trends-news'] },
+];
+for (const topic of HEALTH_SUBTOPICS) TOPICS.push(topic);
 
 /* Country desks. Existing desks keep their curated local feeds; new desks
    use the free Google News country edition, then filter out brief-only
