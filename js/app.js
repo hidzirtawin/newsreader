@@ -935,13 +935,15 @@ function assessExtraction(extraction) {
   };
 }
 
-async function directJinaText(target, format = 'html', timeoutMs = 45000) {
+async function directJinaText(target, format = 'html', timeoutMs = 45000, selector = '') {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
+    const headers = { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' };
+    if (selector) headers['x-target-selector'] = selector;
     const response = await fetch('https://r.jina.ai/', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      headers,
       body: new URLSearchParams({ url: target, respondWith: format, base: 'final' }).toString(),
       signal: controller.signal,
     });
@@ -950,6 +952,57 @@ async function directJinaText(target, format = 'html', timeoutMs = 45000) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+/* Jina's text mode is the most reliable way through bot protection such as
+   Cloudflare. Convert its markdown into clean paragraphs the reader can use. */
+function extractionFromMarkdown(markdown, article) {
+  if (!markdown || /"code":\s*4\d\d|No content available/i.test(markdown.slice(0, 300))) return null;
+  let body = markdown;
+  const marker = body.indexOf('Markdown Content:');
+  if (marker >= 0) body = body.slice(marker + 'Markdown Content:'.length);
+  body = body
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/^\s{0,3}#{1,6}\s*/gm, '')
+    .replace(/^\s*[-*+]\s+/gm, '')
+    .replace(/[*_`>]/g, '');
+  const junk = /^(advertisement|share|subscribe|sign in|log in|menu|home|news|sport|sports|more from|related|read more|recommended|follow us|download|contact|privacy|terms|copyright)\b/i;
+  const paragraphs = body
+    .split(/\n+/)
+    .map((line) => line.replace(/\s+/g, ' ').trim())
+    .filter((line) => line.length >= 45 && !junk.test(line));
+  const textContent = paragraphs.join('\n\n').slice(0, 60000);
+  if (textContent.length < 220) return null;
+  const title = (markdown.match(/^Title:\s*(.+)$/m)?.[1] || article.title || '').trim();
+  const publishedTime = markdown.match(/^Published Time:\s*(.+)$/m)?.[1]?.trim() || '';
+  return {
+    title,
+    byline: '',
+    siteName: article.source || readerHost(article.url),
+    publishedTime,
+    image: article.imageUrl || '',
+    content: textToParagraphs(textContent),
+    textContent,
+    textLength: textContent.length,
+    kind: 'reader-text',
+    url: article.url,
+  };
+}
+
+async function jinaMarkdownExtraction(article, timeoutMs = 40000) {
+  let best = null;
+  for (const selector of ['main', 'article', '']) {
+    try {
+      const markdown = await directJinaText(article.url, 'text', timeoutMs, selector);
+      const extraction = extractionFromMarkdown(markdown, article);
+      if (!extraction) continue;
+      const assessment = assessExtraction(extraction);
+      if (assessment.usable && (!best || assessment.length > best.length)) best = extraction;
+      if (assessment.good) return extraction;
+    } catch { /* try the next selector */ }
+  }
+  return best;
 }
 
 async function findSyndicatedCopy(article) {
@@ -1255,16 +1308,17 @@ async function recoverReaderCopy(article, token, statusText = () => {}) {
   }
 
   statusText('Looking for a readable copy…');
-  const [directHtml, archive, archived, summary] = await Promise.all([
+  const [directHtml, archive, archived, summary, markdownCopy] = await Promise.all([
     fetchReaderText(article.url, 12000),
     tryWayback(article.url),
     tryArchiveIs(article.url),
     trySmry(article.url),
+    jinaMarkdownExtraction(article, 30000).catch(() => null),
   ]);
   if (token !== state.readerToken) return false;
 
   const direct = directHtml ? extractArticle(directHtml, article.url) : null;
-  for (const candidate of [direct, archive, archived, summary]) {
+  for (const candidate of [direct, markdownCopy, archive, archived, summary]) {
     if (!candidate) continue;
     const assessment = assessExtraction(candidate);
     if (assessment.usable) {
@@ -1413,6 +1467,21 @@ async function renderReaderService(article) {
         ? 'The reader service timed out. Try again or read the publisher summary.'
         : `Reader service unavailable: ${error?.message || 'network error'}.`;
     }
+  }
+
+  if (!bestExtraction || !bestAssessment?.good) {
+    statusText('Reading a text copy through the reader…');
+    try {
+      const markdownExtraction = await jinaMarkdownExtraction(article, 40000);
+      if (token !== state.readerToken) return;
+      const markdownAssessment = markdownExtraction ? assessExtraction(markdownExtraction) : null;
+      if (markdownExtraction && markdownAssessment.usable) {
+        settled = true;
+        setReaderProviderPref(readerHost(article.url), 'jina-text');
+        renderReaderExtraction(markdownExtraction, article, markdownAssessment);
+        return;
+      }
+    } catch { /* fall through to the summary */ }
   }
 
   if (bestExtraction) {
@@ -1700,7 +1769,7 @@ function prefetchPiper(index, token) {
   getPiperUrl(text, token).catch(() => {});
 }
 
-function speakBrowserChunk(chunk, token) {
+function speakBrowserChunk(chunk, token, immediate = false) {
   if (!('speechSynthesis' in window)) {
     stopReaderSpeech();
     return;
@@ -1748,14 +1817,23 @@ function speakBrowserChunk(chunk, token) {
     if (token === state.readerSpeechToken) stopReaderSpeech();
   };
   armWatchdog();
-  // A cancel() immediately before speak() can silently drop the utterance
-  // on some mobile browsers. Give the engine a moment to settle.
-  setTimeout(() => {
-    if (token === state.readerSpeechToken && !advanced) window.speechSynthesis.speak(utterance);
-  }, 80);
+  const start = () => {
+    if (token === state.readerSpeechToken && !advanced) {
+      try { window.speechSynthesis.speak(utterance); } catch { /* handled by watchdog */ }
+    }
+  };
+  if (immediate) {
+    // Chained from the previous utterance's onend. Speaking straight away
+    // keeps iOS's speech session alive; a timer breaks the gesture chain.
+    start();
+  } else {
+    // A cancel() immediately before speak() can silently drop the utterance
+    // on some mobile browsers. Give the engine a moment to settle.
+    setTimeout(start, 80);
+  }
 }
 
-async function speakNextChunk() {
+async function speakNextChunk(firstImmediate = false) {
   if (!state.readerSpeaking || state.listeningPaused) return;
   const chunk = state.readerSpeechQueue[state.readerSpeechIndex];
   if (!chunk) {
@@ -1764,7 +1842,7 @@ async function speakNextChunk() {
   }
   const token = state.readerSpeechToken;
   if (state.readerSpeechMode !== 'piper') {
-    speakBrowserChunk(chunk, token);
+    speakBrowserChunk(chunk, token, firstImmediate);
     return;
   }
   try {
@@ -1824,7 +1902,7 @@ function scheduleListenRetry() {
   }, 1000);
 }
 
-function startReaderSpeech({ allowSummary = false } = {}) {
+function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   if (!state.readerArticle) return;
   // Give the full extraction a chance, but do not wait forever. If the
   // publisher only supplies a short summary, read that instead of jumping
@@ -1852,7 +1930,15 @@ function startReaderSpeech({ allowSummary = false } = {}) {
     clearTimeout(state.listeningRetryTimer);
     state.listeningRetryTimer = null;
   }
-  resetSpeechPlayback();
+  if (keepEngine) {
+    // Continuing straight from the headline prelude: never cancel, or iOS
+    // ends the speech session and refuses the next utterance.
+    state.readerSpeechToken += 1;
+    state.readerSpeechQueue = [];
+    state.readerSpeechIndex = 0;
+  } else {
+    resetSpeechPlayback();
+  }
   state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
   const canPiper = state.piperVoiceId !== 'browser' && piperSupports(state.readerSpeechLang) && Boolean(els.piperAudio);
   state.readerSpeechVoice = canPiper ? piperVoiceFor(state.readerSpeechLang, state.piperVoiceId) : '';
@@ -1879,7 +1965,100 @@ function startReaderSpeech({ allowSummary = false } = {}) {
   setListenKicker(state.readerSpeechMode === 'piper' ? 'Piper voice · starting' : 'Browser voice');
   updateListenUi();
   updateListeningMediaSession();
-  speakNextChunk();
+  if (state.readerSpeechMode === 'browser' && isMobileDevice()) {
+    // One utterance avoids the iOS gap between chunks, which can silently
+    // end playback. Keep it under a safe length.
+    speakMobileBrowserText(text.slice(0, 12000), state.readerSpeechToken);
+    return;
+  }
+  speakNextChunk(keepEngine);
+}
+
+/* Mobile Safari and Chrome only allow the first speak() inside the tap.
+   Everything after that is chained from onend without cancel() or timers. */
+function speakMobileBrowserText(text, token) {
+  if (!text || token !== state.readerSpeechToken || !state.readerSpeaking) return;
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = state.readerSpeechLang;
+  utterance.rate = Math.max(0.5, Math.min(2.5, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
+  utterance.pitch = 1;
+  utterance.volume = 1;
+  const voices = window.speechSynthesis.getVoices?.() || [];
+  const voice = voices.find((item) => item.lang === state.readerSpeechLang)
+    || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
+  if (voice) utterance.voice = voice;
+  let started = false;
+  utterance.onstart = () => { started = true; };
+  utterance.onend = () => {
+    if (token !== state.readerSpeechToken) return;
+    finishReaderSpeech();
+  };
+  utterance.onerror = () => {
+    if (token !== state.readerSpeechToken) return;
+    usePiperFallback('Mobile browser voice stopped. Trying the Piper voice.');
+  };
+  try {
+    window.speechSynthesis.speak(utterance);
+  } catch {
+    usePiperFallback('Mobile browser voice is unavailable. Trying the Piper voice.');
+    return;
+  }
+  setTimeout(() => {
+    if (token !== state.readerSpeechToken || started) return;
+    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
+    usePiperFallback('Mobile browser voice did not start. Trying the Piper voice.');
+  }, 3500);
+}
+
+function startMobileListening(article) {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') return false;
+  state.listenPreludeToken += 1;
+  state.listenPreludeActive = false;
+  state.listenReadyPending = false;
+  state.readerSpeechMode = 'browser';
+  state.readerSpeechLang = detectSpeechLang(`${article?.title || ''} ${article?.summary || ''}`, article?.domain);
+  state.readerSpeechToken += 1;
+  state.readerSpeaking = true;
+  setListenKicker('Browser voice');
+  updateListenUi();
+  updateListeningMediaSession();
+  const spoken = readerSpeechText().replace(/\s+/g, ' ').trim();
+  const lead = String(article?.title || 'Reading article').trim();
+  if (spoken.length >= 200) {
+    speakMobileBrowserText(`${lead}. ${spoken}`, state.readerSpeechToken);
+    return true;
+  }
+  // Headline first so the tap is never silent. The headline's onend chains
+  // straight into the article, by which time the full text is ready.
+  const utterance = new SpeechSynthesisUtterance(`${lead}.`);
+  utterance.lang = state.readerSpeechLang;
+  utterance.rate = Math.max(0.5, Math.min(2.5, state.piperRate));
+  utterance.volume = 1;
+  const voices = window.speechSynthesis.getVoices?.() || [];
+  const voice = voices.find((item) => item.lang === state.readerSpeechLang)
+    || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
+  if (voice) utterance.voice = voice;
+  let started = false;
+  utterance.onstart = () => { started = true; };
+  utterance.onend = () => {
+    if (!state.listeningActive) return;
+    state.listenReadyPending = false;
+    startReaderSpeech({ allowSummary: true, keepEngine: true });
+  };
+  utterance.onerror = () => {
+    if (state.listeningActive) usePiperFallback('Mobile browser voice stopped. Trying the Piper voice.');
+  };
+  try {
+    window.speechSynthesis.speak(utterance);
+  } catch {
+    return false;
+  }
+  setTimeout(() => {
+    if (state.readerSpeechToken && !started && !window.speechSynthesis.speaking && !window.speechSynthesis.pending && state.listeningActive && !state.audioFallbackTried) {
+      usePiperFallback('Mobile browser voice did not start. Trying the Piper voice.');
+    }
+  }, 3500);
+  return true;
 }
 
 function waitForReaderReady(timeoutMs = 12000) {
@@ -1938,6 +2117,7 @@ function usePiperFallback(message) {
   state.readerSpeechMode = 'piper';
   state.readerSpeechVoice = piperVoiceFor(state.readerSpeechLang, state.piperVoiceId);
   state.readerSpeaking = true;
+  unlockPiperAudio();
   setListenKicker('Piper voice');
   showToast(message || 'Browser voice is unavailable. Trying Piper voice.');
   startReaderSpeech({ allowSummary: true });
@@ -1946,9 +2126,6 @@ function usePiperFallback(message) {
 
 function finishBrowserPrelude(token) {
   if (token !== state.listenPreludeToken) return;
-  if (state.listenPreludeActive && 'speechSynthesis' in window) {
-    try { window.speechSynthesis.cancel(); } catch { /* optional */ }
-  }
   const started = state.listenPreludeStarted;
   state.listenPreludeStarted = false;
   state.listenPreludeActive = false;
@@ -1957,10 +2134,10 @@ function finishBrowserPrelude(token) {
     usePiperFallback('Browser voice is not starting on this device. Trying Piper voice.');
     return;
   }
-  if (state.listenReadyPending) {
-    state.listenReadyPending = false;
-    setTimeout(() => startReaderSpeech({ allowSummary: true }), 120);
-  }
+  state.listenReadyPending = false;
+  // Do not cancel. The headline utterance has ended; continuing from its
+  // onend keeps the speech session alive on iOS.
+  startReaderSpeech({ allowSummary: true, keepEngine: true });
 }
 
 function startBrowserPrelude(article) {
@@ -1993,14 +2170,21 @@ function startBrowserPrelude(article) {
   };
   utterance.onend = finish;
   utterance.onerror = finish;
-  // If the engine never starts, do not hold the article hostage.
+  // Only give up when the engine truly never started. Never cancel a prelude
+  // that is already speaking — that is what silenced mobile playback before.
   setTimeout(() => {
-    if (!window.speechSynthesis.speaking && !window.speechSynthesis.pending) finish();
-  }, 2500);
-  // Some browsers never fire onend for a short prelude. Do not let the
-  // article stall behind it.
-  setTimeout(finish, 5000);
-  window.speechSynthesis.speak(utterance);
+    if (done) return;
+    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+      state.listenPreludeStarted = true;
+      return;
+    }
+    finish();
+  }, 4000);
+  try {
+    window.speechSynthesis.speak(utterance);
+  } catch {
+    return false;
+  }
   return true;
 }
 
@@ -2014,7 +2198,6 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   state.audioFallbackTried = false;
   const same = state.readerOpen && state.readerArticle?.id === target.id;
   if (!same) openReader(target);
-  const browserPrelude = useBrowser ? startBrowserPrelude(target) : false;
   if (!useBrowser) unlockPiperAudio();
   state.listeningToken += 1;
   state.listeningStartAttempts = 0;
@@ -2032,20 +2215,40 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
-  if (useBrowser && !browserPrelude) {
-    setTimeout(() => {
-      if (state.listeningActive) usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
-    }, 100);
-  }
-  const ready = useBrowser || (same && state.readerReady) ? Promise.resolve() : waitForReaderReady(12000);
-  ready.then(() => {
-    if (token !== state.listeningToken || !state.listeningActive) return;
-    if (useBrowser && state.audioFallbackTried) return;
-    if (useBrowser && state.listenPreludeActive) {
-      state.listenReadyPending = true;
+
+  if (useBrowser) {
+    // Phones need the very first utterance inside the tap. On a phone the
+    // headline and article are spoken as one continuous mobile utterance.
+    if (isMobileDevice() && 'speechSynthesis' in window) {
+      if (!startMobileListening(target)) {
+        usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
+      }
       return;
     }
-    startReaderSpeech({ allowSummary: useBrowser || state.readerReady });
+    const browserPrelude = startBrowserPrelude(target);
+    if (!browserPrelude) {
+      setTimeout(() => {
+        if (state.listeningActive) usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
+      }, 100);
+    }
+    const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
+    ready.then(() => {
+      if (token !== state.listeningToken || !state.listeningActive) return;
+      if (state.audioFallbackTried) return;
+      if (state.listenPreludeActive) {
+        state.listenReadyPending = true;
+        return;
+      }
+      startReaderSpeech({ allowSummary: true });
+    });
+    return;
+  }
+
+  const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
+  ready.then(() => {
+    if (token !== state.listeningToken || !state.listeningActive) return;
+    if (state.audioFallbackTried) return;
+    startReaderSpeech({ allowSummary: state.readerReady });
   });
 }
 
@@ -3401,7 +3604,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video' });
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const visible = state.hideLocked ? curated.filter((article) => article.status !== 'locked') : curated;
   const researchMode = Boolean(activeTopic?.research);
@@ -3458,7 +3661,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video' });
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video', excludeDomains: topic?.video ? [] : ['youtube.com'] });
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic);
   if (!topic?.research) return filtered.length;

@@ -300,13 +300,15 @@ export const BRIEF_ONLY_DOMAINS = [
 export const PROMO_MARKERS = [
   'best deals', 'deal of the day', 'discount code', 'promo code', 'coupon', 'on sale',
   'price drop', 'buy now', 'where to buy', 'pre-order', 'preorder', 'black friday',
-  'cyber monday', 'prime day', 'gift guide', 'shop now', 'clearance', 'sale event',
+  'cyber monday', 'prime day', 'gift guide', 'gifts for', 'best gifts', 'holiday gift', 'stocking filler', 'shop now', 'clearance', 'sale event',
   'sponsored', 'affiliate', 'paid partnership', 'advertisement', 'we may earn',
 ];
 
 export function isPromotionalArticle(article) {
   const title = String(article?.title || '').toLowerCase();
   const text = `${title} ${String(article?.summary || '').toLowerCase()}`;
+  if (/\b(how|where) to watch\b|\blive ?stream|\bfree stream|\btv (channel|info)/.test(title)) return true;
+  if (/\b(book|booking|charter|charters)\b[^.!?]{0,40}\b(fishing|fishing trip|guide)\b|\bfishing (charter|charters|guide|guides|tour)\b|\bwin (a |your )?(fishing|boat)\b/.test(title)) return true;
   if (PROMO_MARKERS.some((marker) => text.includes(marker))) return true;
   if (/\b(best|top)\b[^.!?]{0,60}\b(ai tools|ai apps|software|gadgets|headphones|laptops|phones|deals)\b/.test(text)) return true;
   return false;
@@ -544,16 +546,30 @@ export const FEEDS = [
   { id: 'iron-magazine', name: 'Iron Magazine', domain: 'ironmagazine.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aironmagazine.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'muscle-strength', name: 'Muscle & Strength', domain: 'muscleandstrength.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amuscleandstrength.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'bodybuilding-com', name: 'Bodybuilding.com', domain: 'bodybuilding.com', group: 'Bodybuilding', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abodybuilding.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
-  // Fishing
+  // Fishing — Victorian, Australian and international technique-led sources
   { id: 'fishing-world', name: 'Fishing World', domain: 'fishingworld.com.au', group: 'Fishing', url: 'https://www.fishingworld.com.au/feed/' },
   { id: 'sport-fishing', name: 'Sport Fishing', domain: 'sportfishingmag.com', group: 'Fishing', url: 'https://www.sportfishingmag.com/feed/' },
   { id: 'on-the-water', name: 'On The Water', domain: 'onthewater.com', group: 'Fishing', url: 'https://www.onthewater.com/feed/' },
   { id: 'salt-water-sportsman', name: 'Salt Water Sportsman', domain: 'saltwatersportsman.com', group: 'Fishing', url: 'https://www.saltwatersportsman.com/feed/' },
-  { id: 'vfa-vic', name: 'Victorian Fisheries Authority', domain: 'vfa.vic.gov.au', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Avfa.vic.gov.au+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
-  { id: 'outdoor-life-fishing', name: 'Outdoor Life Fishing', domain: 'outdoorlife.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aoutdoorlife.com+fishing+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'field-stream-fishing', name: 'Field & Stream Fishing', domain: 'fieldandstream.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afieldandstream.com+fishing+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'meateater-fishing', name: 'MeatEater Fishing', domain: 'themeateater.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Athemeateater.com+fishing+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'fishing-booker', name: 'FishingBooker', domain: 'fishingbooker.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afishingbooker.com+blog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'wired2fish', name: 'Wired2Fish', domain: 'wired2fish.com', group: 'Fishing', url: 'https://www.wired2fish.com/feed/' },
+  { id: 'salt-strong', name: 'Salt Strong', domain: 'saltstrong.com', group: 'Fishing', url: 'https://saltstrong.com/feed/' },
+  { id: 'kayak-angler', name: 'Kayak Angler', domain: 'kayakanglermag.com', group: 'Fishing', url: 'https://kayakanglermag.com/feed/' },
+  { id: 'sea-angler', name: 'Sea Angler', domain: 'seaangler.co.uk', group: 'Fishing', url: 'https://www.seaangler.co.uk/feed/' },
+  { id: 'hooked-up', name: 'Hooked Up Magazine', domain: 'hookedupmagazine.com.au', group: 'Fishing', url: 'https://hookedupmagazine.com.au/feed/' },
+  { id: 'troutbitten', name: 'Troutbitten', domain: 'troutbitten.com', group: 'Fishing', url: 'https://troutbitten.com/feed/' },
+  { id: 'gink-and-gasoline', name: 'Gink & Gasoline', domain: 'ginkandgasoline.com', group: 'Fishing', url: 'https://www.ginkandgasoline.com/feed/' },
+  { id: 'vfa-vic', name: 'Victorian Fisheries Authority', domain: 'vfa.vic.gov.au', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Avfa.vic.gov.au+when%3A60d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'victoria-fishing', name: 'Victoria Fishing', domain: 'news.google.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=%28fishing+OR+angler%29+%22Victoria%22+Australia+-%22Lake+Victoria%22+-Africa+-Kenya+-Uganda+-Tanzania+when%3A14d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'port-phillip-fishing', name: 'Port Phillip Fishing', domain: 'news.google.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=%22Port+Phillip+Bay%22+fishing+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'outdoor-life-fishing', name: 'Outdoor Life Fishing', domain: 'outdoorlife.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aoutdoorlife.com+fishing+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'field-stream-fishing', name: 'Field & Stream Fishing', domain: 'fieldandstream.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afieldandstream.com+fishing+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'in-fisherman', name: 'In-Fisherman', domain: 'in-fisherman.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ain-fisherman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'fly-fisherman', name: 'Fly Fisherman', domain: 'flyfisherman.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aflyfisherman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'midcurrent', name: 'MidCurrent', domain: 'midcurrent.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amidcurrent.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'bassmaster', name: 'Bassmaster', domain: 'bassmaster.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abassmaster.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'florida-sportsman', name: 'Florida Sportsman', domain: 'floridasportsman.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afloridasportsman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'marlin-magazine', name: 'Marlin', domain: 'marlinmag.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amarlinmag.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'fishing-knots', name: 'Fishing Knots & Rigging', domain: 'news.google.com', group: 'Fishing', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Asaltstrong.com+%28knot+OR+rig+OR+rigging%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen' },
 
   // Additional country and regional desks
   { id: 'bbc-africa', name: 'BBC Africa', domain: 'bbc.com', group: 'Africa', url: 'https://feeds.bbci.co.uk/news/world/africa/rss.xml' },
@@ -654,7 +670,7 @@ export const TOPICS = [
   { id: 'sport-nfl', label: 'NFL', title: 'NFL', sports: true, feeds: ['cbs-nfl'] },
   { id: 'sport-running', label: 'RUNNING', title: 'Running & Marathon', sports: true, feeds: ['running-magazine', 'trail-runner', 'letsrun', 'runners-world', 'athletics-weekly', 'hyrox-news', 'world-athletics', 'world-marathon-majors', 'outside-running'] },
   { id: 'sport-bodybuilding', label: 'BODYBUILDING', title: 'Bodybuilding', sports: true, feeds: ['muscle-fitness', 'generation-iron', 'fitness-volt', 'npc-news', 'barbend', 't-nation', 'iron-magazine', 'muscle-strength', 'bodybuilding-com'] },
-  { id: 'sport-fishing', label: 'FISHING', title: 'Fishing', sports: true, fishing: true, feeds: ['fishing-world', 'sport-fishing', 'on-the-water', 'salt-water-sportsman', 'vfa-vic', 'outdoor-life-fishing', 'field-stream-fishing', 'meateater-fishing', 'fishing-booker'] },
+  { id: 'sport-fishing', label: 'FISHING', title: 'Fishing', sports: true, fishing: true, feeds: ['fishing-world', 'sport-fishing', 'on-the-water', 'salt-water-sportsman', 'wired2fish', 'salt-strong', 'kayak-angler', 'sea-angler', 'hooked-up', 'troutbitten', 'gink-and-gasoline', 'vfa-vic', 'victoria-fishing', 'port-phillip-fishing', 'outdoor-life-fishing', 'field-stream-fishing', 'in-fisherman', 'fly-fisherman', 'midcurrent', 'bassmaster', 'florida-sportsman', 'marlin-magazine', 'fishing-knots'] },
   { id: 'science', label: 'SCIENCE', title: 'Science', feeds: ['sciencedaily', 'nature', 'nasa', 'space', 'guardian-science'] },
   { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', entertainment: true, feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture', 'indiewire', 'deadline-film', 'slashfilm', 'the-playlist', 'firstshowing', 'pitchfork', 'nme', 'consequence', 'stereogum', 'diy-mag', 'line-of-best-fit', 'djmag'] },
   { id: 'politics', label: 'POLITICS', title: 'Politics', feeds: ['npr-politics', 'guardian-politics', 'cbc-politics', 'scmp-china', 'politico', 'the-hill', 'nyt-politics', 'bloomberg-politics'] },
@@ -1193,8 +1209,6 @@ const HEALTH_FEEDS = [
   { id: 'healthline-sexual', name: 'Healthline Sexual Health', domain: 'healthline.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'medicalnews-sexual', name: 'Medical News Today Sexual Health', domain: 'medicalnewstoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'plannedparenthood-sexual', name: 'Planned Parenthood', domain: 'plannedparenthood.org', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aplannedparenthood.org+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'looks-news', name: 'Looks & Grooming', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=skincare+grooming+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'beauty-trends-news', name: 'Beauty Trends', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=beauty+trends+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
 ];
 FEEDS.push(...HEALTH_FEEDS);
 
@@ -1203,7 +1217,7 @@ const HEALTH_TOPIC = {
   label: 'HEALTH',
   title: 'Health',
   health: true,
-  feeds: ['sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news', 'weight-loss-news', 'mental-health-news', 'sexual-health-news', 'looks-news'],
+  feeds: ['sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news', 'weight-loss-news', 'mental-health-news', 'sexual-health-news'],
 };
 const scienceIndex = TOPICS.findIndex((topic) => topic.id === 'science');
 TOPICS.splice(scienceIndex === -1 ? TOPICS.length : scienceIndex, 0, HEALTH_TOPIC);
@@ -1212,7 +1226,6 @@ const HEALTH_SUBTOPICS = [
   { id: 'health-weightloss', label: 'WEIGHT LOSS', title: 'Weight Loss & Keto', health: true, feeds: ['diet-doctor', 'ruled-me', 'perfect-keto', 'precision-nutrition', 'weight-loss-news', 'keto-news', 'glp1-news', 'obesity-news', 'healthline-weight', 'medicalnews-weight'] },
   { id: 'health-mental', label: 'MENTAL HEALTH', title: 'Mental Health', health: true, feeds: ['mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental'] },
   { id: 'health-sexual', label: 'SEXUAL HEALTH', title: 'Sexual Health', health: true, feeds: ['sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual'] },
-  { id: 'health-looks', label: 'LOOKS', title: 'Looks & Grooming', health: true, feeds: ['looks-news', 'beauty-trends-news'] },
 ];
 for (const topic of HEALTH_SUBTOPICS) TOPICS.push(topic);
 

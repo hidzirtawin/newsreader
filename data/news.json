@@ -20132,7 +20132,7 @@
     ]
   },
   "sport-football": {
-    "updatedAt": "2026-11-29T13:03:17.622Z",
+    "updatedAt": "2026-11-29T13:03:46.803Z",
     "results": [
       {
         "feedId": "bbc-football",
@@ -20150,7 +20150,7 @@
         "feedId": "fourfourtwo",
         "name": "FourFourTwo",
         "ok": true,
-        "count": 18
+        "count": 8
       },
       {
         "feedId": "goal-com",
@@ -20160,6 +20160,20 @@
       }
     ],
     "articles": [
+      {
+        "id": "art-6332e12bbe5f",
+        "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+        "source": "Guardian Football",
+        "feedId": "guardian-football",
+        "domain": "theguardian.com",
+        "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+        "video": false,
+        "summary": "Steve Evans sacked after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England after Steve Evans was sacked. Cole, whose sole senior coaching job was in Serie ",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://i.guim.co.uk/img/media/eab95b37b1e93db39e42b85f4ac280deaf46c44f/0_2702_6750_5400/master/6750.jpg?width=140&quality=85&auto=format&fit=max&s=7f3a8cb927bf32b45c7474bf474097c9",
+        "pubDate": "2026-11-29T12:57:56.000Z"
+      },
       {
         "id": "art-3d717b69afc0",
         "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
@@ -20203,48 +20217,6 @@
         "pubDate": "2026-11-29T12:03:04.000Z"
       },
       {
-        "id": "art-4d91f11f5ed5",
-        "title": "How to watch Crystal Palace vs Hull City: Live streams",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-hull-city-premier-league-2026-27",
-        "video": false,
-        "summary": "Here's how to watch Crystal Palace vs Hull City online from anywhere, as Thomas Frank eyes his first Premier League win as Eagles manager.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/i6AQq4DxXhVhYrpiKKKA2P-1920-80.jpg",
-        "pubDate": "2026-11-29T12:00:00.000Z"
-      },
-      {
-        "id": "art-b2536d74eba9",
-        "title": "Watch Brighton vs Newcastle United for FREE: Live streams",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-brighton-vs-newcastle-united-premier-league-2026-27-free",
-        "video": false,
-        "summary": "Here's how to watch Brighton vs Newcastle United for free online from anywhere, as the high-flying Seagulls face the Magpies in the Premier League.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/vSgMWvYGCUzjbeRJLuPJM5-1920-80.jpg",
-        "pubDate": "2026-11-29T11:20:00.000Z"
-      },
-      {
-        "id": "art-f93570e06ad1",
-        "title": "Watch Sunderland vs Tottenham Hotspur: Live streams",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-tottenham-hotspur-premier-league-2026-27",
-        "video": false,
-        "summary": "Here's how to watch Sunderland vs Tottenham Hotspur online from anywhere in the world as the Black Cats host Roberto De Zerbi's side in the Premier League.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/6z96qM56qraPnirgDxzL6h-1920-80.jpg",
-        "pubDate": "2026-11-29T11:05:00.000Z"
-      },
-      {
         "id": "art-e474ba34f2a5",
         "title": "Graeme Souness on the backlash he faced after signing a Catholic player for Rangers",
         "source": "FourFourTwo",
@@ -20259,34 +20231,6 @@
         "pubDate": "2026-11-29T11:00:00.000Z"
       },
       {
-        "id": "art-a738b97df715",
-        "title": "How to watch Feyenoord vs Ajax: Live stream details and TV channels for De Klassieker",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-feyenoord-vs-ajax-de-klassieker-free",
-        "video": false,
-        "summary": "Here's how to watch Feyenoord vs Ajax from anywhere in the world as De Klassieker takes centre stage in the Eredivisie.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/iED3uPEzZmiY9324Uxd689-1920-80.png",
-        "pubDate": "2026-11-29T10:00:00.000Z"
-      },
-      {
-        "id": "art-a0440ad9e354",
-        "title": "How to watch Swansea City vs Cardiff City: Live stream details and TV channels for South Wales derby",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-swansea-city-vs-cardiff-city-south-wales-derby",
-        "video": false,
-        "summary": "Here's how to watch Swansea City vs Cardiff City from anywhere in the world in the first South Wales derby of the 2026/27 EFL Championship season.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/bjrc43Si4uKeTJUS3ro5e8-1920-80.png",
-        "pubDate": "2026-11-29T09:00:00.000Z"
-      },
-      {
         "id": "art-1dcbcbb9d74d",
         "title": "“Bobby was more than a manager to me, he was a father figure. I knew I was safe with him” Gary Lineker, Paul Gascoigne and England legends on the magic of Sir Bobby Robson",
         "source": "FourFourTwo",
@@ -20298,20 +20242,6 @@
         "doi": "",
         "section": "",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/sir-bobbys-england-as-told-by-the-players-DRYK4eBaHQzUf5vkkuMgNd-1920-80.jpg",
-        "pubDate": "2026-11-29T09:00:00.000Z"
-      },
-      {
-        "id": "art-139dbb1282af",
-        "title": "Watch Everton vs Liverpool: FREE streams and TV channels",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-liverpool-premier-league-2026-27-free",
-        "video": false,
-        "summary": "Here's how to watch Everton vs Liverpool for free online from anywhere in the world, in the first Merseyside Derby of the Premier League 2026/27 season.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/U6TW83j4kAScurQt7LoLTG-1920-80.jpg",
         "pubDate": "2026-11-29T09:00:00.000Z"
       },
       {
@@ -20812,34 +20742,6 @@
         "pubDate": "2026-11-28T16:00:00.000Z"
       },
       {
-        "id": "art-6332e12bbe5f",
-        "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-        "source": "Guardian Football",
-        "feedId": "guardian-football",
-        "domain": "theguardian.com",
-        "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-        "video": false,
-        "summary": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior co",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://i.guim.co.uk/img/media/eab95b37b1e93db39e42b85f4ac280deaf46c44f/0_2702_6750_5400/master/6750.jpg?width=140&quality=85&auto=format&fit=max&s=7f3a8cb927bf32b45c7474bf474097c9",
-        "pubDate": "2026-11-28T15:29:35.000Z"
-      },
-      {
-        "id": "art-12712623c266",
-        "title": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-aston-villa-premier-league-2026-27",
-        "video": false,
-        "summary": "Here's how to watch Ipswich Town vs Aston Villa from anywhere in the world as the Premier League's Saturday action ends at Portman Road.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/Bj555iFqVVLRc7v9zej7FE-1920-80.jpg",
-        "pubDate": "2026-11-28T14:30:00.000Z"
-      },
-      {
         "id": "art-a54062e6ce6b",
         "title": "Video: historic record as Al-Nassr write their name in gold in the Roshn Saudi League",
         "source": "Goal.com",
@@ -20881,48 +20783,6 @@
         "section": "",
         "imageUrl": "https://i.guim.co.uk/img/media/3bae52b9612823b998414a14bd9edc60ad5ac927/1818_1043_2948_2358/master/2948.jpg?width=140&quality=85&auto=format&fit=max&s=2379bdfe38ca6c0775d26d6e672f62b7",
         "pubDate": "2026-11-28T12:15:28.000Z"
-      },
-      {
-        "id": "art-40d52159b3a2",
-        "title": "How to watch Leeds United vs Coventry City: FREE streams",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/leeds-united-vs-coventry-premier-league-2026-27-free",
-        "video": false,
-        "summary": "Here's how to watch Leeds United vs Coventry for free from anywhere in the world as the two sides face off in the Premier League.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZCBDvGstFyFuxhBTGBgojB-1920-80.png",
-        "pubDate": "2026-11-28T12:15:00.000Z"
-      },
-      {
-        "id": "art-f85b424c5a2c",
-        "title": "How to watch Man Utd vs Brentford: Live stream info",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-man-utd-vs-brentford-premier-league-2026-27-free",
-        "video": false,
-        "summary": "Here's how to watch Man Utd vs Brentford online from anywhere in the world, as Mauricio Pochettino goes in search of his first win.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZRqGZUbmJ3fhDMQEVQVCnR-1920-80.jpg",
-        "pubDate": "2026-11-28T12:00:00.000Z"
-      },
-      {
-        "id": "art-8d766366b5f9",
-        "title": "Watch Fulham vs Bournemouth: Live streams and TV channels",
-        "source": "FourFourTwo",
-        "feedId": "fourfourtwo",
-        "domain": "fourfourtwo.com",
-        "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-bournemouth-premier-league-2026-27",
-        "video": false,
-        "summary": "Here's how to watch Fulham vs Bournemouth online from anywhere in the world as the Premier League's form team travel to Craven Cottage.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/wUqHqmuhcUiPPk4QKuPexM-1920-80.jpg",
-        "pubDate": "2026-11-28T11:45:00.000Z"
       },
       {
         "id": "art-0ff947ead625",
@@ -54415,7 +54275,7 @@
     ]
   },
   "sport-fishing": {
-    "updatedAt": "2026-11-29T12:47:53.636Z",
+    "updatedAt": "2026-11-29T13:09:32.153Z",
     "results": [
       {
         "feedId": "fishing-world",
@@ -54442,10 +54302,64 @@
         "count": 10
       },
       {
+        "feedId": "wired2fish",
+        "name": "Wired2Fish",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "salt-strong",
+        "name": "Salt Strong",
+        "ok": true,
+        "count": 10
+      },
+      {
+        "feedId": "kayak-angler",
+        "name": "Kayak Angler",
+        "ok": true,
+        "count": 9
+      },
+      {
+        "feedId": "sea-angler",
+        "name": "Sea Angler",
+        "ok": true,
+        "count": 18
+      },
+      {
+        "feedId": "hooked-up",
+        "name": "Hooked Up Magazine",
+        "ok": true,
+        "count": 10
+      },
+      {
+        "feedId": "troutbitten",
+        "name": "Troutbitten",
+        "ok": true,
+        "count": 10
+      },
+      {
+        "feedId": "gink-and-gasoline",
+        "name": "Gink & Gasoline",
+        "ok": true,
+        "count": 5
+      },
+      {
         "feedId": "vfa-vic",
         "name": "Victorian Fisheries Authority",
         "ok": true,
-        "count": 4
+        "count": 8
+      },
+      {
+        "feedId": "victoria-fishing",
+        "name": "Victoria Fishing",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "port-phillip-fishing",
+        "name": "Port Phillip Fishing",
+        "ok": true,
+        "count": 5
       },
       {
         "feedId": "outdoor-life-fishing",
@@ -54460,33 +54374,77 @@
         "count": 8
       },
       {
-        "feedId": "meateater-fishing",
-        "name": "MeatEater Fishing",
+        "feedId": "in-fisherman",
+        "name": "In-Fisherman",
+        "ok": true,
+        "count": 7
+      },
+      {
+        "feedId": "fly-fisherman",
+        "name": "Fly Fisherman",
         "ok": true,
         "count": 8
       },
       {
-        "feedId": "fishing-booker",
-        "name": "FishingBooker",
+        "feedId": "midcurrent",
+        "name": "MidCurrent",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "bassmaster",
+        "name": "Bassmaster",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "florida-sportsman",
+        "name": "Florida Sportsman",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "marlin-magazine",
+        "name": "Marlin",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "fishing-knots",
+        "name": "Fishing Knots & Rigging",
         "ok": true,
         "count": 8
       }
     ],
     "articles": [
       {
-        "id": "art-1c719e6d5ab9",
-        "title": "How to Go Fishing for Tiger Shark: The Complete Guide",
-        "source": "FishingBooker",
-        "feedId": "fishing-booker",
-        "domain": "fishingbooker.com",
-        "url": "https://fishingbooker.com/blog/tiger-shark-fishing/",
+        "id": "art-51805c0e8fd0",
+        "title": "Lowcountry Meets The Louisiana Marsh",
+        "source": "Gink & Gasoline",
+        "feedId": "gink-and-gasoline",
+        "domain": "ginkandgasoline.com",
+        "url": "https://www.ginkandgasoline.com/saltwater-fly-fishing/lowcountry-meets-the-louisiana-marsh/",
         "video": false,
-        "summary": "How to Go Fishing for Tiger Shark: The Complete Guide FishingBooker",
+        "summary": "By Owen Plair I could see this monster redfish laid up, just waiting for a fly. As a full-time redfish guide in South Carolina, over the years it has been kind of hard for me to justify spending money to travel and fish the Louisiana marsh for a species I spen",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-28T21:49:50.000Z",
-        "publisherUrl": "https://fishingbooker.com/blog/tiger-shark-fishing/"
+        "pubDate": "2026-11-29T08:58:23.000Z"
+      },
+      {
+        "id": "art-0a1e8a622ae5",
+        "title": "One Nation support surges in Victoria, as the state turns conservative - ABC News & Headlines – Australian Broadcasting Corporation",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "feedId": "victoria-fishing",
+        "domain": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-11-29/one-nation-victoria-state-election-performance/107436414",
+        "video": false,
+        "summary": "One Nation support surges in Victoria, as the state turns conservative ABC News & Headlines – Australian Broadcasting Corporation",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-29T03:06:49.000Z",
+        "publisherUrl": "https://www.abc.net.au/news/2026-11-29/one-nation-victoria-state-election-performance/107436414"
       },
       {
         "id": "art-7d77b52d1596",
@@ -54504,6 +54462,64 @@
         "publisherUrl": "https://www.outdoorlife.com/fishing/thanksgiving-fishing-trip/"
       },
       {
+        "id": "art-a019a333f2d8",
+        "title": "My love/hate relationship with technology",
+        "source": "Bassmaster",
+        "feedId": "bassmaster",
+        "domain": "bassmaster.com",
+        "url": "https://www.bassmaster.com/column/john-cox/my-love-hate-relationship-with-technology/",
+        "video": false,
+        "summary": "My love/hate relationship with technology Bassmaster",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-28T13:28:16.000Z",
+        "publisherUrl": "https://www.bassmaster.com/column/john-cox/my-love-hate-relationship-with-technology/"
+      },
+      {
+        "id": "art-85dbb0e9fc7c",
+        "title": "Fly Fishing: 3 Great Times to Fish Streamers",
+        "source": "Gink & Gasoline",
+        "feedId": "gink-and-gasoline",
+        "domain": "ginkandgasoline.com",
+        "url": "https://www.ginkandgasoline.com/fly-fishing-tips-technique/fly-fishing-3-great-times-to-fish-streamers/",
+        "video": false,
+        "summary": "I fell in love with streamer fishing the very first time I cast one. All it took was me bringing one trout to the net on a size 6 white Zonker, and I was hooked. I'll never forget that beautiful 15\" wild rainbow trout, that I caught and released on a ten foot ",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-28T08:58:23.000Z"
+      },
+      {
+        "id": "art-543b78aa1d4d",
+        "title": "What Winter Carp Eat: Flies for Midges and Cold-Killed Forage",
+        "source": "Midcurrent",
+        "feedId": "midcurrent",
+        "domain": "midcurrent.com",
+        "url": "https://midcurrent.com/v2/what-winter-carp-eat-flies-for-midges-and-cold-killed-forage/",
+        "video": false,
+        "summary": "What Winter Carp Eat: Flies for Midges and Cold-Killed Forage Midcurrent",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T20:04:59.000Z",
+        "publisherUrl": "https://midcurrent.com/v2/what-winter-carp-eat-flies-for-midges-and-cold-killed-forage/"
+      },
+      {
+        "id": "art-318ccaf1a84f",
+        "title": "Nearly 20-Pound Brown Trout Caught-And-Released By Angler Fishing From Shore",
+        "source": "Wired2Fish",
+        "feedId": "wired2fish",
+        "domain": "wired2fish.com",
+        "url": "https://www.wired2fish.com/news/nearly-20-pound-brown-trout-caught-and-released-by-angler-fishing-from-shore",
+        "video": false,
+        "summary": "It was a little chilly the morning of November 17 near Racine, Wisconsin. The wind was blowing hard off Lake Michigan on that bright, sunny day with temperatures in the 40s. David Yamada walked along casting from a concrete lake wall. It’s a breakwall near whe",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T15:00:00.000Z"
+      },
+      {
         "id": "art-da2c710fb9d9",
         "title": "Salt-Proof Gifts: Four Pelican Cases for the Angler on Your List",
         "source": "Salt Water Sportsman",
@@ -54516,6 +54532,50 @@
         "section": "Pelican R40 Personal Utility Ruck Case Courtesy Pelican Products BUY THIS GIFT",
         "imageUrl": "https://www.saltwatersportsman.com/wp-content/uploads/2026/11/SWS1126-Pelican-0019-scaled.jpg?w=683",
         "pubDate": "2026-11-27T14:00:00.000Z"
+      },
+      {
+        "id": "art-4dcd2a5d85de",
+        "title": "Ike’s home run career",
+        "source": "Bassmaster",
+        "feedId": "bassmaster",
+        "domain": "bassmaster.com",
+        "url": "https://www.bassmaster.com/column/curtis-niedermier/ikes-home-run-career/",
+        "video": false,
+        "summary": "Ike’s home run career Bassmaster",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T13:57:38.000Z",
+        "publisherUrl": "https://www.bassmaster.com/column/curtis-niedermier/ikes-home-run-career/"
+      },
+      {
+        "id": "art-9eb2fadcfd22",
+        "title": "Concealing your Profile to Catch more fish",
+        "source": "Gink & Gasoline",
+        "feedId": "gink-and-gasoline",
+        "domain": "ginkandgasoline.com",
+        "url": "https://www.ginkandgasoline.com/fly-fishing-tips-technique/concealing-your-profile-to-catch-more-fish/",
+        "video": false,
+        "summary": "Sometimes its not enough wearing earthy tone colored clothing or even camouflage to keep a smart wily trout from spotting you. Most of the time, movement and your profile tips educated trout off. When the opportunity presents itself for you to use the natural ",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T08:58:32.000Z"
+      },
+      {
+        "id": "art-8ff387c0bd16",
+        "title": "MONSTER 10KG SNAPPER | SNAPPER FISHING | PORT PHILLIP #snapperfishing #snapper - YouTube",
+        "source": "YouTube",
+        "feedId": "port-phillip-fishing",
+        "domain": "youtu.be",
+        "url": "https://youtu.be/ZREE92TEcF4?si=IFNCeSodNnEW2wm1",
+        "video": false,
+        "summary": "MONSTER 10KG SNAPPER | SNAPPER FISHING | PORT PHILLIP #snapperfishing #snapper YouTube",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T06:00:08.000Z",
+        "publisherUrl": "https://youtu.be/ZREE92TEcF4?si=IFNCeSodNnEW2wm1"
       },
       {
         "id": "art-f127f4bbc268",
@@ -54588,6 +54648,93 @@
         "pubDate": "2026-11-26T21:24:19.000Z"
       },
       {
+        "id": "art-d14607fa4648",
+        "title": "New Gar Record Set In Surprising State",
+        "source": "Wired2Fish",
+        "feedId": "wired2fish",
+        "domain": "wired2fish.com",
+        "url": "https://www.wired2fish.com/news/new-gar-record-set-in-surprising-state",
+        "video": false,
+        "summary": "A Minnesota angler landed a fish that is now listed among the state’s most impressive catches. Alejanaro Garcia of Richfield, Minnesota, caught a massive 54-inch longnose gar from the Mississippi River in Winona County on Sept. 6, 2026, setting a new Minnesota",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://www.wired2fish.com/wp-content/uploads/2026/11/longnose-gar-Georgia-Aquarium-wikipedia.webp",
+        "pubDate": "2026-11-26T15:00:00.000Z"
+      },
+      {
+        "id": "art-8a406663491f",
+        "title": "Tasmania's wild fishers pay the price for salmon farming’s antibiotic use - https://thepoint.com.au/",
+        "source": "https://thepoint.com.au/",
+        "feedId": "victoria-fishing",
+        "domain": "thepoint.com.au",
+        "url": "https://thepoint.com.au/new/tasmania-salmon-farm-antibiotic-use-closes-key-fishing-grounds",
+        "video": false,
+        "summary": "Tasmania's wild fishers pay the price for salmon farming’s antibiotic use https://thepoint.com.au/",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-26T14:04:56.000Z",
+        "publisherUrl": "https://thepoint.com.au/new/tasmania-salmon-farm-antibiotic-use-closes-key-fishing-grounds"
+      },
+      {
+        "id": "art-8386a3e19bb6",
+        "title": "Alice’s Angle: December",
+        "source": "Gink & Gasoline",
+        "feedId": "gink-and-gasoline",
+        "domain": "ginkandgasoline.com",
+        "url": "https://www.ginkandgasoline.com/fly-fishing-tips-technique/alices-angle-december/",
+        "video": false,
+        "summary": "By: Alice Tesar December, the mountain slopes are open to skiers and the rivers are practically void of anglers. Not only is hitting the river an excuse to escape holiday guests but it can also be quite productive if you’re willing to endure the cold factor. I",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-26T08:58:23.000Z"
+      },
+      {
+        "id": "art-58784ec4c4e6",
+        "title": "Ask MidCurrent: Is Fall Fly Fishing Really that Complicated?",
+        "source": "Midcurrent",
+        "feedId": "midcurrent",
+        "domain": "midcurrent.com",
+        "url": "https://midcurrent.com/v2/ask-midcurrent-is-fall-fishing-really-that-great/",
+        "video": false,
+        "summary": "Ask MidCurrent: Is Fall Fly Fishing Really that Complicated? Midcurrent",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-26T08:00:00.000Z",
+        "publisherUrl": "https://midcurrent.com/v2/ask-midcurrent-is-fall-fishing-really-that-great/"
+      },
+      {
+        "id": "art-0914f9207ef0",
+        "title": "Sinkers and Drifters — Beyond the Weight of the Fly (VIDEO)",
+        "source": "Troutbitten",
+        "feedId": "troutbitten",
+        "domain": "troutbitten.com",
+        "url": "https://troutbitten.com/2026/11/25/sinkers-and-drifters-beyond-the-weight-of-the-fly-video/",
+        "video": false,
+        "summary": "Some flies are built to sink, while others are built to drift. Understanding the difference can change the way you fish. The sinkers and drifters concept applies to nymphs, streamers, split shot, tippet and even leaders. Continue reading Sinkers and Drifters —",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://troutbitten.com/wp-content/uploads/2026/11/Troutbitten-Sinkers-and-Drifters-Video-Cover2-1-860x484.jpg",
+        "pubDate": "2026-11-25T23:41:35.000Z"
+      },
+      {
+        "id": "art-e0b0d3fc2d4f",
+        "title": "Coast Guard Reports Lowest-Ever Three-Year Fatality Figures",
+        "source": "In-Fisherman",
+        "feedId": "in-fisherman",
+        "domain": "in-fisherman.com",
+        "url": "https://www.in-fisherman.com/editorial/coast-guard-fatality-figures/564575",
+        "video": false,
+        "summary": "Coast Guard Reports Lowest-Ever Three-Year Fatality Figures In-Fisherman",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T22:04:15.000Z",
+        "publisherUrl": "https://www.in-fisherman.com/editorial/coast-guard-fatality-figures/564575"
+      },
+      {
         "id": "art-3c168eca2fe6",
         "title": "8 Wild Fish and Game Recipes to Recreate the First Thanksgiving Dinner - Outdoor Life",
         "source": "Outdoor Life",
@@ -54603,19 +54750,106 @@
         "publisherUrl": "https://www.outdoorlife.com/hunting/wild-game-thanksgiving-recipes/"
       },
       {
-        "id": "art-fa7f55c66d86",
-        "title": "Atlantic Red Snapper Season Returns for December 2026, and Florida's Gulf Season Stays Open",
-        "source": "FishingBooker",
-        "feedId": "fishing-booker",
-        "domain": "fishingbooker.com",
-        "url": "https://fishingbooker.com/blog/red-snapper-season-returns-for-december-2026/",
+        "id": "art-6bb9b5ee6547",
+        "title": "2026 Bassmaster Thanksgiving feast of 1980s bass fishing!",
+        "source": "Bassmaster",
+        "feedId": "bassmaster",
+        "domain": "bassmaster.com",
+        "url": "https://www.bassmaster.com/news/2026-bassmaster-thanksgiving-feast-of-1980s-bass-fishing/",
         "video": false,
-        "summary": "Atlantic Red Snapper Season Returns for December 2026, and Florida's Gulf Season Stays Open FishingBooker",
+        "summary": "2026 Bassmaster Thanksgiving feast of 1980s bass fishing! Bassmaster",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-25T14:03:06.000Z",
-        "publisherUrl": "https://fishingbooker.com/blog/red-snapper-season-returns-for-december-2026/"
+        "pubDate": "2026-11-25T17:22:30.000Z",
+        "publisherUrl": "https://www.bassmaster.com/news/2026-bassmaster-thanksgiving-feast-of-1980s-bass-fishing/"
+      },
+      {
+        "id": "art-5831e48c570a",
+        "title": "Day on the Lake: Gerald Swindle",
+        "source": "Bassmaster",
+        "feedId": "bassmaster",
+        "domain": "bassmaster.com",
+        "url": "https://www.bassmaster.com/elite/news/day-on-the-lake-gerald-swindle/",
+        "video": false,
+        "summary": "Day on the Lake: Gerald Swindle Bassmaster",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T14:41:30.000Z",
+        "publisherUrl": "https://www.bassmaster.com/elite/news/day-on-the-lake-gerald-swindle/"
+      },
+      {
+        "id": "art-d84968a7b5ed",
+        "title": "Friends close, enemies closer",
+        "source": "Bassmaster",
+        "feedId": "bassmaster",
+        "domain": "bassmaster.com",
+        "url": "https://www.bassmaster.com/column/bernie-schultz/friends-close-enemies-closer/",
+        "video": false,
+        "summary": "Friends close, enemies closer Bassmaster",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T14:40:44.000Z",
+        "publisherUrl": "https://www.bassmaster.com/column/bernie-schultz/friends-close-enemies-closer/"
+      },
+      {
+        "id": "art-8d5f5f309a0e",
+        "title": "World’s Best Places To Fish: Everglades, Florida",
+        "source": "Kayak Angler",
+        "feedId": "kayak-angler",
+        "domain": "kayakanglermag.com",
+        "url": "https://kayakanglermag.com/stories/features/everglades-best-places-to-fish/",
+        "video": false,
+        "summary": "As a northerner surrounded by snow and ice all winter, when Vibe asked me to travel to the Everglades to shoot promo footage of the Shearwater 125 kayak, I did not hesitate. World’s Best Places To Fish: Everglades, Florida Target species // Tarpon, Snook Angle",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T12:15:49.000Z"
+      },
+      {
+        "id": "art-091cdb1e1e6a",
+        "title": "Fly Fisherman's Loop to Loop Podcast, Season 1, Episode 43: Russ Collins",
+        "source": "Fly Fisherman",
+        "feedId": "fly-fisherman",
+        "domain": "flyfisherman.com",
+        "url": "https://www.flyfisherman.com/editorial/looptoloop-podcast-s1e43/564438",
+        "video": false,
+        "summary": "Fly Fisherman's Loop to Loop Podcast, Season 1, Episode 43: Russ Collins Fly Fisherman",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T12:04:27.000Z",
+        "publisherUrl": "https://www.flyfisherman.com/editorial/looptoloop-podcast-s1e43/564438"
+      },
+      {
+        "id": "art-79ee1a57b8a3",
+        "title": "Chad Hoover hopes to revolutionize kayak fishing industry with new customizable kayak",
+        "source": "Kayak Angler",
+        "feedId": "kayak-angler",
+        "domain": "kayakanglermag.com",
+        "url": "https://kayakanglermag.com/stories/news-events/chad-hoover-customizable-kayak/",
+        "video": false,
+        "summary": "For all the anglers tired of paying for kayaks full of accessories that they never even use, Chad Hoover is designing a solution just for you. Hoover is creating a more affordable, customizable kayak, and he’s asking the kayak angling community for help in the",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T12:00:24.000Z"
+      },
+      {
+        "id": "art-2442c889fa89",
+        "title": "A Time to Be Thankful: More Than Just Fishing",
+        "source": "Wired2Fish",
+        "feedId": "wired2fish",
+        "domain": "wired2fish.com",
+        "url": "https://www.wired2fish.com/opinions-philosophies/a-time-to-be-thankful-more-than-just-fishing",
+        "video": false,
+        "summary": "As anglers, it’s easy to spend much of our time looking ahead. We’re thinking about the next fishing trip, scouting a new lake, dreaming about a personal best, or adding another bait to an already crowded tackle box. There’s always another season to prepare fo",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T12:00:00.000Z"
       },
       {
         "id": "art-daf15c92172e",
@@ -54632,19 +54866,18 @@
         "pubDate": "2026-11-25T09:59:16.000Z"
       },
       {
-        "id": "art-56c0cc2ec10d",
-        "title": "Red Snapper Season 2026: All You Need to Know [VIDEO]",
-        "source": "FishingBooker",
-        "feedId": "fishing-booker",
-        "domain": "fishingbooker.com",
-        "url": "https://fishingbooker.com/blog/red-snapper-season/",
+        "id": "art-13d8a1d1c67d",
+        "title": "A thought about bonefish flies",
+        "source": "Gink & Gasoline",
+        "feedId": "gink-and-gasoline",
+        "domain": "ginkandgasoline.com",
+        "url": "https://www.ginkandgasoline.com/gink-gasoline-fly-patterns/a-thought-about-bonefish-flies/",
         "video": false,
-        "summary": "Red Snapper Season 2026: All You Need to Know [VIDEO] FishingBooker",
+        "summary": "John Byron I think we’re seeing bonefish flies all wrong. We look at them from the beam most times, side view. Or directly from the bow, dead on the front of the fly. But that’s not the bonefish’s view. The properly presented bonefish fly is viewed by its inte",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-25T08:00:00.000Z",
-        "publisherUrl": "https://fishingbooker.com/blog/red-snapper-season/"
+        "pubDate": "2026-11-25T08:58:29.000Z"
       },
       {
         "id": "art-396c8cac2d07",
@@ -54660,6 +54893,20 @@
         "imageUrl": "",
         "pubDate": "2026-11-24T22:02:34.000Z",
         "publisherUrl": "https://www.outdoorlife.com/survival/the-6-best-survival-movies-of-all-time-plus-2-we-hate/"
+      },
+      {
+        "id": "art-8c1cade76974",
+        "title": "Winners of the Coastal Layer 1/4 Zip Shirt from AFTCO!",
+        "source": "Wired2Fish",
+        "feedId": "wired2fish",
+        "domain": "wired2fish.com",
+        "url": "https://www.wired2fish.com/giveaways/win-a-coastal-layer-1-4-zip-shirt-from-aftco",
+        "video": false,
+        "summary": "The AFTCO giveaway has ended: Were you one of the lucky winners? Congratulations to our winners below! We’ll be reaching out to you so we can get your gear headed your way! Thanks for entering! As always, keep an eye out for more weekly giveaways from Wired2fi",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://www.wired2fish.com/wp-content/uploads/2026/11/AFTCO-Coastal-Zip.webp",
+        "pubDate": "2026-11-24T15:39:01.000Z"
       },
       {
         "id": "art-7ac2458ba04e",
@@ -54691,6 +54938,20 @@
         "pubDate": "2026-11-24T15:00:25.000Z"
       },
       {
+        "id": "art-c3f74f585f5e",
+        "title": "Angler Catches Giant 32-Inch Brown Trout Fishing From Shoreline",
+        "source": "Wired2Fish",
+        "feedId": "wired2fish",
+        "domain": "wired2fish.com",
+        "url": "https://www.wired2fish.com/news/angler-catches-giant-32-inch-brown-trout-fishing-from-shoreline",
+        "video": false,
+        "summary": "They’d been fishing most of that rainy cool November 3 day without much luck. Brandyn Steeger and his buddy John Ortiz were targeting salmon migrating out of Lake Michigan and into the Milwaukee River to spawn. Mixed with the salmon were autumn-run brown trout",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-24T15:00:00.000Z"
+      },
+      {
         "id": "art-73d395a5908d",
         "title": "NorthCoast 365HT First Look: Triple-Yamaha Pilothouse With 527 Gallons of Canyon Range",
         "source": "On The Water",
@@ -54705,34 +54966,34 @@
         "pubDate": "2026-11-24T14:48:01.000Z"
       },
       {
-        "id": "art-e680e32def82",
-        "title": "Don't Be a Spot Pirate: How to Find Your Own Hunting Ground - MeatEater",
-        "source": "MeatEater",
-        "feedId": "meateater-fishing",
-        "domain": "themeateater.com",
-        "url": "https://www.themeateater.com/hunt/big-game/dont-be-a-spot-pirate-how-to-find-your-own-hunting-ground",
+        "id": "art-f42d36238e0d",
+        "title": "South Fork Flathead Bull Trout Face an Uncertain Future",
+        "source": "Fly Fisherman",
+        "feedId": "fly-fisherman",
+        "domain": "flyfisherman.com",
+        "url": "https://www.flyfisherman.com/editorial/south-fork-flathead-bull-trout/564105",
         "video": false,
-        "summary": "Don't Be a Spot Pirate: How to Find Your Own Hunting Ground MeatEater",
+        "summary": "South Fork Flathead Bull Trout Face an Uncertain Future Fly Fisherman",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-24T08:00:00.000Z",
-        "publisherUrl": "https://www.themeateater.com/hunt/big-game/dont-be-a-spot-pirate-how-to-find-your-own-hunting-ground"
+        "pubDate": "2026-11-24T12:15:40.000Z",
+        "publisherUrl": "https://www.flyfisherman.com/editorial/south-fork-flathead-bull-trout/564105"
       },
       {
-        "id": "art-b4fb78ffe981",
-        "title": "Maryland Serial Poacher Busted with 32 Homemade Explosive Devices - MeatEater",
-        "source": "MeatEater",
-        "feedId": "meateater-fishing",
-        "domain": "themeateater.com",
-        "url": "https://www.themeateater.com/conservation/wildlife-management/maryland-serial-poacher-busted-with-32-homemade-explosive-devices",
+        "id": "art-0b3d7ce95d42",
+        "title": "Record illegal fishing bust in northern waters - News24",
+        "source": "News24",
+        "feedId": "victoria-fishing",
+        "domain": "news24.com.au",
+        "url": "https://www.news24.com.au/national/crime/border-force-claims-recordbreaking-illegal-fishing-bust-in-northern-waters/news-story/e6b392205eeecbe0c1fe15e577429cc8",
         "video": false,
-        "summary": "Maryland Serial Poacher Busted with 32 Homemade Explosive Devices MeatEater",
+        "summary": "Record illegal fishing bust in northern waters News24",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-24T08:00:00.000Z",
-        "publisherUrl": "https://www.themeateater.com/conservation/wildlife-management/maryland-serial-poacher-busted-with-32-homemade-explosive-devices"
+        "pubDate": "2026-11-24T09:25:38.000Z",
+        "publisherUrl": "https://www.news24.com.au/national/crime/border-force-claims-recordbreaking-illegal-fishing-bust-in-northern-waters/news-story/e6b392205eeecbe0c1fe15e577429cc8"
       },
       {
         "id": "art-d1cf4f6ce8fc",
@@ -54765,19 +55026,75 @@
         "publisherUrl": "https://shop.fieldandstream.com/products/primos-hook-hunter-turkey-call-2-in-hooks-w-ghost-cut"
       },
       {
-        "id": "art-7bb97e2011e3",
-        "title": "Pennsylvania Hunter Overcomes Eye Injury to Take 14-Pointer With Modified Bow - MeatEater",
-        "source": "MeatEater",
-        "feedId": "meateater-fishing",
-        "domain": "themeateater.com",
-        "url": "https://www.themeateater.com/wired-to-hunt/whitetail-hunting/pennsylvania-hunter-overcomes-eye-injury-to-take-14-pointer-with-modified-bow",
+        "id": "art-92ec9b559569",
+        "title": "Daiwa BGSW & BG Bluewater Review",
+        "source": "Hooked Up Magazine",
+        "feedId": "hooked-up",
+        "domain": "hookedupmagazine.com.au",
+        "url": "https://hookedupmagazine.com.au/reviews/daiwa-bgsw-bg-bluewater-review/",
         "video": false,
-        "summary": "Pennsylvania Hunter Overcomes Eye Injury to Take 14-Pointer With Modified Bow MeatEater",
+        "summary": "In the case of Port Phillip Bay or Western Port, where snapper is an enormous fishery with huge participation, 98% of anglers would be using bait. Yet rod development for this technique, and a species whose following dwarfs bream, barra, bass or cod, has seen ",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hookedupmagazine.com.au/wp-content/uploads/2026/11/daiwa-bgsw-bg-bluewater-snapper-outfit.jpg",
+        "pubDate": "2026-11-24T04:02:02.000Z"
+      },
+      {
+        "id": "art-a5a456d71043",
+        "title": "Black Magic Telescopic Net Review",
+        "source": "Hooked Up Magazine",
+        "feedId": "hooked-up",
+        "domain": "hookedupmagazine.com.au",
+        "url": "https://hookedupmagazine.com.au/reviews/black-magic-telescopic-net-review/",
+        "video": false,
+        "summary": "There’s no getting around it: landing nets are a pain to store on a boat. Given unlimited space, most of us would choose the biggest, strongest net we could find, but whether I’m fishing from my six-metre Edencraft or my centre console, a big net is always som",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hookedupmagazine.com.au/wp-content/uploads/2026/11/black-magic-telescopic-net-landing-snapper.jpg",
+        "pubDate": "2026-11-24T03:52:02.000Z"
+      },
+      {
+        "id": "art-524aec0833d5",
+        "title": "Shimano Twin Power XD FB Review",
+        "source": "Hooked Up Magazine",
+        "feedId": "hooked-up",
+        "domain": "hookedupmagazine.com.au",
+        "url": "https://hookedupmagazine.com.au/reviews/shimano-twin-power-xd-fb-review/",
+        "video": false,
+        "summary": "By Remi Hagge Shimano’s new Twin Power XD FB range has arrived and it’s turning heads for all the right reasons. Marketed as a lighter, more responsive blend of sensitivity and power, this series moves away from the traditional solid body design. Instead, Shim",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hookedupmagazine.com.au/wp-content/uploads/2026/11/shimano-twin-power-xd-fb-lake-borumba-bass.jpg",
+        "pubDate": "2026-11-24T03:42:02.000Z"
+      },
+      {
+        "id": "art-23ca93c2c918",
+        "title": "Fly Fisherman Throwback: Autumn's Bounty",
+        "source": "Fly Fisherman",
+        "feedId": "fly-fisherman",
+        "domain": "flyfisherman.com",
+        "url": "https://www.flyfisherman.com/editorial/fall-trout-fishing-flyfisherman-throwback/564333",
+        "video": false,
+        "summary": "Fly Fisherman Throwback: Autumn's Bounty Fly Fisherman",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-24T00:00:15.000Z",
-        "publisherUrl": "https://www.themeateater.com/wired-to-hunt/whitetail-hunting/pennsylvania-hunter-overcomes-eye-injury-to-take-14-pointer-with-modified-bow"
+        "pubDate": "2026-11-24T03:33:44.000Z",
+        "publisherUrl": "https://www.flyfisherman.com/editorial/fall-trout-fishing-flyfisherman-throwback/564333"
+      },
+      {
+        "id": "art-8bb8a1465d32",
+        "title": "Viper Pro Series 3 Way Rod Rack Review",
+        "source": "Hooked Up Magazine",
+        "feedId": "hooked-up",
+        "domain": "hookedupmagazine.com.au",
+        "url": "https://hookedupmagazine.com.au/reviews/viper-pro-series-3-way-rod-rack-review/",
+        "video": false,
+        "summary": "When it comes to bait fishing offshore, rod position is critical. Many boats are fitted with gunwale rod holders designed primarily for trolling, but they are often completely wrong for presenting dead baits. For anglers targeting snapper, gummy sharks and whi",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hookedupmagazine.com.au/wp-content/uploads/2026/11/viper-pro-series-3-way-rod-rack-bait-rods.jpg",
+        "pubDate": "2026-11-24T03:32:02.000Z"
       },
       {
         "id": "art-8f4c0798956a",
@@ -54794,6 +55111,21 @@
         "pubDate": "2026-11-23T22:43:28.000Z"
       },
       {
+        "id": "art-fd7acf88c435",
+        "title": "200 million crabs gather in Chilean waters. What they do next has never been filmed before - BBC Wildlife Magazine",
+        "source": "BBC Wildlife Magazine",
+        "feedId": "port-phillip-fishing",
+        "domain": "discoverwildlife.com",
+        "url": "https://www.discoverwildlife.com/tv/porcelain-crab-gathering-blue-planet-iii",
+        "video": false,
+        "summary": "200 million crabs gather in Chilean waters. What they do next has never been filmed before BBC Wildlife Magazine",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-23T15:49:51.000Z",
+        "publisherUrl": "https://www.discoverwildlife.com/tv/porcelain-crab-gathering-blue-planet-iii"
+      },
+      {
         "id": "art-062e8a2dcd84",
         "title": "Pelagic Paradise Along Florida’s Treasure Coast",
         "source": "Salt Water Sportsman",
@@ -54808,76 +55140,77 @@
         "pubDate": "2026-11-23T14:00:00.000Z"
       },
       {
-        "id": "art-b2013d684e5c",
-        "title": "Nunavut | Cod Heaven and Sled Dogs - MeatEater",
-        "source": "MeatEater",
-        "feedId": "meateater-fishing",
-        "domain": "themeateater.com",
-        "url": "https://www.themeateater.com/shows/meateater/season-14/cod-heaven-and-sled-dogs",
+        "id": "art-7e2b5aa764dc",
+        "title": "Why experienced anglers stop improving – and how to start moving forward again",
+        "source": "Sea Angler",
+        "feedId": "sea-angler",
+        "domain": "seaangler.co.uk",
+        "url": "https://www.seaangler.co.uk/fishing-news/has-your-fishing-plateaued/",
         "video": false,
-        "summary": "Nunavut | Cod Heaven and Sled Dogs MeatEater",
+        "summary": "You’ve been fishing for years, know your favourite marks inside out and have tackle and tactics you trust. Yet somehow your catches aren’t improving. If you’ve reached a plateau, the answer isn’t necessarily more knowledge, better tackle or more time on the wa",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://www.seaangler.co.uk/wp-content/uploads/sites/8/sea_angler_fishing_plateaued_featured_1200x968.jpg",
+        "pubDate": "2026-11-23T10:44:34.000Z"
+      },
+      {
+        "id": "art-83685a8d6d49",
+        "title": "- Florida Sportsman",
+        "source": "Florida Sportsman",
+        "feedId": "florida-sportsman",
+        "domain": "floridasportsman.com",
+        "url": "https://www.floridasportsman.com/video_iframev10.aspx?vid=545204&autoplay=true&video-player-id=143797&playerLocation=default&playerType=default",
+        "video": false,
+        "summary": "Florida Sportsman",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-22T08:00:00.000Z",
-        "publisherUrl": "https://www.themeateater.com/shows/meateater/season-14/cod-heaven-and-sled-dogs"
+        "pubDate": "2026-11-23T01:44:25.000Z",
+        "publisherUrl": "https://www.floridasportsman.com/video_iframev10.aspx?vid=545204&autoplay=true&video-player-id=143797&playerLocation=default&playerType=default"
       },
       {
-        "id": "art-77a7d9539c92",
-        "title": "PHD Delta Wing",
-        "source": "Fishing World",
-        "feedId": "fishing-world",
-        "domain": "fishingworld.com.au",
-        "url": "https://fishingworld.com.au/gear/phd-delta-wing/",
+        "id": "art-cd8206af6aac",
+        "title": "PODCAST: Fly Casting Fundamentals and Failures – S21, Ep7 (VIDEO and AUDIO)",
+        "source": "Troutbitten",
+        "feedId": "troutbitten",
+        "domain": "troutbitten.com",
+        "url": "https://troutbitten.com/2026/11/22/podcast-fly-casting-fundamentals-and-failures-s21-ep7-video-and-audio/",
         "video": false,
-        "summary": "IN this day and age it there are so many types of lures on the market. On some occasions manufacturers look at how a single lure can be versatile for a range of species. On the other hand there are lures specifically engineered to target a species and even to ",
+        "summary": "A good day of fishing almost always comes down to casting. So does a bad day of fishing. Without good form and accuracy, you wear down and become physically tired. You’re frustrated by the snags and tangles that come with bad casts . And you walk away knowing ",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://troutbitten.com/wp-content/uploads/2026/11/TB-Podcast-S21-Ep7-1-860x484.jpg",
+        "pubDate": "2026-11-22T23:48:40.000Z"
+      },
+      {
+        "id": "art-24a4fe5b095f",
+        "title": "Wild and windy morning forecast for south-east Australia - News24",
+        "source": "News24",
+        "feedId": "victoria-fishing",
+        "domain": "news24.com.au",
+        "url": "https://www.news24.com.au/news/weather/wild-and-windy-morning-forecast-for-victoria-tasmania-and-new-south-wales-with-warnings-of-destruction-issued/news-story/23fef1b46ef3682ddf988479c6f91184",
+        "video": false,
+        "summary": "Wild and windy morning forecast for south-east Australia News24",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-22T07:16:06.000Z"
+        "pubDate": "2026-11-22T18:01:16.000Z",
+        "publisherUrl": "https://www.news24.com.au/news/weather/wild-and-windy-morning-forecast-for-victoria-tasmania-and-new-south-wales-with-warnings-of-destruction-issued/news-story/23fef1b46ef3682ddf988479c6f91184"
       },
       {
-        "id": "art-36fac97697f2",
-        "title": "OTIS Eye Wear review",
-        "source": "Fishing World",
-        "feedId": "fishing-world",
-        "domain": "fishingworld.com.au",
-        "url": "https://fishingworld.com.au/gear/product-reviews/otis-eye-wear-review/",
+        "id": "art-a00340b31c58",
+        "title": "High-seas chase allegedly nets one of Australia’s largest illegal fishing busts - NT News",
+        "source": "NT News",
+        "feedId": "victoria-fishing",
+        "domain": "ntnews.com.au",
+        "url": "https://www.ntnews.com.au/news/australian-border-force-intercepts-foreign-vessel-in-arafura-sea-amid-historic-illegal-haul/news-story/d7fd425fe10431ff8c69e5e292a3d669",
         "video": false,
-        "summary": "OTIS Eyewear is a trusted Australian-owned business established in Yallingup, Western Australia. It has been in the business of creating high-performance, protective and aesthetic eyewear for over a quarter of a decade. Using mineral glass technology, it devel",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://fishingworld.com.au/wp-content/uploads/2026/11/IMG_4673-1600x1067.png",
-        "pubDate": "2026-11-22T07:09:30.000Z"
-      },
-      {
-        "id": "art-d37c3b78bccb",
-        "title": "Men's Clothing - Field & Stream",
-        "source": "Field & Stream",
-        "feedId": "field-stream-fishing",
-        "domain": "shop.fieldandstream.com",
-        "url": "https://shop.fieldandstream.com/collections/mens-clothing?page=20",
-        "video": false,
-        "summary": "Men's Clothing Field & Stream",
+        "summary": "High-seas chase allegedly nets one of Australia’s largest illegal fishing busts NT News",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-19T20:12:35.000Z",
-        "publisherUrl": "https://shop.fieldandstream.com/collections/mens-clothing?page=20"
-      },
-      {
-        "id": "art-d1ee8ef0e046",
-        "title": "Four Big-Game Fisheries to Target This Winter",
-        "source": "Salt Water Sportsman",
-        "feedId": "salt-water-sportsman",
-        "domain": "saltwatersportsman.com",
-        "url": "https://www.saltwatersportsman.com/howto/four-fisheries-to-target-big-game-this-winter/",
-        "video": false,
-        "summary": "From bluefins to blue sharks, these big-game fisheries turn on in winter. The post Four Big-Game Fisheries to Target This Winter appeared first on Salt Water Sportsman .",
-        "doi": "",
-        "section": "Destin deployed the first legal fish aggregating devices (FADs) in continental US waters—a jackpot for anglers targeting yellowfins and other pelagics. Jason Stemple",
-        "imageUrl": "https://www.saltwatersportsman.com/wp-content/uploads/2024/10/SWS1024-Winter-Bites-2.jpg?w=800",
-        "pubDate": "2026-11-19T19:31:35.000Z"
+        "pubDate": "2026-11-21T14:30:00.000Z",
+        "publisherUrl": "https://www.ntnews.com.au/news/australian-border-force-intercepts-foreign-vessel-in-arafura-sea-amid-historic-illegal-haul/news-story/d7fd425fe10431ff8c69e5e292a3d669"
       },
       {
         "id": "art-2f60f83bc596",
@@ -54894,47 +55227,34 @@
         "pubDate": "2026-11-19T15:03:31.000Z"
       },
       {
-        "id": "art-5dcd856b8739",
-        "title": "House Passes Bill to Give States Authority to Control Overabundant Cormorants",
-        "source": "On The Water",
-        "feedId": "on-the-water",
-        "domain": "onthewater.com",
-        "url": "https://onthewater.com/house-bill-to-give-states-more-authority-over-controlling-overabundant-cormorants",
+        "id": "art-b08321ab3e97",
+        "title": "Wreck of Australia’s first domestically built warship found after 128 years - Yahoo News New Zealand",
+        "source": "Yahoo News New Zealand",
+        "feedId": "victoria-fishing",
+        "domain": "nz.news.yahoo.com",
+        "url": "https://nz.news.yahoo.com/wreck-australia-first-domestically-built-060134538.html",
         "video": false,
-        "summary": "If you fish waters where cormorants have moved in by the hundreds (or thousands), you’ve probably questioned the effect they have on the species you like to target. The post House Passes Bill to Give States Authority to Control Overabundant Cormorants appeared",
+        "summary": "Wreck of Australia’s first domestically built warship found after 128 years Yahoo News New Zealand",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-19T13:58:28.000Z"
+        "pubDate": "2026-11-19T08:00:00.000Z",
+        "publisherUrl": "https://nz.news.yahoo.com/wreck-australia-first-domestically-built-060134538.html"
       },
       {
-        "id": "art-2fbf083bbd8a",
-        "title": "Completed consultation - vfa.vic.gov.au",
-        "source": "vfa.vic.gov.au",
-        "feedId": "vfa-vic",
-        "domain": "vfa.vic.gov.au",
-        "url": "https://vfa.vic.gov.au/operational-policy/fisheries-consultation/completed-consultation",
+        "id": "art-bd7ee91be92d",
+        "title": "One Rod, One Multi-Tool: Fishing with the Victorinox SwissTool Spirit MX Clip",
+        "source": "Florida Sportsman",
+        "feedId": "florida-sportsman",
+        "domain": "floridasportsman.com",
+        "url": "https://www.floridasportsman.com/videodetail/one-rod-one-multitool-fishing-with-the-victorinox-swisstool-spirit-mx-clip/394777/561534",
         "video": false,
-        "summary": "Completed consultation vfa.vic.gov.au",
+        "summary": "One Rod, One Multi-Tool: Fishing with the Victorinox SwissTool Spirit MX Clip Florida Sportsman",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-18T08:00:00.000Z",
-        "publisherUrl": "https://vfa.vic.gov.au/operational-policy/fisheries-consultation/completed-consultation"
-      },
-      {
-        "id": "art-1f4d54d09bec",
-        "title": "622-Pound New Jersey Swordfish Could Break a 62-Year-Old Record",
-        "source": "On The Water",
-        "feedId": "on-the-water",
-        "domain": "onthewater.com",
-        "url": "https://onthewater.com/622-pound-new-jersey-swordfish-could-break-a-62-year-old-record",
-        "video": false,
-        "summary": "If certified by New Jersey Fish & Wildlife, the giant broadbill will topple a state record that has stood since 1964. The post 622-Pound New Jersey Swordfish Could Break a 62-Year-Old Record appeared first on On The Water .",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-17T21:44:22.000Z"
+        "pubDate": "2026-11-17T23:28:46.000Z",
+        "publisherUrl": "https://www.floridasportsman.com/videodetail/one-rod-one-multitool-fishing-with-the-victorinox-swisstool-spirit-mx-clip/394777/561534"
       },
       {
         "id": "art-07eeae1f3bf2",
@@ -54951,75 +55271,19 @@
         "pubDate": "2026-11-17T15:52:45.000Z"
       },
       {
-        "id": "art-d3a1af96b288",
-        "title": "Depth Scout Online Fishing Maps, Reviewed - Field & Stream",
-        "source": "Field & Stream",
-        "feedId": "field-stream-fishing",
-        "domain": "fieldandstream.com",
-        "url": "https://fieldandstream.com/outdoor-gear/fishing-gear/all-fishing-gear-and-reviews/depth-scout-review",
+        "id": "art-49fd89e26681",
+        "title": "Man joined fugitive on Queensland 'fishing trip', court told - ABC News & Headlines – Australian Broadcasting Corporation",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "feedId": "victoria-fishing",
+        "domain": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-11-18/man-joined-fugitive-orijol-rukaj-on-qld-fishing-trip-court-told/107398222",
         "video": false,
-        "summary": "Depth Scout Online Fishing Maps, Reviewed Field & Stream",
+        "summary": "Man joined fugitive on Queensland 'fishing trip', court told ABC News & Headlines – Australian Broadcasting Corporation",
         "doi": "",
         "section": "",
         "imageUrl": "",
         "pubDate": "2026-11-17T08:00:00.000Z",
-        "publisherUrl": "https://fieldandstream.com/outdoor-gear/fishing-gear/all-fishing-gear-and-reviews/depth-scout-review"
-      },
-      {
-        "id": "art-f494ce5e43b0",
-        "title": "Stellar Winter Fishing at Texas’ Lower Laguna Madre",
-        "source": "Salt Water Sportsman",
-        "feedId": "salt-water-sportsman",
-        "domain": "saltwatersportsman.com",
-        "url": "https://www.saltwatersportsman.com/travel/winter-fishing-lower-laguna-madre/",
-        "video": false,
-        "summary": "Fly south for winter, to South Texas’ Lower Laguna Madre, where winter fishing means sight-fishing reds and trout and big snook, on fly and light tackle. The post Stellar Winter Fishing at Texas’ Lower Laguna Madre appeared first on Salt Water Sportsman .",
-        "doi": "",
-        "section": "With mild winter weather and outstanding inshore fishing, deep South Texas is a good option for a winter getaway. Danno Wise",
-        "imageUrl": "https://www.saltwatersportsman.com/wp-content/uploads/2026/11/Big_red.jpg?w=800",
-        "pubDate": "2026-11-16T16:07:02.000Z"
-      },
-      {
-        "id": "art-33e862838c18",
-        "title": "Everglades 437CX",
-        "source": "Salt Water Sportsman",
-        "feedId": "salt-water-sportsman",
-        "domain": "saltwatersportsman.com",
-        "url": "https://www.saltwatersportsman.com/boats/everglades-437cx/",
-        "video": false,
-        "summary": "This powerful and capable crossover cabin boat can fish offshore as well as it can cruise, entertain, and overnight. The post Everglades 437CX appeared first on Salt Water Sportsman .",
-        "doi": "",
-        "section": "The 437CX’s wave-taming deep-V design is built with Everglades rugged RAMCAP construction. Courtesy Everglades Boats",
-        "imageUrl": "https://www.saltwatersportsman.com/wp-content/uploads/2026/10/SWS1026-Everglades-437-1.jpg?w=800",
-        "pubDate": "2026-11-16T14:00:00.000Z"
-      },
-      {
-        "id": "art-9882ff2313ef",
-        "title": "Why do we fish?",
-        "source": "Fishing World",
-        "feedId": "fishing-world",
-        "domain": "fishingworld.com.au",
-        "url": "https://fishingworld.com.au/how-to/why-do-we-fish/",
-        "video": false,
-        "summary": "AS a sport fisherman I’d like to think that I’m being reasonably kind to the environment and our fish stocks. That may sound strange coming from someone who regularly sticks hooks in fish’s mouths and annoys them for up to an hour just for my own pleasure. Now",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-15T03:02:37.000Z"
-      },
-      {
-        "id": "art-133a22816185",
-        "title": "Shimano Revo sunglasses",
-        "source": "Fishing World",
-        "feedId": "fishing-world",
-        "domain": "fishingworld.com.au",
-        "url": "https://fishingworld.com.au/gear/shimano-revo-sunglasses/",
-        "video": false,
-        "summary": "SHIMANO sunglasses combine purpose-built fishing design, with Revo’s world-renowned optical technology, to deliver premium eyewear engineered specifically for life on the water. Built around Revo’s NASA-derived Light Management System, every lens features a si",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-15T02:47:10.000Z"
+        "publisherUrl": "https://www.abc.net.au/news/2026-11-18/man-joined-fugitive-orijol-rukaj-on-qld-fishing-trip-court-told/107398222"
       }
     ]
   },
@@ -57902,221 +58166,6 @@
         "imageUrl": "",
         "pubDate": "2026-11-19T08:00:00.000Z",
         "publisherUrl": "https://www.medicalnewstoday.com/articles/age-appropriate-taken-creatine-10-years-help-healthy-aging"
-      }
-    ]
-  },
-  "health-looks": {
-    "updatedAt": "2026-11-29T12:47:53.701Z",
-    "results": [
-      {
-        "feedId": "looks-news",
-        "name": "Looks & Grooming",
-        "ok": true,
-        "count": 6
-      },
-      {
-        "feedId": "beauty-trends-news",
-        "name": "Beauty Trends",
-        "ok": true,
-        "count": 8
-      }
-    ],
-    "articles": [
-      {
-        "id": "art-74432afe4184",
-        "title": "The Vogue Business Beauty Trend Tracker - Vogue",
-        "source": "Vogue",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFRtR1g5NG15VmJxdk9GX3B1V1FJdWRDdkJPb1pHMWk3d2pwMV81WFBURlJxaHRadVZTWUFKR1VSc21KX1lyVTUxa2NSa05nRmxUU1FRb1hFVWNvc2hDZ25YYUQ0Y09jMzNhLTZuWGk?oc=5",
-        "video": false,
-        "summary": "The Vogue Business Beauty Trend Tracker Vogue",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-27T10:30:00.000Z"
-      },
-      {
-        "id": "art-4003f01bfbdd",
-        "title": "The Rise, Fall, and Future of Makeup Artist-Led Brands - Vogue",
-        "source": "Vogue",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjI1ZldqT3JreERLZEEyRDFMQWVlWDdOLXJ5dkdHOGhxemQwR3ZzRUJtQ1lpSEtfU3Y1UjZrMnpwLXE5N2tMLXpYNnV1YTloWmhUYURIZDBkc1dQV1ljd2ZHUENuMklmQjl3eHdXaDZab0JjbzVCcDRFVGs3Vi1uNEJUWjl4NFlHSHc?oc=5",
-        "video": false,
-        "summary": "The Rise, Fall, and Future of Makeup Artist-Led Brands Vogue",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-27T10:30:00.000Z"
-      },
-      {
-        "id": "art-3ac85c7d54e0",
-        "title": "I Asked an Expert—These Are the 6 Makeup Trends to Know About This Winter - Who What Wear",
-        "source": "Who What Wear",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qUVhXdnh0RHd6ZWpKUllmN1JKUm5oaE5BUE9PMUJXbnlMVTBZR2ZqOEtBM2ZvNGRxSWtJQ1loTnNfY0xvNmp5MDczT1JLQmVsZE1GcGdiWjdSNVRtUHFaOWdXWlNQTlhtdVVlTUNpM1lYN2M0SzUtOE53?oc=5",
-        "video": false,
-        "summary": "I Asked an Expert—These Are the 6 Makeup Trends to Know About This Winter Who What Wear",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-27T07:10:44.000Z"
-      },
-      {
-        "id": "art-7a558757aee8",
-        "title": "We asked dermatologists about the best men’s skin care sets. Here are 17 they recommend - CNN",
-        "source": "CNN",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YSEJzM2QtbUVzVjdzbTJMSV9ld21kN0dNeDBkWG04VTJJZk95ZVloQUsxZEpmNm96LUdxaC16TWt3bnFXeUstbEpuekZTclQzVEk1aHo4Y1dCVTZISkhNWWNmWEt4QWc5b0dLUzYxMlp5TVNj?oc=5",
-        "video": false,
-        "summary": "We asked dermatologists about the best men’s skin care sets. Here are 17 they recommend CNN",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-25T15:05:00.000Z"
-      },
-      {
-        "id": "art-981b16f23e7a",
-        "title": "9 Old-School Southern Beauty Secrets That Never Went Out Of Style - Southern Living",
-        "source": "Southern Living",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3ZmZ2NuS1BwcUxTZFdJNy0zM3lLZHNEczNQYUlkSjF0MmxUV1phUTRIR3hwWHowdmpmNkYwMkZreXBDdnhVWWZXdC1EU1ViQUllZWg1QUNxVkF1TjRKMi1HMG5OY3VuenlOeUhoeEZ6a2dsZmh0WG9lMEdHUUVaeGJZelEtU2swcHc?oc=5",
-        "video": false,
-        "summary": "9 Old-School Southern Beauty Secrets That Never Went Out Of Style Southern Living",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-25T08:00:00.000Z"
-      },
-      {
-        "id": "art-5fb9f7e0a98b",
-        "title": "Celebrity Bride Beauty Trends 2026: The Makeup Looks And Skincare Rituals To Know - Outlook Luxe",
-        "source": "Outlook Luxe",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXZDb2tIRVpMaFVMcjVwQmVSaDBLVHR4RVEwUkxDYzVvY0RCVDlUQVgzc2ZvRFBWU3h3STIwYTdORExYSTlNaGxRbUdxVi1oTXVTaHE5Yk1WOHRGck9veU5HdzI3UHRIcWVUeFVGN2VCQ1FSSHlsZjhGckdNZUNIQjNUcG90aHRDdVdicExZeTJQQm1kRGk2eUFaUHQ3VXhCb3dmdGhqOW1DaEhFU0FjRHMwM1Q0Z2x4V2hyZDJCejJxaG1sV3hBaFh2aDXSAdoBQVVfeXFMTk5lR3ZLT2NfRVNRWi1pNmlSaGtxS3R3TTdlbzZ0VjJ4cjNUcmEzbjhrV2ZPekpYekJXMTk0OC10Q3lvcXZtT21mZk1Ud3QxUGlWUHVuVm1iWGhqa2hGZE9VeXFxckdyOWdmamhfTVdNejQzVlFHVjFaX2tFWHBySjVJTW1mTXVnS2RhZUZwdFR2UDNaV2tFSzZtb2JTaGxpd044TDZBZ0N3VlRjRHdNSG9VbV81dkkzTWlmVGxWQU5rT0pQd0FNc1c2b1ZlZWVJSXBfZmxMYUtnT2c?oc=5",
-        "video": false,
-        "summary": "Celebrity Bride Beauty Trends 2026: The Makeup Looks And Skincare Rituals To Know Outlook Luxe",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-25T05:30:00.000Z"
-      },
-      {
-        "id": "art-812fdc24340d",
-        "title": "Stardust Eyes, Candlelit Skin, & More Winter Makeup Trends To Know - Bustle",
-        "source": "Bustle",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UWkNNUnZHdHJHY3FEeW5OLUIzdFRia1Bid2t5YlI0b29GMXk0UWZIeXVGWFJXM1pfeFpKRW8tTUd1MFFudFdtZkM3d21mMndoN3VSRzFfdnpRdUdFdWZZdFdtUGxwdw?oc=5",
-        "video": false,
-        "summary": "Stardust Eyes, Candlelit Skin, & More Winter Makeup Trends To Know Bustle",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-24T16:56:04.000Z"
-      },
-      {
-        "id": "art-da0bb792af5c",
-        "title": "From Glass Hair to Head Spas, These Are the Beauty Trends Taking Over in 2027 - Real Simple",
-        "source": "Real Simple",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PblVycDNLMVRPWlA2clFZZnZIRjhHbERfOGNwSDh3dVNmcXg2TEZ4Z1ZpNHRGOVhNTjdkYzBRTHU0T0ZkOVRtRERCMllpckMyMWU4QmtwQWpwc1Q1SWphUEdZMm4?oc=5",
-        "video": false,
-        "summary": "From Glass Hair to Head Spas, These Are the Beauty Trends Taking Over in 2027 Real Simple",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-24T13:55:00.000Z"
-      },
-      {
-        "id": "art-7dc529a6e845",
-        "title": "39 Beauty Gifts for Everyone on Your List This Season - Harper's BAZAAR",
-        "source": "Harper's BAZAAR",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHlDbjkwTzFNRlU4X003eWZlZl82aEdDY09GZkhHeUR4ZnZ6THhpb1RUbzdzRV9rZlpMUlQ1NkFoNUt5RndLM3JXY2wta0R6dHhFcmtRcktJLUZqcUNWTEs1ZGdEUXFHdDZld28xMHlSSkp6Zk5GTG41aTFxNkNzckQtOA?oc=5",
-        "video": false,
-        "summary": "39 Beauty Gifts for Everyone on Your List This Season Harper's BAZAAR",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-24T08:00:00.000Z"
-      },
-      {
-        "id": "art-10492371a1b1",
-        "title": "Beauty Trends VS. Dental Health with Dr. Melissa Jones - FOX 5 Atlanta",
-        "source": "FOX 5 Atlanta",
-        "feedId": "beauty-trends-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNFhNNTEwbm1uNnVqSUc3a2FGQk14SWNISDdDcVhNcVV6SHE4eVFQVEhtVmpERDhiNGtFZ0kyNDNQVEFSUDF5WnJEb0JjV1BVYWNVQ1RvSTR6WGZUNnp6ZHdvT2TSAWpBVV95cUxPWmpCYVJZdEdJRUVhNTlON3lKOXNjbVJHdG4xemh0dVZ3TDRIeHBzeThOVVo0NUxGOUdwVkdwVlAzYnAweWVmZkNPa3V0THNBYnk0RGxoY3lJMkNmWTR6V29mZ0VwajRzSkVR?oc=5",
-        "video": false,
-        "summary": "Beauty Trends VS. Dental Health with Dr. Melissa Jones FOX 5 Atlanta",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-23T14:44:31.000Z"
-      },
-      {
-        "id": "art-14e58364d790",
-        "title": "The winter skincare essentials every man needs in his grooming kit - GQ India",
-        "source": "GQ India",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTJOaVk5d2U3dzZ5NVFvVmo1c3pIQ1Rzc0w5dTAwSEZSVHhCbnRDTUo3aXp2TU5CbTVvaTBRUkdCY1gzOS01Z1RrNUhsaElvUXFKaTFLZWp1Tk5veGsyUGRFMU1KWGtsWTlwbGxLU2Z5Q3oyU3Z4QVQzTU5kN2JWdmJQbFZGVlQ5akQyc3JuUG9JNHVWem02NDNxa0IyOFk?oc=5",
-        "video": false,
-        "summary": "The winter skincare essentials every man needs in his grooming kit GQ India",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-23T09:30:00.000Z"
-      },
-      {
-        "id": "art-82d7796d0e0a",
-        "title": "Should You Change Your Skincare Routine for Summer? - Health.com",
-        "source": "Health.com",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80M0p5TTRiUVB1ZGtvVmdUX2NIc2c3TVQzY25STUJsR1h4OXVlSjYyOHpNYU9DUHBVS0taa1N4b1RyTXdYNEZfdnFrLVZkUEU4a3BneG5xUDNnUmdTcDlJZzR2anlXdFFhNUhNWjdKWmhMSnBF?oc=5",
-        "video": false,
-        "summary": "Should You Change Your Skincare Routine for Summer? Health.com",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-23T08:00:00.000Z"
-      },
-      {
-        "id": "art-7c82467e8363",
-        "title": "The Best Face Wash For Men To Cleanse Like A King - DMARGE",
-        "source": "DMARGE",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1keVoxN3daYTRWMV9fY0dIY2ZwT2s3ZTNlMnpIOGlCRW1nNUJPbXFKb0RVZHl4NldxekdJTUtoWVRZcU1zREpmc2tKOEFOby11TkI1cDR4ZFZ6dw?oc=5",
-        "video": false,
-        "summary": "The Best Face Wash For Men To Cleanse Like A King DMARGE",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-22T23:15:26.000Z"
-      },
-      {
-        "id": "art-fa4c035d1aa1",
-        "title": "From Stardom To Skincare - Deccan Chronicle",
-        "source": "Deccan Chronicle",
-        "feedId": "looks-news",
-        "domain": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQk5Ld2RBekxyVlZVcjB0bUx4REFMUWZaNVhKZUZwZkc0WXpqOFVndGNKWGJkZXMxRFBPRHBFQ2dQSWttdHlyYVQtX1g1LTJVU3F0R2F1R2F0NnFsQUE1a01JNmpLTXBqNUxISlc0U3VfOFNEamt6a3RMQ0VDZHpEOTd2SHlybHFzTEZqMWE5NzZ2RjlpX3dB0gGcAUFVX3lxTE55anc0QWJkZ01uLWxteEo2QnFOaFlxVllkWi1Lb0xHV2FBcm5kMl84ZkE5bExJWnNqcTY4NzZlbXVkWTlsaFZtOGhwVHN5MzA2MlkxRUQtYzhEb3pCQTE1RjlPVDNuOXlNZDRpenJYaktTV3Y0MXhIbkNsM2RCeXpZWFB2Q1NDeDdTS3BVaHJGYWVOS0F2RnZqVDNTUQ?oc=5",
-        "video": false,
-        "summary": "From Stardom To Skincare Deccan Chronicle",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-22T16:22:23.000Z"
       }
     ]
   },

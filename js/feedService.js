@@ -454,8 +454,11 @@ function balanceBySource(sorted, limit, oneEach = false) {
     .slice(0, limit);
 }
 
-export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false } = {}) {
-  const editorial = (articles || []).filter((article) => !isPromotionalArticle(article));
+export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false, excludeDomains = [] } = {}) {
+  const excluded = new Set((excludeDomains || []).map((domain) => String(domain).toLowerCase()));
+  const editorial = (articles || [])
+    .filter((article) => !excluded.has(String(article?.domain || '').toLowerCase()))
+    .filter((article) => !isPromotionalArticle(article));
   const sorted = sortByDate(editorial, sort === 'oldest' ? 'oldest' : 'newest');
   if (sort === 'oldest') return sorted.slice(0, TOPIC_ARTICLE_LIMIT);
   return balanceBySource(skipFresh ? sorted : freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
@@ -549,7 +552,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' });
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video', excludeDomains: topic.video ? [] : ['youtube.com'] });
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -599,7 +602,7 @@ export async function getSnapshotForTopic(topic) {
       source: article.source || getFeedById(article.feedId)?.name || 'News',
     }));
   return {
-    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' }),
+    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video', excludeDomains: topic.video ? [] : ['youtube.com'] }),
     updatedAt: entry.updatedAt || '',
     results: entry.results || [],
     fromSnapshot: true,
