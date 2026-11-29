@@ -3120,7 +3120,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed });
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video' });
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const visible = state.hideLocked ? curated.filter((article) => article.status !== 'locked') : curated;
   const researchMode = Boolean(activeTopic?.research);
@@ -3175,7 +3175,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine) });
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video' });
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic);
   if (!topic?.research) return filtered.length;

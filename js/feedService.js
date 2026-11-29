@@ -453,10 +453,10 @@ function balanceBySource(sorted, limit, oneEach = false) {
     .slice(0, limit);
 }
 
-export function curateArticles(articles, sort = 'newest', { oneEach = false } = {}) {
+export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false } = {}) {
   const sorted = sortByDate(articles, sort === 'oldest' ? 'oldest' : 'newest');
   if (sort === 'oldest') return sorted.slice(0, TOPIC_ARTICLE_LIMIT);
-  return balanceBySource(freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
+  return balanceBySource(skipFresh ? sorted : freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
 }
 
 export function formatRelativeTime(value) {
@@ -547,7 +547,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine) });
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' });
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -597,7 +597,7 @@ export async function getSnapshotForTopic(topic) {
       source: article.source || getFeedById(article.feedId)?.name || 'News',
     }));
   return {
-    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine) }),
+    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine), skipFresh: topic.id === 'nusantara-video' }),
     updatedAt: entry.updatedAt || '',
     results: entry.results || [],
     fromSnapshot: true,

@@ -773,8 +773,9 @@ async function refreshTopicsOnly(topicIds) {
     const filtered = topic.magazine || topic.video
       ? topicArticles
       : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
+    const sorted = dedupe(filtered).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
     const articles = balanceBySource(
-      freshArticles(dedupe(filtered).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0))),
+      topic.id === 'nusantara-video' ? sorted : freshArticles(sorted),
       topicLimit,
       Boolean(topic.magazine || topic.video),
     );
