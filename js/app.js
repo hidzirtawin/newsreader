@@ -1754,7 +1754,7 @@ function startReaderSpeech({ allowSummary = false } = {}) {
   // Give the full extraction a chance, but do not wait forever. If the
   // publisher only supplies a short summary, read that instead of jumping
   // straight to the next story.
-  if (state.listeningActive && !state.readerReady && !allowSummary && state.listeningStartAttempts < 30) {
+  if (state.listeningActive && !state.readerReady && !allowSummary && state.listeningStartAttempts < 45) {
     state.listeningStartAttempts += 1;
     setListenKicker('Preparing audio…');
     scheduleListenRetry();
@@ -1762,7 +1762,7 @@ function startReaderSpeech({ allowSummary = false } = {}) {
   }
   const text = readerSpeechText().replace(/\s+/g, ' ').trim();
   if (text.length < 30) {
-    if (state.listeningActive && state.listeningStartAttempts < 30) {
+    if (state.listeningActive && state.listeningStartAttempts < 45) {
       state.listeningStartAttempts += 1;
       setListenKicker('Preparing audio…');
       scheduleListenRetry();
@@ -1882,7 +1882,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
   ready.then(() => {
     if (token !== state.listeningToken || !state.listeningActive) return;
-    startReaderSpeech({ allowSummary: !state.readerReady });
+    startReaderSpeech({ allowSummary: state.readerReady });
   });
 }
 
