@@ -1621,7 +1621,9 @@ function finishReaderSpeech() {
     const token = state.listeningToken;
     setListenKicker('Next story…');
     setTimeout(() => {
-      if (token === state.listeningToken && state.listeningActive) listeningStep(1, { auto: true });
+      if (token === state.listeningToken && state.listeningActive && state.listeningAutoNext) {
+        listeningStep(1, { auto: true });
+      }
     }, 800);
     return;
   }
