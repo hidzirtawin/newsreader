@@ -1727,21 +1727,34 @@ function detectSpeechLang(text, domain = '') {
   return 'en-US';
 }
 
+function scheduleListenRetry() {
+  if (state.listeningRetryTimer) clearTimeout(state.listeningRetryTimer);
+  const retryToken = state.listeningToken;
+  state.listeningRetryTimer = setTimeout(() => {
+    state.listeningRetryTimer = null;
+    if (retryToken === state.listeningToken && state.listeningActive && !state.readerSpeaking) {
+      startReaderSpeech();
+    }
+  }, 1000);
+}
+
 function startReaderSpeech() {
   if (!state.readerArticle) return;
+  // Wait for the full reader extraction before speaking. Starting from the
+  // short service preview made the narrator finish one sentence and jump to
+  // the next story, which looked like the app refreshing.
+  if (state.listeningActive && !state.readerReady && state.listeningStartAttempts < 30) {
+    state.listeningStartAttempts += 1;
+    setListenKicker('Preparing audio…');
+    scheduleListenRetry();
+    return;
+  }
   const text = readerSpeechText().replace(/\s+/g, ' ').trim();
   if (text.length < 30) {
-    if (state.listeningActive && state.listeningStartAttempts < 20) {
+    if (state.listeningActive && state.listeningStartAttempts < 30) {
       state.listeningStartAttempts += 1;
       setListenKicker('Preparing audio…');
-      if (state.listeningRetryTimer) clearTimeout(state.listeningRetryTimer);
-      const retryToken = state.listeningToken;
-      state.listeningRetryTimer = setTimeout(() => {
-        state.listeningRetryTimer = null;
-        if (retryToken === state.listeningToken && state.listeningActive && !state.readerSpeaking) {
-          startReaderSpeech();
-        }
-      }, 1000);
+      scheduleListenRetry();
       return;
     }
     showToast('There is not enough text to read aloud.');
@@ -3458,6 +3471,7 @@ function mergeSourceResults(previous, incoming) {
 
 async function pollCurrentTopic() {
   if (state.polling || state.loading || state.listenMode || state.sourceView) return;
+  if (state.readerOpen || state.listeningActive) return;
   if (document.hidden || navigator.onLine === false) return;
   const topic = getTopic(state.topicId);
   if (!topic || topic.type) return;
