@@ -733,8 +733,39 @@ async function refreshMagazineOnly() {
   console.log(`MAGAZINE: ${articles.length} stories from ${new Set(articles.map((article) => article.source)).size} sources`);
 }
 
+async function refreshPodcastsOnly() {
+  const shows = [];
+  for (const show of PODCAST_SHOWS) {
+    try {
+      const response = await fetch(show.feedUrl, {
+        headers: { 'User-Agent': USER_AGENT, Accept: '*/*' },
+        signal: AbortSignal.timeout(45000),
+        redirect: 'follow',
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const episodes = parsePodcastFeed(await response.text(), show);
+      shows.push({ ...show, episodes });
+      console.log(`${show.name}: ${episodes.length} episodes`);
+    } catch (error) {
+      console.warn(`${show.name} podcast failed: ${error?.message || error}`);
+      shows.push({ ...show, episodes: [] });
+    }
+  }
+  await writeJson(path.join(DATA, 'podcasts.json'), { updatedAt: new Date().toISOString(), shows });
+  const versionPath = path.join(DATA, 'version.json');
+  let version = {};
+  try { version = JSON.parse(await readFile(versionPath, 'utf8')); } catch { /* first run */ }
+  version.podcasts = new Date().toISOString();
+  await writeJson(versionPath, version);
+  console.log(`Podcasts: ${shows.length} shows`);
+}
+
 async function main() {
   await mkdir(DATA, { recursive: true });
+  if (process.argv.includes('--podcasts-only')) {
+    await refreshPodcastsOnly();
+    return;
+  }
   if (process.argv.includes('--magazine-only')) {
     await refreshMagazineOnly();
     return;
