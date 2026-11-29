@@ -367,13 +367,13 @@ async function resolveResearchOpenAccess(snapshot) {
   console.log(`Open access: ${articles.filter((article) => article.oaUrl).length}/${articles.length} studies`);
 }
 
-function balanceBySource(articles, limit) {
+function balanceBySource(articles, limit, oneEach = false) {
   const selected = [];
   const selectedIds = new Set();
   const counts = new Map();
   for (const article of articles) {
     const count = counts.get(article.source) || 0;
-    if (count >= 2) continue;
+    if (count >= (oneEach ? 1 : 2)) continue;
     selected.push(article);
     selectedIds.add(article.id);
     counts.set(article.source, count + 1);
@@ -686,8 +686,59 @@ async function writeJson(file, value) {
   await rename(temporary, file);
 }
 
+async function refreshMagazineOnly() {
+  const topic = TOPICS.find((item) => item.id === 'magazine');
+  if (!topic) throw new Error('Magazine topic is not configured');
+  const newsPath = path.join(DATA, 'news.json');
+  const versionPath = path.join(DATA, 'version.json');
+  const snapshot = JSON.parse(await readFile(newsPath, 'utf8'));
+  let publisherCache = {};
+  try { publisherCache = JSON.parse(await readFile(PUBLISHER_CACHE, 'utf8')); } catch { /* first run */ }
+  const feeds = topic.feeds.map((id) => FEEDS.find((feed) => feed.id === id)).filter(Boolean);
+  const feedResults = new Map();
+  await pool(feeds, 6, async (feed) => {
+    try {
+      const articles = await fetchFeed(feed);
+      feedResults.set(feed.id, { ok: true, articles });
+      console.log(`  ${feed.name}: ${articles.length}`);
+    } catch (error) {
+      feedResults.set(feed.id, { ok: false, articles: [], error: error?.message || 'Unavailable' });
+      console.warn(`  ${feed.name}: ${error?.message || 'failed'}`);
+    }
+  });
+  await resolveGoogleFeedArticles(feedResults, publisherCache);
+  await writeJson(PUBLISHER_CACHE, publisherCache);
+  const topicArticles = [];
+  const results = [];
+  for (const feedId of topic.feeds) {
+    const feed = FEEDS.find((item) => item.id === feedId);
+    if (!feed) continue;
+    const result = feedResults.get(feedId) || { ok: false, articles: [], error: 'Not fetched' };
+    const usable = (result.articles || []).filter((article) => !article.discard);
+    topicArticles.push(...usable);
+    results.push({ feedId, name: feed.name, ok: result.ok, count: usable.length, error: result.error });
+  }
+  const topicLimit = Number(topic.limit) > 0 ? Math.min(Number(topic.limit), TOPIC_LIMIT) : TOPIC_LIMIT;
+  const articles = balanceBySource(
+    freshArticles(dedupe(topicArticles).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0))),
+    topicLimit,
+    true,
+  );
+  snapshot.magazine = { updatedAt: new Date().toISOString(), results, articles };
+  await writeJson(newsPath, snapshot);
+  let version = {};
+  try { version = JSON.parse(await readFile(versionPath, 'utf8')); } catch { /* first run */ }
+  version.news = new Date().toISOString();
+  await writeJson(versionPath, version);
+  console.log(`MAGAZINE: ${articles.length} stories from ${new Set(articles.map((article) => article.source)).size} sources`);
+}
+
 async function main() {
   await mkdir(DATA, { recursive: true });
+  if (process.argv.includes('--magazine-only')) {
+    await refreshMagazineOnly();
+    return;
+  }
   if (process.argv.includes('--live-only')) {
     await resolveLiveTv();
     return;
@@ -754,11 +805,14 @@ async function main() {
       });
     }
     const topicLimit = Number(topic.limit) > 0 ? Math.min(Number(topic.limit), TOPIC_LIMIT) : TOPIC_LIMIT;
-    const freeTopicArticles = topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
+    const freeTopicArticles = topic.magazine
+      ? topicArticles
+      : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
     const researchArticles = topic.research ? freeTopicArticles.filter((article) => !isResearchFrontMatter(article)) : freeTopicArticles;
     const articles = balanceBySource(
       freshArticles(dedupe(researchArticles).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0))),
       topicLimit,
+      Boolean(topic.magazine),
     );
     snapshot[topic.id] = {
       updatedAt: new Date().toISOString(),

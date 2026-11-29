@@ -513,7 +513,7 @@ function isVideoNewsUrl(article) {
 
 function filterTopicCategories(articles, topic) {
   const withoutVideoPages = topic?.video ? articles : articles.filter((article) => !isVideoNewsUrl(article));
-  if (state.sourceView || topic?.sports || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research') return withoutVideoPages;
+  if (state.sourceView || topic?.sports || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research' || topic?.magazine) return withoutVideoPages;
   return withoutVideoPages.filter((article) => !isSportArticle(article) && !isEntertainmentArticle(article));
 }
 
@@ -2844,9 +2844,10 @@ function renderFeed() {
   hideFeedStates();
   setRefreshSpinning(false);
 
-  const allCurated = curateArticles(state.articles, state.sort);
   const activeTopic = getTopic(state.topicId);
-  const curated = filterTopicCategories(allCurated.filter((article) => !article.briefOnly), activeTopic);
+  const briefAllowed = Boolean(activeTopic?.magazine);
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed });
+  const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const visible = state.hideLocked ? curated.filter((article) => article.status !== 'locked') : curated;
   const researchMode = Boolean(activeTopic?.research);
   const researchBase = researchMode
@@ -2899,9 +2900,9 @@ function renderFeed() {
 }
 
 function visibleStoryCount() {
-  const curated = curateArticles(state.articles, state.sort);
-  const briefFiltered = curated.filter((article) => !article.briefOnly);
   const topic = getTopic(state.topicId);
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine) });
+  const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic);
   if (!topic?.research) return filtered.length;
   const research = filtered.filter((article) => matchesResearchArticle(article)

@@ -756,6 +756,48 @@ const COMEDY_VIDEO_FEEDS = [
 ];
 FEEDS.push(...COMEDY_VIDEO_FEEDS);
 
+const MAGAZINE_FEEDS = [
+  { id: 'mag-economist', name: 'The Economist', domain: 'economist.com', group: 'Magazine', magazine: true, url: 'https://www.economist.com/latest/rss.xml' },
+  { id: 'mag-playboy', name: 'Playboy', domain: 'playboy.com', group: 'Magazine', magazine: true, url: 'https://playboy.substack.com/feed' },
+  { id: 'mag-penthouse', name: 'Penthouse', domain: 'penthouse.com', group: 'Magazine', magazine: true, url: 'https://penthouse.com/feed' },
+  { id: 'mag-rolling-stone', name: 'Rolling Stone', domain: 'rollingstone.com', group: 'Magazine', magazine: true, url: 'https://www.rollingstone.com/feed/' },
+  { id: 'mag-pitchfork', name: 'Pitchfork', domain: 'pitchfork.com', group: 'Magazine', magazine: true, url: 'https://pitchfork.com/rss/news/' },
+  { id: 'mag-nme', name: 'NME', domain: 'nme.com', group: 'Magazine', magazine: true, url: 'https://www.nme.com/feed' },
+  { id: 'mag-maxim', name: 'Maxim', domain: 'maxim.com', group: 'Magazine', magazine: true, url: 'https://www.maxim.com/feed' },
+  { id: 'mag-time', name: 'TIME', domain: 'time.com', group: 'Magazine', magazine: true, url: 'https://time.com/feed/' },
+  { id: 'mag-wired', name: 'WIRED', domain: 'wired.com', group: 'Magazine', magazine: true, url: 'https://www.wired.com/feed/rss' },
+  { id: 'mag-new-yorker', name: 'The New Yorker', domain: 'newyorker.com', group: 'Magazine', magazine: true, url: 'https://www.newyorker.com/feed/everything' },
+  { id: 'mag-vanity-fair', name: 'Vanity Fair', domain: 'vanityfair.com', group: 'Magazine', magazine: true, url: 'https://www.vanityfair.com/feed/rss' },
+  { id: 'mag-vogue', name: 'Vogue', domain: 'vogue.com', group: 'Magazine', magazine: true, url: 'https://www.vogue.com/feed/rss' },
+  { id: 'mag-gq', name: 'GQ', domain: 'gq.com', group: 'Magazine', magazine: true, url: 'https://www.gq.com/feed/rss' },
+  { id: 'mag-cosmopolitan', name: 'Cosmopolitan', domain: 'cosmopolitan.com', group: 'Magazine', magazine: true, url: 'https://www.cosmopolitan.com/rss/' },
+  { id: 'mag-mens-health', name: "Men's Health", domain: 'menshealth.com', group: 'Magazine', magazine: true, url: 'https://www.menshealth.com/rss/' },
+  { id: 'mag-popular-mechanics', name: 'Popular Mechanics', domain: 'popularmechanics.com', group: 'Magazine', magazine: true, url: 'https://www.popularmechanics.com/rss/' },
+  { id: 'mag-billboard', name: 'Billboard', domain: 'billboard.com', group: 'Magazine', magazine: true, url: 'https://www.billboard.com/feed/' },
+  { id: 'mag-bon-appetit', name: 'Bon Appétit', domain: 'bonappetit.com', group: 'Magazine', magazine: true, url: 'https://www.bonappetit.com/feed/rss' },
+  { id: 'mag-epicurious', name: 'Epicurious', domain: 'epicurious.com', group: 'Magazine', magazine: true, url: 'https://www.epicurious.com/feed/rss' },
+  { id: 'mag-xxl', name: 'XXL', domain: 'xxlmag.com', group: 'Magazine', magazine: true, url: 'https://www.xxlmag.com/feed/' },
+  { id: 'mag-the-source', name: 'The Source', domain: 'thesource.com', group: 'Magazine', magazine: true, url: 'https://thesource.com/feed/' },
+  { id: 'mag-national-geographic', name: 'National Geographic', domain: 'nationalgeographic.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Anationalgeographic.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-readers-digest', name: "Reader's Digest", domain: 'rd.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ard.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-newsweek', name: 'Newsweek', domain: 'newsweek.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Anewsweek.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-atlantic', name: 'The Atlantic', domain: 'theatlantic.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atheatlantic.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-smithsonian', name: 'Smithsonian', domain: 'smithsonianmag.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Asmithsonianmag.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-new-york', name: 'New York Magazine', domain: 'nymag.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Anymag.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-the-cut', name: 'The Cut', domain: 'thecut.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Athecut.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-vulture', name: 'Vulture', domain: 'vulture.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Avulture.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-food-wine', name: 'Food & Wine', domain: 'foodandwine.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Afoodandwine.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-serious-eats', name: 'Serious Eats', domain: 'seriouseats.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aseriouseats.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-allrecipes', name: 'Allrecipes', domain: 'allrecipes.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aallrecipes.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-delish', name: 'Delish', domain: 'delish.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Adelish.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-complex', name: 'Complex', domain: 'complex.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Acomplex.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-hotnewhiphop', name: 'HotNewHipHop', domain: 'hotnewhiphop.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahotnewhiphop.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-esquire', name: 'Esquire', domain: 'esquire.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aesquire.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-harpers-bazaar', name: "Harper's Bazaar", domain: 'harpersbazaar.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aharpersbazaar.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'mag-runners-world', name: "Runner's World", domain: 'runnersworld.com', group: 'Magazine', magazine: true, googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Arunnersworld.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...MAGAZINE_FEEDS);
+
 const VIDEO_TOPIC = {
   id: 'video',
   label: 'VIDEO',
@@ -786,6 +828,17 @@ const COMEDY_TOPIC = {
 };
 const comedyIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(comedyIndex === -1 ? TOPICS.length : comedyIndex, 0, COMEDY_TOPIC);
+
+const MAGAZINE_TOPIC = {
+  id: 'magazine',
+  label: 'MAGAZINE',
+  title: 'Magazines',
+  magazine: true,
+  limit: 60,
+  feeds: MAGAZINE_FEEDS.map((feed) => feed.id),
+};
+const magazineIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
+TOPICS.splice(magazineIndex === -1 ? TOPICS.length : magazineIndex, 0, MAGAZINE_TOPIC);
 
 export const LIVE_TV_CHANNELS = [
   { id: 'sky-news', name: 'Sky News', region: 'United Kingdom', channelId: 'UCoMdktPbSTixAyNGwb-UYkQ' },
@@ -2192,7 +2245,7 @@ const isPaywalledFeed = (feed) => {
   const domain = normalizeDomain(feed.domain);
   return paywalledDomains.some((item) => domain === item || domain.endsWith(`.${item}`));
 };
-const paywalledFeedIds = new Set(FEEDS.filter(isPaywalledFeed).map((feed) => feed.id));
+const paywalledFeedIds = new Set(FEEDS.filter((feed) => !feed.magazine && isPaywalledFeed(feed)).map((feed) => feed.id));
 for (let index = FEEDS.length - 1; index >= 0; index -= 1) {
   if (paywalledFeedIds.has(FEEDS[index].id)) FEEDS.splice(index, 1);
 }

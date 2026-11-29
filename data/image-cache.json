@@ -4506,5 +4506,37 @@
   "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations": {
     "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/black-friday-retail-store-foot-traffic.jpg?ve=1&tl=1",
     "at": 1795938160333
+  },
+  "https://www.cnn.com/2026/11/28/sport/auburn-alabama-iron-bowl-2026": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2306806164.jpg?c=16x9&q=w_800,c_fill",
+    "at": 1795938740639
+  },
+  "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1920&h=1080",
+    "at": 1795938740738
+  },
+  "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108559074-1795595845979-gettyimages-2206946937-ms0381_edp5lclc.jpeg?v=1795595852&w=1920&h=1080",
+    "at": 1795938740794
+  },
+  "https://edition.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1134247089-1.jpg?c=16x9&q=w_800,c_fill",
+    "at": 1795938740807
+  },
+  "https://www.independent.co.uk/sport/boxing/kabayel-hysa-result-finish-injury-highlights-b3093344.html": {
+    "imageUrl": "https://static.independent.co.uk/2026/11/28/23/download..?trim=0,181,559,658&width=1200&height=800&crop=1200:800",
+    "at": 1795938740856
+  },
+  "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365",
+    "at": 1795938740923
+  },
+  "https://www.livemint.com/news/india/who-is-saint-kanakadasa-karnataka-to-name-haveri-medical-college-after-the-poet-and-reformer-announces-cm-shivakumar-11795937750242.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Saint_Kanakadasa_1795938137404_Wj0U_1795938146304_J0U0_75d26541-99f6-4e43-9731-d490d1714cbd_fbn2.jpg",
+    "at": 1795938741564
+  },
+  "https://tass.com/economy/2226559": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261129/1494699.jpg",
+    "at": 1795938742563
   }
 }

@@ -429,14 +429,14 @@ function freshArticles(sorted) {
   return fresh.length ? fresh : sorted;
 }
 
-function balanceBySource(sorted, limit) {
+function balanceBySource(sorted, limit, oneEach = false) {
   const selected = [];
   const selectedIds = new Set();
   const counts = new Map();
   // Guarantee that every publisher with recent stories gets a place near the top...
   for (const article of sorted) {
     const count = counts.get(article.source) || 0;
-    if (count >= 2) continue;
+    if (count >= (oneEach ? 1 : 2)) continue;
     selected.push(article);
     selectedIds.add(article.id);
     counts.set(article.source, count + 1);
@@ -453,10 +453,10 @@ function balanceBySource(sorted, limit) {
     .slice(0, limit);
 }
 
-export function curateArticles(articles, sort = 'newest') {
+export function curateArticles(articles, sort = 'newest', { oneEach = false } = {}) {
   const sorted = sortByDate(articles, sort === 'oldest' ? 'oldest' : 'newest');
   if (sort === 'oldest') return sorted.slice(0, TOPIC_ARTICLE_LIMIT);
-  return balanceBySource(freshArticles(sorted), TOPIC_ARTICLE_LIMIT);
+  return balanceBySource(freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
 }
 
 export function formatRelativeTime(value) {
@@ -547,7 +547,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest');
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine) });
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -597,7 +597,7 @@ export async function getSnapshotForTopic(topic) {
       source: article.source || getFeedById(article.feedId)?.name || 'News',
     }));
   return {
-    articles: curateArticles(articles, 'newest'),
+    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine) }),
     updatedAt: entry.updatedAt || '',
     results: entry.results || [],
     fromSnapshot: true,
