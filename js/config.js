@@ -1093,6 +1093,13 @@ export const LIVE_TV_CHANNELS = [
   { id: 'today-show-au', name: 'Today', region: 'Australia', channelId: 'UCY4f_XW797DUS9dQJX4VXNw' },
   { id: 'a-current-affair', name: 'A Current Affair', region: 'Australia', channelId: 'UCX15yQQOgUllNFd8wNRV1KQ' },
   { id: 'the-project-au', name: 'The Project', region: 'Australia', channelId: 'UCorruoVYwGGyND4SZVtrVDQ' },
+  { id: 'huda-tv', name: 'Huda TV', region: 'Global', channelId: 'UCIVSdtXb4pR57BDqKKNqsTg' },
+  { id: 'iqraa-english', name: 'Iqraa English', region: 'Global', channelId: 'UCfqHoCKxGgGyIRV-cxKZYjg' },
+  { id: 'peace-tv-english', name: 'Peace TV English', region: 'Global', channelId: 'UCTzmbtcSKJu6h57ylVAp_ZA' },
+  { id: 'islam-channel', name: 'Islam Channel', region: 'United Kingdom', channelId: 'UCggJmYhtxBk1naIbZN541pw' },
+  { id: 'eman-channel', name: 'Eman Channel', region: 'United Kingdom', channelId: 'UCCif7uiJJKqzDDGPsSVzJSw' },
+  { id: 'ahlul-bayt-tv', name: 'Ahlul Bayt TV', region: 'United Kingdom', channelId: 'UCk8PIVTbhZOEvmAYYE4_svA' },
+  { id: 'deen-tv', name: 'Deen TV', region: 'United Kingdom', channelId: 'UCTK1vQoMkZGq5msgX6ofCUg' },
 ];
 
 export const LIVE_VIDEO_CHANNELS = [
@@ -1598,6 +1605,7 @@ export const RADIO_STATIONS = [
   { id: 'fly-fm', name: 'Fly FM', region: 'Malaysia', frequency: '95.8 FM', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.rcs.revma.com/q17aka9mtd3vv' },
   { id: 'sabah-vfm', name: 'Sabah VFM', region: 'Malaysia', frequency: '92.7 FM · Sabah', language: 'Malay', description: 'Sabah news, music and community', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac' },
   { id: 'redfm', name: 'REDfm', region: 'Malaysia', frequency: '104.9 FM', language: 'English', description: 'Music, news and entertainment', stream: 'https://22273.live.streamtheworld.com/RED_FMAAC.aac' },
+  { id: 'hot-fm-my', name: 'Hot FM', region: 'Malaysia', frequency: '97.6 FM', language: 'Malay', description: 'Malay hit music, breakfast show and entertainment', stream: 'https://stream.rcs.revma.com/drakdf8mtd3vv' },
 
   // Indonesia
   { id: 'rri-pro3', name: 'RRI Pro 3', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'National news and current affairs', stream: 'https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3' },
