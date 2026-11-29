@@ -1567,14 +1567,7 @@ export const RADIO_STATIONS = [
   { id: 'cfrb-1010', name: 'CFRB 1010', region: 'Canada', frequency: '1010 AM · Toronto', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CFRBAM.mp3' },
 
   // Singapore
-  { id: 'warna-942', name: 'Warna 94.2', region: 'Singapore', frequency: '94.2 FM', language: 'Malay', description: 'Malay entertainment and news', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM.mp3' },
-  { id: 'class-95', name: 'Class 95', region: 'Singapore', frequency: '95.0 FM', language: 'English', description: 'Adult contemporary and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95.mp3' },
-  { id: 'ria-897', name: 'Ria 89.7', region: 'Singapore', frequency: '89.7 FM', language: 'Malay', description: 'Malay music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FM.mp3' },
-  { id: '987-sg', name: '987', region: 'Singapore', frequency: '98.7 FM', language: 'English', description: 'Hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/987FM.mp3' },
-  { id: 'capital-958', name: 'Capital 95.8', region: 'Singapore', frequency: '95.8 FM', language: 'Chinese', description: 'Chinese music, news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM.mp3' },
-  { id: 'symphony-924', name: 'Symphony 92.4', region: 'Singapore', frequency: '92.4 FM', language: 'English', description: 'Classical music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924.mp3' },
-  { id: 'yes-933', name: 'Yes 933', region: 'Singapore', frequency: '93.3 FM', language: 'Chinese', description: 'Chinese pop and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/YES933.mp3' },
-  { id: 'homeclub-sg', name: 'Homeclub SG', region: 'Singapore', frequency: 'YouTube playlist', language: 'English', description: 'Nonstop Homeclub SG mix, played from the official YouTube playlist.', playlistId: 'PLHocT3DHH7san7PG-FZDAeFww3mol1IwV' },
+
 
   // Malaysia
   { id: 'radio-klasik', name: 'Radio Klasik', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'Classic Malay music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3' },
@@ -1657,6 +1650,7 @@ export const RADIO_STATIONS = [
   { id: 'genre-running', name: 'Run Club Radio', region: 'Community & genres', frequency: 'Running', language: 'English', description: 'Inspirational running talk and uplifting songs for your run', stream: 'https://streaming.positivity.radio/pr/running/icecast.audio' },
   { id: 'genre-marathon', name: 'Marathon Hits', region: 'Community & genres', frequency: 'Marathon', language: 'English', description: 'High-energy hits to carry you through long runs and race day', stream: 'https://streaming.nrjaudio.fm/ou6pz5xp336f' },
   { id: 'genre-workout', name: 'Workout Energy', region: 'Community & genres', frequency: 'Workout', language: 'English', description: 'Nonstop workout, gym and training music', stream: 'https://stream.laut.fm/workout' },
+  { id: 'homeclub-sg', name: 'Homeclub SG', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Nonstop Homeclub SG mix, played from the official YouTube playlist.', playlistId: 'PLHocT3DHH7san7PG-FZDAeFww3mol1IwV' },
 ];
 
 export const PODCAST_SHOWS = [
