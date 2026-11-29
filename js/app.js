@@ -17,6 +17,8 @@ import {
   getCountryDesk,
   RADIO_STATIONS,
   PODCAST_SHOWS,
+  PODCAST_GROUPS,
+  getPodcastGroup,
   normalizeDomain,
 } from './config.js';
 import {
@@ -290,6 +292,7 @@ const state = {
   podcastEpisodeMap: {},
   podcastUpdatedMap: {},
   podcastShowId: '',
+  podcastFilter: 'all',
   podcastUpdatedAt: '',
   podcastLoading: false,
   podcastError: '',
@@ -3626,9 +3629,26 @@ function renderPodcastsView() {
     listMarkup = '<div class="listen-empty">No episodes are available yet.</div>';
   }
 
-  const options = PODCAST_SHOWS.map((item) => (
-    `<option value="${esc(item.id)}"${item.id === show.id ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
-  )).join('');
+  const grouped = new Map();
+  for (const item of PODCAST_SHOWS) {
+    const group = getPodcastGroup(item);
+    if (!grouped.has(group)) grouped.set(group, []);
+    grouped.get(group).push(item);
+  }
+  const filter = state.podcastFilter || 'all';
+  const visibleGroups = PODCAST_GROUPS.filter((group) => grouped.has(group) && (filter === 'all' || group === filter));
+  const options = visibleGroups.map((group) => {
+    const items = [...grouped.get(group)].sort((left, right) => left.name.localeCompare(right.name));
+    return `<optgroup label="${esc(group)}">${items.map((item) => (
+      `<option value="${esc(item.id)}"${item.id === show.id ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
+    )).join('')}</optgroup>`;
+  }).join('');
+  const filters = `<div class="podcast-filters" role="group" aria-label="Podcast categories">
+    <button type="button" class="podcast-filter${filter === 'all' ? ' active' : ''}" data-podcast-group="all">All</button>
+    ${PODCAST_GROUPS.filter((group) => grouped.has(group)).map((group) => (
+      `<button type="button" class="podcast-filter${filter === group ? ' active' : ''}" data-podcast-group="${esc(group)}">${esc(group.replace('Sports · ', ''))}</button>`
+    )).join('')}
+  </div>`;
   const subtitle = [show.hosts, show.publisher, show.region].filter(Boolean).join(' · ');
 
   els.feedList.innerHTML = `<div class="listen-view">
@@ -3636,6 +3656,7 @@ function renderPodcastsView() {
       <span class="listen-hero-kicker">Podcast · ${esc(show.category || show.region || 'Global')}</span>
       <h2>${esc(show.name)}</h2>
       <p>${esc(show.description || 'Latest episodes from this podcast.')}</p>
+      ${filters}
       <div class="podcast-picker">
         <label class="podcast-picker-label" for="podcastShowSelect">Choose a podcast</label>
         <select id="podcastShowSelect" class="podcast-select" data-podcast-show-select aria-label="Choose a podcast">
@@ -3723,6 +3744,8 @@ async function fetchPodcastShowLive(show, { force = false } = {}) {
 
 async function loadPodcasts({ force = false } = {}) {
   state.listenMode = 'podcasts';
+  const savedGroup = safeGet('newsreader_podcast_group');
+  state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) ? savedGroup : 'all';
   const saved = safeGet('newsreader_podcast_show');
   const initialShow = PODCAST_SHOWS.find((show) => show.id === saved) || PODCAST_SHOWS[0];
   state.podcastShowId = initialShow.id;
@@ -4129,6 +4152,24 @@ els.dockVolume.addEventListener('input', () => {
 els.dockCloseBtn.addEventListener('click', closeAudioDock);
 
 els.feedList.addEventListener('click', (event) => {
+  const groupEl = event.target.closest('[data-podcast-group]');
+  if (groupEl) {
+    const group = groupEl.dataset.podcastGroup;
+    state.podcastFilter = group;
+    safeSet('newsreader_podcast_group', group);
+    if (group === 'all') {
+      renderPodcastsView();
+      return;
+    }
+    if (getPodcastGroup(selectedPodcastShow()) !== group) {
+      const first = PODCAST_SHOWS.find((item) => getPodcastGroup(item) === group);
+      if (first) applyPodcastSelection(first.id);
+      else renderPodcastsView();
+    } else {
+      renderPodcastsView();
+    }
+    return;
+  }
   const stationEl = event.target.closest('[data-station-id]');
   if (stationEl) {
     const station = RADIO_STATIONS.find((item) => item.id === stationEl.dataset.stationId);

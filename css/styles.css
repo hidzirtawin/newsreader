@@ -4445,6 +4445,50 @@ body.has-audio-dock .reader-service-frame {
   }
 }
 
+.podcast-filters {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-top: 12px;
+  padding: 2px 0 4px;
+  scrollbar-width: none;
+}
+
+.podcast-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.podcast-filter {
+  flex-shrink: 0;
+  padding: 5px 9px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.podcast-filter:hover {
+  border-color: var(--highlight-green);
+  color: var(--text-primary);
+}
+
+.podcast-filter.active {
+  background: var(--highlight-green);
+  border-color: var(--highlight-green);
+  color: #fff;
+}
+
+@media (max-width: 720px) {
+  .podcast-filter {
+    padding: 4px 7px;
+    font-size: 0.58rem;
+  }
+}
+
 .podcast-picker {
   display: flex;
   flex-direction: column;

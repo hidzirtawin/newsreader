@@ -1777,6 +1777,80 @@ export const PODCAST_SHOWS = [
   },
 ];
 
+export const PODCAST_GROUPS = [
+  'Singapore & Malaysia',
+  'Indonesia',
+  'Australia',
+  'Sports · AFL',
+  'Sports · Rugby League',
+  'Sports · Rugby Union',
+  'Sports · Premier League',
+  'UK & Europe',
+  'US & Global',
+  'Business & Performance',
+  'Health & Fitness',
+  'Long-form & Culture',
+  'Comedy',
+];
+
+const PODCAST_GROUP_BY_ID = {
+  'keluar-sekejap': 'Singapore & Malaysia',
+  'straits-times-headlines': 'Singapore & Malaysia',
+  'cna-deep-dive': 'Singapore & Malaysia',
+  'bt-money-hacks': 'Singapore & Malaysia',
+  'financial-coconut': 'Singapore & Malaysia',
+  'plan-b': 'Singapore & Malaysia',
+  'daily-ketchup': 'Singapore & Malaysia',
+  'cna-money-talks': 'Singapore & Malaysia',
+  'bfm-morning-brief': 'Singapore & Malaysia',
+  'malaysiakini-podcast': 'Singapore & Malaysia',
+  'sbs-indonesian': 'Indonesia',
+  'katadata-podcasts': 'Indonesia',
+  'cnbc-indonesia-cuan': 'Indonesia',
+  'mongabay-indonesia': 'Indonesia',
+  'abc-news-daily': 'Australia',
+  'the-daily-aus': 'Australia',
+  'abc-insiders': 'Australia',
+  'politics-michelle-grattan': 'Australia',
+  'afl-daily': 'Sports · AFL',
+  'real-footy': 'Sports · AFL',
+  'bye-round-james-graham': 'Sports · Rugby League',
+  'bloke-in-a-bar': 'Sports · Rugby League',
+  'rugby-union-weekly': 'Sports · Rugby Union',
+  'the-rugby-pod': 'Sports · Rugby Union',
+  'stick-to-football': 'Sports · Premier League',
+  'the-rest-is-football': 'Sports · Premier League',
+  'the-intelligence': 'UK & Europe',
+  'ft-news-briefing': 'UK & Europe',
+  'bbc-global-news': 'UK & Europe',
+  'the-news-agents': 'UK & Europe',
+  'the-rest-is-politics': 'UK & Europe',
+  'the-daily': 'US & Global',
+  'wsj-whats-news': 'US & Global',
+  'big-take': 'US & Global',
+  'up-first': 'US & Global',
+  'the-decibel': 'US & Global',
+  'three-things': 'US & Global',
+  'diary-of-a-ceo': 'Business & Performance',
+  'pbd-podcast': 'Business & Performance',
+  'jocko-podcast': 'Business & Performance',
+  'tim-ferriss-show': 'Business & Performance',
+  'nick-bare': 'Health & Fitness',
+  'huberman-lab': 'Health & Fitness',
+  'joe-rogan-experience': 'Long-form & Culture',
+  'andrew-tate-daily': 'Long-form & Culture',
+  'lex-fridman': 'Long-form & Culture',
+  'jordan-peterson': 'Long-form & Culture',
+  'modern-wisdom': 'Long-form & Culture',
+  'shawn-ryan-show': 'Long-form & Culture',
+  'flagrant': 'Comedy',
+  'this-past-weekend': 'Comedy',
+};
+
+export function getPodcastGroup(show) {
+  return PODCAST_GROUP_BY_ID[show?.id] || 'US & Global';
+}
+
 // Complete No Wall News outlet directory. These are listed in the source
 // library and can be used in custom topics; built-in topics keep their
 // curated feeds so the snapshot refresh stays fast.
