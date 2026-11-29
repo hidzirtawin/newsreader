@@ -328,6 +328,8 @@ const state = {
   listeningAutoNext: true,
   listeningArticleId: '',
   listeningToken: 0,
+  listeningStartAttempts: 0,
+  listeningRetryTimer: null,
   piperContext: null,
   piperSource: null,
   piperBuffer: null,
@@ -1543,6 +1545,11 @@ function resetSpeechPlayback() {
 
 function stopReaderSpeech() {
   state.listeningToken += 1;
+  state.listeningStartAttempts = 0;
+  if (state.listeningRetryTimer) {
+    clearTimeout(state.listeningRetryTimer);
+    state.listeningRetryTimer = null;
+  }
   resetSpeechPlayback();
   state.listeningActive = false;
   state.listeningArticleId = '';
@@ -1724,9 +1731,27 @@ function startReaderSpeech() {
   if (!state.readerArticle) return;
   const text = readerSpeechText().replace(/\s+/g, ' ').trim();
   if (text.length < 30) {
+    if (state.listeningActive && state.listeningStartAttempts < 20) {
+      state.listeningStartAttempts += 1;
+      setListenKicker('Preparing audio…');
+      if (state.listeningRetryTimer) clearTimeout(state.listeningRetryTimer);
+      const retryToken = state.listeningToken;
+      state.listeningRetryTimer = setTimeout(() => {
+        state.listeningRetryTimer = null;
+        if (retryToken === state.listeningToken && state.listeningActive && !state.readerSpeaking) {
+          startReaderSpeech();
+        }
+      }, 1000);
+      return;
+    }
     showToast('There is not enough text to read aloud.');
     stopReaderSpeech();
     return;
+  }
+  state.listeningStartAttempts = 0;
+  if (state.listeningRetryTimer) {
+    clearTimeout(state.listeningRetryTimer);
+    state.listeningRetryTimer = null;
   }
   resetSpeechPlayback();
   state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
@@ -1815,6 +1840,11 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   const same = state.readerOpen && state.readerArticle?.id === target.id;
   if (!same) openReader(target);
   state.listeningToken += 1;
+  state.listeningStartAttempts = 0;
+  if (state.listeningRetryTimer) {
+    clearTimeout(state.listeningRetryTimer);
+    state.listeningRetryTimer = null;
+  }
   const token = state.listeningToken;
   state.listeningAutoNext = autoNext;
   state.listeningActive = true;
