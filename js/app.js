@@ -4619,7 +4619,7 @@ function mergeSourceResults(previous, incoming) {
   return [...merged.values()];
 }
 
-async function pollCurrentTopic() {
+async function pollCurrentTopic({ forceLive = false } = {}) {
   if (state.polling || state.loading || state.listenMode || state.sourceView) return;
   if (state.readerOpen || state.listeningActive) return;
   if (document.hidden || navigator.onLine === false) return;
@@ -4628,7 +4628,7 @@ async function pollCurrentTopic() {
 
   state.polling = true;
   try {
-    if (!topic.custom) {
+    if (!forceLive && !topic.custom) {
       const ok = await pollSnapshotTopic(topic, { token: state.fetchToken });
       if (ok) return;
     }
@@ -4673,7 +4673,11 @@ async function pollCurrentTopic() {
       updateStatusLine();
     }
   } catch {
-    // Background checks fail silently; the current edition stays on screen.
+    // Live sources can fail on a weak connection. Fall back to the cloud
+    // edition so the desk still updates.
+    if (forceLive && !topic.custom) {
+      await pollSnapshotTopic(topic, { token: state.fetchToken }).catch(() => false);
+    }
   } finally {
     state.polling = false;
   }
@@ -4683,12 +4687,11 @@ async function pollCurrentTopic() {
 function scheduleAutoRefresh() {
   clearInterval(state.autoRefreshTimer);
   state.autoRefreshTimer = null;
-  const settings = getSettings();
-  if (!settings.autoRefresh) return;
-  const minutes = Math.max(1, Number(settings.refreshMinutes) || AUTO_REFRESH_MINUTES);
+  // Headlines refresh from the live sources every 10 minutes, always.
+  const minutes = 10;
   state.autoRefreshTimer = setInterval(() => {
     if (document.hidden) return;
-    if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic();
+    if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
   }, 30000);
 }
 
@@ -4790,12 +4793,12 @@ function renderLiveTvView() {
       <span class="live-tv-initial">${esc(item.name.slice(0, 1))}</span>
       <span class="live-tv-name">${esc(item.name)}</span>
       <span class="live-tv-region">${esc(item.region)}</span>
-      <span class="live-tv-live${offAir ? ' is-off' : ''}"><span class="live-video-dot" aria-hidden="true"></span> ${offAir ? 'Off air' : 'Live'}</span>
+      <span class="live-tv-live${offAir ? ' is-off' : ''}"><span class="live-video-dot" aria-hidden="true"></span> ${offAir ? 'Latest' : 'Live'}</span>
     </button>`;
   }).join('');
 
   const isLive = Boolean(info?.isLive && info.videoId);
-  const showLatest = Boolean(state.liveTvShowLatest && info?.videoId);
+  const showLatest = Boolean(info?.videoId);
   const videoId = isLive || showLatest ? info.videoId : '';
   const playerSrc = videoId
     ? `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1`
@@ -4803,7 +4806,7 @@ function renderLiveTvView() {
   let playerMarkup = '';
   let metaLabel = '';
   if (playerSrc) {
-    metaLabel = isLive ? 'Live now' : 'Latest video';
+    metaLabel = isLive ? 'Live now' : 'Latest bulletin';
     playerMarkup = `<div class="live-tv-player-wrap">
       <iframe id="liveTvFrame" title="${esc(channel.name)} ${isLive ? 'live stream' : 'latest video'}" src="${playerSrc}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
     </div>`;
@@ -4837,7 +4840,7 @@ function renderLiveTvView() {
       <p>${esc(channel.region)} · Official broadcaster stream</p>
     </div>
     <div class="live-tv-grid">${cards}</div>
-    <p class="live-tv-note">Official YouTube live streams. Availability depends on the broadcaster; some channels are not live 24/7. If a stream does not start, pick another channel or tap Check again.</p>
+    <p class="live-tv-note">Official YouTube streams. When a channel is not live, its latest bulletin plays automatically. Availability depends on the broadcaster.</p>
   </div>`;
 }
 
@@ -6805,10 +6808,7 @@ window.addEventListener('offline', () => showToast('You are offline. Saved headl
 
 function checkDueRefresh() {
   if (document.hidden) return;
-  const settings = getSettings();
-  if (!settings.autoRefresh) return;
-  const minutes = Math.max(1, Number(settings.refreshMinutes) || AUTO_REFRESH_MINUTES);
-  if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic();
+  if (Date.now() - state.lastAutoPoll >= 10 * 60 * 1000) pollCurrentTopic({ forceLive: true });
 }
 
 document.addEventListener('visibilitychange', checkDueRefresh);
