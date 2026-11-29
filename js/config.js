@@ -654,7 +654,7 @@ export const TOPICS = [
   { id: 'sport-bodybuilding', label: 'BODYBUILDING', title: 'Bodybuilding', sports: true, feeds: ['muscle-fitness', 'generation-iron', 'fitness-volt', 'npc-news', 'barbend', 't-nation', 'iron-magazine', 'muscle-strength', 'bodybuilding-com'] },
   { id: 'sport-fishing', label: 'FISHING', title: 'Fishing', sports: true, fishing: true, feeds: ['fishing-world', 'sport-fishing', 'on-the-water', 'salt-water-sportsman', 'vfa-vic', 'outdoor-life-fishing', 'field-stream-fishing', 'meateater-fishing', 'fishing-booker'] },
   { id: 'science', label: 'SCIENCE', title: 'Science', feeds: ['sciencedaily', 'nature', 'nasa', 'space', 'guardian-science'] },
-  { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture'] },
+  { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', entertainment: true, feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture', 'indiewire', 'deadline-film', 'slashfilm', 'the-playlist', 'firstshowing', 'pitchfork', 'nme', 'consequence', 'stereogum', 'diy-mag', 'line-of-best-fit', 'djmag'] },
   { id: 'politics', label: 'POLITICS', title: 'Politics', feeds: ['npr-politics', 'guardian-politics', 'cbc-politics', 'scmp-china', 'politico', 'the-hill', 'nyt-politics', 'bloomberg-politics'] },
   { id: 'finance', label: 'FINANCE', title: 'Finance', feeds: ['cnbc', 'bloomberg-markets', 'investing', 'economist', 'ft-home', 'business-times-sg', 'guardian-business', 'nyt-business'] },
   { id: 'lifestyle', label: 'LIFESTYLE', title: 'Lifestyle', feeds: ['guardian-life', 'refinery29', 'billboard', 'rollingstone'] },
@@ -907,6 +907,52 @@ const HOROLOGY_FEEDS = [
 ];
 FEEDS.push(...HOROLOGY_FEEDS);
 
+const MOVIE_FEEDS = [
+  { id: 'deadline-film', name: 'Deadline', domain: 'deadline.com', group: 'Movies', url: 'https://deadline.com/feed/' },
+  { id: 'slashfilm', name: 'SlashFilm', domain: 'slashfilm.com', group: 'Movies', url: 'https://www.slashfilm.com/feed/' },
+  { id: 'the-playlist', name: 'The Playlist', domain: 'theplaylist.net', group: 'Movies', url: 'https://theplaylist.net/feed/' },
+  { id: 'firstshowing', name: 'FirstShowing', domain: 'firstshowing.net', group: 'Movies', url: 'https://www.firstshowing.net/feed/' },
+  { id: 'rogerebert', name: 'RogerEbert.com', domain: 'rogerebert.com', group: 'Movies', url: 'https://www.rogerebert.com/feed' },
+  { id: 'film-stage', name: 'The Film Stage', domain: 'thefilmstage.com', group: 'Movies', url: 'https://thefilmstage.com/feed/' },
+  { id: 'bloody-disgusting', name: 'Bloody Disgusting', domain: 'bloody-disgusting.com', group: 'Movies', url: 'https://bloody-disgusting.com/feed/' },
+];
+FEEDS.push(...MOVIE_FEEDS);
+
+const MUSIC_FEEDS = [
+  { id: 'consequence', name: 'Consequence', domain: 'consequence.net', group: 'Music', url: 'https://consequence.net/feed/' },
+  { id: 'stereogum', name: 'Stereogum', domain: 'stereogum.com', group: 'Music', url: 'https://www.stereogum.com/feed/' },
+  { id: 'diy-mag', name: 'DIY', domain: 'diymag.com', group: 'Music', url: 'https://diymag.com/feed' },
+  { id: 'line-of-best-fit', name: 'The Line of Best Fit', domain: 'thelineofbestfit.com', group: 'Music', url: 'https://www.thelineofbestfit.com/feed' },
+  { id: 'djmag', name: 'DJ Mag', domain: 'djmag.com', group: 'Music', url: 'https://djmag.com/rss.xml' },
+  { id: 'quietus', name: 'The Quietus', domain: 'thequietus.com', group: 'Music', url: 'https://thequietus.com/feed' },
+  { id: 'brooklynvegan', name: 'BrooklynVegan', domain: 'brooklynvegan.com', group: 'Music', url: 'https://www.brooklynvegan.com/feed/' },
+  { id: 'clash-music', name: 'Clash', domain: 'clashmusic.com', group: 'Music', url: 'https://www.clashmusic.com/feed/' },
+  { id: 'musicomh', name: 'musicOMH', domain: 'musicomh.com', group: 'Music', url: 'https://www.musicomh.com/feed' },
+  { id: 'npr-music', name: 'NPR Music', domain: 'npr.org', group: 'Music', url: 'https://feeds.npr.org/1039/rss.xml' },
+];
+FEEDS.push(...MUSIC_FEEDS);
+
+const MOVIES_TOPIC = {
+  id: 'movies',
+  label: 'MOVIES',
+  title: 'Movies & Film',
+  entertainment: true,
+  limit: 60,
+  feeds: MOVIE_FEEDS.map((feed) => feed.id),
+};
+const MUSIC_TOPIC = {
+  id: 'music',
+  label: 'MUSIC',
+  title: 'Music',
+  entertainment: true,
+  limit: 60,
+  feeds: MUSIC_FEEDS.map((feed) => feed.id),
+};
+const entertainmentIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
+TOPICS.splice(entertainmentIndex === -1 ? TOPICS.length : entertainmentIndex + 1, 0, MOVIES_TOPIC, MUSIC_TOPIC);
+
+
+
 const VIDEO_TOPIC = {
   id: 'video',
   label: 'VIDEO',
@@ -1037,6 +1083,9 @@ FEEDS.push(
 addFeedsToTopic('technology', ['toms-hardware', '9to5mac', 'macrumors', 'rest-of-world']);
 addFeedsToTopic('science', ['live-science', 'inside-climate-news', 'grist']);
 addFeedsToTopic('entertainment', ['deadline', 'indiewire', 'nme', 'pitchfork', 'av-club']);
+addFeedsToTopic('movies', ['indiewire']);
+addFeedsToTopic('music', ['nme', 'pitchfork']);
+addFeedsToTopic('entertainment', ['rogerebert', 'film-stage', 'bloody-disgusting', 'consequence', 'stereogum', 'quietus', 'brooklynvegan', 'musicomh', 'npr-music', 'djmag']);
 addFeedsToTopic('lifestyle', ['lifehacker', 'bon-appetit']);
 addFeedsToTopic('health', ['nhs-england']);
 addFeedsToTopic('us', ['texas-tribune', 'calmatters', 'civil-beat']);
@@ -1546,6 +1595,27 @@ export const RADIO_STATIONS = [
   { id: 'kuta-radio', name: 'Kuta Radio 106', region: 'Indonesia · Bali', frequency: '106.0 FM · Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://a7.siar.us/listen/radiokutafm/stream' },
   { id: 'galuh-fm', name: 'Galuh FM Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and culture', stream: 'https://a12.siar.us:8390/stream' },
   { id: 'radio-ar-bali', name: 'Radio AR Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://live.radioarbali.com:8450/radioar' },
+
+  // Community and genre radio
+  { id: 'genre-top-hits', name: '1LIVE Top Hits', region: 'Community & genres', frequency: 'Top hits', language: 'English', description: 'Current chart hits around the clock', stream: 'https://wdr-1live-tophits.icecast.wdr.de/wdr/1live/tophits/mp3/128/stream.mp3' },
+  { id: 'genre-90s', name: '90s90s Dance Radio', region: 'Community & genres', frequency: '90s', language: 'English', description: 'Dance and pop from the 1990s', stream: 'https://regiocast.streamabc.net/regc-90s90sdanceradio-mp3-192-7820726' },
+  { id: 'genre-hiphop', name: 'TNT Hip Hop Radio', region: 'Community & genres', frequency: 'Hip hop', language: 'English', description: 'Hip hop, rap and R&B', stream: 'https://tntradio.hostingradio.ru:8027/hhr128.mp3' },
+  { id: 'genre-britpop', name: 'Britpop Radio', region: 'Community & genres', frequency: 'Britpop', language: 'English', description: 'Britpop, Madchester and 90s British guitar music', stream: 'https://stream.laut.fm/britpop' },
+  { id: 'genre-britrock', name: 'Britrock & Indie', region: 'Community & genres', frequency: 'Britrock', language: 'English', description: 'British rock and independent guitar bands', stream: 'https://stream.laut.fm/indie' },
+  { id: 'genre-techno', name: 'EILO Techno Radio', region: 'Community & genres', frequency: 'Techno', language: 'English', description: 'Techno, hard techno and club tracks', stream: 'https://eilo.org/streamer.php?ch=techno' },
+  { id: 'genre-trance', name: 'Discover Trance Radio', region: 'Community & genres', frequency: 'Trance', language: 'English', description: 'Uplifting and progressive trance', stream: 'https://uk01.discovertrance.com/;.mp3' },
+  { id: 'genre-house', name: 'House Radio', region: 'Community & genres', frequency: 'House', language: 'English', description: 'House, tech-house and club mixes', stream: 'https://stream.laut.fm/house' },
+  { id: 'genre-deep-house', name: 'Deep House Radio', region: 'Community & genres', frequency: 'Deep house', language: 'English', description: 'Deep house and melodic club grooves', stream: 'https://c4.radioboss.fm:18286/dnh' },
+  { id: 'genre-edm', name: 'EDM 247', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Electronic dance music, nonstop', stream: 'https://ec6.yesstreaming.net:1455/stream' },
+  { id: 'genre-dance', name: 'bigFM Dance', region: 'Community & genres', frequency: 'Dance', language: 'English', description: 'Dance anthems and electronic pop', stream: 'https://stream.bigfm.de/dance/mp3-128/radio-browser' },
+  { id: 'genre-rave', name: 'HappyRave Radio', region: 'Community & genres', frequency: 'Rave', language: 'English', description: 'Rave, hardcore and happy hardcore', stream: 'https://happyrave-rex.radioca.st/stream' },
+  { id: 'genre-rock', name: 'Megarock Radio', region: 'Community & genres', frequency: 'Rock', language: 'English', description: 'Classic and modern rock', stream: 'https://stream3.megarockradio.net/' },
+  { id: 'genre-blues', name: 'Blues 247', region: 'Community & genres', frequency: 'Blues', language: 'English', description: 'Electric and acoustic blues', stream: 'https://ec3.yesstreaming.net:3685/stream' },
+  { id: 'genre-punk', name: 'Punk Radio', region: 'Community & genres', frequency: 'Punk', language: 'English', description: 'Punk, hardcore and garage', stream: 'https://stream.laut.fm/punk' },
+  { id: 'genre-ska', name: 'Ska Radio', region: 'Community & genres', frequency: 'Ska', language: 'English', description: 'Ska, rocksteady and two-tone', stream: 'https://stream.laut.fm/ska' },
+  { id: 'genre-indie-pop', name: 'Hear Me Indie', region: 'Community & genres', frequency: 'Indie pop', language: 'English', description: 'Independent pop and emerging artists', stream: 'https://radio.hearme.fm:8056/stream' },
+  { id: 'genre-indie-rock', name: 'KM Radio', region: 'Community & genres', frequency: 'Indie rock', language: 'English', description: 'Global indie rock, pop and country', stream: 'https://a6.asurahosting.com/listen/km_radio/radio.mp3' },
+  { id: 'genre-community', name: 'Community Radio', region: 'Community & genres', frequency: 'Community', language: 'English', description: 'Community radio, local voices and eclectic music', stream: 'https://stream.laut.fm/communityradio' },
 ];
 
 export const PODCAST_SHOWS = [

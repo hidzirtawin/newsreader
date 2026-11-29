@@ -78,6 +78,7 @@ const els = {
   topicsBar: $('#topicsBar'),
   sportsSubnav: $('#sportsSubnav'),
   healthSubnav: $('#healthSubnav'),
+  entertainmentSubnav: $('#entertainmentSubnav'),
   researchSubnav: $('#researchSubnav'),
   researchFormatNav: $('#researchFormatNav'),
   calculatorModal: $('#calculatorModal'),
@@ -2320,7 +2321,7 @@ function renderTopicsBar() {
     ? `<button type="button" class="topic-pill country-pill${countryActive ? ' active' : ''}" data-country-tab="1" title="Your country: ${esc(country.name)}">YOUR COUNTRY</button>`
     : '';
   els.topicsBar.innerHTML = countryPill + topics.map((topic) => {
-    const active = topic.id === state.topicId || (topic.id === 'sports' && current?.sports) || (topic.id === 'health' && current?.health);
+    const active = topic.id === state.topicId || (topic.id === 'sports' && current?.sports) || (topic.id === 'health' && current?.health) || (topic.id === 'entertainment' && current?.entertainment);
     return `<button type="button" class="topic-pill${active ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(topic.label)}</button>`;
   }).join('');
   if (!current?.sports && !current?.country && !topics.some((topic) => topic.id === state.topicId)) {
@@ -2457,6 +2458,28 @@ const MARKET_CLOSED = [
   '2027-11-25', '2027-12-24',
 ];
 const MARKET_HALF_DAYS = { '2026-11-27': 13, '2026-12-24': 13, '2027-11-26': 13 };
+
+function renderEntertainmentNav(topic = null) {
+  const current = topic || getTopic(state.topicId);
+  const show = current?.id === 'entertainment' || Boolean(current?.entertainment);
+  if (!show || !els.entertainmentSubnav) {
+    if (els.entertainmentSubnav) {
+      els.entertainmentSubnav.hidden = true;
+      els.entertainmentSubnav.innerHTML = '';
+    }
+    return;
+  }
+  const items = getAllTopics().filter((item) => item.id === 'entertainment' || item.entertainment);
+  els.entertainmentSubnav.innerHTML = items.map((item) => (
+    `<button type="button" class="sports-pill${item.id === current.id ? ' active' : ''}" data-entertainment-topic="${esc(item.id)}">${esc(item.id === 'entertainment' ? 'All entertainment' : item.label)}</button>`
+  )).join('');
+  els.entertainmentSubnav.hidden = false;
+  const active = els.entertainmentSubnav.querySelector('.sports-pill.active');
+  if (active) {
+    const left = active.offsetLeft - (els.entertainmentSubnav.clientWidth / 2) + (active.clientWidth / 2);
+    els.entertainmentSubnav.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+  }
+}
 
 function renderHealthNav(topic = null) {
   const current = topic || getTopic(state.topicId);
@@ -3042,6 +3065,7 @@ function updateTopicHeader(topic) {
   els.editorialActions.hidden = listen;
   renderSportsNav(topic);
   renderHealthNav(topic);
+  renderEntertainmentNav(topic);
   const active = els.topicsBar.querySelector('.topic-pill.active');
   if (active) {
     const left = active.offsetLeft - (els.topicsBar.clientWidth / 2) + (active.clientWidth / 2);
@@ -5017,7 +5041,7 @@ els.feedList.addEventListener('error', (event) => {
 let topicSwipe = null;
 
 function isSwipeExcluded(target) {
-  return Boolean(target.closest('.topics-bar, .sports-subnav, .health-subnav, .research-subnav, .reader-view, .modal-overlay, .audio-dock, .video-modal, input, select, textarea'));
+  return Boolean(target.closest('.topics-bar, .sports-subnav, .health-subnav, .entertainment-subnav, .research-subnav, .reader-view, .modal-overlay, .audio-dock, .video-modal, input, select, textarea'));
 }
 
 document.addEventListener('touchstart', (event) => {
@@ -5076,6 +5100,12 @@ els.sportsSubnav.addEventListener('click', (event) => {
   loadTopic(pill.dataset.sportTopic);
 });
 
+
+els.entertainmentSubnav?.addEventListener('click', (event) => {
+  const pill = event.target.closest('[data-entertainment-topic]');
+  if (!pill) return;
+  loadTopic(pill.dataset.entertainmentTopic);
+});
 els.healthSubnav?.addEventListener('click', (event) => {
   const pill = event.target.closest('[data-health-topic]');
   if (!pill) return;
