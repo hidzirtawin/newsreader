@@ -2862,7 +2862,7 @@ const NAV_CATEGORIES = [
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
-  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'comedy', 'magazine', 'horology', 'islam'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'islam'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'live-tv', 'podcasts', 'radio'] },
 ];
 
@@ -2914,7 +2914,7 @@ function renderTopicsBar() {
     topicPills = `<button type="button" class="nav-topic active" data-country-tab="1">${esc(deskName.toUpperCase())}</button><button type="button" class="nav-topic nav-topic-quiet" data-change-country="1">CHANGE COUNTRY</button>`;
   } else {
     topicPills = categoryTopics.map((topic) => (
-      `<button type="button" class="nav-topic${topic.id === state.topicId ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(navTopicLabel(topic))}</button>`
+      `<button type="button" class="nav-topic${topic.id === state.topicId || (topic.id === 'health' && current?.health) ? ' active' : ''}" data-topic="${esc(topic.id)}">${esc(navTopicLabel(topic))}</button>`
     )).join('');
     if (activeCategory === 'news') {
       topicPills += '<button type="button" class="nav-topic nav-topic-quiet" data-change-country="1">ALL COUNTRIES</button>';
@@ -3693,6 +3693,7 @@ function updateTopicHeader(topic) {
   }
   const listen = topic.type === 'radio' || topic.type === 'podcasts' || topic.type === 'livetv';
   els.editorialActions.hidden = listen;
+  renderHealthNav(topic);
   const active = els.topicsBar.querySelector('.nav-topic.active, .nav-category.active');
   if (active) {
     const row = active.parentElement;
@@ -5751,6 +5752,7 @@ document.addEventListener('touchstart', (event) => {
 function navSwipeTopics() {
   const current = getTopic(state.topicId);
   if (current?.country) return getVisibleTopics();
+  if (current?.health) return getAllTopics().filter((topic) => topic.id === 'health' || topic.health);
   const category = navCategoryOf(current?.id);
   const items = category ? navTopicsForCategory(category) : [];
   return items.length ? items : getVisibleTopics();

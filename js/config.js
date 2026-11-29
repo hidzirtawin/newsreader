@@ -997,6 +997,34 @@ const LIFESTYLE_FEEDS = [
 ];
 FEEDS.push(...LIFESTYLE_FEEDS);
 
+const GAMING_FEEDS = [
+  { id: 'ign', name: 'IGN', domain: 'ign.com', group: 'Gaming', url: 'https://feeds.ign.com/ign/all' },
+  { id: 'gamespot', name: 'GameSpot', domain: 'gamespot.com', group: 'Gaming', url: 'https://www.gamespot.com/feeds/mashup/' },
+  { id: 'eurogamer', name: 'Eurogamer', domain: 'eurogamer.net', group: 'Gaming', url: 'https://www.eurogamer.net/feed' },
+  { id: 'pc-gamer', name: 'PC Gamer', domain: 'pcgamer.com', group: 'Gaming', url: 'https://www.pcgamer.com/rss/' },
+  { id: 'rock-paper-shotgun', name: 'Rock Paper Shotgun', domain: 'rockpapershotgun.com', group: 'Gaming', url: 'https://www.rockpapershotgun.com/feed' },
+  { id: 'kotaku', name: 'Kotaku', domain: 'kotaku.com', group: 'Gaming', url: 'https://kotaku.com/rss' },
+  { id: 'push-square', name: 'Push Square', domain: 'pushsquare.com', group: 'Gaming', url: 'https://www.pushsquare.com/feeds/latest' },
+  { id: 'nintendo-life', name: 'Nintendo Life', domain: 'nintendolife.com', group: 'Gaming', url: 'https://www.nintendolife.com/feeds/latest' },
+  { id: 'pure-xbox', name: 'Pure Xbox', domain: 'purexbox.com', group: 'Gaming', url: 'https://www.purexbox.com/feeds/latest' },
+  { id: 'gamesradar', name: 'GamesRadar+', domain: 'gamesradar.com', group: 'Gaming', url: 'https://www.gamesradar.com/rss/' },
+  { id: 'destructoid', name: 'Destructoid', domain: 'destructoid.com', group: 'Gaming', url: 'https://www.destructoid.com/feed/' },
+  { id: 'pcgamesn', name: 'PCGamesN', domain: 'pcgamesn.com', group: 'Gaming', url: 'https://www.pcgamesn.com/feed' },
+  { id: 'playstation-blog', name: 'PlayStation Blog', domain: 'blog.playstation.com', group: 'Gaming', url: 'https://blog.playstation.com/feed/' },
+  { id: 'powerpyx', name: 'PowerPyx Guides', domain: 'powerpyx.com', group: 'Gaming', url: 'https://www.powerpyx.com/feed/' },
+];
+FEEDS.push(...GAMING_FEEDS);
+
+const GAMING_TOPIC = {
+  id: 'gaming',
+  label: 'GAMING',
+  title: 'Gaming',
+  limit: 60,
+  feeds: GAMING_FEEDS.map((feed) => feed.id),
+};
+const gamingIndex = TOPICS.findIndex((topic) => topic.id === 'lifestyle');
+TOPICS.splice(gamingIndex === -1 ? TOPICS.length : gamingIndex + 1, 0, GAMING_TOPIC);
+
 const MOVIES_TOPIC = {
   id: 'movies',
   label: 'MOVIES',
@@ -1309,6 +1337,20 @@ const HEALTH_FEEDS = [
 ];
 FEEDS.push(...HEALTH_FEEDS);
 
+const MEN_HEALTH_FEEDS = [
+  { id: 'mens-health', name: "Men's Health", domain: 'menshealth.com', group: 'Health', url: 'https://www.menshealth.com/rss/all.xml/' },
+  { id: 'mens-health-uk', name: "Men's Health UK", domain: 'menshealth.com', group: 'Health', url: 'https://www.menshealth.com/uk/rss/all.xml/' },
+  { id: 'men-health-news', name: "Men's Health News", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22men%27s+health%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'men-sexual-health', name: "Men's Sexual Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=men%27s+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'testosterone-news', name: 'Testosterone & Hormones', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=testosterone+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'prostate-news', name: 'Prostate Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=prostate+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'male-fertility', name: 'Male Fertility', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=male+fertility+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'healthline-men', name: "Healthline Men's Health", domain: 'healthline.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+men%27s+health+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'medicalnews-men', name: "Medical News Today Men's Health", domain: 'medicalnewstoday.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+men%27s+health+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'cleveland-men', name: 'Cleveland Clinic Men\'s Health', domain: 'health.clevelandclinic.org', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealth.clevelandclinic.org+men%27s+health+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...MEN_HEALTH_FEEDS);
+
 const HEALTH_TOPIC = {
   id: 'health',
   label: 'HEALTH',
@@ -1318,10 +1360,16 @@ const HEALTH_TOPIC = {
     'diet-doctor', 'ruled-me', 'perfect-keto', 'precision-nutrition', 'weight-loss-news', 'keto-news', 'glp1-news', 'obesity-news', 'healthline-weight', 'medicalnews-weight',
     'mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental',
     'sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual',
+    'mens-health', 'mens-health-uk', 'men-health-news', 'men-sexual-health', 'testosterone-news', 'prostate-news', 'male-fertility', 'healthline-men', 'medicalnews-men', 'cleveland-men',
   ],
 };
 const scienceIndex = TOPICS.findIndex((topic) => topic.id === 'science');
 TOPICS.splice(scienceIndex === -1 ? TOPICS.length : scienceIndex, 0, HEALTH_TOPIC);
+
+const HEALTH_SUBTOPICS = [
+  { id: 'health-men', label: "MEN'S HEALTH", title: "Men's Health", health: true, feeds: ['mens-health', 'mens-health-uk', 'men-health-news', 'men-sexual-health', 'testosterone-news', 'prostate-news', 'male-fertility', 'healthline-men', 'medicalnews-men', 'cleveland-men'] },
+];
+for (const topic of HEALTH_SUBTOPICS) TOPICS.push(topic);
 
 
 
