@@ -1654,6 +1654,9 @@ export const RADIO_STATIONS = [
   { id: 'genre-indie-pop', name: 'Hear Me Indie', region: 'Community & genres', frequency: 'Indie pop', language: 'English', description: 'Independent pop and emerging artists', stream: 'https://radio.hearme.fm:8056/stream' },
   { id: 'genre-indie-rock', name: 'KM Radio', region: 'Community & genres', frequency: 'Indie rock', language: 'English', description: 'Global indie rock, pop and country', stream: 'https://a6.asurahosting.com/listen/km_radio/radio.mp3' },
   { id: 'genre-community', name: 'Community Radio', region: 'Community & genres', frequency: 'Community', language: 'English', description: 'Community radio, local voices and eclectic music', stream: 'https://stream.laut.fm/communityradio' },
+  { id: 'genre-running', name: 'Run Club Radio', region: 'Community & genres', frequency: 'Running', language: 'English', description: 'Inspirational running talk and uplifting songs for your run', stream: 'https://streaming.positivity.radio/pr/running/icecast.audio' },
+  { id: 'genre-marathon', name: 'Marathon Hits', region: 'Community & genres', frequency: 'Marathon', language: 'English', description: 'High-energy hits to carry you through long runs and race day', stream: 'https://streaming.nrjaudio.fm/ou6pz5xp336f' },
+  { id: 'genre-workout', name: 'Workout Energy', region: 'Community & genres', frequency: 'Workout', language: 'English', description: 'Nonstop workout, gym and training music', stream: 'https://stream.laut.fm/workout' },
 ];
 
 export const PODCAST_SHOWS = [
