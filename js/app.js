@@ -332,6 +332,9 @@ const state = {
   listeningToken: 0,
   listeningStartAttempts: 0,
   listeningRetryTimer: null,
+  listenPreludeActive: false,
+  listenReadyPending: false,
+  listenPreludeToken: 0,
   piperContext: null,
   piperSource: null,
   piperBuffer: null,
@@ -1554,16 +1557,6 @@ function unlockPiperAudio() {
   } catch { /* playback will be attempted when the voice is ready */ }
 }
 
-function unlockBrowserSpeech() {
-  if (!('speechSynthesis' in window)) return;
-  try {
-    const utterance = new SpeechSynthesisUtterance(' ');
-    utterance.volume = 0;
-    utterance.rate = 10;
-    window.speechSynthesis.speak(utterance);
-    window.speechSynthesis.cancel();
-  } catch { /* browser speech is optional */ }
-}
 
 function stopPiperAudio() {
   const audio = els.piperAudio;
@@ -1741,7 +1734,11 @@ function speakBrowserChunk(chunk, token) {
     if (token === state.readerSpeechToken) stopReaderSpeech();
   };
   armWatchdog();
-  window.speechSynthesis.speak(utterance);
+  // A cancel() immediately before speak() can silently drop the utterance
+  // on some mobile browsers. Give the engine a moment to settle.
+  setTimeout(() => {
+    if (token === state.readerSpeechToken && !advanced) window.speechSynthesis.speak(utterance);
+  }, 80);
 }
 
 async function speakNextChunk() {
@@ -1917,16 +1914,69 @@ function listeningStep(direction, { auto = false } = {}) {
   startListening(next);
 }
 
+function finishBrowserPrelude(token) {
+  if (token !== state.listenPreludeToken) return;
+  if (state.listenPreludeActive && 'speechSynthesis' in window) {
+    try { window.speechSynthesis.cancel(); } catch { /* optional */ }
+  }
+  state.listenPreludeActive = false;
+  if (!state.listeningActive) return;
+  if (state.listenReadyPending) {
+    state.listenReadyPending = false;
+    setTimeout(() => startReaderSpeech({ allowSummary: true }), 120);
+  }
+}
+
+function startBrowserPrelude(article) {
+  if (!('speechSynthesis' in window)) return false;
+  state.listenPreludeToken += 1;
+  const token = state.listenPreludeToken;
+  state.listenPreludeActive = true;
+  state.listenReadyPending = false;
+  state.readerSpeechMode = 'browser';
+  state.readerSpeechLang = detectSpeechLang(article?.title || '');
+  state.readerSpeaking = true;
+  updateListenUi();
+  setListenKicker('Browser voice');
+  const text = String(article?.title || 'Reading article').trim().replace(/\s+/g, ' ');
+  const utterance = new SpeechSynthesisUtterance(`${text}.`);
+  utterance.lang = state.readerSpeechLang;
+  utterance.rate = Math.max(0.5, Math.min(2.5, state.piperRate));
+  utterance.volume = 1;
+  const voices = window.speechSynthesis.getVoices?.() || [];
+  const voice = voices.find((item) => item.lang === state.readerSpeechLang)
+    || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
+  if (voice) utterance.voice = voice;
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    finishBrowserPrelude(token);
+  };
+  utterance.onend = finish;
+  utterance.onerror = finish;
+  // If the engine never starts, do not hold the article hostage.
+  setTimeout(() => {
+    if (!window.speechSynthesis.speaking && !window.speechSynthesis.pending) finish();
+  }, 2500);
+  // Some browsers never fire onend for a short prelude. Do not let the
+  // article stall behind it.
+  setTimeout(finish, 5000);
+  window.speechSynthesis.speak(utterance);
+  return true;
+}
+
 function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   const target = article || state.readerArticle;
   if (!target) {
     showToast('No story is open to listen to.');
     return;
   }
-  unlockPiperAudio();
-  unlockBrowserSpeech();
+  const useBrowser = state.piperVoiceId === 'browser';
   const same = state.readerOpen && state.readerArticle?.id === target.id;
   if (!same) openReader(target);
+  if (useBrowser) startBrowserPrelude(target);
+  else unlockPiperAudio();
   state.listeningToken += 1;
   state.listeningStartAttempts = 0;
   if (state.listeningRetryTimer) {
@@ -1941,12 +1991,15 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   els.audioPlayer.pause();
   state.player.playing = false;
   updateDockControls();
-  setListenKicker('Preparing audio…');
+  setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
-  const useBrowser = state.piperVoiceId === 'browser';
   const ready = useBrowser || (same && state.readerReady) ? Promise.resolve() : waitForReaderReady(12000);
   ready.then(() => {
     if (token !== state.listeningToken || !state.listeningActive) return;
+    if (useBrowser && state.listenPreludeActive) {
+      state.listenReadyPending = true;
+      return;
+    }
     startReaderSpeech({ allowSummary: useBrowser || state.readerReady });
   });
 }
