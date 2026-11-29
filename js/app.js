@@ -322,6 +322,7 @@ const state = {
   readerSpeechToken: 0,
   readerSpeechCache: new Map(),
   readerReady: false,
+  readerHasFullText: false,
   readerReadyWaiters: [],
   listeningActive: false,
   listeningPaused: false,
@@ -1142,6 +1143,7 @@ function renderReaderExtraction(extraction, article, assessment) {
   els.readerScroll.scrollTop = 0;
   els.readerProgressBar.style.width = '0%';
   document.title = `${extraction.title || article.title} | Tawin Newsreader`;
+  state.readerHasFullText = true;
   markReaderReady();
 }
 
@@ -1348,6 +1350,7 @@ async function renderReaderService(article) {
         els.readerNotice.hidden = false;
         els.readerNotice.textContent = 'Publisher view inside Tawin Newsreader.';
         els.readerBody.innerHTML = sanitizeReaderHtml(node.innerHTML, article.url);
+        state.readerHasFullText = true;
         markReaderReady();
         return;
       }
@@ -1420,7 +1423,10 @@ function renderReaderFallback(article, extraction, { checking = false } = {}) {
       : 'This publisher blocks full-text reading and no archived copy was found. The headline and source are preserved above.';
   els.readerArchiveBtn.hidden = checking;
   els.readerRetryBtn.hidden = checking;
-  if (!checking) markReaderReady();
+  if (!checking) {
+    state.readerHasFullText = false;
+    markReaderReady();
+  }
 }
 
 async function waitForReaderController(timeoutMs = 8000) {
@@ -1702,7 +1708,7 @@ function finishReaderSpeech() {
   state.readerSpeechIndex = 0;
   updateMediaSessionPlayback('none');
   updateListenUi();
-  if (state.listeningActive && state.listeningAutoNext) {
+  if (state.listeningActive && state.listeningAutoNext && state.readerHasFullText) {
     const token = state.listeningToken;
     setListenKicker('Next story…');
     setTimeout(() => {
@@ -1738,12 +1744,12 @@ function scheduleListenRetry() {
   }, 1000);
 }
 
-function startReaderSpeech() {
+function startReaderSpeech({ allowSummary = false } = {}) {
   if (!state.readerArticle) return;
-  // Wait for the full reader extraction before speaking. Starting from the
-  // short service preview made the narrator finish one sentence and jump to
-  // the next story, which looked like the app refreshing.
-  if (state.listeningActive && !state.readerReady && state.listeningStartAttempts < 30) {
+  // Give the full extraction a chance, but do not wait forever. If the
+  // publisher only supplies a short summary, read that instead of jumping
+  // straight to the next story.
+  if (state.listeningActive && !state.readerReady && !allowSummary && state.listeningStartAttempts < 30) {
     state.listeningStartAttempts += 1;
     setListenKicker('Preparing audio…');
     scheduleListenRetry();
@@ -1871,7 +1877,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
   ready.then(() => {
     if (token !== state.listeningToken || !state.listeningActive) return;
-    startReaderSpeech();
+    startReaderSpeech({ allowSummary: !state.readerReady });
   });
 }
 
@@ -2027,6 +2033,7 @@ function openReader(article, { fromLink = false } = {}) {
   els.readerFallback.hidden = true;
   els.readerNotice.hidden = true;
   state.readerReady = false;
+  state.readerHasFullText = false;
   state.readerReadyWaiters = [];
   loadReaderContent(article);
 }
