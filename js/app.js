@@ -2,7 +2,7 @@
  * app.js — UI orchestration for Tawin Newsreader.
  */
 
-import { PIPER_VOICES, piperSupports, piperVoiceFor, piperWav, releasePiper, setPiperStatusHandler } from './piperVoice.js';
+import { PIPER_VOICES, defaultPiperVoice, piperSupports, piperVoiceFor, piperWav, releasePiper, setPiperStatusHandler } from './piperVoice.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -1703,13 +1703,13 @@ function updateListenUi() {
       const browserEngine = state.piperVoiceId === 'browser';
       els.listenVoiceSelect.disabled = chinese && !browserEngine;
       els.listenVoiceSelect.title = chinese && !browserEngine
-        ? 'Chinese articles use the Mandarin Piper voice'
+        ? 'Chinese articles use the in-app Mandarin voice'
         : '';
       if (!chinese || browserEngine) els.listenVoiceSelect.value = state.piperVoiceId;
     }
     if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
     if (els.listenBarKicker && !els.listenBarKicker.textContent) {
-      els.listenBarKicker.textContent = state.readerSpeechMode === 'piper' ? 'Piper voice' : 'Browser voice';
+      els.listenBarKicker.textContent = state.readerSpeechMode === 'piper' ? 'In-app voice' : 'Device voice';
     }
   }
   if (els.readerListenBtn) {
@@ -1802,10 +1802,11 @@ function switchToBrowserVoice(message) {
   releasePiper();
   state.piperVoiceId = 'browser';
   safeSet('newsreader_piper_voice', 'browser');
+  safeSet('newsreader_piper_optin', '0');
   state.readerSpeechVoice = '';
   state.readerSpeechMode = 'browser';
   state.readerSpeaking = true;
-  showToast(message || 'Piper voice could not play here. Using the browser voice.');
+  showToast(message || 'In-app voice could not play here. Using the device voice.');
   updateListenUi();
   if (isMobileDevice()) {
     const text = `${state.readerArticle?.title || ''}. ${readerSpeechText()}`.replace(/\s+/g, ' ').trim();
@@ -1966,16 +1967,16 @@ async function speakNextChunk(firstImmediate = false) {
     return;
   }
   try {
-    setListenKicker('Piper voice · preparing');
+    setListenKicker('In-app voice · preparing');
     const url = await getPiperUrl(chunk, token);
     if (!url || token !== state.readerSpeechToken || !state.readerSpeaking) return;
     if (state.listeningPaused) return;
-    setListenKicker('Piper voice');
+    setListenKicker('In-app voice');
     playPiperUrl(url, token);
     prefetchPiper(state.readerSpeechIndex + 1, token);
   } catch {
     if (token !== state.readerSpeechToken) return;
-    switchToBrowserVoice('Piper voice could not start on this device. Using the browser voice.');
+    switchToBrowserVoice('In-app voice could not start. Using the device voice.');
   }
 }
 
@@ -2085,7 +2086,7 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   state.readerSpeechTotalChars = state.readerSpeechQueue.reduce((sum, chunk) => sum + chunk.length, 0);
   state.listenProgressTotal = state.readerSpeechTotalChars;
   if (!els.audioDock.hidden) closeAudioDock();
-  setListenKicker(state.readerSpeechMode === 'piper' ? 'Piper voice · starting' : 'Browser voice');
+  setListenKicker(state.readerSpeechMode === 'piper' ? 'In-app voice · starting' : 'Device voice');
   updateListenUi();
   updateListeningMediaSession();
   if (state.readerSpeechMode === 'browser' && isMobileDevice()) {
@@ -2097,16 +2098,30 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   if (state.readerSpeechMode === 'browser') {
     listenProgressStart(state.readerSpeechTotalChars, 0, state.readerSpeechQueue[0]?.length || 0);
   } else {
-    listenProgressLoading('Preparing voice…');
+    listenProgressLoading('Preparing in-app voice…');
   }
   if (state.readerSpeechMode === 'piper') {
     const piperToken = state.readerSpeechToken;
+    const startedAt = Date.now();
+    const countdown = setInterval(() => {
+      if (piperToken !== state.readerSpeechToken || !state.readerSpeaking) {
+        clearInterval(countdown);
+        return;
+      }
+      if (els.piperAudio && !els.piperAudio.paused) {
+        clearInterval(countdown);
+        return;
+      }
+      const seconds = Math.round((Date.now() - startedAt) / 1000);
+      setListenKicker(seconds > 2 ? `In-app voice · preparing ${seconds}s` : 'In-app voice · preparing');
+    }, 1000);
     setTimeout(() => {
+      clearInterval(countdown);
       if (piperToken !== state.readerSpeechToken || !state.readerSpeaking || state.listeningPaused) return;
       if (state.readerSpeechMode !== 'piper') return;
       if (els.piperAudio && !els.piperAudio.paused) return;
-      switchToBrowserVoice('Piper is taking too long on this device. Using the browser voice.');
-    }, 15000);
+      switchToBrowserVoice('The in-app voice is taking too long. Using the device voice.');
+    }, 30000);
   }
   speakNextChunk(keepEngine);
 }
@@ -2138,18 +2153,18 @@ function speakMobileBrowserText(text, token) {
   };
   utterance.onerror = () => {
     if (token !== state.readerSpeechToken) return;
-    usePiperFallback('Mobile browser voice stopped. Trying the Piper voice.');
+    usePiperFallback('Device voice stopped. Trying the in-app voice.');
   };
   try {
     window.speechSynthesis.speak(utterance);
   } catch {
-    usePiperFallback('Mobile browser voice is unavailable. Trying the Piper voice.');
+    usePiperFallback('Device voice is unavailable. Trying the in-app voice.');
     return;
   }
   setTimeout(() => {
     if (token !== state.readerSpeechToken || started) return;
     if (window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
-    usePiperFallback('Mobile browser voice did not start. Trying the Piper voice.');
+    usePiperFallback('Device voice did not start. Trying the in-app voice.');
   }, 3500);
 }
 
@@ -2189,7 +2204,7 @@ function startMobileListening(article) {
     startReaderSpeech({ allowSummary: true, keepEngine: true });
   };
   utterance.onerror = () => {
-    if (state.listeningActive) usePiperFallback('Mobile browser voice stopped. Trying the Piper voice.');
+    if (state.listeningActive) usePiperFallback('Device voice stopped. Trying the in-app voice.');
   };
   try {
     window.speechSynthesis.speak(utterance);
@@ -2198,7 +2213,7 @@ function startMobileListening(article) {
   }
   setTimeout(() => {
     if (state.readerSpeechToken && !started && !window.speechSynthesis.speaking && !window.speechSynthesis.pending && state.listeningActive && !state.audioFallbackTried) {
-      usePiperFallback('Mobile browser voice did not start. Trying the Piper voice.');
+      usePiperFallback('Device voice did not start. Trying the in-app voice.');
     }
   }, 3500);
   return true;
@@ -2255,14 +2270,14 @@ function usePiperFallback(message) {
   state.audioFallbackTried = true;
   state.listenPreludeActive = false;
   state.listenReadyPending = false;
-  state.piperVoiceId = PIPER_VOICES[0].id;
+  state.piperVoiceId = defaultPiperVoice();
   safeSet('newsreader_piper_voice', state.piperVoiceId);
   state.readerSpeechMode = 'piper';
   state.readerSpeechVoice = piperVoiceFor(state.readerSpeechLang, state.piperVoiceId);
   state.readerSpeaking = true;
   unlockPiperAudio();
-  setListenKicker('Piper voice');
-  showToast(message || 'Browser voice is unavailable. Trying Piper voice.');
+  setListenKicker('In-app voice');
+  showToast(message || 'Device voice is unavailable. Trying the in-app voice.');
   startReaderSpeech({ allowSummary: true });
   return true;
 }
@@ -2274,7 +2289,7 @@ function finishBrowserPrelude(token) {
   state.listenPreludeActive = false;
   if (!state.listeningActive) return;
   if (!started && !state.audioFallbackTried) {
-    usePiperFallback('Browser voice is not starting on this device. Trying Piper voice.');
+    usePiperFallback('Device voice is not starting. Trying the in-app voice.');
     return;
   }
   state.listenReadyPending = false;
@@ -2363,21 +2378,21 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
-  listenProgressLoading(useBrowser ? 'Preparing voice…' : 'Preparing audio…');
+  listenProgressLoading(useBrowser ? 'Preparing device voice…' : 'Preparing in-app voice…');
 
   if (useBrowser) {
     // Phones need the very first utterance inside the tap. On a phone the
     // headline and article are spoken as one continuous mobile utterance.
     if (isMobileDevice() && 'speechSynthesis' in window) {
       if (!startMobileListening(target)) {
-        usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
+        usePiperFallback('Device voice is unavailable. Trying the in-app voice.');
       }
       return;
     }
     const browserPrelude = startBrowserPrelude(target);
     if (!browserPrelude) {
       setTimeout(() => {
-        if (state.listeningActive) usePiperFallback('Browser voice is unavailable. Trying Piper voice.');
+        if (state.listeningActive) usePiperFallback('Device voice is unavailable. Trying the in-app voice.');
       }, 100);
     }
     const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
@@ -2435,28 +2450,32 @@ function toggleListeningPause() {
 function initPiperControls() {
   const savedVoice = safeGet('newsreader_piper_voice');
   const migrated = safeGet('newsreader_listen_engine_v2');
-  const piperOptIn = safeGet('newsreader_piper_optin') === '1';
+  const engineChoice = safeGet('newsreader_piper_optin');
+  const explicitChoice = engineChoice === '1' || engineChoice === '0';
   if (!migrated) {
-    // Reliability first: start with the fast native voice. Piper remains
-    // selectable in the voice menu for anyone who wants it.
-    state.piperVoiceId = 'browser';
-    safeSet('newsreader_piper_voice', 'browser');
+    // The in-app synthesiser is the default: Listen works the same on every
+    // device and does not depend on which system voices are installed.
+    state.piperVoiceId = defaultPiperVoice();
+    safeSet('newsreader_piper_voice', state.piperVoiceId);
     safeSet('newsreader_listen_engine_v2', '1');
   } else if (savedVoice === 'browser' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) {
     state.piperVoiceId = savedVoice;
-  }
-  // Phones should never be forced onto a cached Piper model from an older
-  // version. Piper stays available, but only after an explicit choice here.
-  if (isMobileDevice() && !piperOptIn && state.piperVoiceId !== 'browser' && 'speechSynthesis' in window) {
-    state.piperVoiceId = 'browser';
-    safeSet('newsreader_piper_voice', 'browser');
+    // Older editions defaulted to the system voice. Move those readers to
+    // the in-app engine unless they deliberately picked the device voice.
+    if (!explicitChoice && savedVoice === 'browser') {
+      state.piperVoiceId = defaultPiperVoice();
+      safeSet('newsreader_piper_voice', state.piperVoiceId);
+    }
+  } else {
+    state.piperVoiceId = defaultPiperVoice();
+    safeSet('newsreader_piper_voice', state.piperVoiceId);
   }
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
     els.listenVoiceSelect.innerHTML = `${PIPER_VOICES
-      .map((voice) => `<option value="${esc(voice.id)}">${esc(voice.label)}</option>`)
-      .join('')}<option value="browser">Browser voice (fast)</option>`;
+      .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
+      .join('')}<option value="browser">Device voice (fast)</option>`;
     els.listenVoiceSelect.value = state.piperVoiceId;
   }
   if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
@@ -2489,7 +2508,7 @@ function setPiperRate(rate) {
 setPiperStatusHandler((message) => {
   if (!state.listeningActive) return;
   if (/^Loading Piper voice|^Loading model|^Successfully initialized/i.test(message)) {
-    setListenKicker(message.startsWith('Successfully') ? 'Piper voice' : 'Piper voice · loading');
+    setListenKicker(message.startsWith('Successfully') ? 'In-app voice' : 'In-app voice · preparing');
   }
 });
 
@@ -5138,7 +5157,7 @@ function updateListeningMediaSession() {
   const article = state.readerArticle;
   setMediaMetadata({
     title: article.title || 'Tawin Newsreader',
-    artist: state.readerSpeechMode === 'piper' ? 'Piper voice' : 'Browser voice',
+    artist: state.readerSpeechMode === 'piper' ? 'In-app voice' : 'Device voice',
     album: article.source || 'Tawin Newsreader',
     artwork: article.imageUrl || '',
   });
