@@ -58,6 +58,7 @@ import {
   loadPodcastSnapshot,
 } from './feedService.js';
 import { checkArchive } from './archive.js';
+import { deleteDocument, getDocument, importFile, listDocuments, putDocument } from './library.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1837,7 +1838,7 @@ function playPiperUrl(url, token) {
   };
   audio.onerror = () => fallback('The Piper audio could not play on this device. Using the browser voice.');
   audio.src = url;
-  audio.playbackRate = Math.max(0.5, Math.min(2.5, Number(state.piperRate) || 1));
+  audio.playbackRate = Math.max(0.5, Math.min(4, Number(state.piperRate) || 1));
   audio.preservesPitch = true;
   audio.play().catch(() => fallback('Mobile playback blocked the Piper audio. Using the browser voice.'));
   updatePiperMediaPosition();
@@ -1888,7 +1889,7 @@ function speakBrowserChunk(chunk, token, immediate = false) {
   }
   const utterance = new SpeechSynthesisUtterance(chunk);
   utterance.lang = state.readerSpeechLang;
-  utterance.rate = Math.max(0.5, Math.min(2.5, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
+  utterance.rate = Math.max(0.5, Math.min(4, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
   utterance.pitch = 1;
   const voices = window.speechSynthesis.getVoices?.() || [];
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
@@ -2117,7 +2118,7 @@ function speakMobileBrowserText(text, token) {
   listenProgressStart(text.length, 0, text.length);
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = state.readerSpeechLang;
-  utterance.rate = Math.max(0.5, Math.min(2.5, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
+  utterance.rate = Math.max(0.5, Math.min(4, (state.readerSpeechLang.startsWith('zh') ? 0.95 : 1) * state.piperRate));
   utterance.pitch = 1;
   utterance.volume = 1;
   const voices = window.speechSynthesis.getVoices?.() || [];
@@ -2174,7 +2175,7 @@ function startMobileListening(article) {
   // straight into the article, by which time the full text is ready.
   const utterance = new SpeechSynthesisUtterance(`${lead}.`);
   utterance.lang = state.readerSpeechLang;
-  utterance.rate = Math.max(0.5, Math.min(2.5, state.piperRate));
+  utterance.rate = Math.max(0.5, Math.min(4, state.piperRate));
   utterance.volume = 1;
   const voices = window.speechSynthesis.getVoices?.() || [];
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
@@ -2297,7 +2298,7 @@ function startBrowserPrelude(article) {
   const text = String(article?.title || 'Reading article').trim().replace(/\s+/g, ' ');
   const utterance = new SpeechSynthesisUtterance(`${text}.`);
   utterance.lang = state.readerSpeechLang;
-  utterance.rate = Math.max(0.5, Math.min(2.5, state.piperRate));
+  utterance.rate = Math.max(0.5, Math.min(4, state.piperRate));
   utterance.volume = 1;
   const voices = window.speechSynthesis.getVoices?.() || [];
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
@@ -2451,7 +2452,7 @@ function initPiperControls() {
     safeSet('newsreader_piper_voice', 'browser');
   }
   const savedRate = Number(safeGet('newsreader_piper_rate'));
-  if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 2.5) state.piperRate = savedRate;
+  if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
     els.listenVoiceSelect.innerHTML = `${PIPER_VOICES
       .map((voice) => `<option value="${esc(voice.id)}">${esc(voice.label)}</option>`)
@@ -2475,7 +2476,7 @@ function setPiperVoice(voiceId) {
 }
 
 function setPiperRate(rate) {
-  const value = Math.max(0.5, Math.min(2.5, Number(rate) || 1));
+  const value = Math.max(0.5, Math.min(4, Number(rate) || 1));
   state.piperRate = value;
   safeSet('newsreader_piper_rate', String(value));
   if (els.piperAudio) {
@@ -2497,6 +2498,32 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
   const resolved = resolveReaderArticle(article);
   state.readerArticle = resolved;
   setReaderHeader(resolved);
+
+  if (resolved.libraryId) {
+    try {
+      const doc = await getDocument(resolved.libraryId);
+      if (!doc) throw new Error('This document is no longer in your library.');
+      const extraction = {
+        title: doc.title,
+        byline: doc.author || '',
+        siteName: 'My library',
+        publishedTime: new Date(doc.createdAt || Date.now()).toISOString(),
+        image: '',
+        content: textToParagraphs(doc.text),
+        textContent: doc.text,
+        textLength: doc.text.length,
+        kind: 'library',
+        url: '',
+      };
+      renderReaderExtraction(extraction, resolved, { usable: true, good: true, blocked: false, length: doc.text.length });
+      els.readerToolbarState.textContent = 'My library';
+      els.readerNotice.hidden = true;
+      return;
+    } catch (error) {
+      renderReaderFallback({ ...resolved, summary: error?.message || '' }, null, { checking: false });
+      return;
+    }
+  }
 
   // Free sites and WallHop-supported mastheads: show the reader service
   // immediately, then upgrade to a styled extraction when the HTML parses.
@@ -2666,6 +2693,95 @@ function closeModal(modal) {
     document.body.style.overflow = '';
     state.lastFocus?.focus?.({ preventScroll: true });
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* My library                                                          */
+/* ------------------------------------------------------------------ */
+
+function libraryModal() {
+  return document.getElementById('libraryModal');
+}
+
+function libraryStatus(message, isError = false) {
+  const status = document.getElementById('libraryStatus');
+  if (!status) return;
+  status.textContent = message || '';
+  status.classList.toggle('is-error', Boolean(isError));
+}
+
+function libraryItemMeta(doc) {
+  const words = Math.max(1, Math.round((doc.chars || 0) / 5.5));
+  const date = doc.createdAt ? new Date(doc.createdAt).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  return [doc.kind, `${words.toLocaleString()} words`, date].filter(Boolean).join(' · ');
+}
+
+async function renderLibraryList() {
+  const list = document.getElementById('libraryList');
+  if (!list) return;
+  try {
+    const items = await listDocuments();
+    if (!items.length) {
+      list.innerHTML = '<p class="library-empty">Nothing saved yet. Upload a book or paste an article link above.</p>';
+      return;
+    }
+    list.innerHTML = items.map((doc) => `<div class="library-item" data-library-id="${esc(doc.id)}">
+      <div class="library-item-body">
+        <span class="library-item-title">${esc(doc.title)}</span>
+        <span class="library-item-meta">${esc(libraryItemMeta(doc))}</span>
+      </div>
+      <div class="library-item-actions">
+        <button class="library-open-btn" type="button" data-library-open="${esc(doc.id)}">Read</button>
+        <button class="library-delete-btn" type="button" data-library-delete="${esc(doc.id)}" aria-label="Delete ${esc(doc.title)}">Delete</button>
+      </div>
+    </div>`).join('');
+  } catch (error) {
+    list.innerHTML = `<p class="library-empty">${esc(error?.message || 'Library storage is unavailable.')}</p>`;
+  }
+}
+
+async function openLibraryModal() {
+  const modal = libraryModal();
+  if (!modal) return;
+  libraryStatus('');
+  openModal(modal);
+  await renderLibraryList();
+}
+
+async function saveArticleToLibrary(rawUrl) {
+  let url = String(rawUrl || '').trim();
+  if (!url) throw new Error('Paste an article link first.');
+  if (!/^https?:\/\//i.test(url)) url = `https://${url}`;
+  let host = '';
+  try { host = new URL(url).hostname.replace(/^www\./, ''); } catch { throw new Error('That link is not valid.'); }
+  libraryStatus('Fetching the article…');
+  let extraction = await jinaMarkdownExtraction({ url, title: host, source: host, domain: host }, 40000).catch(() => null);
+  if (!extraction || extraction.textLength < 200) {
+    const html = await fetchReaderText(url, 12000).catch(() => '');
+    extraction = html ? extractArticle(html, url) : null;
+  }
+  if (!extraction || extraction.textLength < 200) {
+    throw new Error('The article could not be read. Try another link or upload a file.');
+  }
+  const document = {
+    id: `doc-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
+    title: extraction.title || host,
+    author: extraction.byline || '',
+    text: extraction.textContent,
+    kind: 'Article',
+    size: 0,
+    chars: extraction.textLength,
+    source: url,
+    createdAt: Date.now(),
+  };
+  await putDocument(document);
+  return document;
+}
+
+function openLibraryDocument(id) {
+  if (!id) return;
+  closeModal(libraryModal());
+  openReader({ id: `library-${id}`, libraryId: id, title: 'My library', source: 'My library', url: '', domain: '' });
 }
 
 /* ------------------------------------------------------------------ */
@@ -6369,6 +6485,57 @@ window.addEventListener('appinstalled', () => {
 
 els.readerBackBtn.addEventListener('click', readerBack);
 els.readerCloseBtn.addEventListener('click', closeReader);
+document.getElementById('openLibraryBtn')?.addEventListener('click', () => {
+  closeMenu();
+  openLibraryModal();
+});
+document.getElementById('closeLibraryBtn')?.addEventListener('click', () => closeModal(libraryModal()));
+document.getElementById('closeLibraryDoneBtn')?.addEventListener('click', () => closeModal(libraryModal()));
+document.getElementById('libraryPickBtn')?.addEventListener('click', () => document.getElementById('libraryFileInput')?.click());
+document.getElementById('libraryFileInput')?.addEventListener('change', async (event) => {
+  const files = [...(event.target.files || [])];
+  if (!files.length) return;
+  for (const file of files) {
+    try {
+      libraryStatus(`Reading ${file.name}…`);
+      const doc = await importFile(file);
+      libraryStatus(`Added “${doc.title}”.`);
+    } catch (error) {
+      libraryStatus(error?.message || `Could not read ${file.name}.`, true);
+    }
+  }
+  event.target.value = '';
+  await renderLibraryList();
+});
+document.getElementById('libraryUrlForm')?.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const input = document.getElementById('libraryUrlInput');
+  const button = event.target.querySelector('button[type="submit"]');
+  if (button) button.disabled = true;
+  try {
+    const doc = await saveArticleToLibrary(input?.value || '');
+    if (input) input.value = '';
+    libraryStatus(`Saved “${doc.title}”.`);
+    await renderLibraryList();
+  } catch (error) {
+    libraryStatus(error?.message || 'The article could not be saved.', true);
+  } finally {
+    if (button) button.disabled = false;
+  }
+});
+document.getElementById('libraryList')?.addEventListener('click', async (event) => {
+  const open = event.target.closest('[data-library-open]');
+  if (open) {
+    openLibraryDocument(open.dataset.libraryOpen);
+    return;
+  }
+  const remove = event.target.closest('[data-library-delete]');
+  if (!remove) return;
+  await deleteDocument(remove.dataset.libraryDelete);
+  if (state.readerArticle?.libraryId === remove.dataset.libraryDelete) closeReader();
+  await renderLibraryList();
+});
+
 els.readerListenBtn?.addEventListener('click', () => {
   if (state.readerSpeaking) stopReaderSpeech();
   else startListening(state.readerArticle);

@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=107">
+  <link rel="stylesheet" href="./css/styles.css?v=108">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -61,6 +61,14 @@
               <path d="M19 10v4"></path>
             </svg>
             <span>Listen to stories</span>
+          </button>
+
+          <button id="openLibraryBtn" class="menu-item-btn" type="button" title="Import books, PDFs and saved articles">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+            <span>My library</span>
           </button>
 
           <button id="openQuickUrlBtn" class="menu-item-btn" type="button" title="Open or route any article URL">
@@ -267,6 +275,34 @@
           <button id="resetRulesBtn" class="btn-icon btn-danger" type="button">Reset to defaults</button>
         </div>
         <button id="closeRulesDoneBtn" class="btn-icon" type="button">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- My library -->
+  <div id="libraryModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="libraryModalTitle" aria-hidden="true" inert>
+    <div class="modal-content library-modal-content">
+      <div class="modal-header">
+        <h2 id="libraryModalTitle" class="modal-title">My library</h2>
+        <button id="closeLibraryBtn" class="modal-close" type="button" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-intro">Import a book or document, or save an article to read and listen offline. Files stay on this device.</p>
+        <div class="library-import-row">
+          <input id="libraryFileInput" type="file" accept=".txt,.md,.markdown,.html,.htm,.pdf,.epub" multiple hidden>
+          <button id="libraryPickBtn" class="form-btn" type="button">Upload file</button>
+          <span class="library-import-hint">TXT, Markdown, HTML, PDF or EPUB · PDF/EPUB download a reader once</span>
+        </div>
+        <form id="libraryUrlForm" class="inline-form library-url-form">
+          <label class="visually-hidden" for="libraryUrlInput">Article link</label>
+          <input id="libraryUrlInput" class="form-input" type="url" placeholder="Paste an article link…" autocomplete="off">
+          <button class="form-btn" type="submit">Save article</button>
+        </form>
+        <p id="libraryStatus" class="library-status" role="status" aria-live="polite"></p>
+        <div id="libraryList" class="library-list"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="closeLibraryDoneBtn" class="btn-icon" type="button">Done</button>
       </div>
     </div>
   </div>
@@ -535,6 +571,10 @@
             <option value="1.25">1.25×</option>
             <option value="1.5">1.5×</option>
             <option value="2">2×</option>
+            <option value="2.5">2.5×</option>
+            <option value="3">3×</option>
+            <option value="3.5">3.5×</option>
+            <option value="4">4×</option>
           </select>
         </label>
       </div>
