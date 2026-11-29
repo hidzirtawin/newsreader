@@ -410,7 +410,7 @@ async function pool(items, concurrency, worker) {
 async function requestFeed(feed, userAgent) {
   const response = await fetch(feed.url, {
     headers: { 'User-Agent': userAgent, Accept: '*/*' },
-    signal: AbortSignal.timeout(25000),
+    signal: AbortSignal.timeout(45000),
     redirect: 'follow',
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);

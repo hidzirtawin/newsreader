@@ -660,7 +660,7 @@ function parsePodcastText(text, show) {
 
 export async function fetchPodcastShow(show) {
   const payload = await fetchThroughProxies(show.feedUrl, {
-    timeoutMs: 20000,
+    timeoutMs: 30000,
     parse: (text) => parsePodcastText(text, show),
   });
   return {
