@@ -1714,6 +1714,13 @@ function switchToBrowserVoice(message) {
   state.readerSpeaking = true;
   showToast(message || 'Piper voice could not play here. Using the browser voice.');
   updateListenUi();
+  if (isMobileDevice()) {
+    const text = `${state.readerArticle?.title || ''}. ${readerSpeechText()}`.replace(/\s+/g, ' ').trim();
+    state.readerSpeechToken += 1;
+    state.readerSpeaking = true;
+    speakMobileBrowserText(text.slice(0, 12000), state.readerSpeechToken);
+    return;
+  }
   const chunk = state.readerSpeechQueue[state.readerSpeechIndex];
   if (chunk) speakBrowserChunk(chunk, state.readerSpeechToken);
 }
@@ -1979,6 +1986,15 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
     // end playback. Keep it under a safe length.
     speakMobileBrowserText(text.slice(0, 12000), state.readerSpeechToken);
     return;
+  }
+  if (state.readerSpeechMode === 'piper') {
+    const piperToken = state.readerSpeechToken;
+    setTimeout(() => {
+      if (piperToken !== state.readerSpeechToken || !state.readerSpeaking || state.listeningPaused) return;
+      if (state.readerSpeechMode !== 'piper') return;
+      if (els.piperAudio && !els.piperAudio.paused) return;
+      switchToBrowserVoice('Piper is taking too long on this device. Using the browser voice.');
+    }, 15000);
   }
   speakNextChunk(keepEngine);
 }
@@ -2290,6 +2306,7 @@ function toggleListeningPause() {
 function initPiperControls() {
   const savedVoice = safeGet('newsreader_piper_voice');
   const migrated = safeGet('newsreader_listen_engine_v2');
+  const piperOptIn = safeGet('newsreader_piper_optin') === '1';
   if (!migrated) {
     // Reliability first: start with the fast native voice. Piper remains
     // selectable in the voice menu for anyone who wants it.
@@ -2298,6 +2315,12 @@ function initPiperControls() {
     safeSet('newsreader_listen_engine_v2', '1');
   } else if (savedVoice === 'browser' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) {
     state.piperVoiceId = savedVoice;
+  }
+  // Phones should never be forced onto a cached Piper model from an older
+  // version. Piper stays available, but only after an explicit choice here.
+  if (isMobileDevice() && !piperOptIn && state.piperVoiceId !== 'browser' && 'speechSynthesis' in window) {
+    state.piperVoiceId = 'browser';
+    safeSet('newsreader_piper_voice', 'browser');
   }
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 2.5) state.piperRate = savedRate;
@@ -2315,6 +2338,7 @@ function setPiperVoice(voiceId) {
   if (voiceId === 'browser') releasePiper();
   state.piperVoiceId = voiceId;
   safeSet('newsreader_piper_voice', voiceId);
+  safeSet('newsreader_piper_optin', voiceId === 'browser' ? '0' : '1');
   if (state.readerSpeaking) {
     startReaderSpeech();
     return;
