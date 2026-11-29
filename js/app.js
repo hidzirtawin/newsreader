@@ -922,6 +922,23 @@ function assessExtraction(extraction) {
   };
 }
 
+async function directJinaText(target, format = 'html', timeoutMs = 45000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const response = await fetch('https://r.jina.ai/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: new URLSearchParams({ url: target, respondWith: format, base: 'final' }).toString(),
+      signal: controller.signal,
+    });
+    if (!response.ok) throw new Error(`Reader service HTTP ${response.status}`);
+    return await response.text();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function findSyndicatedCopy(article) {
   const rawTitle = String(article?.title || '').trim();
   const title = rawTitle.replace(/^(exclusive|breaking|update|analysis|opinion|watch|video|live)\s*:\s*/i, '').trim();
@@ -945,6 +962,9 @@ async function findSyndicatedCopy(article) {
       } catch { /* try the next provider */ } finally {
         clearTimeout(timer);
       }
+    }
+    if (!xml.includes('<rss')) {
+      try { xml = await directJinaText(searchUrl, 'text', 10000); } catch { /* try public proxies */ }
     }
     if (!xml.includes('<rss')) xml = await fetchReaderText(searchUrl, 12000);
     if (!xml.includes('<rss')) return null;
@@ -1281,6 +1301,16 @@ async function renderReaderService(article) {
   };
 
   const request = async (provider) => {
+    const directTarget = provider.includes('wallhop') ? `https://wallhop.io/raw/${article.url}` : article.url;
+    const direct = async () => {
+      const html = await directJinaText(directTarget, 'html', provider.includes('wallhop') ? 45000 : 40000);
+      return {
+        response: new Response(html, { status: 200 }),
+        html,
+        used: provider.includes('wallhop') ? 'jina-via-wallhop' : 'jina',
+      };
+    };
+    if (!navigator.serviceWorker?.controller) return direct();
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), provider.includes('wallhop') ? 45000 : 40000);
     try {
@@ -1290,9 +1320,13 @@ async function renderReaderService(article) {
         body: new URLSearchParams({ url: article.url, provider }).toString(),
         signal: controller.signal,
       });
+      if (response.status === 405) return direct();
       const html = await response.text();
+      if (response.status >= 500 || /<title>405 Not Allowed/i.test(html.slice(0, 200))) return direct();
       const used = response.headers.get('X-Reader-Provider') || provider;
       return { response, html, used };
+    } catch {
+      return direct();
     } finally {
       clearTimeout(timer);
     }
