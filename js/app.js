@@ -2,7 +2,7 @@
  * app.js — UI orchestration for Tawin Newsreader.
  */
 
-import { PIPER_VOICES, piperSupports, piperVoiceFor, piperWav, setPiperStatusHandler } from './piperVoice.js';
+import { PIPER_VOICES, piperSupports, piperVoiceFor, piperWav, releasePiper, setPiperStatusHandler } from './piperVoice.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -336,7 +336,7 @@ const state = {
   piperBuffer: null,
   piperOffset: 0,
   piperStartedAt: 0,
-  piperVoiceId: PIPER_VOICES[0].id,
+  piperVoiceId: 'browser',
   piperRate: 1,
   readerToken: 0,
   readerArticle: null,
@@ -1619,6 +1619,7 @@ function updatePiperMediaPosition() {
 }
 
 function switchToBrowserVoice(message) {
+  releasePiper();
   state.piperVoiceId = 'browser';
   safeSet('newsreader_piper_voice', 'browser');
   state.readerSpeechVoice = '';
@@ -1703,14 +1704,41 @@ function speakBrowserChunk(chunk, token) {
   const voice = voices.find((item) => item.lang === state.readerSpeechLang)
     || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
   if (voice) utterance.voice = voice;
-  utterance.onend = () => {
+  let advanced = false;
+  let watchdog = null;
+  let stalls = 0;
+  const advance = () => {
+    if (advanced) return;
+    advanced = true;
+    if (watchdog) clearTimeout(watchdog);
     if (token !== state.readerSpeechToken) return;
     state.readerSpeechIndex += 1;
     speakNextChunk();
   };
+  const armWatchdog = () => {
+    if (watchdog) clearTimeout(watchdog);
+    watchdog = setTimeout(() => {
+      if (token !== state.readerSpeechToken || advanced) return;
+      if (state.listeningPaused) {
+        armWatchdog();
+        return;
+      }
+      // iOS sometimes never fires onend. Give it a few grace periods before
+      // moving on so a stuck utterance cannot stop the whole article.
+      if (window.speechSynthesis.speaking && stalls < 3) {
+        stalls += 1;
+        armWatchdog();
+        return;
+      }
+      advance();
+    }, Math.max(10000, Math.min(45000, chunk.length * 120)));
+  };
+  utterance.onend = advance;
   utterance.onerror = () => {
+    if (watchdog) clearTimeout(watchdog);
     if (token === state.readerSpeechToken) stopReaderSpeech();
   };
+  armWatchdog();
   window.speechSynthesis.speak(utterance);
 }
 
@@ -1948,7 +1976,16 @@ function toggleListeningPause() {
 
 function initPiperControls() {
   const savedVoice = safeGet('newsreader_piper_voice');
-  if (savedVoice === 'browser' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) state.piperVoiceId = savedVoice;
+  const migrated = safeGet('newsreader_listen_engine_v2');
+  if (!migrated) {
+    // Reliability first: start with the fast native voice. Piper remains
+    // selectable in the voice menu for anyone who wants it.
+    state.piperVoiceId = 'browser';
+    safeSet('newsreader_piper_voice', 'browser');
+    safeSet('newsreader_listen_engine_v2', '1');
+  } else if (savedVoice === 'browser' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) {
+    state.piperVoiceId = savedVoice;
+  }
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 2.5) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
@@ -1962,6 +1999,7 @@ function initPiperControls() {
 
 function setPiperVoice(voiceId) {
   if (voiceId !== 'browser' && !PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
+  if (voiceId === 'browser') releasePiper();
   state.piperVoiceId = voiceId;
   safeSet('newsreader_piper_voice', voiceId);
   if (state.readerSpeaking) {

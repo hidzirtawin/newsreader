@@ -18,6 +18,7 @@ export const PIPER_VOICES = [
 ];
 
 let modulePromise = null;
+let moduleRef = null;
 let session = null;
 let sessionVoice = '';
 let sessionPromise = null;
@@ -46,12 +47,24 @@ export function piperSupports(lang) {
 
 async function getModule() {
   if (!modulePromise) {
-    modulePromise = import(PIPER_CDN).catch((error) => {
+    modulePromise = import(PIPER_CDN).then((module) => {
+      moduleRef = module;
+      return module;
+    }).catch((error) => {
       modulePromise = null;
       throw error;
     });
   }
   return modulePromise;
+}
+
+export function releasePiper() {
+  try {
+    if (moduleRef?.TtsSession) moduleRef.TtsSession._instance = null;
+  } catch { /* optional */ }
+  session = null;
+  sessionVoice = '';
+  sessionPromise = null;
 }
 
 async function getSession(voice) {
