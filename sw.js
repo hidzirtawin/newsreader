@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v104';
+const VERSION = 'newsreader-v105';
 const SHELL = [
   './',
   './index.html',
@@ -49,7 +49,7 @@ self.addEventListener('activate', (event) => {
 async function networkFirst(request, fallbackUrl) {
   const cache = await caches.open(VERSION);
   try {
-    const response = await fetch(request);
+    const response = await fetch(request, { cache: 'no-cache' });
     if (response && response.ok) cache.put(request, response.clone());
     return response;
   } catch {
@@ -232,7 +232,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (/\.(css|js|mjs|svg|png|ico|webmanifest)$/.test(url.pathname)) {
+  if (/\.(css|js|mjs)$/.test(url.pathname)) {
+    // Code and configuration update on the next load instead of waiting for
+    // a new service-worker cache to activate.
+    event.respondWith(networkFirst(request));
+    return;
+  }
+
+  if (/\.(svg|png|ico|webmanifest)$/.test(url.pathname)) {
     event.respondWith(cacheFirst(request));
   }
 });
