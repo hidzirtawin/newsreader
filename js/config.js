@@ -1238,18 +1238,17 @@ const HEALTH_TOPIC = {
   id: 'health',
   label: 'HEALTH',
   title: 'Health',
-  health: true,
-  feeds: ['sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news', 'weight-loss-news', 'mental-health-news', 'sexual-health-news'],
+  feeds: [
+    'sciencedaily-health', 'kff-health', 'who-news', 'medical-xpress', 'news-medical', 'healthline', 'npr-news',
+    'diet-doctor', 'ruled-me', 'perfect-keto', 'precision-nutrition', 'weight-loss-news', 'keto-news', 'glp1-news', 'obesity-news', 'healthline-weight', 'medicalnews-weight',
+    'mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental',
+    'sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual',
+  ],
 };
 const scienceIndex = TOPICS.findIndex((topic) => topic.id === 'science');
 TOPICS.splice(scienceIndex === -1 ? TOPICS.length : scienceIndex, 0, HEALTH_TOPIC);
 
-const HEALTH_SUBTOPICS = [
-  { id: 'health-weightloss', label: 'WEIGHT LOSS', title: 'Weight Loss & Keto', health: true, feeds: ['diet-doctor', 'ruled-me', 'perfect-keto', 'precision-nutrition', 'weight-loss-news', 'keto-news', 'glp1-news', 'obesity-news', 'healthline-weight', 'medicalnews-weight'] },
-  { id: 'health-mental', label: 'MENTAL HEALTH', title: 'Mental Health', health: true, feeds: ['mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental'] },
-  { id: 'health-sexual', label: 'SEXUAL HEALTH', title: 'Sexual Health', health: true, feeds: ['sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual'] },
-];
-for (const topic of HEALTH_SUBTOPICS) TOPICS.push(topic);
+
 
 /* Country desks. Existing desks keep their curated local feeds; new desks
    use the free Google News country edition, then filter out brief-only
