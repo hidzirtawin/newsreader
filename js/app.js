@@ -1586,15 +1586,17 @@ function playPiperUrl(url, token) {
     state.readerSpeechIndex += 1;
     speakNextChunk();
   };
-  audio.onerror = () => {
-    if (token === state.readerSpeechToken) switchToBrowserVoice('The Piper audio could not play on this device. Using the browser voice.');
+  let failed = false;
+  const fallback = (message) => {
+    if (failed || token !== state.readerSpeechToken) return;
+    failed = true;
+    switchToBrowserVoice(message);
   };
+  audio.onerror = () => fallback('The Piper audio could not play on this device. Using the browser voice.');
   audio.src = url;
   audio.playbackRate = Math.max(0.5, Math.min(2.5, Number(state.piperRate) || 1));
   audio.preservesPitch = true;
-  audio.play().catch(() => {
-    if (token === state.readerSpeechToken) switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
-  });
+  audio.play().catch(() => fallback('Mobile playback blocked the Piper audio. Using the browser voice.'));
   updatePiperMediaPosition();
   return true;
 }
