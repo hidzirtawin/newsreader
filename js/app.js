@@ -2,7 +2,7 @@
  * app.js — UI orchestration for Tawin Newsreader.
  */
 
-import { PIPER_VOICES, defaultPiperVoice, piperSupports, piperVoiceFor, piperWav, releasePiper, setPiperStatusHandler } from './piperVoice.js';
+import { PIPER_VOICES, defaultPiperVoice, piperSupports, piperVoiceFor, piperWav, releasePiper, setPiperStatusHandler, warmPiper } from './piperVoice.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -351,6 +351,7 @@ const state = {
   piperVoiceId: 'browser',
   piperRate: 1,
   playlistStationId: '',
+  skipWarm: false,
   listenProgressTimer: null,
   listenProgressTotal: 0,
   listenProgressBase: 0,
@@ -1762,6 +1763,7 @@ function resetSpeechPlayback() {
 }
 
 function stopReaderSpeech() {
+  safeSet('newsreader_voice_loading_at', '0');
   state.listeningToken += 1;
   state.listeningStartAttempts = 0;
   state.readerSpeechFullText = state.readerHasFullText;
@@ -1804,6 +1806,7 @@ function switchToBrowserVoice(message) {
   safeSet('newsreader_piper_voice', 'browser');
   safeSet('newsreader_piper_optin', '0');
   state.readerSpeechVoice = '';
+  safeSet('newsreader_voice_loading_at', '0');
   state.readerSpeechMode = 'browser';
   state.readerSpeaking = true;
   showToast(message || 'In-app voice could not play here. Using the device voice.');
@@ -1824,6 +1827,7 @@ function playPiperUrl(url, token) {
   if (!audio || !url) return false;
   audio.onplaying = () => {
     if (token !== state.readerSpeechToken) return;
+    safeSet('newsreader_voice_loading_at', '0');
     listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), state.readerSpeechQueue[state.readerSpeechIndex]?.length || 0);
   };
   audio.onended = () => {
@@ -1973,7 +1977,7 @@ async function speakNextChunk(firstImmediate = false) {
     if (state.listeningPaused) return;
     setListenKicker('In-app voice');
     playPiperUrl(url, token);
-    prefetchPiper(state.readerSpeechIndex + 1, token);
+    if (!isMobileDevice()) prefetchPiper(state.readerSpeechIndex + 1, token);
   } catch {
     if (token !== state.readerSpeechToken) return;
     switchToBrowserVoice('In-app voice could not start. Using the device voice.');
@@ -2011,6 +2015,21 @@ function detectSpeechLang(text, domain = '') {
     return host.endsWith('.id') ? 'id-ID' : 'ms-MY';
   }
   return 'en-US';
+}
+
+function warmInAppVoice(article) {
+  if (state.skipWarm || isMobileDevice()) return;
+  if (state.piperVoiceId === 'browser') return;
+  try { if (navigator.connection?.saveData) return; } catch { /* optional */ }
+  const lang = detectSpeechLang(`${article?.title || ''} ${article?.summary || ''}`, article?.domain);
+  if (!piperSupports(lang)) return;
+  const startedAt = Date.now();
+  safeSet('newsreader_voice_warm_at', String(startedAt));
+  warmPiper(lang, state.piperVoiceId)
+    .then((ok) => {
+      if (ok) safeSet('newsreader_voice_warm_at', '0');
+    })
+    .catch(() => { /* Listen will retry and fall back if needed */ });
 }
 
 function scheduleListenRetry() {
@@ -2072,8 +2091,9 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   const sentences = text.match(/[^.!?。！？]+[.!?。！？]?/g) || [text];
   const chunks = [];
   let current = '';
+  const chunkLimit = state.piperVoiceId !== 'browser' && isMobileDevice() ? 130 : 200;
   for (const sentence of sentences) {
-    if ((current + sentence).length > 200 && current) {
+    if ((current + sentence).length > chunkLimit && current) {
       chunks.push(current.trim());
       current = sentence;
     } else {
@@ -2103,6 +2123,7 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   if (state.readerSpeechMode === 'piper') {
     const piperToken = state.readerSpeechToken;
     const startedAt = Date.now();
+    safeSet('newsreader_voice_loading_at', String(startedAt));
     const countdown = setInterval(() => {
       if (piperToken !== state.readerSpeechToken || !state.readerSpeaking) {
         clearInterval(countdown);
@@ -2113,7 +2134,9 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
         return;
       }
       const seconds = Math.round((Date.now() - startedAt) / 1000);
-      setListenKicker(seconds > 2 ? `In-app voice · preparing ${seconds}s` : 'In-app voice · preparing');
+      setListenKicker(seconds > 4
+        ? `In-app voice · first-use download ${seconds}s`
+        : 'In-app voice · preparing');
     }, 1000);
     setTimeout(() => {
       clearInterval(countdown);
@@ -2470,6 +2493,26 @@ function initPiperControls() {
     state.piperVoiceId = defaultPiperVoice();
     safeSet('newsreader_piper_voice', state.piperVoiceId);
   }
+  const warmAt = Number(safeGet('newsreader_voice_warm_at') || 0);
+  if (warmAt && Date.now() - warmAt < 4 * 60 * 1000) {
+    // Opening the reader previously ended in a reload while the model was
+    // warming up. Do not repeat that; load only when Listen is pressed.
+    state.skipWarm = true;
+    safeSet('newsreader_voice_warm_at', '0');
+  }
+  const loadingAt = Number(safeGet('newsreader_voice_loading_at') || 0);
+  if (loadingAt && Date.now() - loadingAt < 4 * 60 * 1000 && state.piperVoiceId !== 'browser') {
+    // The last session ended while the neural model was loading, most likely
+    // because the browser reloaded the tab for memory. Do not trap the reader
+    // in that loop: use the device voice until they choose the in-app voice.
+    state.piperVoiceId = 'browser';
+    safeSet('newsreader_piper_voice', 'browser');
+    safeSet('newsreader_piper_optin', '0');
+    safeSet('newsreader_voice_loading_at', '0');
+    setTimeout(() => {
+      try { showToast('The in-app voice could not start on this device. Using the device voice.'); } catch { /* optional */ }
+    }, 2500);
+  }
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
@@ -2517,6 +2560,12 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
   const resolved = resolveReaderArticle(article);
   state.readerArticle = resolved;
   setReaderHeader(resolved);
+
+  if (!resolved.libraryId) {
+    setTimeout(() => {
+      if (state.readerOpen && state.readerArticle?.id === resolved.id) warmInAppVoice(resolved);
+    }, 900);
+  }
 
   if (resolved.libraryId) {
     try {
@@ -3727,6 +3776,52 @@ function sourceResultsMarkup() {
   els.feedSourcesDetails.hidden = false;
 }
 
+const BRIEFING_GROUP_LABELS = {
+  World: 'WORLD', Business: 'BUSINESS', Technology: 'TECHNOLOGY', 'AI': 'AI',
+  Science: 'SCIENCE', Health: 'HEALTH', Politics: 'POLITICS', Sports: 'SPORT',
+  Entertainment: 'CULTURE', Comedy: 'COMEDY', Lifestyle: 'LIFE', Magazine: 'MAGAZINE',
+  General: 'WORLD', Wires: 'WORLD', 'United Kingdom': 'WORLD', 'United States': 'WORLD',
+  Australia: 'WORLD', Europe: 'WORLD', Asia: 'WORLD', 'Middle East': 'WORLD',
+  Africa: 'WORLD', 'Latin America': 'WORLD', Canada: 'WORLD', Singapore: 'WORLD',
+  Malaysia: 'WORLD', Indonesia: 'WORLD', China: 'WORLD', India: 'WORLD', Russia: 'WORLD',
+};
+const BRIEFING_GROUP_ORDER = ['WORLD', 'POLITICS', 'BUSINESS', 'TECHNOLOGY', 'AI', 'SCIENCE', 'HEALTH', 'SPORT', 'CULTURE', 'COMEDY', 'LIFE'];
+
+function briefingCard(article) {
+  const summary = cleanSummary(article.summary);
+  const time = article.pubDate ? formatRelativeTime(article.pubDate) : '';
+  return `<article class="news-card brief-card" data-card-id="${esc(article.id)}" data-article-url="${esc(article.url)}">
+    <div class="brief-card-meta"><span>${esc(cleanSourceLabel(article.source))}</span>${time ? `<span>${esc(time)}</span>` : ''}</div>
+    <h2 class="brief-card-title">${esc(article.title)}</h2>
+    ${summary ? `<p class="brief-card-summary">${esc(summary)}</p>` : ''}
+  </article>`;
+}
+
+function briefingMarkup(articles) {
+  const groups = new Map();
+  for (const article of articles.filter((item) => !item.video)) {
+    const feed = article.feedId ? getFeed(article.feedId) : null;
+    const raw = feed?.group || 'World';
+    const label = BRIEFING_GROUP_LABELS[raw] || String(raw).toUpperCase();
+    if (!groups.has(label)) groups.set(label, []);
+    const list = groups.get(label);
+    if (list.length < 5) list.push(article);
+  }
+  const ordered = [...groups.entries()].sort((left, right) => {
+    const leftIndex = BRIEFING_GROUP_ORDER.indexOf(left[0]);
+    const rightIndex = BRIEFING_GROUP_ORDER.indexOf(right[0]);
+    return (leftIndex < 0 ? 99 : leftIndex) - (rightIndex < 0 ? 99 : rightIndex);
+  });
+  const sections = ordered.map(([label, list]) => `<section class="briefing-section">
+    <div class="briefing-head"><h3>${esc(label)}</h3><span>${list.length}</span></div>
+    <div class="briefing-grid">${list.map(briefingCard).join('')}</div>
+  </section>`).join('');
+  return `<div class="briefing-intro">
+    <strong>The Briefing</strong>
+    <span>Every story in short. Skim the summaries, then tap any brief to read or listen.</span>
+  </div>${sections}`;
+}
+
 function headlineListMarkup(articles) {
   const note = `<div class="headline-note"><strong>Free sources only</strong><span>Latest first · No paywalls</span></div>`;
   const rows = articles.map((article, index) => {
@@ -3980,7 +4075,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const visible = state.hideLocked ? curated.filter((article) => article.status !== 'locked') : curated;
   const researchMode = Boolean(activeTopic?.research);
@@ -4024,7 +4119,8 @@ function renderFeed() {
   const fishingMarkup = activeTopic?.id === 'sport-fishing' ? renderFishingPanel() : '';
   const bodyMarkup = researchMode
     ? researchListMarkup(researchVisible)
-    : listMode ? headlineListMarkup(visible) : buildLayout(visible);
+    : activeTopic?.id === 'briefing' ? briefingMarkup(visible)
+      : listMode ? headlineListMarkup(visible) : buildLayout(visible);
   els.feedList.innerHTML = liveMarkup + fishingMarkup + bodyMarkup;
   if (activeTopic?.id === 'sport-fishing') loadFishingConditions();
 
@@ -4037,7 +4133,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: topic?.video ? [] : ['youtube.com'] });
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: topic?.video ? [] : ['youtube.com'] });
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic);
   if (!topic?.research) return filtered.length;
@@ -6714,7 +6810,12 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       await navigator.serviceWorker.ready;
       if (!navigator.serviceWorker.controller && !sessionStorage.getItem('newsreader_sw_reloaded')) {
         sessionStorage.setItem('newsreader_sw_reloaded', '1');
-        if (!state.readerOpen) setTimeout(() => location.reload(), 500);
+        setTimeout(() => {
+          // Never reload while an article is open, audio is playing or a
+          // dialog is up. The new worker takes over on the next navigation.
+          if (state.readerOpen || state.listeningActive || state.readerSpeaking || anyModalOpen()) return;
+          location.reload();
+        }, 1200);
       }
     })
     .catch((error) => {
