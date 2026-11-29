@@ -1211,7 +1211,12 @@ async function recoverReaderCopy(article, token, statusText = () => {}) {
     if (alternate) {
       // Replace the blocked entry rather than stacking it, so Back never
       // loops through the same automatic recovery.
-      openReader({ ...article, ...alternate, skipSyndicated: true, syndicatedFrom: alternate.domain });
+      const nextArticle = { ...article, ...alternate, skipSyndicated: true, syndicatedFrom: alternate.domain };
+      const wasListening = state.listeningActive;
+      openReader(nextArticle);
+      // openReader stops speech; resume on the alternate copy if the person
+      // was listening to the blocked original.
+      if (wasListening) startListening(nextArticle);
       return true;
     }
   }
