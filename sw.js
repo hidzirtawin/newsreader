@@ -4,12 +4,13 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v71';
+const VERSION = 'newsreader-v73';
 const SHELL = [
   './',
   './index.html',
   './css/styles.css',
   './js/app.js',
+  './js/piperVoice.js',
   './js/config.js',
   './js/store.js',
   './js/feedService.js',

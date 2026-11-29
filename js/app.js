@@ -2,6 +2,7 @@
  * app.js — UI orchestration for Tawin Newsreader.
  */
 
+import { piperSupports, piperWav, setPiperStatusHandler } from './piperVoice.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -198,6 +199,15 @@ const els = {
   readerBackBtn: $('#readerBackBtn'),
   readerCloseBtn: $('#readerCloseBtn'),
   readerListenBtn: $('#readerListenBtn'),
+  listenBar: $('#listenBar'),
+  listenBarKicker: $('#listenBarKicker'),
+  listenBarTitle: $('#listenBarTitle'),
+  listenPrevBtn: $('#listenPrevBtn'),
+  listenPlayBtn: $('#listenPlayBtn'),
+  listenNextBtn: $('#listenNextBtn'),
+  listenStopBtn: $('#listenStopBtn'),
+  listenAutoNext: $('#listenAutoNext'),
+  listenStoriesBtn: $('#listenStoriesBtn'),
   readerToolbarSource: $('#readerToolbarSource'),
   readerToolbarState: $('#readerToolbarState'),
   readerProgressBar: $('#readerProgressBar'),
@@ -227,6 +237,8 @@ const els = {
   dockSeek: $('#dockSeek'),
   dockCurrentTime: $('#dockCurrentTime'),
   dockDuration: $('#dockDuration'),
+  dockPrevBtn: $('#dockPrevBtn'),
+  dockNextBtn: $('#dockNextBtn'),
   dockBackBtn: $('#dockBackBtn'),
   dockForwardBtn: $('#dockForwardBtn'),
   dockRate: $('#dockRate'),
@@ -299,6 +311,21 @@ const state = {
   readerSpeechQueue: [],
   readerSpeechIndex: 0,
   readerSpeechLang: 'en-US',
+  readerSpeechMode: '',
+  readerSpeechToken: 0,
+  readerSpeechCache: new Map(),
+  readerReady: false,
+  readerReadyWaiters: [],
+  listeningActive: false,
+  listeningPaused: false,
+  listeningAutoNext: true,
+  listeningArticleId: '',
+  listeningToken: 0,
+  piperContext: null,
+  piperSource: null,
+  piperBuffer: null,
+  piperOffset: 0,
+  piperStartedAt: 0,
   readerToken: 0,
   readerArticle: null,
   readerStack: [],
@@ -1104,6 +1131,7 @@ function renderReaderExtraction(extraction, article, assessment) {
   els.readerScroll.scrollTop = 0;
   els.readerProgressBar.style.width = '0%';
   document.title = `${extraction.title || article.title} | Tawin Newsreader`;
+  markReaderReady();
 }
 
 const READER_EMBED_BLOCKED = [
@@ -1309,6 +1337,7 @@ async function renderReaderService(article) {
         els.readerNotice.hidden = false;
         els.readerNotice.textContent = 'Publisher view inside Tawin Newsreader.';
         els.readerBody.innerHTML = sanitizeReaderHtml(node.innerHTML, article.url);
+        markReaderReady();
         return;
       }
       lastMessage = 'The publisher blocks full-text reading. Only the publisher summary is available.';
@@ -1380,6 +1409,7 @@ function renderReaderFallback(article, extraction, { checking = false } = {}) {
       : 'This publisher blocks full-text reading and no archived copy was found. The headline and source are preserved above.';
   els.readerArchiveBtn.hidden = checking;
   els.readerRetryBtn.hidden = checking;
+  if (!checking) markReaderReady();
 }
 
 async function waitForReaderController(timeoutMs = 8000) {
@@ -1408,22 +1438,124 @@ function readerSpeechText() {
   return state.readerSpeechText || els.readerBody.innerText || '';
 }
 
-function stopReaderSpeech() {
-  state.readerSpeaking = false;
-  state.readerSpeechQueue = [];
-  state.readerSpeechIndex = 0;
-  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+function ensurePiperContext() {
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!Ctx) return null;
+  if (!state.piperContext) state.piperContext = new Ctx();
+  if (state.piperContext.state === 'suspended') state.piperContext.resume().catch(() => {});
+  return state.piperContext;
+}
+
+function setListenKicker(message) {
+  if (els.listenBarKicker && message) els.listenBarKicker.textContent = message;
+}
+
+function updateListenUi() {
+  const visible = state.listeningActive || state.readerSpeaking;
+  if (els.listenBar) els.listenBar.hidden = !visible;
+  if (visible) {
+    if (els.listenBarTitle) els.listenBarTitle.textContent = state.readerArticle?.title || 'Tawin Newsreader';
+    if (els.listenPlayBtn) els.listenPlayBtn.textContent = state.listeningPaused ? 'Resume' : 'Pause';
+    if (els.listenAutoNext) els.listenAutoNext.checked = state.listeningAutoNext;
+    if (els.listenBarKicker && !els.listenBarKicker.textContent) {
+      els.listenBarKicker.textContent = state.readerSpeechMode === 'piper' ? 'Piper voice' : 'Browser voice';
+    }
+  }
   if (els.readerListenBtn) {
-    els.readerListenBtn.textContent = 'Listen';
-    els.readerListenBtn.setAttribute('aria-pressed', 'false');
-    els.readerListenBtn.classList.remove('is-speaking');
+    els.readerListenBtn.textContent = state.readerSpeaking ? 'Stop' : 'Listen';
+    els.readerListenBtn.setAttribute('aria-pressed', String(state.readerSpeaking));
+    els.readerListenBtn.classList.toggle('is-speaking', state.readerSpeaking);
   }
 }
 
-function speakNextChunk() {
-  if (!state.readerSpeaking) return;
-  const chunk = state.readerSpeechQueue[state.readerSpeechIndex];
-  if (!chunk) {
+function stopPiperSource() {
+  if (state.piperSource) {
+    state.piperSource.onended = null;
+    try { state.piperSource.stop(); } catch { /* already stopped */ }
+    state.piperSource = null;
+  }
+}
+
+function resetSpeechPlayback() {
+  state.readerSpeechToken += 1;
+  state.readerSpeaking = false;
+  state.listeningPaused = false;
+  stopPiperSource();
+  state.piperBuffer = null;
+  state.piperOffset = 0;
+  state.piperStartedAt = 0;
+  state.readerSpeechQueue = [];
+  state.readerSpeechIndex = 0;
+  state.readerSpeechCache.clear();
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+}
+
+function stopReaderSpeech() {
+  state.listeningToken += 1;
+  resetSpeechPlayback();
+  state.listeningActive = false;
+  state.listeningArticleId = '';
+  state.listeningPaused = false;
+  if (els.listenBar) els.listenBar.hidden = true;
+  updateListenUi();
+  updateMediaSessionPlayback('none');
+}
+
+function playPiperBuffer(buffer, token, offset = 0) {
+  const ctx = ensurePiperContext();
+  if (!ctx || !buffer) return false;
+  stopPiperSource();
+  const source = ctx.createBufferSource();
+  source.buffer = buffer;
+  source.connect(ctx.destination);
+  source.onended = () => {
+    if (token !== state.readerSpeechToken || state.listeningPaused) return;
+    state.readerSpeechIndex += 1;
+    state.piperBuffer = null;
+    state.piperSource = null;
+    state.piperOffset = 0;
+    speakNextChunk();
+  };
+  const startAt = Math.max(0, Math.min(offset, buffer.duration - 0.02));
+  source.start(0, startAt);
+  state.piperSource = source;
+  state.piperBuffer = buffer;
+  state.piperOffset = startAt;
+  state.piperStartedAt = ctx.currentTime - startAt;
+  return true;
+}
+
+async function getPiperBuffer(text, token) {
+  const key = `${state.readerSpeechLang}|${text}`;
+  if (state.readerSpeechCache.has(key)) return state.readerSpeechCache.get(key);
+  const ctx = ensurePiperContext();
+  if (!ctx) throw new Error('Audio playback is not available');
+  const promise = (async () => {
+    const blob = await piperWav(text, state.readerSpeechLang);
+    if (token !== state.readerSpeechToken) return null;
+    const data = await blob.arrayBuffer();
+    return ctx.decodeAudioData(data);
+  })();
+  state.readerSpeechCache.set(key, promise);
+  if (state.readerSpeechCache.size > 8) {
+    state.readerSpeechCache.delete(state.readerSpeechCache.keys().next().value);
+  }
+  try {
+    return await promise;
+  } catch (error) {
+    state.readerSpeechCache.delete(key);
+    throw error;
+  }
+}
+
+function prefetchPiper(index, token) {
+  const text = state.readerSpeechQueue[index];
+  if (!text) return;
+  getPiperBuffer(text, token).catch(() => {});
+}
+
+function speakBrowserChunk(chunk, token) {
+  if (!('speechSynthesis' in window)) {
     stopReaderSpeech();
     return;
   }
@@ -1436,37 +1568,99 @@ function speakNextChunk() {
     || voices.find((item) => item.lang?.startsWith(state.readerSpeechLang.slice(0, 2)));
   if (voice) utterance.voice = voice;
   utterance.onend = () => {
-    if (!state.readerSpeaking) return;
+    if (token !== state.readerSpeechToken) return;
     state.readerSpeechIndex += 1;
     speakNextChunk();
   };
-  utterance.onerror = () => stopReaderSpeech();
+  utterance.onerror = () => {
+    if (token === state.readerSpeechToken) stopReaderSpeech();
+  };
   window.speechSynthesis.speak(utterance);
 }
 
-function startReaderSpeech() {
-  if (!('speechSynthesis' in window)) {
-    showToast('Listening is not available in this browser.');
+async function speakNextChunk() {
+  if (!state.readerSpeaking || state.listeningPaused) return;
+  const chunk = state.readerSpeechQueue[state.readerSpeechIndex];
+  if (!chunk) {
+    finishReaderSpeech();
     return;
   }
+  const token = state.readerSpeechToken;
+  if (state.readerSpeechMode !== 'piper') {
+    speakBrowserChunk(chunk, token);
+    return;
+  }
+  try {
+    setListenKicker('Piper voice · preparing');
+    const buffer = await getPiperBuffer(chunk, token);
+    if (!buffer || token !== state.readerSpeechToken || !state.readerSpeaking) return;
+    if (state.listeningPaused) {
+      state.piperBuffer = buffer;
+      state.piperOffset = 0;
+      return;
+    }
+    setListenKicker('Piper voice');
+    playPiperBuffer(buffer, token);
+    prefetchPiper(state.readerSpeechIndex + 1, token);
+  } catch {
+    if (token !== state.readerSpeechToken) return;
+    state.readerSpeechMode = 'browser';
+    showToast('Piper voice could not start. Using the browser voice instead.');
+    speakNextChunk();
+  }
+}
+
+function finishReaderSpeech() {
+  state.readerSpeaking = false;
+  state.listeningPaused = false;
+  state.readerSpeechQueue = [];
+  state.readerSpeechIndex = 0;
+  updateMediaSessionPlayback('none');
+  updateListenUi();
+  if (state.listeningActive && state.listeningAutoNext) {
+    const token = state.listeningToken;
+    setListenKicker('Next story…');
+    setTimeout(() => {
+      if (token === state.listeningToken && state.listeningActive) listeningStep(1, { auto: true });
+    }, 800);
+    return;
+  }
+  stopReaderSpeech();
+}
+
+function detectSpeechLang(text, domain = '') {
+  if (/[\u3400-\u9fff]/.test(text)) return 'zh-CN';
+  const host = String(domain || '').toLowerCase();
+  if (host.endsWith('.id') || host.endsWith('.co.id')) return 'id-ID';
+  if (host.endsWith('.my')) return 'ms-MY';
+  const sample = text.slice(0, 1600).toLowerCase();
+  if (/\b(berita|kata|tidak|yang|dan|dengan|untuk|dari|dalam|adalah|pada|akan)\b/.test(sample)) {
+    return host.endsWith('.id') ? 'id-ID' : 'ms-MY';
+  }
+  return 'en-US';
+}
+
+function startReaderSpeech() {
+  if (!state.readerArticle) return;
   const text = readerSpeechText().replace(/\s+/g, ' ').trim();
   if (text.length < 30) {
     showToast('There is not enough text to read aloud.');
+    stopReaderSpeech();
     return;
   }
-  if (!els.audioPlayer.paused) {
-    els.audioPlayer.pause();
-    state.player.playing = false;
-    updateDockControls();
-  }
-  stopReaderSpeech();
+  resetSpeechPlayback();
+  state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
+  const canPiper = piperSupports(state.readerSpeechLang) && Boolean(window.AudioContext || window.webkitAudioContext);
+  state.readerSpeechMode = canPiper ? 'piper' : 'browser';
   state.readerSpeaking = true;
-  state.readerSpeechLang = /[\u3400-\u9fff]/.test(text) ? 'zh-CN' : 'en-US';
+  state.listeningActive = true;
+  state.listeningPaused = false;
+  state.listeningArticleId = state.readerArticle?.id || state.listeningArticleId;
   const sentences = text.match(/[^.!?。！？]+[.!?。！？]?/g) || [text];
   const chunks = [];
   let current = '';
   for (const sentence of sentences) {
-    if ((current + sentence).length > 260 && current) {
+    if ((current + sentence).length > 200 && current) {
       chunks.push(current.trim());
       current = sentence;
     } else {
@@ -1476,13 +1670,120 @@ function startReaderSpeech() {
   if (current.trim()) chunks.push(current.trim());
   state.readerSpeechQueue = chunks.filter(Boolean);
   state.readerSpeechIndex = 0;
-  if (els.readerListenBtn) {
-    els.readerListenBtn.textContent = 'Stop';
-    els.readerListenBtn.setAttribute('aria-pressed', 'true');
-    els.readerListenBtn.classList.add('is-speaking');
-  }
+  if (!els.audioDock.hidden) closeAudioDock();
+  setListenKicker(state.readerSpeechMode === 'piper' ? 'Piper voice · starting' : 'Browser voice');
+  updateListenUi();
+  updateListeningMediaSession();
   speakNextChunk();
 }
+
+function waitForReaderReady(timeoutMs = 12000) {
+  if (state.readerReady) return Promise.resolve();
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      resolve();
+    };
+    state.readerReadyWaiters.push(finish);
+    setTimeout(finish, timeoutMs);
+  });
+}
+
+function markReaderReady() {
+  state.readerReady = true;
+  const waiters = state.readerReadyWaiters;
+  state.readerReadyWaiters = [];
+  waiters.forEach((resolve) => resolve());
+}
+
+function visibleArticleList() {
+  return (state.articles || []).filter((article) => article?.url && article?.title && !article.video);
+}
+
+function listeningStep(direction, { auto = false } = {}) {
+  const list = visibleArticleList();
+  if (!list.length) {
+    stopReaderSpeech();
+    return;
+  }
+  let index = list.findIndex((article) => article.id === (state.readerArticle?.id || state.listeningArticleId));
+  if (index < 0) index = 0;
+  let nextIndex = index + direction;
+  if (auto && (nextIndex < 0 || nextIndex >= list.length)) {
+    stopReaderSpeech();
+    showToast('End of stories.');
+    return;
+  }
+  if (nextIndex < 0) nextIndex = list.length - 1;
+  if (nextIndex >= list.length) nextIndex = 0;
+  const next = list[nextIndex];
+  if (!next) return;
+  startListening(next);
+}
+
+function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
+  const target = article || state.readerArticle;
+  if (!target) {
+    showToast('No story is open to listen to.');
+    return;
+  }
+  ensurePiperContext();
+  const same = state.readerOpen && state.readerArticle?.id === target.id;
+  if (!same) openReader(target);
+  state.listeningToken += 1;
+  const token = state.listeningToken;
+  state.listeningAutoNext = autoNext;
+  state.listeningActive = true;
+  state.listeningPaused = false;
+  state.listeningArticleId = target.id;
+  els.audioPlayer.pause();
+  state.player.playing = false;
+  updateDockControls();
+  setListenKicker('Preparing audio…');
+  updateListenUi();
+  const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
+  ready.then(() => {
+    if (token !== state.listeningToken || !state.listeningActive) return;
+    startReaderSpeech();
+  });
+}
+
+function toggleListeningPause() {
+  if (!state.readerSpeaking) return;
+  if (state.listeningPaused) {
+    state.listeningPaused = false;
+    if (state.readerSpeechMode === 'piper' && state.piperBuffer) {
+      playPiperBuffer(state.piperBuffer, state.readerSpeechToken, state.piperOffset);
+    } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
+      window.speechSynthesis.resume();
+    } else {
+      speakNextChunk();
+    }
+    updateMediaSessionPlayback('playing');
+  } else {
+    if (state.readerSpeechMode === 'piper' && state.piperSource) {
+      const ctx = ensurePiperContext();
+      state.piperOffset = Math.max(0, ctx.currentTime - state.piperStartedAt);
+      state.piperSource.onended = null;
+      try { state.piperSource.stop(); } catch { /* already stopped */ }
+      state.piperSource = null;
+    } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
+      window.speechSynthesis.pause();
+    }
+    state.listeningPaused = true;
+    updateMediaSessionPlayback('paused');
+  }
+  updateListenUi();
+}
+
+setPiperStatusHandler((message) => {
+  if (!state.listeningActive) return;
+  if (/^Loading Piper voice|^Loading model|^Successfully initialized/i.test(message)) {
+    setListenKicker(message.startsWith('Successfully') ? 'Piper voice' : 'Piper voice · loading');
+  }
+});
 
 async function loadReaderContent(article, { archiveOnly = false } = {}) {
   const token = ++state.readerToken;
@@ -1566,6 +1867,8 @@ function openReader(article, { fromLink = false } = {}) {
   els.readerBody.innerHTML = '';
   els.readerFallback.hidden = true;
   els.readerNotice.hidden = true;
+  state.readerReady = false;
+  state.readerReadyWaiters = [];
   loadReaderContent(article);
 }
 
@@ -3509,20 +3812,39 @@ function showDock() {
   els.dockBackBtn.hidden = radio;
   els.dockForwardBtn.hidden = radio;
   els.dockRate.hidden = radio;
+  els.dockPrevBtn.hidden = false;
+  els.dockNextBtn.hidden = false;
+  els.dockPrevBtn.setAttribute('aria-label', radio ? 'Previous station' : 'Previous episode');
+  els.dockNextBtn.setAttribute('aria-label', radio ? 'Next station' : 'Next episode');
   updateDockControls();
 }
 
-function startPlayback({ type, id, title, kicker, source }) {
+function closeAudioDock() {
+  suppressAudioError = true;
+  els.audioPlayer.pause();
+  els.audioPlayer.removeAttribute('src');
+  els.audioPlayer.load();
+  suppressAudioError = false;
+  state.player = { type: '', id: '', playing: false, title: '', kicker: '' };
+  els.audioDock.hidden = true;
+  document.body.classList.remove('has-audio-dock');
+  updatePlayingCards();
+  updateMediaSessionPlayback('none');
+}
+
+function startPlayback({ type, id, title, kicker, source, artwork = '' }) {
+  if (state.listeningActive) stopReaderSpeech();
   suppressAudioError = true;
   els.audioPlayer.pause();
   suppressAudioError = false;
-  state.player = { type, id, title, kicker, playing: true };
+  state.player = { type, id, title, kicker, playing: true, artwork };
   els.audioPlayer.src = source;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
   els.dockSeek.value = '0';
   els.dockCurrentTime.textContent = '0:00';
   els.dockDuration.textContent = '0:00';
   showDock();
+  updatePlaybackMediaSession({ type, title, kicker, artwork });
   els.audioPlayer.load();
   els.audioPlayer.play().catch(() => {
     state.player.playing = false;
@@ -3565,6 +3887,160 @@ function playEpisode(episode) {
     title: episode.title,
     kicker: episode.showName || 'Podcast',
     source: episode.audioUrl,
+    artwork: episode.imageUrl || '',
+  });
+}
+
+function mediaSessionReady() {
+  return 'mediaSession' in navigator && typeof MediaMetadata !== 'undefined';
+}
+
+function setMediaMetadata({ title, artist, album = 'Tawin Newsreader', artwork = '' }) {
+  if (!mediaSessionReady() || !title) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title,
+      artist: artist || 'Tawin Newsreader',
+      album,
+      artwork: artwork ? [{ src: artwork }] : [],
+    });
+  } catch { /* metadata is optional */ }
+}
+
+function updatePlaybackMediaSession({ type, title, kicker, artwork }) {
+  if (!mediaSessionReady()) return;
+  setMediaMetadata({
+    title,
+    artist: type === 'radio' ? 'Live radio' : (kicker || 'Podcast'),
+    album: 'Tawin Newsreader',
+    artwork,
+  });
+  updateMediaSessionPlayback(state.player.playing ? 'playing' : 'paused');
+}
+
+function updateListeningMediaSession() {
+  if (!mediaSessionReady() || !state.readerArticle) return;
+  const article = state.readerArticle;
+  setMediaMetadata({
+    title: article.title || 'Tawin Newsreader',
+    artist: state.readerSpeechMode === 'piper' ? 'Piper voice' : 'Browser voice',
+    album: article.source || 'Tawin Newsreader',
+    artwork: article.imageUrl || '',
+  });
+  updateMediaSessionPlayback(state.listeningPaused ? 'paused' : 'playing');
+}
+
+function updateMediaSessionPlayback(value) {
+  if (!('mediaSession' in navigator)) return;
+  try { navigator.mediaSession.playbackState = value; } catch { /* optional */ }
+}
+
+function updateMediaSessionPosition() {
+  if (!('mediaSession' in navigator) || !('setPositionState' in navigator.mediaSession)) return;
+  const duration = els.audioPlayer.duration;
+  if (!Number.isFinite(duration) || duration <= 0) return;
+  try {
+    navigator.mediaSession.setPositionState({
+      duration,
+      playbackRate: els.audioPlayer.playbackRate || 1,
+      position: Math.min(Math.max(0, els.audioPlayer.currentTime), duration),
+    });
+  } catch { /* optional */ }
+}
+
+function adjacentEpisode(direction, { wrap = true } = {}) {
+  const list = state.podcastEpisodes || [];
+  if (!list.length) return null;
+  const current = list.findIndex((episode) => episode.id === state.player.id);
+  if (current < 0) return null;
+  let index = current + direction;
+  if (index < 0) {
+    if (!wrap) return null;
+    index = list.length - 1;
+  }
+  if (index >= list.length) {
+    if (!wrap) return null;
+    index = 0;
+  }
+  return list[index] || null;
+}
+
+function nextPodcastEpisode({ auto = false } = {}) {
+  if (state.player.type !== 'podcast') return;
+  const episode = adjacentEpisode(1, { wrap: !auto });
+  if (episode) playEpisode(episode);
+}
+
+function previousPodcastEpisode() {
+  if (state.player.type !== 'podcast') return;
+  if (els.audioPlayer.currentTime > 5) {
+    els.audioPlayer.currentTime = 0;
+    return;
+  }
+  const episode = adjacentEpisode(-1);
+  if (episode) playEpisode(episode);
+}
+
+function adjacentStation(direction) {
+  if (!RADIO_STATIONS.length) return null;
+  const current = RADIO_STATIONS.findIndex((station) => station.id === state.player.id);
+  const base = current < 0 ? 0 : current;
+  const index = (base + direction + RADIO_STATIONS.length) % RADIO_STATIONS.length;
+  return RADIO_STATIONS[index] || null;
+}
+
+function stepPlayback(direction) {
+  if (state.listeningActive) {
+    listeningStep(direction);
+    return;
+  }
+  if (state.player.type === 'podcast') {
+    if (direction > 0) nextPodcastEpisode();
+    else previousPodcastEpisode();
+    return;
+  }
+  if (state.player.type === 'radio') {
+    const station = adjacentStation(direction);
+    if (station) playStation(station);
+  }
+}
+
+function setupMediaSessionHandlers() {
+  if (!('mediaSession' in navigator)) return;
+  const set = (action, handler) => {
+    try { navigator.mediaSession.setActionHandler(action, handler); } catch { /* unsupported action */ }
+  };
+  set('play', () => {
+    if (state.listeningActive) {
+      if (state.listeningPaused) toggleListeningPause();
+      return;
+    }
+    if (els.audioPlayer.src) els.audioPlayer.play().catch(() => {});
+  });
+  set('pause', () => {
+    if (state.listeningActive && state.readerSpeaking) {
+      if (!state.listeningPaused) toggleListeningPause();
+      return;
+    }
+    els.audioPlayer.pause();
+  });
+  set('previoustrack', () => stepPlayback(-1));
+  set('nexttrack', () => stepPlayback(1));
+  set('seekbackward', (details) => {
+    if (state.listeningActive) return;
+    els.audioPlayer.currentTime = Math.max(0, els.audioPlayer.currentTime - (details?.seekOffset || 15));
+  });
+  set('seekforward', (details) => {
+    if (state.listeningActive) return;
+    els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + (details?.seekOffset || 15));
+  });
+  set('seekto', (details) => {
+    if (state.listeningActive || !Number.isFinite(details?.seekTime)) return;
+    els.audioPlayer.currentTime = details.seekTime;
+  });
+  set('stop', () => {
+    if (state.listeningActive) stopReaderSpeech();
+    else els.audioPlayer.pause();
   });
 }
 
@@ -3573,17 +4049,26 @@ let suppressAudioError = false;
 els.audioPlayer.addEventListener('play', () => {
   state.player.playing = true;
   updateDockControls();
+  updateMediaSessionPlayback('playing');
+  updateMediaSessionPosition();
 });
 
 els.audioPlayer.addEventListener('pause', () => {
   state.player.playing = false;
   updateDockControls();
+  updateMediaSessionPlayback('paused');
 });
 
 els.audioPlayer.addEventListener('ended', () => {
   state.player.playing = false;
   els.dockSeek.value = '0';
   updateDockControls();
+  updateMediaSessionPlayback('paused');
+  if (state.player.type === 'podcast' && adjacentEpisode(1, { wrap: false })) {
+    setTimeout(() => {
+      if (state.player.type === 'podcast' && !state.player.playing) nextPodcastEpisode({ auto: true });
+    }, 900);
+  }
 });
 
 els.audioPlayer.addEventListener('timeupdate', () => {
@@ -3593,11 +4078,13 @@ els.audioPlayer.addEventListener('timeupdate', () => {
   els.dockCurrentTime.textContent = clock(els.audioPlayer.currentTime);
   els.dockDuration.textContent = clock(duration);
   els.dockSeek.value = String((els.audioPlayer.currentTime / duration) * 100);
+  updateMediaSessionPosition();
 });
 
 els.audioPlayer.addEventListener('loadedmetadata', () => {
   const duration = els.audioPlayer.duration;
   if (Number.isFinite(duration) && duration > 0) els.dockDuration.textContent = clock(duration);
+  updateMediaSessionPosition();
 });
 
 els.audioPlayer.addEventListener('error', () => {
@@ -3616,6 +4103,10 @@ els.dockSeek.addEventListener('input', () => {
   els.audioPlayer.currentTime = (Number(els.dockSeek.value) / 100) * duration;
 });
 
+els.dockPrevBtn.addEventListener('click', () => stepPlayback(-1));
+
+els.dockNextBtn.addEventListener('click', () => stepPlayback(1));
+
 els.dockBackBtn.addEventListener('click', () => {
   els.audioPlayer.currentTime = Math.max(0, els.audioPlayer.currentTime - 15);
 });
@@ -3633,17 +4124,7 @@ els.dockVolume.addEventListener('input', () => {
   safeSet('newsreader_volume', els.dockVolume.value);
 });
 
-els.dockCloseBtn.addEventListener('click', () => {
-  suppressAudioError = true;
-  els.audioPlayer.pause();
-  els.audioPlayer.removeAttribute('src');
-  els.audioPlayer.load();
-  suppressAudioError = false;
-  state.player = { type: '', id: '', playing: false, title: '', kicker: '' };
-  els.audioDock.hidden = true;
-  document.body.classList.remove('has-audio-dock');
-  updatePlayingCards();
-});
+els.dockCloseBtn.addEventListener('click', closeAudioDock);
 
 els.feedList.addEventListener('click', (event) => {
   const stationEl = event.target.closest('[data-station-id]');
@@ -4693,9 +5174,41 @@ els.readerBackBtn.addEventListener('click', readerBack);
 els.readerCloseBtn.addEventListener('click', closeReader);
 els.readerListenBtn?.addEventListener('click', () => {
   if (state.readerSpeaking) stopReaderSpeech();
-  else startReaderSpeech();
+  else startListening(state.readerArticle);
 });
-if (els.readerListenBtn && !('speechSynthesis' in window)) els.readerListenBtn.hidden = true;
+
+els.listenPrevBtn?.addEventListener('click', () => listeningStep(-1));
+els.listenNextBtn?.addEventListener('click', () => listeningStep(1));
+els.listenPlayBtn?.addEventListener('click', toggleListeningPause);
+els.listenStopBtn?.addEventListener('click', stopReaderSpeech);
+els.listenAutoNext?.addEventListener('change', () => {
+  state.listeningAutoNext = Boolean(els.listenAutoNext.checked);
+});
+els.listenStoriesBtn?.addEventListener('click', () => {
+  closeMenu();
+  const first = visibleArticleList()[0];
+  if (first) startListening(first);
+  else showToast('Open a desk with stories first.');
+});
+
+setupMediaSessionHandlers();
+
+document.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  const target = event.target;
+  if (target?.closest?.('input, select, textarea, [contenteditable="true"]')) return;
+  if (state.readerOpen) {
+    if (!state.listeningActive) return;
+    event.preventDefault();
+    listeningStep(event.key === 'ArrowLeft' ? -1 : 1);
+    return;
+  }
+  if (!els.audioDock.hidden && state.player.type) {
+    event.preventDefault();
+    stepPlayback(event.key === 'ArrowLeft' ? -1 : 1);
+  }
+});
 
 els.readerOaBtn?.addEventListener('click', () => {
   openOa(els.readerOaBtn.dataset.oaUrl, state.readerArticle?.title);

@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=67">
+  <link rel="stylesheet" href="./css/styles.css?v=73">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -50,6 +50,17 @@
               <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"></path>
             </svg>
             <span>Refresh headlines</span>
+          </button>
+
+          <button id="listenStoriesBtn" class="menu-item-btn" type="button" title="Listen to the headlines with Piper voice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M3 10v4"></path>
+              <path d="M7 7v10"></path>
+              <path d="M11 4v16"></path>
+              <path d="M15 7v10"></path>
+              <path d="M19 10v4"></path>
+            </svg>
+            <span>Listen to stories</span>
           </button>
 
           <button id="openQuickUrlBtn" class="menu-item-btn" type="button" title="Open or route any article URL">
@@ -464,6 +475,22 @@
       <button id="readerListenBtn" class="reader-listen-btn" type="button" aria-pressed="false" title="Read this article aloud">Listen</button>
       <button id="readerCloseBtn" class="reader-close-btn" type="button" aria-label="Close reader">&times;</button>
     </header>
+    <div id="listenBar" class="listen-bar" hidden>
+      <div class="listen-bar-info">
+        <span id="listenBarKicker" class="listen-bar-kicker">Piper voice</span>
+        <span id="listenBarTitle" class="listen-bar-title"></span>
+      </div>
+      <div class="listen-bar-actions">
+        <button id="listenPrevBtn" class="listen-nav" type="button" aria-label="Previous article" title="Previous article">‹</button>
+        <button id="listenPlayBtn" class="listen-play" type="button" aria-label="Pause reading">Pause</button>
+        <button id="listenNextBtn" class="listen-nav" type="button" aria-label="Next article" title="Next article">›</button>
+        <label class="listen-auto" title="Continue to the next article automatically">
+          <input id="listenAutoNext" type="checkbox" checked>
+          <span>Auto-next</span>
+        </label>
+        <button id="listenStopBtn" class="listen-stop" type="button">Stop</button>
+      </div>
+    </div>
     <div class="reader-progress" aria-hidden="true"><span id="readerProgressBar"></span></div>
     <div class="reader-scroll" id="readerScroll">
       <article class="reader-article">
@@ -566,8 +593,10 @@
       <input id="dockSeek" class="dock-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
       <span id="dockDuration" class="dock-time dock-time-end">0:00</span>
     </div>
+    <button id="dockPrevBtn" class="dock-skip dock-nav" type="button" aria-label="Previous episode" title="Previous">‹</button>
     <button id="dockBackBtn" class="dock-skip" type="button" aria-label="Back 15 seconds">−15</button>
     <button id="dockForwardBtn" class="dock-skip" type="button" aria-label="Forward 15 seconds">+15</button>
+    <button id="dockNextBtn" class="dock-skip dock-nav" type="button" aria-label="Next episode" title="Next">›</button>
     <label class="visually-hidden" for="dockRate">Playback speed</label>
     <select id="dockRate" class="dock-rate">
       <option value="1">1×</option>

@@ -19,6 +19,12 @@ import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.j
 
 const PROXIES = [
   {
+    name: 'direct',
+    timeoutMs: 6000,
+    build: (url) => url,
+    read: (response) => response.text(),
+  },
+  {
     name: 'allorigins',
     timeoutMs: 7500,
     build: (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
@@ -654,7 +660,7 @@ function parsePodcastText(text, show) {
 
 export async function fetchPodcastShow(show) {
   const payload = await fetchThroughProxies(show.feedUrl, {
-    timeoutMs: 13000,
+    timeoutMs: 20000,
     parse: (text) => parsePodcastText(text, show),
   });
   return {

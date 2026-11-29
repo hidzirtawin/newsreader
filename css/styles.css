@@ -3963,6 +3963,131 @@ body.reader-open {
   }
 }
 
+.listen-bar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.listen-bar[hidden] {
+  display: none;
+}
+
+.listen-bar-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.listen-bar-kicker {
+  color: var(--primary);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.listen-bar-title {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.listen-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.listen-nav,
+.listen-play,
+.listen-stop {
+  min-height: 30px;
+  padding: 5px 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.listen-nav {
+  min-width: 34px;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.listen-play {
+  border-color: var(--highlight-green-border);
+  background: var(--highlight-green-light);
+  color: var(--highlight-green-dark);
+}
+
+.listen-stop {
+  color: var(--danger);
+}
+
+.listen-nav:hover,
+.listen-play:hover,
+.listen-stop:hover {
+  border-color: var(--primary);
+}
+
+.listen-auto {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dock-nav {
+  min-width: 28px;
+  padding: 4px 7px;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+@media (max-width: 720px) {
+  .listen-bar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 7px 10px;
+  }
+
+  .listen-bar-info {
+    flex-basis: 100%;
+  }
+
+  .listen-bar-actions {
+    width: 100%;
+    gap: 5px;
+    justify-content: space-between;
+  }
+
+  .listen-play {
+    padding: 5px 8px;
+    font-size: 0.68rem;
+  }
+
+  .listen-auto {
+    font-size: 0.6rem;
+  }
+}
+
 .reader-toolbar-info {
   display: flex;
   flex-direction: column;
