@@ -233,6 +233,7 @@ const els = {
   readerRetryBtn: $('#readerRetryBtn'),
   audioDock: $('#audioDock'),
   audioPlayer: $('#audioPlayer'),
+  piperAudio: $('#piperAudio'),
   dockPlayBtn: $('#dockPlayBtn'),
   dockKicker: $('#dockKicker'),
   dockTitle: $('#dockTitle'),
@@ -1446,12 +1447,14 @@ function readerSpeechText() {
   return state.readerSpeechText || els.readerBody.innerText || '';
 }
 
-function ensurePiperContext() {
-  const Ctx = window.AudioContext || window.webkitAudioContext;
-  if (!Ctx) return null;
-  if (!state.piperContext) state.piperContext = new Ctx();
-  if (state.piperContext.state === 'suspended') state.piperContext.resume().catch(() => {});
-  return state.piperContext;
+const SILENT_WAV = 'data:audio/wav;base64,UklGRmQGAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+
+function isMobileDevice() {
+  try {
+    return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.matchMedia('(pointer: coarse)').matches;
+  } catch {
+    return false;
+  }
 }
 
 function setListenKicker(message) {
@@ -1467,13 +1470,12 @@ function updateListenUi() {
     if (els.listenAutoNext) els.listenAutoNext.checked = state.listeningAutoNext;
     if (els.listenVoiceSelect) {
       const chinese = /^zh/i.test(state.readerSpeechLang);
-      els.listenVoiceSelect.disabled = chinese || state.readerSpeechMode === 'browser';
-      els.listenVoiceSelect.title = chinese
+      const browserEngine = state.piperVoiceId === 'browser';
+      els.listenVoiceSelect.disabled = chinese && !browserEngine;
+      els.listenVoiceSelect.title = chinese && !browserEngine
         ? 'Chinese articles use the Mandarin Piper voice'
-        : state.readerSpeechMode === 'browser'
-          ? 'Voice selection applies to Piper voices'
-          : '';
-      if (!chinese) els.listenVoiceSelect.value = state.piperVoiceId;
+        : '';
+      if (!chinese || browserEngine) els.listenVoiceSelect.value = state.piperVoiceId;
     }
     if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
     if (els.listenBarKicker && !els.listenBarKicker.textContent) {
@@ -1487,24 +1489,54 @@ function updateListenUi() {
   }
 }
 
-function stopPiperSource() {
-  if (state.piperSource) {
-    state.piperSource.onended = null;
-    try { state.piperSource.stop(); } catch { /* already stopped */ }
-    state.piperSource = null;
-  }
+function unlockPiperAudio() {
+  const audio = els.piperAudio;
+  if (!audio || audio.dataset.unlocked === '1') return;
+  try {
+    audio.src = SILENT_WAV;
+    const played = audio.play();
+    if (played?.then) {
+      played.then(() => {
+        audio.pause();
+        audio.removeAttribute('src');
+        audio.load();
+        audio.dataset.unlocked = '1';
+      }).catch(() => {});
+    }
+  } catch { /* playback will be attempted when the voice is ready */ }
+}
+
+function unlockBrowserSpeech() {
+  if (!('speechSynthesis' in window)) return;
+  try {
+    const utterance = new SpeechSynthesisUtterance(' ');
+    utterance.volume = 0;
+    utterance.rate = 10;
+    window.speechSynthesis.speak(utterance);
+    window.speechSynthesis.cancel();
+  } catch { /* browser speech is optional */ }
+}
+
+function stopPiperAudio() {
+  const audio = els.piperAudio;
+  if (!audio) return;
+  audio.onended = null;
+  audio.onerror = null;
+  audio.pause();
+  audio.removeAttribute('src');
+  audio.load();
 }
 
 function resetSpeechPlayback() {
   state.readerSpeechToken += 1;
   state.readerSpeaking = false;
   state.listeningPaused = false;
-  stopPiperSource();
-  state.piperBuffer = null;
-  state.piperOffset = 0;
-  state.piperStartedAt = 0;
+  stopPiperAudio();
   state.readerSpeechQueue = [];
   state.readerSpeechIndex = 0;
+  for (const value of state.readerSpeechCache.values()) {
+    if (typeof value === 'string') URL.revokeObjectURL(value);
+  }
   state.readerSpeechCache.clear();
   if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 }
@@ -1520,46 +1552,75 @@ function stopReaderSpeech() {
   updateMediaSessionPlayback('none');
 }
 
-function playPiperBuffer(buffer, token, offset = 0) {
-  const ctx = ensurePiperContext();
-  if (!ctx || !buffer) return false;
-  stopPiperSource();
-  const source = ctx.createBufferSource();
-  source.buffer = buffer;
-  source.connect(ctx.destination);
-  source.onended = () => {
+function updatePiperMediaPosition() {
+  if (!('mediaSession' in navigator) || !('setPositionState' in navigator.mediaSession)) return;
+  const audio = els.piperAudio;
+  const duration = audio?.duration;
+  if (!Number.isFinite(duration) || duration <= 0) return;
+  try {
+    navigator.mediaSession.setPositionState({
+      duration,
+      playbackRate: audio.playbackRate || 1,
+      position: Math.min(Math.max(0, audio.currentTime), duration),
+    });
+  } catch { /* optional */ }
+}
+
+function switchToBrowserVoice(message) {
+  state.piperVoiceId = 'browser';
+  safeSet('newsreader_piper_voice', 'browser');
+  state.readerSpeechVoice = '';
+  state.readerSpeechMode = 'browser';
+  state.readerSpeaking = true;
+  showToast(message || 'Piper voice could not play here. Using the browser voice.');
+  updateListenUi();
+  const chunk = state.readerSpeechQueue[state.readerSpeechIndex];
+  if (chunk) speakBrowserChunk(chunk, state.readerSpeechToken);
+}
+
+function playPiperUrl(url, token) {
+  const audio = els.piperAudio;
+  if (!audio || !url) return false;
+  audio.onended = () => {
     if (token !== state.readerSpeechToken || state.listeningPaused) return;
     state.readerSpeechIndex += 1;
-    state.piperBuffer = null;
-    state.piperSource = null;
-    state.piperOffset = 0;
     speakNextChunk();
   };
-  const rate = Math.max(0.5, Math.min(2.5, Number(state.piperRate) || 1));
-  source.playbackRate.value = rate;
-  const startAt = Math.max(0, Math.min(offset, buffer.duration - 0.02));
-  source.start(0, startAt);
-  state.piperSource = source;
-  state.piperBuffer = buffer;
-  state.piperOffset = startAt;
-  state.piperStartedAt = ctx.currentTime - startAt / rate;
+  audio.onerror = () => {
+    if (token === state.readerSpeechToken) switchToBrowserVoice('The Piper audio could not play on this device. Using the browser voice.');
+  };
+  audio.src = url;
+  audio.playbackRate = Math.max(0.5, Math.min(2.5, Number(state.piperRate) || 1));
+  audio.preservesPitch = true;
+  audio.play().catch(() => {
+    if (token === state.readerSpeechToken) switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
+  });
+  updatePiperMediaPosition();
   return true;
 }
 
-async function getPiperBuffer(text, token) {
+async function getPiperUrl(text, token) {
   const key = `${state.readerSpeechVoice}|${text}`;
   if (state.readerSpeechCache.has(key)) return state.readerSpeechCache.get(key);
-  const ctx = ensurePiperContext();
-  if (!ctx) throw new Error('Audio playback is not available');
+  const timeoutMs = isMobileDevice() ? 30000 : 60000;
   const promise = (async () => {
-    const blob = await piperWav(text, state.readerSpeechVoice);
+    const blob = await Promise.race([
+      piperWav(text, state.readerSpeechVoice),
+      new Promise((_, reject) => {
+        setTimeout(() => reject(new Error('Piper voice timed out')), timeoutMs);
+      }),
+    ]);
     if (token !== state.readerSpeechToken) return null;
-    const data = await blob.arrayBuffer();
-    return ctx.decodeAudioData(data);
+    const url = URL.createObjectURL(blob);
+    state.readerSpeechCache.set(key, url);
+    return url;
   })();
   state.readerSpeechCache.set(key, promise);
   if (state.readerSpeechCache.size > 8) {
-    state.readerSpeechCache.delete(state.readerSpeechCache.keys().next().value);
+    const oldestKey = state.readerSpeechCache.keys().next().value;
+    const oldest = state.readerSpeechCache.get(oldestKey);
+    if (typeof oldest === 'string') URL.revokeObjectURL(oldest);
+    state.readerSpeechCache.delete(oldestKey);
   }
   try {
     return await promise;
@@ -1572,7 +1633,7 @@ async function getPiperBuffer(text, token) {
 function prefetchPiper(index, token) {
   const text = state.readerSpeechQueue[index];
   if (!text) return;
-  getPiperBuffer(text, token).catch(() => {});
+  getPiperUrl(text, token).catch(() => {});
 }
 
 function speakBrowserChunk(chunk, token) {
@@ -1613,21 +1674,15 @@ async function speakNextChunk() {
   }
   try {
     setListenKicker('Piper voice · preparing');
-    const buffer = await getPiperBuffer(chunk, token);
-    if (!buffer || token !== state.readerSpeechToken || !state.readerSpeaking) return;
-    if (state.listeningPaused) {
-      state.piperBuffer = buffer;
-      state.piperOffset = 0;
-      return;
-    }
+    const url = await getPiperUrl(chunk, token);
+    if (!url || token !== state.readerSpeechToken || !state.readerSpeaking) return;
+    if (state.listeningPaused) return;
     setListenKicker('Piper voice');
-    playPiperBuffer(buffer, token);
+    playPiperUrl(url, token);
     prefetchPiper(state.readerSpeechIndex + 1, token);
   } catch {
     if (token !== state.readerSpeechToken) return;
-    state.readerSpeechMode = 'browser';
-    showToast('Piper voice could not start. Using the browser voice instead.');
-    speakNextChunk();
+    switchToBrowserVoice('Piper voice could not start on this device. Using the browser voice.');
   }
 }
 
@@ -1673,7 +1728,7 @@ function startReaderSpeech() {
   }
   resetSpeechPlayback();
   state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
-  const canPiper = piperSupports(state.readerSpeechLang) && Boolean(window.AudioContext || window.webkitAudioContext);
+  const canPiper = state.piperVoiceId !== 'browser' && piperSupports(state.readerSpeechLang) && Boolean(els.piperAudio);
   state.readerSpeechVoice = canPiper ? piperVoiceFor(state.readerSpeechLang, state.piperVoiceId) : '';
   state.readerSpeechMode = state.readerSpeechVoice ? 'piper' : 'browser';
   state.readerSpeaking = true;
@@ -1753,7 +1808,8 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
     showToast('No story is open to listen to.');
     return;
   }
-  ensurePiperContext();
+  unlockPiperAudio();
+  unlockBrowserSpeech();
   const same = state.readerOpen && state.readerArticle?.id === target.id;
   if (!same) openReader(target);
   state.listeningToken += 1;
@@ -1778,8 +1834,10 @@ function toggleListeningPause() {
   if (!state.readerSpeaking) return;
   if (state.listeningPaused) {
     state.listeningPaused = false;
-    if (state.readerSpeechMode === 'piper' && state.piperBuffer) {
-      playPiperBuffer(state.piperBuffer, state.readerSpeechToken, state.piperOffset);
+    if (state.readerSpeechMode === 'piper' && els.piperAudio?.src) {
+      els.piperAudio.play().catch(() => {
+        switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
+      });
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.resume();
     } else {
@@ -1787,12 +1845,8 @@ function toggleListeningPause() {
     }
     updateMediaSessionPlayback('playing');
   } else {
-    if (state.readerSpeechMode === 'piper' && state.piperSource) {
-      const ctx = ensurePiperContext();
-      state.piperOffset = Math.max(0, (ctx.currentTime - state.piperStartedAt) * state.piperRate);
-      state.piperSource.onended = null;
-      try { state.piperSource.stop(); } catch { /* already stopped */ }
-      state.piperSource = null;
+    if (state.readerSpeechMode === 'piper') {
+      els.piperAudio?.pause();
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.pause();
     }
@@ -1804,23 +1858,23 @@ function toggleListeningPause() {
 
 function initPiperControls() {
   const savedVoice = safeGet('newsreader_piper_voice');
-  if (PIPER_VOICES.some((voice) => voice.id === savedVoice)) state.piperVoiceId = savedVoice;
+  if (savedVoice === 'browser' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) state.piperVoiceId = savedVoice;
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 2.5) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
-    els.listenVoiceSelect.innerHTML = PIPER_VOICES
+    els.listenVoiceSelect.innerHTML = `${PIPER_VOICES
       .map((voice) => `<option value="${esc(voice.id)}">${esc(voice.label)}</option>`)
-      .join('');
+      .join('')}<option value="browser">Browser voice (fast)</option>`;
     els.listenVoiceSelect.value = state.piperVoiceId;
   }
   if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
 }
 
 function setPiperVoice(voiceId) {
-  if (!PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
+  if (voiceId !== 'browser' && !PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
   state.piperVoiceId = voiceId;
   safeSet('newsreader_piper_voice', voiceId);
-  if (state.readerSpeaking && state.readerSpeechMode === 'piper') {
+  if (state.readerSpeaking) {
     startReaderSpeech();
     return;
   }
@@ -1829,14 +1883,11 @@ function setPiperVoice(voiceId) {
 
 function setPiperRate(rate) {
   const value = Math.max(0.5, Math.min(2.5, Number(rate) || 1));
-  const previous = state.piperRate;
   state.piperRate = value;
   safeSet('newsreader_piper_rate', String(value));
-  if (state.piperSource && state.piperContext) {
-    const elapsed = state.piperContext.currentTime - state.piperStartedAt;
-    const offset = Math.max(0, elapsed * previous);
-    state.piperStartedAt = state.piperContext.currentTime - offset / value;
-    state.piperSource.playbackRate.value = value;
+  if (els.piperAudio) {
+    els.piperAudio.playbackRate = value;
+    els.piperAudio.preservesPitch = true;
   }
   updateListenUi();
 }
@@ -4129,6 +4180,12 @@ function setupMediaSessionHandlers() {
 }
 
 let suppressAudioError = false;
+
+els.piperAudio?.addEventListener('timeupdate', () => {
+  if (state.readerSpeechMode === 'piper' && state.readerSpeaking) updatePiperMediaPosition();
+});
+
+els.piperAudio?.addEventListener('loadedmetadata', updatePiperMediaPosition);
 
 els.audioPlayer.addEventListener('play', () => {
   state.player.playing = true;
