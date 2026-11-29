@@ -323,6 +323,7 @@ const state = {
   readerSpeechCache: new Map(),
   readerReady: false,
   readerHasFullText: false,
+  readerSpeechFullText: false,
   readerReadyWaiters: [],
   listeningActive: false,
   listeningPaused: false,
@@ -1591,6 +1592,7 @@ function resetSpeechPlayback() {
 function stopReaderSpeech() {
   state.listeningToken += 1;
   state.listeningStartAttempts = 0;
+  state.readerSpeechFullText = state.readerHasFullText;
   if (state.listeningRetryTimer) {
     clearTimeout(state.listeningRetryTimer);
     state.listeningRetryTimer = null;
@@ -1775,7 +1777,7 @@ function finishReaderSpeech() {
   state.readerSpeechIndex = 0;
   updateMediaSessionPlayback('none');
   updateListenUi();
-  if (state.listeningActive && state.listeningAutoNext && state.readerHasFullText) {
+  if (state.listeningActive && state.listeningAutoNext && state.readerSpeechFullText) {
     const token = state.listeningToken;
     setListenKicker('Next story…');
     setTimeout(() => {
@@ -1941,10 +1943,11 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker('Preparing audio…');
   updateListenUi();
-  const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
+  const useBrowser = state.piperVoiceId === 'browser';
+  const ready = useBrowser || (same && state.readerReady) ? Promise.resolve() : waitForReaderReady(12000);
   ready.then(() => {
     if (token !== state.listeningToken || !state.listeningActive) return;
-    startReaderSpeech({ allowSummary: state.readerReady });
+    startReaderSpeech({ allowSummary: useBrowser || state.readerReady });
   });
 }
 
