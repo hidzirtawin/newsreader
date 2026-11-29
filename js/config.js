@@ -301,9 +301,15 @@ export const PROMO_MARKERS = [
   'best deals', 'deal of the day', 'discount code', 'promo code', 'coupon', 'on sale',
   'price drop', 'buy now', 'where to buy', 'pre-order', 'preorder', 'black friday',
   'cyber monday', 'prime day', 'gift guide', 'gifts for', 'best gifts', 'holiday gift', 'stocking filler', 'shop now', 'clearance', 'sale event',
-  'cigarette', 'e-cigarette', 'cigar', 'tobacco', 'vaping', 'vape', 'nicotine', 'hookah', 'shisha', 'smoking', 'smoker',
   'sponsored', 'affiliate', 'paid partnership', 'advertisement', 'we may earn',
 ];
+
+export const SMOKING_MARKERS = ['cigarette', 'e-cigarette', 'cigar', 'tobacco', 'vaping', 'vape', 'nicotine', 'hookah', 'shisha', 'smoking', 'smoker'];
+
+export function isSmokingArticle(article) {
+  const text = `${String(article?.title || '')} ${String(article?.summary || '')}`.toLowerCase();
+  return SMOKING_MARKERS.some((marker) => text.includes(marker));
+}
 
 export function isPromotionalArticle(article) {
   const title = String(article?.title || '').toLowerCase();

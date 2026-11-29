@@ -10,7 +10,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, isPromotionalArticle, normalizeDomain } from '../js/config.js';
+import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, isPromotionalArticle, isSmokingArticle, normalizeDomain } from '../js/config.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -776,9 +776,10 @@ async function refreshTopicsOnly(topicIds) {
       results.push({ feedId, name: feed.name, ok: result.ok, count: usable.length, error: result.error });
     }
     const topicLimit = Number(topic.limit) > 0 ? Math.min(Number(topic.limit), TOPIC_LIMIT) : TOPIC_LIMIT;
-    const filtered = topic.magazine || topic.video
+    const filtered = (topic.magazine || topic.video
       ? topicArticles
-      : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
+      : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url)))
+      .filter((article) => topic.id !== 'lifestyle' || !isSmokingArticle(article));
     const sorted = dedupe(filtered, { titleMatch: !topic.video }).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
     const articles = balanceBySource(
       topic.id === 'nusantara-video' || topic.id === 'islam' ? sorted : freshArticles(sorted),

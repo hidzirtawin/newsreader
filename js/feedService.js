@@ -13,6 +13,7 @@ import {
   FEED_LIMIT,
   TOPIC_ARTICLE_LIMIT,
   isPromotionalArticle,
+  isSmokingArticle,
   getFeedById,
   normalizeDomain,
 } from './config.js';
@@ -554,6 +555,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   const results = await runWithConcurrency(tasks, 6);
   const allArticles = results.flatMap((result) => result.articles);
   let articles = dedupeArticles(allArticles, { titleMatch: !topic.video }).map((article) => applyRule(article));
+  if (topic.id === 'lifestyle') articles = articles.filter((article) => !isSmokingArticle(article));
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
@@ -599,13 +601,16 @@ export async function getSnapshotForTopic(topic) {
   const snapshot = await loadSnapshot();
   const entry = snapshot?.[topic.id];
   if (!entry || !Array.isArray(entry.articles)) return null;
-  const articles = entry.articles
+  let articles = entry.articles
     .filter((article) => article && article.url && article.title)
     .map((article) => applyRule({
       ...article,
       domain: article.domain || normalizeDomain(article.url),
       source: article.source || getFeedById(article.feedId)?.name || 'News',
     }));
+  if (topic.id === 'lifestyle') {
+    articles = articles.filter((article) => !isSmokingArticle(article));
+  }
   return {
     articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: topic.video ? [] : ['youtube.com'] }),
     updatedAt: entry.updatedAt || '',
