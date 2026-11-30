@@ -306,8 +306,7 @@ function isRecentNewsArticle(article, now = Date.now()) {
     && publishedAt <= now + FUTURE_DATE_TOLERANCE_MS;
 }
 
-function filterTopicFreshness(topicId, articles, magazine = false, now = Date.now()) {
-  if (magazine) return articles || [];
+function filterTopicFreshness(topicId, articles, now = Date.now()) {
   if (topicId === 'islam') {
     return (articles || []).filter((article) => article?.video && isRecentNewsArticle(article, now));
   }
@@ -318,7 +317,7 @@ function pruneEditionFreshness(edition) {
   if (!edition || typeof edition !== 'object') return edition;
   for (const [topicId, entry] of Object.entries(edition)) {
     if (!entry || !Array.isArray(entry.articles)) continue;
-    entry.articles = filterTopicFreshness(topicId, entry.articles, topicId === 'magazine');
+    entry.articles = filterTopicFreshness(topicId, entry.articles);
   }
   return edition;
 }
@@ -588,7 +587,7 @@ async function runCrawl(env) {
         .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0))
         .slice(0, limit);
       edition[topic.id] = {
-        articles: filterTopicFreshness(topic.id, merged, Boolean(topic.magazine)),
+        articles: filterTopicFreshness(topic.id, merged),
         results: [],
         updatedAt: now,
       };
