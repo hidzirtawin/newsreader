@@ -53,7 +53,7 @@ const PROXIES = [
     // CORS headers, so it is the reliable last resort when the other public
     // proxies are down or rate-limited.
     name: 'jina',
-    timeoutMs: 18000,
+    timeoutMs: 25000,
     headers: { 'X-Return-Format': 'text' },
     build: (url) => `https://r.jina.ai/${url}`,
     read: (response) => response.text(),

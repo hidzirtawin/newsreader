@@ -17,8 +17,8 @@
   const FEEDS_CACHE = 'newsreader-feeds-v1';
   const INDEX_URL = new URL('./data/feeds.json', self.location.href).href;
   const STATE_URL = new URL('./__crawler-state__', self.location.href).href;
-  const BATCH_SIZE = 80;
-  const SHORT_BATCH = 24;
+  const BATCH_SIZE = 40;
+  const SHORT_BATCH = 16;
   const DEADLINE_MS = 4 * 60 * 1000;
   const CONCURRENCY = 6;
 
@@ -27,6 +27,15 @@
       name: 'direct',
       timeoutMs: 5000,
       url: (target) => target,
+      read: (response) => response.text(),
+    },
+    {
+      // Jina Reader returns raw XML and sends CORS headers, so it is the most
+      // reliable fallback when the public proxies are down or rate-limited.
+      name: 'jina',
+      timeoutMs: 30000,
+      headers: { 'X-Return-Format': 'text' },
+      url: (target) => `https://r.jina.ai/${target}`,
       read: (response) => response.text(),
     },
     {
@@ -49,15 +58,6 @@
       name: 'codetabs',
       timeoutMs: 4000,
       url: (target) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(target)}`,
-      read: (response) => response.text(),
-    },
-    {
-      // Jina Reader returns raw XML and sends CORS headers, so it works when
-      // the other public proxies are down or rate-limited.
-      name: 'jina',
-      timeoutMs: 18000,
-      headers: { 'X-Return-Format': 'text' },
-      url: (target) => `https://r.jina.ai/${target}`,
       read: (response) => response.text(),
     },
   ];
