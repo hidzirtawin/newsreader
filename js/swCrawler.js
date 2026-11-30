@@ -24,6 +24,18 @@
 
   const PROXIES = [
     {
+      name: 'direct',
+      timeoutMs: 5000,
+      url: (target) => target,
+      read: (response) => response.text(),
+    },
+    {
+      name: 'allorigins-raw',
+      timeoutMs: 8000,
+      url: (target) => `https://api.allorigins.win/raw?url=${encodeURIComponent(target)}`,
+      read: (response) => response.text(),
+    },
+    {
       name: 'allorigins',
       timeoutMs: 8000,
       url: (target) => `https://api.allorigins.win/get?url=${encodeURIComponent(target)}`,
@@ -37,12 +49,6 @@
       name: 'codetabs',
       timeoutMs: 6000,
       url: (target) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(target)}`,
-      read: (response) => response.text(),
-    },
-    {
-      name: 'direct',
-      timeoutMs: 5000,
-      url: (target) => target,
       read: (response) => response.text(),
     },
   ];

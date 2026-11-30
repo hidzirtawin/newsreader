@@ -4777,7 +4777,9 @@ function scheduleIdleCrawl(delay = 15000) {
 async function runIdleCrawl() {
   if (navigator.onLine === false) return;
   if (state.readerOpen || state.listeningActive || state.listenMode || state.videoOpen || state.loading) return;
-  if (Date.now() - crawlLastRun < CRAWL_COOLDOWN) return;
+  const hidden = document.hidden;
+  const cooldown = hidden ? 3 * 60 * 1000 : CRAWL_COOLDOWN;
+  if (Date.now() - crawlLastRun < cooldown) return;
   // Only one tab crawls at a time.
   const lockedAt = Number(safeGet('newsreader_crawl_lock') || 0);
   if (Date.now() - lockedAt < 45 * 1000) return;
@@ -4791,7 +4793,7 @@ async function runIdleCrawl() {
     return;
   }
   crawlLastRun = Date.now();
-  const batch = Math.min(2, pool.length);
+  const batch = Math.min(hidden ? 3 : 2, pool.length);
   for (let i = 0; i < batch; i += 1) {
     const topic = pool[crawlCursor % pool.length];
     crawlCursor += 1;

@@ -27,6 +27,12 @@ const PROXIES = [
     read: (response) => response.text(),
   },
   {
+    name: 'allorigins-raw',
+    timeoutMs: 7500,
+    build: (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
+    read: (response) => response.text(),
+  },
+  {
     name: 'allorigins',
     timeoutMs: 7500,
     build: (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
