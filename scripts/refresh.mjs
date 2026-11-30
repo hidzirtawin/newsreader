@@ -242,27 +242,10 @@ function dedupe(articles, { titleMatch = true } = {}) {
 }
 
 function freshArticles(articles) {
-  const now = Date.now();
-  const day = 24 * 60 * 60 * 1000;
-  const dates = articles.map((article) => Date.parse(article.pubDate)).filter(Number.isFinite);
-  const newest = dates.length ? Math.max(...dates) : now;
-  const cutoff = Math.max(newest - 14 * day, now - 30 * day);
-  let fresh = articles.filter((article) => {
-    const time = Date.parse(article.pubDate);
-    return !Number.isFinite(time) || time >= cutoff;
-  });
-  if (fresh.length < 12) {
-    const relaxed = Math.max(newest - 30 * day, now - 60 * day);
-    fresh = articles.filter((article) => {
-      const time = Date.parse(article.pubDate);
-      return !Number.isFinite(time) || time >= relaxed;
-    });
-  }
-  return fresh.length ? fresh : articles;
+  return articles.filter((article) => isRecentNewsArticle(article));
 }
 
 function freshTopicArticles(topic, articles) {
-  if (topic?.magazine) return freshArticles(articles);
   if (topic?.id === 'islam') return articles.filter((article) => isFreshIslamVideo(article));
   return articles.filter((article) => isRecentNewsArticle(article));
 }

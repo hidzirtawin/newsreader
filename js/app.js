@@ -4203,7 +4203,6 @@ function updateFishingPanel() {
 }
 
 function filterRecentNewsForTopic(articles, topic) {
-  if (topic?.magazine) return articles || [];
   const isRecent = topic?.id === 'islam' ? isFreshIslamVideo : isRecentNewsArticle;
   return (articles || []).filter((article) => isRecent(article));
 }
@@ -4241,9 +4240,8 @@ function renderFeed() {
   setRefreshSpinning(false);
 
   const activeTopic = getTopic(state.topicId);
-  const briefAllowed = Boolean(activeTopic?.magazine);
-  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
-  const allCurated = briefAllowed ? curatedRaw : filterRecentNewsForTopic(curatedRaw, activeTopic);
+  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(activeTopic?.magazine || activeTopic?.briefing), skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
+  const allCurated = filterRecentNewsForTopic(curatedRaw, activeTopic);
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const lifestyleCurated = activeTopic?.id === 'lifestyle'
     ? curated.filter((article) => !isSmokingArticle(article))
@@ -4323,7 +4321,7 @@ function renderFeed() {
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
   const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'] });
-  const curated = topic?.magazine ? curatedRaw : filterRecentNewsForTopic(curatedRaw, topic);
+  const curated = filterRecentNewsForTopic(curatedRaw, topic);
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic)
     .filter((article) => topic?.id !== 'lifestyle' || !isSmokingArticle(article));
@@ -4954,7 +4952,7 @@ function scheduleAutoRefresh() {
 
 function pruneCurrentDeskNews() {
   const topic = getTopic(state.topicId);
-  if (!topic || topic.type || topic.magazine) return;
+  if (!topic || topic.type) return;
   const current = filterRecentNewsForTopic(state.articles, topic);
   const pending = state.pendingArticles
     ? filterRecentNewsForTopic(state.pendingArticles, topic)
