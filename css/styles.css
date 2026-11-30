@@ -936,6 +936,34 @@ a {
   flex-shrink: 0;
 }
 
+.feed-search-input {
+  width: 164px;
+  min-width: 0;
+  height: 32px;
+  padding: 6px 9px;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.76rem;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.feed-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.feed-search-input:focus {
+  border-color: var(--highlight-green);
+  outline: none;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--highlight-green) 20%, transparent);
+}
+
+.feed-search-input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
 /* Live TV desk */
 .live-tv-view {
   margin: 0 0 22px;
@@ -5410,4 +5438,3 @@ body.has-audio-dock .reader-service-frame {
 #locationStatus {
   min-height: 1.2em;
 }
-

@@ -100,6 +100,7 @@ const els = {
   closeCalculatorBtn: $('#closeCalculatorBtn'),
   editorialHeading: $('#editorialHeading'),
   feedSortSelect: $('#feedSortSelect'),
+  feedSearchInput: $('#feedSearchInput'),
   countrySelectWrapper: $('#countrySelectWrapper'),
   countryDeskSelect: $('#countryDeskSelect'),
   countryLayoutBtn: $('#countryLayoutBtn'),
@@ -262,6 +263,7 @@ const els = {
 
 const state = {
   topicId: '',
+  feedSearch: '',
   articles: [],
   results: [],
   sort: 'curated',
@@ -3809,6 +3811,8 @@ function openCalculators() {
 
 function updateTopicHeader(topic) {
   state.currentLabel = topic.label;
+  state.feedSearch = '';
+  if (els.feedSearchInput) els.feedSearchInput.value = '';
   els.editorialHeading.textContent = (topic.title || topic.label).toUpperCase();
   document.title = `${topic.title || topic.label} | Tawin Newsreader`;
   renderMarketPanel(topic);
@@ -4234,7 +4238,11 @@ function renderFeed() {
   const lifestyleCurated = activeTopic?.id === 'lifestyle'
     ? curated.filter((article) => !isSmokingArticle(article))
     : curated;
-  const visible = state.hideLocked ? lifestyleCurated.filter((article) => article.status !== 'locked') : lifestyleCurated;
+  const unlocked = state.hideLocked ? lifestyleCurated.filter((article) => article.status !== 'locked') : lifestyleCurated;
+  const searchQuery = String(state.feedSearch || '').trim().toLocaleLowerCase();
+  const visible = searchQuery
+    ? unlocked.filter((article) => `${article.title || ''} ${article.source || ''} ${article.summary || ''}`.toLocaleLowerCase().includes(searchQuery))
+    : unlocked;
   const researchMode = Boolean(activeTopic?.research);
   const researchBase = researchMode
     ? visible.filter((article) => matchesResearchArticle(article) && !RESEARCH_NEWS_DOMAINS.includes(normalizeDomain(article.domain || article.url)))
@@ -4251,6 +4259,17 @@ function renderFeed() {
     </div>`;
     els.feedUpdateStatus.hidden = true;
     els.feedSourcesDetails.hidden = true;
+    return;
+  }
+
+  if (searchQuery && !visible.length) {
+    els.feedList.hidden = false;
+    els.feedList.innerHTML = `<div class="state-container">
+      <h2 class="state-title">No matching headlines</h2>
+      <p class="state-desc">No stories in ${esc(activeTopic?.title || activeTopic?.label || 'this desk')} match “${esc(state.feedSearch.trim())}”. Clear the search to see all headlines.</p>
+    </div>`;
+    els.feedUpdateStatus.hidden = false;
+    els.feedUpdateStatus.textContent = `No matches · ${curated.length} stories in this desk`;
     return;
   }
 
@@ -4284,7 +4303,9 @@ function renderFeed() {
 
   const count = researchMode ? researchVisible.length : visible.length;
   els.feedUpdateStatus.hidden = false;
-  els.feedUpdateStatus.textContent = `${count} ${count === 1 ? 'story' : 'stories'}${state.results.length ? ` · ${state.results.filter((result) => result.ok).length} sources` : ''}`;
+  els.feedUpdateStatus.textContent = searchQuery
+    ? `${count} ${count === 1 ? 'match' : 'matches'} for “${state.feedSearch.trim()}”`
+    : `${count} ${count === 1 ? 'story' : 'stories'}${state.results.length ? ` · ${state.results.filter((result) => result.ok).length} sources` : ''}`;
   sourceResultsMarkup();
   scheduleArchiveChecks();
 }
@@ -6194,6 +6215,19 @@ els.feedSortSelect.addEventListener('change', () => {
   saveSettings({ sort: state.sort });
   renderFeed();
   updateStatusLine();
+});
+
+els.feedSearchInput?.addEventListener('input', () => {
+  state.feedSearch = els.feedSearchInput.value;
+  renderFeed();
+});
+
+els.feedSearchInput?.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !els.feedSearchInput.value) return;
+  els.feedSearchInput.value = '';
+  state.feedSearch = '';
+  renderFeed();
+  event.stopPropagation();
 });
 
 els.retryFeedBtn.addEventListener('click', () => refreshCurrentTopic());
