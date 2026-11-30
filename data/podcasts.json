@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:24:10.968Z",
+  "updatedAt": "2026-11-30T07:27:26.705Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -4908,6 +4908,18 @@
       "description": "Singapore and world headlines from The Straits Times newsroom.",
       "episodes": [
         {
+          "id": "art-a8ca208b973b",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 3:00pm NEWS HEADLINES",
+          "description": "2026-11-30 15:00 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-11-30T07:21:51.000Z",
+          "duration": 211,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/252dd9b2-90f2-4402-9da0-b51200793f12/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-3-00pm-news-headlines"
+        },
+        {
           "id": "art-ab09b988326e",
           "showId": "straits-times-headlines",
           "showName": "ST News Headlines",
@@ -5326,18 +5338,6 @@
           "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/b51ff71f-c8a2-4c65-bd9f-b50f00718203/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
           "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
           "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-2-31pm-news-headlines-3"
-        },
-        {
-          "id": "art-ecf6cd682e30",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 2:01pm NEWS HEADLINES",
-          "description": "2026-11-27 14:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-11-27T06:23:40.000Z",
-          "duration": 202,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/fdd335d6-3635-48f2-86ef-b50f0069424e/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-2-01pm-news-headlines"
         }
       ]
     },
