@@ -18,14 +18,14 @@ const SEED_URL = 'https://hidzirtawin.github.io/newsreader/data/news.json';
 const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-const RUN_BUDGET_MS = 18000;
+const RUN_BUDGET_MS = 15000;
 const MAX_FEEDS_PER_RUN = 420;
 const CONCURRENCY = 48;
 const FEED_LIMIT = 14;
 const MAX_TOPIC_ARTICLES = 80;
 const PODCAST_BUDGET_MS = 12000;
-const PODCAST_SHOWS_PER_RUN = 8;
-const PODCAST_CONCURRENCY = 3;
+const PODCAST_SHOWS_PER_RUN = 12;
+const PODCAST_CONCURRENCY = 6;
 const PODCAST_EPISODES = 36;
 const KV_KEYS = {
   edition: 'edition',
@@ -229,7 +229,14 @@ function parsePodcastFeed(xml, show) {
     (channel.match(/<image\b[\s\S]*?<url>([\s\S]*?)<\/url>/i) || [])[1] ||
     '';
   const fallbackImage = absoluteUrl(channelImage, show.feedUrl);
-  const items = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]).slice(0, PODCAST_EPISODES);
+  // Language-service feeds can contain thousands of archived bulletins. Stop
+  // after the episode window instead of materialising the whole archive.
+  const items = [];
+  const itemPattern = /<item\b[\s\S]*?<\/item>/gi;
+  let itemMatch;
+  while (items.length < PODCAST_EPISODES && (itemMatch = itemPattern.exec(xml))) {
+    items.push(itemMatch[0]);
+  }
   return items.map((item) => {
     const audioUrl = absoluteUrl(tagAttr(item, 'enclosure', 'url'), show.feedUrl);
     if (!audioUrl) return null;
@@ -392,7 +399,7 @@ async function loadPodcastPlan(env) {
 
 async function crawlPodcast(show) {
   try {
-    const response = await fetchWithTimeout(show.feedUrl, { timeoutMs: 12000 });
+    const response = await fetchWithTimeout(show.feedUrl, { timeoutMs: 10000 });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const text = await response.text();
     if (!text || text.length < 200) throw new Error('Empty feed');

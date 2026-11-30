@@ -654,8 +654,27 @@ export function loadSnapshot() {
 }
 
 export async function getSnapshotForTopic(topic) {
-  const snapshot = await loadSnapshot();
-  const entry = snapshot?.[topic.id];
+  let snapshot = await loadSnapshot();
+  let entry = snapshot?.[topic.id];
+  // The Worker can temporarily have a partial edition while its rotating
+  // crawler catches up with a newly added desk. Try the bundled edition for
+  // this specific topic before deciding there is no snapshot.
+  if (!entry) {
+    for (const url of dataSources('news.json', Date.now()).slice(1)) {
+      try {
+        const response = await fetch(url, { cache: 'no-cache' });
+        if (!response.ok) continue;
+        const candidate = await response.json();
+        if (candidate?.[topic.id]) {
+          snapshot = candidate;
+          entry = candidate[topic.id];
+          break;
+        }
+      } catch {
+        // Keep looking for a topic-specific bundled snapshot.
+      }
+    }
+  }
   if (!entry || !Array.isArray(entry.articles)) return null;
   let articles = entry.articles
     .filter((article) => article && article.url && article.title)
@@ -786,4 +805,3 @@ export function loadPodcastSnapshot() {
   }
   return podcastSnapshotPromise;
 }
-

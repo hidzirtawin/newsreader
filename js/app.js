@@ -351,6 +351,8 @@ const state = {
   piperBuffer: null,
   piperOffset: 0,
   piperStartedAt: 0,
+  piperChunkPending: '',
+  piperPendingUrl: '',
   piperVoiceId: 'browser',
   piperRate: 1,
   playlistStationId: '',
@@ -1650,7 +1652,9 @@ function listenProgressActivate(base = 0, chars = 0) {
     if (!total) return;
     let done = state.listenProgressBase;
     const chars = state.listenProgressChars;
-    if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
+    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperBuffer?.duration) {
+      done += chars * Math.min(1, piperWebAudioProgress() / state.piperBuffer.duration);
+    } else if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
       done += chars * Math.min(1, els.piperAudio.currentTime / els.piperAudio.duration);
     } else {
       const elapsed = (Date.now() - state.listenProgressStart) / 1000;
@@ -1725,6 +1729,19 @@ function updateListenUi() {
 }
 
 function unlockPiperAudio() {
+  if (isMobileDevice()) {
+    try {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass) return;
+      if (!state.piperContext) state.piperContext = new AudioContextClass();
+      // This must happen synchronously in the Listen-button tap. Later Piper
+      // chunks are synthesized asynchronously; resuming here keeps iOS Safari
+      // from rejecting their playback as lacking a user gesture.
+      const resumed = state.piperContext.resume();
+      resumed?.catch?.(() => {});
+    } catch { /* fall back to the audio element */ }
+    return;
+  }
   const audio = els.piperAudio;
   if (!audio || audio.dataset.unlocked === '1') return;
   try {
@@ -1744,12 +1761,23 @@ function unlockPiperAudio() {
 
 function stopPiperAudio() {
   const audio = els.piperAudio;
-  if (!audio) return;
-  audio.onended = null;
-  audio.onerror = null;
-  audio.pause();
-  audio.removeAttribute('src');
-  audio.load();
+  if (audio) {
+    audio.onended = null;
+    audio.onerror = null;
+    audio.pause();
+    audio.removeAttribute('src');
+    audio.load();
+  }
+  if (state.piperSource) {
+    try { state.piperSource.onended = null; state.piperSource.stop(); } catch { /* already stopped */ }
+    try { state.piperSource.disconnect(); } catch { /* already disconnected */ }
+  }
+  state.piperSource = null;
+  state.piperBuffer = null;
+  state.piperOffset = 0;
+  state.piperStartedAt = 0;
+  state.piperChunkPending = '';
+  state.piperPendingUrl = '';
 }
 
 function resetSpeechPlayback() {
@@ -1787,6 +1815,16 @@ function stopReaderSpeech() {
 
 function updatePiperMediaPosition() {
   if (!('mediaSession' in navigator) || !('setPositionState' in navigator.mediaSession)) return;
+  if (isMobileDevice() && state.piperBuffer?.duration) {
+    try {
+      navigator.mediaSession.setPositionState({
+        duration: state.piperBuffer.duration,
+        playbackRate: state.piperRate || 1,
+        position: Math.min(piperWebAudioProgress(), state.piperBuffer.duration),
+      });
+    } catch { /* optional */ }
+    return;
+  }
   const audio = els.piperAudio;
   const duration = audio?.duration;
   if (!Number.isFinite(duration) || duration <= 0) return;
@@ -1827,6 +1865,14 @@ function switchToBrowserVoice(message) {
 }
 
 function playPiperUrl(url, token) {
+  if (isMobileDevice() && state.piperContext) {
+    playPiperWebAudio(url, token).catch(() => {
+      if (token === state.readerSpeechToken) {
+        switchToBrowserVoice('Piper playback was blocked on this mobile browser. Using the device voice.');
+      }
+    });
+    return true;
+  }
   const audio = els.piperAudio;
   if (!audio || !url) return false;
   audio.onplaying = () => {
@@ -1854,10 +1900,59 @@ function playPiperUrl(url, token) {
   return true;
 }
 
+async function playPiperWebAudio(url, token) {
+  const context = state.piperContext;
+  if (!context || !url) throw new Error('Mobile audio is not unlocked');
+  if (context.state !== 'running') await context.resume();
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('Piper audio could not be loaded');
+  const bytes = await response.arrayBuffer();
+  const buffer = await context.decodeAudioData(bytes);
+  if (token !== state.readerSpeechToken || !state.readerSpeaking || state.listeningPaused) return;
+
+  const source = context.createBufferSource();
+  source.buffer = buffer;
+  source.playbackRate.value = Math.max(0.5, Math.min(4, Number(state.piperRate) || 1));
+  source.connect(context.destination);
+  source.onended = () => {
+    if (token !== state.readerSpeechToken || state.listeningPaused || state.piperSource !== source) return;
+    state.piperSource = null;
+    try { source.disconnect(); } catch { /* already disconnected */ }
+    state.piperBuffer = null;
+    state.piperOffset = 0;
+    state.readerSpeechIndex += 1;
+    speakNextChunk();
+  };
+  state.piperSource = source;
+  state.piperBuffer = buffer;
+  state.piperOffset = 0;
+  state.piperStartedAt = context.currentTime;
+  source.start(0);
+  safeSet('newsreader_voice_loading_at', '0');
+  listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), state.readerSpeechQueue[state.readerSpeechIndex]?.length || 0);
+  updateMediaSessionPlayback('playing');
+}
+
+function pausePiperWebAudio(paused) {
+  const context = state.piperContext;
+  if (!context) return Promise.resolve();
+  if (paused) return context.suspend();
+  return context.resume();
+}
+
+function piperWebAudioProgress() {
+  const context = state.piperContext;
+  const buffer = state.piperBuffer;
+  const source = state.piperSource;
+  if (!context || !buffer || !source) return 0;
+  const elapsed = Math.max(0, context.currentTime - state.piperStartedAt);
+  return Math.min(buffer.duration, state.piperOffset + elapsed * (source.playbackRate.value || 1));
+}
+
 async function getPiperUrl(text, token) {
   const key = `${state.readerSpeechVoice}|${text}`;
   if (state.readerSpeechCache.has(key)) return state.readerSpeechCache.get(key);
-  const timeoutMs = isMobileDevice() ? 30000 : 60000;
+  const timeoutMs = isMobileDevice() ? 90000 : 60000;
   const promise = (async () => {
     const blob = await Promise.race([
       piperWav(text, state.readerSpeechVoice),
@@ -1974,17 +2069,27 @@ async function speakNextChunk(firstImmediate = false) {
     speakBrowserChunk(chunk, token, firstImmediate);
     return;
   }
+  const mobileChunkKey = isMobileDevice() ? `${token}:${state.readerSpeechIndex}` : '';
+  if (mobileChunkKey && state.piperChunkPending === mobileChunkKey) return;
+  if (mobileChunkKey) state.piperChunkPending = mobileChunkKey;
   try {
     setListenKicker('In-app voice · preparing');
     const url = await getPiperUrl(chunk, token);
     if (!url || token !== state.readerSpeechToken || !state.readerSpeaking) return;
-    if (state.listeningPaused) return;
+    if (state.listeningPaused) {
+      if (mobileChunkKey) state.piperPendingUrl = url;
+      return;
+    }
     setListenKicker('In-app voice');
     playPiperUrl(url, token);
     if (!isMobileDevice()) prefetchPiper(state.readerSpeechIndex + 1, token);
   } catch {
     if (token !== state.readerSpeechToken) return;
     switchToBrowserVoice('In-app voice could not start. Using the device voice.');
+  } finally {
+    if (state.piperChunkPending && state.piperChunkPending.startsWith(`${token}:`)) {
+      state.piperChunkPending = '';
+    }
   }
 }
 
@@ -2142,13 +2247,14 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
         ? `In-app voice · first-use download ${seconds}s`
         : 'In-app voice · preparing');
     }, 1000);
+    const piperTimeout = isMobileDevice() ? 90000 : 60000;
     setTimeout(() => {
       clearInterval(countdown);
       if (piperToken !== state.readerSpeechToken || !state.readerSpeaking || state.listeningPaused) return;
       if (state.readerSpeechMode !== 'piper') return;
-      if (els.piperAudio && !els.piperAudio.paused) return;
+      if (state.piperSource || (els.piperAudio && !els.piperAudio.paused)) return;
       switchToBrowserVoice('The in-app voice is taking too long. Using the device voice.');
-    }, 30000);
+    }, piperTimeout);
   }
   speakNextChunk(keepEngine);
 }
@@ -2451,7 +2557,22 @@ function toggleListeningPause() {
       state.listenProgressStart += Date.now() - state.listenProgressPauseAt;
       state.listenProgressPauseAt = 0;
     }
-    if (state.readerSpeechMode === 'piper' && els.piperAudio?.src) {
+    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperContext) {
+      if (state.piperSource) {
+        pausePiperWebAudio(false).catch(() => {
+          switchToBrowserVoice('Mobile audio could not resume. Using the device voice.');
+        });
+      } else if (state.piperPendingUrl) {
+        const url = state.piperPendingUrl;
+        state.piperPendingUrl = '';
+        playPiperUrl(url, state.readerSpeechToken);
+      } else if (!state.piperChunkPending) {
+        speakNextChunk();
+      } else {
+        // Inference is still running; its completion will start playback now
+        // that the paused flag is clear.
+      }
+    } else if (state.readerSpeechMode === 'piper' && els.piperAudio?.src) {
       els.piperAudio.play().catch(() => {
         switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
       });
@@ -2462,7 +2583,12 @@ function toggleListeningPause() {
     }
     updateMediaSessionPlayback('playing');
   } else {
-    if (state.readerSpeechMode === 'piper') {
+    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperContext) {
+      const progress = piperWebAudioProgress();
+      if (state.piperBuffer) state.piperOffset = progress;
+      state.piperStartedAt = state.piperContext.currentTime;
+      pausePiperWebAudio(true).catch(() => {});
+    } else if (state.readerSpeechMode === 'piper') {
       els.piperAudio?.pause();
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.pause();
@@ -2549,6 +2675,7 @@ function setPiperRate(rate) {
     els.piperAudio.playbackRate = value;
     els.piperAudio.preservesPitch = true;
   }
+  if (state.piperSource) state.piperSource.playbackRate.value = value;
   updateListenUi();
 }
 
@@ -2871,7 +2998,7 @@ const NAV_CATEGORIES = [
   { id: 'top', label: 'TOP', topics: ['top', 'briefing'] },
   { id: 'news', label: 'NEWS', topics: ['world', 'asia', 'europe', 'middle-east', 'africa', 'latin-america', 'us', 'uk', 'canada', 'australia', 'singapore', 'malaysia', 'indonesia', 'china', 'india', 'russia', 'politics'] },
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
-  { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
+  { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
@@ -4459,6 +4586,14 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
           if (!polled && token === state.fetchToken) refreshTopic(topic, { token, background: true });
         });
       }
+      scheduleIdleCrawl();
+      return;
+    }
+    if (!snapshot) {
+      // A new desk may not have reached the Worker edition yet. Crawl its
+      // configured feeds now instead of treating an unchanged global version
+      // marker as proof that this particular topic has a snapshot.
+      refreshTopic(topic, { token, background: false });
       scheduleIdleCrawl();
       return;
     }

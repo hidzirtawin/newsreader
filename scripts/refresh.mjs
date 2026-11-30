@@ -873,6 +873,7 @@ async function refreshTopicsOnly(topicIds) {
   try { version = JSON.parse(await readFile(versionPath, 'utf8')); } catch { /* first run */ }
   version.news = new Date().toISOString();
   await writeJson(versionPath, version);
+  await writeCrawlPlan();
 }
 
 async function refreshPodcastsOnly() {
@@ -894,6 +895,7 @@ async function refreshPodcastsOnly() {
     }
   }
   await writeJson(path.join(DATA, 'podcasts.json'), { updatedAt: new Date().toISOString(), shows });
+  await writePodcastPlan();
   const versionPath = path.join(DATA, 'version.json');
   let version = {};
   try { version = JSON.parse(await readFile(versionPath, 'utf8')); } catch { /* first run */ }

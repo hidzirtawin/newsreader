@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:26:34.587Z",
+  "updatedAt": "2026-11-30T07:58:58.900Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -125,6 +125,341 @@
       "id": "sbs-indonesian",
       "name": "SBS Indonesian",
       "feedUrl": "https://sbs-ondemand.streamguys1.com/sbs-indonesian/"
+    },
+    {
+      "id": "sbs-amharic",
+      "name": "SBS Amharic",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-amharic"
+    },
+    {
+      "id": "sbs-arabic",
+      "name": "SBS Arabic",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-arabic24"
+    },
+    {
+      "id": "sbs-armenian",
+      "name": "SBS Armenian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-armenian"
+    },
+    {
+      "id": "sbs-assyrian",
+      "name": "SBS Assyrian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-assyrian"
+    },
+    {
+      "id": "sbs-bangla",
+      "name": "SBS Bangla",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-bangla"
+    },
+    {
+      "id": "sbs-bislama",
+      "name": "SBS Bislama",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-bislama"
+    },
+    {
+      "id": "sbs-bosnian",
+      "name": "SBS Bosnian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-bosnian"
+    },
+    {
+      "id": "sbs-burmese",
+      "name": "SBS Burmese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-burmese"
+    },
+    {
+      "id": "sbs-cantonese",
+      "name": "SBS Cantonese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-cantonese"
+    },
+    {
+      "id": "sbs-croatian",
+      "name": "SBS Croatian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-croatian"
+    },
+    {
+      "id": "sbs-dari",
+      "name": "SBS Dari",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-dari"
+    },
+    {
+      "id": "sbs-dutch",
+      "name": "SBS Dutch",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-dutch"
+    },
+    {
+      "id": "sbs-filipino",
+      "name": "SBS Filipino",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-filipino"
+    },
+    {
+      "id": "sbs-french",
+      "name": "SBS French",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-french"
+    },
+    {
+      "id": "sbs-german",
+      "name": "SBS German",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-german"
+    },
+    {
+      "id": "sbs-greek",
+      "name": "SBS Greek",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-greek"
+    },
+    {
+      "id": "sbs-gujarati",
+      "name": "SBS Gujarati",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-gujarati"
+    },
+    {
+      "id": "sbs-hakha-chin",
+      "name": "SBS Hakha Chin",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-hakha-chin"
+    },
+    {
+      "id": "sbs-hebrew",
+      "name": "SBS Hebrew",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-hebrew"
+    },
+    {
+      "id": "sbs-hindi",
+      "name": "SBS Hindi",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-hindi"
+    },
+    {
+      "id": "sbs-hmong",
+      "name": "SBS Hmong",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-hmong"
+    },
+    {
+      "id": "sbs-italian",
+      "name": "SBS Italian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-italian"
+    },
+    {
+      "id": "sbs-japanese",
+      "name": "SBS Japanese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-japanese"
+    },
+    {
+      "id": "sbs-karen",
+      "name": "SBS Karen",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-karen"
+    },
+    {
+      "id": "sbs-khmer",
+      "name": "SBS Khmer",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-khmer"
+    },
+    {
+      "id": "sbs-kirundi",
+      "name": "SBS Kirundi",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-kirundi"
+    },
+    {
+      "id": "sbs-korean",
+      "name": "SBS Korean",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-korean"
+    },
+    {
+      "id": "sbs-kurdish",
+      "name": "SBS Kurdish",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-kurdish"
+    },
+    {
+      "id": "sbs-lao",
+      "name": "SBS Lao",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-lao"
+    },
+    {
+      "id": "sbs-macedonian",
+      "name": "SBS Macedonian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-macedonian"
+    },
+    {
+      "id": "sbs-bahasa-melayu",
+      "name": "SBS Bahasa Melayu",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-melayu"
+    },
+    {
+      "id": "sbs-malayalam",
+      "name": "SBS Malayalam",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-malayalam"
+    },
+    {
+      "id": "sbs-maltese",
+      "name": "SBS Maltese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-maltese"
+    },
+    {
+      "id": "sbs-mandarin",
+      "name": "SBS Mandarin",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-mandarin"
+    },
+    {
+      "id": "sbs-mongolian",
+      "name": "SBS Mongolian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-mongolian?limit=500"
+    },
+    {
+      "id": "sbs-nepali",
+      "name": "SBS Nepali",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-nepali"
+    },
+    {
+      "id": "sbs-oromo",
+      "name": "SBS Oromo",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-oromo"
+    },
+    {
+      "id": "sbs-pashto",
+      "name": "SBS Pashto",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-pashto"
+    },
+    {
+      "id": "sbs-persian",
+      "name": "SBS Persian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-persian"
+    },
+    {
+      "id": "sbs-polish",
+      "name": "SBS Polish",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-polish"
+    },
+    {
+      "id": "sbs-portuguese",
+      "name": "SBS Portuguese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Portuguese"
+    },
+    {
+      "id": "sbs-punjabi",
+      "name": "SBS Punjabi",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-punjabi"
+    },
+    {
+      "id": "sbs-russian",
+      "name": "SBS Russian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-russian"
+    },
+    {
+      "id": "sbs-samoan",
+      "name": "SBS Samoan",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Samoan"
+    },
+    {
+      "id": "sbs-serbian",
+      "name": "SBS Serbian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-serbian"
+    },
+    {
+      "id": "sbs-sinhala",
+      "name": "SBS Sinhala",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Sinhalese"
+    },
+    {
+      "id": "sbs-somali",
+      "name": "SBS Somali",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-somali"
+    },
+    {
+      "id": "sbs-spanish",
+      "name": "SBS Spanish",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-spanish"
+    },
+    {
+      "id": "sbs-swahili",
+      "name": "SBS Swahili",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-swahili"
+    },
+    {
+      "id": "sbs-tamil",
+      "name": "SBS Tamil",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-tamil"
+    },
+    {
+      "id": "sbs-telugu",
+      "name": "SBS Telugu",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-telugu"
+    },
+    {
+      "id": "sbs-tetum",
+      "name": "SBS Tetum",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-tetum"
+    },
+    {
+      "id": "sbs-thai",
+      "name": "SBS Thai",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-thai"
+    },
+    {
+      "id": "sbs-tibetan",
+      "name": "SBS Tibetan",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-tibetan"
+    },
+    {
+      "id": "sbs-tigrinya",
+      "name": "SBS Tigrinya",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-tigrinya"
+    },
+    {
+      "id": "sbs-turkish",
+      "name": "SBS Turkish",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-turkish"
+    },
+    {
+      "id": "sbs-ukrainian",
+      "name": "SBS Ukrainian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Ukrainian"
+    },
+    {
+      "id": "sbs-urdu",
+      "name": "SBS Urdu",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-urdu"
+    },
+    {
+      "id": "sbs-vietnamese",
+      "name": "SBS Vietnamese",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Vietnamese"
+    },
+    {
+      "id": "sbs-slovenian",
+      "name": "SBS Slovenian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-Slovenian"
+    },
+    {
+      "id": "sbs-slovak",
+      "name": "SBS Slovak",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-slovak"
+    },
+    {
+      "id": "sbs-romanian",
+      "name": "SBS Romanian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-romanian"
+    },
+    {
+      "id": "sbs-nitv-radio",
+      "name": "SBS NITV Radio",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-nitv-radio"
+    },
+    {
+      "id": "sbs-bulgarian",
+      "name": "SBS Bulgarian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-bulgarian"
+    },
+    {
+      "id": "sbs-albanian",
+      "name": "SBS Albanian",
+      "feedUrl": "https://feeds.sbs.com.au/sbs-albanian"
+    },
+    {
+      "id": "sbs-dinka",
+      "name": "SBS Dinka",
+      "feedUrl": "https://sbs-ondemand.streamguys1.com/sbs-dinka/"
+    },
+    {
+      "id": "sbs-rohingya",
+      "name": "SBS Rohingya",
+      "feedUrl": "https://sbs-ondemand.streamguys1.com/sbs-rohingya/"
     },
     {
       "id": "katadata-podcasts",
