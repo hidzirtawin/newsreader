@@ -13,6 +13,7 @@
  */
 
 const PLAN_URL = 'https://hidzirtawin.github.io/newsreader/data/crawl-plan.json';
+const PODCAST_PLAN_URL = 'https://hidzirtawin.github.io/newsreader/data/podcast-plan.json';
 const SEED_URL = 'https://hidzirtawin.github.io/newsreader/data/news.json';
 const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
@@ -65,6 +66,12 @@ function tagValue(block, name) {
   const pattern = new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, 'i');
   const match = block.match(pattern);
   return match ? cleanText(match[1]) : '';
+}
+
+function tagAttr(block, name, attr) {
+  const pattern = new RegExp(`<${name}\\b[^>]*\\b${attr}=["']([^"']+)["'][^>]*>`, 'i');
+  const match = block.match(pattern);
+  return match ? decodeEntities(match[1]).trim() : '';
 }
 
 function rawTagValue(block, name) {
@@ -205,6 +212,44 @@ function isPromotional(article) {
   return false;
 }
 
+function parsePodcastFeed(xml, show) {
+  const channel = xml.match(/<channel\b[\s\S]*?<\/channel>/i)?.[0] || xml;
+  const channelImage =
+    tagAttr(channel, 'itunes:image', 'href') ||
+    (channel.match(/<image\b[\s\S]*?<url>([\s\S]*?)<\/url>/i) || [])[1] ||
+    '';
+  const fallbackImage = absoluteUrl(channelImage, show.feedUrl);
+  const items = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]).slice(0, PODCAST_EPISODES);
+  return items.map((item) => {
+    const audioUrl = absoluteUrl(tagAttr(item, 'enclosure', 'url'), show.feedUrl);
+    if (!audioUrl) return null;
+    const title = cleanTitle(tagValue(item, 'title'), show.name);
+    const dateRaw = tagValue(item, 'pubDate') || tagValue(item, 'published');
+    const date = Date.parse(dateRaw);
+    const durationRaw = tagValue(item, 'itunes:duration');
+    let duration = 0;
+    if (/^\d+$/.test(durationRaw)) duration = Number(durationRaw);
+    else if (durationRaw.includes(':')) {
+      const parts = durationRaw.split(':').map(Number);
+      duration = parts.length === 3 ? parts[0] * 3600 + parts[1] * 60 + parts[2] : parts[0] * 60 + parts[1];
+    }
+    const image = tagAttr(item, 'itunes:image', 'href');
+    const link = extractLink(item);
+    return {
+      id: hashId(tagValue(item, 'guid') || audioUrl),
+      showId: show.id,
+      showName: show.name,
+      title,
+      description: cleanText(tagValue(item, 'description') || tagValue(item, 'summary')).slice(0, 420),
+      pubDate: Number.isFinite(date) ? new Date(date).toISOString() : '',
+      duration,
+      audioUrl,
+      imageUrl: absoluteUrl(image, show.feedUrl) || fallbackImage,
+      link: absoluteUrl(link, show.feedUrl),
+    };
+  }).filter(Boolean);
+}
+
 function normalizeUrl(url) {
   try {
     const parsed = new URL(url);
@@ -309,6 +354,68 @@ async function loadPlan(env) {
     // Fall back to the cached plan.
   }
   return cached;
+}
+
+async function loadPodcastPlan(env) {
+  let cached = null;
+  try {
+    cached = await env.NEWS.get(KV_KEYS.podcastPlan, 'json');
+  } catch {
+    cached = null;
+  }
+  try {
+    const response = await fetchWithTimeout(`${PODCAST_PLAN_URL}?ts=${Math.floor(Date.now() / 3600000)}`, { timeoutMs: 12000 });
+    if (response.ok) {
+      const plan = await response.json();
+      if (Array.isArray(plan?.shows) && plan.shows.length) {
+        if (!cached || cached.updatedAt !== plan.updatedAt) {
+          await env.NEWS.put(KV_KEYS.podcastPlan, JSON.stringify(plan));
+        }
+        return plan;
+      }
+    }
+  } catch {
+    // Fall back to the cached plan.
+  }
+  return cached;
+}
+
+async function crawlPodcast(show) {
+  try {
+    const response = await fetchWithTimeout(show.feedUrl, { timeoutMs: 12000 });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const text = await response.text();
+    if (!text || text.length < 200) throw new Error('Empty feed');
+    return { show, episodes: parsePodcastFeed(text, show) };
+  } catch {
+    return { show, episodes: [] };
+  }
+}
+
+async function crawlPodcasts(env, meta) {
+  const startedAt = Date.now();
+  const plan = await loadPodcastPlan(env);
+  const cursor = Number(meta.podcastCursor) || 0;
+  if (!plan?.shows?.length) return { cursor, updated: 0, updatedAt: null };
+  const total = plan.shows.length;
+  const count = Math.min(PODCAST_SHOWS_PER_RUN, total);
+  const slice = [];
+  for (let i = 0; i < count; i += 1) slice.push(plan.shows[(cursor + i) % total]);
+  const deadline = startedAt + PODCAST_BUDGET_MS;
+  const results = await pool(slice, PODCAST_CONCURRENCY, async (show) => {
+    if (Date.now() > deadline) return null;
+    return crawlPodcast(show);
+  });
+  const podcasts = (await env.NEWS.get(KV_KEYS.podcasts, 'json')) || {};
+  const now = new Date().toISOString();
+  let updated = 0;
+  for (const result of results) {
+    if (!result?.episodes?.length) continue;
+    podcasts[result.show.id] = { episodes: result.episodes, updatedAt: now };
+    updated += 1;
+  }
+  if (updated) await env.NEWS.put(KV_KEYS.podcasts, JSON.stringify(podcasts));
+  return { cursor: (cursor + count) % total, updated, updatedAt: updated ? now : null };
 }
 
 async function seedEdition(env) {
@@ -420,6 +527,9 @@ async function runCrawl(env) {
     }
   }
 
+  // Podcasts share the invocation but get their own small budget.
+  const podcast = await crawlPodcasts(env, meta);
+
   meta = {
     // Advance only past feeds we actually tried, so a budget-limited run does
     // not skip the rest of the list until the next full cycle.
@@ -429,13 +539,14 @@ async function runCrawl(env) {
     crawled,
     attempted,
     slice: slice.length,
+    podcastCursor: podcast.cursor,
+    podcastUpdatedAt: podcast.updatedAt || meta.podcastUpdatedAt || null,
     durationMs: Date.now() - startedAt,
   };
 
   await Promise.all([
     env.NEWS.put(KV_KEYS.edition, JSON.stringify(edition)),
     env.NEWS.put(KV_KEYS.meta, JSON.stringify(meta)),
-    env.NEWS.put(KV_KEYS.version, JSON.stringify({ news: now, updatedAt: now })),
   ]);
 
   console.log(JSON.stringify({ event: 'crawl', crawled, attempted, slice: slice.length, desks: Object.keys(edition).length, ms: meta.durationMs }));
@@ -487,8 +598,18 @@ export default {
     }
 
     if (url.pathname === '/data/version.json') {
-      const version = (await env.NEWS.get(KV_KEYS.version, 'json')) || { news: null };
-      return json(version, { cache: 'public, max-age=30' });
+      const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+      return json({ news: meta.updatedAt || null, podcasts: meta.podcastUpdatedAt || null }, { cache: 'public, max-age=30' });
+    }
+
+    const podcastMatch = url.pathname.match(/^\/data\/podcast\/([\w-]+)\.json$/);
+    if (podcastMatch) {
+      const podcasts = (await env.NEWS.get(KV_KEYS.podcasts, 'json')) || {};
+      const entry = podcasts[podcastMatch[1]];
+      if (!entry || !Array.isArray(entry.episodes)) {
+        return json({ episodes: [] }, { status: 404 });
+      }
+      return json(entry, { cache: 'public, max-age=300, stale-while-revalidate=3600' });
     }
 
     if (url.pathname === '/data/crawl-plan.json') {

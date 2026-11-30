@@ -17,6 +17,7 @@ import {
   getFeedById,
   normalizeDomain,
   dataSources,
+  REMOTE_DATA_BASE,
 } from './config.js';
 import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.js';
 
@@ -729,6 +730,34 @@ function parsePodcastText(text, show) {
 }
 
 export async function fetchPodcastShow(show) {
+  // The Worker refreshes a slice of shows every few minutes, so its copy is
+  // usually newer than the six-hour snapshot and needs no proxy round-trip.
+  if (REMOTE_DATA_BASE) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 10000);
+      try {
+        const response = await fetch(`${REMOTE_DATA_BASE}/data/podcast/${encodeURIComponent(show.id)}.json`, {
+          signal: controller.signal,
+        });
+        if (response.ok) {
+          const data = await response.json();
+          if (Array.isArray(data?.episodes) && data.episodes.length) {
+            return {
+              showId: show.id,
+              showName: show.name,
+              episodes: data.episodes,
+              fetchedAt: data.updatedAt || new Date().toISOString(),
+            };
+          }
+        }
+      } finally {
+        clearTimeout(timer);
+      }
+    } catch {
+      // Fall back to the live feed through the proxy waterfall.
+    }
+  }
   const payload = await fetchThroughProxies(show.feedUrl, {
     timeoutMs: 30000,
     parse: (text) => parsePodcastText(text, show),

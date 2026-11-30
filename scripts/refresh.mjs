@@ -700,6 +700,20 @@ async function writeJson(file, value) {
  * A compact crawl plan for the always-on Cloudflare Worker: which feeds belong
  * to which desk, without importing the whole config bundle.
  */
+/**
+ * Feed list for the Worker's always-on podcast refresher.
+ */
+async function writePodcastPlan() {
+  const shows = PODCAST_SHOWS
+    .filter((show) => show && show.feedUrl)
+    .map((show) => ({ id: show.id, name: show.name, feedUrl: show.feedUrl }));
+  await writeJson(path.join(DATA, 'podcast-plan.json'), {
+    updatedAt: new Date().toISOString(),
+    shows,
+  });
+  console.log(`Podcast plan: ${shows.length} shows.`);
+}
+
 async function writeCrawlPlan() {
   const feedById = new Map(FEEDS.filter((feed) => feed && feed.url).map((feed) => [feed.id, feed]));
   const topicFeeds = new Map();
@@ -1039,6 +1053,7 @@ async function main() {
   });
   await writeFeedIndex();
   await writeCrawlPlan();
+  await writePodcastPlan();
 
   await resolveLiveTv();
 

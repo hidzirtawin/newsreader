@@ -1,0 +1,860 @@
+{
+  "updatedAt": "2026-11-30T07:26:34.587Z",
+  "shows": [
+    {
+      "id": "keluar-sekejap",
+      "name": "Keluar Sekejap",
+      "feedUrl": "https://anchor.fm/s/de2f4d90/podcast/rss"
+    },
+    {
+      "id": "the-daily",
+      "name": "The Daily",
+      "feedUrl": "https://feeds.simplecast.com/Sl5CSM3S"
+    },
+    {
+      "id": "the-intelligence",
+      "name": "The Intelligence",
+      "feedUrl": "https://access.acast.com/rss/d556eb54-6160-4c85-95f4-47d9f5216c49?limit=40"
+    },
+    {
+      "id": "wsj-whats-news",
+      "name": "WSJ What's News",
+      "feedUrl": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+    },
+    {
+      "id": "ft-news-briefing",
+      "name": "FT News Briefing",
+      "feedUrl": "https://feeds.acast.com/public/shows/73fe3ede-5c5c-4850-96a8-30db8dbae8bf"
+    },
+    {
+      "id": "big-take",
+      "name": "Big Take",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/825d4e29-b616-46f4-afd7-ae2b0013005c/8b1dd624-a026-43e9-8b57-ae2b00130066/podcast.rss"
+    },
+    {
+      "id": "bbc-global-news",
+      "name": "Global News Podcast",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss"
+    },
+    {
+      "id": "the-news-agents",
+      "name": "The News Agents",
+      "feedUrl": "https://feeds.captivate.fm/the-news-agents/"
+    },
+    {
+      "id": "up-first",
+      "name": "Up First",
+      "feedUrl": "https://feeds.npr.org/510318/podcast.xml"
+    },
+    {
+      "id": "abc-news-daily",
+      "name": "ABC News Daily",
+      "feedUrl": "https://www.abc.net.au/feeds/9443166/podcast.xml"
+    },
+    {
+      "id": "the-decibel",
+      "name": "The Decibel",
+      "feedUrl": "https://feeds.simplecast.com/TGclX98p"
+    },
+    {
+      "id": "straits-times-headlines",
+      "name": "ST News Headlines",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/podcast.rss"
+    },
+    {
+      "id": "cna-deep-dive",
+      "name": "CNA Deep Dive",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/053184de-200a-4a53-a80c-ab6e006ab608/22e00ef9-7730-4062-8cd4-ab6e006ab624/podcast.rss"
+    },
+    {
+      "id": "the-chic-code",
+      "name": "The Chic Code",
+      "feedUrl": "https://www.spreaker.com/show/7248888/episodes/feed"
+    },
+    {
+      "id": "three-things",
+      "name": "3 Things",
+      "feedUrl": "https://www.spreaker.com/show/5008053/episodes/feed"
+    },
+    {
+      "id": "the-rest-is-politics",
+      "name": "The Rest Is Politics",
+      "feedUrl": "https://feeds.megaphone.fm/GLT9190936013"
+    },
+    {
+      "id": "the-daily-aus",
+      "name": "The Daily Aus",
+      "feedUrl": "https://feeds.megaphone.fm/DAH3715264617"
+    },
+    {
+      "id": "bt-money-hacks",
+      "name": "BT Money Hacks",
+      "feedUrl": "https://omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/5ab1aed8-8fbd-4fcd-b195-abdb0017cbcd/17f01b29-a6d7-411c-b323-abdb0017cbcf/podcast.rss"
+    },
+    {
+      "id": "financial-coconut",
+      "name": "The Financial Coconut",
+      "feedUrl": "https://feeds.acast.com/public/shows/62ff408997021c0012935e59"
+    },
+    {
+      "id": "plan-b",
+      "name": "Plan B",
+      "feedUrl": "https://anchor.fm/s/fed2bfb4/podcast/rss"
+    },
+    {
+      "id": "daily-ketchup",
+      "name": "The Daily Ketchup",
+      "feedUrl": "https://feeds.acast.com/public/shows/636a53166a6525001244077a"
+    },
+    {
+      "id": "cna-money-talks",
+      "name": "CNA Money Talks",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/24ec6a8a-dde6-4b26-b3ac-aec200735b53/d5890d3f-14d1-43c2-ac61-aec20073c58b/podcast.rss"
+    },
+    {
+      "id": "bfm-morning-brief",
+      "name": "BFM Morning Brief",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/de62ff84-6498-49d0-a266-a9d50120c712/348bcb36-1085-4351-a720-ab0900403779/962d774e-ec4d-4ac7-89ad-ab090040377e/podcast.rss"
+    },
+    {
+      "id": "malaysiakini-podcast",
+      "name": "Malaysiakini Podcast",
+      "feedUrl": "https://anchor.fm/s/107c5c5a8/podcast/rss"
+    },
+    {
+      "id": "sbs-indonesian",
+      "name": "SBS Indonesian",
+      "feedUrl": "https://sbs-ondemand.streamguys1.com/sbs-indonesian/"
+    },
+    {
+      "id": "katadata-podcasts",
+      "name": "Katadata Podcasts",
+      "feedUrl": "https://anchor.fm/s/931fbe5c/podcast/rss"
+    },
+    {
+      "id": "cnbc-indonesia-cuan",
+      "name": "Cuap Cuap Cuan",
+      "feedUrl": "https://anchor.fm/s/16eb4edc/podcast/rss"
+    },
+    {
+      "id": "mongabay-indonesia",
+      "name": "Mongabay Indonesia",
+      "feedUrl": "https://rss.libsyn.com/shows/570725/destinations/4938620.xml"
+    },
+    {
+      "id": "abc-insiders",
+      "name": "Insiders",
+      "feedUrl": "https://www.abc.net.au/feeds/8618000/podcast.xml"
+    },
+    {
+      "id": "politics-michelle-grattan",
+      "name": "Politics with Michelle Grattan",
+      "feedUrl": "https://feeds.captivate.fm/politics-with-michellegrattan/"
+    },
+    {
+      "id": "afl-daily",
+      "name": "AFL Daily",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/8ae80818-a88e-475b-9776-ad05005c36ff/8c30cfe4-8785-4fb1-8b38-ad570072390d/487a8045-ed6a-43af-816d-ad5700723925/podcast.rss"
+    },
+    {
+      "id": "real-footy",
+      "name": "Real Footy",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/88b564ea-a9a6-4751-910a-a5d800019396/61adb2e0-e341-4859-9832-ab8300272ff0/8ad21e4c-66ef-4a60-8991-ab8300272ff5/podcast.rss"
+    },
+    {
+      "id": "bye-round-james-graham",
+      "name": "The Bye Round with James Graham",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/87bedc22-37de-4b24-aca3-aea5002a4362/536befe3-d14f-418c-96e2-aea5002a4de4/e0f66187-0d04-4027-bfeb-aea5002b1a60/podcast.rss"
+    },
+    {
+      "id": "bloke-in-a-bar",
+      "name": "Bloke In A Bar",
+      "feedUrl": "https://feeds.megaphone.fm/IKBAR4488239349"
+    },
+    {
+      "id": "rugby-union-weekly",
+      "name": "Rugby Union Weekly",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p04q5p2n.rss"
+    },
+    {
+      "id": "the-rugby-pod",
+      "name": "The Rugby Pod",
+      "feedUrl": "https://feeds.megaphone.fm/ringer-the-rugby-pod"
+    },
+    {
+      "id": "stick-to-football",
+      "name": "Stick to Football",
+      "feedUrl": "https://feeds.acast.com/public/shows/65118b05e7b19e00113ac2c0"
+    },
+    {
+      "id": "the-rest-is-football",
+      "name": "The Rest Is Football",
+      "feedUrl": "https://feeds.megaphone.fm/GLT8847082992"
+    },
+    {
+      "id": "joe-rogan-experience",
+      "name": "The Joe Rogan Experience",
+      "feedUrl": "https://feeds.megaphone.fm/GLT1412515089"
+    },
+    {
+      "id": "andrew-tate-daily",
+      "name": "Andrew Tate Speech Daily",
+      "feedUrl": "https://feeds.megaphone.fm/PODAGEN2392975427"
+    },
+    {
+      "id": "nick-bare",
+      "name": "The Nick Bare Podcast",
+      "feedUrl": "https://anchor.fm/s/88a9008c/podcast/rss"
+    },
+    {
+      "id": "lex-fridman",
+      "name": "Lex Fridman Podcast",
+      "feedUrl": "https://lexfridman.com/feed/podcast/"
+    },
+    {
+      "id": "jordan-peterson",
+      "name": "The Jordan B. Peterson Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/BVDWV6444647327"
+    },
+    {
+      "id": "modern-wisdom",
+      "name": "Modern Wisdom",
+      "feedUrl": "https://feeds.megaphone.fm/modernwisdom"
+    },
+    {
+      "id": "diary-of-a-ceo",
+      "name": "The Diary Of A CEO",
+      "feedUrl": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn"
+    },
+    {
+      "id": "shawn-ryan-show",
+      "name": "The Shawn Ryan Show",
+      "feedUrl": "https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571"
+    },
+    {
+      "id": "pbd-podcast",
+      "name": "PBD Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/pbdpodcast"
+    },
+    {
+      "id": "jocko-podcast",
+      "name": "Jocko Podcast",
+      "feedUrl": "https://feeds.redcircle.com/64a89f88-a245-4098-8d8d-496325ec4f74"
+    },
+    {
+      "id": "huberman-lab",
+      "name": "Huberman Lab",
+      "feedUrl": "https://feeds.megaphone.fm/hubermanlab"
+    },
+    {
+      "id": "tim-ferriss-show",
+      "name": "The Tim Ferriss Show",
+      "feedUrl": "https://rss.art19.com/tim-ferriss-show"
+    },
+    {
+      "id": "flagrant",
+      "name": "Flagrant",
+      "feedUrl": "https://feeds.megaphone.fm/APPI6857213837"
+    },
+    {
+      "id": "this-past-weekend",
+      "name": "This Past Weekend w/ Theo Von",
+      "feedUrl": "https://feeds.megaphone.fm/thispastweekend"
+    },
+    {
+      "id": "kill-tony",
+      "name": "KILL TONY",
+      "feedUrl": "https://feeds.simplecast.com/JZSQrle9"
+    },
+    {
+      "id": "monday-morning-podcast",
+      "name": "Monday Morning Podcast",
+      "feedUrl": "https://rss.art19.com/monday-morning"
+    },
+    {
+      "id": "your-moms-house",
+      "name": "Your Mom's House",
+      "feedUrl": "https://feeds.megaphone.fm/YMH5847489315"
+    },
+    {
+      "id": "two-bears-one-cave",
+      "name": "2 Bears, 1 Cave",
+      "feedUrl": "https://feeds.megaphone.fm/YMH8516456556"
+    },
+    {
+      "id": "bad-friends",
+      "name": "Bad Friends",
+      "feedUrl": "https://feeds.megaphone.fm/TPC1602991613"
+    },
+    {
+      "id": "tigerbelly",
+      "name": "TigerBelly",
+      "feedUrl": "https://rss.art19.com/tigerbelly-podcast"
+    },
+    {
+      "id": "wtf-marc-maron",
+      "name": "WTF with Marc Maron",
+      "feedUrl": "https://feeds.acast.com/public/shows/62a222737c02140013aa4c03"
+    },
+    {
+      "id": "conan-needs-a-friend",
+      "name": "Conan O’Brien Needs A Friend",
+      "feedUrl": "https://feeds.simplecast.com/dHoohVNH"
+    },
+    {
+      "id": "smartless",
+      "name": "SmartLess",
+      "feedUrl": "https://feeds.simplecast.com/hNaFxXpO"
+    },
+    {
+      "id": "comedy-bang-bang",
+      "name": "Comedy Bang! Bang!",
+      "feedUrl": "https://feeds.simplecast.com/byb4nhvN"
+    },
+    {
+      "id": "how-did-this-get-made",
+      "name": "How Did This Get Made?",
+      "feedUrl": "https://feeds.simplecast.com/Ao0C24M8"
+    },
+    {
+      "id": "tim-dillon-show",
+      "name": "The Tim Dillon Show",
+      "feedUrl": "https://audioboom.com/channels/5093219.rss"
+    },
+    {
+      "id": "matt-and-shane",
+      "name": "Matt and Shane's Secret Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/GLT1158789509"
+    },
+    {
+      "id": "we-might-be-drunk",
+      "name": "We Might Be Drunk",
+      "feedUrl": "https://feeds.megaphone.fm/YMH1251936023"
+    },
+    {
+      "id": "the-honeydew",
+      "name": "The HoneyDew",
+      "feedUrl": "https://feeds.megaphone.fm/GBLL4838001409"
+    },
+    {
+      "id": "off-menu",
+      "name": "Off Menu",
+      "feedUrl": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4"
+    },
+    {
+      "id": "adam-buxton",
+      "name": "THE ADAM BUXTON PODCAST",
+      "feedUrl": "https://feeds.acast.com/public/shows/18dcd5db-f898-42c6-ab31-3a1853c1a645"
+    },
+    {
+      "id": "little-dum-dum-club",
+      "name": "The Little Dum Dum Club",
+      "feedUrl": "https://feeds.acast.com/public/shows/e2f5637a-a292-4bf7-8f1b-5edabe838378"
+    },
+    {
+      "id": "chaser-report",
+      "name": "The Chaser Report",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/900b5fe9-3e34-4071-9384-b4ec0025ef6b/podcast.rss"
+    },
+    {
+      "id": "we-saw-that",
+      "name": "We Saw That",
+      "feedUrl": "https://anchor.fm/s/10445bb54/podcast/rss"
+    },
+    {
+      "id": "wise-fools-pod",
+      "name": "The Wise Fools Pod",
+      "feedUrl": "https://anchor.fm/s/111588448/podcast/rss"
+    },
+    {
+      "id": "shxtsngigs",
+      "name": "ShxtsNGigs",
+      "feedUrl": "https://feeds.acast.com/public/shows/6477204262b0900011c3fb37"
+    },
+    {
+      "id": "i-beg-your-pardon",
+      "name": "I Beg Your Pardon",
+      "feedUrl": "https://anchor.fm/s/ed834c24/podcast/rss"
+    },
+    {
+      "id": "serial",
+      "name": "Serial",
+      "feedUrl": "https://feeds.simplecast.com/PpzWFGhg"
+    },
+    {
+      "id": "criminal",
+      "name": "Criminal",
+      "feedUrl": "https://feeds.megaphone.fm/VMP7924981569"
+    },
+    {
+      "id": "casefile",
+      "name": "Casefile True Crime",
+      "feedUrl": "https://feeds.acast.com/public/shows/679acff465f74095106abfaa"
+    },
+    {
+      "id": "crime-junkie",
+      "name": "Crime Junkie",
+      "feedUrl": "https://feeds.simplecast.com/qm_9xx0g"
+    },
+    {
+      "id": "dateline-nbc",
+      "name": "Dateline NBC",
+      "feedUrl": "https://podcastfeeds.nbcnews.com/HL4TzgYC"
+    },
+    {
+      "id": "morbid",
+      "name": "Morbid",
+      "feedUrl": "https://feeds.simplecast.com/ohmVlJZQ"
+    },
+    {
+      "id": "true-crime-garage",
+      "name": "True Crime Garage",
+      "feedUrl": "https://feeds.simplecast.com/zatU8XEL"
+    },
+    {
+      "id": "phoebe-reads-a-mystery",
+      "name": "Phoebe Reads a Mystery",
+      "feedUrl": "https://feeds.megaphone.fm/VMP1850856004"
+    },
+    {
+      "id": "shedunnit",
+      "name": "Shedunnit",
+      "feedUrl": "https://feeds.megaphone.fm/AUDD4837024827"
+    },
+    {
+      "id": "welcome-to-night-vale",
+      "name": "Welcome to Night Vale",
+      "feedUrl": "https://feeds.simplecast.com/byk9wCEi"
+    },
+    {
+      "id": "magnus-archives",
+      "name": "The Magnus Archives",
+      "feedUrl": "https://feeds.acast.com/public/shows/b6085bcd-3542-4a43-b6a8-021e3fd251b8"
+    },
+    {
+      "id": "limetown",
+      "name": "Limetown",
+      "feedUrl": "https://feeds.megaphone.fm/PPY5621646923"
+    },
+    {
+      "id": "the-black-tapes",
+      "name": "The Black Tapes",
+      "feedUrl": "https://rss.libsyn.com/shows/67700/destinations/276638.xml"
+    },
+    {
+      "id": "the-white-vault",
+      "name": "The White Vault",
+      "feedUrl": "https://feeds.megaphone.fm/SBP7754210900"
+    },
+    {
+      "id": "tumanbay",
+      "name": "Tumanbay",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/80515a5f-ce9a-498e-bc9b-ae2801568b2f/c31e105f-1a8a-4253-a20b-ae2801568b3d/podcast.rss"
+    },
+    {
+      "id": "spycast",
+      "name": "SpyCast",
+      "feedUrl": "https://feeds.megaphone.fm/spycast"
+    },
+    {
+      "id": "true-spies",
+      "name": "True Spies",
+      "feedUrl": "https://feeds.megaphone.fm/truespies"
+    },
+    {
+      "id": "spytalk",
+      "name": "SpyTalk",
+      "feedUrl": "https://feeds.redcircle.com/d7fabfc8-69a5-4dcf-939b-3124a279b019"
+    },
+    {
+      "id": "the-spy-who",
+      "name": "The Spy Who",
+      "feedUrl": "https://rss.art19.com/the-spy-who"
+    },
+    {
+      "id": "team-house",
+      "name": "The Team House",
+      "feedUrl": "https://www.spreaker.com/show/5960890/episodes/feed"
+    },
+    {
+      "id": "jack-carr-channel",
+      "name": "The Jack Carr Channel",
+      "feedUrl": "https://feeds.megaphone.fm/jackcarr"
+    },
+    {
+      "id": "mike-drop",
+      "name": "Mike Drop",
+      "feedUrl": "https://rss.pdrl.fm/840819/feeds.redcircle.com/8507d896-24b5-404b-bf52-d423be4023e1"
+    },
+    {
+      "id": "combat-story",
+      "name": "Combat Story",
+      "feedUrl": "https://rss.libsyn.com/shows/435765/destinations/3637548.xml"
+    },
+    {
+      "id": "war-on-the-rocks",
+      "name": "War on the Rocks",
+      "feedUrl": "https://rss.libsyn.com/shows/70702/destinations/298196.xml"
+    },
+    {
+      "id": "bible-in-a-year",
+      "name": "The Bible in a Year",
+      "feedUrl": "https://feeds.fireside.fm/bibleinayear/rss"
+    },
+    {
+      "id": "catechism-in-a-year",
+      "name": "The Catechism in a Year",
+      "feedUrl": "https://feeds.fireside.fm/catechisminayear/rss"
+    },
+    {
+      "id": "word-on-fire",
+      "name": "The Word on Fire Show",
+      "feedUrl": "https://rss.libsyn.com/shows/71279/destinations/302449.xml"
+    },
+    {
+      "id": "timothy-keller",
+      "name": "Timothy Keller Sermons",
+      "feedUrl": "https://podcast.gospelinlife.com/feed.xml"
+    },
+    {
+      "id": "ask-pastor-john",
+      "name": "Ask Pastor John",
+      "feedUrl": "https://feed.desiringgod.org/ask-pastor-john.rss"
+    },
+    {
+      "id": "truth-for-life",
+      "name": "Truth For Life",
+      "feedUrl": "http://feeds.feedburner.com/TruthForLife"
+    },
+    {
+      "id": "pints-with-aquinas",
+      "name": "Pints With Aquinas",
+      "feedUrl": "https://feeds.megaphone.fm/BVDWV3128780668"
+    },
+    {
+      "id": "omar-suleiman",
+      "name": "Omar Suleiman",
+      "feedUrl": "https://rss.muslimcentral.com/omar-suleiman.rss"
+    },
+    {
+      "id": "hamza-yusuf",
+      "name": "Hamza Yusuf",
+      "feedUrl": "https://rss.muslimcentral.com/hamza-yusuf.rss"
+    },
+    {
+      "id": "abdul-nasir-jangda",
+      "name": "Abdul Nasir Jangda",
+      "feedUrl": "https://rss.muslimcentral.com/abdul-nasir-jangda.rss"
+    },
+    {
+      "id": "suhaib-webb",
+      "name": "Suhaib Webb",
+      "feedUrl": "https://rss.muslimcentral.com/suhaib-webb.rss"
+    },
+    {
+      "id": "assim-al-hakeem",
+      "name": "Assim Al-Hakeem",
+      "feedUrl": "https://rss.muslimcentral.com/assim-al-hakeem.rss"
+    },
+    {
+      "id": "abdal-hakim-murad",
+      "name": "Abdal Hakim Murad",
+      "feedUrl": "https://rss.muslimcentral.com/abdal-hakim-murad.rss"
+    },
+    {
+      "id": "abu-bakr-zoud",
+      "name": "Abu Bakr Zoud",
+      "feedUrl": "https://rss.muslimcentral.com/abu-bakr-zoud.rss"
+    },
+    {
+      "id": "abu-taymiyyah",
+      "name": "Abu Taymiyyah",
+      "feedUrl": "https://rss.muslimcentral.com/abu-taymiyyah.rss"
+    },
+    {
+      "id": "yasmin-mogahed",
+      "name": "Yasmin Mogahed",
+      "feedUrl": "https://rss.muslimcentral.com/yasmin-mogahed.rss"
+    },
+    {
+      "id": "saad-tasleem",
+      "name": "Saad Tasleem",
+      "feedUrl": "https://rss.muslimcentral.com/saad-tasleem.rss"
+    },
+    {
+      "id": "navaid-aziz",
+      "name": "Navaid Aziz",
+      "feedUrl": "https://rss.muslimcentral.com/navaid-aziz.rss"
+    },
+    {
+      "id": "belal-assaad",
+      "name": "Belal Assaad",
+      "feedUrl": "https://media.rss.com/belalassaad/feed.xml"
+    },
+    {
+      "id": "yaqeen-podcast",
+      "name": "Yaqeen Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/1014445.rss"
+    },
+    {
+      "id": "the-firsts",
+      "name": "The Firsts with Dr. Omar Suleiman",
+      "feedUrl": "https://rss.buzzsprout.com/1194665.rss"
+    },
+    {
+      "id": "mufti-menk",
+      "name": "Mufti Menk",
+      "feedUrl": "https://rss.muslimcentral.com/mufti-menk.rss"
+    },
+    {
+      "id": "yasir-qadhi",
+      "name": "Yasir Qadhi",
+      "feedUrl": "https://rss.muslimcentral.com/yasir-qadhi.rss"
+    },
+    {
+      "id": "qalam-institute",
+      "name": "Qalam Institute Podcast",
+      "feedUrl": "http://feeds.feedburner.com/qalaminstitute/podcast"
+    },
+    {
+      "id": "azhar-idrus",
+      "name": "Ustaz Azhar Idrus Official",
+      "feedUrl": "https://media.rss.com/ustazazharidrus/feed.xml"
+    },
+    {
+      "id": "wadi-annuar",
+      "name": "Ustaz Wadi Annuar Official",
+      "feedUrl": "https://media.rss.com/ustazwadiannuar/feed.xml"
+    },
+    {
+      "id": "tanyalah-ustaz",
+      "name": "Tanyalah Ustaz",
+      "feedUrl": "https://feeds.megaphone.fm/DDAIM7659629154"
+    },
+    {
+      "id": "kawan-tanya-ustaz",
+      "name": "Kawan Tanya Ustaz Jawab",
+      "feedUrl": "https://feeds.megaphone.fm/SOODO4344100758"
+    },
+    {
+      "id": "guane-tu-ustaz",
+      "name": "Guane Tu Ustaz",
+      "feedUrl": "https://feeds.megaphone.fm/SOODO1160942060"
+    },
+    {
+      "id": "hanan-attaki",
+      "name": "Hanan Attaki",
+      "feedUrl": "https://anchor.fm/s/1fd2c318/podcast/rss"
+    },
+    {
+      "id": "tafsir-juz-amma",
+      "name": "Tafsir Juz Amma",
+      "feedUrl": "https://anchor.fm/s/10db6ae0/podcast/rss"
+    },
+    {
+      "id": "adi-hidayat",
+      "name": "Adi Hidayat Official",
+      "feedUrl": "https://anchor.fm/s/48caf59c/podcast/rss"
+    },
+    {
+      "id": "deen-hustlers",
+      "name": "The Deen Hustlers Show",
+      "feedUrl": "https://feeds.megaphone.fm/SOODO2557631717"
+    },
+    {
+      "id": "rabbi-manis-friedman",
+      "name": "The Rabbi Manis Friedman Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/5b3e57602373c3620fc5353f"
+    },
+    {
+      "id": "unorthodox",
+      "name": "Unorthodox",
+      "feedUrl": "https://feeds.megaphone.fm/unorthodox"
+    },
+    {
+      "id": "18forty",
+      "name": "18Forty Podcast",
+      "feedUrl": "https://www.spreaker.com/show/4344730/episodes/feed"
+    },
+    {
+      "id": "tikvah-podcast",
+      "name": "The Tikvah Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/58385/destinations/221559.xml"
+    },
+    {
+      "id": "secular-buddhism",
+      "name": "Secular Buddhism",
+      "feedUrl": "https://feeds.acast.com/public/shows/6359a8448c5fe9001207c0ac"
+    },
+    {
+      "id": "zen-studies",
+      "name": "The Zen Studies Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/92728/destinations/466487.xml"
+    },
+    {
+      "id": "insight-hour",
+      "name": "Insight Hour with Joseph Goldstein",
+      "feedUrl": "https://rss.art19.com/insight-hour-with-joseph-goldstein"
+    },
+    {
+      "id": "tricycle-talks",
+      "name": "Tricycle Talks",
+      "feedUrl": "https://feeds.megaphone.fm/TPG2116740081"
+    },
+    {
+      "id": "sadhguru",
+      "name": "The Sadhguru Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/ISHAFOUNDATIONINC6546953794"
+    },
+    {
+      "id": "chinmaya-mission",
+      "name": "Chinmaya Mission",
+      "feedUrl": "https://anchor.fm/s/32430508/podcast/rss"
+    },
+    {
+      "id": "jainism-for-everyone",
+      "name": "Jainism for Everyone",
+      "feedUrl": "https://pike-flower-8pwf.squarespace.com/all?format=rss"
+    },
+    {
+      "id": "basics-of-sikhi",
+      "name": "Basics of Sikhi Podcast",
+      "feedUrl": "https://feeds.captivate.fm/basicsofsikhipodcast/"
+    },
+    {
+      "id": "the-sikh-cast",
+      "name": "The Sikh Cast",
+      "feedUrl": "https://anchor.fm/s/fa7d064/podcast/rss"
+    },
+    {
+      "id": "ghost-maps",
+      "name": "GHOST MAPS: True Southeast Asian Horror Stories",
+      "feedUrl": "https://feeds.acast.com/public/shows/6415a23e0baefa00113bbc1e"
+    },
+    {
+      "id": "whispering-woods",
+      "name": "The Whispering Woods: True Ghost Stories",
+      "feedUrl": "https://feeds.acast.com/public/shows/6231dca5572c130014e00ce8"
+    },
+    {
+      "id": "nosleep",
+      "name": "The NoSleep Podcast",
+      "feedUrl": "https://audioboom.com/channels/5101646.rss"
+    },
+    {
+      "id": "knifepoint-horror",
+      "name": "Knifepoint Horror",
+      "feedUrl": "https://feeds.megaphone.fm/IMP5763348627"
+    },
+    {
+      "id": "radio-rental",
+      "name": "Radio Rental",
+      "feedUrl": "https://feeds.simplecast.com/5sokyuYd"
+    },
+    {
+      "id": "spooked",
+      "name": "Spooked",
+      "feedUrl": "https://feeds.simplecast.com/TBotaapn"
+    },
+    {
+      "id": "lore",
+      "name": "Lore",
+      "feedUrl": "https://rss.libsyn.com/shows/65267/destinations/259905.xml"
+    },
+    {
+      "id": "pseudopod",
+      "name": "PseudoPod",
+      "feedUrl": "https://pseudopod.org/feed/podcast/"
+    },
+    {
+      "id": "full-body-chills",
+      "name": "Full Body Chills",
+      "feedUrl": "https://feeds.simplecast.com/6E74sk6q"
+    },
+    {
+      "id": "astonishing-legends",
+      "name": "Astonishing Legends",
+      "feedUrl": "https://audioboom.com/channels/4322549.rss"
+    },
+    {
+      "id": "yah-lah-but",
+      "name": "Yah Lah But",
+      "feedUrl": "https://feeds.acast.com/public/shows/6a31164c2603763bbffb56e3"
+    },
+    {
+      "id": "call-her-daddy",
+      "name": "Call Her Daddy",
+      "feedUrl": "https://feeds.simplecast.com/mKn_QmLS"
+    },
+    {
+      "id": "stuff-you-should-know",
+      "name": "Stuff You Should Know",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss"
+    },
+    {
+      "id": "planet-money",
+      "name": "Planet Money",
+      "feedUrl": "https://feeds.npr.org/510289/podcast.xml"
+    },
+    {
+      "id": "ted-talks-daily",
+      "name": "TED Talks Daily",
+      "feedUrl": "https://feeds.acast.com/public/shows/67587e77c705e441797aff96"
+    },
+    {
+      "id": "bbc-football-daily",
+      "name": "Football Daily",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p02nrsln.rss"
+    },
+    {
+      "id": "the-athletic-fc",
+      "name": "The Athletic FC Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/6818be7d1d28d62313ac8ef3"
+    },
+    {
+      "id": "tifo-football",
+      "name": "Tifo Football Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c"
+    },
+    {
+      "id": "men-in-blazers",
+      "name": "Men In Blazers",
+      "feedUrl": "https://rss.art19.com/men-in-blazers"
+    },
+    {
+      "id": "bill-simmons",
+      "name": "The Bill Simmons Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/the-bill-simmons-podcast"
+    },
+    {
+      "id": "hoop-collective",
+      "name": "The Hoop Collective",
+      "feedUrl": "https://feeds.megaphone.fm/ESP4033296397"
+    },
+    {
+      "id": "no-dunks",
+      "name": "No Dunks",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/64cb7714-6ad9-4029-887f-b36a00f64628/podcast.rss"
+    },
+    {
+      "id": "the-mismatch",
+      "name": "The Mismatch",
+      "feedUrl": "https://feeds.megaphone.fm/the-jj-redick-podcast"
+    },
+    {
+      "id": "all-the-smoke",
+      "name": "All The Smoke",
+      "feedUrl": "https://feeds.megaphone.fm/DFT8763910159"
+    },
+    {
+      "id": "gils-arena",
+      "name": "Gil's Arena",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/895dfae1-64b0-4981-adea-b4b300f0d0f6/d110bf8d-fc65-45fb-856f-b4b300f0d117/podcast.rss"
+    },
+    {
+      "id": "old-man-and-the-three",
+      "name": "The Old Man and the Three",
+      "feedUrl": "https://rss.art19.com/the-old-man-and-the-three"
+    }
+  ]
+}
