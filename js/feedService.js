@@ -559,7 +559,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: topic.video ? [] : ['youtube.com'] });
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -612,7 +612,7 @@ export async function getSnapshotForTopic(topic) {
     articles = articles.filter((article) => !isSmokingArticle(article));
   }
   return {
-    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: topic.video ? [] : ['youtube.com'] }),
+    articles: curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video' || topic.id === 'islam', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] }),
     updatedAt: entry.updatedAt || '',
     results: entry.results || [],
     fromSnapshot: true,

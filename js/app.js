@@ -4085,7 +4085,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: activeTopic?.video ? [] : ['youtube.com'] });
+  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const lifestyleCurated = activeTopic?.id === 'lifestyle'
     ? curated.filter((article) => !isSmokingArticle(article))
@@ -4146,7 +4146,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: topic?.video ? [] : ['youtube.com'] });
+  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'] });
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic)
     .filter((article) => topic?.id !== 'lifestyle' || !isSmokingArticle(article));
