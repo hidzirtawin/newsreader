@@ -1801,6 +1801,9 @@ export const RADIO_STATIONS = [
   { id: 'homeclub-sg', name: 'Homeclub SG', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Nonstop Homeclub SG mix, played from the official YouTube playlist.', playlistId: 'PLHocT3DHH7san7PG-FZDAeFww3mol1IwV' },
   { id: 'mtv-classics', name: 'MTV Classics', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Classic MTV 90s music videos, played from a YouTube playlist.', playlistId: 'PLCQCtoOJpI_Dg1iO9xS2u24_2FtbyxCo2' },
   { id: 'britpop-tv', name: 'Britpop TV', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Britpop and 90s British guitar anthems, played from a YouTube playlist.', playlistId: 'PLJIN4yerwBlFOjuxrHfLtSYe3Fzm1pl7x' },
+  { id: 'genre-malay-rock', name: 'Sinar FM', region: 'Community & genres', frequency: 'Malay rock & pop', language: 'Malay', description: 'Malay rock, pop and classics', stream: 'https://stream.rcs.revma.com/azatk0tbv4uvv' },
+  { id: 'genre-indo-rock', name: 'I-Radio Jakarta', region: 'Community & genres', frequency: 'Indo rock & pop', language: 'Indonesian', description: 'Indonesian rock, pop and alternative', stream: 'https://stream.radiojar.com/4ywdgup3bnzuv' },
+  { id: 'sg-indie', name: 'SG Indie', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Only Singaporean indie bands and singers', playlistId: 'PLxk8SKxKD7btg5DHOGkdxl9R1pENTXwt7' },
 ];
 
 export const PODCAST_SHOWS = [

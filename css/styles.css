@@ -604,6 +604,92 @@ a {
   cursor: pointer;
 }
 
+/* Just in strip */
+.just-in {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 7px 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-subtle);
+}
+
+.just-in-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  color: #b42318;
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.just-in-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d92d20;
+  animation: just-in-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes just-in-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+.just-in-track {
+  display: flex;
+  gap: 18px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.just-in-track::-webkit-scrollbar { display: none; }
+
+.just-in-card {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-shrink: 0;
+  max-width: 360px;
+  padding: 0;
+  border: none;
+  background: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.just-in-time {
+  flex-shrink: 0;
+  color: #b42318;
+  font-size: 0.58rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.just-in-title {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+}
+
+.just-in-source {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .just-in-card { max-width: 260px; }
+}
+
 /* Briefing digest */
 .briefing-intro {
   display: flex;

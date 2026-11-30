@@ -3797,6 +3797,20 @@ const BRIEFING_GROUP_LABELS = {
 };
 const BRIEFING_GROUP_ORDER = ['WORLD', 'POLITICS', 'BUSINESS', 'TECHNOLOGY', 'AI', 'SCIENCE', 'HEALTH', 'SPORT', 'CULTURE', 'COMEDY', 'LIFE'];
 
+function justInMarkup(articles) {
+  const fresh = articles.slice(0, 5);
+  if (!fresh.length) return '';
+  const items = fresh.map((article) => {
+    const time = article.pubDate ? formatRelativeTime(article.pubDate) : 'Just in';
+    return `<article class="news-card just-in-card" data-card-id="${esc(article.id)}" data-article-url="${esc(article.url)}">
+      <span class="just-in-time" data-pubdate="${esc(article.pubDate || '')}">${esc(time)}</span>
+      <span class="just-in-title">${esc(article.title)}</span>
+      <span class="just-in-source">${esc(cleanSourceLabel(article.source))}</span>
+    </article>`;
+  }).join('');
+  return `<div class="just-in"><span class="just-in-label"><span class="just-in-dot" aria-hidden="true"></span> JUST IN</span><div class="just-in-track">${items}</div></div>`;
+}
+
 function briefingCard(article) {
   const summary = cleanSummary(article.summary);
   const time = article.pubDate ? formatRelativeTime(article.pubDate) : '';
@@ -4134,7 +4148,8 @@ function renderFeed() {
     ? researchListMarkup(researchVisible)
     : activeTopic?.id === 'briefing' ? briefingMarkup(visible)
       : listMode ? headlineListMarkup(visible) : buildLayout(visible);
-  els.feedList.innerHTML = liveMarkup + fishingMarkup + bodyMarkup;
+  const justIn = !researchMode && activeTopic?.id !== 'briefing' ? justInMarkup(visible) : '';
+  els.feedList.innerHTML = liveMarkup + fishingMarkup + justIn + bodyMarkup;
   if (activeTopic?.id === 'sport-fishing') loadFishingConditions();
 
   const count = researchMode ? researchVisible.length : visible.length;
@@ -4687,8 +4702,8 @@ async function pollCurrentTopic({ forceLive = false } = {}) {
 function scheduleAutoRefresh() {
   clearInterval(state.autoRefreshTimer);
   state.autoRefreshTimer = null;
-  // Headlines refresh from the live sources every 10 minutes, always.
-  const minutes = 10;
+  // Headlines refresh from the live sources every 5 minutes, always.
+  const minutes = 5;
   state.autoRefreshTimer = setInterval(() => {
     if (document.hidden) return;
     if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
@@ -6808,7 +6823,7 @@ window.addEventListener('offline', () => showToast('You are offline. Saved headl
 
 function checkDueRefresh() {
   if (document.hidden) return;
-  if (Date.now() - state.lastAutoPoll >= 10 * 60 * 1000) pollCurrentTopic({ forceLive: true });
+  if (Date.now() - state.lastAutoPoll >= 5 * 60 * 1000) pollCurrentTopic({ forceLive: true });
 }
 
 document.addEventListener('visibilitychange', checkDueRefresh);
