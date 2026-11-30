@@ -4667,7 +4667,7 @@ function mergeSourceResults(previous, incoming) {
 async function pollCurrentTopic({ forceLive = false } = {}) {
   if (state.polling || state.loading || state.listenMode || state.sourceView) return;
   if (state.readerOpen || state.listeningActive) return;
-  if (document.hidden || navigator.onLine === false) return;
+  if (navigator.onLine === false) return;
   const topic = getTopic(state.topicId);
   if (!topic || topic.type) return;
 
@@ -4735,8 +4735,8 @@ function scheduleAutoRefresh() {
   // Headlines refresh from the live sources every 5 minutes, always.
   const minutes = 5;
   state.autoRefreshTimer = setInterval(() => {
-    if (document.hidden) return;
     if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
+    scheduleIdleCrawl();
   }, 30000);
 }
 
@@ -4775,9 +4775,13 @@ function scheduleIdleCrawl(delay = 15000) {
 }
 
 async function runIdleCrawl() {
-  if (document.hidden || navigator.onLine === false) return;
+  if (navigator.onLine === false) return;
   if (state.readerOpen || state.listeningActive || state.listenMode || state.videoOpen || state.loading) return;
   if (Date.now() - crawlLastRun < CRAWL_COOLDOWN) return;
+  // Only one tab crawls at a time.
+  const lockedAt = Number(safeGet('newsreader_crawl_lock') || 0);
+  if (Date.now() - lockedAt < 45 * 1000) return;
+  safeSet('newsreader_crawl_lock', String(Date.now()));
   const pool = crawlPool().filter((topic) => {
     const cached = readLiveCache(topic.id);
     return !cached || Date.now() - Number(cached.cachedAt || 0) > LIVE_CACHE_TTL;
@@ -4789,7 +4793,6 @@ async function runIdleCrawl() {
   crawlLastRun = Date.now();
   const batch = Math.min(2, pool.length);
   for (let i = 0; i < batch; i += 1) {
-    if (document.hidden) break;
     const topic = pool[crawlCursor % pool.length];
     crawlCursor += 1;
     try {
@@ -4805,7 +4808,7 @@ async function runIdleCrawl() {
       // A busy proxy or offline moment is fine; the next pass retries.
     }
   }
-  if (!document.hidden) scheduleIdleCrawl();
+  scheduleIdleCrawl();
 }
 
 function updateVisibleTimes() {
@@ -6920,7 +6923,6 @@ window.addEventListener('online', () => {
 window.addEventListener('offline', () => showToast('You are offline. Saved headlines will remain available.'));
 
 function checkDueRefresh() {
-  if (document.hidden) return;
   if (Date.now() - state.lastAutoPoll >= 5 * 60 * 1000) pollCurrentTopic({ forceLive: true });
   scheduleIdleCrawl();
 }
@@ -6932,6 +6934,46 @@ window.addEventListener('pageshow', checkDueRefresh);
 /* ------------------------------------------------------------------ */
 /* Service worker                                                      */
 /* ------------------------------------------------------------------ */
+
+async function enableBackgroundCrawl(registration) {
+  let enabled = false;
+  try {
+    if (registration.periodicSync) {
+      const permission = await navigator.permissions
+        .query({ name: 'periodic-background-sync' })
+        .catch(() => null);
+      if (permission?.state !== 'denied') {
+        await registration.periodicSync.register('news-crawl', { minInterval: 10 * 60 * 1000 });
+        enabled = true;
+      }
+    }
+  } catch {
+    // Periodic sync is unavailable (or the PWA is not installed yet).
+  }
+  try {
+    if (registration.sync) {
+      await registration.sync.register('news-crawl');
+      enabled = true;
+    }
+  } catch {
+    // One-off sync is unavailable on this browser.
+  }
+  if (enabled && !safeGet('newsreader_bg_crawl_notified')) {
+    safeSet('newsreader_bg_crawl_notified', '1');
+    setTimeout(() => showToast('Background news crawl is on. Desks refresh even while the app is idle.'), 2600);
+  }
+}
+
+// When the app is sent to the background, ask the service worker to grab a
+// quick batch of feeds before the page is frozen.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) return;
+  if (!navigator.serviceWorker?.controller) return;
+  const nudgedAt = Number(safeGet('newsreader_crawl_nudge') || 0);
+  if (Date.now() - nudgedAt < 3 * 60 * 1000) return;
+  safeSet('newsreader_crawl_nudge', String(Date.now()));
+  navigator.serviceWorker.controller.postMessage({ type: 'crawl-now' });
+});
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   let controllerSeen = Boolean(navigator.serviceWorker.controller);
@@ -6945,7 +6987,14 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
         if (!document.hidden) checkForUpdate();
       });
       window.addEventListener('online', checkForUpdate);
+      enableBackgroundCrawl(registration);
       navigator.serviceWorker.addEventListener('message', (event) => {
+        if (event.data?.type === 'crawl-finished') {
+          if (!state.readerOpen && !state.listeningActive && Date.now() - state.lastAutoPoll > 2 * 60 * 1000) {
+            pollCurrentTopic({ forceLive: true });
+          }
+          return;
+        }
         if (event.data?.type !== 'sw-updated') return;
         // The first install is already running the newest files.
         if (!controllerSeen) {

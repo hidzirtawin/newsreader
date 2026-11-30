@@ -44,6 +44,23 @@ const PROXIES = [
   },
 ];
 
+const FEEDS_CACHE = 'newsreader-feeds-v1';
+const BACKGROUND_FEED_MAX_AGE = 20 * 60 * 1000;
+
+async function readBackgroundFeed(url) {
+  if (typeof caches === 'undefined') return '';
+  try {
+    const cache = await caches.open(FEEDS_CACHE);
+    const response = await cache.match(url);
+    if (!response) return '';
+    const crawledAt = Number(response.headers.get('X-Crawled-At') || 0);
+    if (!crawledAt || Date.now() - crawledAt > BACKGROUND_FEED_MAX_AGE) return '';
+    return await response.text();
+  } catch {
+    return '';
+  }
+}
+
 function timeoutSignal(ms) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), ms);
@@ -51,6 +68,17 @@ function timeoutSignal(ms) {
 }
 
 async function fetchThroughProxies(url, { timeoutMs = 7500, parse } = {}) {
+  // The service worker crawls feeds in the background and stores the raw XML.
+  // Use that copy first so a desk opens instantly with fresh headlines.
+  const backgroundText = await readBackgroundFeed(url);
+  if (backgroundText) {
+    try {
+      const items = parse(backgroundText);
+      if (items && items.length) return { items, proxy: 'background' };
+    } catch {
+      // Fall through to the live proxies when the cached copy is unreadable.
+    }
+  }
   let lastError = null;
   for (const proxy of PROXIES) {
     const { signal, done } = timeoutSignal(Math.min(proxy.timeoutMs || timeoutMs, timeoutMs));

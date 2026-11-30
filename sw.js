@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v122';
+const VERSION = 'newsreader-v123';
 const SHELL = [
   './',
   './index.html',
@@ -17,6 +17,7 @@ const SHELL = [
   './js/outletDirectory.js',
   './js/archive.js',
   './js/library.js',
+  './js/swCrawler.js',
   './js/vendor/Readability.js',
   './manifest.webmanifest',
   './icons/icon.svg',
@@ -25,6 +26,8 @@ const SHELL = [
   './icons/icon-192.png',
   './icons/icon-512.png',
 ];
+
+importScripts('./js/swCrawler.js');
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -214,6 +217,39 @@ async function proxyReader(request) {
     });
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Background crawl                                                    */
+/* ------------------------------------------------------------------ */
+
+async function runBackgroundCrawl(short = false) {
+  if (!self.NewsCrawler) return;
+  try {
+    self.__lastCrawl = short
+      ? await self.NewsCrawler.crawlShort()
+      : await self.NewsCrawler.crawlBatch();
+    const clients = await self.clients.matchAll({ type: 'window' });
+    clients.forEach((client) => client.postMessage({ type: 'crawl-finished', state: self.__lastCrawl }));
+  } catch {
+    // Network hiccups are expected; the next scheduled pass retries.
+  }
+}
+
+self.addEventListener('periodicsync', (event) => {
+  if (event.tag === 'news-crawl') event.waitUntil(runBackgroundCrawl());
+});
+
+self.addEventListener('sync', (event) => {
+  if (event.tag === 'news-crawl') event.waitUntil(runBackgroundCrawl());
+});
+
+self.addEventListener('message', (event) => {
+  const data = event.data || {};
+  if (data.type === 'crawl-now') event.waitUntil(runBackgroundCrawl(true));
+  if (data.type === 'crawl-status') {
+    event.source?.postMessage({ type: 'crawl-status', state: self.__lastCrawl || null });
+  }
+});
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;

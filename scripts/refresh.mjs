@@ -692,6 +692,21 @@ async function writeJson(file, value) {
   await rename(temporary, file);
 }
 
+/**
+ * The service worker's background crawler needs the plain feed URLs without
+ * importing the app modules, so publish a small index it can fetch.
+ */
+async function writeFeedIndex() {
+  const feeds = FEEDS
+    .filter((feed) => feed && feed.url)
+    .map((feed) => ({ id: feed.id, name: feed.name, url: feed.url, video: Boolean(feed.video) }));
+  await writeJson(path.join(DATA, 'feeds.json'), {
+    updatedAt: new Date().toISOString(),
+    feeds,
+  });
+  console.log(`Feed index: ${feeds.length} feeds.`);
+}
+
 async function refreshMagazineOnly() {
   const topic = TOPICS.find((item) => item.id === 'magazine');
   if (!topic) throw new Error('Magazine topic is not configured');
@@ -972,6 +987,7 @@ async function main() {
     news: newsVersion,
     podcasts: skipPodcasts ? (previousVersion.podcasts || newsVersion) : newsVersion,
   });
+  await writeFeedIndex();
 
   await resolveLiveTv();
 

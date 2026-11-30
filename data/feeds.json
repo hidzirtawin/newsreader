@@ -1,0 +1,5885 @@
+{
+  "updatedAt": "2026-11-30T04:55:42.971Z",
+  "feeds": [
+    {
+      "id": "bbc-news",
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "video": false
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "video": false
+    },
+    {
+      "id": "bbc-tech",
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "video": false
+    },
+    {
+      "id": "bbc-sport",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "video": false
+    },
+    {
+      "id": "cbc-top",
+      "name": "CBC News",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+      "video": false
+    },
+    {
+      "id": "cbc-canada",
+      "name": "CBC Canada",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada",
+      "video": false
+    },
+    {
+      "id": "cbc-world",
+      "name": "CBC World",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+      "video": false
+    },
+    {
+      "id": "cbc-politics",
+      "name": "CBC Politics",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
+      "video": false
+    },
+    {
+      "id": "cbc-tech",
+      "name": "CBC Technology",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-technology",
+      "video": false
+    },
+    {
+      "id": "cbc-sports",
+      "name": "CBC Sports",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports",
+      "video": false
+    },
+    {
+      "id": "global-news",
+      "name": "Global News",
+      "url": "https://globalnews.ca/feed/",
+      "video": false
+    },
+    {
+      "id": "global-bc",
+      "name": "Global News BC",
+      "url": "https://globalnews.ca/bc/feed/",
+      "video": false
+    },
+    {
+      "id": "vancouver-sun",
+      "name": "Vancouver Sun",
+      "url": "https://vancouversun.com/feed/",
+      "video": false
+    },
+    {
+      "id": "guardian-world",
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-business",
+      "name": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-politics",
+      "name": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-science",
+      "name": "The Guardian Science",
+      "url": "https://www.theguardian.com/science/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-sport",
+      "name": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-culture",
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/culture/rss",
+      "video": false
+    },
+    {
+      "id": "guardian-life",
+      "name": "The Guardian Lifestyle",
+      "url": "https://www.theguardian.com/lifeandstyle/rss",
+      "video": false
+    },
+    {
+      "id": "npr-news",
+      "name": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "video": false
+    },
+    {
+      "id": "npr-politics",
+      "name": "NPR Politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "video": false
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "video": false
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "video": false
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "video": false
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "video": false
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "video": false
+    },
+    {
+      "id": "ieee-ai",
+      "name": "IEEE Spectrum AI",
+      "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "video": false
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "video": false
+    },
+    {
+      "id": "nature-ai",
+      "name": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/natmachintell.rss",
+      "video": false
+    },
+    {
+      "id": "ai-research-news",
+      "name": "AI Research",
+      "url": "https://news.google.com/rss/search?q=AI+research+breakthrough+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ai-safety-news",
+      "name": "AI Safety & Regulation",
+      "url": "https://news.google.com/rss/search?q=AI+safety+regulation+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ai-economy-news",
+      "name": "AI Economy & Work",
+      "url": "https://news.google.com/rss/search?q=AI+economy+jobs+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ml-research-news",
+      "name": "Machine Learning Research",
+      "url": "https://news.google.com/rss/search?q=machine+learning+research+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "stanford-hai-news",
+      "name": "Stanford HAI",
+      "url": "https://news.google.com/rss/search?q=site%3Ahai.stanford.edu+AI+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "deepmind-news",
+      "name": "Google DeepMind",
+      "url": "https://news.google.com/rss/search?q=site%3Adeepmind.google+AI+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "openai-research",
+      "name": "OpenAI Research",
+      "url": "https://news.google.com/rss/search?q=site%3Aopenai.com+research+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "anthropic-research",
+      "name": "Anthropic Research",
+      "url": "https://news.google.com/rss/search?q=site%3Aanthropic.com+research+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "video": false
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "video": false
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "video": false
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "url": "https://www.engadget.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "video": false
+    },
+    {
+      "id": "investing",
+      "name": "Investing.com",
+      "url": "https://www.investing.com/rss/news.rss",
+      "video": false
+    },
+    {
+      "id": "sciencedaily",
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/rss/top/science.xml",
+      "video": false
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "video": false
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "video": false
+    },
+    {
+      "id": "space",
+      "name": "Space.com",
+      "url": "https://www.space.com/feeds/all",
+      "video": false
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "url": "https://www.espn.com/espn/rss/news",
+      "video": false
+    },
+    {
+      "id": "refinery29",
+      "name": "Refinery29",
+      "url": "https://www.refinery29.com/en-us/rss.xml",
+      "video": false
+    },
+    {
+      "id": "abc-au",
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-au",
+      "name": "Guardian Australia",
+      "url": "https://www.theguardian.com/australia-news/rss",
+      "video": false
+    },
+    {
+      "id": "sbs-au",
+      "name": "SBS News",
+      "url": "https://www.sbs.com.au/news/feed",
+      "video": false
+    },
+    {
+      "id": "cna",
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "video": false
+    },
+    {
+      "id": "mothership",
+      "name": "Mothership",
+      "url": "https://mothership.sg/feed/",
+      "video": false
+    },
+    {
+      "id": "beritaharian-sg",
+      "name": "Berita Harian (Singapore)",
+      "url": "https://www.beritaharian.sg/rss.xml",
+      "video": false
+    },
+    {
+      "id": "business-times-sg",
+      "name": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/rss/top-stories",
+      "video": false
+    },
+    {
+      "id": "berita-harian",
+      "name": "Berita Harian",
+      "url": "https://www.bharian.com.my/feed",
+      "video": false
+    },
+    {
+      "id": "nst",
+      "name": "New Straits Times",
+      "url": "https://www.nst.com.my/feed",
+      "video": false
+    },
+    {
+      "id": "fmt",
+      "name": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/feed/",
+      "video": false
+    },
+    {
+      "id": "utusan",
+      "name": "Utusan Malaysia",
+      "url": "https://www.utusan.com.my/feed/",
+      "video": false
+    },
+    {
+      "id": "kosmo",
+      "name": "Kosmo!",
+      "url": "https://www.kosmo.com.my/feed/",
+      "video": false
+    },
+    {
+      "id": "hmetro",
+      "name": "Harian Metro",
+      "url": "https://www.hmetro.com.my/feed",
+      "video": false
+    },
+    {
+      "id": "sinar-harian",
+      "name": "Sinar Harian",
+      "url": "https://news.google.com/rss/search?q=site%3Asinarharian.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "mstar",
+      "name": "mStar",
+      "url": "https://news.google.com/rss/search?q=site%3Amstar.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "astro-awani-news",
+      "name": "Astro Awani",
+      "url": "https://news.google.com/rss/search?q=site%3Aastroawani.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "bernama-news",
+      "name": "Bernama",
+      "url": "https://news.google.com/rss/search?q=site%3Abernama.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "tv3-news",
+      "name": "TV3 News",
+      "url": "https://news.google.com/rss/search?q=site%3Atv3.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "malaysiakini-news",
+      "name": "Malaysiakini",
+      "url": "https://news.google.com/rss/search?q=site%3Amalaysiakini.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "video": false
+    },
+    {
+      "id": "the-star-news",
+      "name": "The Star",
+      "url": "https://news.google.com/rss/search?q=site%3Athestar.com.my+when%3A7d&hl=en-MY&gl=MY&ceid=MY%3Aen",
+      "video": false
+    },
+    {
+      "id": "cbs",
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss/main",
+      "video": false
+    },
+    {
+      "id": "bbc-uk",
+      "name": "BBC UK",
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-uk",
+      "name": "Guardian UK",
+      "url": "https://www.theguardian.com/uk-news/rss",
+      "video": false
+    },
+    {
+      "id": "sky-uk",
+      "name": "Sky News UK",
+      "url": "https://feeds.skynews.com/feeds/rss/uk.xml",
+      "video": false
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "url": "https://news.google.com/rss/search?q=site%3Acnn.com+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "abc-us",
+      "name": "ABC News (US)",
+      "url": "https://abcnews.go.com/abcnews/topstories",
+      "video": false
+    },
+    {
+      "id": "politico",
+      "name": "Politico",
+      "url": "https://rss.politico.com/politics-news.xml",
+      "video": false
+    },
+    {
+      "id": "the-hill",
+      "name": "The Hill",
+      "url": "https://thehill.com/feed/",
+      "video": false
+    },
+    {
+      "id": "euronews",
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss?level=theme&name=news",
+      "video": false
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "video": false
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss",
+      "video": false
+    },
+    {
+      "id": "japan-times",
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "video": false
+    },
+    {
+      "id": "taipei-times",
+      "name": "Taipei Times",
+      "url": "https://www.taipeitimes.com/xml/index.rss",
+      "video": false
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "url": "https://news.google.com/rss/search?q=site%3Aindianexpress.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "video": false
+    },
+    {
+      "id": "times-of-india",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "video": false
+    },
+    {
+      "id": "arab-news",
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "jpost",
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+      "video": false
+    },
+    {
+      "id": "el-pais",
+      "name": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "video": false
+    },
+    {
+      "id": "bbc-europe",
+      "name": "BBC Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "video": false
+    },
+    {
+      "id": "bbc-middle-east",
+      "name": "BBC Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "video": false
+    },
+    {
+      "id": "bbc-india",
+      "name": "BBC India",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "video": false
+    },
+    {
+      "id": "nbc-news",
+      "name": "NBC News",
+      "url": "https://news.google.com/rss/search?q=site%3Anbcnews.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fox-news",
+      "name": "Fox News",
+      "url": "https://news.google.com/rss/search?q=site%3Afoxnews.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "usa-today",
+      "name": "USA Today",
+      "url": "https://news.google.com/rss/search?q=site%3Ausatoday.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "7news",
+      "name": "7NEWS",
+      "url": "https://7news.com.au/news/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-china",
+      "name": "BBC China",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml",
+      "video": false
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN China",
+      "url": "https://www.cgtn.com/subscribe/rss/section/china.xml",
+      "video": false
+    },
+    {
+      "id": "global-times",
+      "name": "Global Times",
+      "url": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "peoples-daily",
+      "name": "People's Daily",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.people.cn&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "sixth-tone",
+      "name": "Sixth Tone",
+      "url": "https://www.sixthtone.com/rss",
+      "video": false
+    },
+    {
+      "id": "moscow-times",
+      "name": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/rss/news",
+      "video": false
+    },
+    {
+      "id": "tass",
+      "name": "TASS",
+      "url": "https://tass.com/rss/v2.xml",
+      "video": false
+    },
+    {
+      "id": "meduza",
+      "name": "Meduza",
+      "url": "https://meduza.io/rss/en/all",
+      "video": false
+    },
+    {
+      "id": "rt",
+      "name": "RT",
+      "url": "https://www.rt.com/rss/",
+      "video": false
+    },
+    {
+      "id": "cbssports",
+      "name": "CBS Sports",
+      "url": "https://www.cbssports.com/rss/headlines/",
+      "video": false
+    },
+    {
+      "id": "bbc-football",
+      "name": "BBC Football",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-football",
+      "name": "Guardian Football",
+      "url": "https://www.theguardian.com/football/rss",
+      "video": false
+    },
+    {
+      "id": "fourfourtwo",
+      "name": "FourFourTwo",
+      "url": "https://www.fourfourtwo.com/feeds/all",
+      "video": false
+    },
+    {
+      "id": "goal-com",
+      "name": "Goal.com",
+      "url": "https://news.google.com/rss/search?q=site%3Agoal.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bbc-cricket",
+      "name": "BBC Cricket",
+      "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-cricket",
+      "name": "Guardian Cricket",
+      "url": "https://www.theguardian.com/sport/cricket/rss",
+      "video": false
+    },
+    {
+      "id": "espncricinfo",
+      "name": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+      "video": false
+    },
+    {
+      "id": "toi-cricket",
+      "name": "Times of India Cricket",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+      "video": false
+    },
+    {
+      "id": "bbc-rugby-league",
+      "name": "BBC Rugby League",
+      "url": "https://feeds.bbci.co.uk/sport/rugby-league/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-rugby-league",
+      "name": "Guardian Rugby League",
+      "url": "https://www.theguardian.com/sport/rugbyleague/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-rugby-union",
+      "name": "BBC Rugby Union",
+      "url": "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-rugby-union",
+      "name": "Guardian Rugby Union",
+      "url": "https://www.theguardian.com/sport/rugbyunion/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-boxing",
+      "name": "BBC Boxing",
+      "url": "https://feeds.bbci.co.uk/sport/boxing/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-boxing",
+      "name": "Guardian Boxing",
+      "url": "https://www.theguardian.com/sport/boxing/rss",
+      "video": false
+    },
+    {
+      "id": "boxingscene",
+      "name": "BoxingScene",
+      "url": "https://www.boxingscene.com/rss/",
+      "video": false
+    },
+    {
+      "id": "boxingnews",
+      "name": "Boxing News",
+      "url": "https://boxingnews.com/feed/",
+      "video": false
+    },
+    {
+      "id": "bbc-mma",
+      "name": "BBC MMA",
+      "url": "https://feeds.bbci.co.uk/sport/mixed-martial-arts/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-mma",
+      "name": "Guardian MMA",
+      "url": "https://www.theguardian.com/sport/mma/rss",
+      "video": false
+    },
+    {
+      "id": "sherdog",
+      "name": "Sherdog",
+      "url": "https://www.sherdog.com/rss/news.xml",
+      "video": false
+    },
+    {
+      "id": "mmafighting",
+      "name": "MMA Fighting",
+      "url": "https://news.google.com/rss/search?q=site%3Ammafighting.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bbc-tennis",
+      "name": "BBC Tennis",
+      "url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-tennis",
+      "name": "Guardian Tennis",
+      "url": "https://www.theguardian.com/sport/tennis/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-f1",
+      "name": "BBC Formula 1",
+      "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-f1",
+      "name": "Guardian Formula 1",
+      "url": "https://www.theguardian.com/sport/formulaone/rss",
+      "video": false
+    },
+    {
+      "id": "autosport",
+      "name": "Autosport",
+      "url": "https://www.autosport.com/rss/feed/all",
+      "video": false
+    },
+    {
+      "id": "bbc-golf",
+      "name": "BBC Golf",
+      "url": "https://feeds.bbci.co.uk/sport/golf/rss.xml",
+      "video": false
+    },
+    {
+      "id": "guardian-golf",
+      "name": "Guardian Golf",
+      "url": "https://www.theguardian.com/sport/golf/rss",
+      "video": false
+    },
+    {
+      "id": "cbs-nba",
+      "name": "CBS Sports NBA",
+      "url": "https://www.cbssports.com/rss/headlines/nba/",
+      "video": false
+    },
+    {
+      "id": "cbs-nfl",
+      "name": "CBS Sports NFL",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "video": false
+    },
+    {
+      "id": "running-magazine",
+      "name": "Canadian Running",
+      "url": "https://runningmagazine.ca/feed/",
+      "video": false
+    },
+    {
+      "id": "trail-runner",
+      "name": "Trail Runner",
+      "url": "https://www.trailrunnermag.com/feed/",
+      "video": false
+    },
+    {
+      "id": "letsrun",
+      "name": "LetsRun",
+      "url": "https://www.letsrun.com/feed/",
+      "video": false
+    },
+    {
+      "id": "runners-world",
+      "name": "Runner's World",
+      "url": "https://news.google.com/rss/search?q=site%3Arunnersworld.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "athletics-weekly",
+      "name": "Athletics Weekly",
+      "url": "https://news.google.com/rss/search?q=site%3Aathleticsweekly.com+when%3A14d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "hyrox-news",
+      "name": "HYROX",
+      "url": "https://news.google.com/rss/search?q=site%3Ahyrox.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "world-athletics",
+      "name": "World Athletics",
+      "url": "https://news.google.com/rss/search?q=site%3Aworldathletics.org+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "world-marathon-majors",
+      "name": "World Marathon Majors",
+      "url": "https://news.google.com/rss/search?q=site%3Aworldmarathonmajors.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "outside-running",
+      "name": "Outside",
+      "url": "https://news.google.com/rss/search?q=site%3Aoutsideonline.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "muscle-fitness",
+      "name": "Muscle & Fitness",
+      "url": "https://www.muscleandfitness.com/feed/",
+      "video": false
+    },
+    {
+      "id": "generation-iron",
+      "name": "Generation Iron",
+      "url": "https://generationiron.com/feed/",
+      "video": false
+    },
+    {
+      "id": "fitness-volt",
+      "name": "Fitness Volt",
+      "url": "https://fitnessvolt.com/feed/",
+      "video": false
+    },
+    {
+      "id": "npc-news",
+      "name": "NPC News Online",
+      "url": "https://npcnewsonline.com/feed/",
+      "video": false
+    },
+    {
+      "id": "barbend",
+      "name": "BarBend",
+      "url": "https://news.google.com/rss/search?q=site%3Abarbend.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "t-nation",
+      "name": "T-Nation",
+      "url": "https://news.google.com/rss/search?q=site%3At-nation.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "iron-magazine",
+      "name": "Iron Magazine",
+      "url": "https://news.google.com/rss/search?q=site%3Aironmagazine.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "muscle-strength",
+      "name": "Muscle & Strength",
+      "url": "https://news.google.com/rss/search?q=site%3Amuscleandstrength.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bodybuilding-com",
+      "name": "Bodybuilding.com",
+      "url": "https://news.google.com/rss/search?q=site%3Abodybuilding.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fishing-world",
+      "name": "Fishing World",
+      "url": "https://www.fishingworld.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "sport-fishing",
+      "name": "Sport Fishing",
+      "url": "https://www.sportfishingmag.com/feed/",
+      "video": false
+    },
+    {
+      "id": "on-the-water",
+      "name": "On The Water",
+      "url": "https://www.onthewater.com/feed/",
+      "video": false
+    },
+    {
+      "id": "salt-water-sportsman",
+      "name": "Salt Water Sportsman",
+      "url": "https://www.saltwatersportsman.com/feed/",
+      "video": false
+    },
+    {
+      "id": "wired2fish",
+      "name": "Wired2Fish",
+      "url": "https://www.wired2fish.com/feed/",
+      "video": false
+    },
+    {
+      "id": "salt-strong",
+      "name": "Salt Strong",
+      "url": "https://saltstrong.com/feed/",
+      "video": false
+    },
+    {
+      "id": "kayak-angler",
+      "name": "Kayak Angler",
+      "url": "https://kayakanglermag.com/feed/",
+      "video": false
+    },
+    {
+      "id": "sea-angler",
+      "name": "Sea Angler",
+      "url": "https://www.seaangler.co.uk/feed/",
+      "video": false
+    },
+    {
+      "id": "hooked-up",
+      "name": "Hooked Up Magazine",
+      "url": "https://hookedupmagazine.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "troutbitten",
+      "name": "Troutbitten",
+      "url": "https://troutbitten.com/feed/",
+      "video": false
+    },
+    {
+      "id": "gink-and-gasoline",
+      "name": "Gink & Gasoline",
+      "url": "https://www.ginkandgasoline.com/feed/",
+      "video": false
+    },
+    {
+      "id": "vfa-vic",
+      "name": "Victorian Fisheries Authority",
+      "url": "https://news.google.com/rss/search?q=site%3Avfa.vic.gov.au+when%3A60d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "victoria-fishing",
+      "name": "Victoria Fishing",
+      "url": "https://news.google.com/rss/search?q=%28fishing+OR+angler%29+%22Victoria%22+Australia+-%22Lake+Victoria%22+-Africa+-Kenya+-Uganda+-Tanzania+when%3A14d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "port-phillip-fishing",
+      "name": "Port Phillip Fishing",
+      "url": "https://news.google.com/rss/search?q=%22Port+Phillip+Bay%22+fishing+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "outdoor-life-fishing",
+      "name": "Outdoor Life Fishing",
+      "url": "https://news.google.com/rss/search?q=site%3Aoutdoorlife.com+fishing+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "field-stream-fishing",
+      "name": "Field & Stream Fishing",
+      "url": "https://news.google.com/rss/search?q=site%3Afieldandstream.com+fishing+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "in-fisherman",
+      "name": "In-Fisherman",
+      "url": "https://news.google.com/rss/search?q=site%3Ain-fisherman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fly-fisherman",
+      "name": "Fly Fisherman",
+      "url": "https://news.google.com/rss/search?q=site%3Aflyfisherman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "midcurrent",
+      "name": "MidCurrent",
+      "url": "https://news.google.com/rss/search?q=site%3Amidcurrent.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bassmaster",
+      "name": "Bassmaster",
+      "url": "https://news.google.com/rss/search?q=site%3Abassmaster.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "florida-sportsman",
+      "name": "Florida Sportsman",
+      "url": "https://news.google.com/rss/search?q=site%3Afloridasportsman.com+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "marlin-magazine",
+      "name": "Marlin",
+      "url": "https://news.google.com/rss/search?q=site%3Amarlinmag.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fishing-knots",
+      "name": "Fishing Knots & Rigging",
+      "url": "https://news.google.com/rss/search?q=site%3Asaltstrong.com+%28knot+OR+rig+OR+rigging%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bbc-africa",
+      "name": "BBC Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "video": false
+    },
+    {
+      "id": "premium-times",
+      "name": "Premium Times",
+      "url": "https://www.premiumtimesng.com/feed/",
+      "video": false
+    },
+    {
+      "id": "bbc-latin-america",
+      "name": "BBC Latin America",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "video": false
+    },
+    {
+      "id": "folha",
+      "name": "Folha de S.Paulo",
+      "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+      "video": false
+    },
+    {
+      "id": "oglobo",
+      "name": "O Globo",
+      "url": "https://oglobo.globo.com/rss/oglobo/",
+      "video": false
+    },
+    {
+      "id": "clarin",
+      "name": "Clarín",
+      "url": "https://www.clarin.com/rss/lo-ultimo/",
+      "video": false
+    },
+    {
+      "id": "lanacion",
+      "name": "La Nación",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
+      "video": false
+    },
+    {
+      "id": "spiegel",
+      "name": "Der Spiegel International",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "video": false
+    },
+    {
+      "id": "zeit",
+      "name": "Die Zeit",
+      "url": "https://newsfeed.zeit.de/index",
+      "video": false
+    },
+    {
+      "id": "corriere",
+      "name": "Corriere della Sera",
+      "url": "https://xml2.corriereobjects.it/rss/homepage.xml",
+      "video": false
+    },
+    {
+      "id": "repubblica",
+      "name": "la Repubblica",
+      "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
+      "video": false
+    },
+    {
+      "id": "elmundo",
+      "name": "El Mundo",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+      "video": false
+    },
+    {
+      "id": "politico-eu",
+      "name": "Politico Europe",
+      "url": "https://www.politico.eu/feed/",
+      "video": false
+    },
+    {
+      "id": "euobserver",
+      "name": "EUobserver",
+      "url": "https://euobserver.com/rss",
+      "video": false
+    },
+    {
+      "id": "yonhap",
+      "name": "Yonhap News",
+      "url": "https://en.yna.co.kr/RSS/news.xml",
+      "video": false
+    },
+    {
+      "id": "philstar",
+      "name": "The Philippine Star",
+      "url": "https://www.philstar.com/rss/headlines",
+      "video": false
+    },
+    {
+      "id": "the-diplomat",
+      "name": "The Diplomat",
+      "url": "https://thediplomat.com/feed/",
+      "video": false
+    },
+    {
+      "id": "rnz",
+      "name": "RNZ",
+      "url": "https://www.rnz.co.nz/rss/news.xml",
+      "video": false
+    },
+    {
+      "id": "ndtv",
+      "name": "NDTV",
+      "url": "https://feeds.feedburner.com/ndtvnews-top-stories",
+      "video": false
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "url": "https://www.livemint.com/rss/news",
+      "video": false
+    },
+    {
+      "id": "business-standard",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "video": false
+    },
+    {
+      "id": "examiner",
+      "name": "The Examiner",
+      "url": "https://www.examiner.com.au/rss.xml",
+      "video": false
+    },
+    {
+      "id": "the-nightly",
+      "name": "The Nightly",
+      "url": "https://thenightly.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "yt-abc-news",
+      "name": "ABC News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBi2mrWuNuyYy4gbM6fU18Q",
+      "video": true
+    },
+    {
+      "id": "yt-bbc-news",
+      "name": "BBC News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA",
+      "video": true
+    },
+    {
+      "id": "yt-aljazeera",
+      "name": "Al Jazeera English",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "video": true
+    },
+    {
+      "id": "yt-dw-news",
+      "name": "DW News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg",
+      "video": true
+    },
+    {
+      "id": "yt-sky-news",
+      "name": "Sky News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoMdktPbSTixAyNGwb-UYkQ",
+      "video": true
+    },
+    {
+      "id": "yt-france24",
+      "name": "France 24 English",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "video": true
+    },
+    {
+      "id": "yt-pbs",
+      "name": "PBS NewsHour",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ZFN9Tx6xh-skXCuRHCDpQ",
+      "video": true
+    },
+    {
+      "id": "yt-cbs-news",
+      "name": "CBS News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8p1vwvWtl6T73JiExfWs1g",
+      "video": true
+    },
+    {
+      "id": "yt-fox-news",
+      "name": "Fox News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXIJgqnII2ZOINSWNOGFThA",
+      "video": true
+    },
+    {
+      "id": "yt-reuters",
+      "name": "Reuters",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqUTb7kYRX8-EiaN3XFrSQ",
+      "video": true
+    },
+    {
+      "id": "yt-bloomberg",
+      "name": "Bloomberg Television",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg",
+      "video": true
+    },
+    {
+      "id": "yt-guardian",
+      "name": "The Guardian",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHpw8xwDNhU9gdohEcJu4aA",
+      "video": true
+    },
+    {
+      "id": "yt-astro-awani",
+      "name": "Astro Awani",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5dYmq91e5_g54krpO06NJw",
+      "video": true
+    },
+    {
+      "id": "yt-abc-au",
+      "name": "ABC News In-depth",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxcrzzhQDj5zKJbXfIscCtg",
+      "video": true
+    },
+    {
+      "id": "chortle",
+      "name": "Chortle",
+      "url": "https://www.chortle.co.uk/rss/",
+      "video": false
+    },
+    {
+      "id": "british-comedy-news",
+      "name": "British Comedy Guide",
+      "url": "http://feeds.feedburner.com/BritishComedyNews",
+      "video": false
+    },
+    {
+      "id": "laughing-squid",
+      "name": "Laughing Squid",
+      "url": "https://laughingsquid.com/feed/",
+      "video": false
+    },
+    {
+      "id": "comedy-bureau",
+      "name": "The Comedy Bureau",
+      "url": "https://thecomedybureau.com/feed/",
+      "video": false
+    },
+    {
+      "id": "hard-times",
+      "name": "The Hard Times",
+      "url": "https://thehardtimes.net/feed/",
+      "video": false
+    },
+    {
+      "id": "av-club-comedy",
+      "name": "The A.V. Club",
+      "url": "https://www.avclub.com/rss",
+      "video": false
+    },
+    {
+      "id": "yt-key-peele",
+      "name": "Key & Peele",
+      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGGr2yYc6y6QINtXVgc5BUw8qeb44dI48",
+      "video": true
+    },
+    {
+      "id": "yt-netflix-is-a-joke",
+      "name": "Netflix Is A Joke",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCObk_g1hQBy0RKKriVX_zOQ",
+      "video": true
+    },
+    {
+      "id": "yt-daily-show",
+      "name": "The Daily Show",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA",
+      "video": true
+    },
+    {
+      "id": "yt-last-week-tonight",
+      "name": "Last Week Tonight",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3XTzVzaHQEd30rQbuvCtTQ",
+      "video": true
+    },
+    {
+      "id": "yt-snl",
+      "name": "Saturday Night Live",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqFzWxSCi39LnW1JKFR3efg",
+      "video": true
+    },
+    {
+      "id": "yt-tonight-show",
+      "name": "The Tonight Show",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8-Th83bH_thdKZDJCrn88g",
+      "video": true
+    },
+    {
+      "id": "yt-kimmel",
+      "name": "Jimmy Kimmel Live",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa6vGFO9ty8v5KZJXQxdhaw",
+      "video": true
+    },
+    {
+      "id": "yt-colbert",
+      "name": "The Late Show",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClzCn8DxRSCuMFv_WfzkcrQ",
+      "video": true
+    },
+    {
+      "id": "yt-conan",
+      "name": "Conan O'Brien",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo3nWXH_6vVJ5-xbF3bKb3Q",
+      "video": true
+    },
+    {
+      "id": "yt-kill-tony",
+      "name": "Kill Tony",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwzCMiicL-hBUzyjWiJaseg",
+      "video": true
+    },
+    {
+      "id": "yt-theo-von",
+      "name": "Theo Von",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5AQEUAwCh1sGDvkQtkDWUQ",
+      "video": true
+    },
+    {
+      "id": "yt-dont-tell-comedy",
+      "name": "Don't Tell Comedy",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7MgijK9WL_EqCo1juUERwg",
+      "video": true
+    },
+    {
+      "id": "yt-dry-bar",
+      "name": "Dry Bar Comedy",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4VofsSdzu0voTu6SNthZ6Q",
+      "video": true
+    },
+    {
+      "id": "yt-just-for-laughs",
+      "name": "Just For Laughs",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl-pWe4vpuGyDLXMgsP8g0Q",
+      "video": true
+    },
+    {
+      "id": "yt-chaser",
+      "name": "The Chaser",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBINLc7_T9rMyMqA5ZWirrQ",
+      "video": true
+    },
+    {
+      "id": "yt-andrew-schulz",
+      "name": "Andrew Schulz",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkHzCjIJLyTrUSOohEdeMKQ",
+      "video": true
+    },
+    {
+      "id": "yt-tuesdays-stories",
+      "name": "Tuesdays with Stories",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsE74YJvPJpaquzTPMO8hAA",
+      "video": true
+    },
+    {
+      "id": "yt-sam-morril",
+      "name": "Sam Morril",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTrOYaMDI7QiPnRzwWdYK6Q",
+      "video": true
+    },
+    {
+      "id": "yt-tigerbelly",
+      "name": "TigerBelly",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy6x0awFEMtKC7TodkFaqMA",
+      "video": true
+    },
+    {
+      "id": "yt-bad-friends",
+      "name": "Bad Friends",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmuRHGhh-g0f9f5JiuW6dMw",
+      "video": true
+    },
+    {
+      "id": "yt-tom-segura",
+      "name": "Tom Segura",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuT0B27AxYqCPWMJixOOnMQ",
+      "video": true
+    },
+    {
+      "id": "yt-comedy-dynamics",
+      "name": "Comedy Dynamics",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDUhp92NhqVc0K3jSmWhgvA",
+      "video": true
+    },
+    {
+      "id": "yt-adam-friedland",
+      "name": "The Adam Friedland Show",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWc1pvqPfmnxWfkyk7ba-1g",
+      "video": true
+    },
+    {
+      "id": "yt-shxtsngigs",
+      "name": "ShxtsNGigs",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzUjeR-Wgr0_iyL_brgx3Fw",
+      "video": true
+    },
+    {
+      "id": "yt-max-amini",
+      "name": "Max Amini",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQTmZczX5kGRgaPIgpy6CyQ",
+      "video": true
+    },
+    {
+      "id": "yt-berita-mediacorp",
+      "name": "Berita Mediacorp",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUnNm_u4ibQrL4LvVsx9cYw",
+      "video": true
+    },
+    {
+      "id": "yt-tv3-tv9",
+      "name": "TV3 / TV9 Malaysia",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCduNupcztaN9sFrHV-fDIg",
+      "video": true
+    },
+    {
+      "id": "yt-astro-awani-video",
+      "name": "Astro Awani",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5dYmq91e5_g54krpO06NJw",
+      "video": true
+    },
+    {
+      "id": "yt-berita-harian",
+      "name": "Berita Harian",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoV8oT-GyqYSJkxzuAKG3Jw",
+      "video": true
+    },
+    {
+      "id": "yt-harian-metro",
+      "name": "Harian Metro",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC22UFqscznRcYicQUpmLTeg",
+      "video": true
+    },
+    {
+      "id": "yt-sinar-harian",
+      "name": "Sinar Harian",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY4WxCgJjIJghSQifLSs3yg",
+      "video": true
+    },
+    {
+      "id": "yt-kinitv",
+      "name": "KiniTV",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9ULnkwvyofZ_sWrzRpyvrg",
+      "video": true
+    },
+    {
+      "id": "yt-the-star-video",
+      "name": "The Star",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpWvshQVx1d7BqCsPnVuNIw",
+      "video": true
+    },
+    {
+      "id": "yt-kompas-tv",
+      "name": "Kompas TV",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCneA4BuveCEgJql1m7lwFag",
+      "video": true
+    },
+    {
+      "id": "yt-cnn-indonesia",
+      "name": "CNN Indonesia",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKII0Ml9S5wneKbHswmUrIQ",
+      "video": true
+    },
+    {
+      "id": "yt-metro-tv",
+      "name": "Metro TV",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkbPntO_8G2BF2HmLcrsZXA",
+      "video": true
+    },
+    {
+      "id": "yt-tvone",
+      "name": "tvOneNews",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCER4rvDnRBPr_ncYW4UCZjg",
+      "video": true
+    },
+    {
+      "id": "yt-sea-today",
+      "name": "SEA Today News",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtvpoTEsRrpBaNmj6jy9J9g",
+      "video": true
+    },
+    {
+      "id": "yt-sembang-oh-yeahh",
+      "name": "Sembang Oh Yeahh",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIqknfhjtw2FWHV4JJMXkNA",
+      "video": true
+    },
+    {
+      "id": "yt-kaupehal",
+      "name": "Kaupehal",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxx2MAj1FzPsYme8sBMA9oQ",
+      "video": true
+    },
+    {
+      "id": "yt-soutudeen",
+      "name": "Soutudeen",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC00BMAgvV7Vt6kQ4R7LZWTg",
+      "video": true
+    },
+    {
+      "id": "yt-okletsgo",
+      "name": "OKLETSGO",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdzF6j9f6MlxeHUqyBBBbWQ",
+      "video": true
+    },
+    {
+      "id": "yt-sembang-seram",
+      "name": "Sembang Seram",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtmFrRKIX82lc7Iqa5JSTGg",
+      "video": true
+    },
+    {
+      "id": "mag-economist",
+      "name": "The Economist",
+      "url": "https://www.economist.com/latest/rss.xml",
+      "video": false
+    },
+    {
+      "id": "mag-playboy",
+      "name": "Playboy",
+      "url": "https://playboy.substack.com/feed",
+      "video": false
+    },
+    {
+      "id": "mag-penthouse",
+      "name": "Penthouse",
+      "url": "https://penthouse.com/feed",
+      "video": false
+    },
+    {
+      "id": "mag-rolling-stone",
+      "name": "Rolling Stone",
+      "url": "https://www.rollingstone.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mag-pitchfork",
+      "name": "Pitchfork",
+      "url": "https://pitchfork.com/rss/news/",
+      "video": false
+    },
+    {
+      "id": "mag-nme",
+      "name": "NME",
+      "url": "https://www.nme.com/feed",
+      "video": false
+    },
+    {
+      "id": "mag-maxim",
+      "name": "Maxim",
+      "url": "https://www.maxim.com/feed",
+      "video": false
+    },
+    {
+      "id": "mag-time",
+      "name": "TIME",
+      "url": "https://time.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mag-wired",
+      "name": "WIRED",
+      "url": "https://www.wired.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-new-yorker",
+      "name": "The New Yorker",
+      "url": "https://www.newyorker.com/feed/everything",
+      "video": false
+    },
+    {
+      "id": "mag-vanity-fair",
+      "name": "Vanity Fair",
+      "url": "https://www.vanityfair.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-vogue",
+      "name": "Vogue",
+      "url": "https://www.vogue.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-gq",
+      "name": "GQ",
+      "url": "https://www.gq.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-cosmopolitan",
+      "name": "Cosmopolitan",
+      "url": "https://www.cosmopolitan.com/rss/",
+      "video": false
+    },
+    {
+      "id": "mag-mens-health",
+      "name": "Men's Health",
+      "url": "https://www.menshealth.com/rss/",
+      "video": false
+    },
+    {
+      "id": "mag-popular-mechanics",
+      "name": "Popular Mechanics",
+      "url": "https://www.popularmechanics.com/rss/",
+      "video": false
+    },
+    {
+      "id": "mag-billboard",
+      "name": "Billboard",
+      "url": "https://www.billboard.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mag-bon-appetit",
+      "name": "Bon Appétit",
+      "url": "https://www.bonappetit.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-epicurious",
+      "name": "Epicurious",
+      "url": "https://www.epicurious.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "mag-xxl",
+      "name": "XXL",
+      "url": "https://www.xxlmag.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mag-the-source",
+      "name": "The Source",
+      "url": "https://thesource.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mag-national-geographic",
+      "name": "National Geographic",
+      "url": "https://news.google.com/rss/search?q=site%3Anationalgeographic.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-readers-digest",
+      "name": "Reader's Digest",
+      "url": "https://news.google.com/rss/search?q=site%3Ard.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-newsweek",
+      "name": "Newsweek",
+      "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-atlantic",
+      "name": "The Atlantic",
+      "url": "https://news.google.com/rss/search?q=site%3Atheatlantic.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-smithsonian",
+      "name": "Smithsonian",
+      "url": "https://news.google.com/rss/search?q=site%3Asmithsonianmag.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-new-york",
+      "name": "New York Magazine",
+      "url": "https://news.google.com/rss/search?q=site%3Anymag.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-the-cut",
+      "name": "The Cut",
+      "url": "https://news.google.com/rss/search?q=site%3Athecut.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-vulture",
+      "name": "Vulture",
+      "url": "https://news.google.com/rss/search?q=site%3Avulture.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-food-wine",
+      "name": "Food & Wine",
+      "url": "https://news.google.com/rss/search?q=site%3Afoodandwine.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-serious-eats",
+      "name": "Serious Eats",
+      "url": "https://news.google.com/rss/search?q=site%3Aseriouseats.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-allrecipes",
+      "name": "Allrecipes",
+      "url": "https://news.google.com/rss/search?q=site%3Aallrecipes.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-delish",
+      "name": "Delish",
+      "url": "https://news.google.com/rss/search?q=site%3Adelish.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-complex",
+      "name": "Complex",
+      "url": "https://news.google.com/rss/search?q=site%3Acomplex.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-hotnewhiphop",
+      "name": "HotNewHipHop",
+      "url": "https://news.google.com/rss/search?q=site%3Ahotnewhiphop.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-esquire",
+      "name": "Esquire",
+      "url": "https://news.google.com/rss/search?q=site%3Aesquire.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-harpers-bazaar",
+      "name": "Harper's Bazaar",
+      "url": "https://news.google.com/rss/search?q=site%3Aharpersbazaar.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mag-runners-world",
+      "name": "Runner's World",
+      "url": "https://news.google.com/rss/search?q=site%3Arunnersworld.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "hodinkee",
+      "name": "HODINKEE",
+      "url": "https://www.hodinkee.com/articles.rss",
+      "video": false
+    },
+    {
+      "id": "monochrome",
+      "name": "Monochrome Watches",
+      "url": "https://monochrome-watches.com/feed/",
+      "video": false
+    },
+    {
+      "id": "fratello",
+      "name": "Fratello Watches",
+      "url": "https://www.fratellowatches.com/feed/",
+      "video": false
+    },
+    {
+      "id": "ablogtowatch",
+      "name": "aBlogtoWatch",
+      "url": "https://www.ablogtowatch.com/feed/",
+      "video": false
+    },
+    {
+      "id": "time-and-tide",
+      "name": "Time+Tide Watches",
+      "url": "https://timeandtidewatches.com/feed/",
+      "video": false
+    },
+    {
+      "id": "sjx-watches",
+      "name": "SJX Watches",
+      "url": "https://watchesbysjx.com/feed/",
+      "video": false
+    },
+    {
+      "id": "quill-and-pad",
+      "name": "Quill & Pad",
+      "url": "https://quillandpad.com/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-watch",
+      "name": "Revolution Watch",
+      "url": "https://revolutionwatch.com/feed/",
+      "video": false
+    },
+    {
+      "id": "worn-and-wound",
+      "name": "Worn & Wound",
+      "url": "https://wornandwound.com/feed/",
+      "video": false
+    },
+    {
+      "id": "rolex-news",
+      "name": "Rolex News",
+      "url": "https://news.google.com/rss/search?q=Rolex+watch+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "grand-seiko-news",
+      "name": "Grand Seiko News",
+      "url": "https://news.google.com/rss/search?q=%22Grand+Seiko%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "watch-brands-news",
+      "name": "Watch Brands",
+      "url": "https://news.google.com/rss/search?q=%28Omega+OR+%22Patek+Philippe%22+OR+%22Audemars+Piguet%22+OR+%22Vacheron+Constantin%22+OR+Tudor+OR+Breitling+OR+%22TAG+Heuer%22%29+watches+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "seiko-citizen-casio-news",
+      "name": "Seiko / Citizen / Casio",
+      "url": "https://news.google.com/rss/search?q=%28Seiko+OR+Citizen+OR+Casio+OR+%22G-Shock%22%29+watch+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "watch-auctions",
+      "name": "Watch Auctions",
+      "url": "https://news.google.com/rss/search?q=watch+auction+Phillips+Christie+Sotheby+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "deadline-film",
+      "name": "Deadline",
+      "url": "https://deadline.com/feed/",
+      "video": false
+    },
+    {
+      "id": "slashfilm",
+      "name": "SlashFilm",
+      "url": "https://www.slashfilm.com/feed/",
+      "video": false
+    },
+    {
+      "id": "the-playlist",
+      "name": "The Playlist",
+      "url": "https://theplaylist.net/feed/",
+      "video": false
+    },
+    {
+      "id": "firstshowing",
+      "name": "FirstShowing",
+      "url": "https://www.firstshowing.net/feed/",
+      "video": false
+    },
+    {
+      "id": "rogerebert",
+      "name": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/feed",
+      "video": false
+    },
+    {
+      "id": "film-stage",
+      "name": "The Film Stage",
+      "url": "https://thefilmstage.com/feed/",
+      "video": false
+    },
+    {
+      "id": "bloody-disgusting",
+      "name": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/feed/",
+      "video": false
+    },
+    {
+      "id": "consequence",
+      "name": "Consequence",
+      "url": "https://consequence.net/feed/",
+      "video": false
+    },
+    {
+      "id": "stereogum",
+      "name": "Stereogum",
+      "url": "https://www.stereogum.com/feed/",
+      "video": false
+    },
+    {
+      "id": "diy-mag",
+      "name": "DIY",
+      "url": "https://diymag.com/feed",
+      "video": false
+    },
+    {
+      "id": "line-of-best-fit",
+      "name": "The Line of Best Fit",
+      "url": "https://www.thelineofbestfit.com/feed",
+      "video": false
+    },
+    {
+      "id": "djmag",
+      "name": "DJ Mag",
+      "url": "https://djmag.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "quietus",
+      "name": "The Quietus",
+      "url": "https://thequietus.com/feed",
+      "video": false
+    },
+    {
+      "id": "brooklynvegan",
+      "name": "BrooklynVegan",
+      "url": "https://www.brooklynvegan.com/feed/",
+      "video": false
+    },
+    {
+      "id": "clash-music",
+      "name": "Clash",
+      "url": "https://www.clashmusic.com/feed/",
+      "video": false
+    },
+    {
+      "id": "musicomh",
+      "name": "musicOMH",
+      "url": "https://www.musicomh.com/feed",
+      "video": false
+    },
+    {
+      "id": "npr-music",
+      "name": "NPR Music",
+      "url": "https://feeds.npr.org/1039/rss.xml",
+      "video": false
+    },
+    {
+      "id": "motor1",
+      "name": "Motor1",
+      "url": "https://www.motor1.com/rss/news/all/",
+      "video": false
+    },
+    {
+      "id": "car-and-driver",
+      "name": "Car and Driver",
+      "url": "https://www.caranddriver.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "road-and-track",
+      "name": "Road & Track",
+      "url": "https://www.roadandtrack.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "autocar",
+      "name": "Autocar",
+      "url": "https://www.autocar.co.uk/rss",
+      "video": false
+    },
+    {
+      "id": "carscoops",
+      "name": "Carscoops",
+      "url": "https://www.carscoops.com/feed/",
+      "video": false
+    },
+    {
+      "id": "jalopnik",
+      "name": "Jalopnik",
+      "url": "https://jalopnik.com/rss",
+      "video": false
+    },
+    {
+      "id": "carexpert",
+      "name": "CarExpert",
+      "url": "https://www.carexpert.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "drive-au",
+      "name": "Drive",
+      "url": "https://news.google.com/rss/search?q=site%3Adrive.com.au+when%3A30d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "top-gear",
+      "name": "Top Gear",
+      "url": "https://news.google.com/rss/search?q=site%3Atopgear.com+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "robbreport-cars",
+      "name": "Robb Report Cars",
+      "url": "https://news.google.com/rss/search?q=site%3Arobbreport.com+cars+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "robbreport",
+      "name": "Robb Report",
+      "url": "https://robbreport.com/feed/",
+      "video": false
+    },
+    {
+      "id": "gq",
+      "name": "GQ",
+      "url": "https://www.gq.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "esquire",
+      "name": "Esquire",
+      "url": "https://www.esquire.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "luxury-daily",
+      "name": "Luxury Daily",
+      "url": "https://www.luxurydaily.com/feed/",
+      "video": false
+    },
+    {
+      "id": "fashionbeans",
+      "name": "FashionBeans",
+      "url": "https://www.fashionbeans.com/feed/",
+      "video": false
+    },
+    {
+      "id": "the-manual",
+      "name": "The Manual",
+      "url": "https://www.themanual.com/feed/",
+      "video": false
+    },
+    {
+      "id": "ape-to-gentleman",
+      "name": "Ape to Gentleman",
+      "url": "https://www.apetogentleman.com/feed/",
+      "video": false
+    },
+    {
+      "id": "monocle",
+      "name": "Monocle",
+      "url": "https://monocle.com/feed/",
+      "video": false
+    },
+    {
+      "id": "vogue",
+      "name": "Vogue",
+      "url": "https://www.vogue.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "elle",
+      "name": "Elle",
+      "url": "https://www.elle.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "harpers-bazaar",
+      "name": "Harper's Bazaar",
+      "url": "https://www.harpersbazaar.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "wwd",
+      "name": "WWD",
+      "url": "https://wwd.com/feed/",
+      "video": false
+    },
+    {
+      "id": "fashionista",
+      "name": "Fashionista",
+      "url": "https://fashionista.com/.rss/full/",
+      "video": false
+    },
+    {
+      "id": "now-smell-this",
+      "name": "Now Smell This",
+      "url": "https://www.nstperfume.com/feed/",
+      "video": false
+    },
+    {
+      "id": "cafleurebon",
+      "name": "ÇaFleureBon",
+      "url": "https://cafleurebon.com/feed/",
+      "video": false
+    },
+    {
+      "id": "australian-perfume-junkies",
+      "name": "Australian Perfume Junkies",
+      "url": "https://australianperfumejunkies.com/feed/",
+      "video": false
+    },
+    {
+      "id": "perfume-society",
+      "name": "The Perfume Society",
+      "url": "https://perfumesociety.org/feed/",
+      "video": false
+    },
+    {
+      "id": "fragrantica",
+      "name": "Fragrantica",
+      "url": "https://news.google.com/rss/search?q=site%3Afragrantica.com+when%3A180d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ign",
+      "name": "IGN",
+      "url": "https://feeds.ign.com/ign/all",
+      "video": false
+    },
+    {
+      "id": "gamespot",
+      "name": "GameSpot",
+      "url": "https://www.gamespot.com/feeds/mashup/",
+      "video": false
+    },
+    {
+      "id": "eurogamer",
+      "name": "Eurogamer",
+      "url": "https://www.eurogamer.net/feed",
+      "video": false
+    },
+    {
+      "id": "pc-gamer",
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/rss/",
+      "video": false
+    },
+    {
+      "id": "rock-paper-shotgun",
+      "name": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/feed",
+      "video": false
+    },
+    {
+      "id": "kotaku",
+      "name": "Kotaku",
+      "url": "https://kotaku.com/rss",
+      "video": false
+    },
+    {
+      "id": "push-square",
+      "name": "Push Square",
+      "url": "https://www.pushsquare.com/feeds/latest",
+      "video": false
+    },
+    {
+      "id": "nintendo-life",
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/feeds/latest",
+      "video": false
+    },
+    {
+      "id": "pure-xbox",
+      "name": "Pure Xbox",
+      "url": "https://www.purexbox.com/feeds/latest",
+      "video": false
+    },
+    {
+      "id": "gamesradar",
+      "name": "GamesRadar+",
+      "url": "https://www.gamesradar.com/rss/",
+      "video": false
+    },
+    {
+      "id": "destructoid",
+      "name": "Destructoid",
+      "url": "https://www.destructoid.com/feed/",
+      "video": false
+    },
+    {
+      "id": "pcgamesn",
+      "name": "PCGamesN",
+      "url": "https://www.pcgamesn.com/feed",
+      "video": false
+    },
+    {
+      "id": "playstation-blog",
+      "name": "PlayStation Blog",
+      "url": "https://blog.playstation.com/feed/",
+      "video": false
+    },
+    {
+      "id": "powerpyx",
+      "name": "PowerPyx Guides",
+      "url": "https://www.powerpyx.com/feed/",
+      "video": false
+    },
+    {
+      "id": "yt-premier-league",
+      "name": "Premier League",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCG5qGWdu8nIRZqJ_GgDwQ-w",
+      "video": true
+    },
+    {
+      "id": "yt-sky-football",
+      "name": "Sky Sports Football",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7wY7MRDSygp63HIEfdQZA",
+      "video": true
+    },
+    {
+      "id": "yt-uefa",
+      "name": "UEFA",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyGa1YEx9ST66rYrJTGIKOw",
+      "video": true
+    },
+    {
+      "id": "yt-england-rugby",
+      "name": "England Rugby",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmi7CahP3G3YySOAFOfSnkw",
+      "video": true
+    },
+    {
+      "id": "yt-world-rugby",
+      "name": "World Rugby",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCE28rwYoaV7jvU6GVzdu_GQ",
+      "video": true
+    },
+    {
+      "id": "yt-six-nations",
+      "name": "Six Nations Rugby",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL5bAcVfbxSAs-UM5f5ncWg",
+      "video": true
+    },
+    {
+      "id": "yt-nrl",
+      "name": "NRL",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC33-OkQ6VCYk8xtml8Pk4-g",
+      "video": true
+    },
+    {
+      "id": "yt-nba",
+      "name": "NBA",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWJ2lWNubArHWmf3FIHbfcQ",
+      "video": true
+    },
+    {
+      "id": "yt-azhar-idrus",
+      "name": "Ustaz Azhar Idrus",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-eO7wPzP75WCJCh-LT5P3Q",
+      "video": true
+    },
+    {
+      "id": "yt-abdullah-khairi",
+      "name": "Ustaz Abdullah Khairi",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEPQDHNwR7Pth5Ws_rSMfuA",
+      "video": true
+    },
+    {
+      "id": "yt-kazim-elias",
+      "name": "Ustaz Kazim Elias",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNuizkr79y3O1_ELhnsFWWQ",
+      "video": true
+    },
+    {
+      "id": "yt-lafaz-kazim",
+      "name": "Lafaz Official",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVqwPigbVIwMq0it3FbsXrA",
+      "video": true
+    },
+    {
+      "id": "yt-wadi-annuar",
+      "name": "Ustaz Wadi Annuar",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC41vq0x5VtCwExj8zz6tCEg",
+      "video": true
+    },
+    {
+      "id": "yt-asma-harun",
+      "name": "Ustazah Asma' Harun",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfeRaGWBDwD6fXGxfA2aCyw",
+      "video": true
+    },
+    {
+      "id": "yt-hanan-attaki",
+      "name": "Hanan Attaki",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIm0qD-5Yk38NM6KuQvfjfQ",
+      "video": true
+    },
+    {
+      "id": "pbs-newshour",
+      "name": "PBS NewsHour",
+      "url": "https://news.google.com/rss/search?q=site%3Apbs.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "newsnation",
+      "name": "NewsNation",
+      "url": "https://news.google.com/rss/search?q=site%3Anewsnationnow.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "semafor",
+      "name": "Semafor",
+      "url": "https://news.google.com/rss/search?q=site%3Asemafor.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "propublica",
+      "name": "ProPublica",
+      "url": "https://news.google.com/rss/search?q=site%3Apropublica.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "url": "https://news.google.com/rss/search?q=site%3Anypost.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "yahoo-news",
+      "name": "Yahoo News",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.yahoo.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "kff-health",
+      "name": "KFF Health News",
+      "url": "https://news.google.com/rss/search?q=site%3Akffhealthnews.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "who-news",
+      "name": "WHO",
+      "url": "https://news.google.com/rss/search?q=site%3Awho.int&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medical-xpress",
+      "name": "Medical Xpress",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalxpress.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "news-medical",
+      "name": "News-Medical",
+      "url": "https://news.google.com/rss/search?q=site%3Anews-medical.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline",
+      "name": "Healthline",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "un-news",
+      "name": "UN News",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.un.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "rfi",
+      "name": "RFI",
+      "url": "https://news.google.com/rss/search?q=site%3Arfi.fr&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "rte",
+      "name": "RTÉ News",
+      "url": "https://news.google.com/rss/search?q=site%3Arte.ie&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "url": "https://news.google.com/rss/search?q=site%3Atheconversation.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "url": "https://news.google.com/rss/search?q=site%3Atheregister.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "zdnet",
+      "name": "ZDNET",
+      "url": "https://news.google.com/rss/search?q=site%3Azdnet.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cnet",
+      "name": "CNET",
+      "url": "https://news.google.com/rss/search?q=site%3Acnet.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "url": "https://news.google.com/rss/search?q=site%3Aandroidauthority.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "benzinga",
+      "name": "Benzinga",
+      "url": "https://news.google.com/rss/search?q=site%3Abenzinga.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "investing-com",
+      "name": "Investing.com",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvesting.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fox-business",
+      "name": "Fox Business",
+      "url": "https://news.google.com/rss/search?q=site%3Afoxbusiness.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "sky-sports",
+      "name": "Sky Sports",
+      "url": "https://news.google.com/rss/search?q=site%3Askysports.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "sporting-news",
+      "name": "Sporting News",
+      "url": "https://news.google.com/rss/search?q=site%3Asportingnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "yardbarker",
+      "name": "Yardbarker",
+      "url": "https://news.google.com/rss/search?q=site%3Ayardbarker.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "yahoo-sports",
+      "name": "Yahoo Sports",
+      "url": "https://news.google.com/rss/search?q=site%3Asports.yahoo.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta Magazine",
+      "url": "https://news.google.com/rss/search?q=site%3Aquantamagazine.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "science-news",
+      "name": "Science News",
+      "url": "https://news.google.com/rss/search?q=site%3Asciencenews.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "sciencealert",
+      "name": "ScienceAlert",
+      "url": "https://news.google.com/rss/search?q=site%3Asciencealert.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian",
+      "url": "https://news.google.com/rss/search?q=site%3Asmithsonianmag.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "phys-org",
+      "name": "Phys.org",
+      "url": "https://news.google.com/rss/search?q=site%3Aphys.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "new-atlas",
+      "name": "New Atlas",
+      "url": "https://news.google.com/rss/search?q=site%3Anewatlas.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "earth-com",
+      "name": "Earth.com",
+      "url": "https://news.google.com/rss/search?q=site%3Aearth.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "africanews",
+      "name": "Africanews",
+      "url": "https://news.google.com/rss/search?q=site%3Aafricanews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "url": "https://news.google.com/rss/search?q=site%3Adawn.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "geo-news",
+      "name": "Geo News",
+      "url": "https://news.google.com/rss/search?q=site%3Ageo.tv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "express-tribune",
+      "name": "The Express Tribune",
+      "url": "https://news.google.com/rss/search?q=site%3Atribune.com.pk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "punch",
+      "name": "Punch",
+      "url": "https://news.google.com/rss/search?q=site%3Apunchng.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "url": "https://news.google.com/rss/search?q=site%3Avanguardngr.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "channels-tv",
+      "name": "Channels TV",
+      "url": "https://news.google.com/rss/search?q=site%3Achannelstv.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "rappler",
+      "name": "Rappler",
+      "url": "https://news.google.com/rss/search?q=site%3Arappler.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "gma-news",
+      "name": "GMA News",
+      "url": "https://news.google.com/rss/search?q=site%3Agmanetwork.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "daily-maverick",
+      "name": "Daily Maverick",
+      "url": "https://news.google.com/rss/search?q=site%3Adailymaverick.co.za&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "iol",
+      "name": "IOL",
+      "url": "https://news.google.com/rss/search?q=site%3Aiol.co.za&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "thejournal-ie",
+      "name": "TheJournal.ie",
+      "url": "https://news.google.com/rss/search?q=site%3Athejournal.ie&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "1news",
+      "name": "1News",
+      "url": "https://news.google.com/rss/search?q=site%3A1news.co.nz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "stuff",
+      "name": "Stuff",
+      "url": "https://news.google.com/rss/search?q=site%3Astuff.co.nz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "antara",
+      "name": "Antara",
+      "url": "https://news.google.com/rss/search?q=site%3Aantaranews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "detik",
+      "name": "detikNews",
+      "url": "https://news.google.com/rss/search?q=site%3Adetik.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "khaosod",
+      "name": "Khaosod English",
+      "url": "https://news.google.com/rss/search?q=site%3Akhaosodenglish.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "thaiger",
+      "name": "The Thaiger",
+      "url": "https://news.google.com/rss/search?q=site%3Athethaiger.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "vnexpress",
+      "name": "VnExpress International",
+      "url": "https://news.google.com/rss/search?q=site%3Ae.vnexpress.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "tuoi-tre",
+      "name": "Tuoi Tre News",
+      "url": "https://news.google.com/rss/search?q=site%3Atuoitrenews.vn&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mainichi",
+      "name": "Mainichi",
+      "url": "https://news.google.com/rss/search?q=site%3Amainichi.jp&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nippon",
+      "name": "Nippon.com",
+      "url": "https://news.google.com/rss/search?q=site%3Anippon.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "korea-times",
+      "name": "The Korea Times",
+      "url": "https://news.google.com/rss/search?q=site%3Akoreatimes.co.kr&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "hkfp",
+      "name": "Hong Kong Free Press",
+      "url": "https://news.google.com/rss/search?q=site%3Ahongkongfp.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "rthk",
+      "name": "RTHK",
+      "url": "https://news.google.com/rss/search?q=site%3Arthk.hk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "dutchnews",
+      "name": "DutchNews",
+      "url": "https://news.google.com/rss/search?q=site%3Adutchnews.nl&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nltimes",
+      "name": "NL Times",
+      "url": "https://news.google.com/rss/search?q=site%3Anltimes.nl&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "g1",
+      "name": "g1",
+      "url": "https://news.google.com/rss/search?q=site%3Ag1.globo.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mexico-news-daily",
+      "name": "Mexico News Daily",
+      "url": "https://news.google.com/rss/search?q=site%3Amexiconewsdaily.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "kyiv-independent",
+      "name": "Kyiv Independent",
+      "url": "https://news.google.com/rss/search?q=site%3Akyivindependent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "investinglive",
+      "name": "investingLive",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvestinglive.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "techradar",
+      "name": "TechRadar",
+      "url": "https://news.google.com/rss/search?q=site%3Atechradar.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cbs-moneywatch",
+      "name": "CBS MoneyWatch",
+      "url": "https://news.google.com/rss/search?q=site%3Acbsnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "malay-mail",
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-entertainment",
+      "name": "BBC Entertainment & Arts",
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+      "video": false
+    },
+    {
+      "id": "npr-culture",
+      "name": "NPR Culture",
+      "url": "https://www.npr.org/rss/rss.php?id=1008",
+      "video": false
+    },
+    {
+      "id": "toms-hardware",
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/feeds/all",
+      "video": false
+    },
+    {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/feed/",
+      "video": false
+    },
+    {
+      "id": "macrumors",
+      "name": "MacRumors",
+      "url": "https://feeds.macrumors.com/MacRumors-All",
+      "video": false
+    },
+    {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "url": "https://lifehacker.com/rss",
+      "video": false
+    },
+    {
+      "id": "rest-of-world",
+      "name": "Rest of World",
+      "url": "https://restofworld.org/feed/",
+      "video": false
+    },
+    {
+      "id": "live-science",
+      "name": "Live Science",
+      "url": "https://www.livescience.com/feeds/all",
+      "video": false
+    },
+    {
+      "id": "inside-climate-news",
+      "name": "Inside Climate News",
+      "url": "https://insideclimatenews.org/feed/",
+      "video": false
+    },
+    {
+      "id": "grist",
+      "name": "Grist",
+      "url": "https://grist.org/feed/",
+      "video": false
+    },
+    {
+      "id": "deadline",
+      "name": "Deadline",
+      "url": "https://deadline.com/feed/",
+      "video": false
+    },
+    {
+      "id": "indiewire",
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/feed/",
+      "video": false
+    },
+    {
+      "id": "nme",
+      "name": "NME",
+      "url": "https://www.nme.com/feed",
+      "video": false
+    },
+    {
+      "id": "pitchfork",
+      "name": "Pitchfork",
+      "url": "https://pitchfork.com/rss/news/",
+      "video": false
+    },
+    {
+      "id": "av-club",
+      "name": "The A.V. Club",
+      "url": "https://www.avclub.com/rss",
+      "video": false
+    },
+    {
+      "id": "bon-appetit",
+      "name": "Bon Appétit",
+      "url": "https://www.bonappetit.com/feed/rss",
+      "video": false
+    },
+    {
+      "id": "nhs-england",
+      "name": "NHS England",
+      "url": "https://www.england.nhs.uk/feed/",
+      "video": false
+    },
+    {
+      "id": "texas-tribune",
+      "name": "The Texas Tribune",
+      "url": "https://www.texastribune.org/feeds/main/",
+      "video": false
+    },
+    {
+      "id": "calmatters",
+      "name": "CalMatters",
+      "url": "https://calmatters.org/feed/",
+      "video": false
+    },
+    {
+      "id": "civil-beat",
+      "name": "Honolulu Civil Beat",
+      "url": "https://www.civilbeat.org/feed/",
+      "video": false
+    },
+    {
+      "id": "svt-nyheter",
+      "name": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/rss.xml",
+      "video": false
+    },
+    {
+      "id": "nrk",
+      "name": "NRK",
+      "url": "https://www.nrk.no/toppsaker.rss",
+      "video": false
+    },
+    {
+      "id": "nos",
+      "name": "NOS",
+      "url": "https://feeds.nos.nl/nosnieuwsalgemeen",
+      "video": false
+    },
+    {
+      "id": "err-news",
+      "name": "ERR News",
+      "url": "https://news.err.ee/rss",
+      "video": false
+    },
+    {
+      "id": "lsm",
+      "name": "LSM",
+      "url": "https://www.lsm.lv/rss/",
+      "video": false
+    },
+    {
+      "id": "rtp-noticias",
+      "name": "RTP Notícias",
+      "url": "https://www.rtp.pt/noticias/rss",
+      "video": false
+    },
+    {
+      "id": "orf",
+      "name": "ORF",
+      "url": "https://rss.orf.at/news.xml",
+      "video": false
+    },
+    {
+      "id": "tagesschau",
+      "name": "Tagesschau",
+      "url": "https://news.google.com/rss/search?q=site%3Atagesschau.de&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "zdfheute",
+      "name": "ZDFheute",
+      "url": "https://news.google.com/rss/search?q=site%3Azdf.de&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "ert-news",
+      "name": "ERT News",
+      "url": "https://www.ertnews.gr/feed/",
+      "video": false
+    },
+    {
+      "id": "franceinfo",
+      "name": "Franceinfo",
+      "url": "https://www.francetvinfo.fr/titres.rss",
+      "video": false
+    },
+    {
+      "id": "sabc-news",
+      "name": "SABC News",
+      "url": "https://news.google.com/rss/search?q=site%3Asabcnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "kbs-world",
+      "name": "KBS World",
+      "url": "https://world.kbs.co.kr/rss/rss_news.htm?lang=e",
+      "video": false
+    },
+    {
+      "id": "voa-news",
+      "name": "Voice of America",
+      "url": "https://www.voanews.com/api/zq$omekvi_",
+      "video": false
+    },
+    {
+      "id": "rfa-news",
+      "name": "Radio Free Asia",
+      "url": "https://www.rfa.org/english/rss",
+      "video": false
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC 中文",
+      "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+      "video": false
+    },
+    {
+      "id": "dw-chinese",
+      "name": "DW 中文",
+      "url": "https://rss.dw.com/rdf/rss-chi-all",
+      "video": false
+    },
+    {
+      "id": "rfi-chinese",
+      "name": "RFI 中文",
+      "url": "https://www.rfi.fr/cn/rss",
+      "video": false
+    },
+    {
+      "id": "un-news-chinese",
+      "name": "联合国新闻",
+      "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml",
+      "video": false
+    },
+    {
+      "id": "rfa-chinese",
+      "name": "自由亚洲电台",
+      "url": "https://www.rfa.org/mandarin/rss",
+      "video": false
+    },
+    {
+      "id": "afl-official",
+      "name": "AFL",
+      "url": "https://www.afl.com.au/rss",
+      "video": false
+    },
+    {
+      "id": "espn-afl",
+      "name": "ESPN AFL",
+      "url": "https://www.espn.com/espn/rss/afl/news",
+      "video": false
+    },
+    {
+      "id": "zerohanger",
+      "name": "Zero Hanger",
+      "url": "https://www.zerohanger.com/feed/",
+      "video": false
+    },
+    {
+      "id": "guardian-afl",
+      "name": "The Guardian AFL",
+      "url": "https://news.google.com/rss/search?q=site%3Atheguardian.com%2Fsport%2Fafl&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fox-sports-afl",
+      "name": "Fox Sports AFL",
+      "url": "https://news.google.com/rss/search?q=site%3Afoxsports.com.au%2Fafl&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "sciencedaily-health",
+      "name": "ScienceDaily Health",
+      "url": "https://www.sciencedaily.com/rss/health_medicine.xml",
+      "video": false
+    },
+    {
+      "id": "diet-doctor",
+      "name": "Diet Doctor",
+      "url": "https://www.dietdoctor.com/feed",
+      "video": false
+    },
+    {
+      "id": "ruled-me",
+      "name": "Ruled.me",
+      "url": "https://www.ruled.me/feed/",
+      "video": false
+    },
+    {
+      "id": "perfect-keto",
+      "name": "Perfect Keto",
+      "url": "https://perfectketo.com/feed/",
+      "video": false
+    },
+    {
+      "id": "precision-nutrition",
+      "name": "Precision Nutrition",
+      "url": "https://www.precisionnutrition.com/feed",
+      "video": false
+    },
+    {
+      "id": "weight-loss-news",
+      "name": "Weight Loss News",
+      "url": "https://news.google.com/rss/search?q=weight+loss+breakthrough+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "keto-news",
+      "name": "Keto News",
+      "url": "https://news.google.com/rss/search?q=keto+diet+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "glp1-news",
+      "name": "GLP-1 & Obesity Drugs",
+      "url": "https://news.google.com/rss/search?q=GLP-1+weight+loss+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "obesity-news",
+      "name": "Obesity Treatment",
+      "url": "https://news.google.com/rss/search?q=obesity+treatment+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline-weight",
+      "name": "Healthline Weight Loss",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+weight+loss+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalnews-weight",
+      "name": "Medical News Today Weight Loss",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+weight+loss+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mental-health-news",
+      "name": "Mental Health News",
+      "url": "https://news.google.com/rss/search?q=mental+health+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "anxiety-therapy-news",
+      "name": "Anxiety & Therapy",
+      "url": "https://news.google.com/rss/search?q=anxiety+depression+therapy+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline-mental",
+      "name": "Healthline Mental Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalnews-mental",
+      "name": "Medical News Today Mental Health",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "verywellmind-mental",
+      "name": "Verywell Mind",
+      "url": "https://news.google.com/rss/search?q=site%3Averywellmind.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "psychologytoday-mental",
+      "name": "Psychology Today",
+      "url": "https://news.google.com/rss/search?q=site%3Apsychologytoday.com+mental+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "sexual-health-news",
+      "name": "Sexual Health News",
+      "url": "https://news.google.com/rss/search?q=sexual+health+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline-sexual",
+      "name": "Healthline Sexual Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalnews-sexual",
+      "name": "Medical News Today Sexual Health",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "plannedparenthood-sexual",
+      "name": "Planned Parenthood",
+      "url": "https://news.google.com/rss/search?q=site%3Aplannedparenthood.org+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mens-health",
+      "name": "Men's Health",
+      "url": "https://www.menshealth.com/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "mens-health-uk",
+      "name": "Men's Health UK",
+      "url": "https://www.menshealth.com/uk/rss/all.xml/",
+      "video": false
+    },
+    {
+      "id": "men-health-news",
+      "name": "Men's Health News",
+      "url": "https://news.google.com/rss/search?q=%22men%27s+health%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "men-sexual-health",
+      "name": "Men's Sexual Health",
+      "url": "https://news.google.com/rss/search?q=men%27s+sexual+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "testosterone-news",
+      "name": "Testosterone & Hormones",
+      "url": "https://news.google.com/rss/search?q=testosterone+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "prostate-news",
+      "name": "Prostate Health",
+      "url": "https://news.google.com/rss/search?q=prostate+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "male-fertility",
+      "name": "Male Fertility",
+      "url": "https://news.google.com/rss/search?q=male+fertility+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline-men",
+      "name": "Healthline Men's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+men%27s+health+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalnews-men",
+      "name": "Medical News Today Men's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+men%27s+health+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cleveland-men",
+      "name": "Cleveland Clinic Men's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealth.clevelandclinic.org+men%27s+health+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "gn-my",
+      "name": "Malaysia · Google News",
+      "url": "https://news.google.com/rss?gl=MY&hl=en-US&ceid=MY:en",
+      "video": false
+    },
+    {
+      "id": "gn-au",
+      "name": "Australia · Google News",
+      "url": "https://news.google.com/rss?gl=AU&hl=en-US&ceid=AU:en",
+      "video": false
+    },
+    {
+      "id": "gn-us",
+      "name": "United States · Google News",
+      "url": "https://news.google.com/rss?gl=US&hl=en-US&ceid=US:en",
+      "video": false
+    },
+    {
+      "id": "gn-gb",
+      "name": "United Kingdom · Google News",
+      "url": "https://news.google.com/rss?gl=GB&hl=en-US&ceid=GB:en",
+      "video": false
+    },
+    {
+      "id": "gn-sg",
+      "name": "Singapore · Google News",
+      "url": "https://news.google.com/rss?gl=SG&hl=en-US&ceid=SG:en",
+      "video": false
+    },
+    {
+      "id": "gn-ca",
+      "name": "Canada · Google News",
+      "url": "https://news.google.com/rss?gl=CA&hl=en-US&ceid=CA:en",
+      "video": false
+    },
+    {
+      "id": "gn-in",
+      "name": "India · Google News",
+      "url": "https://news.google.com/rss?gl=IN&hl=en-US&ceid=IN:en",
+      "video": false
+    },
+    {
+      "id": "gn-nz",
+      "name": "New Zealand · Google News",
+      "url": "https://news.google.com/rss?gl=NZ&hl=en-US&ceid=NZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-ie",
+      "name": "Ireland · Google News",
+      "url": "https://news.google.com/rss?gl=IE&hl=en-US&ceid=IE:en",
+      "video": false
+    },
+    {
+      "id": "gn-id",
+      "name": "Indonesia · Google News",
+      "url": "https://news.google.com/rss?gl=ID&hl=en-US&ceid=ID:en",
+      "video": false
+    },
+    {
+      "id": "gn-ph",
+      "name": "Philippines · Google News",
+      "url": "https://news.google.com/rss?gl=PH&hl=en-US&ceid=PH:en",
+      "video": false
+    },
+    {
+      "id": "gn-th",
+      "name": "Thailand · Google News",
+      "url": "https://news.google.com/rss?gl=TH&hl=en-US&ceid=TH:en",
+      "video": false
+    },
+    {
+      "id": "gn-vn",
+      "name": "Vietnam · Google News",
+      "url": "https://news.google.com/rss?gl=VN&hl=en-US&ceid=VN:en",
+      "video": false
+    },
+    {
+      "id": "gn-jp",
+      "name": "Japan · Google News",
+      "url": "https://news.google.com/rss?gl=JP&hl=en-US&ceid=JP:en",
+      "video": false
+    },
+    {
+      "id": "gn-kr",
+      "name": "South Korea · Google News",
+      "url": "https://news.google.com/rss?gl=KR&hl=en-US&ceid=KR:en",
+      "video": false
+    },
+    {
+      "id": "gn-cn",
+      "name": "China · Google News",
+      "url": "https://news.google.com/rss?gl=CN&hl=en-US&ceid=CN:en",
+      "video": false
+    },
+    {
+      "id": "gn-hk",
+      "name": "Hong Kong · Google News",
+      "url": "https://news.google.com/rss?gl=HK&hl=en-US&ceid=HK:en",
+      "video": false
+    },
+    {
+      "id": "gn-tw",
+      "name": "Taiwan · Google News",
+      "url": "https://news.google.com/rss?gl=TW&hl=en-US&ceid=TW:en",
+      "video": false
+    },
+    {
+      "id": "gn-pk",
+      "name": "Pakistan · Google News",
+      "url": "https://news.google.com/rss?gl=PK&hl=en-US&ceid=PK:en",
+      "video": false
+    },
+    {
+      "id": "gn-bd",
+      "name": "Bangladesh · Google News",
+      "url": "https://news.google.com/rss?gl=BD&hl=en-US&ceid=BD:en",
+      "video": false
+    },
+    {
+      "id": "gn-lk",
+      "name": "Sri Lanka · Google News",
+      "url": "https://news.google.com/rss?gl=LK&hl=en-US&ceid=LK:en",
+      "video": false
+    },
+    {
+      "id": "gn-np",
+      "name": "Nepal · Google News",
+      "url": "https://news.google.com/rss?gl=NP&hl=en-US&ceid=NP:en",
+      "video": false
+    },
+    {
+      "id": "gn-za",
+      "name": "South Africa · Google News",
+      "url": "https://news.google.com/rss?gl=ZA&hl=en-US&ceid=ZA:en",
+      "video": false
+    },
+    {
+      "id": "gn-ng",
+      "name": "Nigeria · Google News",
+      "url": "https://news.google.com/rss?gl=NG&hl=en-US&ceid=NG:en",
+      "video": false
+    },
+    {
+      "id": "gn-ke",
+      "name": "Kenya · Google News",
+      "url": "https://news.google.com/rss?gl=KE&hl=en-US&ceid=KE:en",
+      "video": false
+    },
+    {
+      "id": "gn-gh",
+      "name": "Ghana · Google News",
+      "url": "https://news.google.com/rss?gl=GH&hl=en-US&ceid=GH:en",
+      "video": false
+    },
+    {
+      "id": "gn-eg",
+      "name": "Egypt · Google News",
+      "url": "https://news.google.com/rss?gl=EG&hl=en-US&ceid=EG:en",
+      "video": false
+    },
+    {
+      "id": "gn-sa",
+      "name": "Saudi Arabia · Google News",
+      "url": "https://news.google.com/rss?gl=SA&hl=en-US&ceid=SA:en",
+      "video": false
+    },
+    {
+      "id": "gn-ae",
+      "name": "United Arab Emirates · Google News",
+      "url": "https://news.google.com/rss?gl=AE&hl=en-US&ceid=AE:en",
+      "video": false
+    },
+    {
+      "id": "gn-il",
+      "name": "Israel · Google News",
+      "url": "https://news.google.com/rss?gl=IL&hl=en-US&ceid=IL:en",
+      "video": false
+    },
+    {
+      "id": "gn-tr",
+      "name": "Turkey · Google News",
+      "url": "https://news.google.com/rss?gl=TR&hl=en-US&ceid=TR:en",
+      "video": false
+    },
+    {
+      "id": "gn-ru",
+      "name": "Russia · Google News",
+      "url": "https://news.google.com/rss?gl=RU&hl=en-US&ceid=RU:en",
+      "video": false
+    },
+    {
+      "id": "gn-de",
+      "name": "Germany · Google News",
+      "url": "https://news.google.com/rss?gl=DE&hl=en-US&ceid=DE:en",
+      "video": false
+    },
+    {
+      "id": "gn-fr",
+      "name": "France · Google News",
+      "url": "https://news.google.com/rss?gl=FR&hl=en-US&ceid=FR:en",
+      "video": false
+    },
+    {
+      "id": "gn-es",
+      "name": "Spain · Google News",
+      "url": "https://news.google.com/rss?gl=ES&hl=en-US&ceid=ES:en",
+      "video": false
+    },
+    {
+      "id": "gn-it",
+      "name": "Italy · Google News",
+      "url": "https://news.google.com/rss?gl=IT&hl=en-US&ceid=IT:en",
+      "video": false
+    },
+    {
+      "id": "gn-nl",
+      "name": "Netherlands · Google News",
+      "url": "https://news.google.com/rss?gl=NL&hl=en-US&ceid=NL:en",
+      "video": false
+    },
+    {
+      "id": "gn-be",
+      "name": "Belgium · Google News",
+      "url": "https://news.google.com/rss?gl=BE&hl=en-US&ceid=BE:en",
+      "video": false
+    },
+    {
+      "id": "gn-ch",
+      "name": "Switzerland · Google News",
+      "url": "https://news.google.com/rss?gl=CH&hl=en-US&ceid=CH:en",
+      "video": false
+    },
+    {
+      "id": "gn-at",
+      "name": "Austria · Google News",
+      "url": "https://news.google.com/rss?gl=AT&hl=en-US&ceid=AT:en",
+      "video": false
+    },
+    {
+      "id": "gn-se",
+      "name": "Sweden · Google News",
+      "url": "https://news.google.com/rss?gl=SE&hl=en-US&ceid=SE:en",
+      "video": false
+    },
+    {
+      "id": "gn-no",
+      "name": "Norway · Google News",
+      "url": "https://news.google.com/rss?gl=NO&hl=en-US&ceid=NO:en",
+      "video": false
+    },
+    {
+      "id": "gn-dk",
+      "name": "Denmark · Google News",
+      "url": "https://news.google.com/rss?gl=DK&hl=en-US&ceid=DK:en",
+      "video": false
+    },
+    {
+      "id": "gn-fi",
+      "name": "Finland · Google News",
+      "url": "https://news.google.com/rss?gl=FI&hl=en-US&ceid=FI:en",
+      "video": false
+    },
+    {
+      "id": "gn-pl",
+      "name": "Poland · Google News",
+      "url": "https://news.google.com/rss?gl=PL&hl=en-US&ceid=PL:en",
+      "video": false
+    },
+    {
+      "id": "gn-pt",
+      "name": "Portugal · Google News",
+      "url": "https://news.google.com/rss?gl=PT&hl=en-US&ceid=PT:en",
+      "video": false
+    },
+    {
+      "id": "gn-gr",
+      "name": "Greece · Google News",
+      "url": "https://news.google.com/rss?gl=GR&hl=en-US&ceid=GR:en",
+      "video": false
+    },
+    {
+      "id": "gn-ua",
+      "name": "Ukraine · Google News",
+      "url": "https://news.google.com/rss?gl=UA&hl=en-US&ceid=UA:en",
+      "video": false
+    },
+    {
+      "id": "gn-br",
+      "name": "Brazil · Google News",
+      "url": "https://news.google.com/rss?gl=BR&hl=en-US&ceid=BR:en",
+      "video": false
+    },
+    {
+      "id": "gn-mx",
+      "name": "Mexico · Google News",
+      "url": "https://news.google.com/rss?gl=MX&hl=en-US&ceid=MX:en",
+      "video": false
+    },
+    {
+      "id": "gn-ar",
+      "name": "Argentina · Google News",
+      "url": "https://news.google.com/rss?gl=AR&hl=en-US&ceid=AR:en",
+      "video": false
+    },
+    {
+      "id": "gn-cl",
+      "name": "Chile · Google News",
+      "url": "https://news.google.com/rss?gl=CL&hl=en-US&ceid=CL:en",
+      "video": false
+    },
+    {
+      "id": "gn-co",
+      "name": "Colombia · Google News",
+      "url": "https://news.google.com/rss?gl=CO&hl=en-US&ceid=CO:en",
+      "video": false
+    },
+    {
+      "id": "gn-pe",
+      "name": "Peru · Google News",
+      "url": "https://news.google.com/rss?gl=PE&hl=en-US&ceid=PE:en",
+      "video": false
+    },
+    {
+      "id": "gn-af",
+      "name": "Afghanistan · Google News",
+      "url": "https://news.google.com/rss?gl=AF&hl=en-US&ceid=AF:en",
+      "video": false
+    },
+    {
+      "id": "gn-al",
+      "name": "Albania · Google News",
+      "url": "https://news.google.com/rss?gl=AL&hl=en-US&ceid=AL:en",
+      "video": false
+    },
+    {
+      "id": "gn-dz",
+      "name": "Algeria · Google News",
+      "url": "https://news.google.com/rss?gl=DZ&hl=en-US&ceid=DZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-am",
+      "name": "Armenia · Google News",
+      "url": "https://news.google.com/rss?gl=AM&hl=en-US&ceid=AM:en",
+      "video": false
+    },
+    {
+      "id": "gn-az",
+      "name": "Azerbaijan · Google News",
+      "url": "https://news.google.com/rss?gl=AZ&hl=en-US&ceid=AZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-by",
+      "name": "Belarus · Google News",
+      "url": "https://news.google.com/rss?gl=BY&hl=en-US&ceid=BY:en",
+      "video": false
+    },
+    {
+      "id": "gn-bo",
+      "name": "Bolivia · Google News",
+      "url": "https://news.google.com/rss?gl=BO&hl=en-US&ceid=BO:en",
+      "video": false
+    },
+    {
+      "id": "gn-ba",
+      "name": "Bosnia and Herzegovina · Google News",
+      "url": "https://news.google.com/rss?gl=BA&hl=en-US&ceid=BA:en",
+      "video": false
+    },
+    {
+      "id": "gn-kh",
+      "name": "Cambodia · Google News",
+      "url": "https://news.google.com/rss?gl=KH&hl=en-US&ceid=KH:en",
+      "video": false
+    },
+    {
+      "id": "gn-cm",
+      "name": "Cameroon · Google News",
+      "url": "https://news.google.com/rss?gl=CM&hl=en-US&ceid=CM:en",
+      "video": false
+    },
+    {
+      "id": "gn-hr",
+      "name": "Croatia · Google News",
+      "url": "https://news.google.com/rss?gl=HR&hl=en-US&ceid=HR:en",
+      "video": false
+    },
+    {
+      "id": "gn-cu",
+      "name": "Cuba · Google News",
+      "url": "https://news.google.com/rss?gl=CU&hl=en-US&ceid=CU:en",
+      "video": false
+    },
+    {
+      "id": "gn-cy",
+      "name": "Cyprus · Google News",
+      "url": "https://news.google.com/rss?gl=CY&hl=en-US&ceid=CY:en",
+      "video": false
+    },
+    {
+      "id": "gn-cz",
+      "name": "Czechia · Google News",
+      "url": "https://news.google.com/rss?gl=CZ&hl=en-US&ceid=CZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-cd",
+      "name": "DR Congo · Google News",
+      "url": "https://news.google.com/rss?gl=CD&hl=en-US&ceid=CD:en",
+      "video": false
+    },
+    {
+      "id": "gn-do",
+      "name": "Dominican Republic · Google News",
+      "url": "https://news.google.com/rss?gl=DO&hl=en-US&ceid=DO:en",
+      "video": false
+    },
+    {
+      "id": "gn-ec",
+      "name": "Ecuador · Google News",
+      "url": "https://news.google.com/rss?gl=EC&hl=en-US&ceid=EC:en",
+      "video": false
+    },
+    {
+      "id": "gn-ee",
+      "name": "Estonia · Google News",
+      "url": "https://news.google.com/rss?gl=EE&hl=en-US&ceid=EE:en",
+      "video": false
+    },
+    {
+      "id": "gn-et",
+      "name": "Ethiopia · Google News",
+      "url": "https://news.google.com/rss?gl=ET&hl=en-US&ceid=ET:en",
+      "video": false
+    },
+    {
+      "id": "gn-ge",
+      "name": "Georgia · Google News",
+      "url": "https://news.google.com/rss?gl=GE&hl=en-US&ceid=GE:en",
+      "video": false
+    },
+    {
+      "id": "gn-ht",
+      "name": "Haiti · Google News",
+      "url": "https://news.google.com/rss?gl=HT&hl=en-US&ceid=HT:en",
+      "video": false
+    },
+    {
+      "id": "gn-hu",
+      "name": "Hungary · Google News",
+      "url": "https://news.google.com/rss?gl=HU&hl=en-US&ceid=HU:en",
+      "video": false
+    },
+    {
+      "id": "gn-is",
+      "name": "Iceland · Google News",
+      "url": "https://news.google.com/rss?gl=IS&hl=en-US&ceid=IS:en",
+      "video": false
+    },
+    {
+      "id": "gn-ir",
+      "name": "Iran · Google News",
+      "url": "https://news.google.com/rss?gl=IR&hl=en-US&ceid=IR:en",
+      "video": false
+    },
+    {
+      "id": "gn-iq",
+      "name": "Iraq · Google News",
+      "url": "https://news.google.com/rss?gl=IQ&hl=en-US&ceid=IQ:en",
+      "video": false
+    },
+    {
+      "id": "gn-jm",
+      "name": "Jamaica · Google News",
+      "url": "https://news.google.com/rss?gl=JM&hl=en-US&ceid=JM:en",
+      "video": false
+    },
+    {
+      "id": "gn-jo",
+      "name": "Jordan · Google News",
+      "url": "https://news.google.com/rss?gl=JO&hl=en-US&ceid=JO:en",
+      "video": false
+    },
+    {
+      "id": "gn-kz",
+      "name": "Kazakhstan · Google News",
+      "url": "https://news.google.com/rss?gl=KZ&hl=en-US&ceid=KZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-kg",
+      "name": "Kyrgyzstan · Google News",
+      "url": "https://news.google.com/rss?gl=KG&hl=en-US&ceid=KG:en",
+      "video": false
+    },
+    {
+      "id": "gn-lv",
+      "name": "Latvia · Google News",
+      "url": "https://news.google.com/rss?gl=LV&hl=en-US&ceid=LV:en",
+      "video": false
+    },
+    {
+      "id": "gn-lb",
+      "name": "Lebanon · Google News",
+      "url": "https://news.google.com/rss?gl=LB&hl=en-US&ceid=LB:en",
+      "video": false
+    },
+    {
+      "id": "gn-ly",
+      "name": "Libya · Google News",
+      "url": "https://news.google.com/rss?gl=LY&hl=en-US&ceid=LY:en",
+      "video": false
+    },
+    {
+      "id": "gn-mt",
+      "name": "Malta · Google News",
+      "url": "https://news.google.com/rss?gl=MT&hl=en-US&ceid=MT:en",
+      "video": false
+    },
+    {
+      "id": "gn-ma",
+      "name": "Morocco · Google News",
+      "url": "https://news.google.com/rss?gl=MA&hl=en-US&ceid=MA:en",
+      "video": false
+    },
+    {
+      "id": "gn-mm",
+      "name": "Myanmar · Google News",
+      "url": "https://news.google.com/rss?gl=MM&hl=en-US&ceid=MM:en",
+      "video": false
+    },
+    {
+      "id": "gn-na",
+      "name": "Namibia · Google News",
+      "url": "https://news.google.com/rss?gl=NA&hl=en-US&ceid=NA:en",
+      "video": false
+    },
+    {
+      "id": "gn-kp",
+      "name": "North Korea · Google News",
+      "url": "https://news.google.com/rss?gl=KP&hl=en-US&ceid=KP:en",
+      "video": false
+    },
+    {
+      "id": "gn-ps",
+      "name": "Palestine · Google News",
+      "url": "https://news.google.com/rss?gl=PS&hl=en-US&ceid=PS:en",
+      "video": false
+    },
+    {
+      "id": "gn-py",
+      "name": "Paraguay · Google News",
+      "url": "https://news.google.com/rss?gl=PY&hl=en-US&ceid=PY:en",
+      "video": false
+    },
+    {
+      "id": "gn-pr",
+      "name": "Puerto Rico · Google News",
+      "url": "https://news.google.com/rss?gl=PR&hl=en-US&ceid=PR:en",
+      "video": false
+    },
+    {
+      "id": "gn-qa",
+      "name": "Qatar · Google News",
+      "url": "https://news.google.com/rss?gl=QA&hl=en-US&ceid=QA:en",
+      "video": false
+    },
+    {
+      "id": "gn-ro",
+      "name": "Romania · Google News",
+      "url": "https://news.google.com/rss?gl=RO&hl=en-US&ceid=RO:en",
+      "video": false
+    },
+    {
+      "id": "gn-rw",
+      "name": "Rwanda · Google News",
+      "url": "https://news.google.com/rss?gl=RW&hl=en-US&ceid=RW:en",
+      "video": false
+    },
+    {
+      "id": "gn-sn",
+      "name": "Senegal · Google News",
+      "url": "https://news.google.com/rss?gl=SN&hl=en-US&ceid=SN:en",
+      "video": false
+    },
+    {
+      "id": "gn-rs",
+      "name": "Serbia · Google News",
+      "url": "https://news.google.com/rss?gl=RS&hl=en-US&ceid=RS:en",
+      "video": false
+    },
+    {
+      "id": "gn-so",
+      "name": "Somalia · Google News",
+      "url": "https://news.google.com/rss?gl=SO&hl=en-US&ceid=SO:en",
+      "video": false
+    },
+    {
+      "id": "gn-ss",
+      "name": "South Sudan · Google News",
+      "url": "https://news.google.com/rss?gl=SS&hl=en-US&ceid=SS:en",
+      "video": false
+    },
+    {
+      "id": "gn-sd",
+      "name": "Sudan · Google News",
+      "url": "https://news.google.com/rss?gl=SD&hl=en-US&ceid=SD:en",
+      "video": false
+    },
+    {
+      "id": "gn-sy",
+      "name": "Syria · Google News",
+      "url": "https://news.google.com/rss?gl=SY&hl=en-US&ceid=SY:en",
+      "video": false
+    },
+    {
+      "id": "gn-tz",
+      "name": "Tanzania · Google News",
+      "url": "https://news.google.com/rss?gl=TZ&hl=en-US&ceid=TZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-tt",
+      "name": "Trinidad and Tobago · Google News",
+      "url": "https://news.google.com/rss?gl=TT&hl=en-US&ceid=TT:en",
+      "video": false
+    },
+    {
+      "id": "gn-tn",
+      "name": "Tunisia · Google News",
+      "url": "https://news.google.com/rss?gl=TN&hl=en-US&ceid=TN:en",
+      "video": false
+    },
+    {
+      "id": "gn-ug",
+      "name": "Uganda · Google News",
+      "url": "https://news.google.com/rss?gl=UG&hl=en-US&ceid=UG:en",
+      "video": false
+    },
+    {
+      "id": "gn-uy",
+      "name": "Uruguay · Google News",
+      "url": "https://news.google.com/rss?gl=UY&hl=en-US&ceid=UY:en",
+      "video": false
+    },
+    {
+      "id": "gn-uz",
+      "name": "Uzbekistan · Google News",
+      "url": "https://news.google.com/rss?gl=UZ&hl=en-US&ceid=UZ:en",
+      "video": false
+    },
+    {
+      "id": "gn-ve",
+      "name": "Venezuela · Google News",
+      "url": "https://news.google.com/rss?gl=VE&hl=en-US&ceid=VE:en",
+      "video": false
+    },
+    {
+      "id": "gn-ye",
+      "name": "Yemen · Google News",
+      "url": "https://news.google.com/rss?gl=YE&hl=en-US&ceid=YE:en",
+      "video": false
+    },
+    {
+      "id": "gn-zm",
+      "name": "Zambia · Google News",
+      "url": "https://news.google.com/rss?gl=ZM&hl=en-US&ceid=ZM:en",
+      "video": false
+    },
+    {
+      "id": "gn-zw",
+      "name": "Zimbabwe · Google News",
+      "url": "https://news.google.com/rss?gl=ZW&hl=en-US&ceid=ZW:en",
+      "video": false
+    },
+    {
+      "id": "lancet",
+      "name": "The Lancet",
+      "url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-global",
+      "name": "Lancet Global Health",
+      "url": "https://www.thelancet.com/rssfeed/langlo_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-digital",
+      "name": "Lancet Digital Health",
+      "url": "https://www.thelancet.com/rssfeed/landig_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-oncology",
+      "name": "Lancet Oncology",
+      "url": "https://www.thelancet.com/rssfeed/lanonc_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-neurology",
+      "name": "Lancet Neurology",
+      "url": "https://www.thelancet.com/rssfeed/laneur_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-psychiatry",
+      "name": "Lancet Psychiatry",
+      "url": "https://www.thelancet.com/rssfeed/lanpsy_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-public-health",
+      "name": "Lancet Public Health",
+      "url": "https://www.thelancet.com/rssfeed/lanpub_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-diabetes",
+      "name": "Lancet Diabetes & Endocrinology",
+      "url": "https://www.thelancet.com/rssfeed/landia_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-hiv",
+      "name": "Lancet HIV",
+      "url": "https://www.thelancet.com/rssfeed/lanhiv_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-rheumatology",
+      "name": "Lancet Rheumatology",
+      "url": "https://www.thelancet.com/rssfeed/lanrhe_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-gastro",
+      "name": "Lancet Gastroenterology & Hepatology",
+      "url": "https://www.thelancet.com/rssfeed/langas_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-child",
+      "name": "Lancet Child & Adolescent Health",
+      "url": "https://www.thelancet.com/rssfeed/lanchi_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-respiratory",
+      "name": "Lancet Respiratory Medicine",
+      "url": "https://www.thelancet.com/rssfeed/lanres_current.xml",
+      "video": false
+    },
+    {
+      "id": "lancet-infectious",
+      "name": "Lancet Infectious Diseases",
+      "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
+      "video": false
+    },
+    {
+      "id": "ebiomedicine",
+      "name": "eBioMedicine",
+      "url": "https://www.thelancet.com/rssfeed/ebiom_current.xml",
+      "video": false
+    },
+    {
+      "id": "bmj",
+      "name": "The BMJ",
+      "url": "https://www.bmj.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "plos-medicine",
+      "name": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/feed/atom",
+      "video": false
+    },
+    {
+      "id": "nejm",
+      "name": "NEJM",
+      "url": "https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm",
+      "video": false
+    },
+    {
+      "id": "nature-medicine",
+      "name": "Nature Medicine",
+      "url": "https://www.nature.com/nm.rss",
+      "video": false
+    },
+    {
+      "id": "annals-internal-medicine",
+      "name": "Annals of Internal Medicine",
+      "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
+      "video": false
+    },
+    {
+      "id": "elife",
+      "name": "eLife",
+      "url": "https://elifesciences.org/rss/recent.xml",
+      "video": false
+    },
+    {
+      "id": "plos-global",
+      "name": "PLOS Global Public Health",
+      "url": "https://journals.plos.org/globalpublichealth/feed/atom",
+      "video": false
+    },
+    {
+      "id": "plos-one",
+      "name": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/feed/atom",
+      "video": false
+    },
+    {
+      "id": "nature-comms",
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/ncomms.rss",
+      "video": false
+    },
+    {
+      "id": "scientific-reports",
+      "name": "Scientific Reports",
+      "url": "https://www.nature.com/srep.rss",
+      "video": false
+    },
+    {
+      "id": "bmj-open",
+      "name": "BMJ Open",
+      "url": "https://bmjopen.bmj.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "jmir",
+      "name": "JMIR",
+      "url": "https://www.jmir.org/feed/",
+      "video": false
+    },
+    {
+      "id": "frontiers-medicine",
+      "name": "Frontiers in Medicine",
+      "url": "https://www.frontiersin.org/journals/medicine/rss",
+      "video": false
+    },
+    {
+      "id": "jama",
+      "name": "JAMA",
+      "url": "https://news.google.com/rss/search?q=site%3Ajamanetwork.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cdc-research",
+      "name": "CDC",
+      "url": "https://news.google.com/rss/search?q=site%3Acdc.gov&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nih-research",
+      "name": "NIH",
+      "url": "https://news.google.com/rss/search?q=site%3Anih.gov&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bmc-medicine",
+      "name": "BMC Medicine",
+      "url": "https://news.google.com/rss/search?q=site%3Abmcmedicine.biomedcentral.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "jacc",
+      "name": "JACC",
+      "url": "https://news.google.com/rss/search?q=site%3Ajacc.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "circulation",
+      "name": "Circulation",
+      "url": "https://news.google.com/rss/search?q=site%3Aahajournals.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "mayo-clinic",
+      "name": "Mayo Clinic",
+      "url": "https://news.google.com/rss/search?q=site%3Amayoclinic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cleveland-clinic",
+      "name": "Cleveland Clinic",
+      "url": "https://news.google.com/rss/search?q=site%3Amy.clevelandclinic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medical-news-today",
+      "name": "Medical News Today",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-14ymedio",
+      "name": "14ymedio",
+      "url": "https://news.google.com/rss/search?q=site%3A14ymedio.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-20minutos",
+      "name": "20minutos",
+      "url": "https://news.google.com/rss/search?q=site%3A20minutos.es&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-24-kg",
+      "name": "24.kg",
+      "url": "https://news.google.com/rss/search?q=site%3A24.kg&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-263chat",
+      "name": "263Chat",
+      "url": "https://news.google.com/rss/search?q=site%3A263chat.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-38-north",
+      "name": "38 North",
+      "url": "https://news.google.com/rss/search?q=site%3A38north.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-abc-color",
+      "name": "ABC Color",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.com.py&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-actualite-cd",
+      "name": "Actualite.cd",
+      "url": "https://news.google.com/rss/search?q=site%3Aactualite.cd&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ada-derana",
+      "name": "Ada Derana",
+      "url": "https://news.google.com/rss/search?q=site%3Aadaderana.lk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-aftonbladet",
+      "name": "Aftonbladet",
+      "url": "https://news.google.com/rss/search?q=site%3Aaftonbladet.se&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-agencia-brasil",
+      "name": "Agência Brasil",
+      "url": "https://news.google.com/rss/search?q=site%3Aagenciabrasil.ebc.com.br&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-alabama-daily-news",
+      "name": "Alabama Daily News",
+      "url": "https://news.google.com/rss/search?q=site%3Aaldailynews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-alabama-political-reporter",
+      "name": "Alabama Political Reporter",
+      "url": "https://news.google.com/rss/search?q=site%3Aalreporter.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-alabama-reflector",
+      "name": "Alabama Reflector",
+      "url": "https://news.google.com/rss/search?q=site%3Aalabamareflector.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-alaska-beacon",
+      "name": "Alaska Beacon",
+      "url": "https://news.google.com/rss/search?q=site%3Aalaskabeacon.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-amu-tv",
+      "name": "Amu TV",
+      "url": "https://news.google.com/rss/search?q=site%3Aamu.tv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-andina",
+      "name": "Andina",
+      "url": "https://news.google.com/rss/search?q=site%3Aandina.pe&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-annahar",
+      "name": "Annahar",
+      "url": "https://news.google.com/rss/search?q=site%3Aannahar.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-antara",
+      "name": "Antara",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.antaranews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-arizona-luminaria",
+      "name": "Arizona Luminaria",
+      "url": "https://news.google.com/rss/search?q=site%3Aazluminaria.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-arizona-mirror",
+      "name": "Arizona Mirror",
+      "url": "https://news.google.com/rss/search?q=site%3Aazmirror.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-arkansas-advocate",
+      "name": "Arkansas Advocate",
+      "url": "https://news.google.com/rss/search?q=site%3Aarkansasadvocate.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-armenpress",
+      "name": "Armenpress",
+      "url": "https://news.google.com/rss/search?q=site%3Aarmenpress.am&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ary-news",
+      "name": "ARY News",
+      "url": "https://news.google.com/rss/search?q=site%3Aarynews.tv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-asharq-al-awsat",
+      "name": "Asharq Al-Awsat",
+      "url": "https://news.google.com/rss/search?q=site%3Aenglish.aawsat.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-atlanta-news-first",
+      "name": "Atlanta News First",
+      "url": "https://news.google.com/rss/search?q=site%3Aatlantanewsfirst.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-azernews",
+      "name": "Azernews",
+      "url": "https://news.google.com/rss/search?q=site%3Aazernews.az&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-azfamily",
+      "name": "AZFamily",
+      "url": "https://news.google.com/rss/search?q=site%3Aazfamily.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-balkan-insight",
+      "name": "Balkan Insight",
+      "url": "https://news.google.com/rss/search?q=site%3Abalkaninsight.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-bbc-news-uk",
+      "name": "BBC News UK",
+      "url": "https://news.google.com/rss/search?q=site%3Abbci.co.uk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-billy-penn",
+      "name": "Billy Penn",
+      "url": "https://news.google.com/rss/search?q=site%3Abillypenn.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-boise-state-public-radio",
+      "name": "Boise State Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Aboisestatepublicradio.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-bridge-michigan",
+      "name": "Bridge Michigan",
+      "url": "https://news.google.com/rss/search?q=site%3Abridgemi.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-buenos-aires-herald",
+      "name": "Buenos Aires Herald",
+      "url": "https://news.google.com/rss/search?q=site%3Abuenosairesherald.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-buenos-aires-times",
+      "name": "Buenos Aires Times",
+      "url": "https://news.google.com/rss/search?q=site%3Abatimes.com.ar&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-caasimada",
+      "name": "Caasimada",
+      "url": "https://news.google.com/rss/search?q=site%3Acaasimada.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-camboja-news",
+      "name": "CamboJA News",
+      "url": "https://news.google.com/rss/search?q=site%3Acambojanews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-capitol-news-illinois",
+      "name": "Capitol News Illinois",
+      "url": "https://news.google.com/rss/search?q=site%3Acapitolnewsillinois.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-caracol-radio",
+      "name": "Caracol Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Acaracol.com.co&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-cardinal-news",
+      "name": "Cardinal News",
+      "url": "https://news.google.com/rss/search?q=site%3Acardinalnews.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-carolina-public-press",
+      "name": "Carolina Public Press",
+      "url": "https://news.google.com/rss/search?q=site%3Acarolinapublicpress.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-cascade-pbs",
+      "name": "Cascade PBS",
+      "url": "https://news.google.com/rss/search?q=site%3Acascadepbs.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-chicago-sun-times",
+      "name": "Chicago Sun-Times",
+      "url": "https://news.google.com/rss/search?q=site%3Achicago.suntimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-civil-ge",
+      "name": "Civil.ge",
+      "url": "https://news.google.com/rss/search?q=site%3Acivil.ge&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-colombia-one",
+      "name": "Colombia One",
+      "url": "https://news.google.com/rss/search?q=site%3Acolombiaone.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-colorado-newsline",
+      "name": "Colorado Newsline",
+      "url": "https://news.google.com/rss/search?q=site%3Acoloradonewsline.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-colorado-public-radio",
+      "name": "Colorado Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Acpr.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-commonwealth-beacon",
+      "name": "CommonWealth Beacon",
+      "url": "https://news.google.com/rss/search?q=site%3Acommonwealthbeacon.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-connecticut-public",
+      "name": "Connecticut Public",
+      "url": "https://news.google.com/rss/search?q=site%3Actpublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-cooperativa",
+      "name": "Cooperativa",
+      "url": "https://news.google.com/rss/search?q=site%3Acooperativa.cl&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-county-17",
+      "name": "County 17",
+      "url": "https://news.google.com/rss/search?q=site%3Acounty17.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-croatia-week",
+      "name": "Croatia Week",
+      "url": "https://news.google.com/rss/search?q=site%3Acroatiaweek.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ct-news-junkie",
+      "name": "CT News Junkie",
+      "url": "https://news.google.com/rss/search?q=site%3Actnewsjunkie.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ct24",
+      "name": "ČT24",
+      "url": "https://news.google.com/rss/search?q=site%3Act24.ceskatelevize.cz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-cubadebate",
+      "name": "Cubadebate",
+      "url": "https://news.google.com/rss/search?q=site%3Acubadebate.cu&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-cyprus-mail",
+      "name": "Cyprus Mail",
+      "url": "https://news.google.com/rss/search?q=site%3Acyprus-mail.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-mirror",
+      "name": "Daily Mirror",
+      "url": "https://news.google.com/rss/search?q=site%3Adailymirror.lk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-montanan",
+      "name": "Daily Montanan",
+      "url": "https://news.google.com/rss/search?q=site%3Adailymontanan.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-news-tanzania",
+      "name": "Daily News (Tanzania)",
+      "url": "https://news.google.com/rss/search?q=site%3Adailynews.co.tz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-news-egypt",
+      "name": "Daily News Egypt",
+      "url": "https://news.google.com/rss/search?q=site%3Adailynewsegypt.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-news-hungary",
+      "name": "Daily News Hungary",
+      "url": "https://news.google.com/rss/search?q=site%3Adailynewshungary.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-nk",
+      "name": "Daily NK",
+      "url": "https://news.google.com/rss/search?q=site%3Adailynk.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daily-sabah",
+      "name": "Daily Sabah",
+      "url": "https://news.google.com/rss/search?q=site%3Adailysabah.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-dakaractu",
+      "name": "Dakaractu",
+      "url": "https://news.google.com/rss/search?q=site%3Adakaractu.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-daryo",
+      "name": "Daryo",
+      "url": "https://news.google.com/rss/search?q=site%3Adaryo.uz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-delaware-public-media",
+      "name": "Delaware Public Media",
+      "url": "https://news.google.com/rss/search?q=site%3Adelawarepublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-delfi",
+      "name": "Delfi",
+      "url": "https://news.google.com/rss/search?q=site%3Adelfi.lv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-diario-libre",
+      "name": "Diario Libre",
+      "url": "https://news.google.com/rss/search?q=site%3Adiariolibre.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-digi24",
+      "name": "Digi24",
+      "url": "https://news.google.com/rss/search?q=site%3Adigi24.ro&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-dominican-today",
+      "name": "Dominican Today",
+      "url": "https://news.google.com/rss/search?q=site%3Adominicantoday.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-dr",
+      "name": "DR",
+      "url": "https://news.google.com/rss/search?q=site%3Adr.dk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-egypt-independent",
+      "name": "Egypt Independent",
+      "url": "https://news.google.com/rss/search?q=site%3Aegyptindependent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-el-nuevo-dia",
+      "name": "El Nuevo Día",
+      "url": "https://news.google.com/rss/search?q=site%3Aelnuevodia.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-el-universo",
+      "name": "El Universo",
+      "url": "https://news.google.com/rss/search?q=site%3Aeluniverso.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-enab-baladi",
+      "name": "Enab Baladi",
+      "url": "https://news.google.com/rss/search?q=site%3Aenglish.enabbaladi.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-err-news",
+      "name": "ERR News",
+      "url": "https://news.google.com/rss/search?q=site%3Aerr.ee&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-euronews-albania",
+      "name": "Euronews Albania",
+      "url": "https://news.google.com/rss/search?q=site%3Aeuronews.al&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-expats-cz",
+      "name": "Expats.cz",
+      "url": "https://news.google.com/rss/search?q=site%3Aexpats.cz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-eye-radio",
+      "name": "Eye Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Aeyeradio.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-fana",
+      "name": "Fana",
+      "url": "https://news.google.com/rss/search?q=site%3Afanamc.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-flatwater-free-press",
+      "name": "Flatwater Free Press",
+      "url": "https://news.google.com/rss/search?q=site%3Aflatwaterfreepress.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-florida-phoenix",
+      "name": "Florida Phoenix",
+      "url": "https://news.google.com/rss/search?q=site%3Afloridaphoenix.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-florida-politics",
+      "name": "Florida Politics",
+      "url": "https://news.google.com/rss/search?q=site%3Afloridapolitics.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gazeta-uz",
+      "name": "Gazeta.uz",
+      "url": "https://news.google.com/rss/search?q=site%3Agazeta.uz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gbh-news",
+      "name": "GBH News",
+      "url": "https://news.google.com/rss/search?q=site%3Awgbh.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-georgia-recorder",
+      "name": "Georgia Recorder",
+      "url": "https://news.google.com/rss/search?q=site%3Ageorgiarecorder.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gma-news",
+      "name": "GMA News",
+      "url": "https://news.google.com/rss/search?q=site%3Adata.gmanetwork.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gothamist",
+      "name": "Gothamist",
+      "url": "https://news.google.com/rss/search?q=site%3Agothamist.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gpb-news",
+      "name": "GPB News",
+      "url": "https://news.google.com/rss/search?q=site%3Agpb.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-graphic-online",
+      "name": "Graphic Online",
+      "url": "https://news.google.com/rss/search?q=site%3Agraphic.com.gh&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-greek-reporter",
+      "name": "Greek Reporter",
+      "url": "https://news.google.com/rss/search?q=site%3Agreekreporter.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-gulf-news",
+      "name": "Gulf News",
+      "url": "https://news.google.com/rss/search?q=site%3Agulfnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hawaii-public-radio",
+      "name": "Hawaii Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Ahawaiipublicradio.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hespress-english",
+      "name": "Hespress English",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.hespress.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hindustan-times",
+      "name": "Hindustan Times",
+      "url": "https://news.google.com/rss/search?q=site%3Ahindustantimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-houston-public-media",
+      "name": "Houston Public Media",
+      "url": "https://news.google.com/rss/search?q=site%3Ahoustonpublicmedia.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hrt",
+      "name": "HRT",
+      "url": "https://news.google.com/rss/search?q=site%3Ahrt.hr&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hungary-today",
+      "name": "Hungary Today",
+      "url": "https://news.google.com/rss/search?q=site%3Ahungarytoday.hu&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-hurriyet-daily-news",
+      "name": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/search?q=site%3Ahurriyetdailynews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-idaho-capital-sun",
+      "name": "Idaho Capital Sun",
+      "url": "https://news.google.com/rss/search?q=site%3Aidahocapitalsun.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-indepthnh",
+      "name": "InDepthNH",
+      "url": "https://news.google.com/rss/search?q=site%3Aindepthnh.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-index-hr",
+      "name": "Index.hr",
+      "url": "https://news.google.com/rss/search?q=site%3Aindex.hr&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-indiana-capital-chronicle",
+      "name": "Indiana Capital Chronicle",
+      "url": "https://news.google.com/rss/search?q=site%3Aindianacapitalchronicle.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-iowa-capital-dispatch",
+      "name": "Iowa Capital Dispatch",
+      "url": "https://news.google.com/rss/search?q=site%3Aiowacapitaldispatch.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-iran-international",
+      "name": "Iran International",
+      "url": "https://news.google.com/rss/search?q=site%3Airanintl.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-jamaica-gleaner",
+      "name": "Jamaica Gleaner",
+      "url": "https://news.google.com/rss/search?q=site%3Ajamaica-gleaner.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-jamaica-observer",
+      "name": "Jamaica Observer",
+      "url": "https://news.google.com/rss/search?q=site%3Ajamaicaobserver.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-jordan-news",
+      "name": "Jordan News",
+      "url": "https://news.google.com/rss/search?q=site%3Ajordannews.jo&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-journal-du-cameroun",
+      "name": "Journal du Cameroun",
+      "url": "https://news.google.com/rss/search?q=site%3Ajournalducameroun.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kabulnow",
+      "name": "KabulNow",
+      "url": "https://news.google.com/rss/search?q=site%3Akabulnow.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kaktus",
+      "name": "Kaktus",
+      "url": "https://news.google.com/rss/search?q=site%3Akaktus.media&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kansas-reflector",
+      "name": "Kansas Reflector",
+      "url": "https://news.google.com/rss/search?q=site%3Akansasreflector.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kark",
+      "name": "KARK",
+      "url": "https://news.google.com/rss/search?q=site%3Akark.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kathmandu-post",
+      "name": "Kathmandu Post",
+      "url": "https://news.google.com/rss/search?q=site%3Akathmandupost.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kcur",
+      "name": "KCUR",
+      "url": "https://news.google.com/rss/search?q=site%3Akcur.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-keep-talking-greece",
+      "name": "Keep Talking Greece",
+      "url": "https://news.google.com/rss/search?q=site%3Akeeptalkinggreece.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kentucky-lantern",
+      "name": "Kentucky Lantern",
+      "url": "https://news.google.com/rss/search?q=site%3Akentuckylantern.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kenyans-co-ke",
+      "name": "Kenyans.co.ke",
+      "url": "https://news.google.com/rss/search?q=site%3Akenyans.co.ke&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-khon2",
+      "name": "KHON2",
+      "url": "https://news.google.com/rss/search?q=site%3Akhon2.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kiro-7",
+      "name": "KIRO 7",
+      "url": "https://news.google.com/rss/search?q=site%3Akiro7.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kjzz",
+      "name": "KJZZ",
+      "url": "https://news.google.com/rss/search?q=site%3Akjzz.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-klix",
+      "name": "Klix",
+      "url": "https://news.google.com/rss/search?q=site%3Aklix.ba&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kosu",
+      "name": "KOSU",
+      "url": "https://news.google.com/rss/search?q=site%3Akosu.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kqed",
+      "name": "KQED",
+      "url": "https://news.google.com/rss/search?q=site%3Aww2.kqed.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kt-press",
+      "name": "KT Press",
+      "url": "https://news.google.com/rss/search?q=site%3Aktpress.rw&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ktoo",
+      "name": "KTOO",
+      "url": "https://news.google.com/rss/search?q=site%3Aktoo.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kuer",
+      "name": "KUER",
+      "url": "https://news.google.com/rss/search?q=site%3Akuer.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kun-uz",
+      "name": "Kun.uz",
+      "url": "https://news.google.com/rss/search?q=site%3Akun.uz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kunm",
+      "name": "KUNM",
+      "url": "https://news.google.com/rss/search?q=site%3Akunm.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-kurdistan24",
+      "name": "Kurdistan24",
+      "url": "https://news.google.com/rss/search?q=site%3Akurdistan24.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-la-nacion",
+      "name": "La Nación",
+      "url": "https://news.google.com/rss/search?q=site%3Alanacion.com.py&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-la-presse",
+      "name": "La Presse",
+      "url": "https://news.google.com/rss/search?q=site%3Alapresse.tn&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-la-tercera",
+      "name": "La Tercera",
+      "url": "https://news.google.com/rss/search?q=site%3Alatercera.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-laist",
+      "name": "LAist",
+      "url": "https://news.google.com/rss/search?q=site%3Alaist.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-lbci",
+      "name": "LBCI",
+      "url": "https://news.google.com/rss/search?q=site%3Albcgroup.tv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-le-nouvelliste",
+      "name": "Le Nouvelliste",
+      "url": "https://news.google.com/rss/search?q=site%3Alenouvelliste.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-libya-review",
+      "name": "Libya Review",
+      "url": "https://news.google.com/rss/search?q=site%3Alibyareview.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-libya-update",
+      "name": "Libya Update",
+      "url": "https://news.google.com/rss/search?q=site%3Alibyaupdate.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-louisiana-illuminator",
+      "name": "Louisiana Illuminator",
+      "url": "https://news.google.com/rss/search?q=site%3Alailluminator.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-louisville-public-media",
+      "name": "Louisville Public Media",
+      "url": "https://news.google.com/rss/search?q=site%3Alpm.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-lovin-malta",
+      "name": "Lovin Malta",
+      "url": "https://news.google.com/rss/search?q=site%3Alovinmalta.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-lsm",
+      "name": "LSM",
+      "url": "https://news.google.com/rss/search?q=site%3Aeng.lsm.lv&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-lusaka-times",
+      "name": "Lusaka Times",
+      "url": "https://news.google.com/rss/search?q=site%3Alusakatimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ma-an",
+      "name": "Ma&#x27;an",
+      "url": "https://news.google.com/rss/search?q=site%3Amaannews.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-maine-morning-star",
+      "name": "Maine Morning Star",
+      "url": "https://news.google.com/rss/search?q=site%3Amainemorningstar.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-maine-public",
+      "name": "Maine Public",
+      "url": "https://news.google.com/rss/search?q=site%3Amainepublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-maryland-matters",
+      "name": "Maryland Matters",
+      "url": "https://news.google.com/rss/search?q=site%3Amarylandmatters.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mercopress",
+      "name": "MercoPress",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.mercopress.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-michigan-advance",
+      "name": "Michigan Advance",
+      "url": "https://news.google.com/rss/search?q=site%3Amichiganadvance.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-michigan-public",
+      "name": "Michigan Public",
+      "url": "https://news.google.com/rss/search?q=site%3Amichiganpublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-minnesota-reformer",
+      "name": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/search?q=site%3Aminnesotareformer.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mirror-indy",
+      "name": "Mirror Indy",
+      "url": "https://news.google.com/rss/search?q=site%3Amirrorindy.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mississippi-free-press",
+      "name": "Mississippi Free Press",
+      "url": "https://news.google.com/rss/search?q=site%3Amississippifreepress.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mississippi-today",
+      "name": "Mississippi Today",
+      "url": "https://news.google.com/rss/search?q=site%3Amississippitoday.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-missouri-independent",
+      "name": "Missouri Independent",
+      "url": "https://news.google.com/rss/search?q=site%3Amissouriindependent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mizzima",
+      "name": "Mizzima",
+      "url": "https://news.google.com/rss/search?q=site%3Aeng.mizzima.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mmi",
+      "name": "MMI",
+      "url": "https://news.google.com/rss/search?q=site%3Amimimefoinfos.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-montana-free-press",
+      "name": "Montana Free Press",
+      "url": "https://news.google.com/rss/search?q=site%3Amontanafreepress.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-montevideo-portal",
+      "name": "Montevideo Portal",
+      "url": "https://news.google.com/rss/search?q=site%3Amontevideo.com.uy&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mosaique-fm",
+      "name": "Mosaïque FM",
+      "url": "https://news.google.com/rss/search?q=site%3Amosaiquefm.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mountain-state-spotlight",
+      "name": "Mountain State Spotlight",
+      "url": "https://news.google.com/rss/search?q=site%3Amountainstatespotlight.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-mwebantu",
+      "name": "Mwebantu",
+      "url": "https://news.google.com/rss/search?q=site%3Amwebantu.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-myjoyonline",
+      "name": "MyJoyOnline",
+      "url": "https://news.google.com/rss/search?q=site%3Amyjoyonline.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-n1-bosnia-and-herzegovina",
+      "name": "N1 (Bosnia and Herzegovina)",
+      "url": "https://news.google.com/rss/search?q=site%3An1info.ba&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-n1-serbia",
+      "name": "N1 (Serbia)",
+      "url": "https://news.google.com/rss/search?q=site%3An1info.rs&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nation",
+      "name": "Nation",
+      "url": "https://news.google.com/rss/search?q=site%3Anation.africa&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nbc-namibia",
+      "name": "NBC (Namibia)",
+      "url": "https://news.google.com/rss/search?q=site%3Anbcnews.na&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nbc-connecticut",
+      "name": "NBC Connecticut",
+      "url": "https://news.google.com/rss/search?q=site%3Anbcconnecticut.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nc-newsline",
+      "name": "NC Newsline",
+      "url": "https://news.google.com/rss/search?q=site%3Ancnewsline.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ndtv",
+      "name": "NDTV",
+      "url": "https://news.google.com/rss/search?q=site%3Afeedburner.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nebraska-examiner",
+      "name": "Nebraska Examiner",
+      "url": "https://news.google.com/rss/search?q=site%3Anebraskaexaminer.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nevada-current",
+      "name": "Nevada Current",
+      "url": "https://news.google.com/rss/search?q=site%3Anevadacurrent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-new-era",
+      "name": "New Era",
+      "url": "https://news.google.com/rss/search?q=site%3Aneweralive.na&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-new-hampshire-bulletin",
+      "name": "New Hampshire Bulletin",
+      "url": "https://news.google.com/rss/search?q=site%3Anewhampshirebulletin.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-new-jersey-globe",
+      "name": "New Jersey Globe",
+      "url": "https://news.google.com/rss/search?q=site%3Anewjerseyglobe.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-new-jersey-monitor",
+      "name": "New Jersey Monitor",
+      "url": "https://news.google.com/rss/search?q=site%3Anewjerseymonitor.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-new-york-focus",
+      "name": "New York Focus",
+      "url": "https://news.google.com/rss/search?q=site%3Anysfocus.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-news-diggers",
+      "name": "News Diggers",
+      "url": "https://news.google.com/rss/search?q=site%3Adiggers.news&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-news-am",
+      "name": "News.am",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.am&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-newsbook",
+      "name": "Newsbook",
+      "url": "https://news.google.com/rss/search?q=site%3Anewsbook.com.mt&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-newswire",
+      "name": "Newswire",
+      "url": "https://news.google.com/rss/search?q=site%3Anewswire.lk&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nile-post",
+      "name": "Nile Post",
+      "url": "https://news.google.com/rss/search?q=site%3Anilepost.co.ug&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nj-spotlight-news",
+      "name": "NJ Spotlight News",
+      "url": "https://news.google.com/rss/search?q=site%3Anjspotlightnews.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-north-africa-post",
+      "name": "North Africa Post",
+      "url": "https://news.google.com/rss/search?q=site%3Anorthafricapost.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-north-dakota-monitor",
+      "name": "North Dakota Monitor",
+      "url": "https://news.google.com/rss/search?q=site%3Anorthdakotamonitor.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-notes-from-poland",
+      "name": "Notes from Poland",
+      "url": "https://news.google.com/rss/search?q=site%3Anotesfrompoland.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-oc-media",
+      "name": "OC Media",
+      "url": "https://news.google.com/rss/search?q=site%3Aoc-media.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ohio-capital-journal",
+      "name": "Ohio Capital Journal",
+      "url": "https://news.google.com/rss/search?q=site%3Aohiocapitaljournal.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-oil-city-news",
+      "name": "Oil City News",
+      "url": "https://news.google.com/rss/search?q=site%3Aoilcity.news&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-oklahoma-voice",
+      "name": "Oklahoma Voice",
+      "url": "https://news.google.com/rss/search?q=site%3Aoklahomavoice.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-onlinekhabar-english",
+      "name": "Onlinekhabar English",
+      "url": "https://news.google.com/rss/search?q=site%3Aenglish.onlinekhabar.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-opb",
+      "name": "OPB",
+      "url": "https://news.google.com/rss/search?q=site%3Aopb.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-opinion",
+      "name": "Opinión",
+      "url": "https://news.google.com/rss/search?q=site%3Aopinion.com.bo&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-oregon-capital-chronicle",
+      "name": "Oregon Capital Chronicle",
+      "url": "https://news.google.com/rss/search?q=site%3Aoregoncapitalchronicle.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-pennsylvania-capital-star",
+      "name": "Pennsylvania Capital-Star",
+      "url": "https://news.google.com/rss/search?q=site%3Apenncapital-star.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-phileleftheros",
+      "name": "Phileleftheros",
+      "url": "https://news.google.com/rss/search?q=site%3Aphilenews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-portugal-resident",
+      "name": "Portugal Resident",
+      "url": "https://news.google.com/rss/search?q=site%3Aportugalresident.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-postimees",
+      "name": "Postimees",
+      "url": "https://news.google.com/rss/search?q=site%3Apostimees.ee&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-prairie-public",
+      "name": "Prairie Public",
+      "url": "https://news.google.com/rss/search?q=site%3Aprairiepublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-pressafrik",
+      "name": "PressAfrik",
+      "url": "https://news.google.com/rss/search?q=site%3Apressafrik.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-primera-hora",
+      "name": "Primera Hora",
+      "url": "https://news.google.com/rss/search?q=site%3Aprimerahora.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-prothom-alo",
+      "name": "Prothom Alo",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.prothomalo.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-pts-news",
+      "name": "PTS News",
+      "url": "https://news.google.com/rss/search?q=site%3Apts.org.tw&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-radio-dabanga",
+      "name": "Radio Dabanga",
+      "url": "https://news.google.com/rss/search?q=site%3Adabangasudan.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-radio-iowa",
+      "name": "Radio Iowa",
+      "url": "https://news.google.com/rss/search?q=site%3Aradioiowa.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-radio-prague-international",
+      "name": "Radio Prague International",
+      "url": "https://news.google.com/rss/search?q=site%3Aenglish.radio.cz&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-radio-tamazuj",
+      "name": "Radio Tamazuj",
+      "url": "https://news.google.com/rss/search?q=site%3Aradiotamazuj.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rainews",
+      "name": "RaiNews",
+      "url": "https://news.google.com/rss/search?q=site%3Arainews.it&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-reykjavik-grapevine",
+      "name": "Reykjavík Grapevine",
+      "url": "https://news.google.com/rss/search?q=site%3Agrapevine.is&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rhode-island-current",
+      "name": "Rhode Island Current",
+      "url": "https://news.google.com/rss/search?q=site%3Arhodeislandcurrent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-romania-insider",
+      "name": "Romania Insider",
+      "url": "https://news.google.com/rss/search?q=site%3Aromania-insider.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rpp",
+      "name": "RPP",
+      "url": "https://news.google.com/rss/search?q=site%3Arpp.pe&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rtbf",
+      "name": "RTBF",
+      "url": "https://news.google.com/rss/search?q=site%3Artbf.be&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rts-info",
+      "name": "RTS Info",
+      "url": "https://news.google.com/rss/search?q=site%3Arts.ch&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ruv-english",
+      "name": "RÚV English",
+      "url": "https://news.google.com/rss/search?q=site%3Aruv.is&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-sahan-journal",
+      "name": "Sahan Journal",
+      "url": "https://news.google.com/rss/search?q=site%3Asahanjournal.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-sarajevo-times",
+      "name": "Sarajevo Times",
+      "url": "https://news.google.com/rss/search?q=site%3Asarajevotimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-saudi-gazette",
+      "name": "Saudi Gazette",
+      "url": "https://news.google.com/rss/search?q=site%3Asaudigazette.com.sa&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-sc-daily-gazette",
+      "name": "SC Daily Gazette",
+      "url": "https://news.google.com/rss/search?q=site%3Ascdailygazette.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-searchlight-new-mexico",
+      "name": "Searchlight New Mexico",
+      "url": "https://news.google.com/rss/search?q=site%3Asearchlightnm.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-signal-cleveland",
+      "name": "Signal Cleveland",
+      "url": "https://news.google.com/rss/search?q=site%3Asignalcleveland.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-sky-news",
+      "name": "Sky News",
+      "url": "https://news.google.com/rss/search?q=site%3Askynews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-somali-guardian",
+      "name": "Somali Guardian",
+      "url": "https://news.google.com/rss/search?q=site%3Asomaliguardian.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-source-nm",
+      "name": "Source NM",
+      "url": "https://news.google.com/rss/search?q=site%3Asourcenm.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-south-carolina-public-radio",
+      "name": "South Carolina Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Asouthcarolinapublicradio.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-south-dakota-news-watch",
+      "name": "South Dakota News Watch",
+      "url": "https://news.google.com/rss/search?q=site%3Asdnewswatch.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-south-dakota-searchlight",
+      "name": "South Dakota Searchlight",
+      "url": "https://news.google.com/rss/search?q=site%3Asouthdakotasearchlight.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-spotlight-delaware",
+      "name": "Spotlight Delaware",
+      "url": "https://news.google.com/rss/search?q=site%3Aspotlightdelaware.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-spotlight-pa",
+      "name": "Spotlight PA",
+      "url": "https://news.google.com/rss/search?q=site%3Aspotlightpa.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-srf-news",
+      "name": "SRF News",
+      "url": "https://news.google.com/rss/search?q=site%3Asrf.ch&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-st-louis-public-radio",
+      "name": "St. Louis Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Astlpr.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-sudans-post",
+      "name": "Sudans Post",
+      "url": "https://news.google.com/rss/search?q=site%3Asudanspost.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-taarifa",
+      "name": "Taarifa",
+      "url": "https://news.google.com/rss/search?q=site%3Ataarifa.rw&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-talcual",
+      "name": "TalCual",
+      "url": "https://news.google.com/rss/search?q=site%3Atalcualdigital.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tehran-times",
+      "name": "Tehran Times",
+      "url": "https://news.google.com/rss/search?q=site%3Atehrantimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tennessee-lookout",
+      "name": "Tennessee Lookout",
+      "url": "https://news.google.com/rss/search?q=site%3Atennesseelookout.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-texas-public-radio",
+      "name": "Texas Public Radio",
+      "url": "https://news.google.com/rss/search?q=site%3Atpr.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-astana-times",
+      "name": "The Astana Times",
+      "url": "https://news.google.com/rss/search?q=site%3Aastanatimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-citizen",
+      "name": "The Citizen",
+      "url": "https://news.google.com/rss/search?q=site%3Acitizen.co.za&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-city",
+      "name": "THE CITY",
+      "url": "https://news.google.com/rss/search?q=site%3Athecityreporter.nyc&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-colorado-sun",
+      "name": "The Colorado Sun",
+      "url": "https://news.google.com/rss/search?q=site%3Acoloradosun.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-haitian-times",
+      "name": "The Haitian Times",
+      "url": "https://news.google.com/rss/search?q=site%3Ahaitiantimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-independent-uganda",
+      "name": "The Independent (Uganda)",
+      "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.ug&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-irrawaddy",
+      "name": "The Irrawaddy",
+      "url": "https://news.google.com/rss/search?q=site%3Airrawaddy.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-lens",
+      "name": "The Lens",
+      "url": "https://news.google.com/rss/search?q=site%3Athelensnola.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-namibian",
+      "name": "The Namibian",
+      "url": "https://news.google.com/rss/search?q=site%3Anamibian.com.na&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-national",
+      "name": "The National",
+      "url": "https://news.google.com/rss/search?q=site%3Athenationalnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-nevada-independent",
+      "name": "The Nevada Independent",
+      "url": "https://news.google.com/rss/search?q=site%3Athenevadaindependent.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-portugal-news",
+      "name": "The Portugal News",
+      "url": "https://news.google.com/rss/search?q=site%3Atheportugalnews.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-rising-nepal",
+      "name": "The Rising Nepal",
+      "url": "https://news.google.com/rss/search?q=site%3Arisingnepaldaily.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-syrian-observer",
+      "name": "The Syrian Observer",
+      "url": "https://news.google.com/rss/search?q=site%3Asyrianobserver.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-times-of-central-asia",
+      "name": "The Times of Central Asia",
+      "url": "https://news.google.com/rss/search?q=site%3Atimesca.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-times-of-israel",
+      "name": "Times of Israel",
+      "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tirana-times",
+      "name": "Tirana Times",
+      "url": "https://news.google.com/rss/search?q=site%3Atiranatimes.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-to-vima-international",
+      "name": "To Vima International",
+      "url": "https://news.google.com/rss/search?q=site%3Atovima.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tsa",
+      "name": "TSA",
+      "url": "https://news.google.com/rss/search?q=site%3Atsa-algerie.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tv-2",
+      "name": "TV 2",
+      "url": "https://news.google.com/rss/search?q=site%3Atv2.no&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tv6",
+      "name": "TV6",
+      "url": "https://news.google.com/rss/search?q=site%3Atv6tnt.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-tvn24",
+      "name": "TVN24",
+      "url": "https://news.google.com/rss/search?q=site%3Atvn24.pl&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ukrainska-pravda",
+      "name": "Ukrainska Pravda",
+      "url": "https://news.google.com/rss/search?q=site%3Apravda.com.ua&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-ukrinform",
+      "name": "Ukrinform",
+      "url": "https://news.google.com/rss/search?q=site%3Aukrinform.net&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-un-news",
+      "name": "UN News",
+      "url": "https://news.google.com/rss/search?q=site%3Aun.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-utah-news-dispatch",
+      "name": "Utah News Dispatch",
+      "url": "https://news.google.com/rss/search?q=site%3Autahnewsdispatch.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-verite-news",
+      "name": "Verite News",
+      "url": "https://news.google.com/rss/search?q=site%3Averitenews.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-vermont-public",
+      "name": "Vermont Public",
+      "url": "https://news.google.com/rss/search?q=site%3Avermontpublic.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-virginia-mercury",
+      "name": "Virginia Mercury",
+      "url": "https://news.google.com/rss/search?q=site%3Avirginiamercury.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-vpm-news",
+      "name": "VPM News",
+      "url": "https://news.google.com/rss/search?q=site%3Avpm.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-vrt-news",
+      "name": "VRT News",
+      "url": "https://news.google.com/rss/search?q=site%3Avrt.be&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-vtdigger",
+      "name": "VTDigger",
+      "url": "https://news.google.com/rss/search?q=site%3Avtdigger.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wafb",
+      "name": "WAFB",
+      "url": "https://news.google.com/rss/search?q=site%3Awafb.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wamc",
+      "name": "WAMC",
+      "url": "https://news.google.com/rss/search?q=site%3Awamc.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wamu",
+      "name": "WAMU",
+      "url": "https://news.google.com/rss/search?q=site%3Awamu.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-washington-city-paper",
+      "name": "Washington City Paper",
+      "url": "https://news.google.com/rss/search?q=site%3Awashingtoncitypaper.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-washington-state-standard",
+      "name": "Washington State Standard",
+      "url": "https://news.google.com/rss/search?q=site%3Awashingtonstatestandard.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-watson",
+      "name": "watson",
+      "url": "https://news.google.com/rss/search?q=site%3Awatson.ch&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wbez-chicago",
+      "name": "WBEZ Chicago",
+      "url": "https://news.google.com/rss/search?q=site%3Awbez.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wbur",
+      "name": "WBUR",
+      "url": "https://news.google.com/rss/search?q=site%3Awbur.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wdet",
+      "name": "WDET",
+      "url": "https://news.google.com/rss/search?q=site%3Awdet.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-west-virginia-watch",
+      "name": "West Virginia Watch",
+      "url": "https://news.google.com/rss/search?q=site%3Awestvirginiawatch.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wfae",
+      "name": "WFAE",
+      "url": "https://news.google.com/rss/search?q=site%3Awfae.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-who-13",
+      "name": "WHO 13",
+      "url": "https://news.google.com/rss/search?q=site%3Awho13.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-whro",
+      "name": "WHRO",
+      "url": "https://news.google.com/rss/search?q=site%3Awhro.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-whyy",
+      "name": "WHYY",
+      "url": "https://news.google.com/rss/search?q=site%3Awhyy.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wisconsin-examiner",
+      "name": "Wisconsin Examiner",
+      "url": "https://news.google.com/rss/search?q=site%3Awisconsinexaminer.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wisconsin-watch",
+      "name": "Wisconsin Watch",
+      "url": "https://news.google.com/rss/search?q=site%3Awisconsinwatch.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wnij",
+      "name": "WNIJ",
+      "url": "https://news.google.com/rss/search?q=site%3Anorthernpublicradio.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wosu",
+      "name": "WOSU",
+      "url": "https://news.google.com/rss/search?q=site%3Awosu.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wpln",
+      "name": "WPLN",
+      "url": "https://news.google.com/rss/search?q=site%3Awpln.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wpr",
+      "name": "WPR",
+      "url": "https://news.google.com/rss/search?q=site%3Awpr.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wpri",
+      "name": "WPRI",
+      "url": "https://news.google.com/rss/search?q=site%3Awpri.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wshu",
+      "name": "WSHU",
+      "url": "https://news.google.com/rss/search?q=site%3Awshu.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wunc",
+      "name": "WUNC",
+      "url": "https://news.google.com/rss/search?q=site%3Awunc.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wusf",
+      "name": "WUSF",
+      "url": "https://news.google.com/rss/search?q=site%3Awusf.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wyofile",
+      "name": "WyoFile",
+      "url": "https://news.google.com/rss/search?q=site%3Awyofile.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-wypr",
+      "name": "WYPR",
+      "url": "https://news.google.com/rss/search?q=site%3Awypr.org&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-yahoo-news",
+      "name": "Yahoo News",
+      "url": "https://news.google.com/rss/search?q=site%3Ayahoo.com&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-yle-news",
+      "name": "Yle News",
+      "url": "https://news.google.com/rss/search?q=site%3Ayle.fi&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "nw-zerkalo",
+      "name": "Zerkalo",
+      "url": "https://news.google.com/rss/search?q=site%3Azerkalo.io&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    }
+  ]
+}
