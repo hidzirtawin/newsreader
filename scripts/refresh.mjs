@@ -263,8 +263,8 @@ function freshArticles(articles) {
 
 function freshTopicArticles(topic, articles) {
   if (topic?.magazine) return freshArticles(articles);
-  if (topic?.id === 'islam') return articles.filter(isFreshIslamVideo);
-  return articles.filter(isRecentNewsArticle);
+  if (topic?.id === 'islam') return articles.filter((article) => isFreshIslamVideo(article));
+  return articles.filter((article) => isRecentNewsArticle(article));
 }
 
 const RESEARCH_STUDY_PREFIX = /^\[(articles?|review|research|original research|clinical trial|meta-analysis|guideline|case report|health policy)\]/i;

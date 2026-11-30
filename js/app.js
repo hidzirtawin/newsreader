@@ -4205,7 +4205,7 @@ function updateFishingPanel() {
 function filterRecentNewsForTopic(articles, topic) {
   if (topic?.magazine) return articles || [];
   const isRecent = topic?.id === 'islam' ? isFreshIslamVideo : isRecentNewsArticle;
-  return (articles || []).filter(isRecent);
+  return (articles || []).filter((article) => isRecent(article));
 }
 
 async function loadFishingConditions(force = false) {
@@ -4946,9 +4946,35 @@ function scheduleAutoRefresh() {
   // Headlines refresh from the live sources every 5 minutes, always.
   const minutes = 5;
   state.autoRefreshTimer = setInterval(() => {
+    pruneCurrentDeskNews();
     if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
     scheduleIdleCrawl();
   }, 30000);
+}
+
+function pruneCurrentDeskNews() {
+  const topic = getTopic(state.topicId);
+  if (!topic || topic.type || topic.magazine) return;
+  const current = filterRecentNewsForTopic(state.articles, topic);
+  const pending = state.pendingArticles
+    ? filterRecentNewsForTopic(state.pendingArticles, topic)
+    : null;
+  const changed = current.length !== state.articles.length
+    || (pending && pending.length !== state.pendingArticles.length);
+  if (!changed) return;
+  state.articles = current;
+  state.pendingArticles = pending?.length ? pending : null;
+  if (state.pendingArticles) {
+    const count = Math.max(0, state.pendingArticles.length - current.length);
+    if (count) showPendingStories(count);
+    else clearPendingStories();
+  } else {
+    clearPendingStories();
+  }
+  if (!state.loading) {
+    renderFeed();
+    updateStatusLine();
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -7149,6 +7175,7 @@ window.addEventListener('online', () => {
 window.addEventListener('offline', () => showToast('You are offline. Saved headlines will remain available.'));
 
 function checkDueRefresh() {
+  pruneCurrentDeskNews();
   if (Date.now() - state.lastAutoPoll >= 5 * 60 * 1000) pollCurrentTopic({ forceLive: true });
   scheduleIdleCrawl();
 }
