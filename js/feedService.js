@@ -22,19 +22,19 @@ import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.j
 const PROXIES = [
   {
     name: 'direct',
-    timeoutMs: 6000,
+    timeoutMs: 5000,
     build: (url) => url,
     read: (response) => response.text(),
   },
   {
     name: 'allorigins-raw',
-    timeoutMs: 7500,
+    timeoutMs: 5000,
     build: (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
     read: (response) => response.text(),
   },
   {
     name: 'allorigins',
-    timeoutMs: 7500,
+    timeoutMs: 5000,
     build: (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
     read: async (response) => {
       const payload = await response.json();

@@ -31,13 +31,13 @@
     },
     {
       name: 'allorigins-raw',
-      timeoutMs: 8000,
+      timeoutMs: 5000,
       url: (target) => `https://api.allorigins.win/raw?url=${encodeURIComponent(target)}`,
       read: (response) => response.text(),
     },
     {
       name: 'allorigins',
-      timeoutMs: 8000,
+      timeoutMs: 5000,
       url: (target) => `https://api.allorigins.win/get?url=${encodeURIComponent(target)}`,
       read: async (response) => {
         const payload = await response.json();
@@ -72,9 +72,13 @@
     }
   }
 
-  async function fetchFeedText(target) {
+  async function fetchFeedText(target, budget = { jina: 12 }) {
     let lastError = null;
     for (const proxy of PROXIES) {
+      if (proxy.name === 'jina') {
+        if (budget.jina <= 0) continue;
+        budget.jina -= 1;
+      }
       try {
         const response = await fetchWithTimeout(
           proxy.url(target),
@@ -128,13 +132,14 @@
     let crawled = 0;
     let next = 0;
     const MAX_STORED_BYTES = 512 * 1024;
+    const jinaBudget = { jina: 12 };
     async function worker() {
       while (next < slice.length) {
         if (Date.now() - startedAt > DEADLINE_MS) return;
         const feed = slice[next];
         next += 1;
         try {
-          const text = await fetchFeedText(feed.url);
+          const text = await fetchFeedText(feed.url, jinaBudget);
           if (text.length > MAX_STORED_BYTES) continue;
           await cache.put(feed.url, new Response(text, {
             headers: {
