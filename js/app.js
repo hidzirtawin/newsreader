@@ -4240,6 +4240,7 @@ function renderFeed() {
   setRefreshSpinning(false);
 
   const activeTopic = getTopic(state.topicId);
+  const briefAllowed = Boolean(activeTopic?.magazine);
   const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(activeTopic?.magazine || activeTopic?.briefing), skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
   const allCurated = filterRecentNewsForTopic(curatedRaw, activeTopic);
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
