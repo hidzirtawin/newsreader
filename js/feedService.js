@@ -44,8 +44,18 @@ const PROXIES = [
   },
   {
     name: 'codetabs',
-    timeoutMs: 3500,
+    timeoutMs: 4000,
     build: (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`,
+    read: (response) => response.text(),
+  },
+  {
+    // Jina Reader returns the raw XML when asked for text and always sends
+    // CORS headers, so it is the reliable last resort when the other public
+    // proxies are down or rate-limited.
+    name: 'jina',
+    timeoutMs: 18000,
+    headers: { 'X-Return-Format': 'text' },
+    build: (url) => `https://r.jina.ai/${url}`,
     read: (response) => response.text(),
   },
 ];
@@ -91,7 +101,7 @@ async function fetchThroughProxies(url, { timeoutMs = 7500, parse } = {}) {
     try {
       const response = await fetch(proxy.build(url), {
         signal,
-        headers: { Accept: '*/*' },
+        headers: { Accept: '*/*', ...(proxy.headers || {}) },
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const text = await proxy.read(response);
