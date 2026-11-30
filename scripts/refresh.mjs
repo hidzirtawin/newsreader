@@ -696,6 +696,56 @@ async function writeJson(file, value) {
  * The service worker's background crawler needs the plain feed URLs without
  * importing the app modules, so publish a small index it can fetch.
  */
+/**
+ * A compact crawl plan for the always-on Cloudflare Worker: which feeds belong
+ * to which desk, without importing the whole config bundle.
+ */
+async function writeCrawlPlan() {
+  const feedById = new Map(FEEDS.filter((feed) => feed && feed.url).map((feed) => [feed.id, feed]));
+  const topicFeeds = new Map();
+  const topics = [];
+  for (const topic of TOPICS) {
+    if (!topic || topic.type || topic.custom) continue;
+    const feedIds = (topic.feeds || []).filter((id) => feedById.has(id));
+    if (!feedIds.length) continue;
+    topics.push({
+      id: topic.id,
+      label: topic.label || topic.id,
+      title: topic.title || '',
+      feeds: feedIds,
+      keywords: topic.keywords || [],
+      limit: topic.limit || 0,
+      video: Boolean(topic.video),
+      allowVideo: Boolean(topic.allowVideo),
+      country: Boolean(topic.country),
+      magazine: Boolean(topic.magazine),
+      briefing: Boolean(topic.briefing),
+    });
+    for (const id of feedIds) {
+      if (!topicFeeds.has(id)) topicFeeds.set(id, []);
+      topicFeeds.get(id).push(topic.id);
+    }
+  }
+  const feeds = [...topicFeeds.keys()].map((id) => {
+    const feed = feedById.get(id);
+    return {
+      id: feed.id,
+      name: feed.name,
+      url: feed.url,
+      domain: feed.domain || normalizeDomain(feed.url),
+      video: Boolean(feed.video),
+      googleNews: Boolean(feed.googleNews),
+      topics: topicFeeds.get(id),
+    };
+  });
+  await writeJson(path.join(DATA, 'crawl-plan.json'), {
+    updatedAt: new Date().toISOString(),
+    feeds,
+    topics,
+  });
+  console.log(`Crawl plan: ${feeds.length} feeds across ${topics.length} desks.`);
+}
+
 async function writeFeedIndex() {
   const feeds = FEEDS
     .filter((feed) => feed && feed.url)
@@ -988,6 +1038,7 @@ async function main() {
     podcasts: skipPodcasts ? (previousVersion.podcasts || newsVersion) : newsVersion,
   });
   await writeFeedIndex();
+  await writeCrawlPlan();
 
   await resolveLiveTv();
 
