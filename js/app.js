@@ -4190,7 +4190,11 @@ function updateStatusLine() {
   const when = state.lastUpdated ? formatRelativeTime(state.lastUpdated) : '';
   const checked = state.lastChecked ? ` · checked ${formatRelativeTime(state.lastChecked)}` : '';
   if (state.liveFailed) {
-    setStatus(`Live refresh incomplete · showing saved headlines${when ? ` (${when})` : ''}`, true);
+    setStatus(`Live refresh incomplete · showing saved headlines${when ? ` (${when})` : ''}${checked}`, true);
+    return;
+  }
+  if (state.livePartial) {
+    setStatus(`Updated ${when || 'just now'}${checked} · some sources were slow · ${stories} stories`);
     return;
   }
   if (state.fromSnapshot) {
@@ -4245,6 +4249,7 @@ async function openSourceView(feedId) {
     state.results = payload.results;
     state.lastUpdated = payload.fetchedAt || new Date().toISOString();
     state.fromSnapshot = false;
+    state.livePartial = false;
     state.liveFailed = false;
     state.emptyReason = payload.emptyReason || '';
     renderFeed();
@@ -4360,6 +4365,7 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
   state.emptyReason = '';
   state.fromSnapshot = false;
   state.liveFailed = false;
+  state.livePartial = false;
   state.fetchToken += 1;
   const token = state.fetchToken;
   clearPendingStories();
@@ -4505,6 +4511,7 @@ async function refreshTopic(topic, { token = state.fetchToken, background = fals
 
     state.lastUpdated = payload.fetchedAt || new Date().toISOString();
     state.fromSnapshot = false;
+    state.livePartial = false;
 
     const okSources = mergedResults.filter((result) => result.ok).length;
     const sparseLive = mergedResults.length > 0 && (
@@ -4512,11 +4519,21 @@ async function refreshTopic(topic, { token = state.fetchToken, background = fals
       || payload.articles.length < Math.min(18, Math.ceil(state.articles.length * 0.5))
     );
     if (sparseLive && wasSnapshot && hadArticles) {
-      state.fromSnapshot = true;
-      state.liveFailed = true;
-      state.lastUpdated = previousUpdated;
-      state.results = previousResults.length ? previousResults : mergedResults;
-      sourceResultsMarkup();
+      // Some feeds timed out, but the ones that answered are still newer than
+      // the saved edition. Merge them in instead of leaving the desk on an
+      // hours-old snapshot.
+      state.articles = dedupeArticles([...payload.articles, ...state.articles]);
+      state.results = mergedResults;
+      state.fromSnapshot = false;
+      state.livePartial = true;
+      state.liveFailed = false;
+      state.lastUpdated = payload.fetchedAt || new Date().toISOString();
+      saveLiveCache(topic.id, {
+        articles: state.articles,
+        results: mergedResults,
+        fetchedAt: state.lastUpdated,
+      });
+      renderFeed();
       updateStatusLine();
       return;
     }
