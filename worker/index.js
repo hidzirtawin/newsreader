@@ -18,12 +18,22 @@ const SEED_URL = 'https://hidzirtawin.github.io/newsreader/data/news.json';
 const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-const RUN_BUDGET_MS = 22000;
+const RUN_BUDGET_MS = 18000;
 const MAX_FEEDS_PER_RUN = 420;
 const CONCURRENCY = 48;
 const FEED_LIMIT = 14;
 const MAX_TOPIC_ARTICLES = 80;
-const KV_KEYS = { edition: 'edition', meta: 'meta', version: 'version', plan: 'plan' };
+const PODCAST_BUDGET_MS = 12000;
+const PODCAST_SHOWS_PER_RUN = 8;
+const PODCAST_CONCURRENCY = 3;
+const PODCAST_EPISODES = 36;
+const KV_KEYS = {
+  edition: 'edition',
+  meta: 'meta',
+  podcasts: 'podcasts',
+  plan: 'plan',
+  podcastPlan: 'podcastPlan',
+};
 
 const PROMO_MARKERS = [
   'best deals', 'deal of the day', 'discount code', 'promo code', 'coupon', 'on sale',
@@ -418,6 +428,42 @@ async function crawlPodcasts(env, meta) {
   return { cursor: (cursor + count) % total, updated, updatedAt: updated ? now : null };
 }
 
+async function runPodcastBootstrap(env, count = 30) {
+  const plan = await loadPodcastPlan(env);
+  if (!plan?.shows?.length) return { ok: false, reason: 'no-plan' };
+  const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+  const podcasts = (await env.NEWS.get(KV_KEYS.podcasts, 'json')) || {};
+  const total = plan.shows.length;
+  const started = Date.now();
+  let cursor = Number(meta.podcastCursor) || 0;
+  let updated = 0;
+  let attempted = 0;
+  while (Date.now() - started < 25000 && attempted < count) {
+    const slice = [];
+    for (let i = 0; i < 6 && attempted < count; i += 1) {
+      slice.push(plan.shows[(cursor + i) % total]);
+      attempted += 1;
+    }
+    if (!slice.length) break;
+    const results = await pool(slice, PODCAST_CONCURRENCY, (show) => crawlPodcast(show));
+    const now = new Date().toISOString();
+    for (const result of results) {
+      if (!result?.episodes?.length) continue;
+      podcasts[result.show.id] = { episodes: result.episodes, updatedAt: now };
+      updated += 1;
+    }
+    cursor = (cursor + slice.length) % total;
+  }
+  await env.NEWS.put(KV_KEYS.podcasts, JSON.stringify(podcasts));
+  const now = new Date().toISOString();
+  await env.NEWS.put(KV_KEYS.meta, JSON.stringify({
+    ...meta,
+    podcastCursor: cursor,
+    podcastUpdatedAt: updated ? now : meta.podcastUpdatedAt || null,
+  }));
+  return { ok: true, updated, attempted, cursor, total };
+}
+
 async function seedEdition(env) {
   try {
     const response = await fetchWithTimeout(SEED_URL, { timeoutMs: 15000 });
@@ -587,6 +633,10 @@ export default {
     if (url.pathname === '/run') {
       const key = url.searchParams.get('key') || '';
       if (!env.RUN_KEY || key !== env.RUN_KEY) return json({ ok: false, error: 'forbidden' }, { status: 403 });
+      if (url.searchParams.get('podcasts')) {
+        const count = Number(url.searchParams.get('count')) || 30;
+        return json(await runPodcastBootstrap(env, count));
+      }
       const result = await runCrawl(env);
       return json(result);
     }
