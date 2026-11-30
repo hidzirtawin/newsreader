@@ -22,6 +22,8 @@ import {
   PODCAST_GROUPS,
   getPodcastGroup,
   isSmokingArticle,
+  isRecentNewsArticle,
+  isFreshIslamVideo,
   normalizeDomain,
 } from './config.js';
 import {
@@ -2376,7 +2378,8 @@ function markReaderReady() {
 }
 
 function visibleArticleList() {
-  return (state.articles || []).filter((article) => article?.url && article?.title && !article.video);
+  return filterRecentNewsForTopic(state.articles, getTopic(state.topicId))
+    .filter((article) => article?.url && article?.title && !article.video);
 }
 
 function listeningStep(direction, { auto = false } = {}) {
@@ -4199,6 +4202,12 @@ function updateFishingPanel() {
   if (panel) panel.innerHTML = fishingPanelInner();
 }
 
+function filterRecentNewsForTopic(articles, topic) {
+  if (topic?.magazine) return articles || [];
+  const isRecent = topic?.id === 'islam' ? isFreshIslamVideo : isRecentNewsArticle;
+  return (articles || []).filter(isRecent);
+}
+
 async function loadFishingConditions(force = false) {
   const spot = fishingSpot();
   if (state.fishingLoading) return;
@@ -4233,7 +4242,8 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const allCurated = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video' || activeTopic?.id === 'islam', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
+  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: briefAllowed || activeTopic?.briefing, skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
+  const allCurated = briefAllowed ? curatedRaw : filterRecentNewsForTopic(curatedRaw, activeTopic);
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const lifestyleCurated = activeTopic?.id === 'lifestyle'
     ? curated.filter((article) => !isSmokingArticle(article))
@@ -4255,7 +4265,7 @@ function renderFeed() {
     els.feedList.hidden = false;
     els.feedList.innerHTML = `<div class="state-container">
       <h2 class="state-title">Nothing to show yet</h2>
-      <p class="state-desc">${esc(state.emptyReason || 'No recent stories were found for this topic.')}</p>
+      <p class="state-desc">${esc(state.emptyReason || 'No stories were published in the last 24 hours for this topic.')}</p>
     </div>`;
     els.feedUpdateStatus.hidden = true;
     els.feedSourcesDetails.hidden = true;
@@ -4312,7 +4322,8 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curated = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video' || topic?.id === 'islam', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'] });
+  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'] });
+  const curated = topic?.magazine ? curatedRaw : filterRecentNewsForTopic(curatedRaw, topic);
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic)
     .filter((article) => topic?.id !== 'lifestyle' || !isSmokingArticle(article));
@@ -4487,14 +4498,15 @@ async function pollSnapshotTopic(topic, { token = state.fetchToken, force = fals
     if (!entry || !Array.isArray(entry.articles)) return false;
     if (token !== state.fetchToken) return false;
 
-    const incoming = entry.articles
+    const incomingRaw = entry.articles
       .filter((article) => article && article.url && article.title)
       .map((article) => applyRule({
         ...article,
         domain: article.domain || normalizeDomain(article.url),
         source: article.source || 'News',
       }));
-    const base = state.pendingArticles || state.articles;
+    const incoming = filterRecentNewsForTopic(incomingRaw, topic);
+    const base = filterRecentNewsForTopic(state.pendingArticles || state.articles, topic);
     const merged = dedupeArticles([...incoming, ...base]);
     const newCount = Math.max(0, merged.length - state.articles.length);
     state.snapshotVersion = version || entry.updatedAt || state.snapshotVersion || new Date().toISOString();
@@ -4577,8 +4589,12 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
 
   const cached = readLiveCache(topic.id);
   const cacheFresh = cached && (Date.now() - Number(cached.cachedAt || 0) < LIVE_CACHE_TTL);
-  if (cacheFresh && !forceLive) {
-    state.articles = (cached.articles || []).filter((article) => article?.url && article?.title).map((article) => applyRule(article));
+  const cachedArticles = filterRecentNewsForTopic(
+    (cached?.articles || []).filter((article) => article?.url && article?.title).map((article) => applyRule(article)),
+    topic,
+  );
+  if (cacheFresh && !forceLive && cachedArticles.length) {
+    state.articles = cachedArticles;
     state.results = Array.isArray(cached.results) ? cached.results : [];
     state.lastUpdated = cached.fetchedAt || '';
     renderFeed();
@@ -4610,7 +4626,7 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
       scheduleIdleCrawl();
       return;
     }
-    if (!snapshot) {
+    if (!snapshot?.articles?.length) {
       // A new desk may not have reached the Worker edition yet. Crawl its
       // configured feeds now instead of treating an unchanged global version
       // marker as proof that this particular topic has a snapshot.
@@ -4659,7 +4675,7 @@ async function refreshTopic(topic, { token = state.fetchToken, background = fals
     const mergedResults = mergeSourceResults(previousResults, payload.results);
     const mergedArticles = dedupeArticles([
       ...(payload.articles || []),
-      ...(state.pendingArticles || state.articles),
+      ...filterRecentNewsForTopic(state.pendingArticles || state.articles, topic),
     ]);
     const newCount = Math.max(0, mergedArticles.length - state.articles.length);
 
@@ -4712,7 +4728,10 @@ async function refreshTopic(topic, { token = state.fetchToken, background = fals
       // Some feeds timed out, but the ones that answered are still newer than
       // the saved edition. Merge them in instead of leaving the desk on an
       // hours-old snapshot.
-      state.articles = dedupeArticles([...payload.articles, ...state.articles]);
+      state.articles = dedupeArticles([
+        ...payload.articles,
+        ...filterRecentNewsForTopic(state.articles, topic),
+      ]);
       state.results = mergedResults;
       state.fromSnapshot = false;
       state.livePartial = true;
@@ -4860,6 +4879,8 @@ async function pollCurrentTopic({ forceLive = false } = {}) {
   if (navigator.onLine === false) return;
   const topic = getTopic(state.topicId);
   if (!topic || topic.type) return;
+  state.articles = filterRecentNewsForTopic(state.articles, topic);
+  if (state.pendingArticles) state.pendingArticles = filterRecentNewsForTopic(state.pendingArticles, topic);
 
   state.polling = true;
   try {
@@ -4877,7 +4898,7 @@ async function pollCurrentTopic({ forceLive = false } = {}) {
     if (state.topicId !== topic.id || state.listenMode || token !== state.fetchToken) return;
     if (!payload.articles.length) return;
 
-    const base = state.pendingArticles || state.articles;
+    const base = filterRecentNewsForTopic(state.pendingArticles || state.articles, topic);
     const merged = dedupeArticles([...payload.articles, ...base]);
     const newCount = Math.max(0, merged.length - state.articles.length);
     const checkedAt = payload.fetchedAt || new Date().toISOString();

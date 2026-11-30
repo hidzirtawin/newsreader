@@ -23,6 +23,8 @@ const MAX_FEEDS_PER_RUN = 420;
 const CONCURRENCY = 48;
 const FEED_LIMIT = 14;
 const MAX_TOPIC_ARTICLES = 80;
+const NEWS_MAX_AGE_MS = 24 * 60 * 60 * 1000;
+const FUTURE_DATE_TOLERANCE_MS = 6 * 60 * 60 * 1000;
 const PODCAST_BUDGET_MS = 12000;
 const PODCAST_SHOWS_PER_RUN = 12;
 const PODCAST_CONCURRENCY = 6;
@@ -297,6 +299,30 @@ function dedupeByUrl(articles) {
   return output;
 }
 
+function isRecentNewsArticle(article, now = Date.now()) {
+  const publishedAt = Date.parse(article?.pubDate || '');
+  return Number.isFinite(publishedAt)
+    && publishedAt >= now - NEWS_MAX_AGE_MS
+    && publishedAt <= now + FUTURE_DATE_TOLERANCE_MS;
+}
+
+function filterTopicFreshness(topicId, articles, magazine = false, now = Date.now()) {
+  if (magazine) return articles || [];
+  if (topicId === 'islam') {
+    return (articles || []).filter((article) => article?.video && isRecentNewsArticle(article, now));
+  }
+  return (articles || []).filter((article) => isRecentNewsArticle(article, now));
+}
+
+function pruneEditionFreshness(edition) {
+  if (!edition || typeof edition !== 'object') return edition;
+  for (const [topicId, entry] of Object.entries(edition)) {
+    if (!entry || !Array.isArray(entry.articles)) continue;
+    entry.articles = filterTopicFreshness(topicId, entry.articles, topicId === 'magazine');
+  }
+  return edition;
+}
+
 /* ------------------------------------------------------------------ */
 /* Fetching                                                            */
 /* ------------------------------------------------------------------ */
@@ -516,6 +542,7 @@ async function runCrawl(env) {
   if (!edition || !Object.keys(edition).length) {
     edition = (await seedEdition(env)) || {};
   }
+  pruneEditionFreshness(edition);
 
   const feedById = new Map(plan.feeds.map((feed) => [feed.id, feed]));
   const topicsByFeed = new Map();
@@ -560,7 +587,11 @@ async function runCrawl(env) {
       const merged = dedupeByUrl([...result.articles, ...kept])
         .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0))
         .slice(0, limit);
-      edition[topic.id] = { articles: merged, results: [], updatedAt: now };
+      edition[topic.id] = {
+        articles: filterTopicFreshness(topic.id, merged, Boolean(topic.magazine)),
+        results: [],
+        updatedAt: now,
+      };
     }
   }
 
@@ -649,8 +680,9 @@ export default {
     }
 
     if (url.pathname === '/data/news.json') {
-      const edition = await env.NEWS.get(KV_KEYS.edition);
+      const edition = await env.NEWS.get(KV_KEYS.edition, 'json');
       if (!edition) return json({}, { status: 503, cache: 'no-store' });
+      pruneEditionFreshness(edition);
       return json(edition, { cache: 'public, max-age=60, stale-while-revalidate=600' });
     }
 

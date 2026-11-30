@@ -306,6 +306,24 @@ export const PROMO_MARKERS = [
 
 export const SMOKING_MARKERS = ['cigarette', 'e-cigarette', 'cigar', 'tobacco', 'vaping', 'vape', 'nicotine', 'hookah', 'shisha', 'smoking', 'smoker'];
 
+export const NEWS_MAX_AGE_MS = 24 * 60 * 60 * 1000;
+export const ISLAM_VIDEO_MAX_AGE_MS = NEWS_MAX_AGE_MS;
+
+export function isRecentNewsArticle(article, now = Date.now()) {
+  const publishedAt = Date.parse(article?.pubDate || '');
+  return Number.isFinite(publishedAt)
+    && publishedAt >= now - NEWS_MAX_AGE_MS
+    && publishedAt <= now + 6 * 60 * 60 * 1000;
+}
+
+export function isFreshIslamVideo(article, now = Date.now()) {
+  if (!article?.video) return false;
+  const publishedAt = Date.parse(article.pubDate || '');
+  return Number.isFinite(publishedAt)
+    && publishedAt >= now - ISLAM_VIDEO_MAX_AGE_MS
+    && publishedAt <= now + 6 * 60 * 60 * 1000;
+}
+
 export function isSmokingArticle(article) {
   const text = `${String(article?.title || '')} ${String(article?.summary || '')}`.toLowerCase();
   return SMOKING_MARKERS.some((marker) => text.includes(marker));

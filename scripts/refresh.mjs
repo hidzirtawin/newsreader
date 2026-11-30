@@ -10,7 +10,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, isPromotionalArticle, isSmokingArticle, normalizeDomain } from '../js/config.js';
+import { BRIEF_ONLY_DOMAINS, FEEDS, LIVE_TV_CHANNELS, PODCAST_SHOWS, TOPICS, isFreshIslamVideo, isPromotionalArticle, isRecentNewsArticle, isSmokingArticle, normalizeDomain } from '../js/config.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -259,6 +259,12 @@ function freshArticles(articles) {
     });
   }
   return fresh.length ? fresh : articles;
+}
+
+function freshTopicArticles(topic, articles) {
+  if (topic?.magazine) return freshArticles(articles);
+  if (topic?.id === 'islam') return articles.filter(isFreshIslamVideo);
+  return articles.filter(isRecentNewsArticle);
 }
 
 const RESEARCH_STUDY_PREFIX = /^\[(articles?|review|research|original research|clinical trial|meta-analysis|guideline|case report|health policy)\]/i;
@@ -861,7 +867,7 @@ async function refreshTopicsOnly(topicIds) {
       .filter((article) => topic.id !== 'lifestyle' || !isSmokingArticle(article));
     const sorted = dedupe(filtered, { titleMatch: !topic.video }).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
     const articles = balanceBySource(
-      topic.id === 'nusantara-video' || topic.id === 'islam' ? sorted : freshArticles(sorted),
+      freshTopicArticles(topic, sorted),
       topicLimit,
       Boolean(topic.magazine || topic.video),
     );
@@ -990,8 +996,9 @@ async function main() {
       ? topicArticles
       : topicArticles.filter((article) => !isPaywalledDomain(article.domain || article.url));
     const researchArticles = topic.research ? freeTopicArticles.filter((article) => !isResearchFrontMatter(article)) : freeTopicArticles;
+    const sortedArticles = dedupe(researchArticles).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0));
     const articles = balanceBySource(
-      freshArticles(dedupe(researchArticles).sort((left, right) => (Date.parse(right.pubDate) || 0) - (Date.parse(left.pubDate) || 0))),
+      freshTopicArticles(topic, sortedArticles),
       topicLimit,
       Boolean(topic.magazine),
     );
