@@ -30999,8 +30999,9 @@
       {
         "feedId": "healthline-mental",
         "name": "Healthline Mental Health",
-        "ok": true,
-        "count": 8
+        "ok": false,
+        "count": 0,
+        "error": "HTTP 429"
       },
       {
         "feedId": "medicalnews-mental",
@@ -31103,9 +31104,98 @@
         "name": "Cleveland Clinic Men's Health",
         "ok": true,
         "count": 8
+      },
+      {
+        "feedId": "medicalxpress-womens-health",
+        "name": "Medical Xpress Women's Health",
+        "ok": true,
+        "count": 18
+      },
+      {
+        "feedId": "womens-health-magazine",
+        "name": "Women's Health",
+        "ok": true,
+        "count": 17
+      },
+      {
+        "feedId": "women-health-news",
+        "name": "Women's Health News",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "women-sexual-health-news",
+        "name": "Women's Sexual Health",
+        "ok": true,
+        "count": 1
+      },
+      {
+        "feedId": "reproductive-health-news",
+        "name": "Reproductive Health",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "menopause-health-news",
+        "name": "Menopause Health",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "fertility-pregnancy-news",
+        "name": "Fertility & Pregnancy Health",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "healthline-womens-health",
+        "name": "Healthline Women’s Health",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "medicalnews-womens-health",
+        "name": "Medical News Today Women's Health",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "cleveland-womens-health",
+        "name": "Cleveland Clinic Women's Health",
+        "ok": true,
+        "count": 8
       }
     ],
     "articles": [
+      {
+        "id": "art-cc8b3607852c",
+        "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+        "source": "NPR News",
+        "feedId": "npr-news",
+        "domain": "npr.org",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+        "video": false,
+        "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1965+0+0/resize/2965x1965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F64%2F6d42fb7c4798b28476ed77a257d3%2Fap26330009741123.jpg",
+        "pubDate": "2026-11-30T08:40:34.000Z"
+      },
+      {
+        "id": "art-84992ba3ba65",
+        "title": "Beyond weight loss: Three surprising ways GLP-1 drugs may benefit men’s health - The Week",
+        "source": "The Week",
+        "feedId": "weight-loss-news",
+        "domain": "theweek.in",
+        "url": "https://www.theweek.in/news/health/2026/11/30/beyond-weight-loss-three-surprising-ways-glp-1-drugs-may-benefit-mens-health.html",
+        "video": false,
+        "summary": "Beyond weight loss: Three surprising ways GLP-1 drugs may benefit men’s health The Week",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-30T07:39:00.000Z",
+        "publisherUrl": "https://www.theweek.in/news/health/2026/11/30/beyond-weight-loss-three-surprising-ways-glp-1-drugs-may-benefit-mens-health.html"
+      },
       {
         "id": "art-e156f88fc52f",
         "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
@@ -31133,6 +31223,20 @@
         "section": "",
         "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/b2f56b49-26ad-49a2-879f-11863c2396c4.jpg",
         "pubDate": "2026-11-30T06:00:00.000Z"
+      },
+      {
+        "id": "art-d07cbb5c14db",
+        "title": "Can You Work Out During Pregnancy? - Cleveland Clinic Health Essentials",
+        "source": "Cleveland Clinic Health Essentials",
+        "feedId": "cleveland-womens-health",
+        "domain": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84X1lrUkM3WVA5QTFLVXk1YlRmVnZ6RHlHN2lHOHY1dkhlVG9XaHNmWEpLbV91em8yMmNEZldXNGdEMVk1cUZFWFNmSEp0NzRQWmYwUmdTS29BZVNzQnExZHVNamxTWXVibGJDX2JRWV93YXc?oc=5",
+        "video": false,
+        "summary": "Can You Work Out During Pregnancy? Cleveland Clinic Health Essentials",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-30T05:08:50.000Z"
       },
       {
         "id": "art-09cea78ee5bc",
@@ -31234,6 +31338,36 @@
         "section": "",
         "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/6950253e-6753-4920-a91b-5a341185206d.png",
         "pubDate": "2026-11-29T17:00:00.000Z"
+      },
+      {
+        "id": "art-859b99197605",
+        "title": "Pleasure Brand Tenga Launches Online Sex Counseling in Japan - Tokyo Weekender",
+        "source": "Tokyo Weekender",
+        "feedId": "men-sexual-health",
+        "domain": "tokyoweekender.com",
+        "url": "https://www.tokyoweekender.com/health-and-beauty/tenga-healthcare-online-consultation/",
+        "video": false,
+        "summary": "Pleasure Brand Tenga Launches Online Sex Counseling in Japan Tokyo Weekender",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-29T16:33:46.000Z",
+        "publisherUrl": "https://www.tokyoweekender.com/health-and-beauty/tenga-healthcare-online-consultation/"
+      },
+      {
+        "id": "art-397bd950dff5",
+        "title": "Colorectal Cancer Survivors Experience High Rates of Sexual Dysfunction, Study Finds - Bioengineer.org",
+        "source": "Bioengineer.org",
+        "feedId": "women-sexual-health-news",
+        "domain": "bioengineer.org",
+        "url": "https://bioengineer.org/colorectal-cancer-survivors-experience-high-rates-of-sexual-dysfunction-study-finds/",
+        "video": false,
+        "summary": "Colorectal Cancer Survivors Experience High Rates of Sexual Dysfunction, Study Finds Bioengineer.org",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-29T12:27:59.000Z",
+        "publisherUrl": "https://bioengineer.org/colorectal-cancer-survivors-experience-high-rates-of-sexual-dysfunction-study-finds/"
       },
       {
         "id": "art-ac23b9096958",
@@ -31355,6 +31489,21 @@
         "publisherUrl": "https://www.sciencefocus.com/the-human-body/unexpected-weight-loss-drugs-change-brain-glp1"
       },
       {
+        "id": "art-51de69d67318",
+        "title": "The common penis symptom that can warn of a heart attack years in advance - BBC Science Focus Magazine",
+        "source": "BBC Science Focus Magazine",
+        "feedId": "men-sexual-health",
+        "domain": "sciencefocus.com",
+        "url": "https://www.sciencefocus.com/tags/the-human-body/penis-symptom-erectile-dysfunction",
+        "video": false,
+        "summary": "The common penis symptom that can warn of a heart attack years in advance BBC Science Focus Magazine",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-28T16:00:00.000Z",
+        "publisherUrl": "https://www.sciencefocus.com/tags/the-human-body/penis-symptom-erectile-dysfunction"
+      },
+      {
         "id": "art-9f2d10a721e6",
         "title": "10 Low Carb Keto Egg Recipes: Breakfast to Dessert",
         "source": "Ruled.me",
@@ -31399,19 +31548,18 @@
         "publisherUrl": "https://www.futureofpersonalhealth.com/future-of-obesity/the-future-of-obesity-care-is-just-beginning/"
       },
       {
-        "id": "art-614c9bc5dc59",
-        "title": "Postpartum Psychosis: Symptoms, Treatment and More - Healthline",
-        "source": "Healthline",
-        "feedId": "healthline-mental",
-        "domain": "healthline.com",
-        "url": "https://www.healthline.com/health/postpartum-psychosis/",
+        "id": "art-a7a2998b2867",
+        "title": "New analysis: Swedish aid for access to contraception saves women's lives",
+        "source": "Medical Xpress Women's Health",
+        "feedId": "medicalxpress-womens-health",
+        "domain": "medicalxpress.com",
+        "url": "https://medicalxpress.com/news/2026-11-analysis-swedish-aid-access-contraception.html",
         "video": false,
-        "summary": "Postpartum Psychosis: Symptoms, Treatment and More Healthline",
+        "summary": "Swedish aid for modern contraceptives is estimated to have prevented 1.3 million unintended pregnancies and about 1,500 maternal deaths in low- and middle-income countries in 2024, according to a new analysis from Karolinska Institutet, the ONE Campaign and th",
         "doi": "",
         "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-11-27T23:47:44.000Z",
-        "publisherUrl": "https://www.healthline.com/health/postpartum-psychosis/"
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/tmb/2022/contraceptive-1.jpg",
+        "pubDate": "2026-11-27T23:20:06.000Z"
       },
       {
         "id": "art-146989b0c210",
@@ -31562,6 +31710,49 @@
         "publisherUrl": "https://www.mensfitness.com/wellness/researchers-took-depression-therapy-to-a-climbing-wall-heres-what-happened"
       },
       {
+        "id": "art-21ed3dd36a47",
+        "title": "What do puberty's wild hormone swings mean for teenage girls' mental health?",
+        "source": "Medical Xpress Women's Health",
+        "feedId": "medicalxpress-womens-health",
+        "domain": "medicalxpress.com",
+        "url": "https://medicalxpress.com/news/2026-11-puberty-wild-hormone-teenage-girls.html",
+        "video": false,
+        "summary": "Behind the stereotype of the moody teenager is a far more complex picture: fluctuating hormones, emotional swings and a brain in the middle of major renovations.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/teenage-girl.jpg",
+        "pubDate": "2026-11-27T12:20:16.000Z"
+      },
+      {
+        "id": "art-55fa4479d3c9",
+        "title": "Japan’s demographic woes bring women’s health in from the margins - East Asia Forum",
+        "source": "East Asia Forum",
+        "feedId": "reproductive-health-news",
+        "domain": "eastasiaforum.org",
+        "url": "https://eastasiaforum.org/2026/11/27/japans-demographic-woes-bring-womens-health-in-from-the-margins/",
+        "video": false,
+        "summary": "Japan’s demographic woes bring women’s health in from the margins East Asia Forum",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T12:05:05.000Z",
+        "publisherUrl": "https://eastasiaforum.org/2026/11/27/japans-demographic-woes-bring-womens-health-in-from-the-margins/"
+      },
+      {
+        "id": "art-22ccf88ff6f5",
+        "title": "Scheduling Your Day Like This May Reduce Physical Pain and Lessen Depression",
+        "source": "Women's Health",
+        "feedId": "womens-health-magazine",
+        "domain": "womenshealthmag.com",
+        "url": "https://www.womenshealthmag.com/health/a74533369/daily-schedule-pain-depression-study/",
+        "video": false,
+        "summary": "Here’s why your body and brain love this.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/17444507-c801-44d2-b5f2-0640567db319.png",
+        "pubDate": "2026-11-27T12:00:00.000Z"
+      },
+      {
         "id": "art-a70e493e24bc",
         "title": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows - European Medicines Agency (EMA)",
         "source": "European Medicines Agency (EMA)",
@@ -31607,6 +31798,21 @@
         "publisherUrl": "https://www.healthline.com/health/drugs/foundayo-vs-wegovy"
       },
       {
+        "id": "art-8985f2d3b9fb",
+        "title": "Viagra Not Working Anymore? Tips and Other Options for ED - Healthline",
+        "source": "Healthline",
+        "feedId": "healthline-sexual",
+        "domain": "healthline.com",
+        "url": "https://www.healthline.com/health/viagra-not-working-anymore",
+        "video": false,
+        "summary": "Viagra Not Working Anymore? Tips and Other Options for ED Healthline",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T08:00:00.000Z",
+        "publisherUrl": "https://www.healthline.com/health/viagra-not-working-anymore"
+      },
+      {
         "id": "art-7f0bd478752d",
         "title": "Sexual & Reproductive Healthcare Services in Las Cruces, NM",
         "source": "Planned Parenthood",
@@ -31650,6 +31856,20 @@
         "imageUrl": "",
         "pubDate": "2026-11-26T13:52:30.000Z",
         "publisherUrl": "https://www.verywellmind.com/gratitude-meditation-12264892"
+      },
+      {
+        "id": "art-28390f66ddb6",
+        "title": "Researchers Just Figured Out a Way to Detect Ovarian Cancer Earlier Than Ever",
+        "source": "Women's Health",
+        "feedId": "womens-health-magazine",
+        "domain": "womenshealthmag.com",
+        "url": "https://www.womenshealthmag.com/health/a74524654/ovarian-cancer-early-test-study/",
+        "video": false,
+        "summary": "This could be life-saving.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/77856265-2293-454a-80b1-e21fad1b69ba.jpg",
+        "pubDate": "2026-11-26T12:00:00.000Z"
       },
       {
         "id": "art-6f6f47812c4e",
@@ -31716,15 +31936,45 @@
         "title": "Why Oncology Nurses Should Ask Childhood Cancer Survivors About Fertility - Cancer Nursing Today",
         "source": "Cancer Nursing Today",
         "feedId": "male-fertility",
-        "domain": "cancernursingtoday.com",
-        "url": "https://www.cancernursingtoday.com/post/why-oncology-nurses-should-ask-childhood-cancer-survivors-about-fertility",
+        "domain": "biospace.com",
+        "url": "https://www.biospace.com/press-releases/zoliflodacin-nuzolvence-receives-who-recommendation-as-alternative-treatment-for-uncomplicated-urogenital-gonorrhea",
         "video": false,
-        "summary": "Why Oncology Nurses Should Ask Childhood Cancer Survivors About Fertility Cancer Nursing Today",
+        "summary": "Zoliflodacin (NUZOLVENCE®) Receives WHO Recommendation as Alternative Treatment for Uncomplicated Urogenital Gonorrhea BioSpace",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-11-25T16:11:50.000Z",
-        "publisherUrl": "https://www.cancernursingtoday.com/post/why-oncology-nurses-should-ask-childhood-cancer-survivors-about-fertility"
+        "pubDate": "2026-11-26T00:53:37.000Z",
+        "publisherUrl": "https://www.biospace.com/press-releases/zoliflodacin-nuzolvence-receives-who-recommendation-as-alternative-treatment-for-uncomplicated-urogenital-gonorrhea"
+      },
+      {
+        "id": "art-06800819f568",
+        "title": "How a freelancer pitched a feature on the rising fear of childbirth to Women’s Health magazine - Association of Health Care Journalists",
+        "source": "Association of Health Care Journalists",
+        "feedId": "reproductive-health-news",
+        "domain": "healthjournalism.org",
+        "url": "https://healthjournalism.org/blog/2026/11/how-i-pitched-it-fear-of-childbirth/",
+        "video": false,
+        "summary": "How a freelancer pitched a feature on the rising fear of childbirth to Women’s Health magazine Association of Health Care Journalists",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T19:08:00.000Z",
+        "publisherUrl": "https://healthjournalism.org/blog/2026/11/how-i-pitched-it-fear-of-childbirth/"
+      },
+      {
+        "id": "art-a455020f0368",
+        "title": "How pelvic physical therapy may help address erectile dysfunction - Urology Times",
+        "source": "Urology Times",
+        "feedId": "men-sexual-health",
+        "domain": "urologytimes.com",
+        "url": "https://www.urologytimes.com/shorts/how-pelvic-physical-therapy-may-help-address-erectile-dysfunction",
+        "video": false,
+        "summary": "How pelvic physical therapy may help address erectile dysfunction Urology Times",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T19:00:00.000Z",
+        "publisherUrl": "https://www.urologytimes.com/shorts/how-pelvic-physical-therapy-may-help-address-erectile-dysfunction"
       },
       {
         "id": "art-d15532d4375d",

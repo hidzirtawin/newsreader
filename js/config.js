@@ -1377,6 +1377,20 @@ const MEN_HEALTH_FEEDS = [
 ];
 FEEDS.push(...MEN_HEALTH_FEEDS);
 
+const WOMENS_HEALTH_FEEDS = [
+  { id: 'medicalxpress-womens-health', name: "Medical Xpress Women's Health", domain: 'medicalxpress.com', group: 'Health', url: 'https://medicalxpress.com/rss-feed/womens-health-news/' },
+  { id: 'womens-health-magazine', name: "Women's Health", domain: 'womenshealthmag.com', group: 'Health', url: 'https://www.womenshealthmag.com/rss/health.xml' },
+  { id: 'women-health-news', name: "Women's Health News", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22women%27s+health%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'women-sexual-health-news', name: "Women's Sexual Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22women%27s+sexual+health%22+OR+%22female+sexual+health%22+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'reproductive-health-news', name: 'Reproductive Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=reproductive+health+women+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'menopause-health-news', name: 'Menopause Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=menopause+health+research+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'fertility-pregnancy-news', name: 'Fertility & Pregnancy Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=fertility+pregnancy+health+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'healthline-womens-health', name: 'Healthline Women’s Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealthline.com+%22women%27s+health%22+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'medicalnews-womens-health', name: "Medical News Today Women's Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+%22women%27s+health%22+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'cleveland-womens-health', name: "Cleveland Clinic Women's Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Ahealth.clevelandclinic.org+women+health+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...WOMENS_HEALTH_FEEDS);
+
 const HEALTH_TOPIC = {
   id: 'health',
   label: 'HEALTH',
@@ -1387,6 +1401,7 @@ const HEALTH_TOPIC = {
     'mental-health-news', 'anxiety-therapy-news', 'healthline-mental', 'medicalnews-mental', 'verywellmind-mental', 'psychologytoday-mental',
     'sexual-health-news', 'healthline-sexual', 'medicalnews-sexual', 'plannedparenthood-sexual',
     'mens-health', 'mens-health-uk', 'men-health-news', 'men-sexual-health', 'testosterone-news', 'prostate-news', 'male-fertility', 'healthline-men', 'medicalnews-men', 'cleveland-men',
+    ...WOMENS_HEALTH_FEEDS.map((feed) => feed.id),
   ],
 };
 const scienceIndex = TOPICS.findIndex((topic) => topic.id === 'science');
@@ -1394,6 +1409,7 @@ TOPICS.splice(scienceIndex === -1 ? TOPICS.length : scienceIndex, 0, HEALTH_TOPI
 
 const HEALTH_SUBTOPICS = [
   { id: 'health-men', label: "MEN'S HEALTH", title: "Men's Health", health: true, feeds: ['mens-health', 'mens-health-uk', 'men-health-news', 'men-sexual-health', 'testosterone-news', 'prostate-news', 'male-fertility', 'healthline-men', 'medicalnews-men', 'cleveland-men'] },
+  { id: 'health-women', label: "WOMEN'S HEALTH", title: "Women's Health", health: true, feeds: WOMENS_HEALTH_FEEDS.map((feed) => feed.id) },
 ];
 for (const topic of HEALTH_SUBTOPICS) TOPICS.push(topic);
 
@@ -1634,8 +1650,9 @@ FEEDS.push(...RESEARCH_FEEDS);
 
 const RESEARCH_TOPIC = {
   id: 'research',
-  label: 'RESEARCH',
-  title: 'Health Research',
+  label: 'MEDICAL SCIENCE',
+  title: 'Medical Science & Research',
+  health: true,
   research: true,
   hiddenFromBar: true,
   limit: 48,
