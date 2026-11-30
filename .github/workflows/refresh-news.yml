@@ -1,10 +1,11 @@
-name: Refresh news editions (15 min)
+name: Refresh news editions (10 min)
 
 on:
   schedule:
-    # Every 15 minutes. The job takes several minutes; the shared
-    # concurrency group below prevents overlapping refreshes.
-    - cron: '*/15 * * * *'
+    # Every 10 minutes. The job takes a couple of minutes; the shared
+    # concurrency group below prevents overlapping refreshes. GitHub treats
+    # scheduled runs as best-effort, so the app also crawls live feeds itself.
+    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,7 +39,9 @@ jobs:
           fi
           git commit -m "Refresh news editions"
           for attempt in 1 2 3; do
-            git pull --rebase origin main || true
+            # If the bot's fresh data collides with another push, keep the
+            # freshly generated editions (the commit being replayed).
+            git pull --rebase -X theirs origin main || git rebase --abort || true
             if git push; then
               exit 0
             fi

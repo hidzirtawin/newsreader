@@ -6,6 +6,7 @@ import { PIPER_VOICES, defaultPiperVoice, piperSupports, piperVoiceFor, piperWav
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
+  TOPICS,
   BRIEF_ONLY_DOMAINS,
   LIVE_CACHE_TTL,
   COUNTRY_DESKS,
@@ -4408,9 +4409,17 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
       state.fromSnapshot = true;
       renderFeed();
       updateStatusLine();
-      pollSnapshotTopic(topic, { token, initial: true }).then((polled) => {
-        if (!polled && token === state.fetchToken) refreshTopic(topic, { token, background: true });
-      });
+      const snapshotAge = Date.now() - Date.parse(snapshot.updatedAt || '');
+      if (!Number.isFinite(snapshotAge) || snapshotAge > LIVE_CACHE_TTL) {
+        // The cloud edition is stale, so crawl the publisher feeds right away
+        // instead of waiting for the five-minute ticker.
+        refreshTopic(topic, { token, background: true });
+      } else {
+        pollSnapshotTopic(topic, { token, initial: true }).then((polled) => {
+          if (!polled && token === state.fetchToken) refreshTopic(topic, { token, background: true });
+        });
+      }
+      scheduleIdleCrawl();
       return;
     }
   }
@@ -4419,6 +4428,7 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
   updateStatusLine();
   const polled = await pollSnapshotTopic(topic, { token, initial: true });
   if (!polled && token === state.fetchToken) refreshTopic(topic, { token, background: false });
+  scheduleIdleCrawl();
 }
 
 async function refreshTopic(topic, { token = state.fetchToken, background = false } = {}) {
@@ -4447,7 +4457,9 @@ async function refreshTopic(topic, { token = state.fetchToken, background = fals
     if (token !== state.fetchToken) return;
     const wasSnapshot = state.fromSnapshot;
     const previousUpdated = state.lastUpdated;
-    const isBackground = background && hadArticles;
+    // A saved edition is only a placeholder: when live stories arrive, replace
+    // it straight away so the desk never looks hours out of date.
+    const isBackground = background && hadArticles && !state.fromSnapshot;
     const mergedResults = mergeSourceResults(previousResults, payload.results);
     const mergedArticles = dedupeArticles([
       ...(payload.articles || []),
@@ -4709,6 +4721,74 @@ function scheduleAutoRefresh() {
     if (document.hidden) return;
     if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
   }, 30000);
+}
+
+/* ------------------------------------------------------------------ */
+/* Background crawler                                                  */
+/* ------------------------------------------------------------------ */
+
+// While the app is open it quietly keeps the other desks warm: every few
+// minutes it crawls two desks whose saved stories are older than the live
+// cache window, so switching desks shows fresh headlines instantly instead
+// of a multi-hour-old cloud edition.
+const CRAWL_COOLDOWN = 4 * 60 * 1000;
+let crawlTimer = null;
+let crawlLastRun = 0;
+let crawlCursor = 0;
+
+function crawlPool() {
+  const nav = NAV_CATEGORIES.find((category) => category.topics.includes(state.topicId));
+  const inCategory = (nav ? nav.topics : [])
+    .map((id) => getTopic(id))
+    .filter(Boolean);
+  const everything = [...inCategory, ...TOPICS];
+  const seen = new Set();
+  return everything.filter((topic) => {
+    if (!topic || seen.has(topic.id)) return false;
+    seen.add(topic.id);
+    if (topic.id === state.topicId) return false;
+    if (topic.type || topic.custom || topic.briefing) return false;
+    return true;
+  }).sort((a, b) => Number(Boolean(b.country)) - Number(Boolean(a.country)));
+}
+
+function scheduleIdleCrawl(delay = 15000) {
+  clearTimeout(crawlTimer);
+  crawlTimer = setTimeout(runIdleCrawl, delay);
+}
+
+async function runIdleCrawl() {
+  if (document.hidden || navigator.onLine === false) return;
+  if (state.readerOpen || state.listeningActive || state.listenMode || state.videoOpen || state.loading) return;
+  if (Date.now() - crawlLastRun < CRAWL_COOLDOWN) return;
+  const pool = crawlPool().filter((topic) => {
+    const cached = readLiveCache(topic.id);
+    return !cached || Date.now() - Number(cached.cachedAt || 0) > LIVE_CACHE_TTL;
+  });
+  if (!pool.length) {
+    crawlCursor = 0;
+    return;
+  }
+  crawlLastRun = Date.now();
+  const batch = Math.min(2, pool.length);
+  for (let i = 0; i < batch; i += 1) {
+    if (document.hidden) break;
+    const topic = pool[crawlCursor % pool.length];
+    crawlCursor += 1;
+    try {
+      const payload = await fetchTopicArticles(topic);
+      if (payload.articles?.length) {
+        saveLiveCache(topic.id, {
+          articles: payload.articles.slice(0, 40),
+          results: payload.results,
+          fetchedAt: payload.fetchedAt,
+        });
+      }
+    } catch {
+      // A busy proxy or offline moment is fine; the next pass retries.
+    }
+  }
+  if (!document.hidden) scheduleIdleCrawl();
 }
 
 function updateVisibleTimes() {
@@ -6825,6 +6905,7 @@ window.addEventListener('offline', () => showToast('You are offline. Saved headl
 function checkDueRefresh() {
   if (document.hidden) return;
   if (Date.now() - state.lastAutoPoll >= 5 * 60 * 1000) pollCurrentTopic({ forceLive: true });
+  scheduleIdleCrawl();
 }
 
 document.addEventListener('visibilitychange', checkDueRefresh);

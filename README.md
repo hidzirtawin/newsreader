@@ -13,7 +13,7 @@ Built in the spirit of [OpenWire](https://github.com/AnsonLai/OpenWire) (AGPL-3.
 - **CarPlay and lock-screen controls** — podcast and radio playback publishes metadata through the Media Session API, so next/previous episode (or station), play/pause and ±15-second controls work from CarPlay, the lock screen and headphone controls.
 - **Strictly latest-first** — the lead story and every card below it are ordered by publication time, newest at the top and older stories at the bottom. There is no editorial reshuffling.
 - **Magazine feed** — lead story, two-column features, compact rows and mid-feed banners. Stories without photos fall back to clean text layouts.
-- **Auto-refresh** — every five minutes the app quietly checks a watch set of high-frequency wires and mastheads. New stories appear in a banner at the top; click it to bring the fresh edition forward without losing your place.
+- **Auto-refresh** — every five minutes the app quietly checks a watch set of high-frequency wires and mastheads. New stories appear in a banner at the top; click it to bring the fresh edition forward without losing your place. A saved edition is replaced by live stories as soon as they arrive, so a desk never sits on a stale snapshot.
 - **Briefing desk** — a summary-first digest of the latest world, politics, business, tech, science, health, sport and culture stories. Each brief shows the headline and its summary on one screen, grouped by section, and opens the full article or Listen mode with one tap.
 - **Magazine desk** — The Economist, Playboy, Penthouse, Rolling Stone, Pitchfork, NME, Maxim, TIME, WIRED, The New Yorker, Vanity Fair, Vogue, GQ, Cosmopolitan, Men’s Health, Popular Mechanics, Billboard, Bon Appétit, Epicurious, XXL, The Source, National Geographic, Reader’s Digest, Newsweek, The Atlantic, Smithsonian, New York Magazine, The Cut, Vulture, Food & Wine, Serious Eats, Allrecipes, Delish, Complex, HotNewHipHop, Esquire, Harper’s Bazaar and Runner’s World. Adult and men’s magazines are official publications; paywalled titles are kept in this desk and the reader finds free text or shows the summary.
 - **Comedy desk** — stand-up clips and comedy videos from Key & Peele, Netflix Is A Joke, The Daily Show, Last Week Tonight, SNL, the late-night shows, Kill Tony, Theo Von, Don’t Tell Comedy, Dry Bar Comedy, Just For Laughs, The Chaser, Andrew Schulz, Tuesdays with Stories, Sam Morril, TigerBelly, Bad Friends, Tom Segura, Comedy Dynamics, The Adam Friedland Show, ShxtsNGigs and Max Amini, plus comedy news from Chortle, British Comedy Guide, Laughing Squid, The Comedy Bureau, The Hard Times and The A.V. Club.
@@ -68,7 +68,7 @@ Built in the spirit of [OpenWire](https://github.com/AnsonLai/OpenWire) (AGPL-3.
 
 Built-in topics refresh from the same-origin edition snapshot and a tiny `data/version.json` marker, so they do not depend on public CORS proxies. The snapshot includes 50+ country desks and the free-outlet expansion; custom topics and custom feeds still use the proxy waterfall when needed.
 
-The default order is **Latest first**. Auto-refresh runs every five minutes while the page is visible and online. For built-in desks it checks the small same-origin version marker, then downloads the new edition only when it has changed. New stories wait in a banner until you choose to apply them. Background refreshes never re-render the page, scroll position or the audio player; manual refresh remains an explicit action.
+The default order is **Latest first**. Auto-refresh runs every five minutes while the page is visible and online. A background crawler also keeps the other desks warm: every few minutes it fetches one desk whose saved stories are older than ten minutes, so switching desks shows live headlines immediately. Saved editions are treated as placeholders and swapped for live stories as soon as the crawl returns. Background refreshes never disturb the reader, scroll position or the audio player; manual refresh remains an explicit action.
 
 ## Run it
 
@@ -103,7 +103,7 @@ The script is safe to run on a schedule (cron, GitHub Actions, etc.). Keep photo
 
 Any static host works: GitHub Pages, Cloudflare Pages, Netlify, Vercel, S3 or Nginx. Publish the repository root.
 
-The included workflow at `.github/workflows/refresh-news.yml` rebuilds the bundled news editions every 10 minutes and commits them back; `.github/workflows/refresh-podcasts.yml` refreshes podcast feeds every six hours. Enable GitHub Actions write permissions for the repository (or adapt the workflow to publish to your host) so the static snapshot stays fresh between client auto-refresh cycles.
+The included workflow at `.github/workflows/refresh-news.yml` rebuilds the bundled news editions every 10 minutes and commits them back (GitHub treats scheduled runs as best-effort, which is why the app also crawls live feeds itself); `.github/workflows/refresh-podcasts.yml` refreshes podcast feeds every six hours. Enable GitHub Actions write permissions for the repository (or adapt the workflow to publish to your host) so the static snapshot stays fresh between client auto-refresh cycles.
 
 ## Notes on sources
 
