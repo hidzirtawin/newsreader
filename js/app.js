@@ -2870,8 +2870,8 @@ const NAV_CATEGORIES = [
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
-  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'islam'] },
-  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'live-tv', 'podcasts', 'radio'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology'] },
+  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
 ];
 
 function navVisibleTopics() {
