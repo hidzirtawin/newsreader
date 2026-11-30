@@ -3728,6 +3728,21 @@ export const FEED_LIMIT = 14;
 export const TOPIC_ARTICLE_LIMIT = 72;
 export const LIVE_CACHE_TTL = 10 * 60 * 1000;
 
+/**
+ * Always-on Cloudflare Worker that crawls every desk every few minutes. The
+ * app reads its edition first and falls back to the bundled GitHub Pages copy
+ * when the worker is unreachable or empty.
+ */
+export const REMOTE_DATA_BASE = 'https://newsreader-crawler.hidzir215.workers.dev';
+
+export function dataSources(file, timestamp = '') {
+  const suffix = timestamp ? `?ts=${encodeURIComponent(timestamp)}` : '';
+  const local = `./data/${file}${suffix}`;
+  if (!REMOTE_DATA_BASE) return [local];
+  return [`${REMOTE_DATA_BASE}/data/${file}${suffix}`, local];
+}
+
+
 export function getFeedById(id) {
   return FEEDS.find((feed) => feed.id === id) || null;
 }

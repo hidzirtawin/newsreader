@@ -17,9 +17,9 @@ const SEED_URL = 'https://hidzirtawin.github.io/newsreader/data/news.json';
 const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-const RUN_BUDGET_MS = 20000;
-const MAX_FEEDS_PER_RUN = 320;
-const CONCURRENCY = 16;
+const RUN_BUDGET_MS = 22000;
+const MAX_FEEDS_PER_RUN = 420;
+const CONCURRENCY = 48;
 const FEED_LIMIT = 14;
 const MAX_TOPIC_ARTICLES = 80;
 const KV_KEYS = { edition: 'edition', meta: 'meta', version: 'version', plan: 'plan' };
@@ -239,7 +239,7 @@ function dedupeByUrl(articles) {
 /* Fetching                                                            */
 /* ------------------------------------------------------------------ */
 
-async function fetchWithTimeout(url, { timeoutMs = 10000, headers = {} } = {}) {
+async function fetchWithTimeout(url, { timeoutMs = 6000, headers = {} } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -373,8 +373,10 @@ async function runCrawl(env) {
     slice.push(plan.feeds[(startCursor + i) % total]);
   }
 
+  let attempted = 0;
   const results = await pool(slice, CONCURRENCY, async (feed) => {
     if (Date.now() - startedAt > RUN_BUDGET_MS) return null;
+    attempted += 1;
     return crawlFeed(feed);
   });
 
@@ -419,10 +421,13 @@ async function runCrawl(env) {
   }
 
   meta = {
-    cursor: (startCursor + slice.length) % total,
+    // Advance only past feeds we actually tried, so a budget-limited run does
+    // not skip the rest of the list until the next full cycle.
+    cursor: (startCursor + attempted) % total,
     feedStatus: status,
     updatedAt: now,
     crawled,
+    attempted,
     slice: slice.length,
     durationMs: Date.now() - startedAt,
   };
@@ -433,8 +438,8 @@ async function runCrawl(env) {
     env.NEWS.put(KV_KEYS.version, JSON.stringify({ news: now, updatedAt: now })),
   ]);
 
-  console.log(JSON.stringify({ event: 'crawl', crawled, slice: slice.length, desks: Object.keys(edition).length, ms: meta.durationMs }));
-  return { ok: true, crawled, slice: slice.length, cursor: meta.cursor, durationMs: meta.durationMs };
+  console.log(JSON.stringify({ event: 'crawl', crawled, attempted, slice: slice.length, desks: Object.keys(edition).length, ms: meta.durationMs }));
+  return { ok: true, crawled, attempted, slice: slice.length, cursor: meta.cursor, durationMs: meta.durationMs };
 }
 
 /* ------------------------------------------------------------------ */

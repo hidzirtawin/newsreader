@@ -16,6 +16,7 @@ import {
   isSmokingArticle,
   getFeedById,
   normalizeDomain,
+  dataSources,
 } from './config.js';
 import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.js';
 
@@ -628,15 +629,25 @@ let snapshotPromise = null;
 
 export function loadSnapshot() {
   if (!snapshotPromise) {
-    snapshotPromise = fetch('./data/news.json', { cache: 'no-cache' })
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
-      })
-      .catch((error) => {
-        console.warn('Snapshot unavailable', error);
-        return {};
-      });
+    snapshotPromise = (async () => {
+      for (const url of dataSources('news.json', Date.now())) {
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 12000);
+          try {
+            const response = await fetch(url, { cache: 'no-cache', signal: controller.signal });
+            if (!response.ok) continue;
+            const snapshot = await response.json();
+            if (snapshot && typeof snapshot === 'object' && Object.keys(snapshot).length) return snapshot;
+          } finally {
+            clearTimeout(timer);
+          }
+        } catch {
+          // Try the next source (worker, then the bundled copy).
+        }
+      }
+      return {};
+    })();
   }
   return snapshotPromise;
 }

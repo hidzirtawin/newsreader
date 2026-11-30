@@ -104,6 +104,21 @@ The script is safe to run on a schedule (cron, GitHub Actions, etc.). Keep photo
 
 Any static host works: GitHub Pages, Cloudflare Pages, Netlify, Vercel, S3 or Nginx. Publish the repository root.
 
+### Always-on crawler (Cloudflare Worker)
+
+The app prefers a Cloudflare Worker at `https://newsreader-crawler.hidzir215.workers.dev` (`worker/`). Its cron runs **every 5 minutes**, fetches publisher feeds directly over the Worker runtime (no CORS proxies), merges the newest stories into a per-desk edition and stores it in Workers KV. Each invocation works through a rotating slice of the feed list with a wall-clock budget, so a full pass over all desks completes in roughly 15 minutes. The app reads `/data/news.json` and `/data/version.json` from the Worker first and silently falls back to the bundled GitHub Pages copy (and to its own in-browser crawl) if the Worker is unavailable.
+
+To redeploy or move it to another account:
+
+```bash
+cd worker
+npx wrangler login            # or set CLOUDFLARE_API_TOKEN
+npx wrangler kv namespace create NEWSREADER_KV   # copy the id into wrangler.toml
+npx wrangler deploy
+```
+
+Set `RUN_KEY` (`npx wrangler secret put RUN_KEY`) to allow a manual `GET /run?key=...` crawl. `/health` reports cursor, coverage and timing. Update `REMOTE_DATA_BASE` in `js/config.js` if the Worker moves.
+
 The included workflow at `.github/workflows/refresh-news.yml` rebuilds the bundled news editions every 10 minutes and commits them back (GitHub treats scheduled runs as best-effort, which is why the app also crawls live feeds itself); `.github/workflows/refresh-podcasts.yml` refreshes podcast feeds every six hours. Enable GitHub Actions write permissions for the repository (or adapt the workflow to publish to your host) so the static snapshot stays fresh between client auto-refresh cycles.
 
 ## Notes on sources

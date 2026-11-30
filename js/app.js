@@ -7,6 +7,7 @@ import {
   STRATEGY_META,
   TOPIC_PRESETS,
   TOPICS,
+  dataSources,
   BRIEF_ONLY_DOMAINS,
   LIVE_CACHE_TTL,
   COUNTRY_DESKS,
@@ -4275,10 +4276,19 @@ function hideSourceView() {
 
 async function loadSnapshotVersion() {
   try {
-    const response = await fetch(`./data/version.json?ts=${Date.now()}`, { cache: 'no-store' });
-    if (!response.ok) return;
-    const data = await response.json();
-    if (data?.news) state.snapshotVersion = data.news;
+    for (const url of dataSources('version.json', Date.now())) {
+      try {
+        const response = await fetch(url, { cache: 'no-store' });
+        if (!response.ok) continue;
+        const data = await response.json();
+        if (data?.news) {
+          state.snapshotVersion = data.news;
+          return;
+        }
+      } catch {
+        // Fall through to the bundled version marker.
+      }
+    }
   } catch { /* offline or first build */ }
 }
 
@@ -4286,10 +4296,18 @@ async function pollSnapshotTopic(topic, { token = state.fetchToken, force = fals
   if (!topic || topic.custom) return false;
   try {
     let version = state.snapshotVersion;
-    const versionResponse = await fetch(`./data/version.json?ts=${Date.now()}`, { cache: 'no-store' });
-    if (versionResponse.ok) {
-      const versionData = await versionResponse.json();
-      version = versionData?.news || version;
+    for (const url of dataSources('version.json', Date.now())) {
+      try {
+        const versionResponse = await fetch(url, { cache: 'no-store' });
+        if (!versionResponse.ok) continue;
+        const versionData = await versionResponse.json();
+        if (versionData?.news) {
+          version = versionData.news;
+          break;
+        }
+      } catch {
+        // Try the next version source.
+      }
     }
     if (!force && version && version === state.snapshotVersion) {
       state.lastAutoPoll = Date.now();
@@ -4298,9 +4316,21 @@ async function pollSnapshotTopic(topic, { token = state.fetchToken, force = fals
       return true;
     }
 
-    const response = await fetch(`./data/news.json?ts=${Date.now()}`, { cache: 'no-store' });
-    if (!response.ok) return false;
-    const snapshot = await response.json();
+    let snapshot = null;
+    for (const url of dataSources('news.json', Date.now())) {
+      try {
+        const response = await fetch(url, { cache: 'no-store' });
+        if (!response.ok) continue;
+        const candidate = await response.json();
+        if (candidate && typeof candidate === 'object' && Object.keys(candidate).length) {
+          snapshot = candidate;
+          break;
+        }
+      } catch {
+        // Try the next snapshot source.
+      }
+    }
+    if (!snapshot) return false;
     const entry = snapshot?.[topic.id];
     if (!entry || !Array.isArray(entry.articles)) return false;
     if (token !== state.fetchToken) return false;
