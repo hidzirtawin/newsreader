@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:27:26.751Z",
+  "updatedAt": "2026-11-30T16:15:55.205Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -3197,6 +3197,66 @@
       "id": "cleveland-men",
       "name": "Cleveland Clinic Men's Health",
       "url": "https://news.google.com/rss/search?q=site%3Ahealth.clevelandclinic.org+men%27s+health+when%3A60d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalxpress-womens-health",
+      "name": "Medical Xpress Women's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalxpress.com+women%27s+health+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "womens-health-magazine",
+      "name": "Women's Health",
+      "url": "https://www.womenshealthmag.com/rss/health.xml",
+      "video": false
+    },
+    {
+      "id": "women-health-news",
+      "name": "Women's Health News",
+      "url": "https://news.google.com/rss/search?q=%22women%27s+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "women-sexual-health-news",
+      "name": "Women's Sexual Health",
+      "url": "https://news.google.com/rss/search?q=%22women%27s+sexual+health%22+OR+%22female+sexual+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "reproductive-health-news",
+      "name": "Reproductive Health",
+      "url": "https://news.google.com/rss/search?q=reproductive+health+women+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "menopause-health-news",
+      "name": "Menopause Health",
+      "url": "https://news.google.com/rss/search?q=menopause+health+research+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fertility-pregnancy-news",
+      "name": "Fertility & Pregnancy Health",
+      "url": "https://news.google.com/rss/search?q=fertility+pregnancy+health+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "healthline-womens-health",
+      "name": "Healthline Women’s Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+%22women%27s+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "medicalnews-womens-health",
+      "name": "Medical News Today Women's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+%22women%27s+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cleveland-womens-health",
+      "name": "Cleveland Clinic Women's Health",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealth.clevelandclinic.org+women+health+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
