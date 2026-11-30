@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:58:58.900Z",
+  "updatedAt": "2026-11-30T08:30:39.474Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -575,6 +575,61 @@
       "id": "jocko-podcast",
       "name": "Jocko Podcast",
       "feedUrl": "https://feeds.redcircle.com/64a89f88-a245-4098-8d8d-496325ec4f74"
+    },
+    {
+      "id": "craig-groeschel-leadership",
+      "name": "Craig Groeschel Leadership Podcast",
+      "feedUrl": "https://feeds.simplecast.com/atgtihd0"
+    },
+    {
+      "id": "coaching-for-leaders",
+      "name": "Coaching for Leaders",
+      "feedUrl": "https://feeds.podcastmirror.com/coaching-for-leaders"
+    },
+    {
+      "id": "the-leadership-podcast",
+      "name": "The Leadership Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/81834/destinations/381054.xml"
+    },
+    {
+      "id": "maxwell-leadership-podcast",
+      "name": "Maxwell Leadership Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/124817/destinations/741200.xml"
+    },
+    {
+      "id": "no-bullshit-leadership",
+      "name": "No Bullsh!t Leadership",
+      "feedUrl": "https://feeds.acast.com/public/shows/2fec86c4-2f6a-5de0-abd4-1301a5d509fc"
+    },
+    {
+      "id": "art-of-manliness",
+      "name": "The Art of Manliness",
+      "feedUrl": "https://rss.art19.com/the-art-of-manliness"
+    },
+    {
+      "id": "mantalks-podcast",
+      "name": "ManTalks Podcast",
+      "feedUrl": "https://feeds.captivate.fm/mantalks-podcast/"
+    },
+    {
+      "id": "evolved-caveman",
+      "name": "The Evolved Caveman",
+      "feedUrl": "https://evolvedcaveman.podomatic.com/rss2.xml"
+    },
+    {
+      "id": "mens-self-help",
+      "name": "The Men’s Self-Help Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/192151/destinations/1351447.xml"
+    },
+    {
+      "id": "american-masculinity",
+      "name": "The American Masculinity Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/2470364.rss"
+    },
+    {
+      "id": "order-of-man",
+      "name": "Order of Man",
+      "feedUrl": "https://rss.libsyn.com/shows/65536/destinations/261453.xml"
     },
     {
       "id": "huberman-lab",
