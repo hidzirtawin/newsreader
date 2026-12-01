@@ -1344,6 +1344,33 @@ const HOROLOGY_TOPIC = {
 const horologyIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(horologyIndex === -1 ? TOPICS.length : horologyIndex, 0, HOROLOGY_TOPIC);
 
+const PERFUME_FEEDS = [
+  { id: 'perfumer-flavorist', name: 'Perfumer & Flavorist', domain: 'perfumerflavorist.com', group: 'Fragrance', url: 'https://www.perfumerflavorist.com/rss/' },
+  { id: 'cosmetics-business', name: 'Cosmetics Business', domain: 'cosmeticsbusiness.com', group: 'Fragrance', url: 'https://cosmeticsbusiness.com/rss' },
+  { id: 'perfume-news', name: 'Perfume News', domain: 'news.google.com', group: 'Fragrance', googleNews: true, url: 'https://news.google.com/rss/search?q=%28luxury+perfume+OR+fragrance+OR+oud%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'oud-news', name: 'Oud & Attar', domain: 'news.google.com', group: 'Fragrance', googleNews: true, url: 'https://news.google.com/rss/search?q=%28oud+OR+attar+OR+%22Middle+Eastern+perfume%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'niche-fragrance-news', name: 'Niche Fragrance', domain: 'news.google.com', group: 'Fragrance', googleNews: true, url: 'https://news.google.com/rss/search?q=%28niche+fragrance+OR+%22fragrance+launch%22+OR+%22perfume+launch%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'luxury-fragrance-news', name: 'Luxury Fragrance', domain: 'news.google.com', group: 'Fragrance', googleNews: true, url: 'https://news.google.com/rss/search?q=%28%22luxury+perfume%22+OR+%22luxury+fragrance%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...PERFUME_FEEDS);
+
+const PERFUME_TOPIC = {
+  id: 'perfume',
+  label: 'PERFUMES',
+  title: 'Perfumes & Fragrance',
+  perfume: true,
+  maxAgeHours: 168,
+  preferBundled: true,
+  limit: 60,
+  feeds: [
+    'now-smell-this', 'cafleurebon', 'australian-perfume-junkies', 'perfume-society',
+    'perfumer-flavorist', 'cosmetics-business',
+    'perfume-news', 'oud-news', 'niche-fragrance-news', 'luxury-fragrance-news',
+  ],
+};
+const perfumeIndex = TOPICS.findIndex((topic) => topic.id === 'horology');
+TOPICS.splice(perfumeIndex === -1 ? TOPICS.length : perfumeIndex + 1, 0, PERFUME_TOPIC);
+
 const NUSANTARA_VIDEO_TOPIC = {
   id: 'nusantara-video',
   label: 'MALAY/INDO',

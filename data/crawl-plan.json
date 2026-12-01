@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:06:10.664Z",
+  "updatedAt": "2026-12-01T22:09:20.681Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -5390,6 +5390,120 @@
       ]
     },
     {
+      "id": "now-smell-this",
+      "name": "Now Smell This",
+      "url": "https://www.nstperfume.com/feed/",
+      "domain": "nstperfume.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "cafleurebon",
+      "name": "ÇaFleureBon",
+      "url": "https://cafleurebon.com/feed/",
+      "domain": "cafleurebon.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "australian-perfume-junkies",
+      "name": "Australian Perfume Junkies",
+      "url": "https://australianperfumejunkies.com/feed/",
+      "domain": "australianperfumejunkies.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "perfume-society",
+      "name": "The Perfume Society",
+      "url": "https://perfumesociety.org/feed/",
+      "domain": "perfumesociety.org",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "perfumer-flavorist",
+      "name": "Perfumer & Flavorist",
+      "url": "https://www.perfumerflavorist.com/rss/",
+      "domain": "perfumerflavorist.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
+      "id": "cosmetics-business",
+      "name": "Cosmetics Business",
+      "url": "https://cosmeticsbusiness.com/rss",
+      "domain": "cosmeticsbusiness.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
+      "id": "perfume-news",
+      "name": "Perfume News",
+      "url": "https://news.google.com/rss/search?q=%28luxury+perfume+OR+fragrance+OR+oud%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
+      "id": "oud-news",
+      "name": "Oud & Attar",
+      "url": "https://news.google.com/rss/search?q=%28oud+OR+attar+OR+%22Middle+Eastern+perfume%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
+      "id": "niche-fragrance-news",
+      "name": "Niche Fragrance",
+      "url": "https://news.google.com/rss/search?q=%28niche+fragrance+OR+%22fragrance+launch%22+OR+%22perfume+launch%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
+      "id": "luxury-fragrance-news",
+      "name": "Luxury Fragrance",
+      "url": "https://news.google.com/rss/search?q=%28%22luxury+perfume%22+OR+%22luxury+fragrance%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "perfume"
+      ]
+    },
+    {
       "id": "yt-berita-mediacorp",
       "name": "Berita Mediacorp",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUnNm_u4ibQrL4LvVsx9cYw",
@@ -6445,50 +6559,6 @@
       "name": "Fashionista",
       "url": "https://fashionista.com/.rss/full/",
       "domain": "fashionista.com",
-      "video": false,
-      "googleNews": false,
-      "topics": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "now-smell-this",
-      "name": "Now Smell This",
-      "url": "https://www.nstperfume.com/feed/",
-      "domain": "nstperfume.com",
-      "video": false,
-      "googleNews": false,
-      "topics": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "cafleurebon",
-      "name": "ÇaFleureBon",
-      "url": "https://cafleurebon.com/feed/",
-      "domain": "cafleurebon.com",
-      "video": false,
-      "googleNews": false,
-      "topics": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "australian-perfume-junkies",
-      "name": "Australian Perfume Junkies",
-      "url": "https://australianperfumejunkies.com/feed/",
-      "domain": "australianperfumejunkies.com",
-      "video": false,
-      "googleNews": false,
-      "topics": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "perfume-society",
-      "name": "The Perfume Society",
-      "url": "https://perfumesociety.org/feed/",
-      "domain": "perfumesociety.org",
       "video": false,
       "googleNews": false,
       "topics": [
@@ -9826,6 +9896,31 @@
       "keywords": [],
       "limit": 60,
       "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "perfume",
+      "label": "PERFUMES",
+      "title": "Perfumes & Fragrance",
+      "feeds": [
+        "now-smell-this",
+        "cafleurebon",
+        "australian-perfume-junkies",
+        "perfume-society",
+        "perfumer-flavorist",
+        "cosmetics-business",
+        "perfume-news",
+        "oud-news",
+        "niche-fragrance-news",
+        "luxury-fragrance-news"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "maxAgeHours": 168,
       "video": false,
       "allowVideo": false,
       "country": false,
