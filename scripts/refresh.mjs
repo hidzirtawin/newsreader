@@ -247,7 +247,12 @@ function freshArticles(articles) {
 
 function freshTopicArticles(topic, articles) {
   if (topic?.id === 'islam') return articles.filter((article) => isFreshIslamVideo(article));
-  return articles.filter((article) => isRecentNewsArticle(article));
+  const maxAgeHours = Number(topic?.maxAgeHours) > 0 ? Number(topic.maxAgeHours) : 24;
+  const cutoff = Date.now() - maxAgeHours * 60 * 60 * 1000;
+  return articles.filter((article) => {
+    const publishedAt = Date.parse(article?.pubDate || '');
+    return Number.isFinite(publishedAt) && publishedAt >= cutoff;
+  });
 }
 
 const RESEARCH_STUDY_PREFIX = /^\[(articles?|review|research|original research|clinical trial|meta-analysis|guideline|case report|health policy)\]/i;
@@ -718,6 +723,7 @@ async function writeCrawlPlan() {
       feeds: feedIds,
       keywords: topic.keywords || [],
       limit: topic.limit || 0,
+      maxAgeHours: Number(topic.maxAgeHours) > 0 ? Number(topic.maxAgeHours) : 24,
       video: Boolean(topic.video),
       allowVideo: Boolean(topic.allowVideo),
       country: Boolean(topic.country),

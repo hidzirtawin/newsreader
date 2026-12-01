@@ -299,25 +299,28 @@ function dedupeByUrl(articles) {
   return output;
 }
 
-function isRecentNewsArticle(article, now = Date.now()) {
+function isWithinAge(article, maxAgeMs, now = Date.now()) {
   const publishedAt = Date.parse(article?.pubDate || '');
   return Number.isFinite(publishedAt)
-    && publishedAt >= now - NEWS_MAX_AGE_MS
+    && publishedAt >= now - maxAgeMs
     && publishedAt <= now + FUTURE_DATE_TOLERANCE_MS;
 }
 
-function filterTopicFreshness(topicId, articles, now = Date.now()) {
-  if (topicId === 'islam') {
-    return (articles || []).filter((article) => article?.video && isRecentNewsArticle(article, now));
+function filterTopicFreshness(topic, articles, now = Date.now()) {
+  const id = typeof topic === 'string' ? topic : topic?.id;
+  const maxAgeHours = Number(topic?.maxAgeHours) > 0 ? Number(topic.maxAgeHours) : 24;
+  const maxAgeMs = maxAgeHours * 60 * 60 * 1000;
+  if (id === 'islam') {
+    return (articles || []).filter((article) => article?.video && isWithinAge(article, maxAgeMs, now));
   }
-  return (articles || []).filter((article) => isRecentNewsArticle(article, now));
+  return (articles || []).filter((article) => isWithinAge(article, maxAgeMs, now));
 }
 
-function pruneEditionFreshness(edition) {
+function pruneEditionFreshness(edition, topicById = new Map()) {
   if (!edition || typeof edition !== 'object') return edition;
   for (const [topicId, entry] of Object.entries(edition)) {
     if (!entry || !Array.isArray(entry.articles)) continue;
-    entry.articles = filterTopicFreshness(topicId, entry.articles);
+    entry.articles = filterTopicFreshness(topicById.get(topicId) || topicId, entry.articles);
   }
   return edition;
 }
@@ -541,8 +544,9 @@ async function runCrawl(env) {
   if (!edition || !Object.keys(edition).length) {
     edition = (await seedEdition(env)) || {};
   }
-  pruneEditionFreshness(edition);
+  pruneEditionFreshness(edition, topicById);
 
+  const topicById = new Map((plan.topics || []).map((topic) => [topic.id, topic]));
   const feedById = new Map(plan.feeds.map((feed) => [feed.id, feed]));
   const topicsByFeed = new Map();
   for (const topic of plan.topics || []) {
@@ -587,7 +591,7 @@ async function runCrawl(env) {
         .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0))
         .slice(0, limit);
       edition[topic.id] = {
-        articles: filterTopicFreshness(topic.id, merged),
+        articles: filterTopicFreshness(topic, merged),
         results: [],
         updatedAt: now,
       };
@@ -595,7 +599,6 @@ async function runCrawl(env) {
   }
 
   // Refresh the per-desk source disclosure for every desk we touched.
-  const topicById = new Map((plan.topics || []).map((topic) => [topic.id, topic]));
   for (const topicId of touchedTopics) {
     const topic = topicById.get(topicId);
     if (!topic || !edition[topicId]) continue;
@@ -681,7 +684,9 @@ export default {
     if (url.pathname === '/data/news.json') {
       const edition = await env.NEWS.get(KV_KEYS.edition, 'json');
       if (!edition) return json({}, { status: 503, cache: 'no-store' });
-      pruneEditionFreshness(edition);
+      const plan = (await env.NEWS.get(KV_KEYS.plan, 'json')) || null;
+      const topicById = new Map((plan?.topics || []).map((topic) => [topic.id, topic]));
+      pruneEditionFreshness(edition, topicById);
       return json(edition, { cache: 'public, max-age=60, stale-while-revalidate=600' });
     }
 

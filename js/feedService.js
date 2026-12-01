@@ -608,9 +608,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
   articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
-  articles = articles.filter((article) => topic.id === 'islam'
-    ? isFreshIslamVideo(article)
-    : isRecentNewsArticle(article));
+  articles = articles.filter((article) => articleIsRecentForTopic(article, topic));
 
   const successful = results.filter((result) => result.ok);
   if (!successful.length) {
@@ -658,49 +656,61 @@ export function loadSnapshot() {
   return snapshotPromise;
 }
 
+function articleIsRecentForTopic(article, topic) {
+  if (topic?.id === 'islam') return isFreshIslamVideo(article);
+  const maxAgeHours = Number(topic?.maxAgeHours) > 0 ? Number(topic.maxAgeHours) : 24;
+  const publishedAt = Date.parse(article?.pubDate || '');
+  return Number.isFinite(publishedAt)
+    && publishedAt >= Date.now() - maxAgeHours * 60 * 60 * 1000
+    && publishedAt <= Date.now() + 6 * 60 * 60 * 1000;
+}
+
 export async function getSnapshotForTopic(topic) {
-  let snapshot = await loadSnapshot();
-  let entry = snapshot?.[topic.id];
-  // The Worker can temporarily have a partial edition while its rotating
-  // crawler catches up with a newly added desk. Try the bundled edition for
-  // this specific topic before deciding there is no snapshot.
-  if (!entry) {
-    for (const url of dataSources('news.json', Date.now()).slice(1)) {
-      try {
-        const response = await fetch(url, { cache: 'no-cache' });
-        if (!response.ok) continue;
-        const candidate = await response.json();
-        if (candidate?.[topic.id]) {
-          snapshot = candidate;
-          entry = candidate[topic.id];
-          break;
-        }
-      } catch {
-        // Keep looking for a topic-specific bundled snapshot.
+  const build = (entry) => {
+    if (!entry || !Array.isArray(entry.articles)) return null;
+    let articles = entry.articles
+      .filter((article) => article && article.url && article.title)
+      .map((article) => applyRule({
+        ...article,
+        domain: article.domain || normalizeDomain(article.url),
+        source: article.source || getFeedById(article.feedId)?.name || 'News',
+      }));
+    if (topic.id === 'lifestyle') {
+      articles = articles.filter((article) => !isSmokingArticle(article));
+    }
+    if (topic.keywords?.length) {
+      articles = articles.filter((article) => keywordMatches(article, topic.keywords));
+    }
+    articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
+    articles = articles.filter((article) => articleIsRecentForTopic(article, topic));
+    return {
+      articles,
+      updatedAt: entry.updatedAt || '',
+      results: entry.results || [],
+      fromSnapshot: true,
+    };
+  };
+
+  const sources = dataSources('news.json', Date.now());
+  // Review/recipe desks are published on a slower cadence, so the bundled
+  // edition is usually fuller than a partially crawled Worker slice.
+  const ordered = topic?.preferBundled ? [...sources].reverse() : sources;
+  let best = null;
+  for (const url of ordered) {
+    try {
+      const response = await fetch(url, { cache: 'no-cache' });
+      if (!response.ok) continue;
+      const candidate = await response.json();
+      const built = build(candidate?.[topic.id]);
+      if (built?.articles.length) {
+        if (!topic?.preferBundled) return built;
+        if (!best || built.articles.length > best.articles.length) best = built;
       }
+    } catch {
+      // Try the next snapshot source.
     }
   }
-  if (!entry || !Array.isArray(entry.articles)) return null;
-  let articles = entry.articles
-    .filter((article) => article && article.url && article.title)
-    .map((article) => applyRule({
-      ...article,
-      domain: article.domain || normalizeDomain(article.url),
-      source: article.source || getFeedById(article.feedId)?.name || 'News',
-    }));
-  if (topic.id === 'lifestyle') {
-    articles = articles.filter((article) => !isSmokingArticle(article));
-  }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
-  articles = articles.filter((article) => topic.id === 'islam'
-    ? isFreshIslamVideo(article)
-    : isRecentNewsArticle(article));
-  return {
-    articles,
-    updatedAt: entry.updatedAt || '',
-    results: entry.results || [],
-    fromSnapshot: true,
-  };
+  return best;
 }
 
 export { getFeed };

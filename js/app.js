@@ -4204,9 +4204,27 @@ function updateFishingPanel() {
   if (panel) panel.innerHTML = fishingPanelInner();
 }
 
+function prioritizeTopicArticles(articles, topic) {
+  const priority = new Set(topic?.priorityFeeds || []);
+  if (!priority.size) return articles;
+  const first = [];
+  const rest = [];
+  for (const article of articles) {
+    (priority.has(article.feedId) ? first : rest).push(article);
+  }
+  return [...first, ...rest];
+}
+
 function filterRecentNewsForTopic(articles, topic) {
-  const isRecent = topic?.id === 'islam' ? isFreshIslamVideo : isRecentNewsArticle;
-  return (articles || []).filter((article) => isRecent(article));
+  const maxAgeHours = Number(topic?.maxAgeHours) > 0 ? Number(topic.maxAgeHours) : 24;
+  const cutoff = Date.now() - maxAgeHours * 60 * 60 * 1000;
+  const futureLimit = Date.now() + 6 * 60 * 60 * 1000;
+  return (articles || []).filter((article) => {
+    const publishedAt = Date.parse(article?.pubDate || '');
+    if (!Number.isFinite(publishedAt)) return false;
+    if (topic?.id === 'islam' && !article?.video) return false;
+    return publishedAt >= cutoff && publishedAt <= futureLimit;
+  });
 }
 
 async function loadFishingConditions(force = false) {
@@ -4251,9 +4269,10 @@ function renderFeed() {
     : curated;
   const unlocked = state.hideLocked ? lifestyleCurated.filter((article) => article.status !== 'locked') : lifestyleCurated;
   const searchQuery = String(state.feedSearch || '').trim().toLocaleLowerCase();
-  const visible = searchQuery
+  const searched = searchQuery
     ? unlocked.filter((article) => `${article.title || ''} ${article.source || ''} ${article.summary || ''}`.toLocaleLowerCase().includes(searchQuery))
     : unlocked;
+  const visible = prioritizeTopicArticles(searched, activeTopic);
   const researchMode = Boolean(activeTopic?.research);
   const researchBase = researchMode
     ? visible.filter((article) => matchesResearchArticle(article) && !RESEARCH_NEWS_DOMAINS.includes(normalizeDomain(article.domain || article.url)))
