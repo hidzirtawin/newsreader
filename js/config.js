@@ -1384,11 +1384,31 @@ const THE_RAKE_FEED = {
   domain: 'news.google.com',
   group: 'Magazine',
   googleNews: true,
-  url: 'https://news.google.com/rss/search?q=site%3Atherake.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen',
+  url: 'https://news.google.com/rss/search?q=site%3Atherake.com+when%3A180d&hl=en-US&gl=US&ceid=US%3Aen',
 };
-FEEDS.push(THE_RAKE_FEED);
+const THE_RAKE_SECTION_FEEDS = [
+  { id: 'the-rake-style', name: 'The Rake · Style', domain: 'news.google.com', group: 'Magazine', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atherake.com+%28fashion+OR+style+OR+tailoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'the-rake-watches', name: 'The Rake · Watches', domain: 'news.google.com', group: 'Magazine', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atherake.com+%28watch+OR+watches+OR+horology%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'the-rake-people', name: 'The Rake · Interviews', domain: 'news.google.com', group: 'Magazine', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atherake.com+%28interview+OR+profile+OR+%22cover+star%22%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'the-rake-motoring', name: 'The Rake · Motoring', domain: 'news.google.com', group: 'Magazine', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atherake.com+%28car+OR+cars+OR+motoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(THE_RAKE_FEED, ...THE_RAKE_SECTION_FEEDS);
+
 addFeedsToTopic('magazine', ['the-rake']);
 addFeedsToTopic('lifestyle', ['the-rake']);
+
+const THE_RAKE_TOPIC = {
+  id: 'the-rake-magazine',
+  label: 'THE RAKE',
+  title: 'The Rake',
+  culture: true,
+  maxAgeHours: 4320,
+  preferBundled: true,
+  limit: 60,
+  feeds: ['the-rake', 'the-rake-style', 'the-rake-watches', 'the-rake-people', 'the-rake-motoring'],
+};
+const rakeIndex = TOPICS.findIndex((topic) => topic.id === 'horology-revolution');
+TOPICS.splice(rakeIndex === -1 ? TOPICS.length : rakeIndex + 1, 0, THE_RAKE_TOPIC);
 
 const PERFUME_FEEDS = [
   { id: 'perfumer-flavorist', name: 'Perfumer & Flavorist', domain: 'perfumerflavorist.com', group: 'Fragrance', url: 'https://www.perfumerflavorist.com/rss/' },

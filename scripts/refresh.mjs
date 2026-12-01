@@ -181,7 +181,7 @@ function parseFeed(xml, feed) {
     }
     articles.push({
       id: hashId(link),
-      title: cleanTitle(rawTitle, feed.name),
+      title: cleanTitle(rawTitle, (feed.googleNews && googleSource) || feed.name),
       source: feed.googleNews && googleSource ? googleSource : feed.name,
       feedId: feed.id,
       domain: feed.domain,

@@ -464,12 +464,13 @@ export function sortByDate(articles, direction = 'newest') {
   });
 }
 
-function freshArticles(sorted) {
+function freshArticles(sorted, freshDays = 14) {
   const now = Date.now();
   const day = 24 * 60 * 60 * 1000;
+  const windowDays = Math.max(14, Number(freshDays) || 14);
   const dates = sorted.map((article) => Date.parse(article.pubDate)).filter(Number.isFinite);
   const newest = dates.length ? Math.max(...dates) : now;
-  const cutoff = Math.max(newest - 14 * day, now - 30 * day);
+  const cutoff = Math.max(newest - windowDays * day, now - 30 * day);
   let fresh = sorted.filter((article) => {
     const time = Date.parse(article.pubDate);
     return !Number.isFinite(time) || time >= cutoff;
@@ -508,14 +509,14 @@ function balanceBySource(sorted, limit, oneEach = false) {
     .slice(0, limit);
 }
 
-export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false, excludeDomains = [] } = {}) {
+export function curateArticles(articles, sort = 'newest', { oneEach = false, skipFresh = false, excludeDomains = [], freshDays = 14 } = {}) {
   const excluded = new Set((excludeDomains || []).map((domain) => String(domain).toLowerCase()));
   const editorial = (articles || [])
     .filter((article) => !excluded.has(String(article?.domain || '').toLowerCase()))
     .filter((article) => !isPromotionalArticle(article));
   const sorted = sortByDate(editorial, sort === 'oldest' ? 'oldest' : 'newest');
   if (sort === 'oldest') return sorted.slice(0, TOPIC_ARTICLE_LIMIT);
-  return balanceBySource(skipFresh ? sorted : freshArticles(sorted), TOPIC_ARTICLE_LIMIT, oneEach);
+  return balanceBySource(skipFresh ? sorted : freshArticles(sorted, freshDays), TOPIC_ARTICLE_LIMIT, oneEach);
 }
 
 export function formatRelativeTime(value) {
@@ -607,7 +608,7 @@ export async function fetchTopicArticles(topic, { onProgress, watchOnly = false 
   if (topic.keywords?.length) {
     articles = articles.filter((article) => keywordMatches(article, topic.keywords));
   }
-  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
+  articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'], freshDays: Math.max(14, Math.ceil((Number(topic.maxAgeHours) || 24) / 24)) });
   articles = articles.filter((article) => articleIsRecentForTopic(article, topic));
 
   const successful = results.filter((result) => result.ok);
@@ -681,7 +682,7 @@ export async function getSnapshotForTopic(topic) {
     if (topic.keywords?.length) {
       articles = articles.filter((article) => keywordMatches(article, topic.keywords));
     }
-    articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'] });
+    articles = curateArticles(articles, 'newest', { oneEach: Boolean(topic.magazine || topic.briefing), skipFresh: topic.id === 'nusantara-video', excludeDomains: (topic.video || topic.allowVideo) ? [] : ['youtube.com'], freshDays: Math.max(14, Math.ceil((Number(topic.maxAgeHours) || 24) / 24)) });
     articles = articles.filter((article) => articleIsRecentForTopic(article, topic));
     return {
       articles,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:29:20.256Z",
+  "updatedAt": "2026-12-01T22:35:00.623Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -5216,13 +5216,14 @@
     {
       "id": "the-rake",
       "name": "The Rake",
-      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+when%3A180d&hl=en-US&gl=US&ceid=US%3Aen",
       "domain": "news.google.com",
       "video": false,
       "googleNews": true,
       "topics": [
         "magazine",
-        "lifestyle"
+        "lifestyle",
+        "the-rake-magazine"
       ]
     },
     {
@@ -7488,6 +7489,50 @@
       "googleNews": false,
       "topics": [
         "horology-revolution"
+      ]
+    },
+    {
+      "id": "the-rake-style",
+      "name": "The Rake · Style",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28fashion+OR+style+OR+tailoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "the-rake-magazine"
+      ]
+    },
+    {
+      "id": "the-rake-watches",
+      "name": "The Rake · Watches",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28watch+OR+watches+OR+horology%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "the-rake-magazine"
+      ]
+    },
+    {
+      "id": "the-rake-people",
+      "name": "The Rake · Interviews",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28interview+OR+profile+OR+%22cover+star%22%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "the-rake-magazine"
+      ]
+    },
+    {
+      "id": "the-rake-motoring",
+      "name": "The Rake · Motoring",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28car+OR+cars+OR+motoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "the-rake-magazine"
       ]
     },
     {
@@ -10619,6 +10664,26 @@
       "keywords": [],
       "limit": 60,
       "maxAgeHours": 720,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "the-rake-magazine",
+      "label": "THE RAKE",
+      "title": "The Rake",
+      "feeds": [
+        "the-rake",
+        "the-rake-style",
+        "the-rake-watches",
+        "the-rake-people",
+        "the-rake-motoring"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "maxAgeHours": 4320,
       "video": false,
       "allowVideo": false,
       "country": false,

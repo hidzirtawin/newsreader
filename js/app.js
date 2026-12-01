@@ -3084,7 +3084,7 @@ const NAV_CATEGORIES = [
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
-  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'perfume'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
 ];
@@ -4339,7 +4339,7 @@ function renderFeed() {
 
   const activeTopic = getTopic(state.topicId);
   const briefAllowed = Boolean(activeTopic?.magazine);
-  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(activeTopic?.magazine || activeTopic?.briefing), skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'] });
+  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(activeTopic?.magazine || activeTopic?.briefing), skipFresh: activeTopic?.id === 'nusantara-video', excludeDomains: (activeTopic?.video || activeTopic?.allowVideo) ? [] : ['youtube.com'], freshDays: Math.max(14, Math.ceil((Number(activeTopic?.maxAgeHours) || 24) / 24)) });
   const allCurated = filterRecentNewsForTopic(curatedRaw, activeTopic);
   const curated = filterTopicCategories(allCurated.filter((article) => briefAllowed || !article.briefOnly), activeTopic);
   const lifestyleCurated = activeTopic?.id === 'lifestyle'
@@ -4420,7 +4420,7 @@ function renderFeed() {
 
 function visibleStoryCount() {
   const topic = getTopic(state.topicId);
-  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'] });
+  const curatedRaw = curateArticles(state.articles, state.sort, { oneEach: Boolean(topic?.magazine || topic?.briefing), skipFresh: topic?.id === 'nusantara-video', excludeDomains: (topic?.video || topic?.allowVideo) ? [] : ['youtube.com'], freshDays: Math.max(14, Math.ceil((Number(topic?.maxAgeHours) || 24) / 24)) });
   const curated = filterRecentNewsForTopic(curatedRaw, topic);
   const briefFiltered = topic?.magazine ? curated : curated.filter((article) => !article.briefOnly);
   const filtered = filterTopicCategories(briefFiltered, topic)

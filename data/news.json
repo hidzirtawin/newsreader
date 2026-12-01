@@ -27300,7 +27300,7 @@
     ]
   },
   "magazine": {
-    "updatedAt": "2026-12-01T22:29:19.991Z",
+    "updatedAt": "2026-12-01T22:35:00.603Z",
     "results": [
       {
         "feedId": "mag-economist",
@@ -27408,7 +27408,7 @@
         "feedId": "mag-bon-appetit",
         "name": "Bon Appétit",
         "ok": true,
-        "count": 13
+        "count": 14
       },
       {
         "feedId": "mag-epicurious",
@@ -27550,21 +27550,49 @@
         "doi": "",
         "section": "",
         "imageUrl": "https://assets.vogue.com/photos/6b055c87abaa8169b6e0cb47/master/pass/00001-diesel-pre-fall-2027-credit-brand.jpg",
-        "pubDate": "2026-12-01T22:28:40.000Z"
+        "pubDate": "2026-12-01T22:33:55.000Z"
       },
       {
-        "id": "art-9d5d63233993",
-        "title": "Brett Johnson Fall 2027 Menswear",
+        "id": "art-008a301a4cc9",
+        "title": "Michael Caine: 15 Essential Movies",
+        "source": "Rolling Stone",
+        "feedId": "mag-rolling-stone",
+        "domain": "rollingstone.com",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/michael-caine-best-movies-1333122/",
+        "video": false,
+        "summary": "From elegant spies to Ebenezer Scrooge, tough guys to gentlemen doctors — the best of the late, great star's roles",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-01T22:30:00.000Z"
+      },
+      {
+        "id": "art-b48f28376686",
+        "title": "In Italy, Babysitting Panettone Is a Full-Time Job",
+        "source": "Bon Appétit",
+        "feedId": "mag-bon-appetit",
+        "domain": "bonappetit.com",
+        "url": "https://www.bonappetit.com/story/in-italy-babysitting-panettone-is-a-full-time-job",
+        "video": false,
+        "summary": "Giacomo and his apprentice, Marco, have learned how to watch over Olivieri 1882's mother yeast after years of practice.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://assets.bonappetit.com/photos/6aee24bbec037f0feb8b5fb8/master/pass/this-mans-job-is-to-babysit-mother-dough_V1_final.jpg",
+        "pubDate": "2026-12-01T22:30:00.000Z"
+      },
+      {
+        "id": "art-fe61b03483ec",
+        "title": "People Are Turning To Flintstone Vitamins To Increase Their Ferritin Levels",
         "source": "Vogue",
         "feedId": "mag-vogue",
         "domain": "vogue.com",
-        "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/brett-johnson",
+        "url": "https://www.vogue.com/article/flintstones-multivitamins-iron-ferritin",
         "video": false,
-        "summary": "",
+        "summary": "Many are turning to the Flintstone Vitamins + Extra Iron to raise their ferritin levels. Do they actually work? Here, experts break down what they actually do and the safe ways to address an iron deficiency.",
         "doi": "",
         "section": "",
-        "imageUrl": "https://assets.vogue.com/photos/6b0ee2f47436f89720a8e4b1/master/pass/00001-brett-johnson-fall-2027-menswear-credit-brand.jpg",
-        "pubDate": "2026-12-01T22:28:40.000Z"
+        "imageUrl": "https://assets.vogue.com/photos/6b0f2fe3699455fdcecc9545/master/pass/MSDFLIN_UV029.jpg",
+        "pubDate": "2026-12-01T22:30:00.000Z"
       },
       {
         "id": "art-5fa1d4c11ef5",
@@ -27607,6 +27635,20 @@
         "section": "",
         "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/858f50ed-eb2d-4718-b6bb-7c3b862d3b23.png",
         "pubDate": "2026-12-01T22:15:54.000Z"
+      },
+      {
+        "id": "art-49a0c68ca3e4",
+        "title": "Lula’s new money man must pull Brazil back from the brink",
+        "source": "The Economist",
+        "feedId": "mag-economist",
+        "domain": "economist.com",
+        "url": "https://www.economist.com/the-americas/2026/12/01/lulas-new-money-man-must-pull-brazil-back-from-the-brink",
+        "video": false,
+        "summary": "Dramatic reform is required",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-01T22:15:47.000Z"
       },
       {
         "id": "art-a31d73a1969d",
@@ -27973,20 +28015,6 @@
         "pubDate": "2026-12-01T20:42:45.000Z"
       },
       {
-        "id": "art-7d4aaa159dd8",
-        "title": "11 Best PDRN Skincare Products for Your Glowiest Skin Yet",
-        "source": "Vogue",
-        "feedId": "mag-vogue",
-        "domain": "vogue.com",
-        "url": "https://www.vogue.com/article/best-pdrn-serum",
-        "video": false,
-        "summary": "The ingredient behind salmon-sperm facials isn’t just hype—it’s science. Experts weigh in on the best PDRN serum to try for those intrigued by its results.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://assets.vogue.com/photos/67bccefe97bb3673ee1516c6/master/pass/IMG_4583%202%20copy%202.jpg",
-        "pubDate": "2026-12-01T20:38:44.000Z"
-      },
-      {
         "id": "art-53fc51229dd5",
         "title": "Lil Durk's Bail Request Conditionally Granted by Judge",
         "source": "XXL",
@@ -27999,34 +28027,6 @@
         "section": "",
         "imageUrl": "https://townsquare.media/site/812/files/2026/09/attachment-lil-durk-trial-postponed-2.jpg?format=natural",
         "pubDate": "2026-12-01T20:33:03.000Z"
-      },
-      {
-        "id": "art-5fe0aa7bbc31",
-        "title": "China’s communists have too much faith in the stock market",
-        "source": "The Economist",
-        "feedId": "mag-economist",
-        "domain": "economist.com",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-        "video": false,
-        "summary": "They see share prices as a test of their “performance legitimacy”",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-12-01T20:29:23.000Z"
-      },
-      {
-        "id": "art-67c1cabe0cd0",
-        "title": "Fuerza Regida Lawsuits, Lil Durk Bail Ruling, Julión Álvarez Case & More Top Music Law News",
-        "source": "Billboard",
-        "feedId": "mag-billboard",
-        "domain": "billboard.com",
-        "url": "https://www.billboard.com/pro/fuerza-regida-ruling-lil-durk-bail-julion-alvarez-music-law/",
-        "video": false,
-        "summary": "In this week's Legal Beat newsletter, Fuerza Regida wins a ruling, a judge clears Lil Durk for bail, Julión Álvarez sues UMG and much more.",
-        "doi": "",
-        "section": "",
-        "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/10/GettyImages-2301000845-e1792719280445.jpg?w=237&h=147&crop=1",
-        "pubDate": "2026-12-01T20:22:59.000Z"
       },
       {
         "id": "art-cc67081e48c9",
@@ -28250,21 +28250,6 @@
         "publisherUrl": "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-1-2026.html"
       },
       {
-        "id": "art-86a8390fd219",
-        "title": "Let The Countdown Begin: Our 25 Days Of Drinksmas Cocktails Are Here",
-        "source": "Delish",
-        "feedId": "mag-delish",
-        "domain": "delish.com",
-        "url": "https://www.delish.com/cooking/holiday-recipes/christmas/a74567774/25-days-of-drinksmas/",
-        "video": false,
-        "summary": "Let The Countdown Begin: Our 25 Days Of Drinksmas Cocktails Are Here Delish",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-12-01T05:11:48.000Z",
-        "publisherUrl": "https://www.delish.com/cooking/holiday-recipes/christmas/a74567774/25-days-of-drinksmas/"
-      },
-      {
         "id": "art-9572852fddc7",
         "title": "What’s Going On with All the Earthquakes This Week—And How Worried Should We Be?",
         "source": "Reader's Digest",
@@ -28278,6 +28263,21 @@
         "imageUrl": "",
         "pubDate": "2026-12-01T01:37:38.000Z",
         "publisherUrl": "https://www.rd.com/article/earthquake-frequency-worries/"
+      },
+      {
+        "id": "art-e730b051fbca",
+        "title": "Starbucks Is Now Selling A Car Seat To Hold Your Bearista Cup—Here's How To Get One",
+        "source": "Delish",
+        "feedId": "mag-delish",
+        "domain": "delish.com",
+        "url": "https://www.delish.com/food-news/a74569056/starbucks-bearista-cup-car-seat-cupholder/",
+        "video": false,
+        "summary": "Starbucks Is Now Selling A Car Seat To Hold Your Bearista Cup—Here's How To Get One Delish",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-01T00:18:00.000Z",
+        "publisherUrl": "https://www.delish.com/food-news/a74569056/starbucks-bearista-cup-car-seat-cupholder/"
       },
       {
         "id": "art-26f451d35a8a",
@@ -28296,7 +28296,7 @@
       },
       {
         "id": "art-307815367649",
-        "title": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers - Smithsonian Magazine",
+        "title": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers",
         "source": "Smithsonian Magazine",
         "feedId": "mag-smithsonian",
         "domain": "smithsonianmag.com",
@@ -66066,6 +66066,343 @@
         "section": "",
         "imageUrl": "",
         "pubDate": "2026-11-07T22:17:01.000Z"
+      }
+    ]
+  },
+  "the-rake-magazine": {
+    "updatedAt": "2026-12-01T22:35:00.604Z",
+    "results": [
+      {
+        "feedId": "the-rake",
+        "name": "The Rake",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "the-rake-style",
+        "name": "The Rake · Style",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "the-rake-watches",
+        "name": "The Rake · Watches",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "the-rake-people",
+        "name": "The Rake · Interviews",
+        "ok": true,
+        "count": 8
+      },
+      {
+        "feedId": "the-rake-motoring",
+        "name": "The Rake · Motoring",
+        "ok": true,
+        "count": 8
+      }
+    ],
+    "articles": [
+      {
+        "id": "art-6b96f402f6e7",
+        "title": "Ivory Power: Paul Feig x The Rake Cocktail Column",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/ivory-power-paul-feig-x-the-rake-cocktail-column",
+        "video": false,
+        "summary": "Ivory Power: Paul Feig x The Rake Cocktail Column The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-13T18:04:37.000Z",
+        "publisherUrl": "https://therake.com/default/stories/ivory-power-paul-feig-x-the-rake-cocktail-column"
+      },
+      {
+        "id": "art-24467a081d0f",
+        "title": "Perfect Foil",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/perfect-foil",
+        "video": false,
+        "summary": "Perfect Foil The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-10T18:11:22.000Z",
+        "publisherUrl": "https://therake.com/default/stories/perfect-foil"
+      },
+      {
+        "id": "art-bf288c7231dc",
+        "title": "Street Smarts: Issue 108's Fashion Feature",
+        "source": "The Rake",
+        "feedId": "the-rake-style",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/street-smarts-issue-108-s-fashion-feature",
+        "video": false,
+        "summary": "Street Smarts: Issue 108's Fashion Feature The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-08T17:16:24.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/street-smarts-issue-108-s-fashion-feature"
+      },
+      {
+        "id": "art-bf37659a67f6",
+        "title": "The Rose That Never Wilts",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/the-rose-that-never-wilts",
+        "video": false,
+        "summary": "The Rose That Never Wilts The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-05T22:33:11.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/the-rose-that-never-wilts"
+      },
+      {
+        "id": "art-b2949ad90108",
+        "title": "A Place for Lovers",
+        "source": "The Rake",
+        "feedId": "the-rake-motoring",
+        "domain": "therake.com",
+        "url": "https://therake.com/au/stories/a-place-for-lovers",
+        "video": false,
+        "summary": "A Place for Lovers The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-10-30T16:07:03.000Z",
+        "publisherUrl": "https://therake.com/au/stories/a-place-for-lovers"
+      },
+      {
+        "id": "art-eab7c8d5b963",
+        "title": "Everybody Wants Him: Adam Brody is The Rake's Issue 108 Cover Star",
+        "source": "The Rake",
+        "feedId": "the-rake-watches",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/everybody-wants-him-adam-brody-is-the-rake-s-issue-108-cover-star",
+        "video": false,
+        "summary": "Everybody Wants Him: Adam Brody is The Rake's Issue 108 Cover Star The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-10-19T21:19:37.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/everybody-wants-him-adam-brody-is-the-rake-s-issue-108-cover-star"
+      },
+      {
+        "id": "art-08cfeba75251",
+        "title": "The Day I Nearly Didn't Leave The Cable Car",
+        "source": "The Rake",
+        "feedId": "the-rake-watches",
+        "domain": "therake.com",
+        "url": "https://therake.com/au/stories/the-day-i-nearly-didn-t-leave-the-cable-car",
+        "video": false,
+        "summary": "The Day I Nearly Didn't Leave The Cable Car The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-09-25T19:51:44.000Z",
+        "publisherUrl": "https://therake.com/au/stories/the-day-i-nearly-didn-t-leave-the-cable-car"
+      },
+      {
+        "id": "art-b2055ab80865",
+        "title": "Ralph Lauren at Goodwood Revival 2026: Polo, Petrol, and Pedal Cars",
+        "source": "The Rake",
+        "feedId": "the-rake-style",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/ralph-lauren-at-goodwood-revival-2026-polo-petrol-and-pedal-cars",
+        "video": false,
+        "summary": "Ralph Lauren at Goodwood Revival 2026: Polo, Petrol, and Pedal Cars The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-09-23T18:37:05.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/ralph-lauren-at-goodwood-revival-2026-polo-petrol-and-pedal-cars"
+      },
+      {
+        "id": "art-c2b776d7d3f7",
+        "title": "Pop Psychology",
+        "source": "The Rake",
+        "feedId": "the-rake-watches",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/pop-psychology",
+        "video": false,
+        "summary": "Pop Psychology The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-09-16T02:41:34.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/pop-psychology"
+      },
+      {
+        "id": "art-ce8e1e73bdb3",
+        "title": "Prep Work: Issue 107's Fashion Feature",
+        "source": "The Rake",
+        "feedId": "the-rake-style",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/prep-work-issue-107-s-fashion-feature",
+        "video": false,
+        "summary": "Prep Work: Issue 107's Fashion Feature The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-09-07T17:10:29.000Z",
+        "publisherUrl": "https://therake.com/default/stories/prep-work-issue-107-s-fashion-feature"
+      },
+      {
+        "id": "art-0c3fbb6668cd",
+        "title": "“The Light of Rome”: Brioni’s Eternal City",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/the-light-of-rome-brioni-s-eternal-city",
+        "video": false,
+        "summary": "“The Light of Rome”: Brioni’s Eternal City The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-28T17:54:50.000Z",
+        "publisherUrl": "https://therake.com/default/stories/the-light-of-rome-brioni-s-eternal-city"
+      },
+      {
+        "id": "art-c6186324d0a0",
+        "title": "Issue 106",
+        "source": "The Rake",
+        "feedId": "the-rake-people",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/issue-106",
+        "video": false,
+        "summary": "Issue 106 The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-22T16:06:13.000Z",
+        "publisherUrl": "https://therake.com/sg/issue-106"
+      },
+      {
+        "id": "art-864ee321a04f",
+        "title": "Issue 107",
+        "source": "The Rake",
+        "feedId": "the-rake-people",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/issue-107",
+        "video": false,
+        "summary": "Issue 107 The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-22T10:44:33.000Z",
+        "publisherUrl": "https://therake.com/sg/issue-107"
+      },
+      {
+        "id": "art-f84dd48c5bd7",
+        "title": "Glorious Twelfth: Revisiting 'Seamless'",
+        "source": "The Rake",
+        "feedId": "the-rake-style",
+        "domain": "therake.com",
+        "url": "https://therake.com/au/stories/seamless",
+        "video": false,
+        "summary": "Glorious Twelfth: Revisiting 'Seamless' The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-19T16:16:22.000Z",
+        "publisherUrl": "https://therake.com/au/stories/seamless"
+      },
+      {
+        "id": "art-e3f9dde7d9e9",
+        "title": "\"My Golden Rule Is: Do What You Say\"",
+        "source": "The Rake",
+        "feedId": "the-rake-watches",
+        "domain": "therake.com",
+        "url": "https://therake.com/au/stories/my-golden-rule-is-do-what-you-say",
+        "video": false,
+        "summary": "\"My Golden Rule Is: Do What You Say\" The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-19T13:48:28.000Z",
+        "publisherUrl": "https://therake.com/au/stories/my-golden-rule-is-do-what-you-say"
+      },
+      {
+        "id": "art-cadf3ee0329c",
+        "title": "The Wonder Years: Gal Gadot is The Rake's Issue 107 Cover Star",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/the-wonder-years-gal-gadot-is-the-rake-s-issue-107-cover-star",
+        "video": false,
+        "summary": "The Wonder Years: Gal Gadot is The Rake's Issue 107 Cover Star The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-19T10:21:32.000Z",
+        "publisherUrl": "https://therake.com/default/stories/the-wonder-years-gal-gadot-is-the-rake-s-issue-107-cover-star"
+      },
+      {
+        "id": "art-b422bd7e77db",
+        "title": "Church’s Autumn-Winter 2026: A Gentleman in Motion",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/church-s-for-the-rake-a-gentleman-in-motion",
+        "video": false,
+        "summary": "Church’s Autumn-Winter 2026: A Gentleman in Motion The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-08-04T12:57:39.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/church-s-for-the-rake-a-gentleman-in-motion"
+      },
+      {
+        "id": "art-1607968a071e",
+        "title": "Bar Finch Review: Another Gem in Mayfair's Dinner-matic Universe",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/restaurant-review-bar-finch",
+        "video": false,
+        "summary": "Bar Finch Review: Another Gem in Mayfair's Dinner-matic Universe The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-07-19T04:43:55.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/restaurant-review-bar-finch"
+      },
+      {
+        "id": "art-79a3cb96e026",
+        "title": "In Praise of Proportion: Blancpain's Enduring Elegance",
+        "source": "The Rake",
+        "feedId": "the-rake-watches",
+        "domain": "therake.com",
+        "url": "https://therake.com/sg/stories/in-praise-of-proportion-the-rake-x-blancpain",
+        "video": false,
+        "summary": "In Praise of Proportion: Blancpain's Enduring Elegance The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-06-25T17:21:40.000Z",
+        "publisherUrl": "https://therake.com/sg/stories/in-praise-of-proportion-the-rake-x-blancpain"
+      },
+      {
+        "id": "art-1768d7de3638",
+        "title": "Still Rolling: Stanley Tucci is The Rake's Issue 106 Cover Star",
+        "source": "The Rake",
+        "feedId": "the-rake",
+        "domain": "therake.com",
+        "url": "https://therake.com/default/stories/still-rolling-stanley-tucci-is-the-rake-s-issue-106-cover-star",
+        "video": false,
+        "summary": "Still Rolling: Stanley Tucci is The Rake's Issue 106 Cover Star The Rake",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-06-23T12:52:55.000Z",
+        "publisherUrl": "https://therake.com/default/stories/still-rolling-stanley-tucci-is-the-rake-s-issue-106-cover-star"
       }
     ]
   }
