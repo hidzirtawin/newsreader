@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:54:59.066Z",
+  "updatedAt": "2026-12-01T21:34:53.603Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -260,7 +260,9 @@
       "googleNews": false,
       "topics": [
         "briefing",
-        "entertainment"
+        "entertainment",
+        "celebrity",
+        "celebrity-uk"
       ]
     },
     {
@@ -284,7 +286,9 @@
       "googleNews": false,
       "topics": [
         "briefing",
-        "entertainment"
+        "entertainment",
+        "celebrity",
+        "celebrity-hollywood"
       ]
     },
     {
@@ -5853,6 +5857,260 @@
       ]
     },
     {
+      "id": "the-wrap",
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/feed/",
+      "domain": "thewrap.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-hollywood"
+      ]
+    },
+    {
+      "id": "e-online",
+      "name": "E! Online",
+      "url": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories",
+      "domain": "eonline.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-hollywood",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "celeb-hollywood-news",
+      "name": "Hollywood Stars",
+      "url": "https://news.google.com/rss/search?q=%28Hollywood+actor+OR+Hollywood+actress+OR+%22Hollywood+star%22+OR+studio%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-hollywood"
+      ]
+    },
+    {
+      "id": "celeb-hollywood-gossip",
+      "name": "Hollywood Gossip",
+      "url": "https://news.google.com/rss/search?q=%28Hollywood+gossip+OR+celebrity+rumour+OR+celebrity+rumor%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-hollywood"
+      ]
+    },
+    {
+      "id": "page-six",
+      "name": "Page Six",
+      "url": "https://pagesix.com/feed/",
+      "domain": "pagesix.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "tmz",
+      "name": "TMZ",
+      "url": "https://www.tmz.com/rss.xml",
+      "domain": "tmz.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "us-weekly",
+      "name": "Us Weekly",
+      "url": "https://www.usmagazine.com/feed/",
+      "domain": "usmagazine.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "hollywood-life",
+      "name": "Hollywood Life",
+      "url": "https://hollywoodlife.com/feed/",
+      "domain": "hollywoodlife.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "perez-hilton",
+      "name": "Perez Hilton",
+      "url": "https://perezhilton.com/feed/",
+      "domain": "perezhilton.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "celeb-us-news",
+      "name": "US Celebrity News",
+      "url": "https://news.google.com/rss/search?q=%28celebrity+OR+Hollywood+OR+%22red+carpet%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-hollywood",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "celeb-us-people",
+      "name": "People",
+      "url": "https://news.google.com/rss/search?q=site%3Apeople.com+celebrity+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-us"
+      ]
+    },
+    {
+      "id": "metro-celebrities",
+      "name": "Metro Entertainment",
+      "url": "https://metro.co.uk/entertainment/feed/",
+      "domain": "metro.co.uk",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-uk"
+      ]
+    },
+    {
+      "id": "celeb-uk-news",
+      "name": "UK Showbiz News",
+      "url": "https://news.google.com/rss/search?q=%28showbiz+OR+celebrity+OR+%22red+carpet%22%29+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-uk"
+      ]
+    },
+    {
+      "id": "celeb-uk-mirror",
+      "name": "Mirror Celebrities",
+      "url": "https://news.google.com/rss/search?q=site%3Amirror.co.uk+%28celebrity+OR+showbiz%29+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-uk"
+      ]
+    },
+    {
+      "id": "celeb-uk-standard",
+      "name": "Evening Standard Showbiz",
+      "url": "https://news.google.com/rss/search?q=site%3Astandard.co.uk+showbiz+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-uk"
+      ]
+    },
+    {
+      "id": "who-celebrity",
+      "name": "WHO",
+      "url": "https://www.who.com.au/rss",
+      "domain": "who.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
+      "id": "celeb-au-nine",
+      "name": "Nine Entertainment",
+      "url": "https://news.google.com/rss/search?q=site%3Anine.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
+      "id": "celeb-au-news",
+      "name": "news.com.au Entertainment",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
+      "id": "celeb-au-abc",
+      "name": "ABC Australia Arts",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.net.au+%28arts+OR+entertainment+OR+celebrity%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
+      "id": "celeb-au-perthnow",
+      "name": "PerthNow Celebrity",
+      "url": "https://news.google.com/rss/search?q=site%3Aperthnow.com.au+celebrity+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
+      "id": "celeb-au-stars",
+      "name": "Aussie Stars",
+      "url": "https://news.google.com/rss/search?q=%28Australian+actor+OR+Australian+actress+OR+%22Aussie+star%22%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "celebrity",
+        "celebrity-australia"
+      ]
+    },
+    {
       "id": "clash-music",
       "name": "Clash",
       "url": "https://www.clashmusic.com/feed/",
@@ -8964,6 +9222,124 @@
       ],
       "keywords": [],
       "limit": 0,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "celebrity",
+      "label": "CELEBRITY",
+      "title": "Celebrity",
+      "feeds": [
+        "deadline",
+        "the-wrap",
+        "e-online",
+        "celeb-hollywood-news",
+        "celeb-hollywood-gossip",
+        "page-six",
+        "tmz",
+        "us-weekly",
+        "hollywood-life",
+        "perez-hilton",
+        "celeb-us-news",
+        "celeb-us-people",
+        "bbc-entertainment",
+        "metro-celebrities",
+        "celeb-uk-news",
+        "celeb-uk-mirror",
+        "celeb-uk-standard",
+        "who-celebrity",
+        "celeb-au-nine",
+        "celeb-au-news",
+        "celeb-au-abc",
+        "celeb-au-perthnow",
+        "celeb-au-stars"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "celebrity-hollywood",
+      "label": "HOLLYWOOD",
+      "title": "Hollywood",
+      "feeds": [
+        "deadline",
+        "the-wrap",
+        "e-online",
+        "celeb-hollywood-news",
+        "celeb-hollywood-gossip",
+        "celeb-us-news"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "celebrity-us",
+      "label": "USA",
+      "title": "Celebrity USA",
+      "feeds": [
+        "page-six",
+        "tmz",
+        "us-weekly",
+        "hollywood-life",
+        "perez-hilton",
+        "celeb-us-people",
+        "e-online",
+        "celeb-us-news"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "celebrity-uk",
+      "label": "UK",
+      "title": "Celebrity UK",
+      "feeds": [
+        "bbc-entertainment",
+        "metro-celebrities",
+        "celeb-uk-news",
+        "celeb-uk-mirror",
+        "celeb-uk-standard"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "celebrity-australia",
+      "label": "AUSTRALIA",
+      "title": "Celebrity Australia",
+      "feeds": [
+        "who-celebrity",
+        "celeb-au-nine",
+        "celeb-au-news",
+        "celeb-au-abc",
+        "celeb-au-perthnow",
+        "celeb-au-stars"
+      ],
+      "keywords": [],
+      "limit": 60,
       "video": false,
       "allowVideo": false,
       "country": false,

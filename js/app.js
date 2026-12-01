@@ -561,7 +561,7 @@ function isVideoNewsUrl(article) {
 
 function filterTopicCategories(articles, topic) {
   const withoutVideoPages = topic?.video ? articles : articles.filter((article) => !isVideoNewsUrl(article));
-  if (state.sourceView || topic?.sports || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research' || topic?.magazine) return withoutVideoPages;
+  if (state.sourceView || topic?.sports || topic?.celebrity || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research' || topic?.magazine) return withoutVideoPages;
   return withoutVideoPages.filter((article) => !isSportArticle(article) && !isEntertainmentArticle(article));
 }
 
@@ -3006,6 +3006,7 @@ const NAV_CATEGORIES = [
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology'] },
+  { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
 ];
 

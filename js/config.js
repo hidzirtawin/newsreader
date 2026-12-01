@@ -1113,6 +1113,91 @@ const COMEDY_TOPIC = {
 const comedyIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(comedyIndex === -1 ? TOPICS.length : comedyIndex, 0, COMEDY_TOPIC);
 
+/* ------------------------------------------------------------------ */
+/* Celebrity — Hollywood, US, UK and Australian actors, gossip, stories */
+/* ------------------------------------------------------------------ */
+
+const CELEBRITY_FEEDS = [
+  // Hollywood trades and studio coverage (Variety, THR and Deadline already exist)
+  { id: 'the-wrap', name: 'TheWrap', domain: 'thewrap.com', group: 'Celebrity', url: 'https://www.thewrap.com/feed/' },
+  { id: 'e-online', name: 'E! Online', domain: 'eonline.com', group: 'Celebrity', url: 'https://www.eonline.com/syndication/feeds/rssfeeds/topstories' },
+  { id: 'celeb-hollywood-news', name: 'Hollywood Stars', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Hollywood+actor+OR+Hollywood+actress+OR+%22Hollywood+star%22+OR+studio%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'celeb-hollywood-gossip', name: 'Hollywood Gossip', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Hollywood+gossip+OR+celebrity+rumour+OR+celebrity+rumor%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // US celebrity news and gossip
+  { id: 'page-six', name: 'Page Six', domain: 'pagesix.com', group: 'Celebrity', url: 'https://pagesix.com/feed/' },
+  { id: 'tmz', name: 'TMZ', domain: 'tmz.com', group: 'Celebrity', url: 'https://www.tmz.com/rss.xml' },
+  { id: 'us-weekly', name: 'Us Weekly', domain: 'usmagazine.com', group: 'Celebrity', url: 'https://www.usmagazine.com/feed/' },
+  { id: 'hollywood-life', name: 'Hollywood Life', domain: 'hollywoodlife.com', group: 'Celebrity', url: 'https://hollywoodlife.com/feed/' },
+  { id: 'perez-hilton', name: 'Perez Hilton', domain: 'perezhilton.com', group: 'Celebrity', url: 'https://perezhilton.com/feed/' },
+  { id: 'celeb-us-news', name: 'US Celebrity News', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=%28celebrity+OR+Hollywood+OR+%22red+carpet%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'celeb-us-people', name: 'People', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Apeople.com+celebrity+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // UK showbiz
+  { id: 'metro-celebrities', name: 'Metro Entertainment', domain: 'metro.co.uk', group: 'Celebrity', url: 'https://metro.co.uk/entertainment/feed/' },
+  { id: 'celeb-uk-news', name: 'UK Showbiz News', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=%28showbiz+OR+celebrity+OR+%22red+carpet%22%29+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen' },
+  { id: 'celeb-uk-mirror', name: 'Mirror Celebrities', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amirror.co.uk+%28celebrity+OR+showbiz%29+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen' },
+  { id: 'celeb-uk-standard', name: 'Evening Standard Showbiz', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Astandard.co.uk+showbiz+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen' },
+  // Australian celebrity coverage
+  { id: 'who-celebrity', name: 'WHO', domain: 'who.com.au', group: 'Celebrity', url: 'https://www.who.com.au/rss' },
+  { id: 'celeb-au-nine', name: 'Nine Entertainment', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Anine.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'celeb-au-news', name: 'news.com.au Entertainment', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Anews.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'celeb-au-abc', name: 'ABC Australia Arts', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aabc.net.au+%28arts+OR+entertainment+OR+celebrity%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'celeb-au-perthnow', name: 'PerthNow Celebrity', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aperthnow.com.au+celebrity+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'celeb-au-stars', name: 'Aussie Stars', domain: 'news.google.com', group: 'Celebrity', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Australian+actor+OR+Australian+actress+OR+%22Aussie+star%22%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+];
+FEEDS.push(...CELEBRITY_FEEDS);
+
+const CELEBRITY_ALL_FEEDS = [
+  'deadline', 'the-wrap', 'e-online', 'celeb-hollywood-news', 'celeb-hollywood-gossip',
+  'page-six', 'tmz', 'us-weekly', 'hollywood-life', 'perez-hilton', 'celeb-us-news', 'celeb-us-people',
+  'bbc-entertainment', 'metro-celebrities', 'celeb-uk-news', 'celeb-uk-mirror', 'celeb-uk-standard',
+  'who-celebrity', 'celeb-au-nine', 'celeb-au-news', 'celeb-au-abc', 'celeb-au-perthnow', 'celeb-au-stars',
+];
+
+const CELEBRITY_TOPIC = {
+  id: 'celebrity',
+  label: 'CELEBRITY',
+  title: 'Celebrity',
+  celebrity: true,
+  limit: 60,
+  feeds: CELEBRITY_ALL_FEEDS,
+};
+const CELEBRITY_SUBTOPICS = [
+  {
+    id: 'celebrity-hollywood',
+    label: 'HOLLYWOOD',
+    title: 'Hollywood',
+    celebrity: true,
+    limit: 60,
+    feeds: ['deadline', 'the-wrap', 'e-online', 'celeb-hollywood-news', 'celeb-hollywood-gossip', 'celeb-us-news'],
+  },
+  {
+    id: 'celebrity-us',
+    label: 'USA',
+    title: 'Celebrity USA',
+    celebrity: true,
+    limit: 60,
+    feeds: ['page-six', 'tmz', 'us-weekly', 'hollywood-life', 'perez-hilton', 'celeb-us-people', 'e-online', 'celeb-us-news'],
+  },
+  {
+    id: 'celebrity-uk',
+    label: 'UK',
+    title: 'Celebrity UK',
+    celebrity: true,
+    limit: 60,
+    feeds: ['bbc-entertainment', 'metro-celebrities', 'celeb-uk-news', 'celeb-uk-mirror', 'celeb-uk-standard'],
+  },
+  {
+    id: 'celebrity-australia',
+    label: 'AUSTRALIA',
+    title: 'Celebrity Australia',
+    celebrity: true,
+    limit: 60,
+    feeds: ['who-celebrity', 'celeb-au-nine', 'celeb-au-news', 'celeb-au-abc', 'celeb-au-perthnow', 'celeb-au-stars'],
+  },
+];
+const celebrityIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
+TOPICS.splice(celebrityIndex === -1 ? TOPICS.length : celebrityIndex + 1, 0, CELEBRITY_TOPIC, ...CELEBRITY_SUBTOPICS);
+
 const MAGAZINE_TOPIC = {
   id: 'magazine',
   label: 'MAGAZINE',
