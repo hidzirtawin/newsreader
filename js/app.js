@@ -561,7 +561,7 @@ function isVideoNewsUrl(article) {
 
 function filterTopicCategories(articles, topic) {
   const withoutVideoPages = topic?.video ? articles : articles.filter((article) => !isVideoNewsUrl(article));
-  if (state.sourceView || topic?.sports || topic?.celebrity || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research' || topic?.magazine) return withoutVideoPages;
+  if (state.sourceView || topic?.sports || topic?.celebrity || topic?.food || topic?.id === 'sports' || topic?.id === 'entertainment' || topic?.id === 'research' || topic?.magazine) return withoutVideoPages;
   return withoutVideoPages.filter((article) => !isSportArticle(article) && !isEntertainmentArticle(article));
 }
 
@@ -1815,6 +1815,7 @@ function stopReaderSpeech() {
   if (els.listenBar) els.listenBar.hidden = true;
   updateListenUi();
   updateMediaSessionPlayback('none');
+  setTimeout(applyPendingUpdate, 400);
 }
 
 function updatePiperMediaPosition() {
@@ -2812,9 +2813,7 @@ function openReader(article, { fromLink = false } = {}) {
 }
 
 function applyPendingUpdate() {
-  if (!state.updatePending) return;
-  if (state.readerOpen || state.listeningActive || state.readerSpeaking || anyModalOpen()) return;
-  location.reload();
+  applyReadyUpdate();
 }
 
 function finalizeReaderClose() {
@@ -2903,6 +2902,7 @@ function closeModal(modal) {
   if (!anyModalOpen()) {
     document.body.style.overflow = '';
     state.lastFocus?.focus?.({ preventScroll: true });
+    setTimeout(applyPendingUpdate, 200);
   }
 }
 
@@ -3005,6 +3005,7 @@ const NAV_CATEGORIES = [
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
+  { id: 'food', label: 'FOOD', topics: ['food', 'food-chefs', 'food-reviews', 'food-halal-melbourne', 'food-world', 'food-fine-dining', 'food-recipes'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
@@ -7228,18 +7229,81 @@ document.addEventListener('visibilitychange', () => {
   navigator.serviceWorker.controller.postMessage({ type: 'crawl-now' });
 });
 
+const UPDATE_RELOAD_GUARD_MS = 60 * 1000;
+
+function hardReloadForUpdate() {
+  try { sessionStorage.setItem('newsreader_auto_reload_at', String(Date.now())); } catch { /* optional */ }
+  const url = new URL(location.href);
+  url.searchParams.set('_v', String(Date.now()));
+  location.replace(url.toString());
+}
+
+function updateIsBusy() {
+  return Boolean(state.readerOpen || state.listeningActive || state.readerSpeaking || state.videoOpen || anyModalOpen());
+}
+
+function applyReadyUpdate(force = false) {
+  if (!state.updatePending) return false;
+  if (!force && updateIsBusy()) return false;
+  let lastReload = 0;
+  try { lastReload = Number(sessionStorage.getItem('newsreader_auto_reload_at') || 0); } catch { /* optional */ }
+  if (Date.now() - lastReload < UPDATE_RELOAD_GUARD_MS) return false;
+  hardReloadForUpdate();
+  return true;
+}
+
+function markUpdateReady(message) {
+  state.updatePending = true;
+  if (applyReadyUpdate()) return;
+  showToast(message || 'New version downloaded. It will reload when you finish reading.');
+}
+
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   let controllerSeen = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.register('./sw.js')
     .then(async (registration) => {
       await navigator.serviceWorker.ready;
-      const checkForUpdate = () => registration.update().catch(() => {});
-      // Look for a new app version without needing a desktop or a manual reload.
-      setInterval(checkForUpdate, 30 * 60 * 1000);
+      let checking = false;
+      const checkForUpdate = async () => {
+        if (checking || document.hidden || navigator.onLine === false) return;
+        checking = true;
+        try {
+          await registration.update();
+        } catch {
+          // Offline or a flaky connection; the next check retries.
+        } finally {
+          checking = false;
+        }
+      };
+      // Check every five minutes, and whenever the app comes back to the
+      // foreground. Mobile browsers keep pages alive for days, so this is what
+      // makes a deployed update appear without tapping Reload.
+      setInterval(checkForUpdate, 5 * 60 * 1000);
+      setTimeout(checkForUpdate, 3000);
       document.addEventListener('visibilitychange', () => {
-        if (!document.hidden) checkForUpdate();
+        if (document.hidden) {
+          // Leaving the app is a safe moment to finish a pending update,
+          // unless audio is playing.
+          applyReadyUpdate();
+        } else {
+          checkForUpdate();
+          applyReadyUpdate();
+        }
       });
+      window.addEventListener('pageshow', () => { checkForUpdate(); applyReadyUpdate(); });
+      window.addEventListener('focus', () => { applyReadyUpdate(); });
       window.addEventListener('online', checkForUpdate);
+
+      // A new service worker taking control is itself proof of an update,
+      // including on iOS where the activation message can be missed.
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!controllerSeen) {
+          controllerSeen = true;
+          return;
+        }
+        markUpdateReady('New version installed. Reloading…');
+      });
+
       enableBackgroundCrawl(registration);
       navigator.serviceWorker.addEventListener('message', (event) => {
         if (event.data?.type === 'crawl-finished') {
@@ -7254,12 +7318,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
           controllerSeen = true;
           return;
         }
-        state.updatePending = true;
-        if (!state.readerOpen && !state.listeningActive && !state.readerSpeaking && !anyModalOpen()) {
-          setTimeout(() => location.reload(), 900);
-        } else {
-          showToast('A new edition is ready. It will update when you close this story.');
-        }
+        markUpdateReady('New version downloaded. Reloading…');
       });
     })
     .catch((error) => {

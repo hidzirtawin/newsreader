@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:34:53.603Z",
+  "updatedAt": "2026-12-01T21:46:43.589Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -5292,11 +5292,33 @@
     },
     {
       "id": "revolution-watch",
-      "name": "Revolution Watch",
+      "name": "Revolution (Wei Koh)",
       "url": "https://revolutionwatch.com/feed/",
       "domain": "revolutionwatch.com",
       "video": false,
       "googleNews": false,
+      "topics": [
+        "horology"
+      ]
+    },
+    {
+      "id": "man-of-the-hour",
+      "name": "Man of the Hour",
+      "url": "https://news.google.com/rss/search?q=%28%22Man+of+the+Hour%22+watchmaking+OR+%22Wei+Koh%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "horology"
+      ]
+    },
+    {
+      "id": "revolution-wei-koh",
+      "name": "Wei Koh & Revolution",
+      "url": "https://news.google.com/rss/search?q=%28%22Wei+Koh%22+OR+%22Revolution+Watch%22+OR+%22Revolution+magazine%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
       "topics": [
         "horology"
       ]
@@ -6482,6 +6504,388 @@
       "googleNews": true,
       "topics": [
         "lifestyle"
+      ]
+    },
+    {
+      "id": "eater",
+      "name": "Eater",
+      "url": "https://www.eater.com/rss/index.xml",
+      "domain": "eater.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-chefs",
+        "food-world"
+      ]
+    },
+    {
+      "id": "mashed",
+      "name": "Mashed",
+      "url": "https://www.mashed.com/feed",
+      "domain": "mashed.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-chefs"
+      ]
+    },
+    {
+      "id": "tasting-table",
+      "name": "Tasting Table",
+      "url": "https://www.tastingtable.com/feed",
+      "domain": "tastingtable.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-chefs",
+        "food-world",
+        "food-fine-dining"
+      ]
+    },
+    {
+      "id": "bourdain-news",
+      "name": "Anthony Bourdain",
+      "url": "https://news.google.com/rss/search?q=%22Anthony+Bourdain%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-chefs"
+      ]
+    },
+    {
+      "id": "cult-chefs-news",
+      "name": "Cult Chefs",
+      "url": "https://news.google.com/rss/search?q=%28%22Gordon+Ramsay%22+OR+%22David+Chang%22+OR+%22Marco+Pierre+White%22+OR+%22Nigella+Lawson%22+OR+%22Jamie+Oliver%22+OR+%22Massimo+Bottura%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-chefs"
+      ]
+    },
+    {
+      "id": "concrete-playground-melbourne",
+      "name": "Concrete Playground Melbourne",
+      "url": "https://concreteplayground.com/melbourne/food-drink/feed",
+      "domain": "concreteplayground.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-reviews",
+        "food-halal-melbourne"
+      ]
+    },
+    {
+      "id": "gourmet-traveller",
+      "name": "Gourmet Traveller",
+      "url": "https://www.gourmettraveller.com.au/feed/",
+      "domain": "gourmettraveller.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-reviews",
+        "food-world",
+        "food-fine-dining"
+      ]
+    },
+    {
+      "id": "au-broadsheet",
+      "name": "Broadsheet",
+      "url": "https://news.google.com/rss/search?q=site%3Abroadsheet.com.au+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-reviews"
+      ]
+    },
+    {
+      "id": "au-urbanlist",
+      "name": "Urban List",
+      "url": "https://news.google.com/rss/search?q=site%3Atheurbanlist.com+melbourne+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-reviews"
+      ]
+    },
+    {
+      "id": "melbourne-food-reviews",
+      "name": "Melbourne Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28Melbourne+restaurant+review+OR+%22new+restaurant%22+Melbourne%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-reviews",
+        "food-halal-melbourne"
+      ]
+    },
+    {
+      "id": "victoria-food-reviews",
+      "name": "Victoria Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28Victoria+restaurant+review+OR+%22regional+Victoria%22+food%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-reviews"
+      ]
+    },
+    {
+      "id": "world-food-reviews",
+      "name": "World Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28restaurant+review+OR+%22best+restaurants%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-reviews",
+        "food-world",
+        "food-fine-dining"
+      ]
+    },
+    {
+      "id": "halal-melbourne-news",
+      "name": "Halal Melbourne",
+      "url": "https://news.google.com/rss/search?q=halal+%28Melbourne+OR+Victoria%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-halal-melbourne"
+      ]
+    },
+    {
+      "id": "halal-australia-news",
+      "name": "Halal Australia",
+      "url": "https://news.google.com/rss/search?q=%28halal+OR+%22halal+restaurant%22+OR+%22halal+cafe%22%29+Australia+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-halal-melbourne"
+      ]
+    },
+    {
+      "id": "halal-world-news",
+      "name": "Halal Around the World",
+      "url": "https://news.google.com/rss/search?q=%28halal+restaurant+OR+%22halal+food%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-halal-melbourne",
+        "food-world"
+      ]
+    },
+    {
+      "id": "michelin-news",
+      "name": "Michelin Guide News",
+      "url": "https://news.google.com/rss/search?q=Michelin+star+restaurant+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-fine-dining"
+      ]
+    },
+    {
+      "id": "fine-dining-news",
+      "name": "Fine Dining",
+      "url": "https://news.google.com/rss/search?q=%28%22fine+dining%22+OR+%22tasting+menu%22+OR+%22Michelin+star%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-fine-dining"
+      ]
+    },
+    {
+      "id": "bbc-good-food",
+      "name": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/feed",
+      "domain": "bbcgoodfood.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "recipetin-eats",
+      "name": "RecipeTin Eats",
+      "url": "https://www.recipetineats.com/feed/",
+      "domain": "recipetineats.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "just-one-cookbook",
+      "name": "Just One Cookbook",
+      "url": "https://www.justonecookbook.com/feed/",
+      "domain": "justonecookbook.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "budget-bytes",
+      "name": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/feed/",
+      "domain": "budgetbytes.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "skinnytaste",
+      "name": "Skinnytaste",
+      "url": "https://www.skinnytaste.com/feed/",
+      "domain": "skinnytaste.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "mediterranean-dish",
+      "name": "The Mediterranean Dish",
+      "url": "https://www.themediterraneandish.com/feed/",
+      "domain": "themediterraneandish.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "spend-with-pennies",
+      "name": "Spend With Pennies",
+      "url": "https://www.spendwithpennies.com/feed/",
+      "domain": "spendwithpennies.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "recipe-critic",
+      "name": "The Recipe Critic",
+      "url": "https://therecipecritic.com/feed/",
+      "domain": "therecipecritic.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "ambitious-kitchen",
+      "name": "Ambitious Kitchen",
+      "url": "https://www.ambitiouskitchen.com/feed/",
+      "domain": "ambitiouskitchen.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "delish",
+      "name": "Delish",
+      "url": "https://www.delish.com/rss/all.xml",
+      "domain": "delish.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "taste-of-home",
+      "name": "Taste of Home",
+      "url": "https://www.tasteofhome.com/feed/",
+      "domain": "tasteofhome.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "world-recipes-news",
+      "name": "Recipes From Around the World",
+      "url": "https://news.google.com/rss/search?q=%28recipe+OR+%22how+to+cook%22+OR+%22recipe+of+the+day%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-recipes"
+      ]
+    },
+    {
+      "id": "halal-melbourne-hubs",
+      "name": "Halal Melbourne Suburbs",
+      "url": "https://news.google.com/rss/search?q=halal+%28Carlton+OR+Coburg+OR+Dandenong+OR+Broadmeadows+OR+Clayton%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-halal-melbourne"
+      ]
+    },
+    {
+      "id": "halal-au-states",
+      "name": "Halal Other States",
+      "url": "https://news.google.com/rss/search?q=%28halal+restaurant+OR+%22halal+food%22%29+%28Sydney+OR+Perth+OR+Brisbane+OR+Adelaide%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-halal-melbourne"
       ]
     },
     {
@@ -9122,6 +9526,8 @@
         "sjx-watches",
         "quill-and-pad",
         "revolution-watch",
+        "man-of-the-hour",
+        "revolution-wei-koh",
         "worn-and-wound",
         "rolex-news",
         "grand-seiko-news",
@@ -9478,6 +9884,176 @@
       ],
       "keywords": [],
       "limit": 0,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food",
+      "label": "FOOD",
+      "title": "Food",
+      "feeds": [
+        "eater",
+        "mashed",
+        "tasting-table",
+        "bourdain-news",
+        "cult-chefs-news",
+        "concrete-playground-melbourne",
+        "gourmet-traveller",
+        "au-broadsheet",
+        "au-urbanlist",
+        "melbourne-food-reviews",
+        "victoria-food-reviews",
+        "world-food-reviews",
+        "halal-melbourne-news",
+        "halal-australia-news",
+        "halal-world-news",
+        "michelin-news",
+        "fine-dining-news",
+        "bbc-good-food",
+        "recipetin-eats",
+        "just-one-cookbook",
+        "budget-bytes",
+        "skinnytaste",
+        "mediterranean-dish",
+        "spend-with-pennies",
+        "recipe-critic",
+        "ambitious-kitchen",
+        "delish",
+        "taste-of-home",
+        "world-recipes-news",
+        "halal-melbourne-hubs",
+        "halal-au-states"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-chefs",
+      "label": "CHEFS",
+      "title": "Chefs",
+      "feeds": [
+        "bourdain-news",
+        "cult-chefs-news",
+        "eater",
+        "mashed",
+        "tasting-table"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-reviews",
+      "label": "FOOD REVIEW",
+      "title": "Food Review",
+      "feeds": [
+        "melbourne-food-reviews",
+        "victoria-food-reviews",
+        "world-food-reviews",
+        "concrete-playground-melbourne",
+        "gourmet-traveller",
+        "au-broadsheet",
+        "au-urbanlist"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-halal-melbourne",
+      "label": "HALAL MELBOURNE",
+      "title": "Halal Melbourne",
+      "feeds": [
+        "halal-melbourne-news",
+        "halal-melbourne-hubs",
+        "halal-australia-news",
+        "halal-au-states",
+        "melbourne-food-reviews",
+        "concrete-playground-melbourne",
+        "halal-world-news"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-world",
+      "label": "WORLD FOOD",
+      "title": "World Food",
+      "feeds": [
+        "world-food-reviews",
+        "halal-world-news",
+        "eater",
+        "tasting-table",
+        "gourmet-traveller"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-fine-dining",
+      "label": "FINE DINING",
+      "title": "Fine Dining & Michelin",
+      "feeds": [
+        "fine-dining-news",
+        "michelin-news",
+        "gourmet-traveller",
+        "world-food-reviews",
+        "tasting-table"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "food-recipes",
+      "label": "RECIPES",
+      "title": "Cooking Recipes",
+      "feeds": [
+        "bbc-good-food",
+        "recipetin-eats",
+        "just-one-cookbook",
+        "budget-bytes",
+        "skinnytaste",
+        "mediterranean-dish",
+        "spend-with-pennies",
+        "recipe-critic",
+        "ambitious-kitchen",
+        "delish",
+        "taste-of-home",
+        "world-recipes-news"
+      ],
+      "keywords": [],
+      "limit": 60,
       "video": false,
       "allowVideo": false,
       "country": false,

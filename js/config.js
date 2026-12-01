@@ -951,7 +951,9 @@ const HOROLOGY_FEEDS = [
   { id: 'time-and-tide', name: 'Time+Tide Watches', domain: 'timeandtidewatches.com', group: 'Horology', url: 'https://timeandtidewatches.com/feed/' },
   { id: 'sjx-watches', name: 'SJX Watches', domain: 'watchesbysjx.com', group: 'Horology', url: 'https://watchesbysjx.com/feed/' },
   { id: 'quill-and-pad', name: 'Quill & Pad', domain: 'quillandpad.com', group: 'Horology', url: 'https://quillandpad.com/feed/' },
-  { id: 'revolution-watch', name: 'Revolution Watch', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/feed/' },
+  { id: 'revolution-watch', name: 'Revolution (Wei Koh)', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/feed/' },
+  { id: 'man-of-the-hour', name: 'Man of the Hour', domain: 'news.google.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%28%22Man+of+the+Hour%22+watchmaking+OR+%22Wei+Koh%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'revolution-wei-koh', name: 'Wei Koh & Revolution', domain: 'news.google.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%28%22Wei+Koh%22+OR+%22Revolution+Watch%22+OR+%22Revolution+magazine%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'worn-and-wound', name: 'Worn & Wound', domain: 'wornandwound.com', group: 'Horology', url: 'https://wornandwound.com/feed/' },
   { id: 'rolex-news', name: 'Rolex News', domain: 'rolex.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=Rolex+watch+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'grand-seiko-news', name: 'Grand Seiko News', domain: 'grand-seiko.com', group: 'Horology', googleNews: true, url: 'https://news.google.com/rss/search?q=%22Grand+Seiko%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen' },
@@ -1197,6 +1199,118 @@ const CELEBRITY_SUBTOPICS = [
 ];
 const celebrityIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(celebrityIndex === -1 ? TOPICS.length : celebrityIndex + 1, 0, CELEBRITY_TOPIC, ...CELEBRITY_SUBTOPICS);
+
+/* ------------------------------------------------------------------ */
+/* Food — chefs, reviews, halal, world, fine dining and recipes        */
+/* ------------------------------------------------------------------ */
+
+const FOOD_FEEDS = [
+  // Chefs and food media
+  { id: 'eater', name: 'Eater', domain: 'eater.com', group: 'Food', url: 'https://www.eater.com/rss/index.xml' },
+  { id: 'mashed', name: 'Mashed', domain: 'mashed.com', group: 'Food', url: 'https://www.mashed.com/feed' },
+  { id: 'tasting-table', name: 'Tasting Table', domain: 'tastingtable.com', group: 'Food', url: 'https://www.tastingtable.com/feed' },
+  { id: 'bourdain-news', name: 'Anthony Bourdain', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%22Anthony+Bourdain%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'cult-chefs-news', name: 'Cult Chefs', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28%22Gordon+Ramsay%22+OR+%22David+Chang%22+OR+%22Marco+Pierre+White%22+OR+%22Nigella+Lawson%22+OR+%22Jamie+Oliver%22+OR+%22Massimo+Bottura%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Melbourne, Victoria and world reviews
+  { id: 'concrete-playground-melbourne', name: 'Concrete Playground Melbourne', domain: 'concreteplayground.com', group: 'Food', url: 'https://concreteplayground.com/melbourne/food-drink/feed' },
+  { id: 'gourmet-traveller', name: 'Gourmet Traveller', domain: 'gourmettraveller.com.au', group: 'Food', url: 'https://www.gourmettraveller.com.au/feed/' },
+  { id: 'au-broadsheet', name: 'Broadsheet', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abroadsheet.com.au+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'au-urbanlist', name: 'Urban List', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atheurbanlist.com+melbourne+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'melbourne-food-reviews', name: 'Melbourne Food Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Melbourne+restaurant+review+OR+%22new+restaurant%22+Melbourne%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'victoria-food-reviews', name: 'Victoria Food Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28Victoria+restaurant+review+OR+%22regional+Victoria%22+food%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'world-food-reviews', name: 'World Food Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28restaurant+review+OR+%22best+restaurants%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Halal Melbourne and Australia
+  { id: 'halal-melbourne-news', name: 'Halal Melbourne', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=halal+%28Melbourne+OR+Victoria%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'halal-australia-news', name: 'Halal Australia', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28halal+OR+%22halal+restaurant%22+OR+%22halal+cafe%22%29+Australia+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'halal-world-news', name: 'Halal Around the World', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28halal+restaurant+OR+%22halal+food%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Fine dining and Michelin
+  { id: 'michelin-news', name: 'Michelin Guide News', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=Michelin+star+restaurant+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'fine-dining-news', name: 'Fine Dining', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28%22fine+dining%22+OR+%22tasting+menu%22+OR+%22Michelin+star%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  // Recipes
+  { id: 'bbc-good-food', name: 'BBC Good Food', domain: 'bbcgoodfood.com', group: 'Food', url: 'https://www.bbcgoodfood.com/feed' },
+  { id: 'recipetin-eats', name: 'RecipeTin Eats', domain: 'recipetineats.com', group: 'Food', url: 'https://www.recipetineats.com/feed/' },
+  { id: 'just-one-cookbook', name: 'Just One Cookbook', domain: 'justonecookbook.com', group: 'Food', url: 'https://www.justonecookbook.com/feed/' },
+  { id: 'budget-bytes', name: 'Budget Bytes', domain: 'budgetbytes.com', group: 'Food', url: 'https://www.budgetbytes.com/feed/' },
+  { id: 'skinnytaste', name: 'Skinnytaste', domain: 'skinnytaste.com', group: 'Food', url: 'https://www.skinnytaste.com/feed/' },
+  { id: 'mediterranean-dish', name: 'The Mediterranean Dish', domain: 'themediterraneandish.com', group: 'Food', url: 'https://www.themediterraneandish.com/feed/' },
+  { id: 'spend-with-pennies', name: 'Spend With Pennies', domain: 'spendwithpennies.com', group: 'Food', url: 'https://www.spendwithpennies.com/feed/' },
+  { id: 'recipe-critic', name: 'The Recipe Critic', domain: 'therecipecritic.com', group: 'Food', url: 'https://therecipecritic.com/feed/' },
+  { id: 'ambitious-kitchen', name: 'Ambitious Kitchen', domain: 'ambitiouskitchen.com', group: 'Food', url: 'https://www.ambitiouskitchen.com/feed/' },
+  { id: 'delish', name: 'Delish', domain: 'delish.com', group: 'Food', url: 'https://www.delish.com/rss/all.xml' },
+  { id: 'taste-of-home', name: 'Taste of Home', domain: 'tasteofhome.com', group: 'Food', url: 'https://www.tasteofhome.com/feed/' },
+  { id: 'world-recipes-news', name: 'Recipes From Around the World', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28recipe+OR+%22how+to+cook%22+OR+%22recipe+of+the+day%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'halal-melbourne-hubs', name: 'Halal Melbourne Suburbs', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=halal+%28Carlton+OR+Coburg+OR+Dandenong+OR+Broadmeadows+OR+Clayton%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'halal-au-states', name: 'Halal Other States', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28halal+restaurant+OR+%22halal+food%22%29+%28Sydney+OR+Perth+OR+Brisbane+OR+Adelaide%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+];
+FEEDS.push(...FOOD_FEEDS);
+
+const FOOD_TOPIC = {
+  id: 'food',
+  label: 'FOOD',
+  title: 'Food',
+  food: true,
+  limit: 60,
+  feeds: FOOD_FEEDS.map((feed) => feed.id),
+};
+const FOOD_SUBTOPICS = [
+  {
+    id: 'food-chefs',
+    label: 'CHEFS',
+    title: 'Chefs',
+    food: true,
+    limit: 60,
+    feeds: ['bourdain-news', 'cult-chefs-news', 'eater', 'mashed', 'tasting-table'],
+  },
+  {
+    id: 'food-reviews',
+    label: 'FOOD REVIEW',
+    title: 'Food Review',
+    food: true,
+    limit: 60,
+    feeds: [
+      'melbourne-food-reviews', 'victoria-food-reviews', 'world-food-reviews',
+      'concrete-playground-melbourne', 'gourmet-traveller', 'au-broadsheet', 'au-urbanlist',
+    ],
+  },
+  {
+    id: 'food-halal-melbourne',
+    label: 'HALAL MELBOURNE',
+    title: 'Halal Melbourne',
+    food: true,
+    limit: 60,
+    feeds: ['halal-melbourne-news', 'halal-melbourne-hubs', 'halal-australia-news', 'halal-au-states', 'melbourne-food-reviews', 'concrete-playground-melbourne', 'halal-world-news'],
+  },
+  {
+    id: 'food-world',
+    label: 'WORLD FOOD',
+    title: 'World Food',
+    food: true,
+    limit: 60,
+    feeds: ['world-food-reviews', 'halal-world-news', 'eater', 'tasting-table', 'gourmet-traveller'],
+  },
+  {
+    id: 'food-fine-dining',
+    label: 'FINE DINING',
+    title: 'Fine Dining & Michelin',
+    food: true,
+    limit: 60,
+    feeds: ['fine-dining-news', 'michelin-news', 'gourmet-traveller', 'world-food-reviews', 'tasting-table'],
+  },
+  {
+    id: 'food-recipes',
+    label: 'RECIPES',
+    title: 'Cooking Recipes',
+    food: true,
+    limit: 60,
+    feeds: [
+      'bbc-good-food', 'recipetin-eats', 'just-one-cookbook', 'budget-bytes', 'skinnytaste',
+      'mediterranean-dish', 'spend-with-pennies', 'recipe-critic', 'ambitious-kitchen',
+      'delish', 'taste-of-home', 'world-recipes-news',
+    ],
+  },
+];
+const foodIndex = TOPICS.findIndex((topic) => topic.id === 'lifestyle');
+TOPICS.splice(foodIndex === -1 ? TOPICS.length : foodIndex + 1, 0, FOOD_TOPIC, ...FOOD_SUBTOPICS);
 
 const MAGAZINE_TOPIC = {
   id: 'magazine',
