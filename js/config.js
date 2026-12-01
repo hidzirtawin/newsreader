@@ -1360,8 +1360,10 @@ const MAGAZINE_TOPIC = {
   label: 'MAGAZINE',
   title: 'Magazines',
   magazine: true,
+  maxAgeHours: 720,
+  preferBundled: true,
   limit: 60,
-  feeds: MAGAZINE_FEEDS.map((feed) => feed.id),
+  feeds: [...MAGAZINE_FEEDS.map((feed) => feed.id), 'the-rake'],
 };
 const magazineIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(magazineIndex === -1 ? TOPICS.length : magazineIndex, 0, MAGAZINE_TOPIC);
@@ -1375,6 +1377,18 @@ const HOROLOGY_TOPIC = {
 };
 const horologyIndex = TOPICS.findIndex((topic) => topic.id === 'entertainment');
 TOPICS.splice(horologyIndex === -1 ? TOPICS.length : horologyIndex, 0, HOROLOGY_TOPIC);
+
+const THE_RAKE_FEED = {
+  id: 'the-rake',
+  name: 'The Rake',
+  domain: 'news.google.com',
+  group: 'Magazine',
+  googleNews: true,
+  url: 'https://news.google.com/rss/search?q=site%3Atherake.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen',
+};
+FEEDS.push(THE_RAKE_FEED);
+addFeedsToTopic('magazine', ['the-rake']);
+addFeedsToTopic('lifestyle', ['the-rake']);
 
 const PERFUME_FEEDS = [
   { id: 'perfumer-flavorist', name: 'Perfumer & Flavorist', domain: 'perfumerflavorist.com', group: 'Fragrance', url: 'https://www.perfumerflavorist.com/rss/' },
@@ -4876,6 +4890,127 @@ export const PODCAST_SHOWS = [
     site: 'https://www.youtube.com/@TheOldManandtheThree',
     description: 'JJ Redick’s long-form conversations with NBA players and coaches.',
   },
+  {
+    id: 'the-grey-nato',
+    name: 'The Grey Nato',
+    publisher: 'The Grey Nato',
+    hosts: 'James Stacey & Jason Heaton',
+    region: 'United States',
+    category: 'Watches',
+    feedUrl: 'https://rss.buzzsprout.com/2049759.rss',
+    site: 'https://thegreynato.com',
+    description: 'Watches, travel and gear with two long-time watch journalists.',
+  },
+  {
+    id: 'hodinkee-podcasts',
+    name: 'HODINKEE Podcasts',
+    publisher: 'HODINKEE',
+    hosts: 'HODINKEE',
+    region: 'United States',
+    category: 'Watches',
+    feedUrl: 'https://feeds.simplecast.com/OzTmhziA',
+    site: 'https://www.hodinkee.com/podcasts',
+    description: 'Interviews and stories from the HODINKEE watch team.',
+  },
+  {
+    id: 'fratello-podcast',
+    name: 'Fratello.com',
+    publisher: 'Fratello Watches',
+    hosts: 'Fratello Watches',
+    region: 'Netherlands',
+    category: 'Watches',
+    feedUrl: 'https://rss.buzzsprout.com/390946.rss',
+    site: 'https://www.fratellowatches.com',
+    description: 'Passionate watch talk, new releases and collector stories.',
+  },
+  {
+    id: 'worn-and-wound-podcast',
+    name: 'The Worn & Wound Podcast',
+    publisher: 'Worn & Wound',
+    hosts: 'Worn & Wound',
+    region: 'United States',
+    category: 'Watches',
+    feedUrl: 'https://feeds.simplecast.com/t8XCPfuF',
+    site: 'https://wornandwound.com',
+    description: 'Affordable and enthusiast watches, brands and collecting.',
+  },
+  {
+    id: 'bof-podcast',
+    name: 'The Business of Fashion Podcast',
+    publisher: 'The Business of Fashion',
+    hosts: 'The Business of Fashion',
+    region: 'United Kingdom',
+    category: 'Fashion',
+    feedUrl: 'https://feeds.acast.com/public/shows/6355d904dd5e0e0012da88d1',
+    site: 'https://www.businessoffashion.com/podcasts',
+    description: 'The business, brands and people shaping global fashion.',
+  },
+  {
+    id: 'run-through-vogue',
+    name: 'The Run-Through with Vogue',
+    publisher: 'Vogue',
+    hosts: 'Vogue',
+    region: 'United States',
+    category: 'Fashion',
+    feedUrl: 'https://feeds.megaphone.fm/CNE5859330496',
+    site: 'https://www.vogue.com/podcasts',
+    description: 'Fashion news, runway moments and interviews from Vogue.',
+  },
+  {
+    id: 'articles-of-interest',
+    name: 'Articles of Interest',
+    publisher: 'Avery Trufelman',
+    hosts: 'Avery Trufelman',
+    region: 'United States',
+    category: 'Fashion',
+    feedUrl: 'https://feed.articlesofinterest.club/',
+    site: 'https://articlesofinterest.club',
+    description: 'The hidden stories behind what we wear.',
+  },
+  {
+    id: 'who-weekly',
+    name: 'Who? Weekly',
+    publisher: 'Who? Weekly',
+    hosts: 'Lindsey Weber & Bobby Finger',
+    region: 'United States',
+    category: 'Celebrity',
+    feedUrl: 'https://rss.amperwave.net/v2/feed/audacynetwork/who-weekly',
+    site: 'https://www.whoweekly.us',
+    description: 'A funny, skeptical guide to celebrity culture and the famous-for-now.',
+  },
+  {
+    id: 'comments-by-celebs',
+    name: 'Comments by Celebs',
+    publisher: 'Dear Media',
+    hosts: 'Emma Diamond & Julie Kramer',
+    region: 'United States',
+    category: 'Celebrity',
+    feedUrl: 'https://rss.art19.com/comments-by-celebs',
+    site: 'https://www.dearmedia.com',
+    description: 'Celebrity Instagram comments, gossip and pop-culture deep dives.',
+  },
+  {
+    id: 'beyond-the-blinds',
+    name: 'Beyond The Blinds',
+    publisher: 'Cloud10',
+    hosts: 'Troy McEady & Kelli Williams',
+    region: 'United States',
+    category: 'Celebrity',
+    feedUrl: 'https://feeds.megaphone.fm/CTL3694604063',
+    site: 'https://www.cloud10media.com',
+    description: 'Blind items, celebrity rumours and the stories behind the headlines.',
+  },
+  {
+    id: 'glamorous-trash',
+    name: 'Glamorous Trash',
+    publisher: 'Chelsea Devantez',
+    hosts: 'Chelsea Devantez',
+    region: 'United States',
+    category: 'Celebrity',
+    feedUrl: 'https://feeds.megaphone.fm/GTLLC5365207749',
+    site: 'https://www.glamoroustrash.com',
+    description: 'Celebrity memoirs, fame and reinvention with Chelsea Devantez.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -4896,6 +5031,9 @@ export const PODCAST_GROUPS = [
   'Business & Performance',
   'Health & Fitness',
   'Long-form & Culture',
+  'Watches',
+  'Fashion',
+  'Celebrity',
   'Comedy',
   'Mystery & Crime',
   'Thriller & Audio Drama',
@@ -4910,6 +5048,18 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'the-grey-nato': 'Watches',
+  'hodinkee-podcasts': 'Watches',
+  'fratello-podcast': 'Watches',
+  'worn-and-wound-podcast': 'Watches',
+  'bof-podcast': 'Fashion',
+  'run-through-vogue': 'Fashion',
+  'articles-of-interest': 'Fashion',
+  'who-weekly': 'Celebrity',
+  'comments-by-celebs': 'Celebrity',
+  'beyond-the-blinds': 'Celebrity',
+  'glamorous-trash': 'Celebrity',
+
   'keluar-sekejap': 'Singapore & Malaysia',
   'straits-times-headlines': 'Singapore & Malaysia',
   'cna-deep-dive': 'Singapore & Malaysia',

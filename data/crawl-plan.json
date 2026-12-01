@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:16:36.925Z",
+  "updatedAt": "2026-12-01T22:29:20.256Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -5214,6 +5214,18 @@
       ]
     },
     {
+      "id": "the-rake",
+      "name": "The Rake",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "magazine",
+        "lifestyle"
+      ]
+    },
+    {
       "id": "hodinkee",
       "name": "HODINKEE",
       "url": "https://www.hodinkee.com/articles.rss",
@@ -9982,11 +9994,12 @@
         "mag-hotnewhiphop",
         "mag-esquire",
         "mag-harpers-bazaar",
-        "mag-runners-world"
+        "mag-runners-world",
+        "the-rake"
       ],
       "keywords": [],
       "limit": 60,
-      "maxAgeHours": 24,
+      "maxAgeHours": 720,
       "video": false,
       "allowVideo": false,
       "country": false,
@@ -10398,7 +10411,8 @@
         "cafleurebon",
         "australian-perfume-junkies",
         "perfume-society",
-        "fragrantica"
+        "fragrantica",
+        "the-rake"
       ],
       "keywords": [],
       "limit": 0,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:15:44.371Z",
+  "updatedAt": "2026-12-01T22:28:15.923Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1250,6 +1250,61 @@
       "id": "old-man-and-the-three",
       "name": "The Old Man and the Three",
       "feedUrl": "https://rss.art19.com/the-old-man-and-the-three"
+    },
+    {
+      "id": "the-grey-nato",
+      "name": "The Grey Nato",
+      "feedUrl": "https://rss.buzzsprout.com/2049759.rss"
+    },
+    {
+      "id": "hodinkee-podcasts",
+      "name": "HODINKEE Podcasts",
+      "feedUrl": "https://feeds.simplecast.com/OzTmhziA"
+    },
+    {
+      "id": "fratello-podcast",
+      "name": "Fratello.com",
+      "feedUrl": "https://rss.buzzsprout.com/390946.rss"
+    },
+    {
+      "id": "worn-and-wound-podcast",
+      "name": "The Worn & Wound Podcast",
+      "feedUrl": "https://feeds.simplecast.com/t8XCPfuF"
+    },
+    {
+      "id": "bof-podcast",
+      "name": "The Business of Fashion Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/6355d904dd5e0e0012da88d1"
+    },
+    {
+      "id": "run-through-vogue",
+      "name": "The Run-Through with Vogue",
+      "feedUrl": "https://feeds.megaphone.fm/CNE5859330496"
+    },
+    {
+      "id": "articles-of-interest",
+      "name": "Articles of Interest",
+      "feedUrl": "https://feed.articlesofinterest.club/"
+    },
+    {
+      "id": "who-weekly",
+      "name": "Who? Weekly",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/who-weekly"
+    },
+    {
+      "id": "comments-by-celebs",
+      "name": "Comments by Celebs",
+      "feedUrl": "https://rss.art19.com/comments-by-celebs"
+    },
+    {
+      "id": "beyond-the-blinds",
+      "name": "Beyond The Blinds",
+      "feedUrl": "https://feeds.megaphone.fm/CTL3694604063"
+    },
+    {
+      "id": "glamorous-trash",
+      "name": "Glamorous Trash",
+      "feedUrl": "https://feeds.megaphone.fm/GTLLC5365207749"
     }
   ]
 }
