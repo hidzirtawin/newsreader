@@ -28389,7 +28389,7 @@
     ]
   },
   "horology": {
-    "updatedAt": "2026-12-01T21:56:50.439Z",
+    "updatedAt": "2026-12-01T22:15:33.784Z",
     "results": [
       {
         "feedId": "hodinkee",
@@ -28489,6 +28489,34 @@
       }
     ],
     "articles": [
+      {
+        "id": "art-b68f93ce3f62",
+        "title": "Introducing: The Longines Conquest Chrono Ski Edition 2027",
+        "source": "HODINKEE",
+        "feedId": "hodinkee",
+        "domain": "hodinkee.com",
+        "url": "https://www.hodinkee.com/articles/the-longines-conquest-chrono-ski-edition-2027",
+        "video": false,
+        "summary": "This brisk, sporting limited-edition take on the Conquest Chrono celebrates Longines' history as an alpine sports timekeeper.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://hodinkee.imgix.net/uploads/articles/f1e9906c-713d-4111-93ac-fdbeff1292ce/Longines-Ski-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+        "pubDate": "2026-12-01T22:00:00.000Z"
+      },
+      {
+        "id": "art-8d2d0489f399",
+        "title": "Auction Watch: A Unique Urban Jürgensen Reworked by Voutilainen",
+        "source": "SJX Watches",
+        "feedId": "sjx-watches",
+        "domain": "watchesbysjx.com",
+        "url": "https://watchesbysjx.com/2026/12/urban-jurgensen-reference-2-unique.html",
+        "video": false,
+        "summary": "The Reference 2 is a familiar watch, being one of the quintessential representations of the modern-day Urban Jürgensen brand. But this Reference 2 is unique – in more ways than “unique” typically implies. In fact, this Reference 2, which will go on the block a",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://watchesbysjx.com/wp-content/uploads/2026/12/Urban-Jurgensen-Ref-2-unique-blue-dial-300x200.jpg",
+        "pubDate": "2026-12-01T21:57:35.000Z"
+      },
       {
         "id": "art-cbd31e7ab0f5",
         "title": "Recap: A Sneak Peek Showroom Event with Baltic and their New Stepgraph Pebble",
@@ -65735,6 +65763,295 @@
         "imageUrl": "",
         "pubDate": "2026-11-26T23:14:24.000Z",
         "publisherUrl": "https://scenenoise.com/Features/Al-Tase3-The-Lebanese-Band-Finding-Common-Ground-Between-Metal-Oud"
+      }
+    ]
+  },
+  "horology-revolution": {
+    "updatedAt": "2026-12-01T22:16:36.893Z",
+    "results": [
+      {
+        "feedId": "revolution-watch",
+        "name": "Revolution (Wei Koh)",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-news",
+        "name": "Revolution News",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-reviews",
+        "name": "Revolution Reviews",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-technical",
+        "name": "Revolution Technical",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-brands",
+        "name": "Revolution Brands",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-interviews",
+        "name": "Revolution Interviews",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-opinions",
+        "name": "Revolution Opinions",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-rolex",
+        "name": "Revolution · Rolex",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-patek",
+        "name": "Revolution · Patek Philippe",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-audemars",
+        "name": "Revolution · Audemars Piguet",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-omega",
+        "name": "Revolution · Omega",
+        "ok": true,
+        "count": 6
+      },
+      {
+        "feedId": "revolution-independent",
+        "name": "Revolution · Independent",
+        "ok": true,
+        "count": 6
+      }
+    ],
+    "articles": [
+      {
+        "id": "art-cdf1e6e9540a",
+        "title": "Heuer’s Rare 1970s Chronographs",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/heuers-rare-1970s-chronographs/",
+        "video": false,
+        "summary": "The post Heuer’s Rare 1970s Chronographs appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-01T12:00:37.000Z"
+      },
+      {
+        "id": "art-3b4330c174f9",
+        "title": "Last Week in Watches: Blancpain Tilts Its Carrousel, Bremont Adds a Perpetual Calendar",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/last-week-in-watches-blancpain-tilts-its-carrousel-bremont-adds-a-perpetual-calendar/",
+        "video": false,
+        "summary": "The post Last Week in Watches: Blancpain Tilts Its Carrousel, Bremont Adds a Perpetual Calendar appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-30T15:03:17.000Z"
+      },
+      {
+        "id": "art-064d92a163ed",
+        "title": "The Mountain and the Mechanism: Daniel JeanRichard, Louis Richard, and the Making of Swiss Watchmaking",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/the-mountain-and-the-mechanism-daniel-jeanrichard-louis-richard-and-the-making-of-swiss-watchmaking/",
+        "video": false,
+        "summary": "The post The Mountain and the Mechanism: Daniel JeanRichard, Louis Richard, and the Making of Swiss Watchmaking appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-29T14:00:07.000Z"
+      },
+      {
+        "id": "art-9a65635a4f4a",
+        "title": "A Shift in Time",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/a-shift-in-time/",
+        "video": false,
+        "summary": "The post A Shift in Time appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T11:00:32.000Z"
+      },
+      {
+        "id": "art-73c8ddc8335e",
+        "title": "Living Color: The Life and Legacy of Alain Silberstein",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/living-color-the-life-and-legacy-of-alain-silberstein/",
+        "video": false,
+        "summary": "The post Living Color: The Life and Legacy of Alain Silberstein appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-27T07:49:27.000Z"
+      },
+      {
+        "id": "art-f742da397c48",
+        "title": "Inside the House of Wunder",
+        "source": "Revolution (Wei Koh)",
+        "feedId": "revolution-watch",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/house-of-wunder-michael-wunderman/",
+        "video": false,
+        "summary": "The post Inside the House of Wunder appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-26T12:01:39.000Z"
+      },
+      {
+        "id": "art-c8b592ef4bcf",
+        "title": "Baume & Mercier, Festive Style",
+        "source": "Revolution Opinions",
+        "feedId": "revolution-opinions",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/baume-mercier-festive-style/",
+        "video": false,
+        "summary": "The post Baume & Mercier, Festive Style appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T13:01:24.000Z"
+      },
+      {
+        "id": "art-07782b050da4",
+        "title": "A Closer Look: Krayon Anywhere Magnolia",
+        "source": "Revolution Opinions",
+        "feedId": "revolution-opinions",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/krayon-anywhere-magnolia/",
+        "video": false,
+        "summary": "The post A Closer Look: Krayon Anywhere Magnolia appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-25T10:01:43.000Z"
+      },
+      {
+        "id": "art-8a17f124f582",
+        "title": "Last Week in Watches: Roger W. Smith Unveils the Series Seven, Hublot Dresses in Denim",
+        "source": "Revolution News",
+        "feedId": "revolution-news",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/last-week-in-watches-roger-w-smith-unveils-the-series-seven-hublot-dresses-in-denim/",
+        "video": false,
+        "summary": "The post Last Week in Watches: Roger W. Smith Unveils the Series Seven, Hublot Dresses in Denim appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-23T15:32:56.000Z"
+      },
+      {
+        "id": "art-af1fd7a445f8",
+        "title": "A Closer Look: Anton Suhanov Flamingo Singapore Edition",
+        "source": "Revolution Reviews",
+        "feedId": "revolution-reviews",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/a-closer-look-anton-suhanov-flamingo-singapore-edition/",
+        "video": false,
+        "summary": "The post A Closer Look: Anton Suhanov Flamingo Singapore Edition appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-20T10:01:42.000Z"
+      },
+      {
+        "id": "art-6deae442d5ba",
+        "title": "Last Week in Watches: Zenith Teams Up with J.N. Shapiro, Murakami Makes His Move",
+        "source": "Revolution News",
+        "feedId": "revolution-news",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/last-week-in-watches-zenith-teams-up-with-j-n-shapiro-murakami-makes-his-move/",
+        "video": false,
+        "summary": "The post Last Week in Watches: Zenith Teams Up with J.N. Shapiro, Murakami Makes His Move appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-16T14:14:39.000Z"
+      },
+      {
+        "id": "art-581b8b2c6869",
+        "title": "Scorpio Rising: The Blancpain Ladybird Colors Zodiaque",
+        "source": "Revolution News",
+        "feedId": "revolution-news",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/scorpio-rising-the-blancpain-ladybird-colors-zodiaque/",
+        "video": false,
+        "summary": "The post Scorpio Rising: The Blancpain Ladybird Colors Zodiaque appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-13T08:56:49.000Z"
+      },
+      {
+        "id": "art-272280b6b268",
+        "title": "Titans Meet Icons at Christie’s Hong Kong Sales",
+        "source": "Revolution · Patek Philippe",
+        "feedId": "revolution-patek",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/christies-hong-kong-fall-auctions-2026/",
+        "video": false,
+        "summary": "The post Titans Meet Icons at Christie’s Hong Kong Sales appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-13T02:00:57.000Z"
+      },
+      {
+        "id": "art-1df512b77165",
+        "title": "Petermann Bédat Introduces the 2914 Chronograph Monopusher",
+        "source": "Revolution News",
+        "feedId": "revolution-news",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/petermann-bedat-2914-chronograph-monopusher/",
+        "video": false,
+        "summary": "The post Petermann Bédat Introduces the 2914 Chronograph Monopusher appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-13T00:48:42.000Z"
+      },
+      {
+        "id": "art-b11a943f37e8",
+        "title": "The 20 Winners of the 2026 GPHG Awards",
+        "source": "Revolution News",
+        "feedId": "revolution-news",
+        "domain": "revolutionwatch.com",
+        "url": "https://revolutionwatch.com/the-20-winners-of-the-2026-gphg-awards/",
+        "video": false,
+        "summary": "The post The 20 Winners of the 2026 GPHG Awards appeared first on Revolution Watch .",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-11-07T22:17:01.000Z"
       }
     ]
   }

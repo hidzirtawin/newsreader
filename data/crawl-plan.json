@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:09:20.681Z",
+  "updatedAt": "2026-12-01T22:16:36.925Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -5298,7 +5298,8 @@
       "video": false,
       "googleNews": false,
       "topics": [
-        "horology"
+        "horology",
+        "horology-revolution"
       ]
     },
     {
@@ -7354,6 +7355,127 @@
       "googleNews": false,
       "topics": [
         "gaming"
+      ]
+    },
+    {
+      "id": "revolution-news",
+      "name": "Revolution News",
+      "url": "https://revolutionwatch.com/category/news-from-the-watch-industry/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-reviews",
+      "name": "Revolution Reviews",
+      "url": "https://revolutionwatch.com/category/watch-reviews/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-technical",
+      "name": "Revolution Technical",
+      "url": "https://revolutionwatch.com/category/technical/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-brands",
+      "name": "Revolution Brands",
+      "url": "https://revolutionwatch.com/category/watches/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-interviews",
+      "name": "Revolution Interviews",
+      "url": "https://revolutionwatch.com/category/interviews/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-opinions",
+      "name": "Revolution Opinions",
+      "url": "https://revolutionwatch.com/category/editorial/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-rolex",
+      "name": "Revolution · Rolex",
+      "url": "https://revolutionwatch.com/tag/rolex/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-patek",
+      "name": "Revolution · Patek Philippe",
+      "url": "https://revolutionwatch.com/tag/patek-philippe/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-audemars",
+      "name": "Revolution · Audemars Piguet",
+      "url": "https://revolutionwatch.com/tag/audemars-piguet/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-omega",
+      "name": "Revolution · Omega",
+      "url": "https://revolutionwatch.com/tag/omega/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
+      ]
+    },
+    {
+      "id": "revolution-independent",
+      "name": "Revolution · Independent",
+      "url": "https://revolutionwatch.com/tag/independent-watchmaking/feed/",
+      "domain": "revolutionwatch.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "horology-revolution"
       ]
     },
     {
@@ -10456,6 +10578,33 @@
       "keywords": [],
       "limit": 60,
       "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "horology-revolution",
+      "label": "REVOLUTION",
+      "title": "Revolution Watch",
+      "feeds": [
+        "revolution-watch",
+        "revolution-news",
+        "revolution-reviews",
+        "revolution-technical",
+        "revolution-brands",
+        "revolution-interviews",
+        "revolution-opinions",
+        "revolution-rolex",
+        "revolution-patek",
+        "revolution-audemars",
+        "revolution-omega",
+        "revolution-independent"
+      ],
+      "keywords": [],
+      "limit": 60,
+      "maxAgeHours": 720,
       "video": false,
       "allowVideo": false,
       "country": false,

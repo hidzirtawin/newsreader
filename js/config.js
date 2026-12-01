@@ -963,6 +963,38 @@ const HOROLOGY_FEEDS = [
 ];
 FEEDS.push(...HOROLOGY_FEEDS);
 
+const REVOLUTION_FEEDS = [
+  { id: 'revolution-news', name: 'Revolution News', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/news-from-the-watch-industry/feed/' },
+  { id: 'revolution-reviews', name: 'Revolution Reviews', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/watch-reviews/feed/' },
+  { id: 'revolution-technical', name: 'Revolution Technical', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/technical/feed/' },
+  { id: 'revolution-brands', name: 'Revolution Brands', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/watches/feed/' },
+  { id: 'revolution-interviews', name: 'Revolution Interviews', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/interviews/feed/' },
+  { id: 'revolution-opinions', name: 'Revolution Opinions', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/category/editorial/feed/' },
+  { id: 'revolution-rolex', name: 'Revolution · Rolex', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/tag/rolex/feed/' },
+  { id: 'revolution-patek', name: 'Revolution · Patek Philippe', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/tag/patek-philippe/feed/' },
+  { id: 'revolution-audemars', name: 'Revolution · Audemars Piguet', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/tag/audemars-piguet/feed/' },
+  { id: 'revolution-omega', name: 'Revolution · Omega', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/tag/omega/feed/' },
+  { id: 'revolution-independent', name: 'Revolution · Independent', domain: 'revolutionwatch.com', group: 'Horology', url: 'https://revolutionwatch.com/tag/independent-watchmaking/feed/' },
+];
+FEEDS.push(...REVOLUTION_FEEDS);
+
+const REVOLUTION_TOPIC = {
+  id: 'horology-revolution',
+  label: 'REVOLUTION',
+  title: 'Revolution Watch',
+  culture: true,
+  maxAgeHours: 720,
+  preferBundled: true,
+  limit: 60,
+  feeds: [
+    'revolution-watch', 'revolution-news', 'revolution-reviews', 'revolution-technical',
+    'revolution-brands', 'revolution-interviews', 'revolution-opinions',
+    'revolution-rolex', 'revolution-patek', 'revolution-audemars', 'revolution-omega', 'revolution-independent',
+  ],
+};
+const revolutionIndex = TOPICS.findIndex((topic) => topic.id === 'horology');
+TOPICS.splice(revolutionIndex === -1 ? TOPICS.length : revolutionIndex + 1, 0, REVOLUTION_TOPIC);
+
 const MOVIE_FEEDS = [
   { id: 'deadline-film', name: 'Deadline', domain: 'deadline.com', group: 'Movies', url: 'https://deadline.com/feed/' },
   { id: 'slashfilm', name: 'SlashFilm', domain: 'slashfilm.com', group: 'Movies', url: 'https://www.slashfilm.com/feed/' },
@@ -3140,6 +3172,17 @@ export const PODCAST_SHOWS = [
     description: 'Environment, forests and communities across Indonesia, reported by Mongabay.',
   },
   {
+    id: 'stress-tested',
+    name: 'Stress Tested',
+    publisher: 'news.com.au',
+    hosts: 'news.com.au',
+    region: 'Australia',
+    category: 'Business',
+    feedUrl: 'https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/7a30ad9b-6112-4695-bdc6-b4d601678c65/ae1a571a-9adb-4f1e-8402-b4d6016790a6/podcast.rss',
+    site: 'https://www.news.com.au/',
+    description: 'Australian business leaders and newsmakers put under pressure, from news.com.au.',
+  },
+  {
     id: 'abc-insiders',
     name: 'Insiders',
     publisher: 'ABC Australia',
@@ -4957,6 +5000,7 @@ const PODCAST_GROUP_BY_ID = {
   'abc-news-daily': 'Australia',
   'the-daily-aus': 'Australia',
   'abc-insiders': 'Australia',
+  'stress-tested': 'Australia',
   'politics-michelle-grattan': 'Australia',
   'afl-daily': 'Sports · AFL',
   'real-footy': 'Sports · AFL',
