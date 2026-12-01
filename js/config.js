@@ -1255,27 +1255,33 @@ const FOOD_FEEDS = [
 ];
 FEEDS.push(...FOOD_FEEDS);
 
+const DRINKS_FEEDS = [
+  { id: 'punch-drink', name: 'Punch', domain: 'punchdrink.com', group: 'Food', url: 'https://punchdrink.com/feed/' },
+  { id: 'imbibe', name: 'Imbibe', domain: 'imbibemagazine.com', group: 'Food', url: 'https://imbibemagazine.com/feed/' },
+  { id: 'whiskey-wash', name: 'The Whiskey Wash', domain: 'thewhiskeywash.com', group: 'Food', url: 'https://thewhiskeywash.com/feed/' },
+  { id: 'decanter', name: 'Decanter', domain: 'decanter.com', group: 'Food', url: 'https://www.decanter.com/feed/' },
+  { id: 'wine-enthusiast', name: 'Wine Enthusiast', domain: 'wineenthusiast.com', group: 'Food', url: 'https://www.wineenthusiast.com/feed/' },
+  { id: 'brewbound', name: 'Brewbound', domain: 'brewbound.com', group: 'Food', url: 'https://www.brewbound.com/feed/' },
+  { id: 'craft-beer-brewing', name: 'Craft Beer & Brewing', domain: 'beerandbrewing.com', group: 'Food', url: 'https://beerandbrewing.com/rss/' },
+  { id: 'drinks-news', name: 'Drinks News', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28beer+OR+whisky+OR+whiskey+OR+cocktail+OR+wine%29+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'beer-news', name: 'Beer News', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=beer+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'whisky-news', name: 'Whisky & Whiskey', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=whisky+OR+whiskey+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'cocktail-news', name: 'Cocktails', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=cocktail+recipe+OR+cocktail+bar+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'wine-news', name: 'Wine News', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=wine+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+];
+FEEDS.push(...DRINKS_FEEDS);
+
 const FOOD_TOPIC = {
   id: 'food',
-  label: 'FOOD',
-  title: 'Food',
+  label: 'FOOD & DRINKS',
+  title: 'Food & Drinks',
   food: true,
   maxAgeHours: 168,
   preferBundled: true,
   limit: 60,
-  feeds: FOOD_FEEDS.map((feed) => feed.id),
+  feeds: [...FOOD_FEEDS, ...DRINKS_FEEDS].map((feed) => feed.id),
 };
 const FOOD_SUBTOPICS = [
-  {
-    id: 'food-chefs',
-    maxAgeHours: 168,
-    preferBundled: true,
-    label: 'CHEFS',
-    title: 'Chefs',
-    food: true,
-    limit: 60,
-    feeds: ['bourdain-news', 'cult-chefs-news', 'chefs-news', 'eater'],
-  },
   {
     id: 'food-reviews',
     maxAgeHours: 168,
@@ -1290,39 +1296,14 @@ const FOOD_SUBTOPICS = [
     ],
   },
   {
-    id: 'food-halal-melbourne',
-    maxAgeHours: 8760,
-    preferBundled: true,
-    label: 'HALAL MELBOURNE',
-    title: 'Halal Melbourne',
-    food: true,
-    limit: 60,
-    priorityFeeds: [
-      'halal-timeout-melbourne', 'halal-urbanlist-melbourne', 'halal-broadsheet',
-      'halal-concreteplayground', 'halal-melbourne-guides', 'halal-melbourne-news',
-      'halal-melbourne-hubs', 'halal-australia-guides', 'halal-australia-news', 'halal-au-states',
-    ],
-    feeds: ['halal-timeout-melbourne', 'halal-urbanlist-melbourne', 'halal-broadsheet', 'halal-concreteplayground', 'halal-melbourne-guides', 'halal-australia-guides', 'halal-melbourne-news', 'halal-australia-news', 'halal-au-states'],
-  },
-  {
-    id: 'food-world',
+    id: 'food-drinks',
     maxAgeHours: 168,
     preferBundled: true,
-    label: 'WORLD FOOD',
-    title: 'World Food',
+    label: 'DRINKS',
+    title: 'Drinks',
     food: true,
     limit: 60,
-    feeds: ['world-food-reviews', 'halal-world-news', 'eater', 'tasting-table', 'gourmet-traveller'],
-  },
-  {
-    id: 'food-fine-dining',
-    maxAgeHours: 168,
-    preferBundled: true,
-    label: 'FINE DINING',
-    title: 'Fine Dining & Michelin',
-    food: true,
-    limit: 60,
-    feeds: ['fine-dining-news', 'michelin-news', 'gourmet-traveller', 'world-food-reviews', 'tasting-table'],
+    feeds: DRINKS_FEEDS.map((feed) => feed.id),
   },
   {
     id: 'food-recipes',
@@ -2068,6 +2049,20 @@ export const RADIO_STATIONS = [
   { id: 'britpop-tv', name: 'Britpop TV', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Britpop and 90s British guitar anthems, played from a YouTube playlist.', playlistId: 'PLJIN4yerwBlFOjuxrHfLtSYe3Fzm1pl7x' },
   { id: 'genre-malay-rock', name: 'Sinar FM', region: 'Community & genres', frequency: 'Malay rock & pop', language: 'Malay', description: 'Malay rock, pop and classics', stream: 'https://stream.rcs.revma.com/azatk0tbv4uvv' },
   { id: 'genre-indo-rock', name: 'I-Radio Jakarta', region: 'Community & genres', frequency: 'Indo rock & pop', language: 'Indonesian', description: 'Indonesian rock, pop and alternative', stream: 'https://stream.radiojar.com/4ywdgup3bnzuv' },
+  { id: 'edm-capital-dance', name: 'Capital Dance', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'The UK’s official dance music station', stream: 'https://media-ssl.musicradio.com/CapitalDance' },
+  { id: 'edm-tomorrowland', name: 'Tomorrowland One World Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Festival anthems and big-room dance from Tomorrowland', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac' },
+  { id: 'edm-ibiza-x', name: 'Ibiza X Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Ibiza club sound, house and dance', stream: 'https://stream.radiojar.com/p1f2vpv37reuv' },
+  { id: 'edm-technobase', name: 'TechnoBase.FM', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Hard dance, techno and club anthems', stream: 'https://listener3.mp3.tb-group.fm/tb.mp3' },
+  { id: 'edm-dancewave', name: 'Dance Wave', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Nonstop dance and electronic hits', stream: 'https://dancewave.online/dance.mp3' },
+  { id: 'edm-intense', name: 'Intense Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'High-energy dance and club music', stream: 'https://secure.live-streams.nl/main' },
+  { id: 'edm-fg', name: 'FG 93.8', region: 'Community & genres', frequency: 'EDM', language: 'French', description: 'French electronic and dance music', stream: 'https://edge1.radyotvonline.net/shoutcast/play/fg' },
+  { id: 'my-era-fm', name: 'Era FM', region: 'Malaysia', frequency: '103.3 FM', language: 'Malay', description: 'Malay pop and current hits', stream: 'https://stream.rcs.revma.com/gs7xxfmbv4uvv' },
+  { id: 'my-hitz', name: 'HITZ', region: 'Malaysia', frequency: '92.9 FM', language: 'English', description: 'Malaysia’s hit music station', stream: 'https://stream.rcs.revma.com/488kt4sbv4uvv' },
+  { id: 'my-lite-fm', name: 'LITE FM', region: 'Malaysia', frequency: '105.7 FM', language: 'English', description: 'Easy pop and contemporary favourites', stream: 'https://stream.rcs.revma.com/bn4ex8sbv4uvv' },
+  { id: 'id-hard-rock-fm', name: 'Hard Rock FM', region: 'Indonesia', frequency: '87.6 FM', language: 'Indonesian', description: 'Indonesian pop, rock and lifestyle radio', stream: 'https://n06.radiojar.com/7csmg90fuqruv' },
+  { id: 'id-female-radio', name: 'FeMale Radio', region: 'Indonesia', frequency: '97.9 FM', language: 'Indonesian', description: 'Pop, lifestyle and talk for women', stream: 'https://stream.rcs.revma.com/9thenqqd2ncwv' },
+  { id: 'id-trax-fm', name: 'Trax FM', region: 'Indonesia', frequency: '101.4 FM', language: 'Indonesian', description: 'Indonesian pop and hits', stream: 'https://traxfm.radioca.st/live' },
+  { id: 'id-rri-pro2', name: 'RRI Pro 2', region: 'Indonesia', frequency: '105.0 FM', language: 'Indonesian', description: 'Pop, entertainment and youth programming', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3' },
   { id: 'sg-indie', name: 'SG Indie', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Only Singaporean indie bands and singers', playlistId: 'PLxk8SKxKD7btg5DHOGkdxl9R1pENTXwt7' },
 ];
 

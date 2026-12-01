@@ -107,6 +107,16 @@ const els = {
   countryDeskSelect: $('#countryDeskSelect'),
   countryLayoutBtn: $('#countryLayoutBtn'),
   researchCalcBtn: $('#researchCalcBtn'),
+  shareAppBtn: $('#shareAppBtn'),
+  readerShareBtn: $('#readerShareBtn'),
+  shareModal: $('#shareModal'),
+  closeShareBtn: $('#closeShareBtn'),
+  shareContext: $('#shareContext'),
+  shareArticleGroup: $('#shareArticleGroup'),
+  shareArticleTargets: $('#shareArticleTargets'),
+  shareAppTargets: $('#shareAppTargets'),
+  shareNativeBtn: $('#shareNativeBtn'),
+  shareCopyBtn: $('#shareCopyBtn'),
   researchFreeBtn: $('#researchFreeBtn'),
   marketPanel: $('#marketPanel'),
   videoModal: $('#videoModal'),
@@ -1704,6 +1714,74 @@ function setListenKicker(message) {
   if (els.listenBarKicker && message) els.listenBarKicker.textContent = message;
 }
 
+/* ------------------------------------------------------------------ */
+/* Share                                                              */
+/* ------------------------------------------------------------------ */
+
+const APP_SHARE_URL = 'https://hidzirtawin.github.io/newsreader/';
+
+function shareTargets(url, text) {
+  const encodedUrl = encodeURIComponent(url);
+  const encodedText = encodeURIComponent(text);
+  return [
+    { id: 'whatsapp', label: 'WhatsApp', href: `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}` },
+    { id: 'telegram', label: 'Telegram', href: `https://t.me/share/url?url=${encodedUrl}&text=${encodedText}` },
+    { id: 'sms', label: 'Messages', href: `sms:?&body=${encodeURIComponent(`${text} ${url}`)}` },
+    { id: 'email', label: 'Email', href: `mailto:?subject=${encodedText}&body=${encodeURIComponent(`${text}\n\n${url}`)}` },
+  ];
+}
+
+function shareTargetMarkup(targets) {
+  return targets.map((target) => (
+    `<a class="share-target" href="${esc(target.href)}" data-share-target="${esc(target.id)}" target="_blank" rel="noopener noreferrer">${esc(target.label)}</a>`
+  )).join('');
+}
+
+function openShare() {
+  if (!els.shareModal) return;
+  const article = state.readerOpen ? state.readerArticle : null;
+  const appUrl = APP_SHARE_URL;
+  if (article?.url) {
+    const title = article.title || 'Article';
+    els.shareArticleGroup.hidden = false;
+    els.shareArticleTargets.innerHTML = shareTargetMarkup(shareTargets(article.url, `${title} · ${article.source || 'Tawin Newsreader'}`));
+    els.shareContext.textContent = `Share “${title.slice(0, 90)}” or send the app to a friend.`;
+  } else {
+    els.shareArticleGroup.hidden = true;
+    els.shareArticleTargets.innerHTML = '';
+    els.shareContext.textContent = 'Send Tawin Newsreader to a friend.';
+  }
+  els.shareAppTargets.innerHTML = shareTargetMarkup(shareTargets(appUrl, 'Tawin Newsreader — free news, live radio and podcasts'));
+  if (els.shareNativeBtn) els.shareNativeBtn.hidden = !navigator.share;
+  state.shareFallbackUrl = article?.url || appUrl;
+  openModal(els.shareModal);
+}
+
+async function copyShareLink() {
+  const url = state.shareFallbackUrl || APP_SHARE_URL;
+  try {
+    await navigator.clipboard.writeText(url);
+    showToast('Link copied.');
+  } catch {
+    showToast(url);
+  }
+}
+
+async function nativeShare() {
+  if (!navigator.share) return;
+  const article = state.readerOpen ? state.readerArticle : null;
+  try {
+    await navigator.share({
+      title: article?.title || 'Tawin Newsreader',
+      text: article ? `${article.title} · ${article.source || 'Tawin Newsreader'}` : 'Tawin Newsreader — free news, live radio and podcasts',
+      url: article?.url || APP_SHARE_URL,
+    });
+    closeModal(els.shareModal);
+  } catch {
+    // The person dismissed the system share sheet.
+  }
+}
+
 function updateListenUi() {
   const visible = state.listeningActive || state.readerSpeaking;
   if (els.listenBar) els.listenBar.hidden = !visible;
@@ -3005,7 +3083,7 @@ const NAV_CATEGORIES = [
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai'] },
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
-  { id: 'food', label: 'FOOD', topics: ['food', 'food-chefs', 'food-reviews', 'food-halal-melbourne', 'food-world', 'food-fine-dining', 'food-recipes'] },
+  { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
@@ -7056,6 +7134,12 @@ document.getElementById('libraryList')?.addEventListener('click', async (event) 
   if (state.readerArticle?.libraryId === remove.dataset.libraryDelete) closeReader();
   await renderLibraryList();
 });
+
+els.readerShareBtn?.addEventListener('click', openShare);
+els.shareAppBtn?.addEventListener('click', () => { closeMenu(); openShare(); });
+els.closeShareBtn?.addEventListener('click', () => closeModal(els.shareModal));
+els.shareCopyBtn?.addEventListener('click', copyShareLink);
+els.shareNativeBtn?.addEventListener('click', nativeShare);
 
 els.readerListenBtn?.addEventListener('click', () => {
   if (state.readerSpeaking) stopReaderSpeech();

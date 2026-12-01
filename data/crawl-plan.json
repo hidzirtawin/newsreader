@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:00:26.733Z",
+  "updatedAt": "2026-12-01T22:06:10.664Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -6514,9 +6514,7 @@
       "video": false,
       "googleNews": false,
       "topics": [
-        "food",
-        "food-chefs",
-        "food-world"
+        "food"
       ]
     },
     {
@@ -6538,9 +6536,7 @@
       "video": false,
       "googleNews": false,
       "topics": [
-        "food",
-        "food-world",
-        "food-fine-dining"
+        "food"
       ]
     },
     {
@@ -6551,8 +6547,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-chefs"
+        "food"
       ]
     },
     {
@@ -6563,8 +6558,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-chefs"
+        "food"
       ]
     },
     {
@@ -6588,9 +6582,7 @@
       "googleNews": false,
       "topics": [
         "food",
-        "food-reviews",
-        "food-world",
-        "food-fine-dining"
+        "food-reviews"
       ]
     },
     {
@@ -6649,9 +6641,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-world",
-        "food-fine-dining"
+        "food"
       ]
     },
     {
@@ -6662,8 +6652,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6674,8 +6663,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6686,8 +6674,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6698,8 +6685,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6710,8 +6696,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6722,8 +6707,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6734,8 +6718,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6746,8 +6729,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-halal-melbourne"
+        "food"
       ]
     },
     {
@@ -6758,8 +6740,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-world"
+        "food"
       ]
     },
     {
@@ -6770,8 +6751,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-fine-dining"
+        "food"
       ]
     },
     {
@@ -6782,8 +6762,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-fine-dining"
+        "food"
       ]
     },
     {
@@ -6960,8 +6939,7 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "food",
-        "food-chefs"
+        "food"
       ]
     },
     {
@@ -7007,8 +6985,151 @@
       "video": false,
       "googleNews": true,
       "topics": [
+        "food"
+      ]
+    },
+    {
+      "id": "punch-drink",
+      "name": "Punch",
+      "url": "https://punchdrink.com/feed/",
+      "domain": "punchdrink.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
         "food",
-        "food-halal-melbourne"
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "imbibe",
+      "name": "Imbibe",
+      "url": "https://imbibemagazine.com/feed/",
+      "domain": "imbibemagazine.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "whiskey-wash",
+      "name": "The Whiskey Wash",
+      "url": "https://thewhiskeywash.com/feed/",
+      "domain": "thewhiskeywash.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "decanter",
+      "name": "Decanter",
+      "url": "https://www.decanter.com/feed/",
+      "domain": "decanter.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "wine-enthusiast",
+      "name": "Wine Enthusiast",
+      "url": "https://www.wineenthusiast.com/feed/",
+      "domain": "wineenthusiast.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "brewbound",
+      "name": "Brewbound",
+      "url": "https://www.brewbound.com/feed/",
+      "domain": "brewbound.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "craft-beer-brewing",
+      "name": "Craft Beer & Brewing",
+      "url": "https://beerandbrewing.com/rss/",
+      "domain": "beerandbrewing.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "drinks-news",
+      "name": "Drinks News",
+      "url": "https://news.google.com/rss/search?q=%28beer+OR+whisky+OR+whiskey+OR+cocktail+OR+wine%29+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "beer-news",
+      "name": "Beer News",
+      "url": "https://news.google.com/rss/search?q=beer+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "whisky-news",
+      "name": "Whisky & Whiskey",
+      "url": "https://news.google.com/rss/search?q=whisky+OR+whiskey+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "cocktail-news",
+      "name": "Cocktails",
+      "url": "https://news.google.com/rss/search?q=cocktail+recipe+OR+cocktail+bar+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-drinks"
+      ]
+    },
+    {
+      "id": "wine-news",
+      "name": "Wine News",
+      "url": "https://news.google.com/rss/search?q=wine+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "food",
+        "food-drinks"
       ]
     },
     {
@@ -10073,8 +10194,8 @@
     },
     {
       "id": "food",
-      "label": "FOOD",
-      "title": "Food",
+      "label": "FOOD & DRINKS",
+      "title": "Food & Drinks",
       "feeds": [
         "eater",
         "mashed",
@@ -10117,26 +10238,19 @@
         "world-reviews-eater",
         "world-reviews-timeout",
         "halal-melbourne-hubs",
-        "halal-au-states"
-      ],
-      "keywords": [],
-      "limit": 60,
-      "maxAgeHours": 168,
-      "video": false,
-      "allowVideo": false,
-      "country": false,
-      "magazine": false,
-      "briefing": false
-    },
-    {
-      "id": "food-chefs",
-      "label": "CHEFS",
-      "title": "Chefs",
-      "feeds": [
-        "bourdain-news",
-        "cult-chefs-news",
-        "chefs-news",
-        "eater"
+        "halal-au-states",
+        "punch-drink",
+        "imbibe",
+        "whiskey-wash",
+        "decanter",
+        "wine-enthusiast",
+        "brewbound",
+        "craft-beer-brewing",
+        "drinks-news",
+        "beer-news",
+        "whisky-news",
+        "cocktail-news",
+        "wine-news"
       ],
       "keywords": [],
       "limit": 60,
@@ -10171,61 +10285,22 @@
       "briefing": false
     },
     {
-      "id": "food-halal-melbourne",
-      "label": "HALAL MELBOURNE",
-      "title": "Halal Melbourne",
+      "id": "food-drinks",
+      "label": "DRINKS",
+      "title": "Drinks",
       "feeds": [
-        "halal-timeout-melbourne",
-        "halal-urbanlist-melbourne",
-        "halal-broadsheet",
-        "halal-concreteplayground",
-        "halal-melbourne-guides",
-        "halal-australia-guides",
-        "halal-melbourne-news",
-        "halal-australia-news",
-        "halal-au-states"
-      ],
-      "keywords": [
-        "halal"
-      ],
-      "limit": 60,
-      "maxAgeHours": 8760,
-      "video": false,
-      "allowVideo": false,
-      "country": false,
-      "magazine": false,
-      "briefing": false
-    },
-    {
-      "id": "food-world",
-      "label": "WORLD FOOD",
-      "title": "World Food",
-      "feeds": [
-        "world-food-reviews",
-        "halal-world-news",
-        "eater",
-        "tasting-table",
-        "gourmet-traveller"
-      ],
-      "keywords": [],
-      "limit": 60,
-      "maxAgeHours": 168,
-      "video": false,
-      "allowVideo": false,
-      "country": false,
-      "magazine": false,
-      "briefing": false
-    },
-    {
-      "id": "food-fine-dining",
-      "label": "FINE DINING",
-      "title": "Fine Dining & Michelin",
-      "feeds": [
-        "fine-dining-news",
-        "michelin-news",
-        "gourmet-traveller",
-        "world-food-reviews",
-        "tasting-table"
+        "punch-drink",
+        "imbibe",
+        "whiskey-wash",
+        "decanter",
+        "wine-enthusiast",
+        "brewbound",
+        "craft-beer-brewing",
+        "drinks-news",
+        "beer-news",
+        "whisky-news",
+        "cocktail-news",
+        "wine-news"
       ],
       "keywords": [],
       "limit": 60,
