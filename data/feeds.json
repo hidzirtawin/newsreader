@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:29:03.984Z",
+  "updatedAt": "2026-12-02T21:03:42.568Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -539,6 +539,12 @@
       "id": "el-pais",
       "name": "El País",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "video": false
+    },
+    {
+      "id": "herald-sun",
+      "name": "Herald Sun",
+      "url": "https://www.bing.com/news/search?q=site%3Aheraldsun.com.au&format=rss",
       "video": false
     },
     {

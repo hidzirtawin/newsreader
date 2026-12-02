@@ -5983,6 +5983,17 @@ export const PODCAST_SHOWS = [
     site: 'https://www.principlesofwar.com',
     description: 'Military history, strategy, tactics and leadership lessons from commanders in the field.',
   },
+  {
+    id: 'investors-roundtable',
+    name: 'Investors of the Roundtable',
+    publisher: 'The Fifth Person',
+    hosts: 'The Fifth Person',
+    region: 'Singapore',
+    category: 'Investing',
+    feedUrl: 'https://anchor.fm/s/434c069c/podcast/rss',
+    site: 'https://fifthperson.com',
+    description: 'The Fifth Person team on Asian and U.S. stocks, ETFs, REITs, dividends and long-term investing.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -6030,6 +6041,7 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'investors-roundtable': 'Singapore & Malaysia',
   'herofront': 'Military Leadership',
   'mindforce': 'Military Leadership',
   'mind-the-force': 'Health & Fitness',
