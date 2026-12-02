@@ -500,6 +500,38 @@ a {
   border-style: dashed;
   color: var(--text-muted);
 }
+.nav-mobile-picker {
+  display: none;
+  padding: 8px 0 7px;
+}
+
+.nav-desk-select {
+  width: 100%;
+  appearance: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 9px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav-desk-select:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .nav-mobile-picker {
+    display: block;
+  }
+
+  .nav-category-row,
+  .nav-topic-row {
+    display: none;
+  }
+}
 
 .library-modal-content {
   max-width: 680px;

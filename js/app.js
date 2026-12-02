@@ -3143,7 +3143,28 @@ function renderTopicsBar() {
       topicPills += '<button type="button" class="nav-topic nav-topic-quiet" data-change-country="1">ALL COUNTRIES</button>';
     }
   }
-  els.topicsBar.innerHTML = `<div class="nav-category-row" role="tablist" aria-label="Desk groups">${countryPill}${categoryPills}${morePill}</div><div class="nav-topic-row" aria-label="Desks">${topicPills}</div>`;
+  const listedIds = new Set(NAV_CATEGORIES.flatMap((category) => category.topics));
+  const deskOptions = NAV_CATEGORIES.map((category) => {
+    const items = navTopicsForCategory(category.id);
+    if (!items.length) return '';
+    return `<optgroup label="${esc(category.label)}">${items.map((topic) => (
+      `<option value="${esc(topic.id)}"${!countryActive && topic.id === state.topicId ? ' selected' : ''}>${esc(navTopicLabel(topic))}</option>`
+    )).join('')}</optgroup>`;
+  }).join('');
+  const currentExtra = current && !countryActive && !listedIds.has(current.id)
+    ? `<option value="${esc(current.id)}" selected>${esc(navTopicLabel(current))}</option>`
+    : '';
+  const mobilePicker = `<div class="nav-mobile-picker">
+    <label class="visually-hidden" for="navDeskSelect">Choose a desk</label>
+    <select id="navDeskSelect" class="nav-desk-select" data-nav-desk-select aria-label="Choose a desk">
+      <option value="__country"${countryActive ? ' selected' : ''}>YOUR COUNTRY${safeGet('newsreader_country_v1') && country ? ` — ${esc(country.name)}` : ' — choose…'}</option>
+      ${deskOptions}
+      ${currentExtra}
+      <option value="__change_country">Change country…</option>
+      <option value="__all_desks">All desks…</option>
+    </select>
+  </div>`;
+  els.topicsBar.innerHTML = `${mobilePicker}<div class="nav-category-row" role="tablist" aria-label="Desk groups">${countryPill}${categoryPills}${morePill}</div><div class="nav-topic-row" aria-label="Desks">${topicPills}</div>`;
   if (!current) loadTopic(categoryTopics[0]?.id || 'top');
 }
 
@@ -6288,6 +6309,34 @@ els.topicsBar.addEventListener('click', (event) => {
   }
   if (pill.dataset.topic === state.topicId) return;
   loadTopic(pill.dataset.topic);
+});
+
+els.topicsBar.addEventListener('change', (event) => {
+  const select = event.target.closest('[data-nav-desk-select]');
+  if (!select) return;
+  const value = select.value;
+  const countryActive = Boolean(getTopic(state.topicId)?.country);
+  const restore = () => { select.value = countryActive ? '__country' : state.topicId; };
+  if (value === '__all_desks') {
+    openDesksModal();
+    restore();
+    return;
+  }
+  if (value === '__change_country') {
+    openLocationPrompt();
+    restore();
+    return;
+  }
+  if (value === '__country') {
+    if (!safeGet('newsreader_country_v1')) {
+      openLocationPrompt();
+      restore();
+    } else {
+      openCountryDesk(state.countryCode);
+    }
+    return;
+  }
+  loadTopic(value);
 });
 
 els.sportsSubnav.addEventListener('click', (event) => {
