@@ -154,6 +154,16 @@ function extractImage(block, base) {
   return candidates.find(isLikelyImage) || '';
 }
 
+function unwrapBingNewsUrl(value) {
+  try {
+    const parsed = new URL(value);
+    if (/(^|\.)bing\.com$/i.test(parsed.hostname) && /\/news\/apiclick/i.test(parsed.pathname)) {
+      return parsed.searchParams.get('url') || value;
+    }
+  } catch { /* keep the original link */ }
+  return value;
+}
+
 function cleanTitle(title, source) {
   let value = cleanText(title).replace(/\u00a0/g, ' ');
   if (!value) return 'Untitled';
@@ -182,7 +192,7 @@ function parseFeed(xml, feed) {
   const articles = [];
   const limit = feed.googleNews ? 8 : FEED_LIMIT;
   for (const block of items.slice(0, limit)) {
-    const link = absoluteUrl(extractLink(block), feed.url);
+    const link = unwrapBingNewsUrl(absoluteUrl(extractLink(block), feed.url));
     if (!link) continue;
     const rawTitle = tagValue(block, 'title');
     if (!rawTitle) continue;

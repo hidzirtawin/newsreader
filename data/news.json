@@ -5960,7 +5960,7 @@
     ]
   },
   "australia": {
-    "updatedAt": "2026-12-02T09:47:15.378Z",
+    "updatedAt": "2026-12-02T09:54:15.604Z",
     "results": [
       {
         "feedId": "abc-au",
@@ -6002,7 +6002,7 @@
         "feedId": "herald-sun",
         "name": "Herald Sun",
         "ok": true,
-        "count": 7
+        "count": 12
       },
       {
         "feedId": "gn-au",
@@ -6039,21 +6039,6 @@
         "section": "",
         "imageUrl": "https://images.thenightly.com.au/publication/C-23244764/31c048ffc027fc85aa4627ba18916f299ea72844-16x9-x346y83w3165h1780.webp",
         "pubDate": "2026-12-02T09:36:41.000Z"
-      },
-      {
-        "id": "art-d627f523d020",
-        "title": "Accused Dezi associate’s wild outburst at ‘satanic regime’ as she touches down in Melbourne",
-        "source": "Herald Sun",
-        "feedId": "herald-sun",
-        "domain": "heraldsun.com.au",
-        "url": "https://www.heraldsun.com.au/truecrimeaustralia/police-courts-victoria/peter-haughton-and-donna-lee-markwell-rant-at-media-at-perth-airport-after-their-arrest-for-allegedly-harbouring-dezi-freeman/news-story/5aca3ade0140cc9216ce0ebde9af266e",
-        "video": false,
-        "summary": "Accused Dezi associate’s wild outburst at ‘satanic regime’ as she touches down in Melbourne Herald Sun",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-12-02T09:30:40.000Z",
-        "publisherUrl": "https://www.heraldsun.com.au/truecrimeaustralia/police-courts-victoria/peter-haughton-and-donna-lee-markwell-rant-at-media-at-perth-airport-after-their-arrest-for-allegedly-harbouring-dezi-freeman/news-story/5aca3ade0140cc9216ce0ebde9af266e"
       },
       {
         "id": "art-cf91c527b2fa",
@@ -6125,21 +6110,6 @@
         "section": "",
         "imageUrl": "https://live-production.wcms.abc-cdn.net.au/67435a05abd58aa88be866eec990cde2?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
         "pubDate": "2026-12-02T09:04:55.000Z"
-      },
-      {
-        "id": "art-0946af352d3c",
-        "title": "Ranked: Every Victorian school’s NAPLAN results",
-        "source": "Herald Sun",
-        "feedId": "herald-sun",
-        "domain": "heraldsun.com.au",
-        "url": "https://www.heraldsun.com.au/education/regions/victoria/victorias-2026-naplan-results-writing-data-withheld-following-tech-glitch/news-story/636e61610470c8fc89332c5debaf13d7",
-        "video": false,
-        "summary": "Ranked: Every Victorian school’s NAPLAN results Herald Sun",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-12-02T09:01:58.000Z",
-        "publisherUrl": "https://www.heraldsun.com.au/education/regions/victoria/victorias-2026-naplan-results-writing-data-withheld-following-tech-glitch/news-story/636e61610470c8fc89332c5debaf13d7"
       },
       {
         "id": "art-adef87f39621",
@@ -6297,6 +6267,21 @@
         "pubDate": "2026-12-02T08:09:04.000Z"
       },
       {
+        "id": "art-9fd495e8f291",
+        "title": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "feedId": "gn-au",
+        "domain": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690",
+        "video": false,
+        "summary": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty ABC News & Headlines – Australian Broadcasting Corporation Former Daniel Andrews ally lashes 'hubris' of ex-premier — as it happened ABC News & Headlines – Australian Broadca",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-02T08:06:34.000Z",
+        "publisherUrl": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690"
+      },
+      {
         "id": "art-878a5044163b",
         "title": "Food allergies in Australian children drop by a third after guideline change",
         "source": "7NEWS",
@@ -6407,21 +6392,6 @@
         "section": "",
         "imageUrl": "https://images.7news.com.au/publication/C-23242838/98ac90ab6653b0a75d59d8d441b0082d213cd8af-16x9-x0y0w1280h720.jpg",
         "pubDate": "2026-12-02T07:39:31.000Z"
-      },
-      {
-        "id": "art-fb529d45abb1",
-        "title": "NAPLAN results mega list: Australia’s Top 100 schools revealed",
-        "source": "Herald Sun",
-        "feedId": "herald-sun",
-        "domain": "heraldsun.com.au",
-        "url": "https://www.heraldsun.com.au/education/schools-hub/naplan/one-million-australian-students-to-have-naplan-writing-results-withheld-after-platform-glitch/news-story/8984df8e8fae81ee3b398af2417304fa",
-        "video": false,
-        "summary": "NAPLAN results mega list: Australia’s Top 100 schools revealed Herald Sun",
-        "doi": "",
-        "section": "",
-        "imageUrl": "",
-        "pubDate": "2026-12-02T07:39:11.000Z",
-        "publisherUrl": "https://www.heraldsun.com.au/education/schools-hub/naplan/one-million-australian-students-to-have-naplan-writing-results-withheld-after-platform-glitch/news-story/8984df8e8fae81ee3b398af2417304fa"
       },
       {
         "id": "art-3b9c07a9f49a",
@@ -6636,16 +6606,16 @@
       },
       {
         "id": "art-7aeeb46f2fa5",
-        "title": "Barber’s act of kindness after friend critically injured in alleged Schoolies attack",
+        "title": "Another teen granted bail over horror alleged Schoolies bashing",
         "source": "7NEWS",
         "feedId": "7news",
         "domain": "7news.com.au",
         "url": "https://7news.com.au/news/crime/barbers-act-of-kindness-after-friend-critically-injured-in-alleged-schoolies-attack-c-23243776",
         "video": false,
-        "summary": "‘It just made me want to go out there and do something good.’",
+        "summary": "Three of the 13 people charged over the alleged attack are now out in the community.",
         "doi": "",
         "section": "",
-        "imageUrl": "https://images.7news.com.au/publication/C-23243776/01df8794b0df74ab4d9276e6ec0b0219dc049f9e-16x9-x0y0w1280h720.png",
+        "imageUrl": "https://images.7news.com.au/publication/C-23243776/d19ae713b1cd95d7cf8f6caf78b02dce025115eb-16x9-x0y0w1280h720.png",
         "pubDate": "2026-12-02T06:41:26.000Z"
       },
       {
@@ -6845,19 +6815,46 @@
         "pubDate": "2026-12-02T05:00:00.000Z"
       },
       {
-        "id": "art-9fd495e8f291",
-        "title": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
-        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "feedId": "gn-au",
-        "domain": "abc.net.au",
-        "url": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690",
+        "id": "art-8fe5b5c46d2f",
+        "title": "Greens assume opposition role in Victoria, compounding Labor’s humiliation",
+        "source": "The Nightly",
+        "feedId": "the-nightly",
+        "domain": "thenightly.com.au",
+        "url": "https://thenightly.com.au/politics/greens-assume-opposition-role-in-victoria-compounding-labors-humiliation-c-23241625",
         "video": false,
-        "summary": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty ABC News & Headlines – Australian Broadcasting Corporation Former Daniel Andrews ally lashes 'hubris' of ex-premier — as it happened ABC News & Headlines – Australian Broadca",
+        "summary": "Greens leader Ellen Sandell, a climate policy specialist, said she would offer Victorians a “progressive alternative”, while One Nation said the party would not be ‘patsies’ for the government.",
+        "doi": "",
+        "section": "",
+        "imageUrl": "https://images.thenightly.com.au/publication/C-23241625/8ab20f1641c0168e084f03bc81c3f0057e4781d1-16x9-x0y209w4000h2250.webp",
+        "pubDate": "2026-12-02T04:54:13.000Z"
+      },
+      {
+        "id": "art-de8245219a93",
+        "title": "Record 20,000 fireworks to light up Melbourne skyline in biggest New Year’s Eve yet",
+        "source": "Herald Sun",
+        "feedId": "herald-sun",
+        "domain": "heraldsun.com.au",
+        "url": "https://www.heraldsun.com.au/news/victoria/record-20000-fireworks-to-light-up-melbourne-skyline-in-biggest-new-years-eve-yet/news-story/d082c4ca02e059a18fb05742632b0163",
+        "video": false,
+        "summary": "Melbourne is set to ring in the new year in grand style, unleashing a record 20,000 fireworks across the city for an expected crowd of over 500,000 people.",
         "doi": "",
         "section": "",
         "imageUrl": "",
-        "pubDate": "2026-12-02T03:35:01.000Z",
-        "publisherUrl": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690"
+        "pubDate": "2026-12-01T18:57:00.000Z"
+      },
+      {
+        "id": "art-0db7a4c53e30",
+        "title": "Rory McIlroy’s Melbourne secret revealed as Ray Warren returns, Glenn Maxwell turns heads",
+        "source": "Herald Sun",
+        "feedId": "herald-sun",
+        "domain": "heraldsun.com.au",
+        "url": "https://www.heraldsun.com.au/sport/golf/rory-mcilroys-melbourne-secret-revealed-as-ray-warren-returns-glenn-maxwell-turns-heads/news-story/4a35fef29e09cef9ce89eaa6ef6d323e",
+        "video": false,
+        "summary": "Tiger Woods broke the mould as playing captain the last time the Presidents Cup was in Melbourne in 2019. You know it’s big time when one of the voices of Australian sports broadcasting, Ray “Rabs” ...",
+        "doi": "",
+        "section": "",
+        "imageUrl": "",
+        "pubDate": "2026-12-01T18:57:00.000Z"
       }
     ]
   },

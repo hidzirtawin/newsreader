@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:47:15.398Z",
+  "updatedAt": "2026-12-02T09:54:15.627Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1074,10 +1074,10 @@
     {
       "id": "herald-sun",
       "name": "Herald Sun",
-      "url": "https://news.google.com/rss/search?q=site%3Aheraldsun.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "url": "https://www.bing.com/news/search?q=site%3Aheraldsun.com.au&format=rss",
       "domain": "heraldsun.com.au",
       "video": false,
-      "googleNews": true,
+      "googleNews": false,
       "topics": [
         "australia"
       ]

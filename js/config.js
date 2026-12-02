@@ -481,7 +481,7 @@ export const FEEDS = [
   { id: 'el-pais', name: 'El País', domain: 'elpais.com', group: 'Europe', url: 'https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada' },
 
   // Australian mastheads (News Corp feeds are blocked, so use the publisher's Google News index)
-  { id: 'herald-sun', name: 'Herald Sun', domain: 'heraldsun.com.au', group: 'Australia', url: 'https://news.google.com/rss/search?q=site%3Aheraldsun.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen', googleNews: true },
+  { id: 'herald-sun', name: 'Herald Sun', domain: 'heraldsun.com.au', group: 'Australia', url: 'https://www.bing.com/news/search?q=site%3Aheraldsun.com.au&format=rss' },
   { id: 'the-australian', name: 'The Australian', domain: 'theaustralian.com.au', group: 'Australia', url: 'https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen', googleNews: true },
 
   // NYT and The Economist desks
