@@ -5064,6 +5064,17 @@ export const PODCAST_SHOWS = [
     site: 'https://www.spreaker.com/podcast/warren-buffett-on-demand--4975011',
     description: 'An archive of Warren Buffett’s letters, speeches and investing wisdom, with 350+ episodes.',
   },
+  {
+    id: 'hamish-andy',
+    name: 'Hamish & Andy',
+    publisher: 'LiSTNR',
+    hosts: 'Hamish Blake & Andy Lee',
+    region: 'Australia',
+    category: 'Comedy',
+    feedUrl: 'https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/0786e9ff-0519-43d3-a0cd-aa4c0176ad25/2bf97b40-59cd-424a-ba35-aa4c0176ad25/podcast.rss',
+    site: 'https://www.hamishandandy.com',
+    description: 'Hamish Blake and Andy Lee’s Australian comedy show, sketches, games and listener stories.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -5101,6 +5112,7 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'hamish-andy': 'Comedy',
   'rich-dad-radio': 'Business & Performance',
   'warren-buffett-way': 'Business & Performance',
   'warren-buffett-on-demand': 'Business & Performance',

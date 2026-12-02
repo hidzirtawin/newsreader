@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:19:03.748Z",
+  "updatedAt": "2026-12-02T00:24:30.505Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1320,6 +1320,11 @@
       "id": "warren-buffett-on-demand",
       "name": "Warren Buffett On Demand",
       "feedUrl": "https://www.spreaker.com/show/4975011/episodes/feed"
+    },
+    {
+      "id": "hamish-andy",
+      "name": "Hamish & Andy",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/0786e9ff-0519-43d3-a0cd-aa4c0176ad25/2bf97b40-59cd-424a-ba35-aa4c0176ad25/podcast.rss"
     }
   ]
 }
