@@ -299,6 +299,27 @@ function normalizeUrl(url) {
   }
 }
 
+function balanceBySource(sorted, limit) {
+  const selected = [];
+  const selectedIds = new Set();
+  const counts = new Map();
+  for (const article of sorted) {
+    const count = counts.get(article.source) || 0;
+    if (count >= 1) continue;
+    selected.push(article);
+    selectedIds.add(article.id);
+    counts.set(article.source, count + 1);
+  }
+  for (const article of sorted) {
+    if (selected.length >= limit) break;
+    if (selectedIds.has(article.id)) continue;
+    selected.push(article);
+  }
+  return selected
+    .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0))
+    .slice(0, limit);
+}
+
 function dedupeByUrl(articles) {
   const seen = new Set();
   const output = [];
@@ -600,10 +621,10 @@ async function runCrawl(env, { includePodcasts = true } = {}) {
       const kept = existing.filter((article) => article.feedId !== feed.id);
       const limit = Math.min(topic.limit || 60, MAX_TOPIC_ARTICLES);
       const merged = dedupeByUrl([...result.articles, ...kept])
-        .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0))
-        .slice(0, limit);
+        .sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0));
+      const balanced = balanceBySource(merged, limit);
       edition[topic.id] = {
-        articles: filterTopicFreshness(topic, merged),
+        articles: filterTopicFreshness(topic, balanced),
         results: [],
         updatedAt: now,
       };
