@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:54:59.064Z",
+  "updatedAt": "2026-12-02T01:28:29.042Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1857,8 +1857,20 @@
     },
     {
       "id": "revolution-watch",
-      "name": "Revolution Watch",
+      "name": "Revolution (Wei Koh)",
       "url": "https://revolutionwatch.com/feed/",
+      "video": false
+    },
+    {
+      "id": "man-of-the-hour",
+      "name": "Man of the Hour",
+      "url": "https://news.google.com/rss/search?q=%28%22Man+of+the+Hour%22+watchmaking+OR+%22Wei+Koh%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "revolution-wei-koh",
+      "name": "Wei Koh & Revolution",
+      "url": "https://news.google.com/rss/search?q=%28%22Wei+Koh%22+OR+%22Revolution+Watch%22+OR+%22Revolution+magazine%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -1895,6 +1907,72 @@
       "id": "watch-auctions",
       "name": "Watch Auctions",
       "url": "https://news.google.com/rss/search?q=watch+auction+Phillips+Christie+Sotheby+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "revolution-news",
+      "name": "Revolution News",
+      "url": "https://revolutionwatch.com/category/news-from-the-watch-industry/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-reviews",
+      "name": "Revolution Reviews",
+      "url": "https://revolutionwatch.com/category/watch-reviews/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-technical",
+      "name": "Revolution Technical",
+      "url": "https://revolutionwatch.com/category/technical/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-brands",
+      "name": "Revolution Brands",
+      "url": "https://revolutionwatch.com/category/watches/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-interviews",
+      "name": "Revolution Interviews",
+      "url": "https://revolutionwatch.com/category/interviews/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-opinions",
+      "name": "Revolution Opinions",
+      "url": "https://revolutionwatch.com/category/editorial/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-rolex",
+      "name": "Revolution · Rolex",
+      "url": "https://revolutionwatch.com/tag/rolex/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-patek",
+      "name": "Revolution · Patek Philippe",
+      "url": "https://revolutionwatch.com/tag/patek-philippe/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-audemars",
+      "name": "Revolution · Audemars Piguet",
+      "url": "https://revolutionwatch.com/tag/audemars-piguet/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-omega",
+      "name": "Revolution · Omega",
+      "url": "https://revolutionwatch.com/tag/omega/feed/",
+      "video": false
+    },
+    {
+      "id": "revolution-independent",
+      "name": "Revolution · Independent",
+      "url": "https://revolutionwatch.com/tag/independent-watchmaking/feed/",
       "video": false
     },
     {
@@ -2298,6 +2376,522 @@
       "name": "NBA",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWJ2lWNubArHWmf3FIHbfcQ",
       "video": true
+    },
+    {
+      "id": "the-wrap",
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/feed/",
+      "video": false
+    },
+    {
+      "id": "e-online",
+      "name": "E! Online",
+      "url": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories",
+      "video": false
+    },
+    {
+      "id": "celeb-hollywood-news",
+      "name": "Hollywood Stars",
+      "url": "https://news.google.com/rss/search?q=%28Hollywood+actor+OR+Hollywood+actress+OR+%22Hollywood+star%22+OR+studio%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-hollywood-gossip",
+      "name": "Hollywood Gossip",
+      "url": "https://news.google.com/rss/search?q=%28Hollywood+gossip+OR+celebrity+rumour+OR+celebrity+rumor%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "page-six",
+      "name": "Page Six",
+      "url": "https://pagesix.com/feed/",
+      "video": false
+    },
+    {
+      "id": "tmz",
+      "name": "TMZ",
+      "url": "https://www.tmz.com/rss.xml",
+      "video": false
+    },
+    {
+      "id": "us-weekly",
+      "name": "Us Weekly",
+      "url": "https://www.usmagazine.com/feed/",
+      "video": false
+    },
+    {
+      "id": "hollywood-life",
+      "name": "Hollywood Life",
+      "url": "https://hollywoodlife.com/feed/",
+      "video": false
+    },
+    {
+      "id": "perez-hilton",
+      "name": "Perez Hilton",
+      "url": "https://perezhilton.com/feed/",
+      "video": false
+    },
+    {
+      "id": "celeb-us-news",
+      "name": "US Celebrity News",
+      "url": "https://news.google.com/rss/search?q=%28celebrity+OR+Hollywood+OR+%22red+carpet%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-us-people",
+      "name": "People",
+      "url": "https://news.google.com/rss/search?q=site%3Apeople.com+celebrity+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "metro-celebrities",
+      "name": "Metro Entertainment",
+      "url": "https://metro.co.uk/entertainment/feed/",
+      "video": false
+    },
+    {
+      "id": "celeb-uk-news",
+      "name": "UK Showbiz News",
+      "url": "https://news.google.com/rss/search?q=%28showbiz+OR+celebrity+OR+%22red+carpet%22%29+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-uk-mirror",
+      "name": "Mirror Celebrities",
+      "url": "https://news.google.com/rss/search?q=site%3Amirror.co.uk+%28celebrity+OR+showbiz%29+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-uk-standard",
+      "name": "Evening Standard Showbiz",
+      "url": "https://news.google.com/rss/search?q=site%3Astandard.co.uk+showbiz+when%3A1d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "video": false
+    },
+    {
+      "id": "who-celebrity",
+      "name": "WHO",
+      "url": "https://www.who.com.au/rss",
+      "video": false
+    },
+    {
+      "id": "celeb-au-nine",
+      "name": "Nine Entertainment",
+      "url": "https://news.google.com/rss/search?q=site%3Anine.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-au-news",
+      "name": "news.com.au Entertainment",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.com.au+entertainment+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-au-abc",
+      "name": "ABC Australia Arts",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.net.au+%28arts+OR+entertainment+OR+celebrity%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-au-perthnow",
+      "name": "PerthNow Celebrity",
+      "url": "https://news.google.com/rss/search?q=site%3Aperthnow.com.au+celebrity+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "celeb-au-stars",
+      "name": "Aussie Stars",
+      "url": "https://news.google.com/rss/search?q=%28Australian+actor+OR+Australian+actress+OR+%22Aussie+star%22%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "eater",
+      "name": "Eater",
+      "url": "https://www.eater.com/rss/index.xml",
+      "video": false
+    },
+    {
+      "id": "mashed",
+      "name": "Mashed",
+      "url": "https://www.mashed.com/feed",
+      "video": false
+    },
+    {
+      "id": "tasting-table",
+      "name": "Tasting Table",
+      "url": "https://www.tastingtable.com/feed",
+      "video": false
+    },
+    {
+      "id": "bourdain-news",
+      "name": "Anthony Bourdain",
+      "url": "https://news.google.com/rss/search?q=%22Anthony+Bourdain%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cult-chefs-news",
+      "name": "Cult Chefs",
+      "url": "https://news.google.com/rss/search?q=%28%22Gordon+Ramsay%22+OR+%22David+Chang%22+OR+%22Marco+Pierre+White%22+OR+%22Nigella+Lawson%22+OR+%22Jamie+Oliver%22+OR+%22Massimo+Bottura%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "concrete-playground-melbourne",
+      "name": "Concrete Playground Melbourne",
+      "url": "https://concreteplayground.com/melbourne/food-drink/feed",
+      "video": false
+    },
+    {
+      "id": "gourmet-traveller",
+      "name": "Gourmet Traveller",
+      "url": "https://www.gourmettraveller.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "au-broadsheet",
+      "name": "Broadsheet",
+      "url": "https://news.google.com/rss/search?q=site%3Abroadsheet.com.au+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "au-urbanlist",
+      "name": "Urban List",
+      "url": "https://news.google.com/rss/search?q=site%3Atheurbanlist.com+melbourne+%28food+OR+restaurant%29+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "melbourne-food-reviews",
+      "name": "Melbourne Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28Melbourne+Australia+restaurant+review+OR+%22new+restaurant%22+Melbourne+Australia%29+-Florida+-Texas+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "victoria-food-reviews",
+      "name": "Victoria Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28Victoria+Australia+restaurant+review+OR+%22regional+Victoria%22+food%29+-Canada+-Texas+when%3A1d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "world-food-reviews",
+      "name": "World Food Reviews",
+      "url": "https://news.google.com/rss/search?q=%28restaurant+review+OR+%22best+restaurants%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-melbourne-news",
+      "name": "Halal Melbourne",
+      "url": "https://news.google.com/rss/search?q=%22halal%22+%28Melbourne+OR+%22Victoria%2C+Australia%22%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-australia-news",
+      "name": "Halal Australia",
+      "url": "https://news.google.com/rss/search?q=%22halal%22+%28Sydney+OR+Brisbane+OR+Perth+OR+Adelaide%29+Australia+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-timeout-melbourne",
+      "name": "Time Out Melbourne Halal",
+      "url": "https://news.google.com/rss/search?q=site%3Atimeout.com%2Fmelbourne+halal+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-urbanlist-melbourne",
+      "name": "Urban List Melbourne Halal",
+      "url": "https://news.google.com/rss/search?q=site%3Atheurbanlist.com+halal+Melbourne+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-broadsheet",
+      "name": "Broadsheet Halal",
+      "url": "https://news.google.com/rss/search?q=site%3Abroadsheet.com.au+halal+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-concreteplayground",
+      "name": "Concrete Playground Halal",
+      "url": "https://news.google.com/rss/search?q=site%3Aconcreteplayground.com+halal+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-melbourne-guides",
+      "name": "Halal Melbourne Guides",
+      "url": "https://news.google.com/rss/search?q=%28best+halal+restaurants+OR+halal+food+guide+OR+where+to+eat+halal%29+Melbourne+when%3A90d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-australia-guides",
+      "name": "Halal Australia Guides",
+      "url": "https://news.google.com/rss/search?q=%28best+halal+restaurants+OR+halal+food+guide%29+%28Sydney+OR+Melbourne+OR+Brisbane+OR+Perth%29+when%3A90d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-world-news",
+      "name": "Halal Around the World",
+      "url": "https://news.google.com/rss/search?q=intitle%3Ahalal+%28restaurant+OR+cafe+OR+food+OR+dining%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "michelin-news",
+      "name": "Michelin Guide News",
+      "url": "https://news.google.com/rss/search?q=Michelin+star+restaurant+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "fine-dining-news",
+      "name": "Fine Dining",
+      "url": "https://news.google.com/rss/search?q=%28%22fine+dining%22+OR+%22tasting+menu%22+OR+%22Michelin+star%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "bbc-good-food",
+      "name": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/feed",
+      "video": false
+    },
+    {
+      "id": "recipetin-eats",
+      "name": "RecipeTin Eats",
+      "url": "https://www.recipetineats.com/feed/",
+      "video": false
+    },
+    {
+      "id": "just-one-cookbook",
+      "name": "Just One Cookbook",
+      "url": "https://www.justonecookbook.com/feed/",
+      "video": false
+    },
+    {
+      "id": "budget-bytes",
+      "name": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/feed/",
+      "video": false
+    },
+    {
+      "id": "skinnytaste",
+      "name": "Skinnytaste",
+      "url": "https://www.skinnytaste.com/feed/",
+      "video": false
+    },
+    {
+      "id": "mediterranean-dish",
+      "name": "The Mediterranean Dish",
+      "url": "https://www.themediterraneandish.com/feed/",
+      "video": false
+    },
+    {
+      "id": "spend-with-pennies",
+      "name": "Spend With Pennies",
+      "url": "https://www.spendwithpennies.com/feed/",
+      "video": false
+    },
+    {
+      "id": "recipe-critic",
+      "name": "The Recipe Critic",
+      "url": "https://therecipecritic.com/feed/",
+      "video": false
+    },
+    {
+      "id": "ambitious-kitchen",
+      "name": "Ambitious Kitchen",
+      "url": "https://www.ambitiouskitchen.com/feed/",
+      "video": false
+    },
+    {
+      "id": "delish",
+      "name": "Delish",
+      "url": "https://www.delish.com/rss/all.xml",
+      "video": false
+    },
+    {
+      "id": "taste-of-home",
+      "name": "Taste of Home",
+      "url": "https://www.tasteofhome.com/feed/",
+      "video": false
+    },
+    {
+      "id": "world-recipes-news",
+      "name": "Recipes From Around the World",
+      "url": "https://news.google.com/rss/search?q=%28recipe+OR+%22how+to+cook%22+OR+%22recipe+of+the+day%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "chef-eater",
+      "name": "Eater Chefs",
+      "url": "https://news.google.com/rss/search?q=site%3Aeater.com+chef+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "chef-mashed",
+      "name": "Mashed Chefs",
+      "url": "https://news.google.com/rss/search?q=site%3Amashed.com+chef+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "chefs-news",
+      "name": "Chef Interviews",
+      "url": "https://news.google.com/rss/search?q=%28chef+OR+%22chef%27s+table%22+OR+%22head+chef%22%29+%28interview+OR+restaurant+OR+kitchen%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "world-reviews-eater",
+      "name": "Eater Reviews",
+      "url": "https://news.google.com/rss/search?q=site%3Aeater.com+review+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "world-reviews-timeout",
+      "name": "Time Out Reviews",
+      "url": "https://news.google.com/rss/search?q=site%3Atimeout.com+restaurant+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-melbourne-hubs",
+      "name": "Halal Melbourne Suburbs",
+      "url": "https://news.google.com/rss/search?q=%22halal%22+%28Carlton+OR+Coburg+OR+Dandenong+OR+Broadmeadows+OR+Preston+OR+Springvale%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "halal-au-states",
+      "name": "Halal Other States",
+      "url": "https://news.google.com/rss/search?q=%22halal%22+%28NSW+OR+Queensland+OR+%22South+Australia%22+OR+%22Western+Australia%22%29+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "punch-drink",
+      "name": "Punch",
+      "url": "https://punchdrink.com/feed/",
+      "video": false
+    },
+    {
+      "id": "imbibe",
+      "name": "Imbibe",
+      "url": "https://imbibemagazine.com/feed/",
+      "video": false
+    },
+    {
+      "id": "whiskey-wash",
+      "name": "The Whiskey Wash",
+      "url": "https://thewhiskeywash.com/feed/",
+      "video": false
+    },
+    {
+      "id": "decanter",
+      "name": "Decanter",
+      "url": "https://www.decanter.com/feed/",
+      "video": false
+    },
+    {
+      "id": "wine-enthusiast",
+      "name": "Wine Enthusiast",
+      "url": "https://www.wineenthusiast.com/feed/",
+      "video": false
+    },
+    {
+      "id": "brewbound",
+      "name": "Brewbound",
+      "url": "https://www.brewbound.com/feed/",
+      "video": false
+    },
+    {
+      "id": "craft-beer-brewing",
+      "name": "Craft Beer & Brewing",
+      "url": "https://beerandbrewing.com/rss/",
+      "video": false
+    },
+    {
+      "id": "drinks-news",
+      "name": "Drinks News",
+      "url": "https://news.google.com/rss/search?q=%28beer+OR+whisky+OR+whiskey+OR+cocktail+OR+wine%29+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "beer-news",
+      "name": "Beer News",
+      "url": "https://news.google.com/rss/search?q=beer+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "whisky-news",
+      "name": "Whisky & Whiskey",
+      "url": "https://news.google.com/rss/search?q=whisky+OR+whiskey+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "cocktail-news",
+      "name": "Cocktails",
+      "url": "https://news.google.com/rss/search?q=cocktail+recipe+OR+cocktail+bar+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "wine-news",
+      "name": "Wine News",
+      "url": "https://news.google.com/rss/search?q=wine+news+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-rake",
+      "name": "The Rake",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+when%3A180d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-rake-style",
+      "name": "The Rake · Style",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28fashion+OR+style+OR+tailoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-rake-watches",
+      "name": "The Rake · Watches",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28watch+OR+watches+OR+horology%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-rake-people",
+      "name": "The Rake · Interviews",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28interview+OR+profile+OR+%22cover+star%22%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "the-rake-motoring",
+      "name": "The Rake · Motoring",
+      "url": "https://news.google.com/rss/search?q=site%3Atherake.com+%28car+OR+cars+OR+motoring%29+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "perfumer-flavorist",
+      "name": "Perfumer & Flavorist",
+      "url": "https://www.perfumerflavorist.com/rss/",
+      "video": false
+    },
+    {
+      "id": "cosmetics-business",
+      "name": "Cosmetics Business",
+      "url": "https://cosmeticsbusiness.com/rss",
+      "video": false
+    },
+    {
+      "id": "perfume-news",
+      "name": "Perfume News",
+      "url": "https://news.google.com/rss/search?q=%28luxury+perfume+OR+fragrance+OR+oud%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "oud-news",
+      "name": "Oud & Attar",
+      "url": "https://news.google.com/rss/search?q=%28oud+OR+attar+OR+%22Middle+Eastern+perfume%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "niche-fragrance-news",
+      "name": "Niche Fragrance",
+      "url": "https://news.google.com/rss/search?q=%28niche+fragrance+OR+%22fragrance+launch%22+OR+%22perfume+launch%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "luxury-fragrance-news",
+      "name": "Luxury Fragrance",
+      "url": "https://news.google.com/rss/search?q=%28%22luxury+perfume%22+OR+%22luxury+fragrance%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
     },
     {
       "id": "yt-azhar-idrus",

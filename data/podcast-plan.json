@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:27:14.421Z",
+  "updatedAt": "2026-12-02T01:35:06.320Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1480,6 +1480,46 @@
       "id": "olympic-mindset",
       "name": "The Olympic Mindset Podcast",
       "feedUrl": "https://feeds.acast.com/public/shows/6267f7c313981800145b06aa"
+    },
+    {
+      "id": "goop-guide",
+      "name": "The Goop Guide with Gwyneth Paltrow",
+      "feedUrl": "https://feeds.megaphone.fm/goop-podcast"
+    },
+    {
+      "id": "almost-30",
+      "name": "Almost 30",
+      "feedUrl": "https://feeds.megaphone.fm/ADV1241235105"
+    },
+    {
+      "id": "expanded-podcast",
+      "name": "EXPANDED Podcast by To Be Magnetic",
+      "feedUrl": "https://feeds.simplecast.com/ujLshhme"
+    },
+    {
+      "id": "breaking-beauty",
+      "name": "Breaking Beauty Podcast",
+      "feedUrl": "https://rss.art19.com/breaking-beauty"
+    },
+    {
+      "id": "fat-mascara",
+      "name": "Fat Mascara",
+      "feedUrl": "https://rss.pdrl.fm/e7070b/feeds.acast.com/public/shows/e6a92aaf-8518-4cbc-a4be-2f760ded435a"
+    },
+    {
+      "id": "gloss-angeles",
+      "name": "Gloss Angeles",
+      "feedUrl": "https://feeds.acast.com/public/shows/03963f96-9683-5260-8377-d391301de9b7"
+    },
+    {
+      "id": "dream-bigger",
+      "name": "The Dream Bigger Podcast",
+      "feedUrl": "https://rss.art19.com/dream-bigger"
+    },
+    {
+      "id": "wellness-process",
+      "name": "The Wellness Process",
+      "feedUrl": "https://rss.art19.com/the-wellness-process"
     }
   ]
 }
