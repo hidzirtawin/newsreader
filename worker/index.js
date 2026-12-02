@@ -1,15 +1,15 @@
 /**
  * Tawin Newsreader — always-on crawler worker.
  *
- * Runs on a Cloudflare cron trigger every five minutes, fetches publisher
- * feeds directly (no CORS proxies), merges the newest stories into a per-desk
- * edition and stores it in Workers KV. The static app reads
- * `/data/news.json` and `/data/version.json` from here and falls back to the
- * bundled GitHub Pages copy if the worker is unavailable.
+ * Runs on two Cloudflare cron triggers: every ten minutes it crawls every
+ * news, video and live feed into a per-desk edition, and five minutes later it
+ * refreshes every podcast/audio feed. Both are stored in Workers KV. The
+ * static app reads `/data/news.json`, `/data/version.json` and
+ * `/data/podcast/<id>.json` from here and falls back to the bundled GitHub
+ * Pages copy if the worker is unavailable.
  *
- * Timings: each run works through a rotating slice of the feed list with a
- * wall-clock budget, so a full cycle completes in roughly 20 minutes while
- * every individual invocation stays well inside the Workers CPU limits.
+ * Each trigger has a generous wall-clock budget so a complete cycle finishes
+ * within its ten-minute window instead of rotating through a partial slice.
  */
 
 const PLAN_URL = 'https://hidzirtawin.github.io/newsreader/data/crawl-plan.json';
@@ -18,16 +18,18 @@ const SEED_URL = 'https://hidzirtawin.github.io/newsreader/data/news.json';
 const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-const RUN_BUDGET_MS = 15000;
-const MAX_FEEDS_PER_RUN = 420;
-const CONCURRENCY = 48;
+const NEWS_CRON = '*/10 * * * *';
+const PODCAST_CRON = '5,15,25,35,45,55 * * * *';
+const RUN_BUDGET_MS = 240000;
+const MAX_FEEDS_PER_RUN = 900;
+const CONCURRENCY = 64;
 const FEED_LIMIT = 14;
 const MAX_TOPIC_ARTICLES = 80;
 const NEWS_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const FUTURE_DATE_TOLERANCE_MS = 6 * 60 * 60 * 1000;
-const PODCAST_BUDGET_MS = 12000;
-const PODCAST_SHOWS_PER_RUN = 12;
-const PODCAST_CONCURRENCY = 6;
+const PODCAST_BUDGET_MS = 120000;
+const PODCAST_SHOWS_PER_RUN = 400;
+const PODCAST_CONCURRENCY = 12;
 const PODCAST_EPISODES = 36;
 const KV_KEYS = {
   edition: 'edition',
@@ -534,7 +536,7 @@ function topicResults(topic, feedById, status) {
   });
 }
 
-async function runCrawl(env) {
+async function runCrawl(env, { includePodcasts = true } = {}) {
   const startedAt = Date.now();
   const plan = await loadPlan(env);
   if (!plan?.feeds?.length) return { ok: false, reason: 'no-plan' };
@@ -613,8 +615,10 @@ async function runCrawl(env) {
     }
   }
 
-  // Podcasts share the invocation but get their own small budget.
-  const podcast = await crawlPodcasts(env, meta);
+  // Podcasts run on their own ten-minute trigger; manual /run still does both.
+  const podcast = includePodcasts
+    ? await crawlPodcasts(env, meta)
+    : { cursor: meta.podcastCursor || 0, updatedAt: meta.podcastUpdatedAt || null };
 
   meta = {
     // Advance only past feeds we actually tried, so a budget-limited run does
@@ -656,9 +660,26 @@ function json(body, { status = 200, cache = 'no-store' } = {}) {
   });
 }
 
+async function runPodcastCrawl(env) {
+  const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+  const podcast = await crawlPodcasts(env, meta);
+  const next = {
+    ...meta,
+    podcastCursor: podcast.cursor,
+    podcastUpdatedAt: podcast.updatedAt || meta.podcastUpdatedAt || null,
+  };
+  await env.NEWS.put(KV_KEYS.meta, JSON.stringify(next));
+  console.log(JSON.stringify({ event: 'podcasts', updated: podcast.updated, cursor: podcast.cursor }));
+  return { ok: true, ...podcast };
+}
+
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runCrawl(env));
+    if (String(event.cron || '') === PODCAST_CRON) {
+      ctx.waitUntil(runPodcastCrawl(env));
+      return;
+    }
+    ctx.waitUntil(runCrawl(env, { includePodcasts: false }));
   },
 
   async fetch(request, env) {

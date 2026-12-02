@@ -4742,9 +4742,10 @@ async function loadSnapshotVersion() {
 
 async function pollSnapshotTopic(topic, { token = state.fetchToken, force = false, initial = false } = {}) {
   if (!topic || topic.custom) return false;
-  // The cloud edition is ~2.5 MB. Check it every 15 minutes at most; the live
-  // crawler and the 5-minute desk poll keep the visible desk up to date.
-  if (!initial && !force && Date.now() - (state.lastCloudPoll || 0) < 15 * 60 * 1000) return true;
+  // The cloud edition is ~2.5 MB. The Worker rebuilds every desk every ten
+  // minutes, so refresh the full edition on the same cadence; the live poll
+  // keeps the visible desk current between those updates.
+  if (!initial && !force && Date.now() - (state.lastCloudPoll || 0) < 10 * 60 * 1000) return true;
   state.lastCloudPoll = Date.now();
   try {
     let version = state.snapshotVersion;

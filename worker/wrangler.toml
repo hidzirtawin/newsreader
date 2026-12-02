@@ -4,7 +4,7 @@ compatibility_date = "2026-11-01"
 workers_dev = true
 
 [triggers]
-crons = ["*/5 * * * *"]
+crons = ["*/10 * * * *", "5,15,25,35,45,55 * * * *"]
 
 [[kv_namespaces]]
 binding = "NEWS"
