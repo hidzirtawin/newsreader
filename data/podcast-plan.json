@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:28:15.923Z",
+  "updatedAt": "2026-12-02T00:19:03.748Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1305,6 +1305,21 @@
       "id": "glamorous-trash",
       "name": "Glamorous Trash",
       "feedUrl": "https://feeds.megaphone.fm/GTLLC5365207749"
+    },
+    {
+      "id": "rich-dad-radio",
+      "name": "Rich Dad Radio Show",
+      "feedUrl": "https://rss.libsyn.com/shows/585625/destinations/5081130.xml"
+    },
+    {
+      "id": "warren-buffett-way",
+      "name": "Intelligent Investment Today — The Warren Buffett Way",
+      "feedUrl": "https://rss.buzzsprout.com/2316169.rss"
+    },
+    {
+      "id": "warren-buffett-on-demand",
+      "name": "Warren Buffett On Demand",
+      "feedUrl": "https://www.spreaker.com/show/4975011/episodes/feed"
     }
   ]
 }

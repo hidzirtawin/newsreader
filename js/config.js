@@ -5031,6 +5031,39 @@ export const PODCAST_SHOWS = [
     site: 'https://www.glamoroustrash.com',
     description: 'Celebrity memoirs, fame and reinvention with Chelsea Devantez.',
   },
+  {
+    id: 'rich-dad-radio',
+    name: 'Rich Dad Radio Show',
+    publisher: 'The Rich Dad Media Network',
+    hosts: 'Robert Kiyosaki',
+    region: 'United States',
+    category: 'Investing',
+    feedUrl: 'https://rss.libsyn.com/shows/585625/destinations/5081130.xml',
+    site: 'https://www.richdad.com/radio',
+    description: 'Robert Kiyosaki’s straight-talking advice on investing, personal finance and starting a business.',
+  },
+  {
+    id: 'warren-buffett-way',
+    name: 'Intelligent Investment Today — The Warren Buffett Way',
+    publisher: 'David Coombs',
+    hosts: 'David Coombs',
+    region: 'United States',
+    category: 'Investing',
+    feedUrl: 'https://rss.buzzsprout.com/2316169.rss',
+    site: 'http://intelligentinvestmenttoday.com',
+    description: 'Value investing in the Warren Buffett tradition: quality companies, patience and long-term compounding.',
+  },
+  {
+    id: 'warren-buffett-on-demand',
+    name: 'Warren Buffett On Demand',
+    publisher: 'NetMakers',
+    hosts: 'Warren Buffett archive',
+    region: 'United States',
+    category: 'Investing',
+    feedUrl: 'https://www.spreaker.com/show/4975011/episodes/feed',
+    site: 'https://www.spreaker.com/podcast/warren-buffett-on-demand--4975011',
+    description: 'An archive of Warren Buffett’s letters, speeches and investing wisdom, with 350+ episodes.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -5068,6 +5101,9 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'rich-dad-radio': 'Business & Performance',
+  'warren-buffett-way': 'Business & Performance',
+  'warren-buffett-on-demand': 'Business & Performance',
   'the-grey-nato': 'Watches',
   'hodinkee-podcasts': 'Watches',
   'fratello-podcast': 'Watches',

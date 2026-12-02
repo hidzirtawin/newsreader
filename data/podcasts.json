@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:28:15.840Z",
+  "updatedAt": "2026-12-02T00:19:03.663Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -4908,6 +4908,42 @@
       "description": "Singapore and world headlines from The Straits Times newsroom.",
       "episodes": [
         {
+          "id": "art-fb0a35ab789b",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 7:31am NEWS HEADLINES",
+          "description": "2026-12-2 07:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-01T23:53:46.000Z",
+          "duration": 223,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/c8de8d2a-3c52-4749-a1d9-b5130189a21a/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-7-31am-news-headlines"
+        },
+        {
+          "id": "art-de2911885663",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 7:01am NEWS HEADLINES",
+          "description": "2026-12-2 07:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-01T23:23:41.000Z",
+          "duration": 224,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/29033b25-45d7-46c7-815c-b513018165a5/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-7-01am-news-headlines-2"
+        },
+        {
+          "id": "art-b6c46dbb4332",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 6:31am NEWS HEADLINES",
+          "description": "2026-12-2 06:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-01T22:53:40.000Z",
+          "duration": 219,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/1b07f376-f13d-4b27-a1b4-b51301792ba2/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-6-31am-news-headlines-2"
+        },
+        {
           "id": "art-d94109a6f24b",
           "showId": "straits-times-headlines",
           "showName": "ST News Headlines",
@@ -5302,42 +5338,6 @@
           "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/8dabf593-d39c-4658-ba7d-b51200aab81d/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
           "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
           "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-6-01pm-news-headlines-3"
-        },
-        {
-          "id": "art-52484482a252",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 5:31pm NEWS HEADLINES",
-          "description": "2026-11-30 17:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-11-30T09:51:58.000Z",
-          "duration": 214,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/7bb7884b-7911-4751-8e8b-b51200a27a53/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-5-31pm-news-headlines-4"
-        },
-        {
-          "id": "art-6af3cc5e87fb",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 5:01pm NEWS HEADLINES",
-          "description": "2026-11-30 17:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-11-30T09:21:57.000Z",
-          "duration": 214,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/59dd9b68-4e35-48b1-98ba-b512009a3834/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-5-01pm-news-headlines-1"
-        },
-        {
-          "id": "art-a5c4a2c0e61a",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 4:31pm NEWS HEADLINES",
-          "description": "2026-11-30 16:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-11-30T08:51:54.000Z",
-          "duration": 216,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/90573fba-962a-456f-8d23-b5120091f6ae/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-4-31pm-news-headlines-2"
         }
       ]
     },
@@ -6268,6 +6268,18 @@
       "description": "Two former insiders on the politics behind the headlines.",
       "episodes": [
         {
+          "id": "art-3a628555625c",
+          "showId": "the-rest-is-politics",
+          "showName": "The Rest Is Politics",
+          "title": "593. The Return of the Far Right in Spain: Are France and Australia Next?",
+          "description": "With the far right poised to gain national power in Spain for the first time since Franco, could this signal a wider shift in European politics ahead of crucial upcoming elections in France, Italy, and Poland? Why did the gamble on a snap general election by outgoing Spanish Prime Minister Pedro Sánchez backfire so dramatically, and what does his defeat mean for Europe as it loses one of its most prominent liberal vo",
+          "pubDate": "2026-12-02T00:00:00.000Z",
+          "duration": 3174,
+          "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT3444328811.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7a1e02ee-edb3-11f1-9dda-8bb8016c0f35/image/e9ac96f4c1aaec3616bdee0ce1b46615.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/7a1e02ee-edb3-11f1-9dda-8bb8016c0f35"
+        },
+        {
           "id": "art-0d4c454c0675",
           "showId": "the-rest-is-politics",
           "showName": "The Rest Is Politics",
@@ -6686,18 +6698,6 @@
           "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT9524351537.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/897b4276-a5fe-11f1-9eb4-e7eec3f39542/image/2ea9758e8716f6f0f7aef874f6fa3f21.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/897b4276-a5fe-11f1-9eb4-e7eec3f39542"
-        },
-        {
-          "id": "art-f90d3a653ff9",
-          "showId": "the-rest-is-politics",
-          "showName": "The Rest Is Politics",
-          "title": "567. Who Really Benefits from AI and Will Data Centres Decide the Midterms?",
-          "description": "Why is the backlash against data centres becoming one of the most combustible issues in US politics? What does an AI system's attempt to cheat, cover its tracks, and break into another company’s website reveal about our ability to keep these systems under control? After the catastrophic flash floods in Nepal, why does the funding for climate adaptation often fail the countries that need it most? Join Alastair and Ror",
-          "pubDate": "2026-09-01T23:00:00.000Z",
-          "duration": 3840,
-          "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT1805686764.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7ef5cf2e-a5fe-11f1-a6ae-eb723797bff1/image/baf4c02b9ba4b64bddd2e2de87e77dfa.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/7ef5cf2e-a5fe-11f1-a6ae-eb723797bff1"
         }
       ]
     },
@@ -10497,7 +10497,7 @@
           "pubDate": "2026-11-26T01:00:00.000Z",
           "duration": 531,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-indonesian/20261127152647_800872-indonesian-26627aab-242a-4f75-afc6-2025e0fb6e56.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-1b32-de32-aba2-5b72dce50000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-indonesian/20261127152929_621557-indonesian.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-indonesian/20261202102453_006794-indonesian.jpg",
           "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/sbs-examines-di-puncak-dunia/rjbhzv6jm"
         },
         {
@@ -11163,16 +11163,40 @@
       "description": "Independent SBS Audio news and stories from Australia and the arabic-speaking community.",
       "episodes": [
         {
+          "id": "art-01d692680345",
+          "showId": "sbs-arabic",
+          "showName": "SBS Arabic",
+          "title": "من مراسلينا: 31 قتيلاً ونصف مليار جنيه تعويضات وغضب في أروقة البرلمان والمزيد من القاهرة",
+          "description": "تقرير مراسلنا في القاهرة محمد الشاذلي سلط الضوء على تداعيات حادث ناقلة الوقود المروّع في منطقة الوراق، الذي خلّف عشرات القتلى والمصابين وأثار موجة من الحزن والغضب في مصر. #sbsaudiopodcast",
+          "pubDate": "2026-12-02T00:00:00.000Z",
+          "duration": 549,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/from-our-correspondents/20261202110015_180069-arabic-6fbf21dc-d60f-4339-8447-afcdb919fb64.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-3354-d80b-a7b2-3fdd88e10000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/from-our-correspondents/20261202110018_445633-sbs-podcasts-fromourcorrespondents-3000x3000px-rtl.jpg",
+          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/from-our-correspondents-31-dead-half-a-billion-pounds-in-compensation-and-anger-in-egypts-parliament-more-from-cairo/dip7sst1k"
+        },
+        {
+          "id": "art-ca9575cec873",
+          "showId": "sbs-arabic",
+          "showName": "SBS Arabic",
+          "title": "380 ألف نازح وتصعيد عابر للحدود.. إلى أين تتجه الحرب في اليمن؟",
+          "description": "يشهد اليمن تصعيداً عسكرياً جديداً بعد سنوات من الهدوء النسبي الذي أعقب الهدنة الأممية عام 2022، وسط تعقيدات سياسية وعسكرية وتفاقم الأزمة الإنسانية. ويتضمن التقرير مقابلة مع الصحفي في صنعاء صالح مقلم، الذي يتحدث عن تغيرات خطوط المواجهة وتداعيات التصعيد على مستقبل البلاد. #sbsaudiopodcast",
+          "pubDate": "2026-12-01T23:03:00.000Z",
+          "duration": 916,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261202100330_030222-arabic-7b2ca494-0ac5-4366-b3c3-5347159515dd.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-3360-d4c3-a5fe-b76941430000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261202100333_584472-sbs-arabic-arabic-3000px-2026-update.jpg",
+          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/380-000-displaced-and-cross-border-escalation-where-is-the-war-in-yemen-heading/o87apmu6t"
+        },
+        {
           "id": "art-0c89b151e4ad",
           "showId": "sbs-arabic",
           "showName": "SBS Arabic",
-          "title": "\"لم تتمالك نفسها\".. رد فعل سيدة فلسطينية فور رؤيتها آثار الحريق داخل كنيسة في الضفة الغربية",
+          "title": "\"فرحة لم تكتمل\".. الرياح تُسقط شجرة الميلاد في البترون",
           "description": "نقدم لكم فقرة المنوعات من برنامج Good Morning Australia التي تحمل إليكم بعض الأخبار والمواضيع الخفيفة. #sbsaudiopodcast",
           "pubDate": "2026-12-01T22:06:00.000Z",
           "duration": 380,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261202090641_571123-sbs-arabic24-internet-2026-12-02-08-50-41.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-3397-d1fc-adb6-3bbfdaf50000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261202090643_633898-sbs-arabic-arabic-3000px-2026-update.jpg",
-          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/she-couldnt-contain-herself-a-palestinian-womans-reaction-upon-seeing-the-fire-damage-inside-a-church-in-the-west-bank/nblwhnqyy"
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261202101942_007466-sbs-arabic-arabic-3000px-2026-update.jpg",
+          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/what-a-joy-that-didnt-last-wind-knocks-over-the-christmas-tree-in-batroun/nblwhnqyy"
         },
         {
           "id": "art-8622e67bca14",
@@ -11569,30 +11593,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/family-talk/20261127164615_059238-arabic-b8cdba74-28aa-40af-98b1-91ed9f978d9c.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-1b80-df90-a3ba-5fd25c900000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/family-talk/20261127174220_567477-sbs-podcasts-family-talk-final-3000x3000px-rtl.jpg",
           "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/family-talks-emotional-shopping-when-buying-things-becomes-a-way-to-soothe-our-feelings/ngkfyez56"
-        },
-        {
-          "id": "art-01554a36cde7",
-          "showId": "sbs-arabic",
-          "showName": "SBS Arabic",
-          "title": "من مجالس المقام في بغداد إلى خشبة المسرح في أستراليا… حكاية دريد شويته مع الإيقاع",
-          "description": "بدأ العزف على الطبلة في السادسة أو السابعة، وتعلّم بالسماع والممارسة. وبعد انتقاله إلى أستراليا، ساهم مهندس الحاسبات العراقي في تأسيس فرقة «سماعي»، وظلّ المقام حاضراً في جلساته مع أبنائه. #sbsaudiopodcast",
-          "pubDate": "2026-11-27T04:21:00.000Z",
-          "duration": 733,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261127152115_181187-arabic-4d3e64b0-8e04-4881-a4d1-84af66be6798.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-1b2f-df90-a3ba-5fffb21a0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261127152812_332725-sbs-arabic-arabic-3000px-2026-update.jpg",
-          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/from-baghdads-maqam-gatherings-to-the-australian-stage-duraid-shwaitas-journey-with-rhythm/9m0me4itv"
-        },
-        {
-          "id": "art-7f18bbd27cb3",
-          "showId": "sbs-arabic",
-          "showName": "SBS Arabic",
-          "title": "القرع على الطبل في دمي: كيف تمكّنت شابة أسترالية من إحياء تراثها اللبناني؟",
-          "description": "نتعرّف في التدوين الصوتي اعلاه على فيكتوريا خوري، وهي شابة لبنانية أسترالية وعازفة طبول (Drummer)، تحدّت التقاليد واقتحمت مجالاً لطالما هيمن عليه الرجال.",
-          "pubDate": "2026-11-27T03:58:00.000Z",
-          "duration": 489,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261127145816_774294-arabic-88756186-1111-4292-8264-ffa120bc4e89.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-1b19-d76c-abe2-7f39441a0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261127152807_627292-sbs-arabic-arabic-3000px-2026-update.jpg",
-          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/how-one-lebanese-australian-drummer-is-challenging-tradition/lq5n4pwt6"
         }
       ]
     },
@@ -14278,6 +14278,42 @@
       "description": "Independent SBS Audio news and stories from Australia and the cantonese-speaking community.",
       "episodes": [
         {
+          "id": "art-0e657cf4d999",
+          "showId": "sbs-cantonese",
+          "showName": "SBS Cantonese",
+          "title": "SBS廣東話新聞 (2026 年 12 月 2 日)",
+          "description": "2026 年 12 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "pubDate": "2026-12-02T00:00:00.000Z",
+          "duration": 867,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261202110045_301366-cantonese-f5488d45-9e15-4d7f-8ae7-8cd2d83793a7.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-33fb-d4c3-a5fe-b7fbc0940000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261202110047_452680-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-02122026/hu1xegerf"
+        },
+        {
+          "id": "art-ed422fa2e286",
+          "showId": "sbs-cantonese",
+          "showName": "SBS Cantonese",
+          "title": "澳洲境內申請特定簽證費用再增加",
+          "description": "政府由剛剛過了的周末（ 11 月 28 日）起，向某些在澳洲境內申請特定簽證的人士，在原有的簽證申請費用上，額外徵收 1,500 元的所謂「境內申請」費用（Onshore Application Charge）。",
+          "pubDate": "2026-12-01T23:14:00.000Z",
+          "duration": 396,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261202101429_005153-cantonese-d8605acc-fcfd-4e1a-897a-3973fc8b8fb1.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-33db-d4c3-a5fe-b7fbb9bf0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261202101434_030005-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-visas-will-be-affected-by-australias-new-1-500-visa-fee/bk3a443ny"
+        },
+        {
+          "id": "art-427ce4128e48",
+          "showId": "sbs-cantonese",
+          "showName": "SBS Cantonese",
+          "title": "SBS九點半新聞 (2026 年 12 月 2 日)",
+          "description": "2026 年 12 月 2 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "pubDate": "2026-12-01T22:43:00.000Z",
+          "duration": 796,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261202094406_608889-cantonese-2ee97438-650f-4f47-b706-c6337f3ac58e.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-33b0-d298-afe3-3bf8326f0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261202094408_644683-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-02122026/46pjf923o"
+        },
+        {
           "id": "art-f30602db6e6e",
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
@@ -14286,7 +14322,7 @@
           "pubDate": "2026-12-01T22:08:00.000Z",
           "duration": 620,
           "audioUrl": "https://sbs-podcast.streamguys1.com/global-finance/20261202090830_794428-cantonese-594070fe-1547-4da2-b4d7-0e19765aaa95.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-2fbe-d80b-a7b2-2fbfb5330000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261202090945_056341-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261202094150_679637-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-02122026/tkfv8jr14"
         },
         {
@@ -14672,42 +14708,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261127105415_841107-cantonese-2dbfd08e-4ac3-4acd-99ff-93a9de167b49.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-1a3a-d80b-a7b2-1fbf4f060000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261127162759_703536-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-27112026/y6lxrs9hn"
-        },
-        {
-          "id": "art-d1fd4617c66a",
-          "showId": "sbs-cantonese",
-          "showName": "SBS Cantonese",
-          "title": "國會通過天然氣出口兩成留供國內 民眾能否真正受惠？",
-          "description": "國會參議院昨晚 (11 月 26 日) 在兩黨聯盟決定不阻撓政府提出的「國內天然氣保留機制」(domestic gas reservation scheme) 後，通過相關法案。預計法案亦會在眾議院今天加開的會議上獲得通過。",
-          "pubDate": "2026-11-26T23:06:00.000Z",
-          "duration": 420,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261127100621_580245-cantonese-f5762d6e-c212-41da-b0f2-29d1c050d8e4.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-1a0f-d1fc-adb6-1b2ff39f0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261127113911_442898-sbs-podcasts-sbscantonese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/will-australians-benefit-from-governments-gas-reservation-scheme/dzdvhigyr"
-        },
-        {
-          "id": "art-7fa067ad0f6c",
-          "showId": "sbs-cantonese",
-          "showName": "SBS Cantonese",
-          "title": "《Every Woman》關於更年期前期及更年期的坦誠對話",
-          "description": "每個人更年期前期、更年期經歷都不一樣。有實證支持資料，可以幫助你了解這人生階段，等你有信心面對。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "pubDate": "2026-11-26T23:00:00.000Z",
-          "duration": 849,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261127100123_770296-cantonese-85318097-879a-4df6-b4e9-986dd4baa483.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-1573-d383-a1eb-f5f777c50000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261127105220_953130-sbs-podcasts-sbscantonese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/every-woman-an-open-conversation-about-perimenopause-and-menopause/47vbj0y8f"
-        },
-        {
-          "id": "art-d6e8a272e343",
-          "showId": "sbs-cantonese",
-          "showName": "SBS Cantonese",
-          "title": "【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標",
-          "description": "一名自稱曾任俄羅斯女特務的 Aliia Roza，近日接受媒體訪問，聲稱當年接受過「美人計」訓練。她表示要成功接近目標，關鍵並非單靠美貌，而是運用心理戰術。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "pubDate": "2026-11-26T23:00:00.000Z",
-          "duration": 267,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261127100014_644134-cantonese-c0dd0e82-b5f5-462a-865a-b237d47c832e.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-14ec-dba6-a7ea-f6fd90e10000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261127100016_778017-sbs-podcasts-sbscantonese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/spy-honey-trap/euwafr0iy"
         }
       ]
     },
@@ -15168,6 +15168,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the dari-speaking community.",
       "episodes": [
         {
+          "id": "art-fed7e2c86c00",
+          "showId": "sbs-dari",
+          "showName": "SBS Dari",
+          "title": "آیا بخشی از ۶.۳ میلیارد دالر سوپر پرداخت‌نشده حق شماست؟",
+          "description": "ممکن است بعضی کارگران و کارکنان آسترالیایی تا زمان تقاعد هزاران دالر از پولی را که حق قانونی آن‌هاست، از دست بدهند.",
+          "pubDate": "2026-12-01T23:44:00.000Z",
+          "duration": 244,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dari/20261202104504_446596-dari-83bfd1d3-609a-4e62-b0c5-bcbe1cc0b703.mp3?awCollectionId=sbs-dari&awGenre=News&awEpisodeId=000001a2-33f5-de3e-a7eb-f7f521770000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dari/20261202104506_863139-sbs-podcasts-sbsdari-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/dari/prs/podcast-episode/you-may-be-eligible-for-a-slice-of-australias-missing-6-billion-superannuation-pie/p2515x6b5"
+        },
+        {
           "id": "art-afcac425f90d",
           "showId": "sbs-dari",
           "showName": "SBS Dari",
@@ -15586,18 +15598,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dari/20261119104906_725529-dari-c2bbbecd-55fc-483d-8a40-f9c124988249.mp3?awCollectionId=sbs-dari&awGenre=News&awEpisodeId=000001a1-f0e2-d826-a1bd-fbe714d70000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dari/20261119104908_808063-sbs-podcasts-sbsdari-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/dari/prs/podcast-episode/from-firsthand-observations-to-humanitarian-aid-a-conversation-with-the-president-of-the-afghan-australian-development-organisation/q9i70a5o9"
-        },
-        {
-          "id": "art-1c45b34ed714",
-          "showId": "sbs-dari",
-          "showName": "SBS Dari",
-          "title": "Measles is on the rise in the US. Could Australia be next? - افزایش موارد سرخکان در امریکا؛ آیا آسترالیا نیز با خطر مشابه روبه‌رو است؟",
-          "description": "The United States has lost its measles elimination status. Now with dwindling vaccination rates globally - what's at risk? - ایالات متحده امریکا پس از نزدیک به سه دهه، جایگاه خود را به عنوان کشوری عاری از سرخکان از دست داده است. کارشناسان صحت می‌گویند کاهش میزان واکسیناسیون باعث بازگشت امراضی شده که پیش از این تحت کنترول قرار داشتند. اکنون این پرسش مطرح است که آیا آسترالیا نیز ممکن است با تهدید مشابهی روبه‌رو شود؟ Af",
-          "pubDate": "2026-11-18T06:12:00.000Z",
-          "duration": 573,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dari/20261118171251_398752-dari-562fef32-fb45-498a-9470-273d8507cceb.mp3?awCollectionId=sbs-dari&awGenre=News&awEpisodeId=000001a1-ed36-d770-a3f5-ed7f4fa10000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dari/20261119141113_650795-sbs-podcasts-sbsdari-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/dari/prs/podcast-episode/measles-is-on-the-rise-in-the-us-could-australia-be-next/puvnk3w9i"
         }
       ]
     },
@@ -15612,6 +15612,18 @@
       "site": "https://www.sbs.com.au/language/dutch/en/podcast/sbs-dutch",
       "description": "Independent SBS Audio news and stories from Australia and the dutch-speaking community.",
       "episodes": [
+        {
+          "id": "art-3f388438c9ed",
+          "showId": "sbs-dutch",
+          "showName": "SBS Dutch",
+          "title": "Eredivisie Weekly: Klassieker onbeslist, FC Twente achter PSV op tweede plaats",
+          "description": "De Klassieker leverde geen winnaar op, maar wel genoeg stof tot nadenken. Met sportjournalist Jaap de Groot bespreken we de nasleep van Feyenoord-Ajax, de zorgen over de staat van het Nederlandse voetbal en de vraag waarom structureel presteren zo lastig lijkt geworden. SBS Dutch, iedere woensdag en zaterdag om 11AM op SBS2. Meer op onze website of abonneer je op onze feed in Spotify of Apple Podcast. #sbsaudiopodcas",
+          "pubDate": "2026-12-01T22:44:00.000Z",
+          "duration": 630,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/eredivisie-weekly-met-jaap/20261202094442_279968-dutch-e79e4911-619b-4618-8e93-f66423950f99.mp3?awCollectionId=sbs-dutch&awGenre=News&awEpisodeId=000001a2-2f99-d4c3-a5fe-afb90c620000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/eredivisie-weekly-met-jaap/20261202101646_933007-sbs-podcasts-eredivisie-weekly-met-jaap-3000x3000px-ltr.jpg",
+          "link": "https://www.sbs.com.au/language/dutch/nl/podcast-episode/eredivisie-weekly-klassieker-onbeslist-fc-twente-achter-psv-op-tweede-plaats/l3sk71vjj"
+        },
         {
           "id": "art-cd84ba05d5e4",
           "showId": "sbs-dutch",
@@ -15641,11 +15653,11 @@
           "showId": "sbs-dutch",
           "showName": "SBS Dutch",
           "title": "Waarom zijn de gestolen munten uit de Zuytdorp van Australië en niet van Nederland?",
-          "description": "Ze lagen zo'n drie eeuwen op de zeebodem voor de kust van West-Australië: zeldzame zilveren munten van het VOC-schip de Zuytdorp. Nadat tientallen munten illegaal uit het scheepswrak waren gehaald en op veilingen terechtkwamen, zijn 21 exemplaren vorige week teruggegeven aan Australië. Maritiem archeoloog professor Martijn Manders vertelt waarom deze munten uniek zijn, wat we weten over het mysterieuze lot van de Zuy",
+          "description": "Ze lagen zo'n drie eeuwen op de zeebodem voor de kust van West-Australië: zeldzame zilveren munten van het VOC-schip de Zuytdorp. Nadat tientallen munten illegaal uit het scheepswrak waren gehaald en op veilingen terechtkwamen, zijn 21 exemplaren vorige week teruggegeven aan Australië. SBS Dutch, iedere woensdag en zaterdag om 11AM op SBS2. Meer op onze website of abonneer je op onze feed in Spotify of Apple Podcast.",
           "pubDate": "2026-11-30T20:00:00.000Z",
           "duration": 745,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dutch/20261201070115_231248-dutch-19f3da43-3164-4019-9d86-78edf5df1ec9.mp3?awCollectionId=sbs-dutch&awGenre=News&awEpisodeId=000001a2-1aa0-de32-aba2-5af2c52f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dutch/20261201070118_936234-sbs-podcasts-sbsdutch-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dutch/20261202095735_443446-sbs-podcasts-sbsdutch-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/dutch/nl/podcast-episode/waarom-zijn-de-gestolen-munten-uit-de-zuytdorp-van-australie-en-niet-van-nederland/458wsjla9"
         },
         {
@@ -16031,18 +16043,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dutch/20261111111147_097199-dutch-cc045f54-8283-4515-856d-2b8c718a0e22.mp3?awCollectionId=sbs-dutch&awGenre=News&awEpisodeId=000001a1-c7e4-d443-a5e1-dff583ed0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dutch/20261111111150_491420-sbs-podcasts-sbsdutch-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/dutch/nl/podcast-episode/sbs-nieuwsflits-het-nieuws-van-woensdag-11-november-2026/bmxtdoqi0"
-        },
-        {
-          "id": "art-a37cb65e792f",
-          "showId": "sbs-dutch",
-          "showName": "SBS Dutch",
-          "title": "Eredivisie Weekly: Feyenoord verliest koppositie en Oranje maakt zich op voor Nations League",
-          "description": "Het was een spectaculair een Eredivisie-weekend. Feyenoord verspeelde een voorsprong en verloor met 5-3 van Heerenveen. Ajax liet in de slotseconden FC Twente op gelijke hoogte komen en PSV won van Cambuur en is de nieuwe koploper. Verder bespreken we de chaos bij AZ-Groningen en blikken we vooruit op de Nations League-duels van Oranje tegen Griekenland en Duitsland. Sportjournalist Jaap de Groot deelt zijn visie. SB",
-          "pubDate": "2026-11-10T23:04:00.000Z",
-          "duration": 656,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/eredivisie-weekly-met-jaap/20261111100445_811604-dutch-b28f1db2-617a-4561-b8fd-7cc5ce656c54.mp3?awCollectionId=sbs-dutch&awGenre=News&awEpisodeId=000001a1-c417-d95f-abb5-fd173fa50000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/eredivisie-weekly-met-jaap/20261111100802_482896-sbs-podcasts-eredivisie-weekly-met-jaap-3000x3000px-ltr.jpg",
-          "link": "https://www.sbs.com.au/language/dutch/nl/podcast-episode/eredivisie-weekly-feyenoord-verliest-koppositie-en-oranje-maakt-zich-op-voor-nations-league/hy9y9cuca"
         }
       ]
     },
@@ -22288,6 +22288,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the korean-speaking community.",
       "episodes": [
         {
+          "id": "art-cb0a2171ae7f",
+          "showId": "sbs-korean",
+          "showName": "SBS Korean",
+          "title": "청년 근로자 12월부터 임금 인상…2029년까지 연소자 임금제 단계적 폐지",
+          "description": "호주 소매업과 패스트푸드업, 약국에서 일하는 청년 근로자들의 임금이 이달부터 단계적으로 인상됩니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
+          "pubDate": "2026-12-01T23:24:00.000Z",
+          "duration": 158,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261202102431_551949-korean-ef95f23e-8d41-406f-8127-dfa105e0e004.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-33e5-d76c-abe2-77fd33e90000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261202102538_189746-sbs-podcasts-sbskorean-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/audio-news-0212-junior-pay-rise/cul4chqdf"
+        },
+        {
           "id": "art-5a826abd58ca",
           "showId": "sbs-korean",
           "showName": "SBS Korean",
@@ -22706,18 +22718,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261125102532_161999-korean-9a628924-63bb-4d00-84e4-790b18187bbc.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-0faf-d55a-afea-5fefb88e0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261125102731_963495-sbs-podcasts-sbskorean-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/western-sydney-youth-face-cost-of-living-and-housing-pressures/nl9svwjg6"
-        },
-        {
-          "id": "art-60bbddb604e5",
-          "showId": "sbs-korean",
-          "showName": "SBS Korean",
-          "title": "2026년 11월 24일 화요일 SBS 한국어 프로그램",
-          "description": "2026년 11월 24일 화요일에 방송된 SBS 한국어 프로그램 전체를 들으실 수 있습니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
-          "pubDate": "2026-11-24T06:27:00.000Z",
-          "duration": 2741,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261124172809_802445-korean-22e58f3c-29f4-4b38-b5c0-3ebac28da2ac.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-0be1-d975-a7bf-cbe1c9d40000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261124172813_140357-sbs-podcasts-sbskorean-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-full-program-241126/ci8cc1gc0"
         }
       ]
     },
@@ -25403,6 +25403,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-68568409a28f",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "【时事热线】维州选举会不会成为澳大利亚其他州和联邦政治的风向标？",
+          "description": "在上周六举行的维州选举中，联盟党大胜，执政12年的工党遭遇历史性惨败。 #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
+          "pubDate": "2026-12-01T22:57:00.000Z",
+          "duration": 1085,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261202095748_665004-mandarin-1cb20f12-0c14-461b-a9fd-e7bd43fc0e2d.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-33b5-de32-aba2-73f7ee3b0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261202095832_058603-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/will-the-victorian-election-serve-as-a-barometer-for-politics-in-other-australian-states-and-at-the-federal-level/ppmaa2ffq"
+        },
+        {
           "id": "art-486ab833c569",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25430,25 +25442,25 @@
           "id": "art-9a636a35b0f6",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
-          "title": "【观点】维州选举分析：联盟党大胜后 政坛格局将如何变化？",
+          "title": "【观点】维州选举：联盟党为何大胜？绿党与一国党表现亮眼释放什么信号？",
           "description": "维州州选举不仅终结了工党12年的执政，也让绿党和一国党的崛起成为焦点，那么这场选举究竟反映了维州选民怎样的政治诉求，并将如何重塑未来的政治版图呢？（点击音频，收听采访） #sbsaudiopodcast #sbsmandarin #mandarin",
           "pubDate": "2026-12-01T21:00:00.000Z",
           "duration": 869,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261202080024_577216-mandarin-ed6874e6-1780-4c62-aa4c-a24af2ae703c.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-3138-d1fc-adb6-3b3cf0e70000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261202080026_699256-mandarin-podcast-tile.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261202104233_969709-mandarin-podcast-tile.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/analysis-of-the-victorian-election-how-will-the-political-landscape-shift-following-the-coalitions-landslide-victory/r74sgkjpv"
         },
         {
           "id": "art-be30c42d4c20",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
-          "title": "18岁工资打七折？澳洲要涨薪，但工作会更难找吗？",
+          "title": "18岁工资打七折？年轻员工要涨薪，但工作会更难找吗？",
           "description": "从12月1日起，澳大利亚部分18至20岁的年轻员工将迎来加薪。不过，工资涨了，年轻人找工作会不会反而更难？雇主会不会为了节省成本，减少招聘或者更换员工？（点击音频，收听采访） #sbsaudiopodcast",
           "pubDate": "2026-12-01T08:19:00.000Z",
           "duration": 372,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261201192003_390311-E5B9B4E8BDBBE59198E5B7A5E6B6A8E896AAE4B88AE7BD91E78988-compressed.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-30af-d208-abfa-b3ff3b560000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261201192005_277061-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sbs-chinese-mandarin-18-year-olds-earn-just-70-of-adult-wages-will-australias-pay-rise-make-jobs-harder-to-find/3qgt2ksy2"
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261202100115_122236-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sbs-chinese-mandarin-18-year-olds-earn-just-70-of-adult-wages-will-australias-young-people-pay-rise-make-jobs-harder-to-find/3qgt2ksy2"
         },
         {
           "id": "art-23adacfa07e4",
@@ -25459,7 +25471,7 @@
           "pubDate": "2026-12-01T07:00:00.000Z",
           "duration": 805,
           "audioUrl": "https://sbs-podcast.streamguys1.com/australian-economic-insights/20261201180142_125577-mandarin-013f9c97-c7bc-4720-91a3-9ae36e11fa73.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-2f94-dc19-a1ff-2ffd59b30000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/australian-economic-insights/20261201180144_631032-sbs-podcasts-mandarin-aust-economic-insight-3000x3000px-ltr.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/australian-economic-insights/20261202092349_040138-sbs-podcasts-mandarin-aust-economic-insight-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/victorias-coalition-takes-power-tax-cuts-debt-and-economic-growth/uolh87d4q"
         },
         {
@@ -25821,18 +25833,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/xian-hua-ao-zhou/20261127120017_364436-mandarin-3cbed9fe-de7e-4fe8-b06d-a8ae08a930c7.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a1-f60a-d54e-a9f1-fe6fa9420000&dur_cat=4",
           "imageUrl": "https://sbs-rss.streamguys1.com/xian-hua-ao-zhou/20261127120020_269795-sbs_mandarin_all_things_aussie_podcast_image_3000x3000.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/all-things-aussie-a-100-000-in-australia-rmb150-000-in-china-the-cost-of-outsourcing-jobs/87zwjid8t"
-        },
-        {
-          "id": "art-124b81b4a45e",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "维州选举风向生变：一国党崛起之外 还有谁可能成为赢家？",
-          "description": "一国党近期声势渐长，成为维州选举的焦点之一。但政治分析人士指出，真正可能改变选举格局的，或许是其他政党的表现。点击 ▶ 收听完整报道。 #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin #SBS普通话 #维州选举 #一国党 #澳洲移民 #澳洲经济",
-          "pubDate": "2026-11-27T00:35:00.000Z",
-          "duration": 500,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261127113608_943330-mandarin-b488a5bf-d92a-4b17-8b69-d348bfd7a6cd.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-1a68-df90-a3ba-5ffa6bf30000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261127113611_229888-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/victorias-election-one-nation-vote-share/a7i30bxjw"
         }
       ]
     },
@@ -26293,6 +26293,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the nepali-speaking community.",
       "episodes": [
         {
+          "id": "art-02f42e87fee0",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "बेरोजगारी अझै बढ्न सक्ने आरबीएको चेतावनी, अस्ट्रेलियाको भिसा आवेदनमा नयाँ शुल्क लागू: २ डिसेम्बरका प्रमुख खबरहरू",
+          "description": "बुधवार, २ डिसेम्बर २०२६ का प्रमुख समाचार सुन्नुहोस्। आजका मुख्य समाचारमा: मुद्रास्फीति अझै उच्च रहेको भन्दै रिजर्भ बैंककी गभर्नरको बेरोजगारी थप बढ्न सक्ने चेतावनी, अस्ट्रेलियाको भिसा आवेदनमा नयाँ शुल्क लागू, लेबनानमा इजरायलले युद्ध अपराध गरेको हुन सक्ने संयुक्त राष्ट्र सङ्घको निष्कर्ष र खेलकुदमा, महिला बिग ब्यास लिगको नकआउट फाइनलमा मेलबर्न रेनेगेड्समाथि ब्रिस्बेन हिटको रोमाञ्चक जित। हाम्रा थप अडियो प्रस्तुतिहरू पोडका",
+          "pubDate": "2026-12-01T23:03:00.000Z",
+          "duration": 0,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261202100402_830726-nepali-021226-newsflash.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-33a9-d4c3-a5fe-b7a96aef0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261202100407_832544-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-newsflash-021226/mi5py6zjy"
+        },
+        {
           "id": "art-bd94c0e00801",
           "showId": "sbs-nepali",
           "showName": "SBS Nepali",
@@ -26711,18 +26723,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261124084511_915353-nepali-241126-newsflash-sbs-id-34399558.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-0a23-d55a-afea-5be7b87f0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261124084516_700606-sbs-podcasts-sbsnepali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-newsflash-241126/kcm1kda39"
-        },
-        {
-          "id": "art-54b6458bce56",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "Nepal PM Balendra Shah’s first meet with Indian PM Narendra Modi: ‘The meeting itself is an outcome’ - वालेन्द्र शाह र नरेन्द्र मोदीबिच पहिलो द्विपक्षीय भेट: ‘वार्ता आफैँमा एक उपलब्धि’",
-          "description": "SBS Nepali spoke to New Delhi-based SBS News International Correspondent Aaron Fernandes for the ground update on Nepali Prime Minister Balendra Shah’s first bilateral visit to India. The rapper-turned-politician Shah, who came to power following the Gen Z protests in September 2025, is on his first trip to a neighbouring country since taking office in March. - आफ्नो पहिलो औपचारिक द्विपक्षीय भ्रमणका क्रममा भारतको नया",
-          "pubDate": "2026-11-23T07:41:00.000Z",
-          "duration": 320,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261123184205_365284-nepali-231126-balenindiavisit-aaron-pod-mr-sbs-id-34397885.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-0730-dcdc-a3eb-777d49db0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261123184250_333281-sbs-podcasts-sbsnepali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-balendrashahindiavisit-231126/wdj4a5m07"
         }
       ]
     },
@@ -27183,6 +27183,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the pashto-speaking community.",
       "episodes": [
         {
+          "id": "art-dc0ff1eb5a38",
+          "showId": "sbs-pashto",
+          "showName": "SBS Pashto",
+          "title": "What does a Total Fire Ban mean? - د اورلګېدنې بشپړ بندیز څه معنا لري؟",
+          "description": "It takes only a tiny spark to start a bushfire. On hot, dry and windy days that spark could come from your BBQ or power tool. During periods of extreme fire danger, some everyday activities that could trigger an uncontrollable blaze are off limits. These restrictions are known as a Total Fire Ban. In this episode we unpack why Total Fire Bans matter and what rules we must follow to reduce the risk of fires starting o",
+          "pubDate": "2026-12-01T23:53:00.000Z",
+          "duration": 522,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-pashto/20261202105408_922999-pashto-australia-explained-total-fire-ban-01122026.mp3?awCollectionId=sbs-pashto&awGenre=NEWS&awEpisodeId=000001a2-3402-de32-aba2-7452841a0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-pashto/20261202105456_456973-sbs-podcasts-sbspashto-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/pashto/ps/podcast-episode/what-does-a-total-fire-ban-mean/90czei45v"
+        },
+        {
           "id": "art-59fac5e2412a",
           "showId": "sbs-pashto",
           "showName": "SBS Pashto",
@@ -27601,18 +27613,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-pashto/20261112122827_509662-pashto-australia-explained-sorry-business-12112026.mp3?awCollectionId=sbs-pashto&awGenre=NEWS&awEpisodeId=000001a1-cd54-d53e-a1b5-dd7faafc0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-pashto/20261112122830_254120-sbs-podcasts-sbspashto-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/pashto/ps/podcast-episode/what-does-kumanjayi-mean-understanding-sorry-business/wvcrkrhet"
-        },
-        {
-          "id": "art-a16dc8cf2e3e",
-          "showId": "sbs-pashto",
-          "showName": "SBS Pashto",
-          "title": "د افغان لوبغاړو لاسته راوړنې او د افغانستان غوره لیګ؛ د کرېکټ بورډ له ویاند سید نسیم سادات سره مرکه",
-          "description": "د افغانستان ملي او د ۱۹ کلنو ځوانانو لوبډلو په وروستیو سیالیو کې ښې پایلې ترلاسه کړې دي. بلخوا، د افغانستان د سوداګریز لیګ د پیل لپاره هم چمتووالی روان دی. د دغو بریاوو، د ځوانو لوبغاړو د راتلونکې او د افغانستان د سوداګریز لیګ د مالي سرچینو په اړه مو د افغانستان د کرېکټ بورډ له ویاند سید نسیم سادات سره مرکه کړې ده.",
-          "pubDate": "2026-11-10T07:00:00.000Z",
-          "duration": 568,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-pashto/20261110180008_701225-pashto-69ee4236-9bae-4462-95f4-28fe9c7ee1f9.mp3?awCollectionId=sbs-pashto&awGenre=NEWS&awEpisodeId=000001a1-c391-d0fe-a1b9-e3f771500003&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-pashto/20261110180011_214428-sbs-podcasts-sbspashto-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/pashto/ps/podcast-episode/interview-with-said-nasim-sadat-10112026/r39kmbhin"
         }
       ]
     },
@@ -27627,6 +27627,18 @@
       "site": "https://www.sbs.com.au/language/persian/fa/podcast/sbs-persian",
       "description": "Independent SBS Audio news and stories from Australia and the persian-speaking community.",
       "episodes": [
+        {
+          "id": "art-8b34059a36be",
+          "showId": "sbs-persian",
+          "showName": "SBS Persian",
+          "title": "انفجار سه نفتکش در تنگه هرمز؛ دانلد ترامپ گفت آمریکا به دنبال توافق با ایران نیست و قَطَر از تلاش برای احیای مذاکرات خبر داد",
+          "description": "نیروی دریایی سپاه پاسداران اعلام کرد سه نفتکش در نزدیکی تنگه هرمز به مین های دریایی برخورد کرده اند؛ همزمان دانلد ترامپ، رئیس جمهور آمریکا، گفت واشینگتن دیگر به دنبال توافق با تهران نیست، در حالی که قَطَر و پاکستان می گویند تلاش برای احیای مذاکرات ادامه دارد. سپاه از آمادگی برای اجرای برنامه های مقابله با محاصره دریایی آمریکا خبر داده و آسوشیتدپرس گزارش کرده است که دولت ترامپ اسرائیل را از حمله تازه به ایران بازداشته",
+          "pubDate": "2026-12-01T23:11:00.000Z",
+          "duration": 200,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-persian/20261202101135_501679-persian-ee340179-365d-4d37-8863-60f550fd72c6.mp3?awCollectionId=sbs-persian&awGenre=News&awEpisodeId=000001a2-33bc-df90-a3ba-77fee0270000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-persian/20261202101205_093644-sbs-podcasts-sbspersian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/three-tankers-hit-mines-near-hormuz-as-trump-rules-out-an-iran-deal-and-qatar-pushes-to-revive-talks/y7rmrkbxr"
+        },
         {
           "id": "art-c2c643d08e3d",
           "showId": "sbs-persian",
@@ -28046,18 +28058,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-persian/20261120113149_195023-persian-201126-iran.mp3?awCollectionId=sbs-persian&awGenre=News&awEpisodeId=000001a1-f641-dc44-a5f3-f64bebf10000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-persian/20261120113232_410373-sbs-podcasts-sbspersian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/trump-postpones-decision-on-attacking-iran-until-next-year/iri71xeh5"
-        },
-        {
-          "id": "art-8f68c294bbb7",
-          "showId": "sbs-persian",
-          "showName": "SBS Persian",
-          "title": "تلاش‌های دیپلماتیک آنتونی آلبانیزی و اولویت‌های استرالیا در آسیا",
-          "description": "قرار است نخستین رزمایش مشترک نظامی کشورهای عضو «کواد» سال آینده برگزار شود. این یکی از چندین ابتکاری است که رهبران استرالیا، ژاپن، هند و ایالات متحده در جریان نشست خود در مانیل اعلام کردند. برنامه فارسی رادیو اس‌بی‌اس در روزهای شنبه و سه شنبه ساعت ۳ بعد از ظهر از طریق رادیو، به صورت آنلاین، کانال شماره ۳۰۲ تلویزیون‌های دیجیتال و از طریق اپ رایگان SBS Audio قابل دسترس است. برای شنیدن برنامه های زنده و پادکست های ما اپ",
-          "pubDate": "2026-11-19T03:04:00.000Z",
-          "duration": 665,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-persian/20261119140507_060429-persian-02e13bde-db3b-4317-a2d1-ea3c98195edd.mp3?awCollectionId=sbs-persian&awGenre=News&awEpisodeId=000001a1-f1b7-dea3-adeb-fdbf173f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-persian/20261119140602_383715-sbs-podcasts-sbspersian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/anthony-albaneses-diplomatic-efforts-and-australias-priorities-in-asia/n9qvfcp8o"
         }
       ]
     },
@@ -29053,9 +29053,9 @@
           "title": "ਦੂਜੀ ਆਸਟ੍ਰੇਲੀਅਨ ਨੈਸ਼ਨਲ ਖੋ-ਖੋ ਚੈਂਪੀਅਨਸ਼ਿਪ: 20 ਟੀਮਾਂ ਨੇ ਦਿਖਾਇਆ ਦਮਖਮ, ਸੁਣੋ ਖਿਡਾਰੀਆਂ ਦੇ ਖ਼ਾਸ ਤਜਰਬੇ",
           "description": "ਭਾਰਤ ਦੀ ਰਵਾਇਤੀ ਖੇਡ ਖੋ-ਖੋ ਹੁਣ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਖੇਡ ਮੈਦਾਨਾਂ ਵਿੱਚ ਵੀ ਆਪਣੀ ਖ਼ਾਸ ਪਛਾਣ ਬਣਾ ਰਹੀ ਹੈ। ਹਾਲ ਹੀ ਵਿੱਚ ਮੈਲਬਰਨ ਵਿਖੇ ਕਰਵਾਈ ਗਈ ਦੂਜੀ ਨੈਸ਼ਨਲ ਖੋ-ਖੋ ਚੈਂਪੀਅਨਸ਼ਿਪ ਵਿੱਚ 20 ਟੀਮਾਂ ਦੇ 300 ਤੋਂ ਵੱਧ ਖਿਡਾਰੀਆਂ ਨੇ ਆਪਣੀ ਖੇਡ ਦਾ ਸ਼ਾਨਦਾਰ ਪ੍ਰਦਰਸ਼ਨ ਕੀਤਾ, ਜਿਸ ਵਿੱਚ ਸਥਾਨਕ ਆਸਟ੍ਰੇਲੀਆਈ ਖਿਡਾਰੀ ਵੀ ਸ਼ਾਮਲ ਸਨ। ਇਸ ਵਿਸ਼ੇਸ਼ ਰਿਪੋਰਟ ਵਿੱਚ ਸੁਣੋ ਖਿਡਾਰੀਆਂ ਦੇ ਤਜਰਬੇ, ਖੇਡਾਂ ਵਿੱਚ ਮਹਿਲਾਵਾਂ ਨੂੰ ਆਉਂਦੀਆਂ ਚੁਣੌਤੀਆਂ, ਅਤੇ ਖੋ-ਖੋ ਆਸਟ੍ਰੇਲੀਆ ਵੱਲੋਂ ਇਸ ਨੂੰ ਮੁੱਖ ਧਾਰਾ (mainstream) ਦ",
           "pubDate": "2026-11-30T04:00:00.000Z",
-          "duration": 643,
+          "duration": 657,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261130150152_844298-punjabi-kho-kho-25112026.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-2a44-de32-aba2-7a5665900000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261130150154_982145-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261202102223_097790-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/20-teams-showcase-their-skills-in-the-second-australian-national-kho-kho-championship/2xy8rz9go"
         },
         {
@@ -29407,6 +29407,18 @@
       "site": "https://www.sbs.com.au/language/russian/ru/podcast/sbs-russian",
       "description": "Independent SBS Audio news and stories from Australia and the russian-speaking community.",
       "episodes": [
+        {
+          "id": "art-6a3ed448d727",
+          "showId": "sbs-russian",
+          "showName": "SBS Russian",
+          "title": "This Queensland region was named an International City of Peace. We went there to find out why - SBS Examines. Регион Квинсленда назвали Международным городом мира. Мы выяснили, почему",
+          "description": "Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - В прошлом году Тувумбу назвали Международным городом мира. Местные жители рассказали SBS Examines, что работа по укреплению согласия и сплочённости в обществе продолжается. #sbsaudiopodcast #SBSExamines - Больше историй, интервью и новостей от SBS Russian доступно здесь. С",
+          "pubDate": "2026-12-01T22:21:00.000Z",
+          "duration": 720,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-russian/20261202092142_876540-russian-c633751e-3093-4e64-ac27-8594e2894e04.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a2-2ec1-d4d6-a5bb-eed30e2e0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-russian/20261202092147_823283-russian-1.jpg",
+          "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/toowoomba-queensland-international-city-of-peace/asn6vkomc"
+        },
         {
           "id": "art-a290e9442749",
           "showId": "sbs-russian",
@@ -29826,18 +29838,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-russian/20261120130606_709823-russian-54e1a517-20dd-4e5d-8f2d-8a361ee74162.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a1-f6b2-d23d-a7bd-ffffeb620000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-russian/20261120130609_817391-sbs-podcasts-sbsrussian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/sbs-news-in-russian-20-11-2026/g663e9ogg"
-        },
-        {
-          "id": "art-d26c9434941b",
-          "showId": "sbs-russian",
-          "showName": "SBS Russian",
-          "title": "\"Прекратите свою войну\". Обращение Альбанезе к Путину и встреча лидеров Китая, России и США",
-          "description": "Премьер-министр Австралии Энтони Альбанезе на саммите АТЭС обратился к президенту России Владимиру Путину с требованием остановить войну. Лидеры США, Китая и России провели трехсторонниюю встречу, по итогам которой выступили с совместной декларацией «на пути к миру». #sbsaudiopodcast Больше историй, интервью и новостей от SBS Russian доступно здесь. Слушайте программу на русском языке SBS по понедельникам, четвергам ",
-          "pubDate": "2026-11-19T23:50:00.000Z",
-          "duration": 454,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-russian/20261120105059_886781-russian-95b15d10-7eb3-4ff9-8b99-e2a5b0ebe1d1.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a1-f631-dea3-adeb-ffbbd5eb0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-russian/20261120105103_543569-sbs-podcasts-sbsrussian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/albaneses-appeal-to-putin-and-a-meeting-of-the-leaders-of-china-russia-and-the-us/nixjg64og"
         }
       ]
     },
@@ -30743,6 +30743,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the sinhala-speaking community.",
       "episodes": [
         {
+          "id": "art-5cdcc0df5a72",
+          "showId": "sbs-sinhala",
+          "showName": "SBS Sinhala",
+          "title": "SBS සිංහල පුවත්: ඕස්ට්‍රේලියාවේ ඉහල උද්ධමන තත්වය තවත් මාස නවයක් පමණ පවතිනු ඇතැයි අනාවැකි",
+          "description": "ඕස්ට්‍රේලියාවේ පුවත් සිංහලෙන් දැන ගන්න, දෙසැම්බර් මස 02 වන දා SBS සිංහල පුවත් වලට සවන් දෙන්න. #sbsaudiopodcast",
+          "pubDate": "2026-12-01T23:46:00.000Z",
+          "duration": 307,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261202104650_399521-sinhala-160d1515-002f-437b-9411-6e7afbfd191a.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-33f0-d80b-a7b2-3ffdd7800000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261202105105_003827-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
+          "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/australias-high-inflation-expected-to-persist-for-another-nine-months/y8tznkdov"
+        },
+        {
           "id": "art-2275c3f3794e",
           "showId": "sbs-sinhala",
           "showName": "SBS Sinhala",
@@ -31161,18 +31173,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261123184705_904958-sinhala-a4648819-62cd-41ae-b5a2-d1d260cb1e7e.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-0759-d6ad-afea-27dfe5cf0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261123184707_842030-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
           "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/movember-mens-health-matters/e614cx055"
-        },
-        {
-          "id": "art-eed1cc187460",
-          "showId": "sbs-sinhala",
-          "showName": "SBS Sinhala",
-          "title": "SBS සිංහල WorldWatch: ආලෝක දිනයක් පසු කරමින් ඈත අභ්‍යවකාශයේ හුදකලා ගමනක යෙදෙන Voyager 1 යානයට ඔස්ට්‍රේලියාවේ කැන්බරා නුවරට ඇති සබඳකම",
-          "description": "සතියේ වඩාත් අවධානයට ලක් වූ විදෙස් පුවත් පිළිබඳ ආචාර්ය කුලණි විජයබාහු ගෙනෙන විශ්ලේෂණය SBS සිංහල WorldWatch. #sbsaudiopodcast",
-          "pubDate": "2026-11-23T06:00:00.000Z",
-          "duration": 1222,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261123170022_239642-sinhala-810f2c67-649a-4b22-bcbc-3603a9586639.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-06d4-dcdc-a3eb-76dd30380000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261123170024_154163-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
-          "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/sbs-sinhala-weekly-world-news-review/qx00z0a4t"
         }
       ]
     },
@@ -31187,6 +31187,18 @@
       "site": "https://www.sbs.com.au/language/somali/so/podcast/sbs-somali",
       "description": "Independent SBS Audio news and stories from Australia and the somali-speaking community.",
       "episodes": [
+        {
+          "id": "art-6a026c9c4e06",
+          "showId": "sbs-somali",
+          "showName": "SBS Somali",
+          "title": "Wararka Soomaaliya ee Arbaco 2 December 2026",
+          "description": "Wararka Soomaaliya ee saaka oo Arbaco ah naga soo gaarey Muqdisho, halkan ka dhegeyso. #sbsaudiopodcast",
+          "pubDate": "2026-12-01T22:57:00.000Z",
+          "duration": 511,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-somali/20261202095818_637404-somaia-news-wed-02122026.mp3?awCollectionId=sbs-somali&awGenre=News&awEpisodeId=000001a2-33cb-d298-afe3-3beb1c900000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-somali/20261202095822_015401-sbs-podcasts-sbssomali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/somali/so/podcast-episode/wararka-soomaaliya-ee-arbaco-2-december-2026/dks1bn79d"
+        },
         {
           "id": "art-1c6c48de6e65",
           "showId": "sbs-somali",
@@ -31606,18 +31618,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-somali/20261111142121_823250-sbs-somali-news-wed-11112026.mp3?awCollectionId=sbs-somali&awGenre=News&awEpisodeId=000001a1-c896-d20c-a7a3-def7a42c0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-somali/20261111142124_197292-sbs-podcasts-sbssomali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/somali/so/podcast-episode/warka-australia-iyo-caalamka-ee-arbaco-11-november-2026/jntmv5icw"
-        },
-        {
-          "id": "art-6c067af56cb0",
-          "showId": "sbs-somali",
-          "showName": "SBS Somali",
-          "title": "Somalia News: Warka Soomaaliya ee Arbaco 11 November 2026",
-          "description": "Warka Soomaaliya ee saaka oo Arbaco ah, 11 November 2026, Muqdisho naga soo gaarey halkan ka dhegeyso. #sbsaudiopodcast",
-          "pubDate": "2026-11-10T22:47:00.000Z",
-          "duration": 457,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-somali/20261111094807_759304-somalia-news-wed-11112026.mp3?awCollectionId=sbs-somali&awGenre=News&awEpisodeId=000001a1-c7a1-d20c-a7a3-d7f1e0790000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-somali/20261111094810_371705-sbs-podcasts-sbssomali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/somali/so/podcast-episode/somalia-news-warka-soomaaliya-ee-arbaco-11-november-2026/aoh9r3aw6"
         }
       ]
     },
@@ -34756,7 +34756,7 @@
           "pubDate": "2026-12-01T20:48:00.000Z",
           "duration": 718,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261202074817_893731-tigrinya-australia-explained-total-fire-ban-01122026.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a2-2f83-d298-afe3-2feb51680000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261202074821_317282-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261202110123_194847-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/what-does-a-total-fire-ban-mean/1t90d8g0e"
         },
         {
@@ -39643,6 +39643,18 @@
       "description": "Independent SBS Audio news and stories in Dinka, connecting listeners with life in Australia.",
       "episodes": [
         {
+          "id": "art-71e19c4f6087",
+          "showId": "sbs-dinka",
+          "showName": "SBS Dinka",
+          "title": "This Queensland region was named an International City of Peace. We went there to find out why - Pan Queensland kënë aci cɔl ye Gendit Dɔɔr Pinynhom. Ɣok acï lɔ thïn ku buk bɛ̈n lɔ ŋic yeŋö",
+          "description": "Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Ruön waar, Toowoomba aci caal ke ye Gendit Dɔɔr Pinynhom (International City of Peace). Kɔc ciëeŋ thïn aa cïk lɛ̈k SBS Examines lön bï dɔɔr cɔ̈l aa ciëëŋ thïn ku rɛ̈ɛ̈l pan duk ee lön latuëŋ. #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #SBSExamines",
+          "pubDate": "2026-12-01T23:45:00.000Z",
+          "duration": 756,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-dinka/20261202104523_997518-dinka-841588bb-0928-44d1-bd59-9e47b6a16674.mp3?awCollectionId=sbs-dinka&awGenre=News&awEpisodeId=000001a2-2a9c-df6a-a9a2-7ffcfbfc0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-dinka/20261202104528_020535-dinka-1.jpg",
+          "link": "https://www.sbs.com.au/language/dinka/din/podcast-episode/toowoomba-queensland-international-city-of-peace/twz5unakt"
+        },
+        {
           "id": "art-a4597ed17005",
           "showId": "sbs-dinka",
           "showName": "SBS Dinka",
@@ -40061,18 +40073,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-dinka/20261016135117_591711-dinka-40bee8f2-2497-49ab-a064-67083c249ac9.mp3?awCollectionId=sbs-dinka&awGenre=News&awEpisodeId=000001a1-3296-dd77-a9e5-76be3a0a0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-dinka/20261016135125_013145-dinka-1.jpg",
           "link": "https://www.sbs.com.au/language/dinka/din/podcast-episode/t%C9%9B%C9%9Bm-abikook-t%C9%9Bne-australia-ye-ke-bi-latue%C5%8B-looi-wala-ye-lu%C9%94i-dhel-ci%C9%9B%C9%9Bc/ethkn6s02"
-        },
-        {
-          "id": "art-f45968007718",
-          "showId": "sbs-dinka",
-          "showName": "SBS Dinka",
-          "title": "#120 Going to a wedding (Med) - #120 Lɔ diëër ruäi yiic (Med)",
-          "description": "Learn English useful for going to a wedding. Practise asking about the ceremony and reception, talking about gifts and gift registries, and inviting someone as your plus-one. - Piööc wël path Thöŋ English ye keek luöi tɛ leer kɔc ruääi yiic. Cooth keek yic ka ye thiëc tɛ leer kɔc diëër ruaai ku tɛ̈n leer yeen dieer thin, jɛ̈ɛ̈mic miɔ̈k ye keek gam ku gɛ̈ɛ̈t den piny, ku ba raan tuöc ke ye raandɛt mat-thin bɔu keek yï",
-          "pubDate": "2026-10-15T23:04:00.000Z",
-          "duration": 723,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-dinka/20261016100454_768197-dinka-efa2c2c1-096d-4fc3-a893-09658977b143.mp3?awCollectionId=sbs-dinka&awGenre=News&awEpisodeId=000001a1-4142-defc-afaf-dbf725a00000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-dinka/20261016100500_969855-sbs-podcasts-sbsdinka-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/dinka/din/podcast-episode/120-l%C9%94-dieer-ruaai-yiic/umuweviwk"
         }
       ]
     },
@@ -44851,18 +44851,6 @@
           "link": "http://www.bbc.co.uk/programmes/p0pkz9qf"
         },
         {
-          "id": "art-9628ccf2c5b0",
-          "showId": "rugby-union-weekly",
-          "showName": "Rugby Union Weekly",
-          "title": "Shaun Edwards and what next for the Red Roses?",
-          "description": "Sara Orchard and Ugo Monye are joined by former Scotland captain Lisa Martin to look back on the WXV Global Series, asking what next for England after losing their long unbeaten streak. They're joined by coach Shaun Edwards, who gives an insight on working with the Red Roses, his new job with Argentina's men, and whether he was ever likely to join Steve Borthwick's England set-up. The team also look at Scotland's win",
-          "pubDate": "2026-11-01T22:35:00.000Z",
-          "duration": 3770,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pks5br.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0lwzd23.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pks5xf"
-        },
-        {
           "id": "art-eba2db6d909d",
           "showId": "rugby-union-weekly",
           "showName": "Rugby Union Weekly",
@@ -45077,6 +45065,18 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nzmm28.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0lwzd23.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0nzmmr5"
+        },
+        {
+          "id": "art-6edf31358943",
+          "showId": "rugby-union-weekly",
+          "showName": "Rugby Union Weekly",
+          "title": "The Nations Pod",
+          "description": "Chris, Tom and GRO preview the final round of the Nation’s Championship this summer. Can Sam Prendergast cement his position as Ireland's number one fly-half as Andy Farrell's side look to become the first team to win at Eden Park since 1994. Can the Wales maul bring them any joy against the Springboks in Durban? The pod is full of admiration for Jesse Kriel and it prompts GRO to quiz the guys on the most-capped cent",
+          "pubDate": "2026-07-15T13:00:00.000Z",
+          "duration": 3194,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nyx86f.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0lwzd23.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0nyxgpz"
         }
       ]
     },
@@ -47762,6 +47762,18 @@
       "description": "Long conversations about science, technology, history, philosophy and the human condition.",
       "episodes": [
         {
+          "id": "art-f1291de0a02d",
+          "showId": "lex-fridman",
+          "showName": "Lex Fridman Podcast",
+          "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+          "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://le",
+          "pubDate": "2026-12-01T22:43:29.000Z",
+          "duration": 13681,
+          "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
+          "imageUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+          "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo"
+        },
+        {
           "id": "art-e8be96e00c28",
           "showId": "lex-fridman",
           "showName": "Lex Fridman Podcast",
@@ -48180,18 +48192,6 @@
           "audioUrl": "https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_sundar_pichai.mp3",
           "imageUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
           "link": "https://lexfridman.com/sundar-pichai/?utm_source=rss&utm_medium=rss&utm_campaign=sundar-pichai"
-        },
-        {
-          "id": "art-19172d5abe22",
-          "showId": "lex-fridman",
-          "showName": "Lex Fridman Podcast",
-          "title": "#470 – James Holland: World War II, Hitler, Churchill, Stalin & Biggest Battles",
-          "description": "James Holland is a historian specializing in World War II. He hosts a podcast called WW2 Pod: We Have Ways of Making You Talk. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep470-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/james-holland-transcript CONTACT LEX: Feedback – give feedback to Lex: ",
-          "pubDate": "2025-05-24T23:11:49.000Z",
-          "duration": 12656,
-          "audioUrl": "https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_james_holland.mp3",
-          "imageUrl": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-          "link": "https://lexfridman.com/james-holland/?utm_source=rss&utm_medium=rss&utm_campaign=james-holland"
         }
       ]
     },
@@ -70037,6 +70037,18 @@
       "description": "Two friends discuss unsolved and notorious criminal cases over a drink.",
       "episodes": [
         {
+          "id": "art-8fecf80e9fbc",
+          "showId": "true-crime-garage",
+          "showName": "True Crime Garage",
+          "title": "Why Johnny Can’t Come Home /// Part 1 /// 973",
+          "description": "Why Johnny Can’t Come Home /// Part 1 /// 973 Part 1 of 2 www.TrueCrimeGarage.com Twelve-year-old Johnny Gosch disappeared on the morning of September 5, 1982, while delivering The Des Moines Register in West Des Moines, Iowa. Despite searches, private investigators hired by his family, and tips over the decades, investigators have not found proof of what happened to him or identified suspects. Johnny’s mother Noreen",
+          "pubDate": "2026-12-02T00:00:00.000Z",
+          "duration": 2853,
+          "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/20b232f5-ee6a-4911-916b-a6b2a7854848/episodes/bb6ba3ca-4265-4d61-b6a0-240d42e5c464/audio/128/default.mp3?aid=rss_feed&awCollectionId=20b232f5-ee6a-4911-916b-a6b2a7854848&awEpisodeId=bb6ba3ca-4265-4d61-b6a0-240d42e5c464&feed=zatU8XEL",
+          "imageUrl": "https://image.simplecastcdn.com/images/c953bee4-0299-4b77-bfc8-c69bedf84d34/b5004cc4-6091-4ff8-af14-beb5b4f00553/3000x3000/blank_3000_x_3000.jpg?aid=rss_feed",
+          "link": "https://www.siriusxm.com/"
+        },
+        {
           "id": "art-474e83a069bf",
           "showId": "true-crime-garage",
           "showName": "True Crime Garage",
@@ -70454,18 +70466,6 @@
           "duration": 3424,
           "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/20b232f5-ee6a-4911-916b-a6b2a7854848/episodes/0762cabf-057e-40f5-91d6-bd5ad6bab871/audio/128/default.mp3?aid=rss_feed&awCollectionId=20b232f5-ee6a-4911-916b-a6b2a7854848&awEpisodeId=0762cabf-057e-40f5-91d6-bd5ad6bab871&feed=zatU8XEL",
           "imageUrl": "https://image.simplecastcdn.com/images/c953bee4-0299-4b77-bfc8-c69bedf84d34/9e8c0281-c9b0-4ce4-8203-590100183419/3000x3000/blank_2500_x_2500_2.jpg?aid=rss_feed",
-          "link": "https://www.siriusxm.com/"
-        },
-        {
-          "id": "art-7db6f3214243",
-          "showId": "true-crime-garage",
-          "showName": "True Crime Garage",
-          "title": "Julie Popovich /// Part 2 /// 948",
-          "description": "Julie Popovich /// Part 2 /// 948 Part 2 of 2 www.TrueCrimeGarage.com The case of Julie Popovich remains a haunting chapter in central Ohio’s criminal history. The murder shocked the region and some believe that the case continues to raise difficult questions about justice, public records, and the rights of people who claim they were wrongfully convicted. Julie Popovich was an aspiring young model from Reynoldsburg, ",
-          "pubDate": "2026-08-12T13:00:00.000Z",
-          "duration": 3351,
-          "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/20b232f5-ee6a-4911-916b-a6b2a7854848/episodes/762f10e3-1b57-43f7-99d2-4d6816e01bd2/audio/128/default.mp3?aid=rss_feed&awCollectionId=20b232f5-ee6a-4911-916b-a6b2a7854848&awEpisodeId=762f10e3-1b57-43f7-99d2-4d6816e01bd2&feed=zatU8XEL",
-          "imageUrl": "https://image.simplecastcdn.com/images/c953bee4-0299-4b77-bfc8-c69bedf84d34/c28c66ba-00a9-4b03-aa74-774f09e33468/3000x3000/blank_2500_x_2500.jpg?aid=rss_feed",
           "link": "https://www.siriusxm.com/"
         }
       ]
@@ -114067,6 +114067,1341 @@
           "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1468/clrtpod.com/m/traffic.megaphone.fm/IMP1912304990.mp3?updated=1775539155",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/9b360d50-5bd5-11ee-a42a-33ef00e1868b/image/66bf7af1554451d38af318007dfb475f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/e9825734-323d-11f1-9679-cfc7929a1db1"
+        }
+      ]
+    },
+    {
+      "id": "rich-dad-radio",
+      "name": "Rich Dad Radio Show",
+      "publisher": "The Rich Dad Media Network",
+      "hosts": "Robert Kiyosaki",
+      "region": "United States",
+      "category": "Investing",
+      "feedUrl": "https://rss.libsyn.com/shows/585625/destinations/5081130.xml",
+      "site": "https://www.richdad.com/radio",
+      "description": "Robert Kiyosaki’s straight-talking advice on investing, personal finance and starting a business.",
+      "episodes": [
+        {
+          "id": "art-f446e246fde3",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Find Opportunities Others Miss",
+          "description": "By the time YOU hear about an opportunity, it's already gone. Robert Kiyosaki reveals how the rich find opportunities hiding inside the problems everyone else ignores.",
+          "pubDate": "2026-11-28T10:00:00.000Z",
+          "duration": 1563,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_-_11.28.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-find-opportunities-others-miss"
+        },
+        {
+          "id": "art-5d8ce0c7898e",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Protect Your Wealth From a Global Financial Crisis",
+          "description": "Understanding how to protect your wealth from a global financial crisis requires more than watching the stock market, following interest rates, or accumulating money in a retirement account. It requires understanding the financial system that supports the value of those assets. What happens when the institutions people trust to protect their money become a source of financial risk? In this encore presentation of The ",
+          "pubDate": "2026-11-25T10:00:00.000Z",
+          "duration": 2550,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_EN_08_-_V2_AUDIO_261124_-_AD_19.21_AD_32.08.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-protect-your-wealth-from-a-global-financial-crisis"
+        },
+        {
+          "id": "art-085e7a1478a6",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "WARNING: Higher Rates Will Wipe Out Millions of Investors — Why It's the Best News YOU'll Hear All Year.",
+          "description": "Higher interest rates are about to wipe out millions of investors. Robert Kiyosaki explains why that could be the best news you'll hear all year. Everyone says rising rates make investing harder. Robert says that's the wrong question. Rates aren't the problem. For some people they are a trap. For others they are the biggest opportunity in years. In this episode, Robert breaks down the difference",
+          "pubDate": "2026-11-21T15:46:00.000Z",
+          "duration": 1490,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_11.21.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/warning-higher-rates-will-wipe-out-millions-of-investors-why-its-the-best-news-youll-hear-all-year"
+        },
+        {
+          "id": "art-30810a59e58d",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why Bitcoin Could Protect Your Wealth From Inflation",
+          "description": "What do Bitcoin and inflation reveal about the future of money—and why does Jeff Booth believe the financial system is working against the very people it should serve? Technology makes products faster, cheaper, and more accessible. A smartphone can replace cameras, calculators, music players, and countless other products that once required separate purchases. Artificial intelligence promises even greater productivity",
+          "pubDate": "2026-11-18T10:00:00.000Z",
+          "duration": 1872,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/261116_EN_7_Jeff_Booth_Audio_only_AD_1415_AD_2236_.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-bitcoin-could-protect-your-wealth-from-inflation"
+        },
+        {
+          "id": "art-f34bcad88ec5",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Homeless at 38. Financially Free 3 Years Later. Here's How.",
+          "description": "In this episode, Robert explains why being broke wasn't failure. It was a test, the same test rich families teach their kids to face, and the one school never gives you. You'll hear the four words his rich dad taught him that kept him in that car, why success can destroy a business faster than failure, and the hidden fear that keeps most people working for a paycheck their entire lives. If you've ever wondered why so",
+          "pubDate": "2026-11-14T10:00:00.000Z",
+          "duration": 1582,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_11.14.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/homeless-at-38-financially-free-3-years-later-heres-how"
+        },
+        {
+          "id": "art-962c7605206e",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Learn From Investment Mistakes and Build Wealth",
+          "description": "Want to learn from investment mistakes instead of letting the fear of failure keep you from building wealth? Most people spend their lives trying to avoid financial mistakes. They follow conventional advice, trust financial experts, and choose what feels safe. But what if avoiding failure is one of the biggest mistakes an investor can make? In this episode of The Rich Dad Show, Robert Kiyosaki, alongside Kim Kiyosaki",
+          "pubDate": "2026-11-11T10:00:00.000Z",
+          "duration": 2111,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_HL-04_Fail_Forward_111026_V2_AUDIO_AD_23.43_AD_30.45.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-learn-from-investment-mistakes-and-build-wealth"
+        },
+        {
+          "id": "art-ce3cac1a5250",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "WARNING: The Collapse Already Started — And How to Get Out",
+          "description": "Working more and still falling behind? That's not bad luck. The next financial collapse isn't coming with sirens and headlines like 2008. It's already here, quietly draining your paycheck through debt, inflation, and minimum payments. In this episode, Robert Kiyosaki reveals what this system is really taking from you (it's not your money) and the one word that tells you which side of the collapse you're on.",
+          "pubDate": "2026-11-07T12:00:00.000Z",
+          "duration": 1612,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_11.07.26_Audio.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/warning-the-collapse-already-started-and-how-to-get-out"
+        },
+        {
+          "id": "art-ad0db7bd92ec",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Grow a Business During an Economic Downturn",
+          "description": "Wondering how to grow a business during an economic downturn when customers are spending less, expenses are rising, and uncertainty makes every decision feel riskier? Most business owners respond to tough economic conditions the same way: They cut spending, reduce expenses, and wait for things to improve. But what if the decisions that seem safest are actually putting their businesses at greater risk? In this encore ",
+          "pubDate": "2026-11-04T10:00:00.000Z",
+          "duration": 1813,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Encore__Vic_Keller_Audio_Only_Ad_14.3524.10.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-grow-a-business-during-an-economic-downturn"
+        },
+        {
+          "id": "art-73dd68e61078",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "If I Had to Start Over From Zero, I'd Learn These 5 Things First",
+          "description": "In this episode of The Rich Dad Radio Show, Robert Kiyosaki breaks down the five money lessons school never taught you. You'll learn the real definition of wealth, why the most popular purchase in America can keep you broke for decades, what's quietly happening to every dollar in your savings account, and how the rich use the one money tool your parents warned you about.",
+          "pubDate": "2026-10-31T10:00:00.000Z",
+          "duration": 1711,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_10.31.26_-_5_things.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/if-i-had-to-start-over-from-zero-id-learn-these-5-things-first"
+        },
+        {
+          "id": "art-92e477b12f7a",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why Robert Kiyosaki Buys Gold and Silver Instead of Saving Dollars",
+          "description": "Understanding why the U.S. dollar is fake money, according to Robert Kiyosaki, starts with a question most people never ask: What makes the money in your wallet valuable? You work for dollars. You save dollars. You trust those dollars to help fund your retirement. But what happens when the currency you're saving continues to lose purchasing power? In this special edition of The Rich Dad Radio Show, Robert Kiyosaki re",
+          "pubDate": "2026-10-28T10:00:00.000Z",
+          "duration": 1995,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-HL-01_261027_-_Real_Money_-_Gold_Silver_and_the_Fake_Dollar_-_V2_AUDIO_AD_16.56_AD_25.04.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-robert-kiyosaki-buys-gold-and-silver-instead-of-saving-dollars"
+        },
+        {
+          "id": "art-e00bb41b2369",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "EXPOSED: The 3-Word Test That Keeps 97% of People Broke — And How to Pass It",
+          "description": "Rich dad asked Robert Kiyosaki to rank three words. 97 out of 100 people rank them the same way, and it's why they never get rich. In 1973, Robert was 25, just home from Vietnam, with $3,000 saved. He asked his rich dad to let him invest alongside him. The answer was \"Not for you.\" Not long after, rich dad asked him to rank three words, and how Robert answered shaped the next twenty years of his life. In this episode",
+          "pubDate": "2026-10-24T10:00:00.000Z",
+          "duration": 1672,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_10.24.26_-_Security_Riches_Comfort.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/exposed-the-3-word-test-that-keeps-97-of-people-broke-and-how-to-pass-it"
+        },
+        {
+          "id": "art-5b5541827445",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How the Financial System Works Against Ordinary Investors",
+          "description": "Understanding how the financial system works is essential for anyone trying to protect their wealth, evaluate investments, and make informed financial decisions. Most people focus on earning money, saving for retirement, and investing in traditional financial products. But few understand how banks create credit, how central banks influence financial markets, or how debt and regulation affect the assets they own. In t",
+          "pubDate": "2026-10-21T10:00:00.000Z",
+          "duration": 2102,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/HL-03_RD_10_19_Audio_Only_ads_8.38_and_24.48.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-the-financial-system-works-against-ordinary-investors"
+        },
+        {
+          "id": "art-fd529688f808",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How the Rich Get Tax-Free Cash Without Selling Anything",
+          "description": "When the poor need money, they sell. When the rich need money, they do something completely different. Here's what YOU were never taught. Most people were trained to liquidate. Need cash? Sell the gold. Sell the stock. Sell the property. Robert Kiyosaki explains why that one habit costs you twice: you lose the asset's protection, and you may hand the government a piece of the gain. Then he shows why the rich borrow i",
+          "pubDate": "2026-10-17T10:00:00.000Z",
+          "duration": 1720,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_10.17.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-the-rich-get-tax-free-cash-without-selling-anything"
+        },
+        {
+          "id": "art-5da1a2c49341",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How Rich Investors Find Opportunities Others Miss",
+          "description": "How do the rich find investment opportunities that most people overlook? According to Robert Kiyosaki, the difference isn't luck. It's financial education, understanding cash flow, knowing how to evaluate risk, and surrounding yourself with people who recognize opportunities others don't. In this episode of The Rich Dad Radio Show, Robert Kiyosaki and Kim Kiyosaki welcome stock market expert Andy Tanner and resource ",
+          "pubDate": "2026-10-14T10:00:00.000Z",
+          "duration": 1867,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_How_to_Profit_from_Real_Estate_Stocks_Green_Investing__V1_AUDIO_AD_16.21._AD_25.15.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-rich-investors-find-opportunities-others-miss"
+        },
+        {
+          "id": "art-a493903f3f5d",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "The 5 Money Moves YOU MUST Make Right Now",
+          "description": "As markets plunged, Robert Kiyosaki and Kim were closing on a 300-unit apartment building in Tulsa for $17 million—while TV experts urged viewers to stay the course. In this episode, Kiyosaki uses that contrast to lay out five money moves: rethink the security of jobs and savings, turn paychecks into assets, distinguish borrowing for cash-flowing investments from borrowing for consumption, and question advice from pe",
+          "pubDate": "2026-10-10T14:33:00.000Z",
+          "duration": 1457,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_10.10.26_-_5_things.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/five-money-movesand-the-beliefs-that-make-them-hard-to-take"
+        },
+        {
+          "id": "art-dbd0836ec69b",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why Financial Education Matters More Than Financial Advice",
+          "description": "Understanding financial education vs financial advice starts with one critical distinction: advice tells you what someone else thinks you should do, while education helps you develop the knowledge to make your own decisions. In this episode of The Rich Dad Radio Show, Robert Kiyosaki and Kim Kiyosaki sit down with Rich Dad advisor Andy Tanner and former Wall Street executive and author Nomi Prins to examine what inve",
+          "pubDate": "2026-10-07T10:00:00.000Z",
+          "duration": 2053,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_The_Real_Truth__Exposing_the_Lies_You_are_Being_Sold_-_V1_AD_14.20_AD_27.48.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-financial-education-matters-more-than-financial-advice"
+        },
+        {
+          "id": "art-3a171efa381d",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "The Case for Real Assets in a Paper-Money World",
+          "description": "In 1971, an ounce of gold cost $35; in this episode, Rich Bontrager and Priority Gold's Michael Klaus compare that with a price of roughly $4,100 and examine what the shift says about the dollar's buying power. They discuss why central banks are adding gold, silver's industrial demand—from solar panels to computer chips—and claims of a multiyear silver supply deficit. Klaus also explains how a precious-metals IRA rol",
+          "pubDate": "2026-10-06T10:00:00.000Z",
+          "duration": 932,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/PGRich_Interview_v1.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/the-case-for-real-assets-in-a-paper-money-world"
+        },
+        {
+          "id": "art-587ec13e2fa2",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Good Debt, Bad Debt, and the Cost of Learning the Difference",
+          "description": "Robert Kiyosaki says his 58-foot sailboat and private jet earn their keep by being rented out—and uses them to explain his provocative claim that more debt can help you escape debt. In this episode, he contrasts loans paid from your own paycheck with borrowing to buy assets whose customers generate the cash to repay them. He also walks through a stock-options example, describes how crypto lending and staking can prod",
+          "pubDate": "2026-10-05T18:26:00.000Z",
+          "duration": 1684,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/October_3rd_-_debt.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/good-debt-bad-debt-and-the-cost-of-learning-the-difference"
+        },
+        {
+          "id": "art-a49332fa7441",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Invest in Real Estate During Uncertain Markets",
+          "description": "Real estate investing during uncertain markets requires investors to understand more than property prices. Market selection, debt, taxes, cash flow, economic trends, and the people on your team can all affect whether an opportunity makes financial sense. In this episode of The Rich Dad Radio Show, Robert Kiyosaki and Kim Kiyosaki join tax strategist Tom Wheelwright and real estate investor Jason Hartman to discuss ho",
+          "pubDate": "2026-09-30T10:00:00.000Z",
+          "duration": 1763,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/The_Great_Wealth_Shortcut_-_audio_only_ad_at_13.13.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-invest-in-real-estate-during-uncertain-markets"
+        },
+        {
+          "id": "art-2fd0c7715d12",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "EXPOSED: The 1965 Coin — And the Sequence That Shows YOU Where Wealth Is Moving Next",
+          "description": "There's a sequence that shows you exactly where wealth moves next — and it starts with a coin the government quietly changed in 1965. Most people never noticed. Robert Kiyosaki breaks down what that coin proves, the 1971 collapse that followed, and the sequence he's used for decades to spot wealth before it moves.",
+          "pubDate": "2026-09-26T10:00:00.000Z",
+          "duration": 1630,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_9.26.26_-_Follow_the_coin.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/exposed-the-1965-coin-and-the-sequence-that-shows-you-where-wealth-is-moving-next"
+        },
+        {
+          "id": "art-9871d63ed3ab",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How the Rich Legally Reduce Taxes and Build Wealth",
+          "description": "Understanding how to legally reduce taxes can change the way you approach investing, business, and wealth building. Robert Kiyosaki and tax expert Tom Wheelwright explain why the tax code doesn't simply collect money—it also contains incentives designed to encourage specific economic activities. In this episode of The Rich Dad Radio Show, Robert sits down with his longtime tax advisor, educator, and mentor Tom Wheelw",
+          "pubDate": "2026-09-23T10:00:00.000Z",
+          "duration": 1873,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_How_to_Build_Massive_Wealth__Pay_No_TaxesLegally_-_V1_AUDIO_-_AD_15.20_AD_25.07.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-the-rich-legally-reduce-taxes-and-build-wealth"
+        },
+        {
+          "id": "art-aabd4108947c",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "\"A World of Too Much Money\" — And the Lie Keeping YOU From It",
+          "description": "\"A world of too much money.\" That's the world Rich Dad said you could choose — and the world most people never find, because of a lie almost nobody questions. Robert Kiyosaki breaks down the Facebook post that went viral overnight: \"You can choose to live in a world of not enough money or a world of too much money. That choice is up to you.\" Behind that quote is a lesson from Robert's own second mentor — his \"other r",
+          "pubDate": "2026-09-19T10:00:00.000Z",
+          "duration": 1566,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rk_PC_Abundance_.9.19.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/a-world-of-too-much-money-and-the-lie-keeping-you-from-it"
+        },
+        {
+          "id": "art-e669b1930c83",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How Real Estate Investors Use Debt to Build Wealth",
+          "description": "Real estate investing with debt can give investors leverage to acquire larger assets, generate cash flow, and build equity—but Robert Kiyosaki argues that debt only becomes a useful financial tool when you understand how to manage it. In this episode of The Rich Dad Radio Show, Robert Kiyosaki sits down with longtime friend and real estate investor Ken McElroy to challenge conventional thinking about debt and explain",
+          "pubDate": "2026-09-16T10:00:00.000Z",
+          "duration": 1305,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/How_I_Use_Debt_to_Get_Rich_-_Robert_Kiyosaki_KenMcElroy_ads_at_10.41_and__15.24_.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-real-estate-investors-use-debt-to-build-wealth"
+        },
+        {
+          "id": "art-5d9e23a8dbbe",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "EXPOSED: The Tax Bill Hiding Inside Your Retirement Account — And How to Get Out",
+          "description": "Most people think their 401(k), mutual fund, bond, or annuity is protecting their retirement. Robert Kiyosaki breaks down why these four \"safe\" products are actually four different versions of the same promise — and what happens when you find out a promise isn't a possession. In this episode: the hidden tax flaw that can charge you on money you never made... why \"diversified\" often means \"de-worsified\"... the real di",
+          "pubDate": "2026-09-12T06:09:00.000Z",
+          "duration": 1527,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_9.11.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/exposed-the-tax-bill-hiding-inside-your-retirement-account-and-how-to-get-out"
+        },
+        {
+          "id": "art-94added2e243",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why Buy Gold and Silver Now? 5 Reasons Investors Should Know",
+          "description": "Why buy gold and silver when investors have stocks, bonds, real estate, and other places to put their money? In this episode of The Rich Dad Radio Show, Robert Kiyosaki and Kim Kiyosaki sit down with legendary natural-resource investor Rick Rule to examine the case for owning precious metals—and why protecting purchasing power has become increasingly important for investors. Rick argues that the case for gold and sil",
+          "pubDate": "2026-09-09T10:00:00.000Z",
+          "duration": 2431,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_5_Reasons_to_Buy_Gold__Silver_NOW_-_260908_-_V1_AUDIO_AD_19.28_AD_33.47.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-buy-gold-and-silver-now-5-reasons-investors-should-know"
+        },
+        {
+          "id": "art-d1710819ff42",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How the Rich Manufacture Luck — And How YOU Can Too",
+          "description": "Robert Kiyosaki lost nearly $1,000,000 in one phone call — and it taught him how the rich actually MANUFACTURE luck instead of waiting for it. In this episode, Robert breaks down why \"bad luck\" is the wrong word for most financial disasters, why two lottery winners ended up broke and even in jail, and the one mental shift — L.U.C.K. — that separates people who build wealth from people who wait for it. If you've ever ",
+          "pubDate": "2026-09-05T06:00:00.000Z",
+          "duration": 1581,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RKPC_09.05.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-the-rich-manufacture-luck-and-how-you-can-too"
+        },
+        {
+          "id": "art-21f8783fe4a0",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How to Avoid the Biggest Real Estate Investing Mistakes",
+          "description": "Real estate investing mistakes can turn an opportunity to build wealth into an expensive financial lesson—especially when investors enter the market chasing fast profits without the education or experience to evaluate a deal. In this episode of The Rich Dad Radio Show, Robert Kiyosaki and Kim Kiyosaki join longtime real estate investors Robert Helms and Russell Gray to expose the side of real estate investing that ge",
+          "pubDate": "2026-09-02T10:00:00.000Z",
+          "duration": 2087,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_How_To_Invest_In_Real_Estate_Without_Making_These_Mistakes_-_Audio_Only_13.34__28.43.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-avoid-the-biggest-real-estate-investing-mistakes"
+        },
+        {
+          "id": "art-f9a75762442e",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "The K-Shaped Economy: Why YOUR Wages Will Never Catch Up",
+          "description": "Robert Kiyosaki explains why the same economy can produce record stock highs and record grocery bills at the exact same time — and why that's not a contradiction, it's a design. There aren't two versions of one economy. There are two separate economies, split down the middle, and most people don't even know which one they're standing in. If your entire financial plan is \"ask for a raise\" or \"wait for a promotion,\" Ro",
+          "pubDate": "2026-08-29T06:00:00.000Z",
+          "duration": 1514,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_08.29.26B.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/the-k-shaped-economy-why-your-wages-will-never-catch-up"
+        },
+        {
+          "id": "art-205182268baf",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How Real Estate Investors Use Tax Laws to Build Wealth",
+          "description": "Real estate tax benefits aren't loopholes—they're incentives written into the tax law to encourage investors to provide housing and put capital to work. In this episode of The Rich Dad Radio Show, Robert and Kim Kiyosaki sit down with tax expert Tom Wheelwright and real estate investor Ken McElroy to explain how sophisticated investors combine real estate, debt, depreciation, cash flow, and professional advice to leg",
+          "pubDate": "2026-08-26T10:00:00.000Z",
+          "duration": 2456,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_Partner_With_The_Government_To_Pay_Zero_Taxes_-_260825_V2_AUDIO_AD_17.12_AD_35.46.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-real-estate-investors-use-tax-laws-to-build-wealth"
+        },
+        {
+          "id": "art-712d4f69e5f7",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "The Only Four Things Worth Investing In",
+          "description": "Robert Kiyosaki says there are only four things on Earth worth putting your money into — and everything else, every mutual fund, every 401(k) you're afraid to open, is just one of those four wearing a different name. In this episode, Robert breaks down all four asset classes and reveals which one Wall Street has spent a century pushing hardest on people like you — and why it's almost never the one that makes anyone r",
+          "pubDate": "2026-08-22T06:00:00.000Z",
+          "duration": 1552,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_8.22.26_-_4_asset_classes.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/the-only-four-things-worth-investing-in"
+        },
+        {
+          "id": "art-fc8f4c3ee508",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How War With Iran Could Send Oil Prices Higher",
+          "description": "The Iran war and oil prices are closely connected because conflict around the Strait of Hormuz can disrupt one of the world's most important energy corridors—and the consequences can spread throughout the global economy. In this episode of The Rich Dad Radio Show, Robert Kiyosaki sits down with retired U.S. Army Colonel Douglas Macgregor to examine the conflict involving Iran from both a geopolitical and investor per",
+          "pubDate": "2026-08-19T10:00:00.000Z",
+          "duration": 1817,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/260818_RichDad_Colonel_Douglas_Macgregor-Audio_Only_Version12.21_and_29.05.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-war-with-iran-could-send-oil-prices-higher"
+        },
+        {
+          "id": "art-f571ae77c061",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Borrow Until You Die: The Wealth Strategy the Banks Hope You Never Learn",
+          "description": "So much of what we were taught to be right YOU... is wrong. Completely wrong. You know savers are losers. But do you know what the rich actually do and, more importantly, why? They buy. Buy more. Keep buying. Today Robert shows us exactly why - and how we can do it in the way that actually builds wealth. Not the way that looks good on paper. The way that sets YOU free.",
+          "pubDate": "2026-08-15T10:00:00.000Z",
+          "duration": 1607,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RKPC_8.15.26_remake.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/borrow-until-you-die-the-wealth-strategy-the-banks-hope-you-never-learn"
+        },
+        {
+          "id": "art-50e7dd8244c6",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why Bitcoin Matters in an Inflationary Economy",
+          "description": "Bitcoin and inflation sit at the center of a much bigger debate about money, technology, debt, and the future of the global economy. In this episode of The Rich Dad Radio Show, Robert Kiyosaki talks with Jeff Booth, entrepreneur and author of The Price of Tomorrow, about why technological progress should make goods and services cheaper—and why many people are experiencing exactly the opposite. Booth argues that techn",
+          "pubDate": "2026-08-12T10:00:00.000Z",
+          "duration": 1899,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/Rich_Dad_-_Why_the_World_Needs_Assets_Such_as_Bitcoin_-__Robert_Kiyosaki_and_Jeff_Booth_-_V2_AUDIO_AD_16.24_AD_24.55.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-bitcoin-matters-in-an-inflationary-economy"
+        },
+        {
+          "id": "art-a974c23f6739",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Why China, India, and Russia Are Buying So Much Silver (And What It Means for YOUR Money)",
+          "description": "In this episode, Robert breaks down why China, India, and Russia are racing to secure silver — and why it has almost nothing to do with jewelry, and everything to do with what each government sees coming. Robert also shares his own price prediction for silver — and the reasoning behind it — plus why he thinks even one silver coin can change how you see money.",
+          "pubDate": "2026-08-08T06:00:00.000Z",
+          "duration": 1904,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_Silver_8.08.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-china-india-and-russia-are-buying-so-much-silver-and-what-it-means-for-your-money"
+        },
+        {
+          "id": "art-1425f5a9e302",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Bitcoin Price Prediction: Why Bitcoin Could Reach $12.5M by 2031",
+          "description": "Bitcoin price prediction has become one of the biggest questions facing investors as governments continue expanding the money supply and inflation reshapes the global economy. In this episode of the Rich Dad Radio Show, Robert Kiyosaki is joined by Robert Breedlove, Anthony Pompliano, and Mark Moss to examine why many Bitcoin advocates believe the world's monetary system is approaching a historic turning point. Toget",
+          "pubDate": "2026-08-05T10:00:00.000Z",
+          "duration": 2101,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RD_Robert_Breedlove_ad_at_14.39_and_25.34.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/bitcoin-price-prediction-why-bitcoin-could-reach-125m-by-2031"
+        },
+        {
+          "id": "art-b0580af8f467",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "How To Convert a Liability Into An Asset In The 2026 Economy",
+          "description": "In this episode, Robert Kiyosaki breaks down why your house, your 401(k), and even the people closest to you might be draining your cash flow instead of building it — and what the 2026 economy is about to do to make that worse. You'll learn the six words that define financial literacy, why your retirement account might be working against you, how family and relationships show up on your financial statement, and why f",
+          "pubDate": "2026-08-01T06:00:00.000Z",
+          "duration": 1355,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/iMovie_RK_PC_08.01.26_Audio.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-to-convert-a-liability-into-an-asset-in-the-2026-economy"
+        }
+      ]
+    },
+    {
+      "id": "warren-buffett-way",
+      "name": "Intelligent Investment Today — The Warren Buffett Way",
+      "publisher": "David Coombs",
+      "hosts": "David Coombs",
+      "region": "United States",
+      "category": "Investing",
+      "feedUrl": "https://rss.buzzsprout.com/2316169.rss",
+      "site": "http://intelligentinvestmenttoday.com",
+      "description": "Value investing in the Warren Buffett tradition: quality companies, patience and long-term compounding.",
+      "episodes": [
+        {
+          "id": "art-ee59e85ca21b",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "When Your Best Investment Becomes Too Big",
+          "description": "What happens when your best investment becomes your biggest risk? In this episode of Intelligent Investment Today , we explore one of the most difficult decisions an investor can face: what to do when a successful investment grows into a very large percentage of your portfolio. David shares a real portfolio dilemma involving a gold-mining services company that has increased roughly four or five times in value and now",
+          "pubDate": "2026-12-01T05:00:00.000Z",
+          "duration": 1272,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19841026-when-your-best-investment-becomes-too-big.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19841026"
+        },
+        {
+          "id": "art-18710d2ff4e4",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Will AI Kill Value Investing?",
+          "description": "Will artificial intelligence eventually become so good at analysing companies that value investing becomes obsolete? AI can read thousands of annual reports, process financial data, build valuation models and identify patterns in seconds. So if machines become dramatically better at analysing investments, why would any bargain still exist? In this episode of Intelligent Investment Today , we explore whether AI really",
+          "pubDate": "2026-11-24T05:00:00.000Z",
+          "duration": 1115,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19815456-will-ai-kill-value-investing.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19815456"
+        },
+        {
+          "id": "art-e5e8fec9f8fe",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Why Losing Money Hurts More Than Making It Feels Good",
+          "description": "In this episode of Intelligent Investment Today , we explore one of the most powerful forces in investing: our natural fear of losing money. Why does losing $50,000 feel so much worse than winning $50,000 feels good? The answer lies in loss aversion — a deeply ingrained psychological bias that can cause investors to make poor decisions at exactly the wrong time. We look at why we become emotionally attached to losses",
+          "pubDate": "2026-11-17T05:00:00.000Z",
+          "duration": 968,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19801704-why-losing-money-hurts-more-than-making-it-feels-good.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19801704"
+        },
+        {
+          "id": "art-5e76ace8b971",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Why Buffett Called Derivatives “Weapons of Mass Destruction\"",
+          "description": "In this episode of Intelligent Investment Today , we explore one of Warren Buffett’s most famous warnings: his description of derivatives as “financial weapons of mass destruction.” But what exactly is a derivative — and why did Buffett view them with such caution? We break down the subject in simple terms, using the example of a wheat farmer and a baker to explain how derivatives can be used sensibly to hedge agains",
+          "pubDate": "2026-11-10T05:00:00.000Z",
+          "duration": 955,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19801696-why-buffett-called-derivatives-weapons-of-mass-destruction.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19801696"
+        },
+        {
+          "id": "art-f6ec5dbbf51e",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Your Caveman Brain vs. The Stock Market",
+          "description": "Our brains were designed for survival—not for investing. In this episode of Intelligent Investment Today , David Coombs explores the fascinating ways our evolutionary instincts can make us terrible investors. Fear of losses, herd behaviour, bias, impatience and overconfidence may have helped our ancestors survive the African savannah, but they can be financially dangerous when applied to the stock market. Drawing on ",
+          "pubDate": "2026-11-03T05:00:00.000Z",
+          "duration": 1094,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19778963-your-caveman-brain-vs-the-stock-market.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19778963"
+        },
+        {
+          "id": "art-f7b1148fea8e",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "What Freakonomics Can Teach Us About Investing: Question Everything",
+          "description": "What can a book about drug dealers, sumo wrestlers, schoolteachers and baby names possibly teach us about value investing? Quite a lot, as it turns out. In this episode of Intelligent Investment Today, David Coombs explores the surprising investment lessons hidden inside Steven Levitt and Stephen Dubner's bestselling book Freakonomics . At the heart of both Freakonomics and the philosophy of Benjamin Graham is a dece",
+          "pubDate": "2026-10-27T05:00:00.000Z",
+          "duration": 964,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19700202-what-freakonomics-can-teach-us-about-investing-question-everything.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19700202"
+        },
+        {
+          "id": "art-1171115a570f",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Twenty Punch Card: Why Buffett Says You Should Invest Less",
+          "description": "What if you only had twenty investment decisions left for the rest of your life? In this episode of Intelligent Investment Today, we explore Warren Buffett's famous Twenty Punch Card analogy and why one of the world's greatest investors believes that doing less can actually lead to better results. Buffett's idea is wonderfully simple: imagine you were given a card with just twenty punches on it. Every time you bought",
+          "pubDate": "2026-10-20T04:00:00.000Z",
+          "duration": 904,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19700194-the-twenty-punch-card-why-buffett-says-you-should-invest-less.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19700194"
+        },
+        {
+          "id": "art-4406c984b176",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Where Are the Customers' Yachts? What Fred Schwed Can Teach Us About Investing",
+          "description": "What can a wonderfully cynical book from 1940 teach us about investing today? In this episode of Intelligent Investment Today , we explore Fred Schwed Jr.'s classic Where Are the Customers' Yachts? —a witty and irreverent look at Wall Street, financial professionals and the remarkable confidence with which people try to predict the future. Schwed's famous question— \"Where are the customers' yachts?\" —becomes a starti",
+          "pubDate": "2026-10-13T04:00:00.000Z",
+          "duration": 780,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19681257-where-are-the-customers-yachts-what-fred-schwed-can-teach-us-about-investing.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19681257"
+        },
+        {
+          "id": "art-675ef1598ff7",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Ferrari, the Electric Car and Mr Market: When Investors Change Their Minds",
+          "description": "What happens when investors suddenly decide they don't like a company's latest product? In this episode of Intelligent Investment Today , David Coombs examines Ferrari's share-price reaction to the unveiling of its first fully electric model, the Luce. Ferrari's Milan-listed shares fell sharply following the launch, raising a fascinating question for value investors: did the underlying value of the business really ch",
+          "pubDate": "2026-10-06T04:00:00.000Z",
+          "duration": 992,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19641500-ferrari-the-electric-car-and-mr-market-when-investors-change-their-minds.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19641500"
+        },
+        {
+          "id": "art-b2acfc7fdf39",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Investor’s Superpower: Admitting “I Don’t Know”",
+          "description": "In this episode of Intelligent Investment Today , we break down one of the most liberating truths in investing: you don’t need to predict the future to succeed. Drawing on the wisdom of Benjamin Graham and Warren Buffett, we explore why forecasts about interest rates, recessions, oil prices, elections and economic trends are so often wrong — even when they come from experts. Instead of trying to outguess the world, w",
+          "pubDate": "2026-09-29T04:00:00.000Z",
+          "duration": 953,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19569907-the-investor-s-superpower-admitting-i-don-t-know.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19569907"
+        },
+        {
+          "id": "art-f76187dc934c",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Warren Buffett's Favourite Retail Business? The Story of Nebraska Furniture Mart",
+          "description": "Why did Warren Buffett buy Nebraska Furniture Mart , and what made Rose Blumkin (Mrs. B) one of the greatest entrepreneurs he ever encountered? In this episode of Intelligent Investment Today , David Coombs explores one of Warren Buffett's most fascinating acquisitions and uncovers the timeless investing lessons hidden inside an apparently ordinary furniture retailer. Starting with just $500 and unable to speak Engli",
+          "pubDate": "2026-09-22T04:00:00.000Z",
+          "duration": 1192,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19563686-warren-buffett-s-favourite-retail-business-the-story-of-nebraska-furniture-mart.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19563686"
+        },
+        {
+          "id": "art-80dbca09a703",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Real Secret of Investing: Doing Less Wrong",
+          "description": "In this episode of Intelligent Investment Today, we explore a deceptively simple insight from Warren Buffett that reshapes how we think about investing: you only have to do a few things right in life, so long as you don’t do too many things wrong. Drawing on the enduring principles of Benjamin Graham, we unpack why successful investing is less about predicting the future and more about protecting yourself from perman",
+          "pubDate": "2026-09-15T04:00:00.000Z",
+          "duration": 909,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19566310-the-real-secret-of-investing-doing-less-wrong.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19566310"
+        },
+        {
+          "id": "art-7f0204c6ce47",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Investing or Speculating? The £750 Lesson",
+          "description": "In this episode of Intelligent Investment Today, we examine one of the most important—and most frequently misunderstood—distinctions in investing: the difference between investment and speculation. Using a personal £750 stake in The New European (now The New World) as a real-world case study, we explore why not every purchase of shares qualifies as an investment in the Benjamin Graham sense. Sometimes, an opportunity",
+          "pubDate": "2026-09-08T04:00:00.000Z",
+          "duration": 755,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19566300-investing-or-speculating-the-750-lesson.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19566300"
+        },
+        {
+          "id": "art-1162d4359224",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Why Warren Buffett Loves Capital-Light Businesses",
+          "description": "Not all profits are created equal. Some businesses generate cash that can be reinvested or returned to shareholders, while others must spend heavily just to maintain their position. In this episode, we explore the concept of capital intensity, why free cash flow matters more than headline earnings, and how capital-light businesses like Coca-Cola have historically been well suited to long-term compounding. You'll also",
+          "pubDate": "2026-09-01T04:00:00.000Z",
+          "duration": 894,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19503129-why-warren-buffett-loves-capital-light-businesses.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19503129"
+        },
+        {
+          "id": "art-b475f854a766",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Why the Crowd Is Usually Wrong | Benjamin Graham's Greatest Investing Lesson",
+          "description": "Why do so many investors follow the crowd—even when history shows that's often the worst thing to do? In this episode of Intelligent Investment Today , David Coombs examines Benjamin Graham's timeless advice on independent thinking and explains why exceptional investment returns require the courage to reach your own conclusions. From Mr Market and intrinsic value to Warren Buffett's disciplined approach, this episode",
+          "pubDate": "2026-08-25T04:00:00.000Z",
+          "duration": 836,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19524594-why-the-crowd-is-usually-wrong-benjamin-graham-s-greatest-investing-lesson.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19524594"
+        },
+        {
+          "id": "art-cb1c4807911e",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Market Cycles and the Investor’s Edge: Why Boom and Bust Never Really Change",
+          "description": "Markets move in cycles — but human behaviour doesn’t. In this episode of Intelligent Investment Today, we explore why periods of boom and bust have repeated throughout financial history with remarkable consistency, despite changing industries, technologies, and narratives. From euphoric speculation to fear-driven sell-offs, we break down the psychological forces that drive market extremes and why they so often lead t",
+          "pubDate": "2026-08-18T04:00:00.000Z",
+          "duration": 1155,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19413271-market-cycles-and-the-investor-s-edge-why-boom-and-bust-never-really-change.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19413271"
+        },
+        {
+          "id": "art-33006bf0944f",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Is Investing Really This Complicated? Or Has It Been Made That Way?",
+          "description": "Investing is often presented as complex, technical, and highly specialised — but is that complexity always necessary? In this episode of Intelligent Investment Today, we examine the gap between genuine financial complexity and the way investing is framed, explained, and sold. While markets themselves involve uncertainty and real analytical challenges, much of long-term investing success can be traced back to surprisi",
+          "pubDate": "2026-08-11T04:00:00.000Z",
+          "duration": 960,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19413267-is-investing-really-this-complicated-or-has-it-been-made-that-way.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19413267"
+        },
+        {
+          "id": "art-1eb92c941766",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Enjoy the Process, Not Just the Profits",
+          "description": "Why do some investors remain passionate about markets for decades, while others become exhausted chasing returns? In this episode of Intelligent Investment Today , we explore an often-overlooked idea: the importance of enjoying the process of investing rather than becoming obsessed with the proceeds. Drawing on the examples of Warren Buffett, Benjamin Graham, Charlie Munger, and Peter Lynch, we examine why curiosity,",
+          "pubDate": "2026-08-04T04:00:00.000Z",
+          "duration": 790,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19360804-enjoy-the-process-not-just-the-profits.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19360804"
+        },
+        {
+          "id": "art-fe4832b0a071",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "AI and the Panic of 1873: What History Teaches Investors",
+          "description": "Artificial intelligence is widely viewed as one of the most transformative technologies of our time. But history reminds us that revolutionary innovations and speculative excess often arrive together. In this episode of Intelligent Investment Today, we explore the remarkable parallels between today's AI boom and the railway mania that preceded the financial crisis of 1873. While the technologies are separated by more",
+          "pubDate": "2026-07-28T04:00:00.000Z",
+          "duration": 1271,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19331865-ai-and-the-panic-of-1873-what-history-teaches-investors.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19331865"
+        },
+        {
+          "id": "art-ae8ba6cfa17a",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "How Investors Quietly Destroy Wealth Through Misjudged Risk",
+          "description": "In this episode of Intelligent Investment Today , we explore one of the most misunderstood concepts in all of investing: risk. Many investors believe risk simply means volatility or short-term price declines. But as Benjamin Graham, Warren Buffett, and Howard Marks have repeatedly argued, true investment risk is far more complex — and often far less visible. We examine: Why volatility is not necessarily the same as r",
+          "pubDate": "2026-07-21T04:00:00.000Z",
+          "duration": 1034,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19273799-how-investors-quietly-destroy-wealth-through-misjudged-risk.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19273799"
+        },
+        {
+          "id": "art-4cd7b15adff2",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Dollar-Cost Averaging: The Simple Strategy That Builds Wealth",
+          "description": "In this episode of Intelligent Investment Today , we explore one of the most practical — and most widely misunderstood — investing strategies: dollar-cost averaging. Rather than attempting to predict market highs and lows, dollar-cost averaging focuses on consistency, discipline, and long-term participation. We examine why this simple approach can help investors manage emotion, reduce the pressure of market timing, a",
+          "pubDate": "2026-07-14T04:00:00.000Z",
+          "duration": 804,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19253471-dollar-cost-averaging-the-simple-strategy-that-builds-wealth.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19253471"
+        },
+        {
+          "id": "art-5489cbc126b6",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Was Peter Lynch Really a Value Investor? | Growth, GARP & Intelligent Investing",
+          "description": "Peter Lynch is often remembered as one of the greatest growth investors of all time — but was he actually a value investor in disguise? In this episode of Intelligent Investment Today , we explore the investing philosophy of Peter Lynch and examine how his approach blended elements of both growth and value investing. From his famous “buy what you know” principle to his use of the PEG ratio and focus on understandable",
+          "pubDate": "2026-07-07T04:00:00.000Z",
+          "duration": 864,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19253450-was-peter-lynch-really-a-value-investor-growth-garp-intelligent-investing.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19253450"
+        },
+        {
+          "id": "art-92def29d435d",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Cash Flow Statement: The Ultimate Test of Business Quality",
+          "description": "In this episode of Intelligent Investment Today , we complete our trilogy of financial statement analysis by exploring the cash flow statement through the lens of Benjamin Graham. Why do experienced investors place so much importance on cash generation? Because while profits can be adjusted and narratives can mislead, cash flow often reveals the underlying economic reality of a business. We examine operating cash flo",
+          "pubDate": "2026-06-30T04:00:00.000Z",
+          "duration": 1012,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19208414-the-cash-flow-statement-the-ultimate-test-of-business-quality.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19208414"
+        },
+        {
+          "id": "art-ac72508e8cca",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Income Statement: Understanding Earning Power",
+          "description": "Benjamin Graham believed that intelligent investing begins with understanding the real economics of a business. In this episode, we explore the income statement and the critical role it plays in determining intrinsic value. From stable earnings and operating margins to interest coverage and accounting scepticism, we examine how Graham-style investors separate durable businesses from temporary success stories. A discu",
+          "pubDate": "2026-06-23T04:00:00.000Z",
+          "duration": 994,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19202908-the-income-statement-understanding-earning-power.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19202908"
+        },
+        {
+          "id": "art-e18d46a56b8c",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Balance Sheet: Where Intelligent Investing Begins",
+          "description": "In this episode of Intelligent Investment Today , we return to the foundations of classic value investing and explore the discipline Benjamin Graham considered essential: balance sheet analysis . While modern markets obsess over stories, growth narratives, and technological excitement, Graham insisted that intelligent investing begins with something far more concrete — financial reality . Drawing directly from Graham",
+          "pubDate": "2026-06-16T04:00:00.000Z",
+          "duration": 948,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19182400-the-balance-sheet-where-intelligent-investing-begins.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19182400"
+        },
+        {
+          "id": "art-c59fa852ad1f",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Are Bonds Really Safe? Understanding Credit Risk and Yield",
+          "description": "In this episode of Intelligent Investment Today , we take a deep dive into the world of bonds and fixed income investing — and explore why Benjamin Graham believed many investors misunderstood the risks involved. While bonds are often presented as “safe” investments, the reality is far more complex. We examine the critical differences between government bonds, corporate bonds, secured debt, unsecured debt, senior deb",
+          "pubDate": "2026-06-09T04:00:00.000Z",
+          "duration": 1145,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19169693-are-bonds-really-safe-understanding-credit-risk-and-yield.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19169693"
+        },
+        {
+          "id": "art-90a4b6137398",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Subtle Art of Ignoring the Noise",
+          "description": "What can a mindset book teach us about investing? In this episode of Intelligent Investment Today , David Coombs explores the surprising connection between The Subtle Art of Not Giving a F*ck and the principles of value investing. From ignoring short-term market noise to staying disciplined during volatility, this episode examines how selective focus, emotional control, personal responsibility, and long-term thinking",
+          "pubDate": "2026-06-02T04:00:00.000Z",
+          "duration": 823,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19139552-the-subtle-art-of-ignoring-the-noise.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19139552"
+        },
+        {
+          "id": "art-16246400610b",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "“One Step Away from Poverty” — A Warren Buffett Warning",
+          "description": "In this episode of Intelligent Investment Today , we explore a powerful and often overlooked idea attributed to Warren Buffett: “If your salary is your only income, you are only one step away from poverty.” At first glance, the statement may seem extreme. But as we unpack it, a deeper message emerges — one about financial vulnerability, behavioural habits, and the true foundations of long-term wealth. This episode ex",
+          "pubDate": "2026-05-26T04:00:00.000Z",
+          "duration": 751,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19082349-one-step-away-from-poverty-a-warren-buffett-warning.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19082349"
+        },
+        {
+          "id": "art-b9f6a63d6e49",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Growth, Quality, and Compounding: The Fisher Framework",
+          "description": "In this episode of Intelligent Investment Today , we explore Common Stocks and Uncommon Profits by Philip Fisher — a book that takes investing beyond the numbers and into the heart of the business itself. While traditional value investing, as taught by Benjamin Graham, focuses on valuation and margin of safety, Fisher introduces a different perspective: the importance of business quality, long-term growth, and except",
+          "pubDate": "2026-05-19T04:00:00.000Z",
+          "duration": 790,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19089545-growth-quality-and-compounding-the-fisher-framework.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19089545"
+        },
+        {
+          "id": "art-eacf2388c7ae",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Coca-Cola: A Great Business, But Is It a Great Investment?",
+          "description": "In this episode of Intelligent Investment Today , we analyse The Coca-Cola Company through the lens of value investing. Often regarded as one of the most recognisable and durable businesses in the world, Coca-Cola offers a powerful case study in simplicity, brand strength, and competitive advantage. But as every disciplined investor knows, a great business is not always a great investment. Drawing on principles popul",
+          "pubDate": "2026-05-12T04:00:00.000Z",
+          "duration": 870,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19013348-coca-cola-a-great-business-but-is-it-a-great-investment.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19013348"
+        },
+        {
+          "id": "art-eeefc3f3d537",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Before Berkshire: The Early Decisions That Shaped Warren Buffett",
+          "description": "In this episode of Intelligent Investment Today , we explore the early life and formative experiences of Warren Buffett — one of the most influential investors in history. From his childhood fascination with numbers and small entrepreneurial ventures in Omaha, to his first lessons in the stock market and the pivotal influence of Benjamin Graham, Buffett’s journey is a masterclass in the development of disciplined, lo",
+          "pubDate": "2026-05-05T04:00:00.000Z",
+          "duration": 904,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/19026321-before-berkshire-the-early-decisions-that-shaped-warren-buffett.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-19026321"
+        },
+        {
+          "id": "art-cdc4e04db3c2",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Moustache Test: What Graham Teaches Us About Judging Management",
+          "description": "In this episode of Intelligent Investment Today , we explore a subtle but critical question for investors: how much should we trust management? Drawing on the insights of Benjamin Graham, the father of value investing, we examine why even the most disciplined investors must be cautious when evaluating the people running a business. From Graham’s famous “moustache” anecdote to the challenges of assessing leadership fr",
+          "pubDate": "2026-04-28T04:00:00.000Z",
+          "duration": 807,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/18977462-the-moustache-test-what-graham-teaches-us-about-judging-management.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-18977462"
+        },
+        {
+          "id": "art-ae77871180f1",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Beyond The Intelligent Investor: Storage and Stability Explained",
+          "description": "In this episode of Intelligent Investment Today , we take a deeper dive into one of the most overlooked works by Benjamin Graham — Storage and Stability. While Graham is best known for The Intelligent Investor and Security Analysis , this lesser-known book reveals a broader and more ambitious side of his thinking—one focused not just on investing, but on economic stability itself . We explore Graham’s concept of “sto",
+          "pubDate": "2026-04-24T04:00:00.000Z",
+          "duration": 955,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/18982588-beyond-the-intelligent-investor-storage-and-stability-explained.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-18982588"
+        },
+        {
+          "id": "art-ff7dabb2e7e9",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "The Illusion of Safety: Why Cash Isn’t Risk-Free",
+          "description": "When markets turn volatile, many investors do the same thing: sell, step back, and move into cash. It feels safe. It feels smart. But what if that instinct is quietly working against you? In this episode, we unpack the rush to cash during times of crisis — and reveal the less visible risks that come with it, including inflation, missed opportunities, and long-term wealth erosion. A must-listen for anyone looking to t",
+          "pubDate": "2026-04-17T04:00:00.000Z",
+          "duration": 796,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/18944563-the-illusion-of-safety-why-cash-isn-t-risk-free.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-18944563"
+        },
+        {
+          "id": "art-6ae44d4b8224",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Charlie Munger’s $100,000 Rule: Why Your First Investment Milestone Is the Hardest",
+          "description": "Why did Charlie Munger say the first $100,000 is the hardest to earn—and what does that mean for your investing journey? In this episode of Intelligent Investment Today , we break down one of the most powerful (and often misunderstood) ideas in value investing. Alongside insights from Warren Buffett’s long-time partner, we explore why the early stages of building wealth feel slow—and why that’s completely normal. You",
+          "pubDate": "2026-04-10T04:00:00.000Z",
+          "duration": 772,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/18913613-charlie-munger-s-100-000-rule-why-your-first-investment-milestone-is-the-hardest.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-18913613"
+        },
+        {
+          "id": "art-364c3a59e21d",
+          "showId": "warren-buffett-way",
+          "showName": "Intelligent Investment Today — The Warren Buffett Way",
+          "title": "Would Benjamin Graham Invest in Bitcoin? Value Investing vs Cryptocurrency",
+          "description": "Would the father of value investing ever buy Bitcoin? In this episode of Intelligent Investment Today , we explore how the principles of legendary investor Benjamin Graham might apply to the modern world of cryptocurrency. Long before digital assets existed, Graham established the foundations of value investing , teaching investors to focus on intrinsic value, thorough analysis, and the famous concept of the margin o",
+          "pubDate": "2026-04-03T04:00:00.000Z",
+          "duration": 917,
+          "audioUrl": "https://www.buzzsprout.com/2316169/episodes/18845185-would-benjamin-graham-invest-in-bitcoin-value-investing-vs-cryptocurrency.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/q7juqk31l4xgj0hv8uowpwmb5fkj?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-18845185"
+        }
+      ]
+    },
+    {
+      "id": "warren-buffett-on-demand",
+      "name": "Warren Buffett On Demand",
+      "publisher": "NetMakers",
+      "hosts": "Warren Buffett archive",
+      "region": "United States",
+      "category": "Investing",
+      "feedUrl": "https://www.spreaker.com/show/4975011/episodes/feed",
+      "site": "https://www.spreaker.com/podcast/warren-buffett-on-demand--4975011",
+      "description": "An archive of Warren Buffett’s letters, speeches and investing wisdom, with 350+ episodes.",
+      "episodes": [
+        {
+          "id": "art-be8d63e63206",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "086. Warren Buffett shares his secrets to success",
+          "description": "",
+          "pubDate": "2021-09-23T09:55:10.000Z",
+          "duration": 100,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007643/086_warren_buffett_shares_his_secrets_to_success.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e0123d4c9cbab4f0ec4040ad4ab504f4.jpg",
+          "link": "https://www.spreaker.com/episode/086-warren-buffett-shares-his-secrets-to-success--46007643"
+        },
+        {
+          "id": "art-7c88d55e3225",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "087. The question Warren Buffett would ask presidential candidates",
+          "description": "",
+          "pubDate": "2021-09-22T09:55:16.000Z",
+          "duration": 245,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007644/087_the_question_warren_buffett_would_ask_presidential_candidates.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/dfede6910c6d2d64c23a1838962f2d51.jpg",
+          "link": "https://www.spreaker.com/episode/087-the-question-warren-buffett-would-ask-presidential-candidates--46007644"
+        },
+        {
+          "id": "art-1fa50520470f",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "088. Warren Buffett admits he paid too much for Kraft",
+          "description": "",
+          "pubDate": "2021-09-21T09:55:06.000Z",
+          "duration": 209,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007645/088_warren_buffett_admits_he_paid_too_much_for_kraft.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a3f5568063aa933cf896261128b001ed.jpg",
+          "link": "https://www.spreaker.com/episode/088-warren-buffett-admits-he-paid-too-much-for-kraft--46007645"
+        },
+        {
+          "id": "art-e5ab6c906058",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "089. Warren Bufffett says, 'Buybacks make sense'",
+          "description": "",
+          "pubDate": "2021-09-20T09:55:05.000Z",
+          "duration": 127,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007646/089_warren_bufffett_says_buybacks_make_sense.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/386bc1115574b28111e79b8d6e45ac84.jpg",
+          "link": "https://www.spreaker.com/episode/089-warren-bufffett-says-buybacks-make-sense--46007646"
+        },
+        {
+          "id": "art-25d429dace77",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "095. Warren Buffett on health care It's a big problem to change",
+          "description": "",
+          "pubDate": "2021-09-19T09:50:11.000Z",
+          "duration": 321,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007647/095_warren_buffett_on_health_care_it_s_a_big_problem_to_change.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6a9b362534030f1a336b087bc54dad60.jpg",
+          "link": "https://www.spreaker.com/episode/095-warren-buffett-on-health-care-it-s-a-big-problem-to-change--46007647"
+        },
+        {
+          "id": "art-a697b96d9188",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "092. Why Warren Buffett says the newspaper business is 'toast'",
+          "description": "",
+          "pubDate": "2021-09-18T09:50:15.000Z",
+          "duration": 132,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007648/092_why_warren_buffett_says_the_newspaper_business_is_toast.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b36a3ca28299f8d7984b6a56943c6362.jpg",
+          "link": "https://www.spreaker.com/episode/092-why-warren-buffett-says-the-newspaper-business-is-toast--46007648"
+        },
+        {
+          "id": "art-26f5dc103e17",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "091. Warren Buffett says, 'Earned income credit is the best way to put money in people's pockets'",
+          "description": "",
+          "pubDate": "2021-09-17T09:50:08.000Z",
+          "duration": 161,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007649/091_warren_buffett_says_earned_income_credit_is_the_best_way_to_put_money_in_people_s_pockets.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e5519dba16cd471f02f4eac42d24f191.jpg",
+          "link": "https://www.spreaker.com/episode/091-warren-buffett-says-earned-income-credit-is-the-best-way-to-put-money-in-people-s-pockets--46007649"
+        },
+        {
+          "id": "art-f4e9e6fe5e77",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "094. Warren Buffett says the economy has 'slowed down'",
+          "description": "",
+          "pubDate": "2021-09-16T09:50:03.000Z",
+          "duration": 204,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007650/094_warren_buffett_says_the_economy_has_slowed_down.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/31916c6ed5b7f278412b5992dfe63a55.jpg",
+          "link": "https://www.spreaker.com/episode/094-warren-buffett-says-the-economy-has-slowed-down--46007650"
+        },
+        {
+          "id": "art-6bd24ba04d60",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "096. Warren Buffett talks fixing health care, Jamie Dimon and Jeff Bezos",
+          "description": "",
+          "pubDate": "2021-09-15T09:50:07.000Z",
+          "duration": 315,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137230/096_warren_buffett_talks_fixing_health_care_jamie_dimon_and_jeff_bezos.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eae052a1cac5022cb01d1639d795191a.jpg",
+          "link": "https://www.spreaker.com/episode/096-warren-buffett-talks-fixing-health-care-jamie-dimon-and-jeff-bezos--46137230"
+        },
+        {
+          "id": "art-91c891f5fae2",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "097. Buffett on China 'You can be competitors without being enemies'",
+          "description": "",
+          "pubDate": "2021-09-14T09:50:15.000Z",
+          "duration": 608,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137231/097_buffett_on_china_you_can_be_competitors_without_being_enemies.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/41260dd07730288c3e7c69a484ef6d93.jpg",
+          "link": "https://www.spreaker.com/episode/097-buffett-on-china-you-can-be-competitors-without-being-enemies--46137231"
+        },
+        {
+          "id": "art-51aa8e3293e2",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "099. Warren Buffett talks health care",
+          "description": "",
+          "pubDate": "2021-09-13T09:50:11.000Z",
+          "duration": 51,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137232/099_warren_buffett_talks_health_care.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fad0b9d56722ce21c248fd61bfd73614.jpg",
+          "link": "https://www.spreaker.com/episode/099-warren-buffett-talks-health-care--46137232"
+        },
+        {
+          "id": "art-3ffb87e71f25",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "100. Buffett 'Everything in valuation gets back to interest rates'",
+          "description": "",
+          "pubDate": "2021-09-11T09:50:05.000Z",
+          "duration": 70,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137234/100_buffett_everything_in_valuation_gets_back_to_interest_rates.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1ef14d24998aa43e816a4b9ba5e86bf2.jpg",
+          "link": "https://www.spreaker.com/episode/100-buffett-everything-in-valuation-gets-back-to-interest-rates--46137234"
+        },
+        {
+          "id": "art-08970dd7d4c8",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "095. Warren Buffett on health care It's a big problem to change",
+          "description": "",
+          "pubDate": "2021-09-10T09:50:14.000Z",
+          "duration": 321,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137235/095_warren_buffett_on_health_care_it_s_a_big_problem_to_change.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6a9b362534030f1a336b087bc54dad60.jpg",
+          "link": "https://www.spreaker.com/episode/095-warren-buffett-on-health-care-it-s-a-big-problem-to-change--46137235"
+        },
+        {
+          "id": "art-09e84c9cd003",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "1995 Berkshire Hathaway Annual Meeting Warren Buffett Charlie Munger FULL Q&A",
+          "description": "",
+          "pubDate": "2021-09-09T09:50:15.000Z",
+          "duration": 8305,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137282/1995_berkshire_hathaway_annual_meeting_warren_buffett_charlie_munger_full_q_a.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c37fc77db518106ac6371414bb32ba13.jpg",
+          "link": "https://www.spreaker.com/episode/1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a--46137282"
+        },
+        {
+          "id": "art-eec3e4c11264",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "America should stand for more than just wealth, says Warren Buffett",
+          "description": "",
+          "pubDate": "2021-09-08T09:50:10.000Z",
+          "duration": 760,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137283/america_should_stand_for_more_than_just_wealth_says_warren_buffett.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/88727d6e21bdb2957a8341b07f6547a9.jpg",
+          "link": "https://www.spreaker.com/episode/america-should-stand-for-more-than-just-wealth-says-warren-buffett--46137283"
+        },
+        {
+          "id": "art-34257c34b112",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "099. Warren Buffett talks health care",
+          "description": "",
+          "pubDate": "2021-09-07T09:50:06.000Z",
+          "duration": 51,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137284/099_warren_buffett_talks_health_care.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fad0b9d56722ce21c248fd61bfd73614.jpg",
+          "link": "https://www.spreaker.com/episode/099-warren-buffett-talks-health-care--46137284"
+        },
+        {
+          "id": "art-a68ee63a1df5",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "100. Buffett 'Everything in valuation gets back to interest rates'",
+          "description": "",
+          "pubDate": "2021-09-06T09:45:03.000Z",
+          "duration": 70,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137285/100_buffett_everything_in_valuation_gets_back_to_interest_rates.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1ef14d24998aa43e816a4b9ba5e86bf2.jpg",
+          "link": "https://www.spreaker.com/episode/100-buffett-everything-in-valuation-gets-back-to-interest-rates--46137285"
+        },
+        {
+          "id": "art-44fddbc69f83",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "A Conversation With Warren Buffett (Extended) Forbes",
+          "description": "",
+          "pubDate": "2021-09-05T09:45:16.000Z",
+          "duration": 2160,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137287/a_conversation_with_warren_buffett_extended_forbes.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8acd199b3c0ca753b9956f1d83ca40b4.jpg",
+          "link": "https://www.spreaker.com/episode/a-conversation-with-warren-buffett-extended-forbes--46137287"
+        },
+        {
+          "id": "art-a16192ca70e7",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "Best Warren Buffett speech",
+          "description": "",
+          "pubDate": "2021-09-04T09:45:16.000Z",
+          "duration": 4781,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137288/best_warren_buffett_speech.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5139d693b5baac94b7d7d1f41375649b.jpg",
+          "link": "https://www.spreaker.com/episode/best-warren-buffett-speech--46137288"
+        },
+        {
+          "id": "art-d99e7fc41ca8",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "An Hour with Warren Buffett Charlie Rose",
+          "description": "",
+          "pubDate": "2021-09-03T09:45:03.000Z",
+          "duration": 3079,
+          "audioUrl": "https://api.spreaker.com/download/episode/46137289/an_hour_with_warren_buffett_charlie_rose.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7a4ef7db02aedebbe1de880993c7ca8d.jpg",
+          "link": "https://www.spreaker.com/episode/an-hour-with-warren-buffett-charlie-rose--46137289"
+        },
+        {
+          "id": "art-399b0d55e8f2",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "Bill Gates & Warren Buffett interviewed by Charlie Rose",
+          "description": "",
+          "pubDate": "2021-09-02T09:45:13.000Z",
+          "duration": 4409,
+          "audioUrl": "https://api.spreaker.com/download/episode/46146596/bill_gates_warren_buffett_interviewed_by_charlie_rose.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7145994a3de3e0b6f23e20916fdbe902.jpg",
+          "link": "https://www.spreaker.com/episode/bill-gates-warren-buffett-interviewed-by-charlie-rose--46146596"
+        },
+        {
+          "id": "art-ab3e1aba1800",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "An Hour with Warren Buffett Charlie Rose",
+          "description": "",
+          "pubDate": "2021-09-01T09:45:02.000Z",
+          "duration": 3079,
+          "audioUrl": "https://api.spreaker.com/download/episode/46146597/an_hour_with_warren_buffett_charlie_rose.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7a4ef7db02aedebbe1de880993c7ca8d.jpg",
+          "link": "https://www.spreaker.com/episode/an-hour-with-warren-buffett-charlie-rose--46146597"
+        },
+        {
+          "id": "art-d8819f884cf4",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "A Conversation With Warren Buffett (Extended) Forbes",
+          "description": "",
+          "pubDate": "2021-08-31T09:45:18.000Z",
+          "duration": 2160,
+          "audioUrl": "https://api.spreaker.com/download/episode/46146598/a_conversation_with_warren_buffett_extended_forbes.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8acd199b3c0ca753b9956f1d83ca40b4.jpg",
+          "link": "https://www.spreaker.com/episode/a-conversation-with-warren-buffett-extended-forbes--46146598"
+        },
+        {
+          "id": "art-b83415c3aeb5",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "Best Warren Buffett speech",
+          "description": "",
+          "pubDate": "2021-08-30T09:45:03.000Z",
+          "duration": 4781,
+          "audioUrl": "https://api.spreaker.com/download/episode/46146599/best_warren_buffett_speech.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5139d693b5baac94b7d7d1f41375649b.jpg",
+          "link": "https://www.spreaker.com/episode/best-warren-buffett-speech--46146599"
+        },
+        {
+          "id": "art-064d05a6e08d",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "090. Warren Buffett 'In ten years banks will be worth more money'",
+          "description": "",
+          "pubDate": "2021-08-30T04:35:10.000Z",
+          "duration": 193,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007651/090_warren_buffett_in_ten_years_banks_will_be_worth_more_money.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/432e1f7c58aef97ac8088707ed15a066.jpg",
+          "link": "https://www.spreaker.com/episode/090-warren-buffett-in-ten-years-banks-will-be-worth-more-money--46007651"
+        },
+        {
+          "id": "art-d4030a4d13dc",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "America should stand for more than just wealth, says Warren Buffett",
+          "description": "",
+          "pubDate": "2021-08-29T09:45:18.000Z",
+          "duration": 760,
+          "audioUrl": "https://api.spreaker.com/download/episode/46146600/america_should_stand_for_more_than_just_wealth_says_warren_buffett.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/88727d6e21bdb2957a8341b07f6547a9.jpg",
+          "link": "https://www.spreaker.com/episode/america-should-stand-for-more-than-just-wealth-says-warren-buffett--46146600"
+        },
+        {
+          "id": "art-b8d5273f77da",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "093. Warren Buffett 'There ought to be a reason' for higher education",
+          "description": "",
+          "pubDate": "2021-08-29T04:35:12.000Z",
+          "duration": 88,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007652/093_warren_buffett_there_ought_to_be_a_reason_for_higher_education.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/66ae67346a893b80adb7a331b80bca66.jpg",
+          "link": "https://www.spreaker.com/episode/093-warren-buffett-there-ought-to-be-a-reason-for-higher-education--46007652"
+        },
+        {
+          "id": "art-32a8dfa3d521",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "097. Buffett on China 'You can be competitors without being enemies'",
+          "description": "",
+          "pubDate": "2021-08-28T04:35:09.000Z",
+          "duration": 608,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007656/097_buffett_on_china_you_can_be_competitors_without_being_enemies.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/41260dd07730288c3e7c69a484ef6d93.jpg",
+          "link": "https://www.spreaker.com/episode/097-buffett-on-china-you-can-be-competitors-without-being-enemies--46007656"
+        },
+        {
+          "id": "art-12bbf385718f",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "096. Warren Buffett talks fixing health care, Jamie Dimon and Jeff Bezos",
+          "description": "",
+          "pubDate": "2021-08-27T04:35:15.000Z",
+          "duration": 315,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007657/096_warren_buffett_talks_fixing_health_care_jamie_dimon_and_jeff_bezos.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eae052a1cac5022cb01d1639d795191a.jpg",
+          "link": "https://www.spreaker.com/episode/096-warren-buffett-talks-fixing-health-care-jamie-dimon-and-jeff-bezos--46007657"
+        },
+        {
+          "id": "art-630f85c8030c",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "099. Warren Buffett talks health care",
+          "description": "",
+          "pubDate": "2021-08-25T04:35:09.000Z",
+          "duration": 51,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007659/099_warren_buffett_talks_health_care.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fad0b9d56722ce21c248fd61bfd73614.jpg",
+          "link": "https://www.spreaker.com/episode/099-warren-buffett-talks-health-care--46007659"
+        },
+        {
+          "id": "art-de6af49c8ac7",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "1995 Berkshire Hathaway Annual Meeting Warren Buffett Charlie Munger FULL Q&A",
+          "description": "",
+          "pubDate": "2021-08-24T04:35:11.000Z",
+          "duration": 8305,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007660/1995_berkshire_hathaway_annual_meeting_warren_buffett_charlie_munger_full_q_a.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c37fc77db518106ac6371414bb32ba13.jpg",
+          "link": "https://www.spreaker.com/episode/1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a--46007660"
+        },
+        {
+          "id": "art-d5df627a04c5",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "America should stand for more than just wealth, says Warren Buffett",
+          "description": "",
+          "pubDate": "2021-08-23T04:35:13.000Z",
+          "duration": 760,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007661/america_should_stand_for_more_than_just_wealth_says_warren_buffett.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/88727d6e21bdb2957a8341b07f6547a9.jpg",
+          "link": "https://www.spreaker.com/episode/america-should-stand-for-more-than-just-wealth-says-warren-buffett--46007661"
+        },
+        {
+          "id": "art-e963c506a56b",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "Charlie Munger's advice on investing and life choices that make a person wealthy",
+          "description": "",
+          "pubDate": "2021-08-22T04:35:05.000Z",
+          "duration": 2502,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007662/charlie_munger_s_advice_on_investing_and_life_choices_that_make_a_person_wealthy.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d5c4bd87ec2e25218bc2a78bddcc2585.jpg",
+          "link": "https://www.spreaker.com/episode/charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy--46007662"
+        },
+        {
+          "id": "art-c8205942a563",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "A Conversation With Warren Buffett (Extended) Forbes",
+          "description": "",
+          "pubDate": "2021-08-21T04:30:10.000Z",
+          "duration": 2160,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007663/a_conversation_with_warren_buffett_extended_forbes.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8acd199b3c0ca753b9956f1d83ca40b4.jpg",
+          "link": "https://www.spreaker.com/episode/a-conversation-with-warren-buffett-extended-forbes--46007663"
+        },
+        {
+          "id": "art-25bde670fdde",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "100. Buffett 'Everything in valuation gets back to interest rates'",
+          "description": "",
+          "pubDate": "2021-08-20T04:30:08.000Z",
+          "duration": 70,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007664/100_buffett_everything_in_valuation_gets_back_to_interest_rates.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1ef14d24998aa43e816a4b9ba5e86bf2.jpg",
+          "link": "https://www.spreaker.com/episode/100-buffett-everything-in-valuation-gets-back-to-interest-rates--46007664"
+        },
+        {
+          "id": "art-5f427d61b35f",
+          "showId": "warren-buffett-on-demand",
+          "showName": "Warren Buffett On Demand",
+          "title": "Dan Gilbert interviews Warren Buffett",
+          "description": "",
+          "pubDate": "2021-08-19T04:30:19.000Z",
+          "duration": 1647,
+          "audioUrl": "https://api.spreaker.com/download/episode/46007665/dan_gilbert_interviews_warren_buffett.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/87d99c5b3e086a0c96c3b545c372967b.jpg",
+          "link": "https://www.spreaker.com/episode/dan-gilbert-interviews-warren-buffett--46007665"
         }
       ]
     }
