@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:08:34.438Z",
+  "updatedAt": "2026-12-02T03:24:30.234Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1520,6 +1520,71 @@
       "id": "wellness-process",
       "name": "The Wellness Process",
       "feedUrl": "https://rss.art19.com/the-wellness-process"
+    },
+    {
+      "id": "rest-is-history",
+      "name": "The Rest Is History",
+      "feedUrl": "https://feeds.megaphone.fm/GLT4787413333"
+    },
+    {
+      "id": "rest-is-classified",
+      "name": "The Rest Is Classified",
+      "feedUrl": "https://feeds.megaphone.fm/therestisclassified"
+    },
+    {
+      "id": "dan-snow-history-hit",
+      "name": "Dan Snow’s History Hit",
+      "feedUrl": "https://access.acast.com/rss/c939f8d1-c4bc-478e-8bb9-e5343f9a7ab5"
+    },
+    {
+      "id": "the-ancients",
+      "name": "The Ancients",
+      "feedUrl": "https://access.acast.com/rss/f2925f7a-eb08-471a-9958-387cb5ee6353"
+    },
+    {
+      "id": "stuff-you-missed-history",
+      "name": "Stuff You Missed in History Class",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/fb626e1f-112c-4246-a40d-ae2701747e7d/podcast.rss"
+    },
+    {
+      "id": "american-history-tellers",
+      "name": "American History Tellers",
+      "feedUrl": "https://rss.art19.com/american-history-tellers"
+    },
+    {
+      "id": "hardcore-history",
+      "name": "Dan Carlin’s Hardcore History",
+      "feedUrl": "https://feeds.feedburner.com/dancarlin/history?format=xml"
+    },
+    {
+      "id": "no-jumper",
+      "name": "No Jumper",
+      "feedUrl": "https://feeds.megaphone.fm/NJP4856622419"
+    },
+    {
+      "id": "plug-talk",
+      "name": "Plug Talk with Adam22 and Lena The Plug",
+      "feedUrl": "https://www.spreaker.com/show/5781677/episodes/feed"
+    },
+    {
+      "id": "drink-champs",
+      "name": "Drink Champs",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/9ff2dac3-12fd-4561-b512-ae33005f64f5/df6d181a-09ea-4bf2-adc6-ae33005f650d/podcast.rss"
+    },
+    {
+      "id": "joe-budden",
+      "name": "The Joe Budden Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/128607/destinations/2422538.xml"
+    },
+    {
+      "id": "million-dollaz",
+      "name": "Million Dollaz Worth Of Game",
+      "feedUrl": "https://mcsorleys.barstoolsports.com/feed/million-dollaz-worth-of-game"
+    },
+    {
+      "id": "breakfast-club",
+      "name": "The Breakfast Club",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss"
     }
   ]
 }
