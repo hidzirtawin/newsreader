@@ -5527,7 +5527,7 @@ function renderRadioView() {
       </div>
       ${playing
         ? '<span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>'
-        : station.playlistId ? '<span class="station-live">Playlist</span>' : '<span class="station-live">Live</span>'}
+        : station.playlistId ? '<span class="station-live">Playlist</span>' : station.videoId ? '<span class="station-live">Video</span>' : '<span class="station-live">Live</span>'}
     </div>`;
   };
 
@@ -6149,6 +6149,16 @@ function togglePlayback() {
 }
 
 function playStation(station) {
+  if (station.videoId) {
+    if (state.playlistStationId === station.id && state.videoOpen) {
+      closeVideo();
+      return;
+    }
+    state.playlistStationId = station.id;
+    updatePlayingCards();
+    openVideo({ title: station.name, source: `${station.region} · YouTube`, videoId: station.videoId, video: true });
+    return;
+  }
   if (station.playlistId) {
     if (state.playlistStationId === station.id && state.videoOpen) {
       closeVideo();

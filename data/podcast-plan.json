@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:50:20.428Z",
+  "updatedAt": "2026-12-02T07:24:26.812Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1660,6 +1660,31 @@
       "id": "ted-worklife",
       "name": "WorkLife with Molly Graham",
       "feedUrl": "https://feeds.acast.com/public/shows/67585d9cc705e441796ddaf6"
+    },
+    {
+      "id": "rialto-report",
+      "name": "The Rialto Report",
+      "feedUrl": "https://www.therialtoreport.com/feed/podcast/"
+    },
+    {
+      "id": "pillow-talks",
+      "name": "Pillow Talks",
+      "feedUrl": "https://feeds.megaphone.fm/QCD3576983375"
+    },
+    {
+      "id": "black-widow-podcast",
+      "name": "Black Widow Podcast",
+      "feedUrl": "https://www.spreaker.com/show/3614545/episodes/feed"
+    },
+    {
+      "id": "whisper-room-confessions",
+      "name": "The Whisper Room Confessions",
+      "feedUrl": "https://www.spreaker.com/show/7044304/episodes/feed"
+    },
+    {
+      "id": "mamak-sessions",
+      "name": "Mamak Sessions",
+      "feedUrl": "https://feed.podbean.com/jinnyboy/feed.xml"
     }
   ]
 }
