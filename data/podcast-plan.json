@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:24:30.505Z",
+  "updatedAt": "2026-12-02T00:47:43.561Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1325,6 +1325,81 @@
       "id": "hamish-andy",
       "name": "Hamish & Andy",
       "feedUrl": "https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/0786e9ff-0519-43d3-a0cd-aa4c0176ad25/2bf97b40-59cd-424a-ba35-aa4c0176ad25/podcast.rss"
+    },
+    {
+      "id": "running-channel",
+      "name": "The Running Channel Podcast",
+      "feedUrl": "https://feeds.captivate.fm/runningchannel/"
+    },
+    {
+      "id": "strength-running",
+      "name": "The Strength Running Podcast",
+      "feedUrl": "https://rss.pdrl.fm/cd67bb/strengthrunning.libsyn.com/rss"
+    },
+    {
+      "id": "coach-bennett",
+      "name": "Coach Bennett’s Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/2203409.rss"
+    },
+    {
+      "id": "ali-on-the-run",
+      "name": "Ali on the Run Show",
+      "feedUrl": "https://rss.libsyn.com/shows/115830/destinations/659520.xml"
+    },
+    {
+      "id": "mind-pump",
+      "name": "Mind Pump: Raw Fitness Truth",
+      "feedUrl": "https://mindpump.libsyn.com/rss"
+    },
+    {
+      "id": "rich-roll",
+      "name": "The Rich Roll Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/the-rich-roll-podcast"
+    },
+    {
+      "id": "zoe-science-nutrition",
+      "name": "ZOE Science & Nutrition",
+      "feedUrl": "https://feeds.megaphone.fm/ZOELIMITED9301524082"
+    },
+    {
+      "id": "proof-simon-hill",
+      "name": "The Proof with Simon Hill",
+      "feedUrl": "https://feeds.megaphone.fm/IHINL7082362864"
+    },
+    {
+      "id": "peter-attia-drive",
+      "name": "The Peter Attia Drive",
+      "feedUrl": "https://rss.libsyn.com/shows/121729/destinations/713489.xml"
+    },
+    {
+      "id": "dr-hyman-show",
+      "name": "The Dr. Hyman Show",
+      "feedUrl": "https://feeds.megaphone.fm/thedoctorsfarmacy"
+    },
+    {
+      "id": "nutrition-facts-greger",
+      "name": "Nutrition Facts with Dr. Greger",
+      "feedUrl": "https://nutritionfacts.org/audio/feed/podcast/"
+    },
+    {
+      "id": "mayo-clinic-talks",
+      "name": "Mayo Clinic Talks",
+      "feedUrl": "https://feed.podbean.com/mayoclinictalks/feed.xml"
+    },
+    {
+      "id": "curbsiders",
+      "name": "The Curbsiders Internal Medicine Podcast",
+      "feedUrl": "https://audioboom.com/channels/5034728.rss"
+    },
+    {
+      "id": "real-health-weight-loss",
+      "name": "Real Health and Weight Loss Podcast",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/34440717-39e0-4c28-917a-ab9600268644/92e2997d-4748-4bfa-a558-ac700051e4a3/fd9a6afd-8919-4cd8-ac92-ac70005562f3/podcast.rss"
+    },
+    {
+      "id": "half-size-me",
+      "name": "Half Size Me",
+      "feedUrl": "https://feeds.podcastmirror.com/half-size-me"
     }
   ]
 }
