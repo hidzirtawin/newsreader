@@ -546,9 +546,9 @@ async function runCrawl(env, { includePodcasts = true } = {}) {
   if (!edition || !Object.keys(edition).length) {
     edition = (await seedEdition(env)) || {};
   }
+  const topicById = new Map((plan.topics || []).map((topic) => [topic.id, topic]));
   pruneEditionFreshness(edition, topicById);
 
-  const topicById = new Map((plan.topics || []).map((topic) => [topic.id, topic]));
   const feedById = new Map(plan.feeds.map((feed) => [feed.id, feed]));
   const topicsByFeed = new Map();
   for (const topic of plan.topics || []) {
