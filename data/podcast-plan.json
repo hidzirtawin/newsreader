@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:47:43.561Z",
+  "updatedAt": "2026-12-02T00:58:09.914Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1400,6 +1400,41 @@
       "id": "half-size-me",
       "name": "Half Size Me",
       "feedUrl": "https://feeds.podcastmirror.com/half-size-me"
+    },
+    {
+      "id": "freakonomics-radio",
+      "name": "Freakonomics Radio",
+      "feedUrl": "https://feeds.simplecast.com/Y8lFbOT4"
+    },
+    {
+      "id": "forward-guidance",
+      "name": "Forward Guidance",
+      "feedUrl": "https://feeds.megaphone.fm/forwardguidance"
+    },
+    {
+      "id": "macro-voices",
+      "name": "Macro Voices",
+      "feedUrl": "https://feed.podbean.com/macrovoices/feed.xml"
+    },
+    {
+      "id": "market-huddle",
+      "name": "The Market Huddle",
+      "feedUrl": "https://markethuddle.com/feed/podcast/"
+    },
+    {
+      "id": "excess-returns",
+      "name": "Excess Returns",
+      "feedUrl": "https://anchor.fm/s/9a1dfac/podcast/rss"
+    },
+    {
+      "id": "goldman-exchanges",
+      "name": "Goldman Sachs Exchanges",
+      "feedUrl": "https://feeds.megaphone.fm/GLD9218176758"
+    },
+    {
+      "id": "top-traders-unplugged",
+      "name": "Top Traders Unplugged",
+      "feedUrl": "https://feeds.captivate.fm/top-traders-unplugged/"
     }
   ]
 }

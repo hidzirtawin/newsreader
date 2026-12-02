@@ -871,22 +871,40 @@ async function refreshTopicsOnly(topicIds) {
   await writeCrawlPlan();
 }
 
-async function refreshPodcastsOnly() {
+async function refreshPodcastsOnly(onlyIds = null) {
+  const previous = JSON.parse(await readFile(path.join(DATA, 'podcasts.json'), 'utf8').catch(() => '{}'));
+  const previousById = new Map((previous.shows || []).map((show) => [show.id, show]));
+  const only = onlyIds?.length ? new Set(onlyIds) : null;
   const shows = [];
   for (const show of PODCAST_SHOWS) {
-    try {
-      const response = await fetch(show.feedUrl, {
-        headers: { 'User-Agent': USER_AGENT, Accept: '*/*' },
-        signal: AbortSignal.timeout(45000),
-        redirect: 'follow',
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const episodes = parsePodcastFeed(await response.text(), show);
+    if (only && !only.has(show.id)) {
+      shows.push(previousById.get(show.id) || { ...show, episodes: [] });
+      continue;
+    }
+    let episodes = null;
+    let lastError = null;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        const response = await fetch(show.feedUrl, {
+          headers: { 'User-Agent': attempt === 0 ? USER_AGENT : 'Mozilla/5.0', Accept: '*/*' },
+          signal: AbortSignal.timeout(60000),
+          redirect: 'follow',
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        episodes = parsePodcastFeed(await response.text(), show);
+        break;
+      } catch (error) {
+        lastError = error;
+        if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 2500));
+      }
+    }
+    if (episodes) {
       shows.push({ ...show, episodes });
       console.log(`${show.name}: ${episodes.length} episodes`);
-    } catch (error) {
-      console.warn(`${show.name} podcast failed: ${error?.message || error}`);
-      shows.push({ ...show, episodes: [] });
+    } else {
+      const prior = previousById.get(show.id)?.episodes || [];
+      console.warn(`${show.name} podcast failed: ${lastError?.message || lastError}; keeping ${prior.length} previous episodes`);
+      shows.push({ ...show, episodes: prior });
     }
   }
   await writeJson(path.join(DATA, 'podcasts.json'), { updatedAt: new Date().toISOString(), shows });
@@ -905,6 +923,12 @@ async function main() {
   if (topicsArg) {
     const ids = topicsArg.split('=')[1].split(',').map((id) => id.trim()).filter(Boolean);
     await refreshTopicsOnly(ids);
+    return;
+  }
+  const podcastsArg = process.argv.find((arg) => arg.startsWith('--podcasts-only='));
+  if (podcastsArg) {
+    const ids = podcastsArg.split('=')[1].split(',').map((id) => id.trim()).filter(Boolean);
+    await refreshPodcastsOnly(ids);
     return;
   }
   if (process.argv.includes('--podcasts-only')) {
