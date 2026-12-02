@@ -273,6 +273,7 @@ const els = {
   dockRate: $('#dockRate'),
   dockVolume: $('#dockVolume'),
   dockCloseBtn: $('#dockCloseBtn'),
+  dockBookmarkBtn: $('#dockBookmarkBtn'),
 };
 
 const state = {
@@ -322,6 +323,12 @@ const state = {
   podcastShowId: '',
   podcastFilter: 'all',
   podcastUpdatedAt: '',
+  audiobooks: [],
+  audiobookBookId: '',
+  audiobookLoading: false,
+  audiobookError: '',
+  audiobookPlaying: null,
+  audiobookMarks: [],
   podcastLoading: false,
   podcastError: '',
   podcastRequest: 0,
@@ -3256,7 +3263,7 @@ const NAV_CATEGORIES = [
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
-  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'radio'] },
+  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'audiobooks', 'radio'] },
 ];
 
 function navVisibleTopics() {
@@ -4107,7 +4114,7 @@ function updateTopicHeader(topic) {
     els.countryLayoutBtn.textContent = state.countryLayout === 'list' ? 'Magazine view' : 'Headlines';
     els.countryLayoutBtn.title = state.countryLayout === 'list' ? 'Switch to the magazine grid' : 'Switch to the NoWall-style headline list';
   }
-  const listen = topic.type === 'radio' || topic.type === 'podcasts' || topic.type === 'livetv';
+  const listen = topic.type === 'radio' || topic.type === 'podcasts' || topic.type === 'livetv' || topic.type === 'audiobooks';
   els.editorialActions.hidden = listen;
   renderHealthNav(topic);
   const active = els.topicsBar.querySelector('.nav-topic.active, .nav-category.active');
@@ -4875,6 +4882,11 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
     loadPodcasts({ force: forceLive });
     return;
   }
+  if (topic.type === 'audiobooks') {
+    state.listenMode = 'audiobooks';
+    renderAudiobooksView();
+    return;
+  }
   state.listenMode = '';
 
   const cached = readLiveCache(topic.id);
@@ -5091,6 +5103,10 @@ function refreshCurrentTopic(force = true) {
   }
   if (state.listenMode === 'podcasts') {
     fetchPodcastShowLive(selectedPodcastShow(), { force: true });
+    return;
+  }
+  if (state.listenMode === 'audiobooks') {
+    loadAudiobooksData(true).then(() => renderAudiobooksView());
     return;
   }
   const topic = getTopic(state.topicId);
@@ -5752,6 +5768,253 @@ async function loadPodcasts({ force = false } = {}) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Audiobooks                                                          */
+/* ------------------------------------------------------------------ */
+
+const AUDIOBOOK_PROGRESS_KEY = 'newsreader_audiobook_progress_v1';
+const AUDIOBOOK_MARKS_KEY = 'newsreader_audiobook_marks_v1';
+
+function readAudiobookProgress() {
+  try {
+    const value = JSON.parse(safeGet(AUDIOBOOK_PROGRESS_KEY) || '{}');
+    return value && typeof value === 'object' ? value : {};
+  } catch { return {}; }
+}
+
+function readAudiobookMarks() {
+  try {
+    const value = JSON.parse(safeGet(AUDIOBOOK_MARKS_KEY) || '[]');
+    return Array.isArray(value) ? value : [];
+  } catch { return []; }
+}
+
+function writeAudiobookMarks(marks) {
+  state.audiobookMarks = marks.slice(0, 100);
+  safeSet(AUDIOBOOK_MARKS_KEY, JSON.stringify(state.audiobookMarks));
+}
+
+function selectedAudiobook() {
+  return state.audiobooks.find((book) => book.id === state.audiobookBookId) || state.audiobooks[0] || null;
+}
+
+function audiobookChapterLabel(section, index) {
+  return section?.title || `Chapter ${index + 1}`;
+}
+
+function isAudiobookChapterPlaying(sectionId) {
+  return state.player.type === 'audiobook' && state.player.id === sectionId && state.player.playing;
+}
+
+async function loadAudiobooksData(force = false) {
+  if (state.audiobookLoading) return;
+  if (state.audiobooks.length && !force) return;
+  state.audiobookLoading = true;
+  state.audiobookError = '';
+  try {
+    const response = await fetch(`./data/audiobooks.json?ts=${Date.now()}`, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    state.audiobooks = Array.isArray(data?.books) ? data.books : [];
+    if (!state.audiobooks.length) throw new Error('No audiobooks available.');
+    if (!state.audiobooks.some((book) => book.id === state.audiobookBookId)) {
+      const saved = safeGet('newsreader_audiobook_book');
+      state.audiobookBookId = state.audiobooks.some((book) => book.id === saved) ? saved : state.audiobooks[0].id;
+    }
+  } catch (error) {
+    state.audiobookError = error?.message || 'Audiobooks could not be loaded.';
+  } finally {
+    state.audiobookLoading = false;
+  }
+}
+
+function playAudiobookChapter(bookId, index, { position = 0 } = {}) {
+  const book = state.audiobooks.find((item) => item.id === bookId);
+  if (!book) return null;
+  const section = book.sections?.[Number(index)];
+  if (!section) return null;
+  state.audiobookBookId = book.id;
+  safeSet('newsreader_audiobook_book', book.id);
+  if (state.player.type === 'audiobook' && state.player.id === section.id) {
+    togglePlayback();
+    return { book, section, index: Number(index) };
+  }
+  state.audiobookPlaying = { bookId: book.id, chapterIndex: Number(index), sectionId: section.id };
+  startPlayback({
+    type: 'audiobook',
+    id: section.id,
+    title: audiobookChapterLabel(section, Number(index)),
+    kicker: `${book.title} · ${book.author}`,
+    source: section.url,
+    artwork: book.cover || '',
+    startAt: Number(position) || 0,
+  });
+  if (state.listenMode === 'audiobooks') renderAudiobooksView();
+  return { book, section, index: Number(index) };
+}
+
+function saveAudiobookPosition(force = false) {
+  if (state.player.type !== 'audiobook' || !state.audiobookPlaying) return;
+  const duration = els.audioPlayer.duration;
+  if (!Number.isFinite(duration) || duration <= 0) return;
+  const now = Date.now();
+  if (!force && now - Number(state.audiobookSavedAt || 0) < 5000) return;
+  state.audiobookSavedAt = now;
+  const progress = readAudiobookProgress();
+  progress[state.audiobookPlaying.bookId] = {
+    sectionId: state.audiobookPlaying.sectionId,
+    chapterIndex: state.audiobookPlaying.chapterIndex,
+    position: els.audioPlayer.currentTime || 0,
+    duration,
+    updatedAt: now,
+  };
+  safeSet(AUDIOBOOK_PROGRESS_KEY, JSON.stringify(progress));
+}
+
+function addAudiobookMark() {
+  if (state.player.type !== 'audiobook' || !state.audiobookPlaying) {
+    showToast('Play a chapter first, then bookmark the spot.');
+    return;
+  }
+  const book = state.audiobooks.find((item) => item.id === state.audiobookPlaying.bookId);
+  const section = book?.sections?.[state.audiobookPlaying.chapterIndex];
+  if (!book || !section) return;
+  const position = els.audioPlayer.currentTime || 0;
+  const mark = {
+    id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    bookId: book.id,
+    bookTitle: book.title,
+    author: book.author,
+    sectionId: section.id,
+    sectionTitle: audiobookChapterLabel(section, state.audiobookPlaying.chapterIndex),
+    chapterIndex: state.audiobookPlaying.chapterIndex,
+    position,
+    duration: Number.isFinite(els.audioPlayer.duration) ? els.audioPlayer.duration : 0,
+    createdAt: Date.now(),
+  };
+  writeAudiobookMarks([mark, ...readAudiobookMarks()]);
+  if (state.listenMode === 'audiobooks') renderAudiobooksView();
+  showToast(`Bookmarked ${mark.sectionTitle} at ${clock(position)}`);
+}
+
+function resumeAudiobookMark(markId) {
+  const mark = readAudiobookMarks().find((item) => item.id === markId);
+  if (!mark) return;
+  playAudiobookChapter(mark.bookId, mark.chapterIndex, { position: mark.position });
+  if (state.listenMode === 'audiobooks') renderAudiobooksView();
+}
+
+function renderAudiobooksView() {
+  if (els.marketPanel) els.marketPanel.hidden = true;
+  state.listenMode = 'audiobooks';
+  hideFeedStates();
+  setRefreshSpinning(false);
+  els.feedList.hidden = false;
+  els.feedSourcesDetails.hidden = true;
+  els.editorialActions.hidden = true;
+
+  if (state.audiobookLoading || (!state.audiobooks.length && !state.audiobookError)) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Audiobooks</span>
+      <h2>AUDIOBOOKS</h2>
+      <p>Free public-domain audiobooks, read by volunteers and streamed online.</p>
+      <div class="listen-empty">Loading audiobooks…</div>
+    </div></div>`;
+    if (!state.audiobookLoading) loadAudiobooksData().then(() => { if (state.listenMode === 'audiobooks') renderAudiobooksView(); });
+    return;
+  }
+
+  if (state.audiobookError) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Audiobooks</span>
+      <h2>AUDIOBOOKS</h2>
+      <div class="listen-empty">${esc(state.audiobookError)}<br><button type="button" class="form-btn" data-retry-audiobooks style="margin-top:10px;">Try again</button></div>
+    </div></div>`;
+    return;
+  }
+
+  const book = selectedAudiobook();
+  if (!book) return;
+  state.audiobookBookId = book.id;
+  const progress = readAudiobookProgress()[book.id];
+  const progressSection = progress ? book.sections[progress.chapterIndex] : null;
+  state.audiobookMarks = readAudiobookMarks();
+  const marks = state.audiobookMarks;
+  const options = state.audiobooks.map((item) => (
+    `<option value="${esc(item.id)}"${item.id === book.id ? ' selected' : ''}>${esc(item.title)} — ${esc(item.author)}</option>`
+  )).join('');
+  const chapters = book.sections.map((section, index) => {
+    const playing = isAudiobookChapterPlaying(section.id);
+    return `<article class="episode-card audiobook-chapter${playing ? ' playing' : ''}" data-audiobook-chapter="${esc(book.id)}|${index}">
+      <div class="episode-thumb-wrap">
+        <span class="episode-thumb-fallback" aria-hidden="true">${esc(initialFor(book.title))}</span>
+        ${book.cover ? `<img class="episode-thumb" src="${esc(book.cover)}" alt="" loading="lazy" decoding="async">` : ''}
+      </div>
+      <div class="episode-body">
+        <h3 class="episode-title">${index + 1}. ${esc(audiobookChapterLabel(section, index))}</h3>
+        <div class="episode-meta">
+          <span>${esc(book.author)}</span>
+          ${shortDuration(section.duration) ? `<span aria-hidden="true">·</span><span>${esc(shortDuration(section.duration))}</span>` : ''}
+        </div>
+      </div>
+      <button type="button" class="episode-play" data-audiobook-play="${esc(book.id)}|${index}" aria-label="${playing ? 'Pause' : 'Play'} ${esc(audiobookChapterLabel(section, index))}">
+        ${playerIcon(playing)}
+      </button>
+    </article>`;
+  }).join('');
+
+  const marksMarkup = marks.length ? `<div class="audiobook-marks">${marks.map((mark) => `
+    <div class="audiobook-mark">
+      <div class="audiobook-mark-body">
+        <span class="audiobook-mark-title">${esc(mark.sectionTitle)}</span>
+        <span class="audiobook-mark-meta">${esc(mark.bookTitle)} · ${clock(mark.position)}${mark.duration ? ` / ${clock(mark.duration)}` : ''}</span>
+      </div>
+      <button type="button" class="form-btn" data-audiobook-resume="${esc(mark.id)}">Resume</button>
+      <button type="button" class="library-delete-btn" data-audiobook-delete-mark="${esc(mark.id)}" aria-label="Delete bookmark">Delete</button>
+    </div>`).join('')}</div>` : '<p class="listen-empty">No bookmarks yet. Play a chapter and press Bookmark this spot.</p>';
+
+  const bookmarkDisabled = state.player.type !== 'audiobook';
+
+  els.feedList.innerHTML = `<div class="listen-view">
+    <div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Audiobooks · Free public-domain recordings</span>
+      <h2>AUDIOBOOKS</h2>
+      <p>Stream complete audiobooks from LibriVox. Your chapter and position are saved automatically, and you can bookmark any moment.</p>
+      <div class="podcast-picker">
+        <label class="podcast-picker-label" for="audiobookSelect">Choose an audiobook</label>
+        <select id="audiobookSelect" class="podcast-select" data-audiobook-select aria-label="Choose an audiobook">
+          ${options}
+        </select>
+      </div>
+      <div class="audiobook-feature">
+        <div class="audiobook-cover">${book.cover ? `<img src="${esc(book.cover)}" alt="" loading="lazy" decoding="async">` : `<span>${esc(initialFor(book.title))}</span>`}</div>
+        <div class="audiobook-feature-body">
+          <h3>${esc(book.title)}</h3>
+          <p class="audiobook-author">${esc(book.author)}${book.totalTime ? ` · ${esc(book.totalTime)}` : ''} · ${book.sections.length} chapters</p>
+          <p class="audiobook-description">${esc(book.description || '')}</p>
+          <div class="audiobook-actions">
+            ${progressSection ? `<button type="button" class="form-btn form-btn-primary" data-audiobook-continue="${esc(book.id)}">Continue ${esc(audiobookChapterLabel(progressSection, progress.chapterIndex))} · ${clock(progress.position)}</button>` : ''}
+            <button type="button" class="form-btn" data-audiobook-mark="1"${bookmarkDisabled ? ' disabled title="Play a chapter first"' : ''}>Bookmark this spot</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="listen-section-head">
+      <h3 class="listen-section-title">Saved spots</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      ${marks.length ? `<span class="count-badge">${marks.length}</span>` : ''}
+    </div>
+    ${marksMarkup}
+    <div class="listen-section-head">
+      <h3 class="listen-section-title">Chapters</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      <span class="count-badge">${book.sections.length}</span>
+    </div>
+    <div class="podcast-list">${chapters}</div>
+  </div>`;
+  setStatus(`${book.title} · ${book.sections.length} chapters`);
+}
+
+/* ------------------------------------------------------------------ */
 /* Audio player                                                        */
 /* ------------------------------------------------------------------ */
 
@@ -5789,8 +6052,22 @@ function updatePlayingCards() {
     const button = card.querySelector('[data-play-episode]');
     if (button) {
       button.innerHTML = playerIcon(playing);
-      const episode = state.podcastEpisodes.find((item) => item.id === card.dataset.episodeId);
+        const episode = state.podcastEpisodes.find((item) => item.id === card.dataset.episodeId);
       button.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} ${episode?.title || 'episode'}`);
+    }
+  });
+
+  $$('[data-audiobook-chapter]', els.feedList).forEach((card) => {
+    const [bookId, indexRaw] = String(card.dataset.audiobookChapter || '').split('|');
+    const book = state.audiobooks.find((item) => item.id === bookId);
+    const section = book?.sections?.[Number(indexRaw)];
+    if (!section) return;
+    const playing = isAudiobookChapterPlaying(section.id);
+    card.classList.toggle('playing', playing);
+    const button = card.querySelector('[data-audiobook-play]');
+    if (button) {
+      button.innerHTML = playerIcon(playing);
+      button.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} ${audiobookChapterLabel(section, Number(indexRaw))}`);
     }
   });
 }
@@ -5815,8 +6092,10 @@ function showDock() {
   els.dockRate.hidden = radio;
   els.dockPrevBtn.hidden = false;
   els.dockNextBtn.hidden = false;
-  els.dockPrevBtn.setAttribute('aria-label', radio ? 'Previous station' : 'Previous episode');
-  els.dockNextBtn.setAttribute('aria-label', radio ? 'Next station' : 'Next episode');
+  const audiobook = state.player.type === 'audiobook';
+  els.dockPrevBtn.setAttribute('aria-label', radio ? 'Previous station' : audiobook ? 'Previous chapter' : 'Previous episode');
+  els.dockNextBtn.setAttribute('aria-label', radio ? 'Next station' : audiobook ? 'Next chapter' : 'Next episode');
+  if (els.dockBookmarkBtn) els.dockBookmarkBtn.hidden = !audiobook;
   updateDockControls();
 }
 
@@ -5833,7 +6112,7 @@ function closeAudioDock() {
   updateMediaSessionPlayback('none');
 }
 
-function startPlayback({ type, id, title, kicker, source, artwork = '' }) {
+function startPlayback({ type, id, title, kicker, source, artwork = '', startAt = 0 }) {
   if (state.listeningActive) stopReaderSpeech();
   suppressAudioError = true;
   els.audioPlayer.pause();
@@ -5846,6 +6125,11 @@ function startPlayback({ type, id, title, kicker, source, artwork = '' }) {
   els.dockDuration.textContent = '0:00';
   showDock();
   updatePlaybackMediaSession({ type, title, kicker, artwork });
+  if (Number(startAt) > 1) {
+    els.audioPlayer.addEventListener('loadedmetadata', () => {
+      try { els.audioPlayer.currentTime = Number(startAt); } catch { /* seeking is optional */ }
+    }, { once: true });
+  }
   els.audioPlayer.load();
   els.audioPlayer.play().catch(() => {
     state.player.playing = false;
@@ -5977,6 +6261,20 @@ function adjacentEpisode(direction, { wrap = true } = {}) {
   return list[index] || null;
 }
 
+function adjacentAudiobookChapter(direction) {
+  if (state.player.type !== 'audiobook' || !state.audiobookPlaying) return null;
+  const book = state.audiobooks.find((item) => item.id === state.audiobookPlaying.bookId);
+  if (!book) return null;
+  const index = Number(state.audiobookPlaying.chapterIndex) + direction;
+  if (index < 0 || index >= book.sections.length) return null;
+  return { book, index, section: book.sections[index] };
+}
+
+function stepAudiobookChapter(direction) {
+  const next = adjacentAudiobookChapter(direction);
+  if (next) playAudiobookChapter(next.book.id, next.index);
+}
+
 function nextPodcastEpisode({ auto = false } = {}) {
   if (state.player.type !== 'podcast') return;
   const episode = adjacentEpisode(1, { wrap: !auto });
@@ -6009,6 +6307,10 @@ function stepPlayback(direction) {
   if (state.player.type === 'podcast') {
     if (direction > 0) nextPodcastEpisode();
     else previousPodcastEpisode();
+    return;
+  }
+  if (state.player.type === 'audiobook') {
+    stepAudiobookChapter(direction);
     return;
   }
   if (state.player.type === 'radio') {
@@ -6087,16 +6389,23 @@ els.audioPlayer.addEventListener('ended', () => {
       if (state.player.type === 'podcast' && !state.player.playing) nextPodcastEpisode({ auto: true });
     }, 900);
   }
+  if (state.player.type === 'audiobook' && adjacentAudiobookChapter(1)) {
+    saveAudiobookPosition(true);
+    setTimeout(() => {
+      if (state.player.type === 'audiobook' && !state.player.playing) stepAudiobookChapter(1);
+    }, 900);
+  }
 });
 
 els.audioPlayer.addEventListener('timeupdate', () => {
-  if (state.player.type !== 'podcast') return;
+  if (state.player.type !== 'podcast' && state.player.type !== 'audiobook') return;
   const duration = els.audioPlayer.duration;
   if (!Number.isFinite(duration) || duration <= 0) return;
   els.dockCurrentTime.textContent = clock(els.audioPlayer.currentTime);
   els.dockDuration.textContent = clock(duration);
   els.dockSeek.value = String((els.audioPlayer.currentTime / duration) * 100);
   updateMediaSessionPosition();
+  if (state.player.type === 'audiobook') saveAudiobookPosition();
 });
 
 els.audioPlayer.addEventListener('loadedmetadata', () => {
@@ -6143,6 +6452,7 @@ els.dockVolume.addEventListener('input', () => {
 });
 
 els.dockCloseBtn.addEventListener('click', closeAudioDock);
+els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
 els.feedList.addEventListener('click', (event) => {
   const groupEl = event.target.closest('[data-podcast-group]');
@@ -6164,6 +6474,48 @@ els.feedList.addEventListener('click', (event) => {
   }
   if (event.target.closest('[data-retry-podcasts]')) {
     fetchPodcastShowLive(selectedPodcastShow(), { force: true });
+    return;
+  }
+  if (event.target.closest('[data-retry-audiobooks]')) {
+    state.audiobooks = [];
+    state.audiobookError = '';
+    renderAudiobooksView();
+    return;
+  }
+  const audiobookPlay = event.target.closest('[data-audiobook-play]');
+  if (audiobookPlay) {
+    const [bookId, index] = String(audiobookPlay.dataset.audiobookPlay || '').split('|');
+    playAudiobookChapter(bookId, Number(index));
+    return;
+  }
+  const audiobookChapter = event.target.closest('[data-audiobook-chapter]');
+  if (audiobookChapter) {
+    const [bookId, index] = String(audiobookChapter.dataset.audiobookChapter || '').split('|');
+    playAudiobookChapter(bookId, Number(index));
+    return;
+  }
+  const audiobookContinue = event.target.closest('[data-audiobook-continue]');
+  if (audiobookContinue) {
+    const book = state.audiobooks.find((item) => item.id === audiobookContinue.dataset.audiobookContinue);
+    const progress = book ? readAudiobookProgress()[book.id] : null;
+    if (book && progress) playAudiobookChapter(book.id, progress.chapterIndex, { position: progress.position });
+    return;
+  }
+  if (event.target.closest('[data-audiobook-mark]')) {
+    addAudiobookMark();
+    return;
+  }
+  const audiobookResume = event.target.closest('[data-audiobook-resume]');
+  if (audiobookResume) {
+    resumeAudiobookMark(audiobookResume.dataset.audiobookResume);
+    return;
+  }
+  const audiobookDelete = event.target.closest('[data-audiobook-delete-mark]');
+  if (audiobookDelete) {
+    writeAudiobookMarks(readAudiobookMarks().filter((mark) => mark.id !== audiobookDelete.dataset.audiobookDeleteMark));
+    renderAudiobooksView();
+    showToast('Bookmark removed.');
+    return;
   }
 });
 
@@ -6176,6 +6528,13 @@ els.feedList.addEventListener('change', (event) => {
   const groupSelect = event.target.closest('[data-podcast-group-select]');
   if (groupSelect) {
     applyPodcastGroup(groupSelect.value);
+    return;
+  }
+  const audiobookSelect = event.target.closest('[data-audiobook-select]');
+  if (audiobookSelect) {
+    state.audiobookBookId = audiobookSelect.value;
+    safeSet('newsreader_audiobook_book', state.audiobookBookId);
+    renderAudiobooksView();
     return;
   }
   const fishingSelect = event.target.closest('#fishingSpotSelect');

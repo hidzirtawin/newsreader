@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v161';
+const VERSION = 'newsreader-v162';
 const SHELL = [
   './',
   './index.html',
@@ -300,7 +300,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (/\/data\/(news|podcasts|live)\.json$/.test(url.pathname)) {
+  if (/\/data\/(news|podcasts|live|audiobooks)\.json$/.test(url.pathname)) {
     event.respondWith(networkFirst(request));
     return;
   }

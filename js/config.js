@@ -1136,6 +1136,16 @@ const LIVE_TV_TOPIC = {
 };
 TOPICS.splice(videoWorldIndex === -1 ? TOPICS.length : videoWorldIndex + 1, 0, LIVE_TV_TOPIC);
 
+const AUDIOBOOKS_TOPIC = {
+  id: 'audiobooks',
+  label: 'AUDIOBOOKS',
+  title: 'Audiobooks',
+  type: 'audiobooks',
+  feeds: [],
+};
+const podcastTopicIndex = TOPICS.findIndex((topic) => topic.id === 'podcasts');
+TOPICS.splice(podcastTopicIndex === -1 ? TOPICS.length : podcastTopicIndex + 1, 0, AUDIOBOOKS_TOPIC);
+
 const COMEDY_TOPIC = {
   id: 'comedy',
   label: 'COMEDY',
@@ -5647,6 +5657,61 @@ export const PODCAST_SHOWS = [
     site: 'https://www.iheart.com/podcast/1119-the-breakfast-club-62747823/',
     description: 'The daily hip-hop and culture conversation from Charlamagne, DJ Envy and Jess.',
   },
+  {
+    id: 'fall-of-civilizations',
+    name: 'Fall of Civilizations',
+    publisher: 'Fall of Civilizations Podcast',
+    hosts: 'Paul Cooper',
+    region: 'United Kingdom',
+    category: 'History',
+    feedUrl: 'https://anchor.fm/s/101adcf44/podcast/rss',
+    site: 'https://fallofcivilizationspodcast.com',
+    description: 'The rise and fall of great civilizations, told through narrative history and original sources.',
+  },
+  {
+    id: 'awm-collected',
+    name: 'Collected: Stories from the Australian War Memorial',
+    publisher: 'Australian War Memorial',
+    hosts: 'Australian War Memorial',
+    region: 'Australia',
+    category: 'History',
+    feedUrl: 'https://rss.libsyn.com/shows/153539/destinations/994802.xml',
+    site: 'https://www.awm.gov.au',
+    description: 'Stories of Australians at war, told through the Memorial’s collection and archives.',
+  },
+  {
+    id: 'awm-through-their-eyes',
+    name: 'Through Their Eyes',
+    publisher: 'Australian War Memorial',
+    hosts: 'Australian War Memorial',
+    region: 'Australia',
+    category: 'History',
+    feedUrl: 'https://rss.libsyn.com/shows/608355/destinations/5300515.xml',
+    site: 'https://www.awm.gov.au',
+    description: 'First-hand accounts and personal stories from Australian service personnel.',
+  },
+  {
+    id: 'revolutions',
+    name: 'Revolutions',
+    publisher: 'Mike Duncan',
+    hosts: 'Mike Duncan',
+    region: 'United States',
+    category: 'History',
+    feedUrl: 'https://rss.libsyn.com/shows/47475/destinations/159998.xml',
+    site: 'https://www.revolutionspodcast.com',
+    description: 'Mike Duncan’s narrative history of the great political revolutions.',
+  },
+  {
+    id: 'history-of-rome',
+    name: 'The History of Rome',
+    publisher: 'Mike Duncan',
+    hosts: 'Mike Duncan',
+    region: 'United States',
+    category: 'History',
+    feedUrl: 'https://rss.libsyn.com/shows/17332/destinations/5627.xml',
+    site: 'https://thehistoryofrome.typepad.com',
+    description: 'The complete history of Rome, from its mythical founding to the fall of the West.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -5692,6 +5757,12 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'fall-of-civilizations': 'History',
+  'awm-collected': 'History',
+  'awm-through-their-eyes': 'History',
+  'revolutions': 'History',
+  'history-of-rome': 'History',
+
   'rest-is-history': 'History',
   'rest-is-classified': 'History',
   'dan-snow-history-hit': 'History',

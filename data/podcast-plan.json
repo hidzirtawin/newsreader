@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:24:30.234Z",
+  "updatedAt": "2026-12-02T05:44:28.866Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1585,6 +1585,31 @@
       "id": "breakfast-club",
       "name": "The Breakfast Club",
       "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss"
+    },
+    {
+      "id": "fall-of-civilizations",
+      "name": "Fall of Civilizations",
+      "feedUrl": "https://anchor.fm/s/101adcf44/podcast/rss"
+    },
+    {
+      "id": "awm-collected",
+      "name": "Collected: Stories from the Australian War Memorial",
+      "feedUrl": "https://rss.libsyn.com/shows/153539/destinations/994802.xml"
+    },
+    {
+      "id": "awm-through-their-eyes",
+      "name": "Through Their Eyes",
+      "feedUrl": "https://rss.libsyn.com/shows/608355/destinations/5300515.xml"
+    },
+    {
+      "id": "revolutions",
+      "name": "Revolutions",
+      "feedUrl": "https://rss.libsyn.com/shows/47475/destinations/159998.xml"
+    },
+    {
+      "id": "history-of-rome",
+      "name": "The History of Rome",
+      "feedUrl": "https://rss.libsyn.com/shows/17332/destinations/5627.xml"
     }
   ]
 }
