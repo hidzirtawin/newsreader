@@ -269,7 +269,6 @@ export const BRIEF_ONLY_DOMAINS = [
   'bloomberg.com',
   'ft.com',
   'wsj.com',
-  'heraldsun.com.au',
   'theaustralian.com.au',
   'thewest.com.au',
   'codesports.com.au',

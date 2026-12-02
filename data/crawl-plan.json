@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:29:03.987Z",
+  "updatedAt": "2026-12-02T09:47:15.398Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1067,6 +1067,17 @@
       "domain": "thenightly.com.au",
       "video": false,
       "googleNews": false,
+      "topics": [
+        "australia"
+      ]
+    },
+    {
+      "id": "herald-sun",
+      "name": "Herald Sun",
+      "url": "https://news.google.com/rss/search?q=site%3Aheraldsun.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "heraldsun.com.au",
+      "video": false,
+      "googleNews": true,
       "topics": [
         "australia"
       ]
@@ -9086,6 +9097,7 @@
         "sbs-au",
         "examiner",
         "the-nightly",
+        "herald-sun",
         "gn-au"
       ],
       "keywords": [],
