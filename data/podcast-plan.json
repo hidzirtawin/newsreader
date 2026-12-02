@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:58:09.914Z",
+  "updatedAt": "2026-12-02T01:27:14.421Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1435,6 +1435,51 @@
       "id": "top-traders-unplugged",
       "name": "Top Traders Unplugged",
       "feedUrl": "https://feeds.captivate.fm/top-traders-unplugged/"
+    },
+    {
+      "id": "themove",
+      "name": "THEMOVE",
+      "feedUrl": "https://rss.libsyn.com/shows/101338/destinations/535577.xml"
+    },
+    {
+      "id": "cycling-podcast",
+      "name": "The Cycling Podcast",
+      "feedUrl": "https://audioboom.com/channels/1405050.rss"
+    },
+    {
+      "id": "roadman-cycling",
+      "name": "The Roadman Cycling Podcast",
+      "feedUrl": "https://anchor.fm/s/a09110e0/podcast/rss"
+    },
+    {
+      "id": "phil-gaimon",
+      "name": "Phil Gaimon Cycling Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/2203430.rss"
+    },
+    {
+      "id": "wild-ones-cycling",
+      "name": "The Wild Ones Cycling Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/COMG1909627037"
+    },
+    {
+      "id": "olympics-com",
+      "name": "Olympics.com Podcast",
+      "feedUrl": "https://rss.art19.com/olympic-channel"
+    },
+    {
+      "id": "off-the-podium",
+      "name": "Off The Podium - An Olympics Podcast",
+      "feedUrl": "https://feeds.transistor.fm/off-the-podium"
+    },
+    {
+      "id": "team-gb-moments",
+      "name": "The Moments That Made Me",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:850412182/sounds.rss"
+    },
+    {
+      "id": "olympic-mindset",
+      "name": "The Olympic Mindset Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/6267f7c313981800145b06aa"
     }
   ]
 }
