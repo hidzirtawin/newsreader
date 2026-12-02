@@ -18,6 +18,7 @@ import {
   RESEARCH_FORMATS,
   getCountryDesk,
   getFeedById,
+  REMOTE_DATA_BASE,
   RADIO_STATIONS,
   PODCAST_SHOWS,
   PODCAST_GROUPS,
@@ -847,6 +848,15 @@ function feedUrlKey(value) {
 }
 
 async function fetchFeedXml(url) {
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/feed?url=${encodeURIComponent(url)}`, {
+      signal: AbortSignal.timeout(12000),
+    });
+    if (response.ok) {
+      const text = await response.text();
+      if (/<item\b/i.test(text)) return text;
+    }
+  } catch { /* try the service worker next */ }
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 12000);
   try {

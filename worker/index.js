@@ -670,6 +670,32 @@ export default {
       return json({ ok: true, meta });
     }
 
+    if (url.pathname === '/feed') {
+      const target = url.searchParams.get('url') || '';
+      let host = '';
+      try { host = new URL(target).hostname.replace(/^www\./i, '').toLowerCase(); } catch { /* invalid target */ }
+      if (!['hmetro.com.my', 'bharian.com.my'].includes(host)) {
+        return json({ ok: false, error: 'forbidden' }, { status: 403 });
+      }
+      try {
+        const response = await fetch(target, {
+          headers: { 'User-Agent': USER_AGENT, Accept: 'application/rss+xml, application/xml, text/xml, */*' },
+          redirect: 'follow',
+        });
+        if (!response.ok) return json({ ok: false, error: `feed-http-${response.status}` }, { status: 502 });
+        const text = (await response.text()).slice(0, 5000000);
+        return new Response(text, {
+          headers: {
+            ...CORS,
+            'Content-Type': 'text/xml; charset=utf-8',
+            'Cache-Control': 'public, max-age=300, stale-while-revalidate=3600',
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'feed-fetch-failed' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/run') {
       const key = url.searchParams.get('key') || '';
       if (!env.RUN_KEY || key !== env.RUN_KEY) return json({ ok: false, error: 'forbidden' }, { status: 403 });
