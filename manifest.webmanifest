@@ -1,5 +1,5 @@
 {
-  "name": "Tawin Newsreader — Fast, Frictionless News",
+  "name": "Tawin Newsreader \u2014 Fast, Frictionless News",
   "short_name": "Tawin News",
   "id": "./",
   "start_url": "./",
@@ -9,7 +9,11 @@
   "background_color": "#f8f9fa",
   "theme_color": "#10b981",
   "description": "A fast, uncluttered news reader with magazine layout, regional headlines, live radio and podcasts.",
-  "categories": ["news", "magazines", "music"],
+  "categories": [
+    "news",
+    "magazines",
+    "music"
+  ],
   "lang": "en",
   "icons": [
     {
@@ -25,7 +29,7 @@
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

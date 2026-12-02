@@ -1,5 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tawin Newsreader">
-  <rect width="512" height="512" rx="112" ry="112" fill="#10b981"/>
-  <circle cx="256" cy="256" r="166" fill="#064e3b"/>
-  <path d="M170 170h172M256 170v172" fill="none" stroke="#f0fdf4" stroke-width="42" stroke-linecap="square" stroke-linejoin="miter"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tawin Newsreader globe and NEWS symbol">
+  <circle cx="256" cy="256" r="236" fill="#17376b"/>
+  <g fill="none" stroke="#d8d6c6" stroke-width="13" stroke-linecap="round">
+    <circle cx="256" cy="256" r="236"/>
+    <ellipse cx="256" cy="256" rx="72" ry="236"/>
+    <ellipse cx="256" cy="256" rx="148" ry="236"/>
+    <path d="M20 256h472"/>
+    <path d="M48 150Q256 212 464 150"/>
+    <path d="M95 96Q256 150 417 96"/>
+    <path d="M48 362Q256 300 464 362"/>
+    <path d="M95 416Q256 362 417 416"/>
+  </g>
+  <rect x="8" y="198" width="496" height="168" rx="26" fill="#c9362b" stroke="#efe8d8" stroke-width="8"/>
+  <rect x="30" y="220" width="452" height="124" rx="16" fill="#e25a4c" opacity="0.55"/>
+  <text x="256" y="291" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="126" font-weight="400" letter-spacing="4" fill="#f1eee4">NEWS</text>
 </svg>
