@@ -5892,6 +5892,7 @@ function addAudiobookMark() {
     createdAt: Date.now(),
   };
   writeAudiobookMarks([mark, ...readAudiobookMarks()]);
+  saveAudiobookPosition(true);
   if (state.listenMode === 'audiobooks') renderAudiobooksView();
   showToast(`Bookmarked ${mark.sectionTitle} at ${clock(position)}`);
 }
