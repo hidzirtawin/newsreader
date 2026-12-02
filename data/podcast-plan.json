@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:44:28.866Z",
+  "updatedAt": "2026-12-02T06:50:20.428Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1610,6 +1610,56 @@
       "id": "history-of-rome",
       "name": "The History of Rome",
       "feedUrl": "https://rss.libsyn.com/shows/17332/destinations/5627.xml"
+    },
+    {
+      "id": "ted-radio-hour",
+      "name": "TED Radio Hour",
+      "feedUrl": "https://feeds.npr.org/510298/podcast.xml"
+    },
+    {
+      "id": "ted-business",
+      "name": "TED Business",
+      "feedUrl": "https://feeds.acast.com/public/shows/675727607205a5bc68e57057"
+    },
+    {
+      "id": "ted-health",
+      "name": "TED Health",
+      "feedUrl": "https://feeds.acast.com/public/shows/67585b08102e6d4448d360b1"
+    },
+    {
+      "id": "ted-tech",
+      "name": "TED Tech",
+      "feedUrl": "https://feeds.acast.com/public/shows/67585c62102e6d4448d44969"
+    },
+    {
+      "id": "ted-ai-show",
+      "name": "The TED AI Show",
+      "feedUrl": "https://feeds.acast.com/public/shows/6758564a102e6d4448d19589"
+    },
+    {
+      "id": "ted-rethinking",
+      "name": "ReThinking with Adam Grant",
+      "feedUrl": "https://feeds.acast.com/public/shows/675858676d1777b3683ec351"
+    },
+    {
+      "id": "ted-better-human",
+      "name": "How to Be a Better Human",
+      "feedUrl": "https://feeds.acast.com/public/shows/67572b3b2dd88df13220eb3b"
+    },
+    {
+      "id": "ted-body-stuff",
+      "name": "Body Stuff with Dr. Jen Gunter",
+      "feedUrl": "https://feeds.acast.com/public/shows/67045002c88f09c3e013b3e9"
+    },
+    {
+      "id": "ted-ed",
+      "name": "TED-Ed",
+      "feedUrl": "https://feeds.megaphone.fm/ted-ed"
+    },
+    {
+      "id": "ted-worklife",
+      "name": "WorkLife with Molly Graham",
+      "feedUrl": "https://feeds.acast.com/public/shows/67585d9cc705e441796ddaf6"
     }
   ]
 }
