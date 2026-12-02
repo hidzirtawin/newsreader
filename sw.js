@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v157';
+const VERSION = 'newsreader-v158';
 const SHELL = [
   './',
   './index.html',
@@ -75,6 +75,36 @@ async function cacheFirst(request) {
 
 function escapeAttribute(value) {
   return String(value || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+}
+
+async function proxyFeed(request) {
+  const headers = { 'Content-Type': 'text/xml; charset=utf-8', 'Cache-Control': 'no-store' };
+  try {
+    const form = await request.formData();
+    const target = String(form.get('url') || '');
+    if (!/^https?:\/\//i.test(target)) {
+      return new Response('Invalid feed URL', { status: 400, headers });
+    }
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const response = await fetch(target, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+          Accept: 'application/rss+xml, application/xml, text/xml, */*',
+        },
+        signal: controller.signal,
+        redirect: 'follow',
+      });
+      if (!response.ok) return new Response('', { status: response.status, headers });
+      const text = (await response.text()).slice(0, 5000000);
+      return new Response(text, { status: 200, headers });
+    } finally {
+      clearTimeout(timer);
+    }
+  } catch (error) {
+    return new Response('', { status: 502, headers });
+  }
 }
 
 async function proxyReader(request) {
@@ -256,6 +286,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method === 'POST' && url.origin === self.location.origin && url.pathname.endsWith('/reader-frame')) {
     event.respondWith(proxyReader(request));
+    return;
+  }
+  if (request.method === 'POST' && url.origin === self.location.origin && url.pathname.endsWith('/reader-feed')) {
+    event.respondWith(proxyFeed(request));
     return;
   }
   if (request.method !== 'GET') return;

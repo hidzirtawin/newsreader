@@ -17,6 +17,7 @@ import {
   RESEARCH_SPECIALTIES,
   RESEARCH_FORMATS,
   getCountryDesk,
+  getFeedById,
   RADIO_STATIONS,
   PODCAST_SHOWS,
   PODCAST_GROUPS,
@@ -827,6 +828,112 @@ async function fetchReaderText(url, timeoutMs = 8000) {
   return '';
 }
 
+const feedFullTextCache = new Map();
+const FEED_FULLTEXT_IDS = new Set(['hmetro', 'berita-harian']);
+
+function decodeHtmlEntities(value) {
+  const textarea = document.createElement('textarea');
+  textarea.innerHTML = String(value || '');
+  return textarea.value;
+}
+
+function feedUrlKey(value) {
+  try {
+    const parsed = new URL(value);
+    return `${parsed.hostname.replace(/^www\./i, '')}${parsed.pathname}`.replace(/\/+$/, '').toLowerCase();
+  } catch {
+    return String(value || '').trim().toLowerCase();
+  }
+}
+
+async function fetchFeedXml(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
+  try {
+    const response = await fetch('./reader-feed', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: new URLSearchParams({ url }).toString(),
+      signal: controller.signal,
+    });
+    if (response.ok) {
+      const text = await response.text();
+      if (/<item\b/i.test(text)) return text;
+    }
+  } catch { /* fall back to the public proxies */ } finally {
+    clearTimeout(timer);
+  }
+  return fetchReaderText(url, 9000);
+}
+
+async function feedArticleExtraction(article) {
+  if (!FEED_FULLTEXT_IDS.has(article?.feedId)) return null;
+  const feed = getFeedById(article.feedId);
+  if (!feed?.url) return null;
+  let xml = feedFullTextCache.get(feed.id);
+  if (!xml) {
+    xml = await fetchFeedXml(feed.url);
+    if (!xml || !/<item\b/i.test(xml)) return null;
+    feedFullTextCache.set(feed.id, xml);
+  }
+  const blocks = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]);
+  const wanted = feedUrlKey(article.url);
+  const block = blocks.find((item) => {
+    const link = (item.match(/<link[^>]*>([\s\S]*?)<\/link>/i) || [])[1]
+      || (item.match(/<guid[^>]*>([\s\S]*?)<\/guid>/i) || [])[1]
+      || '';
+    return feedUrlKey(decodeHtmlEntities(link)) === wanted;
+  });
+  if (!block) return null;
+  const raw = (block.match(/<content:encoded[^>]*>([\s\S]*?)<\/content:encoded>/i) || [])[1] || '';
+  if (!raw) return null;
+  const html = decodeHtmlEntities(raw.replace(/^\s*<!\[CDATA\[/, '').replace(/\]\]>\s*$/, ''));
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const paragraphs = [...doc.querySelectorAll('p')]
+    .map((node) => node.textContent.replace(/\s+/g, ' ').trim())
+    .filter((text) => text.length > 40 && !/^©/.test(text));
+  let textContent = paragraphs.join('\n\n');
+  if (textContent.length < 400) textContent = (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+  if (textContent.length < 400) return null;
+  const title = decodeHtmlEntities((block.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/^\s*<!\[CDATA\[/, '').replace(/\]\]>\s*$/, '').trim();
+  return {
+    title: title || article.title,
+    byline: '',
+    siteName: article.source || readerHost(article.url),
+    publishedTime: article.pubDate || '',
+    image: article.imageUrl || '',
+    content: textToParagraphs(textContent),
+    textContent,
+    textLength: textContent.length,
+    kind: 'feed',
+    url: article.url,
+  };
+}
+
+function embeddedArticleText(html) {
+  const decoded = String(html || '')
+    .replace(/&quot;|&#34;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+    .replace(/\\u003c/gi, '<')
+    .replace(/\\u003e/gi, '>')
+    .replace(/\\u00a9/gi, '©')
+    .replace(/\\\//g, '/')
+    .replace(/\\"/g, '"');
+  const start = decoded.search(/"body_with_inline"\s*:\s*"|itemprop="articleBody"/i);
+  if (start < 0) return '';
+  let segment = decoded.slice(start, start + 60000);
+  const end = segment.search(/©\s*New Straits Times Press|<\/div>\s*"/i);
+  if (end > 0) segment = segment.slice(0, end);
+  const paragraphs = [...segment.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map((match) => match[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim())
+    .filter((text) => text.length > 40 && !/^©/.test(text));
+  const text = paragraphs.join('\n\n');
+  return text.length > 700 ? text : '';
+}
+
 function readerMetaContent(doc, names) {
   for (const name of names) {
     const node = doc.querySelector(`meta[property="${name}"], meta[name="${name}"]`);
@@ -885,6 +992,22 @@ function extractArticle(html, baseUrl) {
     site: readerMetaContent(doc, ['og:site_name']),
     date: readerMetaContent(doc, ['article:published_time', 'datePublished']),
   };
+
+  const embeddedText = embeddedArticleText(html);
+  if (embeddedText.length > 700) {
+    return {
+      title: meta.title,
+      byline: meta.byline,
+      siteName: meta.site,
+      publishedTime: meta.date,
+      image: meta.image,
+      content: textToParagraphs(embeddedText),
+      textContent: embeddedText,
+      textLength: embeddedText.length,
+      kind: 'embedded',
+      url: baseUrl,
+    };
+  }
 
   if (json.body && json.body.length > 700) {
     return {
@@ -1331,6 +1454,18 @@ function readerProviderCandidates(article) {
 }
 
 async function recoverReaderCopy(article, token, statusText = () => {}) {
+  if (FEED_FULLTEXT_IDS.has(article?.feedId)) {
+    statusText('Reading the publisher feed…');
+    try {
+      const feedExtraction = await feedArticleExtraction(article);
+      if (token !== state.readerToken) return false;
+      const feedAssessment = assessExtraction(feedExtraction);
+      if (feedExtraction && feedAssessment.usable) {
+        renderReaderExtraction(feedExtraction, article, feedAssessment);
+        return true;
+      }
+    } catch { /* continue with the usual recovery */ }
+  }
   if (!article.skipSyndicated) {
     statusText('Finding another free copy…');
     const alternate = await findSyndicatedCopy(article);
@@ -1439,6 +1574,21 @@ async function renderReaderService(article) {
       clearTimeout(timer);
     }
   };
+
+  if (FEED_FULLTEXT_IDS.has(article.feedId)) {
+    statusText('Reading the publisher feed…');
+    try {
+      const feedExtraction = await feedArticleExtraction(article);
+      if (token !== state.readerToken) return;
+      const feedAssessment = assessExtraction(feedExtraction);
+      if (feedExtraction && feedAssessment.usable) {
+        settled = true;
+        setReaderProviderPref(readerHost(article.url), 'feed');
+        renderReaderExtraction(feedExtraction, article, feedAssessment);
+        return;
+      }
+    } catch { /* continue to the reader services */ }
+  }
 
   const providers = readerProviderCandidates(article).slice(0, 3);
   let lastMessage = '';
@@ -2815,6 +2965,16 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
   if (!archiveOnly && (wallhop || canEmbedReaderService(resolved.url))) {
     try {
       els.readerBody.innerHTML = '<div class="reader-service-shell"><div class="reader-service-bar">Preparing reader…</div></div>';
+      if (FEED_FULLTEXT_IDS.has(resolved.feedId)) {
+        try {
+          const feedExtraction = await feedArticleExtraction(resolved);
+          const feedAssessment = assessExtraction(feedExtraction);
+          if (feedExtraction && feedAssessment.usable) {
+            renderReaderExtraction(feedExtraction, resolved, feedAssessment);
+            return;
+          }
+        } catch { /* continue with the reader service */ }
+      }
       const hasController = await waitForReaderController();
       if (hasController) {
         renderReaderService(resolved);
