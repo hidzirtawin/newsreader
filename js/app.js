@@ -5407,12 +5407,9 @@ function renderPodcastsView() {
       `<option value="${esc(item.id)}"${item.id === show.id ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
     )).join('')}</optgroup>`;
   }).join('');
-  const filters = `<div class="podcast-filters" role="group" aria-label="Podcast categories">
-    <button type="button" class="podcast-filter${filter === 'all' ? ' active' : ''}" data-podcast-group="all">All</button>
-    ${PODCAST_GROUPS.filter((group) => grouped.has(group)).map((group) => (
-      `<button type="button" class="podcast-filter${filter === group ? ' active' : ''}" data-podcast-group="${esc(group)}">${esc(group.replace('Sports · ', ''))}</button>`
-    )).join('')}
-  </div>`;
+  const groupOptions = `<option value="all"${filter === 'all' ? ' selected' : ''}>All categories</option>${PODCAST_GROUPS.filter((group) => grouped.has(group)).map((group) => (
+    `<option value="${esc(group)}"${filter === group ? ' selected' : ''}>${esc(group.replace('Sports · ', ''))}</option>`
+  )).join('')}`;
   const subtitle = [show.hosts, show.publisher, show.region].filter(Boolean).join(' · ');
 
   els.feedList.innerHTML = `<div class="listen-view">
@@ -5420,14 +5417,21 @@ function renderPodcastsView() {
       <span class="listen-hero-kicker">Podcast · ${esc(show.category || show.region || 'Global')}</span>
       <h2>${esc(show.name)}</h2>
       <p>${esc(show.description || 'Latest episodes from this podcast.')}</p>
-      ${filters}
-      <div class="podcast-picker">
-        <label class="podcast-picker-label" for="podcastShowSelect">Choose a podcast</label>
-        <select id="podcastShowSelect" class="podcast-select" data-podcast-show-select aria-label="Choose a podcast">
-          ${options}
-        </select>
-        <span class="podcast-picker-meta">${esc(subtitle)}</span>
+      <div class="podcast-selects">
+        <div class="podcast-picker">
+          <label class="podcast-picker-label" for="podcastGroupSelect">Category</label>
+          <select id="podcastGroupSelect" class="podcast-select" data-podcast-group-select aria-label="Filter podcasts by category">
+            ${groupOptions}
+          </select>
+        </div>
+        <div class="podcast-picker">
+          <label class="podcast-picker-label" for="podcastShowSelect">Choose a podcast</label>
+          <select id="podcastShowSelect" class="podcast-select" data-podcast-show-select aria-label="Choose a podcast">
+            ${options}
+          </select>
+        </div>
       </div>
+      <span class="podcast-picker-meta">${esc(subtitle)}</span>
     </div>
     <div class="listen-section-head">
       <h3 class="listen-section-title">Latest episodes</h3>
@@ -5454,6 +5458,22 @@ function sortEpisodes(episodes) {
     const rightTime = right.pubDate ? Date.parse(right.pubDate) : 0;
     return rightTime - leftTime;
   });
+}
+
+function applyPodcastGroup(group) {
+  state.podcastFilter = group;
+  safeSet('newsreader_podcast_group', group);
+  if (group === 'all') {
+    renderPodcastsView();
+    return;
+  }
+  if (getPodcastGroup(selectedPodcastShow()) !== group) {
+    const first = PODCAST_SHOWS.find((item) => getPodcastGroup(item) === group);
+    if (first) applyPodcastSelection(first.id);
+    else renderPodcastsView();
+  } else {
+    renderPodcastsView();
+  }
 }
 
 function applyPodcastSelection(showId, { fetch = true } = {}) {
@@ -5935,20 +5955,7 @@ els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.feedList.addEventListener('click', (event) => {
   const groupEl = event.target.closest('[data-podcast-group]');
   if (groupEl) {
-    const group = groupEl.dataset.podcastGroup;
-    state.podcastFilter = group;
-    safeSet('newsreader_podcast_group', group);
-    if (group === 'all') {
-      renderPodcastsView();
-      return;
-    }
-    if (getPodcastGroup(selectedPodcastShow()) !== group) {
-      const first = PODCAST_SHOWS.find((item) => getPodcastGroup(item) === group);
-      if (first) applyPodcastSelection(first.id);
-      else renderPodcastsView();
-    } else {
-      renderPodcastsView();
-    }
+    applyPodcastGroup(groupEl.dataset.podcastGroup);
     return;
   }
   const stationEl = event.target.closest('[data-station-id]');
@@ -5972,6 +5979,11 @@ els.feedList.addEventListener('change', (event) => {
   const select = event.target.closest('[data-podcast-show-select]');
   if (select) {
     applyPodcastSelection(select.value);
+    return;
+  }
+  const groupSelect = event.target.closest('[data-podcast-group-select]');
+  if (groupSelect) {
+    applyPodcastGroup(groupSelect.value);
     return;
   }
   const fishingSelect = event.target.closest('#fishingSpotSelect');

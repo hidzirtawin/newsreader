@@ -5376,12 +5376,33 @@ body.has-audio-dock .reader-service-frame {
   }
 }
 
+.podcast-selects {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr);
+  gap: 12px;
+  align-items: end;
+  margin-top: 16px;
+  max-width: 760px;
+}
+
 .podcast-picker {
   display: flex;
   flex-direction: column;
   gap: 5px;
   margin-top: 16px;
   max-width: 560px;
+}
+
+.podcast-selects .podcast-picker {
+  margin-top: 0;
+  max-width: none;
+}
+
+@media (max-width: 640px) {
+  .podcast-selects {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 
 .podcast-picker-label {
@@ -5410,6 +5431,8 @@ body.has-audio-dock .reader-service-frame {
 }
 
 .podcast-picker-meta {
+  display: block;
+  margin-top: 8px;
   font-size: 0.74rem;
   color: var(--text-muted);
   line-height: 1.4;
