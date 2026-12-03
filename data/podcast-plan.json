@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:54:00.111Z",
+  "updatedAt": "2026-12-03T21:43:13.647Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1725,6 +1725,81 @@
       "id": "investors-roundtable",
       "name": "Investors of the Roundtable",
       "feedUrl": "https://anchor.fm/s/434c069c/podcast/rss"
+    },
+    {
+      "id": "rapid-response-rn",
+      "name": "Rapid Response RN",
+      "feedUrl": "https://feeds.captivate.fm/rapid-response-rn/"
+    },
+    {
+      "id": "resus-tonight",
+      "name": "Resus Tonight - Critical Care and Emergency Nursing",
+      "feedUrl": "https://rss.buzzsprout.com/478678.rss"
+    },
+    {
+      "id": "aacn-voices",
+      "name": "AACN Voices in Nursing Podcast",
+      "feedUrl": "https://feeds.blubrry.com/feeds/3715980.xml"
+    },
+    {
+      "id": "freshrn",
+      "name": "The FreshRN Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/91964/destinations/460753.xml"
+    },
+    {
+      "id": "art-emergency-nursing",
+      "name": "Art of Emergency Nursing",
+      "feedUrl": "https://rss.libsyn.com/shows/176021/destinations/1190204.xml"
+    },
+    {
+      "id": "current-ecg",
+      "name": "Current ECG Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/187946/destinations/1296527.xml"
+    },
+    {
+      "id": "resus-room",
+      "name": "The Resus Room",
+      "feedUrl": "https://rss.libsyn.com/shows/78799/destinations/367790.xml"
+    },
+    {
+      "id": "cardionerds",
+      "name": "CardioNerds",
+      "feedUrl": "https://www.cardionerds.com/feed/podcast/"
+    },
+    {
+      "id": "accel-lite",
+      "name": "ACCEL Lite",
+      "feedUrl": "https://accelaccorg.libsyn.com/rss"
+    },
+    {
+      "id": "circulation-on-the-run",
+      "name": "Circulation on the Run",
+      "feedUrl": "https://rss.libsyn.com/shows/81214/destinations/376443.xml"
+    },
+    {
+      "id": "core-cardiology",
+      "name": "Core Cardiology Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/684e722dee64da20d55a64aa"
+    },
+    {
+      "id": "a-cut-above",
+      "name": "A Cut Above: Cardiothoracic insights from EACTS",
+      "feedUrl": "https://rss.libsyn.com/shows/450867/destinations/3786894.xml"
+    },
+    {
+      "id": "out-of-the-blue-ajrccm",
+      "name": "Out of the Blue: An AJRCCM Podcast",
+      "feedUrl": "https://feeds.transistor.fm/out-of-the-blue-an-ajrccm-podcast"
+    },
+    {
+      "id": "chest-journal-podcasts",
+      "name": "CHEST Journal Podcasts",
+      "feedUrl": "https://feed.podbean.com/chestjournal/feed.xml"
+    },
+    {
+      "id": "critical-care-reviews",
+      "name": "Critical Care Reviews Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/73236/destinations/316836.xml"
     }
   ]
 }
