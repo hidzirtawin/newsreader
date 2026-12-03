@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:08:16.585Z",
+  "updatedAt": "2026-12-03T07:54:00.111Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1720,6 +1720,11 @@
       "id": "principles-of-war",
       "name": "The Principles of War",
       "feedUrl": "https://rss.libsyn.com/shows/117957/destinations/678906.xml"
+    },
+    {
+      "id": "investors-roundtable",
+      "name": "Investors of the Roundtable",
+      "feedUrl": "https://anchor.fm/s/434c069c/podcast/rss"
     }
   ]
 }
