@@ -268,7 +268,6 @@ export const BRIEF_ONLY_DOMAINS = [
   'nytimes.com',
   'bloomberg.com',
   'ft.com',
-  'theaustralian.com.au',
   'thewest.com.au',
   'codesports.com.au',
   'dailytelegraph.com.au',
@@ -492,6 +491,16 @@ export const FEEDS = [
   // Australian mastheads (News Corp feeds are blocked, so use the publisher's Google News index)
   { id: 'herald-sun', name: 'Herald Sun', domain: 'heraldsun.com.au', group: 'Australia', url: 'https://www.bing.com/news/search?q=site%3Aheraldsun.com.au&format=rss' },
   { id: 'the-australian', name: 'The Australian', domain: 'theaustralian.com.au', group: 'Australia', url: 'https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen', googleNews: true },
+  { id: 'crikey', name: 'Crikey', domain: 'crikey.com.au', group: 'Australia Politics', url: 'https://www.crikey.com.au/feed/' },
+  { id: 'saturday-paper', name: 'The Saturday Paper', domain: 'thesaturdaypaper.com.au', group: 'Australia Politics', url: 'https://www.bing.com/news/search?q=site%3Athesaturdaypaper.com.au+politics&format=rss' },
+  { id: 'michael-west', name: 'Michael West Media', domain: 'michaelwest.com.au', group: 'Australia Politics', url: 'https://www.bing.com/news/search?q=site%3Amichaelwest.com.au&format=rss' },
+  { id: 'independent-australia', name: 'Independent Australia', domain: 'independentaustralia.net', group: 'Australia Politics', url: 'https://www.bing.com/news/search?q=site%3Aindependentaustralia.net&format=rss' },
+  { id: 'spectator-australia', name: 'The Spectator Australia', domain: 'spectator.com.au', group: 'Australia Politics', url: 'https://www.spectator.com.au/feed/' },
+  { id: 'quadrant', name: 'Quadrant', domain: 'quadrant.org.au', group: 'Australia Politics', url: 'https://quadrant.org.au/feed/' },
+  { id: 'the-australian-politics', name: 'The Australian Politics', domain: 'theaustralian.com.au', group: 'Australia Politics', url: 'https://www.bing.com/news/search?q=site%3Atheaustralian.com.au+politics&format=rss' },
+  { id: 'the-mandarin', name: 'The Mandarin', domain: 'themandarin.com.au', group: 'Australia Politics', url: 'https://www.themandarin.com.au/feed/' },
+  { id: 'canberra-times', name: 'The Canberra Times', domain: 'canberratimes.com.au', group: 'Australia Politics', url: 'https://www.canberratimes.com.au/rss.xml' },
+  { id: 'afr-politics', name: 'Australian Financial Review Politics', domain: 'afr.com', group: 'Australia Politics', url: 'https://www.bing.com/news/search?q=site%3Aafr.com+politics&format=rss' },
 
   // NYT and The Economist desks
   { id: 'nyt-business', name: 'NYT Business', domain: 'nytimes.com', group: 'Business', url: 'https://rss.nytimes.com/services/xml/rss/nyt/Business.xml' },
@@ -719,6 +728,7 @@ export const TOPICS = [
   { id: 'science', label: 'SCIENCE', title: 'Science', feeds: ['sciencedaily', 'nature', 'nasa', 'space', 'guardian-science'] },
   { id: 'entertainment', label: 'ENTERTAINMENT', title: 'Entertainment', entertainment: true, feeds: ['variety', 'hollywood-reporter', 'billboard', 'rollingstone', 'guardian-culture', 'indiewire', 'deadline-film', 'slashfilm', 'the-playlist', 'firstshowing', 'pitchfork', 'nme', 'consequence', 'stereogum', 'diy-mag', 'line-of-best-fit', 'djmag'] },
   { id: 'politics', label: 'POLITICS', title: 'Politics', feeds: ['npr-politics', 'guardian-politics', 'cbc-politics', 'scmp-china', 'politico', 'the-hill', 'nyt-politics', 'bloomberg-politics'] },
+  { id: 'aus-politics', label: 'AUS POLITICS', title: 'Australian Politics', feeds: ['crikey', 'saturday-paper', 'michael-west', 'independent-australia', 'spectator-australia', 'quadrant', 'the-australian-politics', 'the-mandarin', 'canberra-times', 'afr-politics'] },
   { id: 'finance', label: 'FINANCE', title: 'Finance', feeds: ['cnbc', 'bloomberg-markets', 'investing', 'economist', 'ft-home', 'wsj-markets', 'business-times-sg', 'guardian-business', 'nyt-business'] },
   { id: 'lifestyle', label: 'LIFESTYLE', title: 'Lifestyle', feeds: ['guardian-life', 'refinery29', 'lifehacker', 'bon-appetit', 'motor1', 'car-and-driver', 'road-and-track', 'autocar', 'carscoops', 'jalopnik', 'carexpert', 'drive-au', 'top-gear', 'robbreport-cars', 'robbreport', 'gq', 'esquire', 'luxury-daily', 'fashionbeans', 'the-manual', 'ape-to-gentleman', 'monocle', 'vogue', 'elle', 'harpers-bazaar', 'wwd', 'fashionista', 'now-smell-this', 'cafleurebon', 'australian-perfume-junkies', 'perfume-society', 'fragrantica'] },
 ];
@@ -2103,6 +2113,20 @@ export const RADIO_STATIONS = [
   { id: '2day-fm', name: '2Day FM', region: 'Australia', frequency: '104.1 FM · Sydney', language: 'English', description: 'Pop music and entertainment', stream: 'https://legacy.scahw.com.au/2day_32' },
   { id: 'triple-m', name: 'Triple M Adelaide', region: 'Australia', frequency: '104.7 FM · Adelaide', language: 'English', description: 'Rock, sport and entertainment', stream: 'https://legacy.scahw.com.au/5mmm_32' },
   { id: 'smooth-80s', name: 'Smooth 80s', region: 'Australia', frequency: 'Digital', language: 'English', description: '80s music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac' },
+  { id: 'au-3rrr', name: 'Triple R 102.7', region: 'Australia', frequency: '102.7 FM Melbourne', language: 'English', description: 'Melbourne independent and community radio', stream: 'https://ondemand.rrr.org.au/getstream?id=wshq' },
+  { id: 'au-3mbs', name: '3MBS 103.5', region: 'Australia', frequency: '103.5 FM Melbourne', language: 'English', description: 'Melbourne classical music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3MBS.mp3' },
+  { id: 'au-3cr', name: '3CR 855AM', region: 'Australia', frequency: '855 AM Melbourne', language: 'English', description: 'Melbourne community and activist radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3CR.mp3' },
+  { id: 'au-gold104', name: 'Gold 104.3', region: 'Australia', frequency: '104.3 FM Melbourne', language: 'English', description: 'Classic hits for Melbourne', stream: 'https://ais-arn.streamguys1.com/au_004_icy' },
+  { id: 'au-fox1019', name: 'Fox 101.9', region: 'Australia', frequency: '101.9 FM Melbourne', language: 'English', description: 'Melbourne hit music and breakfast radio', stream: 'https://legacy.scahw.com.au/3fox_128' },
+  { id: 'au-joy949', name: 'JOY 94.9', region: 'Australia', frequency: '94.9 FM Melbourne', language: 'English', description: 'Melbourne LGBTIQA+ community radio', stream: 'https://stream.joy.org.au/proxy/joy949?mp=/live' },
+  { id: 'au-kiis1065', name: 'KIIS 106.5', region: 'Australia', frequency: '106.5 FM Sydney', language: 'English', description: 'Sydney hit music and breakfast radio', stream: 'https://ais-arn.streamguys1.com/au_007_icy' },
+  { id: 'au-wsfm1017', name: 'WSFM 101.7', region: 'Australia', frequency: '101.7 FM Sydney', language: 'English', description: 'Classic hits for Sydney', stream: 'https://ais-arn.streamguys1.com/au_002_icy' },
+  { id: 'au-2sm', name: '2SM 1269AM', region: 'Australia', frequency: '1269 AM Sydney', language: 'English', description: 'Sydney talk and classic hits', stream: 'https://cast4.asurahosting.com/proxy/2sm1269/stream' },
+  { id: 'au-2rph', name: '2RPH 1224AM', region: 'Australia', frequency: '1224 AM Sydney', language: 'English', description: 'Sydney radio reading service', stream: 'https://23203.live.streamtheworld.com/2RPH.mp3' },
+  { id: 'au-fbi', name: 'FBi Radio 94.5', region: 'Australia', frequency: '94.5 FM Sydney', language: 'English', description: 'Sydney independent music and culture', stream: 'https://streamer.fbiradio.com/stream' },
+  { id: 'au-2ser', name: '2SER 107.3', region: 'Australia', frequency: '107.3 FM Sydney', language: 'English', description: 'Sydney community radio and ideas', stream: 'https://livestream.2ser.com/streamrelay' },
+  { id: 'au-nova969', name: 'Nova 96.9', region: 'Australia', frequency: '96.9 FM Sydney', language: 'English', description: 'Sydney hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac' },
+  { id: 'au-triplem-sydney', name: 'Triple M Sydney 104.9', region: 'Australia', frequency: '104.9 FM Sydney', language: 'English', description: 'Sydney rock, sport and comedy', stream: 'https://legacy.scahw.com.au/2mmm_128' },
 
   // UK pop and entertainment
   { id: 'capital-uk', name: 'Capital FM', region: 'United Kingdom', frequency: '95.8 FM · London', language: 'English', description: 'Hit music and entertainment', stream: 'https://media-ice.musicradio.com/CapitalMP3' },

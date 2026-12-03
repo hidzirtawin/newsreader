@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:15:33.535Z",
+  "updatedAt": "2026-12-03T21:47:30.349Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1090,6 +1090,17 @@
       "domain": "heraldsun.com.au",
       "video": false,
       "googleNews": false,
+      "topics": [
+        "australia"
+      ]
+    },
+    {
+      "id": "the-australian",
+      "name": "The Australian",
+      "url": "https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "domain": "theaustralian.com.au",
+      "video": false,
+      "googleNews": true,
       "topics": [
         "australia"
       ]
@@ -6419,6 +6430,116 @@
       ]
     },
     {
+      "id": "crikey",
+      "name": "Crikey",
+      "url": "https://www.crikey.com.au/feed/",
+      "domain": "crikey.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "saturday-paper",
+      "name": "The Saturday Paper",
+      "url": "https://www.bing.com/news/search?q=site%3Athesaturdaypaper.com.au+politics&format=rss",
+      "domain": "thesaturdaypaper.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "michael-west",
+      "name": "Michael West Media",
+      "url": "https://www.bing.com/news/search?q=site%3Amichaelwest.com.au&format=rss",
+      "domain": "michaelwest.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "independent-australia",
+      "name": "Independent Australia",
+      "url": "https://www.bing.com/news/search?q=site%3Aindependentaustralia.net&format=rss",
+      "domain": "independentaustralia.net",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "spectator-australia",
+      "name": "The Spectator Australia",
+      "url": "https://www.spectator.com.au/feed/",
+      "domain": "spectator.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "quadrant",
+      "name": "Quadrant",
+      "url": "https://quadrant.org.au/feed/",
+      "domain": "quadrant.org.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "the-australian-politics",
+      "name": "The Australian Politics",
+      "url": "https://www.bing.com/news/search?q=site%3Atheaustralian.com.au+politics&format=rss",
+      "domain": "theaustralian.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "the-mandarin",
+      "name": "The Mandarin",
+      "url": "https://www.themandarin.com.au/feed/",
+      "domain": "themandarin.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "canberra-times",
+      "name": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/rss.xml",
+      "domain": "canberratimes.com.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
+      "id": "afr-politics",
+      "name": "Australian Financial Review Politics",
+      "url": "https://www.bing.com/news/search?q=site%3Aafr.com+politics&format=rss",
+      "domain": "afr.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "aus-politics"
+      ]
+    },
+    {
       "id": "guardian-life",
       "name": "The Guardian Lifestyle",
       "url": "https://www.theguardian.com/lifeandstyle/rss",
@@ -9224,6 +9345,7 @@
         "examiner",
         "the-nightly",
         "herald-sun",
+        "the-australian",
         "gn-au"
       ],
       "keywords": [],
@@ -10555,6 +10677,31 @@
         "voa-news",
         "propublica",
         "semafor"
+      ],
+      "keywords": [],
+      "limit": 0,
+      "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "aus-politics",
+      "label": "AUS POLITICS",
+      "title": "Australian Politics",
+      "feeds": [
+        "crikey",
+        "saturday-paper",
+        "michael-west",
+        "independent-australia",
+        "spectator-australia",
+        "quadrant",
+        "the-australian-politics",
+        "the-mandarin",
+        "canberra-times",
+        "afr-politics"
       ],
       "keywords": [],
       "limit": 0,
