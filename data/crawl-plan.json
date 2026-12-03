@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:03:42.572Z",
+  "updatedAt": "2026-12-03T00:54:17.723Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -718,6 +718,18 @@
         "world",
         "us",
         "health"
+      ]
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+world&format=rss",
+      "domain": "wsj.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "world",
+        "business"
       ]
     },
     {
@@ -2147,6 +2159,29 @@
       ]
     },
     {
+      "id": "wsj-business",
+      "name": "WSJ Business",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+business&format=rss",
+      "domain": "wsj.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+markets&format=rss",
+      "domain": "wsj.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "business",
+        "finance"
+      ]
+    },
+    {
       "id": "business-times-sg",
       "name": "The Business Times",
       "url": "https://www.businesstimes.com.sg/rss/top-stories",
@@ -2249,6 +2284,17 @@
       ]
     },
     {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+technology&format=rss",
+      "domain": "wsj.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "technology"
+      ]
+    },
+    {
       "id": "toms-hardware",
       "name": "Tom's Hardware",
       "url": "https://www.tomshardware.com/feeds/all",
@@ -2344,7 +2390,8 @@
       "video": false,
       "googleNews": false,
       "topics": [
-        "ai"
+        "ai",
+        "ai-insight"
       ]
     },
     {
@@ -2432,7 +2479,8 @@
       "video": false,
       "googleNews": true,
       "topics": [
-        "ai"
+        "ai",
+        "ai-insight"
       ]
     },
     {
@@ -2488,6 +2536,83 @@
       "googleNews": false,
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "domain": "importai.substack.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "one-useful-thing",
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/feed",
+      "domain": "oneusefulthing.org",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "ai-snake-oil",
+      "name": "AI Snake Oil",
+      "url": "https://www.normaltech.ai/feed",
+      "domain": "normaltech.ai",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "understanding-ai",
+      "name": "Understanding AI",
+      "url": "https://www.understandingai.org/feed",
+      "domain": "understandingai.org",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "url": "https://www.interconnects.ai/feed",
+      "domain": "interconnects.ai",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "the-gradient",
+      "name": "The Gradient",
+      "url": "https://thegradient.pub/rss/",
+      "domain": "thegradient.pub",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
+      ]
+    },
+    {
+      "id": "bair-blog",
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "domain": "bair.berkeley.edu",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "ai-insight"
       ]
     },
     {
@@ -9009,6 +9134,7 @@
         "aljazeera",
         "cnn",
         "npr-news",
+        "wsj-world",
         "cna",
         "rest-of-world",
         "kbs-world",
@@ -9385,6 +9511,9 @@
         "cnbc",
         "guardian-business",
         "investing",
+        "wsj-world",
+        "wsj-business",
+        "wsj-markets",
         "business-times-sg",
         "benzinga",
         "investing-com",
@@ -9412,6 +9541,7 @@
         "engadget",
         "bbc-tech",
         "cbc-tech",
+        "wsj-tech",
         "toms-hardware",
         "9to5mac",
         "macrumors",
@@ -9458,6 +9588,30 @@
       "keywords": [],
       "limit": 0,
       "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "ai-insight",
+      "label": "AI INSIGHT",
+      "title": "AI Deep Insight",
+      "feeds": [
+        "import-ai",
+        "one-useful-thing",
+        "ai-snake-oil",
+        "understanding-ai",
+        "interconnects",
+        "the-gradient",
+        "bair-blog",
+        "mit-tr-ai",
+        "stanford-hai-news"
+      ],
+      "keywords": [],
+      "limit": 40,
+      "maxAgeHours": 168,
       "video": false,
       "allowVideo": false,
       "country": false,
@@ -10418,6 +10572,7 @@
       "feeds": [
         "cnbc",
         "investing",
+        "wsj-markets",
         "business-times-sg",
         "guardian-business",
         "benzinga",
