@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:08:16.581Z",
+  "updatedAt": "2026-12-03T03:12:22.219Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -140,6 +140,30 @@
       "video": false
     },
     {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+world&format=rss",
+      "video": false
+    },
+    {
+      "id": "wsj-business",
+      "name": "WSJ Business",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+business&format=rss",
+      "video": false
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+markets&format=rss",
+      "video": false
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "url": "https://www.bing.com/news/search?q=site%3Awsj.com+technology&format=rss",
+      "video": false
+    },
+    {
       "id": "ars",
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
@@ -155,6 +179,48 @@
       "id": "verge-ai",
       "name": "The Verge AI",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "video": false
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "video": false
+    },
+    {
+      "id": "one-useful-thing",
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/feed",
+      "video": false
+    },
+    {
+      "id": "ai-snake-oil",
+      "name": "AI Snake Oil",
+      "url": "https://www.normaltech.ai/feed",
+      "video": false
+    },
+    {
+      "id": "understanding-ai",
+      "name": "Understanding AI",
+      "url": "https://www.understandingai.org/feed",
+      "video": false
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "url": "https://www.interconnects.ai/feed",
+      "video": false
+    },
+    {
+      "id": "the-gradient",
+      "name": "The Gradient",
+      "url": "https://thegradient.pub/rss/",
+      "video": false
+    },
+    {
+      "id": "bair-blog",
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
       "video": false
     },
     {
