@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:15:33.532Z",
+  "updatedAt": "2026-12-04T04:18:59.304Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -611,6 +611,72 @@
       "id": "herald-sun",
       "name": "Herald Sun",
       "url": "https://www.bing.com/news/search?q=site%3Aheraldsun.com.au&format=rss",
+      "video": false
+    },
+    {
+      "id": "the-australian",
+      "name": "The Australian",
+      "url": "https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "video": false
+    },
+    {
+      "id": "crikey",
+      "name": "Crikey",
+      "url": "https://www.crikey.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "saturday-paper",
+      "name": "The Saturday Paper",
+      "url": "https://www.bing.com/news/search?q=site%3Athesaturdaypaper.com.au+politics&format=rss",
+      "video": false
+    },
+    {
+      "id": "michael-west",
+      "name": "Michael West Media",
+      "url": "https://www.bing.com/news/search?q=site%3Amichaelwest.com.au&format=rss",
+      "video": false
+    },
+    {
+      "id": "independent-australia",
+      "name": "Independent Australia",
+      "url": "https://www.bing.com/news/search?q=site%3Aindependentaustralia.net&format=rss",
+      "video": false
+    },
+    {
+      "id": "spectator-australia",
+      "name": "The Spectator Australia",
+      "url": "https://www.spectator.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "quadrant",
+      "name": "Quadrant",
+      "url": "https://quadrant.org.au/feed/",
+      "video": false
+    },
+    {
+      "id": "the-australian-politics",
+      "name": "The Australian Politics",
+      "url": "https://www.bing.com/news/search?q=site%3Atheaustralian.com.au+politics&format=rss",
+      "video": false
+    },
+    {
+      "id": "the-mandarin",
+      "name": "The Mandarin",
+      "url": "https://www.themandarin.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "canberra-times",
+      "name": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/rss.xml",
+      "video": false
+    },
+    {
+      "id": "afr-politics",
+      "name": "Australian Financial Review Politics",
+      "url": "https://www.bing.com/news/search?q=site%3Aafr.com+politics&format=rss",
       "video": false
     },
     {
