@@ -322,6 +322,7 @@ const state = {
   podcastUpdatedMap: {},
   podcastShowId: '',
   podcastFilter: 'all',
+  podcastQuery: '',
   podcastUpdatedAt: '',
   audiobooks: [],
   audiobookBookId: '',
@@ -5553,6 +5554,27 @@ function selectedPodcastShow() {
   return PODCAST_SHOWS.find((show) => show.id === state.podcastShowId) || PODCAST_SHOWS[0];
 }
 
+function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
+  const normalized = String(query || '').trim().toLowerCase();
+  const grouped = new Map();
+  for (const item of PODCAST_SHOWS) {
+    const group = getPodcastGroup(item);
+    if (!grouped.has(group)) grouped.set(group, []);
+    grouped.get(group).push(item);
+  }
+  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized);
+  const effectiveFilter = normalized ? 'all' : filter;
+  const options = PODCAST_GROUPS.filter((group) => grouped.has(group) && (effectiveFilter === 'all' || group === effectiveFilter))
+    .map((group) => {
+      const items = [...grouped.get(group)].filter(matches).sort((left, right) => left.name.localeCompare(right.name));
+      if (!items.length) return '';
+      return `<optgroup label="${esc(group)}">${items.map((item) => (
+        `<option value="${esc(item.id)}"${item.id === selectedId ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
+      )).join('')}</optgroup>`;
+    }).join('');
+  return options || `<option value="">No podcasts match “${esc(query)}”</option>`;
+}
+
 function renderPodcastsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'podcasts';
@@ -5608,13 +5630,8 @@ function renderPodcastsView() {
     grouped.get(group).push(item);
   }
   const filter = state.podcastFilter || 'all';
-  const visibleGroups = PODCAST_GROUPS.filter((group) => grouped.has(group) && (filter === 'all' || group === filter));
-  const options = visibleGroups.map((group) => {
-    const items = [...grouped.get(group)].sort((left, right) => left.name.localeCompare(right.name));
-    return `<optgroup label="${esc(group)}">${items.map((item) => (
-      `<option value="${esc(item.id)}"${item.id === show.id ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
-    )).join('')}</optgroup>`;
-  }).join('');
+  const query = state.podcastQuery || '';
+  const options = podcastOptionsMarkup(query, show.id, filter);
   const groupOptions = `<option value="all"${filter === 'all' ? ' selected' : ''}>All categories</option>${PODCAST_GROUPS.filter((group) => grouped.has(group)).map((group) => (
     `<option value="${esc(group)}"${filter === group ? ' selected' : ''}>${esc(group.replace('Sports · ', ''))}</option>`
   )).join('')}`;
@@ -5625,6 +5642,14 @@ function renderPodcastsView() {
       <span class="listen-hero-kicker">Podcast · ${esc(show.category || show.region || 'Global')}</span>
       <h2>${esc(show.name)}</h2>
       <p>${esc(show.description || 'Latest episodes from this podcast.')}</p>
+      <div class="podcast-search-box">
+        <button type="button" class="podcast-search-btn" data-podcast-search-focus aria-label="Search podcasts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <label class="visually-hidden" for="podcastSearchInput">Search podcasts</label>
+        <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search podcasts, hosts or publishers…" value="${esc(query)}" autocomplete="off">
+        <button type="button" class="podcast-search-clear" data-clear-podcast-search aria-label="Clear podcast search"${query ? '' : ' hidden'}>×</button>
+      </div>
       <div class="podcast-selects">
         <div class="podcast-picker">
           <label class="podcast-picker-label" for="podcastGroupSelect">Category</label>
@@ -6456,6 +6481,20 @@ els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
 els.feedList.addEventListener('click', (event) => {
+  if (event.target.closest('[data-podcast-search-focus]')) {
+    document.getElementById('podcastSearchInput')?.focus();
+    return;
+  }
+  const clearPodcastSearch = event.target.closest('[data-clear-podcast-search]');
+  if (clearPodcastSearch) {
+    state.podcastQuery = '';
+    const input = document.getElementById('podcastSearchInput');
+    if (input) { input.value = ''; input.focus(); }
+    const select = document.getElementById('podcastShowSelect');
+    if (select) select.innerHTML = podcastOptionsMarkup('', selectedPodcastShow().id, state.podcastFilter);
+    clearPodcastSearch.hidden = true;
+    return;
+  }
   const groupEl = event.target.closest('[data-podcast-group]');
   if (groupEl) {
     applyPodcastGroup(groupEl.dataset.podcastGroup);
@@ -6518,6 +6557,29 @@ els.feedList.addEventListener('click', (event) => {
     showToast('Bookmark removed.');
     return;
   }
+});
+
+els.feedList.addEventListener('input', (event) => {
+  const input = event.target.closest('[data-podcast-search]');
+  if (!input) return;
+  state.podcastQuery = input.value;
+  if (input.value) {
+    state.podcastFilter = 'all';
+    const groupSelect = document.getElementById('podcastGroupSelect');
+    if (groupSelect) groupSelect.value = 'all';
+  }
+  const select = document.getElementById('podcastShowSelect');
+  if (select) select.innerHTML = podcastOptionsMarkup(state.podcastQuery, selectedPodcastShow().id, state.podcastFilter);
+  const clear = document.querySelector('[data-clear-podcast-search]');
+  if (clear) clear.hidden = !input.value;
+});
+
+els.feedList.addEventListener('keydown', (event) => {
+  const input = event.target.closest('[data-podcast-search]');
+  if (!input || event.key !== 'Enter') return;
+  event.preventDefault();
+  const select = document.getElementById('podcastShowSelect');
+  if (select?.value) applyPodcastSelection(select.value);
 });
 
 els.feedList.addEventListener('change', (event) => {
