@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:06:04.470Z",
+  "updatedAt": "2026-12-05T20:44:30.218Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -458,6 +458,18 @@
       "description": "The biggest stories of the day, explained by the journalists reporting them.",
       "episodes": [
         {
+          "id": "art-1003e7819f69",
+          "showId": "the-daily",
+          "showName": "The Daily",
+          "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
+          "description": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life. Thoughts? Email us at theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at ",
+          "pubDate": "2026-12-05T10:00:00.000Z",
+          "duration": 3653,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bc666646-f200-4063-8af1-03d086306453/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bc666646-f200-4063-8af1-03d086306453&feed=Sl5CSM3S",
+          "imageUrl": "https://image.simplecastcdn.com/images/082bdd7f-2cfd-41ac-b245-e50a79e0e871/e100195f-544b-4102-852b-d7fcccdcb18d/3000x3000/05theinterview_eisenberg_applespotify.jpg?aid=rss_feed",
+          "link": "https://www.nytimes.com/the-daily"
+        },
+        {
           "id": "art-97de591bf953",
           "showId": "the-daily",
           "showName": "The Daily",
@@ -875,18 +887,6 @@
           "duration": 2601,
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9180f736-fc34-4d0a-9e91-2c950688d797/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9180f736-fc34-4d0a-9e91-2c950688d797&feed=Sl5CSM3S",
           "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/118124e3-c6d3-44b5-8cf2-b8c4e10b4956/3000x3000/03thedaily_30songwriters_spotifyapple.jpg?aid=rss_feed",
-          "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "art-5480bd345a9d",
-          "showId": "the-daily",
-          "showName": "The Daily",
-          "title": "Daniel Radcliffe, Mariska Hargitay and the Happiest List on Earth",
-          "description": "With war, political wrangling and price hikes jockeying for headlines, it’s a rare thing to sit for an hour with a large group of strangers and focus on the small pleasures in life. But that’s what the show “Every Brilliant Thing” is all about. Since 2013, Duncan Macmillan’s audience-participation-heavy play has been performed in dozens of languages in hundreds of locations across the globe. It revolves around a cent",
-          "pubDate": "2026-04-26T10:00:00.000Z",
-          "duration": 2468,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6fbefa58-4114-4059-945d-6efa75f94257/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=6fbefa58-4114-4059-945d-6efa75f94257&feed=Sl5CSM3S",
-          "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/b65754e0-8176-43d3-9a32-bea180383bf7/3000x3000/everybrilliantthing73000x3000.jpg?aid=rss_feed",
           "link": "https://www.nytimes.com/the-daily"
         }
       ]
@@ -1348,6 +1348,18 @@
       "description": "The top business and markets stories in a short daily briefing.",
       "episodes": [
         {
+          "id": "art-181ac5f8eedd",
+          "showId": "wsj-whats-news",
+          "showName": "WSJ What's News",
+          "title": "What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
+          "description": "How did Jensen Huang’s testimony impact Nvidia stock? And could AI upend the crypto world? Plus, is a merger between Tesla and SpaceX on the horizon? Host Imani Moise discusses the biggest stock moves of the week and the news that drove them. Sign up for the WSJ's free Markets A.M. newsletter . Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data ",
+          "pubDate": "2026-12-05T11:00:00.000Z",
+          "duration": 311,
+          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/5f72f358-60f4-4ec7-9ff8-7fd31e85e726/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=5f72f358-60f4-4ec7-9ff8-7fd31e85e726&feed=BA5QWI2p",
+          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
           "id": "art-e53b26c4ea70",
           "showId": "wsj-whats-news",
           "showName": "WSJ What's News",
@@ -1764,18 +1776,6 @@
           "pubDate": "2026-11-12T22:03:00.000Z",
           "duration": 873,
           "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/01c2d349-01a9-4329-930d-e967291c4335/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=01c2d349-01a9-4329-930d-e967291c4335&feed=BA5QWI2p",
-          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
-          "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "art-0548250264d9",
-          "showId": "wsj-whats-news",
-          "showName": "WSJ What's News",
-          "title": "Nvidia’s Board Prepares to Oust Jensen Huang",
-          "description": "A.M. Edition for Nov. 12. One of the world's most valuable companies could soon be in need of a new leader. WSJ deputy tech editor Jeff Bercovici breaks down our exclusive reporting that a second affair by Nvidia’s Jensen Huang convinced its board to consider whether he should stay on as CEO. Plus, we’ll take the pulse of market analysts on what a leadership shakeup at Nvidia could mean for America’s chip leader and ",
-          "pubDate": "2026-11-12T11:28:00.000Z",
-          "duration": 780,
-          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/cc1c14b4-4380-44e0-acd3-01ba755bdaee/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=cc1c14b4-4380-44e0-acd3-01ba755bdaee&feed=BA5QWI2p",
           "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
           "link": "https://www.wsj.com/podcasts/whats-news"
         }
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-a720e71557d0",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+          "description": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host. Also: California has opened ",
+          "pubDate": "2026-12-05T12:00:00.000Z",
+          "duration": 1589,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0prhpvg.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0prhpss"
+        },
+        {
           "id": "art-09d5a700c539",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pnjxxc.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pnjy0z.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0pnjy0q"
-        },
-        {
-          "id": "art-1d5d57cdbe24",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "Special episode: Trump, Putin and Xi meeting",
-          "description": "This special episode of the Global News Podcast brings together our China specialist, our North America correspondent, and our Russia and Ukraine analyst, to discuss an unprecedented summit taking place this week. The US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping are due to meet in Shenzhen, China, for their first-ever trilateral talks. President Trump has said the agend",
-          "pubDate": "2026-11-17T20:00:00.000Z",
-          "duration": 2136,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pnhmvc.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pnhq2v.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pnhq1p"
         }
       ]
     },
@@ -3573,6 +3573,18 @@
       "description": "The three stories you need to start your day.",
       "episodes": [
         {
+          "id": "art-3bcc875afb58",
+          "showId": "up-first",
+          "showName": "Up First",
+          "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
+          "description": "President Trump travels to a key chip-making manufacturing site after bruising bipartisan scrutiny of Nvidia CEO Jensen Huang. Boston is setting up an \"incident command structure,\" originally designed to respond to wildfires, to try and prevent 40,000 residents from losing their health care. The biggest stock markets on Wall Street are adopting new trading hours that will allow investors to buy and sell stocks 23 hou",
+          "pubDate": "2026-12-05T14:54:37.000Z",
+          "duration": 904,
+          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5eaf9d79-3a03-470f-bee3-d47dae3b5d62/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5eaf9d79-3a03-470f-bee3-d47dae3b5d62&feed=HMwRVgVt&t=podcast&e=nx-s1-6064890&p=510318&d=904&size=14466029",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6064890/trump-and-semiconductors-medicaid-cuts-in-boston-wall-streets-new-trading-hours"
+        },
+        {
           "id": "art-085f9792f94b",
           "showId": "up-first",
           "showName": "Up First",
@@ -3991,18 +4003,6 @@
           "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c41b1493-c20f-4301-b54f-03e181ef9a8a/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=c41b1493-c20f-4301-b54f-03e181ef9a8a&feed=HMwRVgVt&t=podcast&e=nx-s1-6026052&p=510318&d=828&size=13262307",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
           "link": "https://www.npr.org/2026/11/02/nx-s1-6026052/michigan-democrats-feud-midterm-map-shifts-us-iran-diplomacy-efforts"
-        },
-        {
-          "id": "art-0ef7173d06dd",
-          "showId": "up-first",
-          "showName": "Up First",
-          "title": "Who decides the future of America?",
-          "description": "Millions of Americans have already cast their votes early ahead of Tuesday’s midterms. On this episode of The Sunday Story , NPR’s senior political correspondent Tamara Keith discusses the turbulent and unpredictable political landscape of this years’ midterm election. Rising costs and unpopular foreign policy decisions have some experts anticipating a blue wave. President Trump is predicting the opposite. But voters",
-          "pubDate": "2026-11-01T09:00:00.000Z",
-          "duration": 1601,
-          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/635fc896-b86c-4cec-80c7-0485094558e5/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=635fc896-b86c-4cec-80c7-0485094558e5&feed=HMwRVgVt&t=podcast&e=nx-s1-6023242&p=510318&d=1601&size=25624746",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3506x3506+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F79%2F20%2F044eff6a486eb30ed225c5bd85b8%2F8daa7e61-69f6-4c79-b456-e2db78a260aa.png",
-          "link": "https://www.npr.org/2026/11/01/nx-s1-6023242/2026-midterms-primer"
         }
       ]
     },
@@ -19618,6 +19618,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the hmong-speaking community.",
       "episodes": [
         {
+          "id": "art-c8a3d39dc388",
+          "showId": "sbs-hmong",
+          "showName": "SBS Hmong",
+          "title": "Feature: Kho Australia cov kev taw qhia noj zaub mov",
+          "description": "Tau muaj cov kev thov kho Australia cov Dietary Guidelines tshiab txij tau xyoo 2013 los no. Lub koom haum National Health and Medical Research Council (NHMRC) tau teev txog tej pov thawj tshiab txog tej zaub mov, tej kev noj zaub mov thiab cov kev tau txais kev noj qab nyob zoo coj los ua cov kev taw qhia kom tej neeg paub noj tej zaub mov pab kom tau txais kev noj qab nyob zoo. Cov kev taw qhia tshiab no hais kom n",
+          "pubDate": "2026-12-05T19:00:00.000Z",
+          "duration": 907,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hmong/20261206060114_991106-hmong-b39030b7-b3e9-4e1a-8a05-9fd6dc7807aa.mp3?awCollectionId=sbs-hmong&awGenre=News&awEpisodeId=000001a2-3fa3-df6a-a9a2-7fe3e38c0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hmong/20261206060117_393436-sbs-podcasts-sbshmong-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/hmong/hmv/podcast-episode/feature-updating-australias-dietary-guidelines/p31dejiiu"
+        },
+        {
           "id": "art-05f01cbee7f8",
           "showId": "sbs-hmong",
           "showName": "SBS Hmong",
@@ -20036,18 +20048,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hmong/20261110144214_349298-hmong-c377e5f1-ef2e-491e-aa29-09e4eeccad8f.mp3?awCollectionId=sbs-hmong&awGenre=News&awEpisodeId=000001a1-c367-d453-a7e3-ffeff1d30000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hmong/20261110144216_721748-sbs-podcasts-sbshmong-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/hmong/hmv/podcast-episode/tuesday-news-asic-urging-australians-to-be-cautious-about-changing-their-super-funds/xt54kq3zn"
-        },
-        {
-          "id": "art-a70a77a28c87",
-          "showId": "sbs-hmong",
-          "showName": "SBS Hmong",
-          "title": "Interview: Tsiab peb caug 2026-27",
-          "description": "Hmoob Australia lub tsiab peb caug xyoo 2026-27 no tau muaj tej tuam thawj tswj ceg xeev ntawm Hmoob tej koom haum ntawm xeev Victoria, nroog Brisbane thiab Far North Queensland (Cairns, Innisfail) tau los qhia tias yuav lwm qaib hnub twg, noj tsiab hnub twg, thiab yuav muaj tej activities dab tsi ua kev lom zem. #sbsaudiopodcast",
-          "pubDate": "2026-11-06T05:24:00.000Z",
-          "duration": 1240,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hmong/20261106162430_404904-hmong-433933e7-e9b7-45ae-9bbb-034ed438a604.mp3?awCollectionId=sbs-hmong&awGenre=News&awEpisodeId=000001a1-af40-d7ec-a7e3-bfc02c9a0000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hmong/20261106162514_189827-sbs-podcasts-sbshmong-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/hmong/hmv/podcast-episode/interview-hmong-new-year-festival-2026-27/jwgzch114"
         }
       ]
     },
@@ -20067,11 +20067,11 @@
           "showId": "sbs-italian",
           "showName": "SBS Italian",
           "title": "\"Come sto? Meglio di ieri e peggio di domani\", il ritorno di Paolo Belli",
-          "description": "A quattro mesi da un tragico incidente che lo ha portato ad abbandonare le scene, l'artista emiliano torna con il nuovo singolo “Come se non ci fosse un domani”, scritto da Mario Incudine. #sbsaudiopodcast",
+          "description": "L'artista emiliano torna con il nuovo singolo “Come se non ci fosse un domani”, scritto da Mario Incudine. #sbsaudiopodcast",
           "pubDate": "2026-12-05T00:44:00.000Z",
           "duration": 1236,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-italian/20261205114415_851879-italian-63503437-9ead-4c77-b117-43b566582dd7.mp3?awCollectionId=sbs-italian&awGenre=NEWS&awEpisodeId=000001a2-3d47-df90-a3ba-7fd7e9ea0000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-italian/20261205114418_185101-sbs-podcasts-sbsitalian-3000x3000px.png",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-italian/20261206072759_646588-sbs-podcasts-sbsitalian-3000x3000px.png",
           "link": "https://www.sbs.com.au/language/italian/it/podcast-episode/come-sto-meglio-di-ieri-e-peggio-di-domani-il-ritorno-di-paolo-belli/nr31nqmxo"
         },
         {
@@ -25423,7 +25423,7 @@
           "pubDate": "2026-12-05T00:00:00.000Z",
           "duration": 867,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261205110014_600850-mandarin-48cd06cb-b8b9-4dc4-b595-b7a790646b7e.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-4338-d298-afe3-4b78d9020000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261205110016_418163-mandarin-podcast-tile.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261206064533_975776-mandarin-podcast-tile.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/when-does-gambling-become-more-than-just-entertainment-recognizing-the-risks-and-seeking-help-early/grolyhmpq"
         },
         {
@@ -36528,6 +36528,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-40db4df8f824",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bản tin tối 05-12-2026",
+          "description": "Ít nhất hai công dân Úc nằm trong số những người bị bắt làm con tin trong một vụ tấn công nhằm vào khu khai thác mỏ tại Pakistan. Một phi công lái chiến đấu cơ F-16 của Mỹ được giải cứu sau khi máy bay rơi gần eo biển Hormuz. Ngôi sao bóng bầu dục nữ AFLW của Adelaide, Ebony Marinoff, chính thức yêu cầu chuyển sang thi đấu cho Sydney. #sbsaudiopodcast",
+          "pubDate": "2026-12-05T09:00:00.000Z",
+          "duration": 379,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261205200012_092893-vietnamese-b023a9aa-8eb6-479a-9d41-fcff964cbf3e.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-452c-dc19-a1ff-4d6dbec30000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261205200015_194166-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-05-12-2026/lnuwms9tq"
+        },
+        {
           "id": "art-456a8db7ec6e",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36946,18 +36958,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261201200114_932976-vietnamese-8eb38409-74a0-449f-bbfa-d193aa2641cc.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-3098-d1fc-adb6-3bbc60eb0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261201200116_981676-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-01-12-2026/xkfy40gdr"
-        },
-        {
-          "id": "art-6d783f6af82c",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "What does a Total Fire Ban mean? - Tìm hiểu nước Úc: Lệnh cấm đốt lửa toàn diện là gì?",
-          "description": "It takes only a tiny spark to start a bushfire. On hot, dry and windy days that spark could come from your BBQ or power tool. During periods of extreme fire danger, some everyday activities that could trigger an uncontrollable blaze are off limits. These restrictions are known as a Total Fire Ban. In this episode we unpack why Total Fire Bans matter and what rules we must follow to reduce the risk of fires starting o",
-          "pubDate": "2026-12-01T07:20:00.000Z",
-          "duration": 593,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/huong-dan-dinh-cu/20261201182034_539800-vietnamese-4aa19b03-a7df-4bb2-9e5c-48dc6504afcd.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-2ef0-d298-afe3-2ef83c200000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/huong-dan-dinh-cu/20261201182036_921590-sbs-ausexpl-podcasttile-vietnamese-3000x3000.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/what-does-a-total-fire-ban-mean/ch1tqcw8r"
         }
       ]
     },
@@ -49124,7 +49124,7 @@
           "id": "art-7a2b2b7e885e",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest",
+          "title": "Are You Ready For The AI Financial Meltdown Coming In 2027?",
           "description": "Are we headed for a market crash that will reshape the global economy? J.P. Morgan Chairman Michael Cembalest reveals his bold economic predictions for the next decade, breaking down the massive debt fueling the AI boom. Michael Cembalest is the Chairman of Market and Investment Strategy at J.P. Morgan Asset & Wealth Management who began his career managing emerging markets money in the 1980s and 1990s before becomin",
           "pubDate": "2026-12-03T06:00:00.000Z",
           "duration": 7115,
@@ -49136,11 +49136,11 @@
           "id": "art-15b30c3bf61d",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "AI Safety Researcher Nate Soares: Why Superintelligence Could End Humanity",
+          "title": "Are We Building The Last Thing Humanity Will Ever Create? | Nate Soares",
           "description": "What if humanity has less than 18 months before an uncontrollable intelligence renders our species obsolete? In this urgent conversation, Nate Soares exposes the realities of AI extinction risk and superintelligence, revealing why the reckless race to build godlike machines could end humanity and the exact steps we must take to stop it. Nate Soares is a former Google and Microsoft engineer and a pioneering AI safety ",
           "pubDate": "2026-11-30T06:00:00.000Z",
           "duration": 7396,
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8ATTNEJNH9PEBAS9ZJASH81.mp3?fcv=f9clqpt74k9rw1cxeaa3s6vo",
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8ATTNEJNH9PEBAS9ZJASH81.mp3?fcv=tsdzexawsgy5r2d2mhi7yfzc",
           "imageUrl": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M8AV064BC4YXC2QM17RF9KJC/nate_soares.ep_cover.jpg",
           "link": ""
         },
@@ -49160,11 +49160,11 @@
           "id": "art-db034d0903f9",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Ethical Hacker Ryan Montgomery: 3 Ways to Stop Getting Hacked",
+          "title": "Are You Being Watched Right Now? The Hidden Cameras In Your Home!",
           "description": "What could a hacker find about you in just 20 minutes? Old passwords? Phone number? Childhood home? Ethical hacker Ryan Montgomery aka 0day reveals how exposed your personal data already is, and the simple moves that protect your online privacy. Ryan Montgomery is an ethical hacker and cybersecurity expert who overcame addiction and jail as a teenager to become a go-to expert helping law enforcement unmask online pre",
           "pubDate": "2026-11-26T06:00:00.000Z",
           "duration": 6329,
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M73NYBZWRP2M8SXW5W2ZHVSP.mp3?fcv=ey4r339rdswhv3aax10njhwn",
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M73NYBZWRP2M8SXW5W2ZHVSP.mp3?fcv=hq7hltylolg3timzbut3bcgx",
           "imageUrl": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M78MAWP7TAA6C59070GY4JN1/montgomery_with_steven.jpg",
           "link": ""
         },
@@ -49172,11 +49172,11 @@
           "id": "art-e224a68aab01",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Are We Living Through The Biggest AI Bubble In History? | Steve Eisman",
+          "title": "Financial Crash Expert: Biggest Money Mistake You'll Make, Everyone Gets This Wrong! | Steve Eisman",
           "description": "Are we on the verge of a catastrophic economic recession driven by the AI boom? Legendary investor Steve Eisman sits down to discuss market crashes, bubbles and the next financial crisis, revealing the driving force behind the AI hype and how everyday people can protect their wealth. Steve Eisman is a renowned professional investor famously known for predicting the 2008 subprime mortgage collapse, a story immortalize",
           "pubDate": "2026-11-23T06:00:00.000Z",
           "duration": 5656,
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M6ZMGD93HSQPW18CPDQCPKWB.mp3?fcv=nnnntme3tweevskgv4t550ya",
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M6ZMGD93HSQPW18CPDQCPKWB.mp3?fcv=d9wscx8br79ly8z8gaezgb0a",
           "imageUrl": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M73HMGXDGFNVZ331VT6XF9JW/steve_eisman_cover.jpg",
           "link": ""
         },
@@ -62459,6 +62459,18 @@
       "description": "Tim Dillon’s satirical take on culture, politics and modern life.",
       "episodes": [
         {
+          "id": "art-e0fdf58063b8",
+          "showId": "tim-dillon-show",
+          "showName": "The Tim Dillon Show",
+          "title": "524: Warren Buffett, MAHA, & The Disappearing Uncrustables",
+          "description": "Episode #524 - Tim pays homage to the life of Warren Buffett, examines the MAHA movement amidst a particularly upsetting food shortage, and reflects on Jensen Huang's senate testimony. Become a Friend Of The Show https://bit.ly/BecomeAFriendOfTheShow and get access to weekly bonus audio episodes of the podcast! American Royalty Tour 🎟 https://punchup.live/TimDillon SPONSORS: Upwork Visit Upwork.com right now and pos",
+          "pubDate": "2026-12-05T17:00:00.000Z",
+          "duration": 4505,
+          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8989079.mp3?modified=1796464828&sid=5093219&source=rss",
+          "imageUrl": "https://audioboom.com/i/42464372.jpg",
+          "link": "https://audioboom.com/posts/8989079"
+        },
+        {
           "id": "art-4f17f817e167",
           "showId": "tim-dillon-show",
           "showName": "The Tim Dillon Show",
@@ -62466,7 +62478,7 @@
           "description": "Episode #523 – Tim reflects on boomers' concerns about AI, revelations from the Pope's diary, a recklessly misinterpreted fashion subculture among Afghan boys, and those living happily on the edge of societal collapse. Become a Friend Of The Show https://bit.ly/BecomeAFriendOfTheShow and get access to weekly bonus audio episodes of the podcast! American Royalty Tour 🎟 https://punchup.live/TimDillon SPONSORS: Aura Fr",
           "pubDate": "2026-11-28T17:00:00.000Z",
           "duration": 4809,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8982351.mp3?modified=1795884797&sid=5093219&source=rss",
+          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8982351.mp3?modified=1795886064&sid=5093219&source=rss",
           "imageUrl": "https://audioboom.com/i/42464372.jpg",
           "link": "https://audioboom.com/posts/8982351"
         },
@@ -62514,7 +62526,7 @@
           "description": "In this Halloween spectacular episode, Tim discusses Hegseth's doomsday plan, the golden age of public safety, Elon Musk's swarm of rights-less robots, Gen Z's potential as a generation, and Taco Bell's coronation over Wendy's.",
           "pubDate": "2026-10-31T20:23:46.000Z",
           "duration": 4194,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8971794.mp3?modified=1796015062&sid=5093219&source=rss",
+          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8971794.mp3?modified=1796015077&sid=5093219&source=rss",
           "imageUrl": "https://audioboom.com/i/43921652.jpg",
           "link": "https://audioboom.com/posts/8971794"
         },
@@ -62551,7 +62563,7 @@
           "pubDate": "2026-10-10T16:10:00.000Z",
           "duration": 3809,
           "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8962835.mp3?modified=1794200683&sid=5093219&source=rss",
-          "imageUrl": "https://audioboom.com/i/42381352.jpg",
+          "imageUrl": "https://audioboom.com/i/42464372.jpg",
           "link": "https://audioboom.com/posts/8962835"
         },
         {
@@ -62877,18 +62889,6 @@
           "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8880018.mp3?modified=1778562557&sid=5093219&source=rss",
           "imageUrl": "https://audioboom.com/i/42381352.jpg",
           "link": "https://audioboom.com/posts/8880018"
-        },
-        {
-          "id": "art-3b7de51b01f7",
-          "showId": "tim-dillon-show",
-          "showName": "The Tim Dillon Show",
-          "title": "488 - Bibi, Genghis Khan, & The Decency To Stay Home",
-          "description": "Tim discusses the online rumor that Benjamin Netanyahu is no longer alive, watches Pete Hegseth try to explain the war in Iran, reads about a homeless man who fought a Waymo, tells Americans to stop traveling during the TSA shutdown, and listens to Donald Trump talk about taking Cuba. Live Dates: 🎟 https://punchup.live/TimDillon SPONSORS: Aura Frames Exclusive $35-off Carver Mat at https://on.auraframes.com/TIM . Pr",
-          "pubDate": "2026-03-21T16:10:00.000Z",
-          "duration": 3163,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8877079.mp3?modified=1777957704&sid=5093219&source=rss",
-          "imageUrl": "https://audioboom.com/i/42381352.jpg",
-          "link": "https://audioboom.com/posts/8877079"
         }
       ]
     },
@@ -68269,6 +68269,18 @@
       "description": "Meticulously researched true-crime cases from Australia and around the world.",
       "episodes": [
         {
+          "id": "art-fc224e5da701",
+          "showId": "casefile",
+          "showName": "Casefile True Crime",
+          "title": "Case 359: Helen Bailey",
+          "description": "*** Content warnings: Animal cruelty *** One afternoon in 2016, 51-year-old children’s author Helen Bailey failed to return home from her usual walk. Her partner, 56-year-old Ian Stewart, arrived home that afternoon to find a note in which Helen explained she “needed some space” and would be going away for a while. Ian was unsurprised; after all, Helen had been mysteriously ill over the preceding few months, and she’",
+          "pubDate": "2026-12-05T09:11:55.000Z",
+          "duration": 5921,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/6b13d42c067110e2f5d503b8/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1796461713489-0d72adb5-0e40-44c5-8922-2c341ac30ba6.jpeg",
+          "link": "https://shows.acast.com/casefile-true-crime/episodes/case-359-helen-bailey"
+        },
+        {
           "id": "art-7475cab9a917",
           "showId": "casefile",
           "showName": "Casefile True Crime",
@@ -68687,18 +68699,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69d9f63ccdaa3e377cc5b387/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1775891634519-9aa5da43-81cc-4401-9238-66b5af9b68cd.jpeg",
           "link": "https://shows.acast.com/casefile-true-crime/episodes/case-338-the-folbigg-children-part-22"
-        },
-        {
-          "id": "art-9358ae281ab9",
-          "showId": "casefile",
-          "showName": "Casefile True Crime",
-          "title": "Case 338: The Folbigg Children (Part 1/2)",
-          "description": "[Part 1 of 2] *** Content warning: child victims *** Married couple Craig and Kathleen Folbigg wanted nothing more than to be parents. Throughout the late 1980s and 1990s, Kathleen gave birth to four children—Caleb, Patrick, Sarah and Laura—but tragically, none of them survived past their second birthdays. While each death was initially attributed to natural causes, the question started to emerge – had Kathleen done ",
-          "pubDate": "2026-04-04T08:48:19.000Z",
-          "duration": 5548,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69d0d0541d7024f1a792a39d/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1775292183588-811dc03f-c949-4331-b370-4e0e93442872.jpeg",
-          "link": "https://shows.acast.com/casefile-true-crime/episodes/case-338-the-folbigg-children-part-12"
         }
       ]
     },
@@ -75666,6 +75666,18 @@
       "description": "Special-operations veterans and military leaders in long-form conversation.",
       "episodes": [
         {
+          "id": "art-67242bc254bf",
+          "showId": "team-house",
+          "showName": "The Team House",
+          "title": "FBI Sniper & Bomb Tech: Waco, Oklahoma City & 9/11 | Barry Black",
+          "description": "We sit down with former FBI bomb technician and SWAT sniper Barry Black to discuss his 31-year career, including firsthand accounts of the Waco siege, Oklahoma City bombing, and September 11 attacks. From tracking down Timothy McVeigh to investigating international fraud, terrorist bomb plots, and weapons of mass destruction, Black takes us inside some of the FBI's most consequential investigations. Grab Barry's book",
+          "pubDate": "2026-12-05T08:05:02.000Z",
+          "duration": 5787,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/76865144/barry_black.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c44263c6e15bf292d01406ee83046285.jpg",
+          "link": "https://www.spreaker.com/episode/fbi-sniper-bomb-tech-waco-oklahoma-city-9-11-barry-black--76865144"
+        },
+        {
           "id": "art-024fd5b8cd58",
           "showId": "team-house",
           "showName": "The Team House",
@@ -76084,18 +76096,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/75359523/fbi_hrt.mp3",
           "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c5afe7303b6961691a3fe95e28df97d2.jpg",
           "link": "https://www.spreaker.com/episode/inside-the-fbi-hostage-rescue-team-kyle-vowinkel--75359523"
-        },
-        {
-          "id": "art-47552808439e",
-          "showId": "team-house",
-          "showName": "The Team House",
-          "title": "Will the U.S. Strike the Houthis For Saudi Arabia? | EYES ON GEOPOLITICS",
-          "description": "We break down the escalating Houthi campaign against Saudi Arabia, the growing threat to shipping through the Bab al-Mandab, and whether the U.S. will intervene as Gulf air-defense stocks and regional confidence in Washington come under strain. We also look at Europe’s fears of further Russian escalation, North Korea exploiting America’s divided attention, and Ukraine’s massive drone and missile strike campaign insid",
-          "pubDate": "2026-09-21T07:09:14.000Z",
-          "duration": 4004,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/75263055/us_houthis_saudi_arabia.mp3",
-          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b083f92f604af2bd26e0b0f88785a434.jpg",
-          "link": "https://www.spreaker.com/episode/will-the-u-s-strike-the-houthis-for-saudi-arabia-eyes-on-geopolitics--75263055"
         }
       ]
     },
@@ -77891,6 +77891,18 @@
       "description": "Fr. Mike Schmitz reads through the Bible with daily context and commentary.",
       "episodes": [
         {
+          "id": "art-77ddd3fde65a",
+          "showId": "bible-in-a-year",
+          "showName": "The Bible in a Year",
+          "title": "Day 339: Priscilla and Aquila (2026)",
+          "description": "Fr. Mike reminds us that God uses crooked lines to make a straight story, like Paul’s witness to Priscilla and Aquila as they encounter the person of Christ and become missionaries. Just like Apollos accepted correction, Fr. Mike invites us to courageously open ourselves up to learning and growing. Today’s readings are Acts 18, 1 Corinthians 16, and Proverbs 28:19-21. For the complete reading plan, visit ascensionpre",
+          "pubDate": "2026-12-05T08:15:00.000Z",
+          "duration": 950,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/1caa587b-9210-42fd-8e20-59625ddb924f.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
+          "link": "https://bibleinayear.fireside.fm/day-339-2028"
+        },
+        {
           "id": "art-ac0cd6f7785f",
           "showId": "bible-in-a-year",
           "showName": "The Bible in a Year",
@@ -78309,18 +78321,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/121c8b40-1084-4d18-b1bc-ff45a6da6f04.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
           "link": "https://bibleinayear.fireside.fm/day-306-2026"
-        },
-        {
-          "id": "art-1a79d2f34ff6",
-          "showId": "bible-in-a-year",
-          "showName": "The Bible in a Year",
-          "title": "Day 305: The Defender (2026)",
-          "description": "As we hear the re-telling of the story of Judas Maccabbeus and his brothers fighting for the honor of the Lord's Temple in 2 Maccabees, Fr. Mike points out how this version gives us an insight into their recognition of God's presence, mercy, and justice in their circumstances. We learn that no matter what we are going through, we can trust that God is our great defender who is present and active in all circumstances ",
-          "pubDate": "2026-11-01T08:15:00.000Z",
-          "duration": 1237,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/24892b91-0802-4d4e-9803-bd85e1542d6a.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
-          "link": "https://bibleinayear.fireside.fm/day-305-2026"
         }
       ]
     },
@@ -78335,6 +78335,18 @@
       "site": "https://ascensionpress.com",
       "description": "A daily walk through the Catholic Catechism with Fr. Mike Schmitz.",
       "episodes": [
+        {
+          "id": "art-641a8d1be81a",
+          "showId": "catechism-in-a-year",
+          "showName": "The Catechism in a Year",
+          "title": "Day 339: Prayer of Praise (2026)",
+          "description": "We examine both prayers of praise and also the “nuggets” for this section on the forms of prayer. Fr. Mike emphasizes that praise is giving God glory for who he is. He also emphasizes that the Eucharist is the ultimate prayer of praise, and that every time we pray we are joining our lives to the saints and prophets who have gone before us. Today’s readings are Catechism paragraphs 2639-2649. This episode has been fou",
+          "pubDate": "2026-12-05T08:15:00.000Z",
+          "duration": 800,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/37d8cd0f-d750-4b62-b278-b5d905fcb6fc.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
+          "link": "https://catechisminayear.fireside.fm/day-339-2026"
+        },
         {
           "id": "art-e05228e3fba3",
           "showId": "catechism-in-a-year",
@@ -78754,18 +78766,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/49efd06b-64cc-413a-a00e-484b3319425b.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
           "link": "https://catechisminayear.fireside.fm/day-304-2026"
-        },
-        {
-          "id": "art-51e99a274e25",
-          "showId": "catechism-in-a-year",
-          "showName": "The Catechism in a Year",
-          "title": "Day 303: Summary of the Fifth Commandment (2026)",
-          "description": "The Church offers us a consistent ethic of life from the moment of conception until death. In today’s “Nugget Day,” we review the main takeaways from our readings about the fifth commandment. Fr. Mike reiterates that the Church’s teachings on the value of human life stem from the truth that every human life is sacred; God wills each person for his own sake. Today’s readings are Catechism paragraphs 2318-2330. This ep",
-          "pubDate": "2026-10-30T07:15:00.000Z",
-          "duration": 866,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/3c680125-e7b4-46e9-b8c0-9f16521b6330.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
-          "link": "https://catechisminayear.fireside.fm/day-303-2026"
         }
       ]
     },
@@ -80116,6 +80116,18 @@
       "description": "Daily Bible teaching from pastor Alistair Begg.",
       "episodes": [
         {
+          "id": "art-f5ccda43f19c",
+          "showId": "truth-for-life",
+          "showName": "Truth For Life",
+          "title": "The Annunciation (Part 2 of 2)",
+          "description": "Does familiarity with the Christmas story cause you to gloss over the mysterious and miraculous aspects? Could you respond in faith the way Mary and Joseph responded to the angelic visits? Find out how it’s possible, on Truth For Life with Alistair Begg. ----------------------------------------- • Click here and look for \"FROM THE SERMON\" to stream or read the full message. • This program is part of the series ‘Histo",
+          "pubDate": "2026-12-05T08:00:00.000Z",
+          "duration": 0,
+          "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Dec-05-2026.mp3",
+          "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
+          "link": "https://www.truthforlife.org/broadcasts/2026/12/05/the-annunciation-part-2-of-2--/"
+        },
+        {
           "id": "art-e5416bbfff34",
           "showId": "truth-for-life",
           "showName": "Truth For Life",
@@ -80510,18 +80522,6 @@
           "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Oct-28-2026.mp3",
           "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
           "link": "https://www.truthforlife.org/broadcasts/2026/10/28/glory-to-god-part-2-of-2-/"
-        },
-        {
-          "id": "art-5336b471cc81",
-          "showId": "truth-for-life",
-          "showName": "Truth For Life",
-          "title": "Glory to God (Part 1 of 2)",
-          "description": "When you read Scripture, do you think about how it applies to you? Practical applications are important—but not the best place to begin. On Truth For Life, Alistair Begg teaches where you should focus first. It’ll change your perspective on everything else! ----------------------------------------- • Click here and look for \"FROM THE SERMON\" to stream or read the full message. • This program is part of the series A S",
-          "pubDate": "2026-10-27T07:00:00.000Z",
-          "duration": 0,
-          "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Oct-27-2026.mp3",
-          "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
-          "link": "https://www.truthforlife.org/broadcasts/2026/10/27/glory-to-god-part-1-of-2-/"
         }
       ]
     },
@@ -80982,6 +80982,18 @@
       "description": "Lectures and reminders on faith, justice and the life of the Prophet.",
       "episodes": [
         {
+          "id": "art-bbdd8b9eda29",
+          "showId": "omar-suleiman",
+          "showName": "Omar Suleiman",
+          "title": "When Big Ai Borrows Shaytans Promises",
+          "description": "",
+          "pubDate": "2026-12-04T04:49:51.000Z",
+          "duration": 1484,
+          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-when-big-ai-borrows-shaytans-promises-2026-12-04.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
+          "link": "https://muslimcentral.com/omar-suleiman-when-big-ai-borrows-shaytans-promises"
+        },
+        {
           "id": "art-77543a0baf11",
           "showId": "omar-suleiman",
           "showName": "Omar Suleiman",
@@ -81400,18 +81412,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-they-love-allah-more-than-anything-page-24-2026-09-30.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
           "link": "https://muslimcentral.com/omar-suleiman-they-love-allah-more-than-anything-page-24"
-        },
-        {
-          "id": "art-a7c950d662e8",
-          "showId": "omar-suleiman",
-          "showName": "Omar Suleiman",
-          "title": "Signs Of The Hour #19 Why Modern Life Makes Every Death Feel Sudden",
-          "description": "",
-          "pubDate": "2026-09-29T09:08:30.000Z",
-          "duration": 873,
-          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-why-modern-life-makes-every-death-feel-sudden-signs-of-the-hour-ep-19-2026-09-29.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
-          "link": "https://muslimcentral.com/omar-suleiman-why-modern-life-makes-every-death-feel-sudden-signs-of-the-hour-ep-19"
         }
       ]
     },
@@ -95404,6 +95404,18 @@
       "description": "Yoga, mysticism and inner transformation with Sadhguru.",
       "episodes": [
         {
+          "id": "art-b03442bade4d",
+          "showId": "sadhguru",
+          "showName": "The Sadhguru Podcast",
+          "title": "Eat This Before Your Meal #DailyWisdom",
+          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
+          "pubDate": "2026-12-05T12:30:00.000Z",
+          "duration": 139,
+          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC3387100310.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/127c8af6-efb2-11f1-b078-df2967a22264/image/e35428f4b8f495f01507eac4f8cbd331.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/127c8af6-efb2-11f1-b078-df2967a22264"
+        },
+        {
           "id": "art-eb0dfd7277a3",
           "showId": "sadhguru",
           "showName": "The Sadhguru Podcast",
@@ -95822,18 +95834,6 @@
           "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC7842597220.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/952cd0ee-dea7-11f1-9acc-1b71120b9d07/image/e35428f4b8f495f01507eac4f8cbd331.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/952cd0ee-dea7-11f1-9acc-1b71120b9d07"
-        },
-        {
-          "id": "art-05bae23c586d",
-          "showId": "sadhguru",
-          "showName": "The Sadhguru Podcast",
-          "title": "Quick Breakfast Recipe By Sadhguru #DailyWisdom",
-          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
-          "pubDate": "2026-11-10T12:30:00.000Z",
-          "duration": 108,
-          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC3561328792.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/bdddd146-dc1d-11f1-b0af-07ab8f29c0d9/image/e35428f4b8f495f01507eac4f8cbd331.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/bdddd146-dc1d-11f1-b0af-07ab8f29c0d9"
         }
       ]
     },
@@ -102969,6 +102969,18 @@
       "description": "How everything works, explained one topic at a time.",
       "episodes": [
         {
+          "id": "art-b1a4b7cee61f",
+          "showId": "stuff-you-should-know",
+          "showName": "Stuff You Should Know",
+          "title": "Selects: La Dame de Fer (Eiffel Tower)",
+          "description": "The Eiffel Tower is one of the top destinations on Planet Earth. It turns out to be a pretty cool feat of engineering as well. Take a tour with Josh and Chuck in this classic episode. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-05T10:00:00.000Z",
+          "duration": 2970,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c3ea9047-d7c1-4da9-b5cd-b512015199a9/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
+          "link": "https://omny.fm/shows/stuff-you-should-know-1/selects-la-dame-de-fer-eiffel-tower"
+        },
+        {
           "id": "art-687c99b2947f",
           "showId": "stuff-you-should-know",
           "showName": "Stuff You Should Know",
@@ -103387,18 +103399,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/6badb8c6-5351-4a96-924b-b4d60123f7fe/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
           "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
           "link": "https://omny.fm/shows/stuff-you-should-know-1/stand-up-comedy-pt-i"
-        },
-        {
-          "id": "art-ba77cc22639f",
-          "showId": "stuff-you-should-know",
-          "showName": "Stuff You Should Know",
-          "title": "Selects: How Bras Work",
-          "description": "Bras are loved and hated, sometimes at the same time. But as difficult and restrictive as they can be, they rescued women from a much cruel contraption: corsets. The question remains, though, do women need bras at all? Listen to this classic episode to find out. See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-10-03T09:00:00.000Z",
-          "duration": 3186,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/f582c445-37a0-4e9d-b7dd-b4d600e4b4c3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
-          "link": "https://omny.fm/shows/stuff-you-should-know-1/selects-how-bras-work"
         }
       ]
     },
@@ -103859,6 +103859,18 @@
       "description": "A new idea every weekday from the world’s best TED talks.",
       "episodes": [
         {
+          "id": "art-cd5a8a44287a",
+          "showId": "ted-talks-daily",
+          "showName": "TED Talks Daily",
+          "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+          "description": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come from — and why he’s still hopeful for a future with no bugs at all. Hosted on Acast. See acast.com/privacy for more information.",
+          "pubDate": "2026-12-05T16:00:00.000Z",
+          "duration": 1006,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
+          "link": "http://go.ted.com/mikkohypponen"
+        },
+        {
           "id": "art-5a7da98cde6f",
           "showId": "ted-talks-daily",
           "showName": "TED Talks Daily",
@@ -104277,18 +104289,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae8b9dc008b613dfe44544b/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
           "link": "http://go.ted.com/jeffmaurer"
-        },
-        {
-          "id": "art-cd78b5924fda",
-          "showId": "ted-talks-daily",
-          "showName": "TED Talks Daily",
-          "title": "What kids wish their parents knew about fun | Mila Rojas",
-          "description": "When was the last time you played, just for fun? Eleven-year-old Mila Rojas has noticed that adults — buried under schedules, expectations and the pressure to be serious — often see play as unproductive. In this delightful talk, she shows why having fun is key for families to connect and shares some simple ways to bring more joy into everyday life. Hosted on Acast. See acast.com/privacy for more information.",
-          "pubDate": "2026-11-03T16:00:00.000Z",
-          "duration": 514,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae8b9cd008b613dfe44544a/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
-          "link": "http://go.ted.com/milarojas"
         }
       ]
     },
@@ -104303,6 +104303,18 @@
       "site": "https://www.bbc.co.uk/programmes/p02nrsln",
       "description": "Daily football news, debate and reaction from the Premier League and beyond.",
       "episodes": [
+        {
+          "id": "art-18c048e1e812",
+          "showId": "bbc-football-daily",
+          "showName": "Football Daily",
+          "title": "Mauricio Pochettino: Is he in a relegation battle?",
+          "description": "The new Manchester United manager Mauricio Pochettino sits down with Betty Glover and gives his thoughts on his first few weeks in the role. He discusses the need for wins, building the confidence of players and hopes for the future. Pochettino also delves into his style of play and what he wants to see from this squad of players. And not only that, thoughts on the January transfer window, the departure of Jason Wilc",
+          "pubDate": "2026-12-05T10:04:00.000Z",
+          "duration": 844,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prl4m3.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0lwqw37.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0prl521"
+        },
         {
           "id": "art-9b72d293469c",
           "showId": "bbc-football-daily",
@@ -104722,18 +104734,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pjlmkm.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pgvdcq.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0phzkpn"
-        },
-        {
-          "id": "art-87edfb3cf8d3",
-          "showId": "bbc-football-daily",
-          "showName": "Football Daily",
-          "title": "Sean Dyche - The Football Interview",
-          "description": "In this week’s edition of The Football Interview, Kelly Somers speaks to the former Burnley, Everton, and Nottingham Forest manager Sean Dyche. They speak about life after management, being a football dad, reflecting on his time at Nottingham Forest and, his love for cooking. TIME CODES 00:00 Intro 00:50 Starting out on social media 01:40 Leaving Nottingham Forest 05:30 Being a football dad 07:20 The love of music 08",
-          "pubDate": "2026-10-24T09:00:00.000Z",
-          "duration": 969,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pj7ww2.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pj7y72.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pj7y5v"
         }
       ]
     },
@@ -114094,6 +114094,18 @@
       "description": "Robert Kiyosaki’s straight-talking advice on investing, personal finance and starting a business.",
       "episodes": [
         {
+          "id": "art-e02dd8988cf2",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "EXPOSED: Why YOUR Savings Never Come Home — And How the Rich Get Their Money Back",
+          "description": "In this episode of The Rich Dad Radio Show, Robert reveals the one question rich dad asked before every deal, the question most investors never ask. He explains why the rich focus on getting their money BACK while keeping the asset, and how one dollar can buy one property, then another, without going back to the paycheck. But this strategy cuts both ways. The same leverage that makes the rich richer can wipe out an i",
+          "pubDate": "2026-12-05T10:00:00.000Z",
+          "duration": 1832,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_12.05.26.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/exposed-why-your-savings-never-come-home-and-how-the-rich-get-their-money-back"
+        },
+        {
           "id": "art-c829258d7502",
           "showId": "rich-dad-radio",
           "showName": "Rich Dad Radio Show",
@@ -114512,18 +114524,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_Silver_8.08.26.mp3?dest-id=5081130",
           "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
           "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/why-china-india-and-russia-are-buying-so-much-silver-and-what-it-means-for-your-money"
-        },
-        {
-          "id": "art-1425f5a9e302",
-          "showId": "rich-dad-radio",
-          "showName": "Rich Dad Radio Show",
-          "title": "Bitcoin Price Prediction: Why Bitcoin Could Reach $12.5M by 2031",
-          "description": "Bitcoin price prediction has become one of the biggest questions facing investors as governments continue expanding the money supply and inflation reshapes the global economy. In this episode of the Rich Dad Radio Show, Robert Kiyosaki is joined by Robert Breedlove, Anthony Pompliano, and Mark Moss to examine why many Bitcoin advocates believe the world's monetary system is approaching a historic turning point. Toget",
-          "pubDate": "2026-08-05T10:00:00.000Z",
-          "duration": 2101,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RD_Robert_Breedlove_ad_at_14.39_and_25.34.mp3?dest-id=5081130",
-          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
-          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/bitcoin-price-prediction-why-bitcoin-could-reach-125m-by-2031"
         }
       ]
     },
@@ -134192,6 +134192,18 @@
       "description": "The overlooked people, places and stories that history classes skipped.",
       "episodes": [
         {
+          "id": "art-ca8d978efa65",
+          "showId": "stuff-you-missed-history",
+          "showName": "Stuff You Missed in History Class",
+          "title": "SYMHC Classics: André Le Nôtre, Part 1",
+          "description": "This 2020 episode covers Andre Le N&ocirc;tre's work, which defined the French formal garden in the 17th century. Today in part one, we&rsquo;re going to cover his life up to a project for a controversial property owner. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-05T14:00:00.000Z",
+          "duration": 1715,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/6aa80b2e-3d51-47f4-a80c-b5140055c4fe/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
+          "link": "https://omny.fm/shows/stuff-you-missed-in-history-class/symhc-classics-andr-le-n-tre-part-1"
+        },
+        {
           "id": "art-e99e150fd743",
           "showId": "stuff-you-missed-history",
           "showName": "Stuff You Missed in History Class",
@@ -134610,18 +134622,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/6d64ca83-78f8-433f-8278-b4d70163bf2f/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
           "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
           "link": "https://omny.fm/shows/stuff-you-missed-in-history-class/sara-weiss-s-journeys-to-the-planet-mars"
-        },
-        {
-          "id": "art-4c43e276df8f",
-          "showId": "stuff-you-missed-history",
-          "showName": "Stuff You Missed in History Class",
-          "title": "SYMHC Classics: Charles Colchester",
-          "description": "This 2021 episode covers Colchester, who claimed to be psychic and may have warned President Abraham Lincoln that he was going to be assassinated. See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-10-03T13:00:00.000Z",
-          "duration": 2029,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/2373482e-1530-4462-b92c-b4d601856879/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
-          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
-          "link": "https://omny.fm/shows/stuff-you-missed-in-history-class/symhc-classics-charles-colchester"
         }
       ]
     },
@@ -136586,6 +136586,18 @@
       "description": "Hip-hop news, music and culture from Joe Budden and the JBP crew.",
       "episodes": [
         {
+          "id": "art-69f7a7c63750",
+          "showId": "joe-budden",
+          "showName": "The Joe Budden Podcast",
+          "title": "Episode 987 | \"I Dare You To Laugh\"",
+          "description": "The latest episode from the JBP begins with reaction to Joy Taylor's clip about not wanting to be someone's first baddie (26:40) before turning to the full release of the Angie Martinez & Tupac interview (41:00). Mona addresses Joe's comments about tour sales for the JBP (1:12:50), in new music 2 Chainz drops 'Playaz Only Live Once' (1:29:50), Don Toliver's release of 'NITROUS' (1:41:45), Tsu Surf's 'Toxic' (1:47:51)",
+          "pubDate": "2026-12-05T10:00:00.000Z",
+          "duration": 12234,
+          "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/Joe_Budden_Podcast_987.mp3?dest-id=2422538",
+          "imageUrl": "https://static.libsyn.com/p/assets/0/c/7/0/0c709997ef993efc5f2e77a3093c12a1/987A.png",
+          "link": "http://www.patreon.com/joebudden"
+        },
+        {
           "id": "art-3048f442e4b8",
           "showId": "joe-budden",
           "showName": "The Joe Budden Podcast",
@@ -137003,18 +137015,6 @@
           "duration": 9693,
           "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/JBP_Episode_952_.mp3?dest-id=2422538",
           "imageUrl": "https://static.libsyn.com/p/assets/b/1/7/1/b17192483e4327f3d959afa2a1bf1c87/1232.png",
-          "link": "http://www.patreon.com/joebudden"
-        },
-        {
-          "id": "art-220113d0ad78",
-          "showId": "joe-budden",
-          "showName": "The Joe Budden Podcast",
-          "title": "Episode 951 | \"On The Record\"",
-          "description": "The latest episode from the JBP begins with Forbes Highest-Paid Podcasters of 2026 list (25:15) before turning to new music from Cardi B (42:53), Meek Mill (49:20), and Wale (1:02:08). Dave East removes 38 Spesh from his new album with Harry Fraud (1:08:57), Lil Wayne is going viral again after his most recent show (1:20:55), and a strange headline involving DJ Envy (1:38:55). Also, more allegations against actor and",
-          "pubDate": "2026-08-01T09:00:00.000Z",
-          "duration": 11151,
-          "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/Joe_Budden_Podcast_951.mp3?dest-id=2422538",
-          "imageUrl": "https://static.libsyn.com/p/assets/7/d/b/c/7dbcee0e8b9d2e67d959afa2a1bf1c87/11111.png",
           "link": "http://www.patreon.com/joebudden"
         }
       ]
@@ -143094,436 +143094,436 @@
       "description": "Short, animated lessons on science, history, language and big questions.",
       "episodes": [
         {
-          "id": "art-8722913323c6",
+          "id": "art-4afb5b623c58",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "How did ancient cultures produce beer? - Malcolm Purinton",
-          "description": "Trace the history and evolution of beer, from its first known existence 13,000 years ago to the modern beverage we know today.--Today, there are over 100 distinct beer varieties, from pilsners and bocks, to porters, stouts, and IPAs. The oldest evidence of beer brewing dates back 13,000 years, but experts believe the drink developed independently across the world. So, how did ancient civilizations brew beer, and how ",
-          "pubDate": "2026-12-05T08:00:00.000Z",
-          "duration": 578,
-          "audioUrl": "https://traffic.megaphone.fm/VG4683353476.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4de5142e-4a43-11f1-9f3b-271dbe76f753/image/44c02d6857f6be4ef5ca7756e21ca44a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/4de5142e-4a43-11f1-9f3b-271dbe76f753"
+          "title": "Cell membranes are way more complicated than you think - Nazzy Pakpour",
+          "description": "Check out TED-Ed's Tumblr: http://teded.tumblr.com/Uploaded 21-08-17View full lesson: https://ed.ted.com/lessons/cell-membranes-are-way-more-complicated-than-you-think-nazzy-pakpourCell membranes are structures of contradictions. These oily films are hundreds of times thinner than a strand of spider silk, yet strong enough to protect the delicate contents of life: the cell’s watery cytoplasm, genetic material, organe",
+          "pubDate": "2026-12-05T20:37:00.000Z",
+          "duration": 515,
+          "audioUrl": "https://traffic.megaphone.fm/VG2424860617.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/c24a1942-4af0-11f1-bd72-eb597c207cbe/image/2dab8cc11439cec7be740e47ccffb403.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/c24a1942-4af0-11f1-bd72-eb597c207cbe"
         },
         {
-          "id": "art-437c8b816ac4",
+          "id": "art-16f73b538aa6",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "The surprising secrets of hummingbird flight - Kristiina J. Hurme and Alejandro Rico-Guevara",
-          "description": "Dig into the incredible fighting, feeding, and flying capabilities of hummingbirds.Uploaded 08-04-21--In just a matter of seconds, hummingbirds can perform astonishing aerial acrobatics, eat lunch in midair, pollinate a flower, even escape threats while upside-down. And they can do this all while achieving sustained hovering flight— an aerial feat no other bird can perform. How do they do it? Kristiina J. Hurme and A",
-          "pubDate": "2026-12-05T07:44:00.000Z",
-          "duration": 499,
-          "audioUrl": "https://traffic.megaphone.fm/VG5742104195.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/e3c6c6d4-4a9a-11f1-83d4-dfe1b567f5ba/image/67db349c8f2c1a765c8cb91717df881b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/e3c6c6d4-4a9a-11f1-83d4-dfe1b567f5ba"
+          "title": "A doctor's touch - Abraham Verghese",
+          "description": "Modern medicine is in danger of losing a powerful, old-fashioned tool: human touch. Physician and writer Abraham Verghese describes our strange new world where patients are merely data points, and calls for a return to the traditional one-on-one physical exam. Uploaded 16-08-13Talk by Abraham Verghese. Learn more about your ad choices. Visit megaphone.fm/adchoices Learn more about your ad choices. Visit megaphone.fm/",
+          "pubDate": "2026-12-05T20:32:00.000Z",
+          "duration": 1487,
+          "audioUrl": "https://traffic.megaphone.fm/VG9064983594.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/9ad23cea-4aab-11f1-917a-cfc7da1c366e/image/9c690c2cc58180064bae88dbaa6fee32.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/9ad23cea-4aab-11f1-917a-cfc7da1c366e"
         },
         {
-          "id": "art-dc69b20df735",
+          "id": "art-42e9973cb1bc",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Why neutrinos matter - Sílvia Bravo Gallart",
-          "description": "View full lesson: http://ed.ted.com/lessons/why-neutrinos-matter-silvia-bravo-gallartUploaded 28-04-15Elementary particles are the smallest known building blocks in the universe—and the neutrino is one of the smallest of the small. These tiny neutrinos can tell us about the furthest reaches and most extreme environments of the universe ... but only if we can catch them. Sílvia Bravo Gallart details how the IceCube te",
-          "pubDate": "2026-12-05T07:28:00.000Z",
-          "duration": 475,
-          "audioUrl": "https://traffic.megaphone.fm/VG1343717906.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6dd9e540-4ae1-11f1-aaba-e7feaf4af497/image/810c1b03e31938578fdcfbe9d96a93b7.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/6dd9e540-4ae1-11f1-aaba-e7feaf4af497"
-        },
-        {
-          "id": "art-c3686568148b",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Just How Minuscule is an Atom?",
-          "description": "Just how small are atoms? And what's inside them? The answers turn out to be astounding, even for those who think they know. This fast-paced animation uses spectacular metaphors (imagine a blueberry the size of a football stadium!) to give a visceral sense of the building blocks that make our world.Lesson by Jonathan Bergmann, animation by Cognitive Media. Learn more about your ad choices. Visit megaphone.fm/adchoice",
-          "pubDate": "2026-12-05T07:12:00.000Z",
-          "duration": 522,
-          "audioUrl": "https://traffic.megaphone.fm/VG8294927351.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4af233b8-4a44-11f1-8f61-4be0cc8e455c/image/1ff272bbef9d45147deb3a27117bbe8e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/4af233b8-4a44-11f1-8f61-4be0cc8e455c"
-        },
-        {
-          "id": "art-a764ba3c06fe",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Our failing schools. Enough is enough! - Geoffrey Canada",
-          "description": "Why, why, why does our education system look so similar to the way it did 50 years ago? Millions of students were failing then, as they are now -- and it's because we're clinging to a business model that clearly doesn't work. Education advocate Geoffrey Canada dares the system to look at the data, think about the customers and make systematic shifts in order to help greater numbers of kids excel. Uploaded 16-08-13Tal",
-          "pubDate": "2026-12-05T06:56:00.000Z",
-          "duration": 1405,
-          "audioUrl": "https://traffic.megaphone.fm/VG5975170377.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/2ae0ee5e-4aab-11f1-a0c3-6bc562f87984/image/729279dc1e9172c7ca95e236d12443d3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/2ae0ee5e-4aab-11f1-a0c3-6bc562f87984"
-        },
-        {
-          "id": "art-dea144056ae5",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "The Cockroach's Beatbox",
-          "description": "By dissecting a cockroach ... yes, live on stage ... TED Fellow and neuroscientist Greg Gage shows how brains receive and deliver electric impulses -- and how legs can respond.\"The Cockroach Beatbox\" was animated by the TED-Ed Animation Team (Jeremiah Dickey, Biljana Labovic, Celeste Lai, Kari Mulholland and Franz Palomares)View the full lesson: http://ed.ted.com/lessons/the-cockroach-beatbox Learn more about your ad",
-          "pubDate": "2026-12-05T06:40:00.000Z",
-          "duration": 570,
-          "audioUrl": "https://traffic.megaphone.fm/VG7825388148.mp3?updated=1778683258",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/19da0bc2-4a42-11f1-b1b3-a7f9c8ade28d/image/f70691d1ac9857911fd630e3ce170e9a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/19da0bc2-4a42-11f1-b1b3-a7f9c8ade28d"
-        },
-        {
-          "id": "art-f29faa2ec49a",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "War, passion, and betrayal: The epic tale of the \"Legend of the Condor Heroes\" - Gladys Mac",
-          "description": "Get to know Jin Yong’s “Legend of the Condor Heroes,” an epic tale of adventure and war, romance, brotherhood and betrayal.--In the 1950s, citizens flocked to newsstands to pick up the latest edition of a story set hundreds of years in the past — a multigenerational tale of adventure and war, romance and intrigue, brotherhood and betrayal. Jin Yong’s epic \"Legend of the Condor Heroes\" is considered one of Hong Kong’s",
-          "pubDate": "2026-12-05T06:24:00.000Z",
-          "duration": 501,
-          "audioUrl": "https://traffic.megaphone.fm/VG2027809851.mp3?updated=1778683144",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/da6597f4-4a41-11f1-a330-d7749124f038/image/c17c1f8eaea88160fdb6a037be5852ed.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/da6597f4-4a41-11f1-a330-d7749124f038"
-        },
-        {
-          "id": "art-0c3c217e8c9b",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "What causes headaches? - Dan Kwartler",
-          "description": "Download a free audiobook and support TED-Ed's nonprofit mission: https://adbl.co/2HejwqlUploaded 12-04-18Check out Oliver Sacks's \"The Man Who Mistook His Wife for a Hat\": http://bit.ly/2Hk8ShMView full lesson: https://ed.ted.com/lessons/what-causes-headaches-dan-kwartlerIn ancient Greece, the best-known remedy for a long-standing headache was to drill a small hole in the skull to drain supposedly infected blood. Fo",
-          "pubDate": "2026-12-05T06:08:00.000Z",
-          "duration": 526,
-          "audioUrl": "https://traffic.megaphone.fm/VG8459479141.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/5c7acd5a-4ae1-11f1-8b85-176c3244953e/image/a5d30d5d9a38eafb19d91e2832fd56ae.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/5c7acd5a-4ae1-11f1-8b85-176c3244953e"
-        },
-        {
-          "id": "art-e390ef942eae",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Vampires: Folklore, fantasy, and fact - Michael Molina",
-          "description": "Dig into the science and superstition behind the myth of vampires, and how it has persisted from ancient Mesopotamia to today.Uploaded 29-10-13--The myth of the bloodsucking vampire has stalked humans from ancient Mesopotamia to 18th-century Eastern Europe, but it has differed in the terrifying details. So, how did we arrive at the popular image we know, love and fear today? And what truly makes a vampire...a vampire",
-          "pubDate": "2026-12-05T05:52:00.000Z",
-          "duration": 611,
-          "audioUrl": "https://traffic.megaphone.fm/VG2552453994.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/1c6b525e-4abc-11f1-96d4-174dac85f35d/image/47449b4e047683617e65de6583bdba65.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/1c6b525e-4abc-11f1-96d4-174dac85f35d"
-        },
-        {
-          "id": "art-fbd86a75b798",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "\"First Kiss\" by Tim Seibles",
-          "description": "An animated interpretation of Tim Seibles' poem \"First Kiss\"Uploaded 01-04-19--Watch an interview with the poet here: https://www.youtube.com/watch?v=Xiv3kKHpwk4This animation is part of our series, \"There's a Poem for That,\" which features animated interpretations of poems both old and new that give language to some of life's biggest feelings. Check out the full series here: http://bit.ly/TEDEdTheresAPoemForThatPoem",
-          "pubDate": "2026-12-05T05:36:00.000Z",
-          "duration": 292,
-          "audioUrl": "https://traffic.megaphone.fm/VG5759220820.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7abc1b86-4acb-11f1-b22a-5f1fd282ecbf/image/f67c0baff4034962f2f56ae94583f6a0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/7abc1b86-4acb-11f1-b22a-5f1fd282ecbf"
-        },
-        {
-          "id": "art-e35e36164749",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Why Can't We Observe Evidence of Alien Life?",
-          "description": "Stand by for an animated exploration of the famous Fermi Paradox. Given the vast number of planets in the universe, many much older than Earth, why haven't we yet seen obvious signs of alien life? The potential answers to this question are numerous and intriguing, alarming and hopeful. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-          "pubDate": "2026-12-05T05:20:00.000Z",
-          "duration": 558,
-          "audioUrl": "https://traffic.megaphone.fm/VG1407321478.mp3?updated=1778682803",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/52c162b0-4a41-11f1-9f02-f3135f01eb8a/image/23597f41c79b3638200c261247481551.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/52c162b0-4a41-11f1-9f02-f3135f01eb8a"
-        },
-        {
-          "id": "art-4e7cc3ce2219",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Symbiosis: A remarkable account of species partnership - David Gonzales",
-          "description": "View full lesson: http://ed.ted.com/lessons/symbiosis-a-surprising-tale-of-species-cooperationDifferent species often depend on one another. David Gonzales describes the remarkable relationship of the Clark's nutcracker and the whitebark pine, to illustrate the interdependency known as symbiosis.Lesson by David Gonzales, animation by Sunni Brown. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-          "pubDate": "2026-12-05T05:04:00.000Z",
-          "duration": 277,
-          "audioUrl": "https://traffic.megaphone.fm/VG8935842934.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/2950022c-4a43-11f1-8124-db794d19aeea/image/e1e9c4171330f0e5f75e2aefc5665054.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/2950022c-4a43-11f1-8124-db794d19aeea"
-        },
-        {
-          "id": "art-400b249f07e8",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Could your brain repair itself? - Ralitsa Petrova",
-          "description": "View full lesson: http://ed.ted.com/lessons/could-your-brain-repair-itself-ralitsa-petrovaUploaded 27-04-15Imagine the brain could reboot, updating its damaged cells with new, improved units. That may sound like science fiction — but it’s a potential reality scientists are investigating right now. Ralitsa Petrova details the science behind neurogenesis and explains how we might harness it to reverse diseases like Alz",
-          "pubDate": "2026-12-05T04:48:00.000Z",
-          "duration": 374,
-          "audioUrl": "https://traffic.megaphone.fm/VG6502721500.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/45d2942a-4ae1-11f1-8c08-3335807a4be3/image/e3e24a5fd608fe6a08b86002b3d50d38.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/45d2942a-4ae1-11f1-8c08-3335807a4be3"
-        },
-        {
-          "id": "art-6e0cecfc7dfc",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "The amazing ways plants defend themselves - Valentin Hammoudi",
-          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 28-08-17View full lesson: https://ed.ted.com/lessons/the-amazing-ways-plants-defend-themselves-valentin-hammoudiPlants are constantly under attack. They face threats ranging from microscopic fungi to small herbivores like caterpillars, up to large herbivores like elephants. But plants are ready, with a whole series of internal and external defenses tha",
-          "pubDate": "2026-12-05T04:37:00.000Z",
-          "duration": 566,
-          "audioUrl": "https://traffic.megaphone.fm/VG8020722503.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/5fc6462e-4af0-11f1-aed1-33a48c0f0eaf/image/0b26649cc18135d2dbade69e4c9f54bc.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/5fc6462e-4af0-11f1-aed1-33a48c0f0eaf"
-        },
-        {
-          "id": "art-4e5dd6e73585",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "What occurs if you ingest a silica gel packet? - Vivian Jiang",
-          "description": "Explore the science of silica gel, and find out why these packets are everywhere and if they're actually dangerous to ingest.--Of the many, many things we’re not supposed to snack on, perhaps the most common forbidden food is silica gel. This tiny packet pops up in packaging for everything — from TVs and guitar cases to sunscreen and snack foods. So why is silica gel everywhere, and what would actually happen if you ",
-          "pubDate": "2026-12-05T04:32:00.000Z",
-          "duration": 531,
-          "audioUrl": "https://traffic.megaphone.fm/VG2314929770.mp3?updated=1778683551",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/e2e74a2a-4a42-11f1-8604-f7e10dc98d5f/image/e4329cd1dca18edd833134f629f2e6ab.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/e2e74a2a-4a42-11f1-8604-f7e10dc98d5f"
-        },
-        {
-          "id": "art-87a02ca78aa3",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Why kids should take bigger risks",
-          "description": "Explore the cognitive benefits of risky play and how we can design better playgrounds that promote fun, agency, and development.--The best play environments offer freedom and novelty that kids can explore as much or as little as they like. But traditional playgrounds don’t offer much flexibility— swings, slides, and climbing frames are hardly novel structures. So, how do we create better play spaces? Explore the cogn",
-          "pubDate": "2026-12-05T04:16:00.000Z",
-          "duration": 518,
-          "audioUrl": "https://traffic.megaphone.fm/VG9707607999.mp3?updated=1778683211",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0201643c-4a42-11f1-82b1-ffec661e8a45/image/688f7a311913eca57f810efe2c125ec4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/0201643c-4a42-11f1-82b1-ffec661e8a45"
-        },
-        {
-          "id": "art-4034ef7b0e07",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Can you decipher the fortress riddle? - Henri Picciotto",
-          "description": "Practice more problem-solving at https://brilliant.org/TedEd--Bad news: your worst enemies are at the gate. Your fledgling kingdom guards the world’s only herd of tiny dino creatures. To you, they’re sacred. To everyone else, they’re food. The three closest nation-states have teamed up to smash open your walls and devour the herd. Can you build fortifications for your kingdom before the siege weapons arrive? Henri Pi",
-          "pubDate": "2026-12-05T04:00:00.000Z",
-          "duration": 517,
-          "audioUrl": "https://traffic.megaphone.fm/VG1124960439.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/9212e40e-4a85-11f1-80a5-47be41f9f0d5/image/ab18ce07cae7bae13d1e76f79ab67691.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/9212e40e-4a85-11f1-80a5-47be41f9f0d5"
-        },
-        {
-          "id": "art-13335e01c637",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "Do artists actually create their own songs? | Think Like A Musician",
-          "description": "Professional songwriters share their writing process, how they collaborate with other artists, and what it takes to be a songwriter.--\"Think Like A Musician\" connects you with working musicians who want to help the music-curious and music-passionate hone and share the gift of music with the world. Part interview, part animated course, our second season \"Think Like A Songwriter\" features artists sharing their insight ",
-          "pubDate": "2026-12-05T03:44:00.000Z",
-          "duration": 658,
-          "audioUrl": "https://traffic.megaphone.fm/VG8166855482.mp3?updated=1778683586",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/15c7c794-4a43-11f1-8f2c-e3338e3162e0/image/bf5b620d18e4368eecbf3074acfd97eb.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/15c7c794-4a43-11f1-8f2c-e3338e3162e0"
-        },
-        {
-          "id": "art-a8a0854f20c4",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "The surprising reasons animals play dead - Tierney Thys",
-          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 16-04-18View full lesson: https://ed.ted.com/lessons/the-surprising-reasons-animals-play-dead-tierney-thysFrom lemurs to lizards, ants to amphibians, sharks to chickens, hundreds of animals \"play dead\" as a survival tactic. But how and why do animals do this? Tierney Thys explains how this curious behavior, known as tonic immobility or TI for short, ca",
-          "pubDate": "2026-12-05T03:28:00.000Z",
-          "duration": 481,
-          "audioUrl": "https://traffic.megaphone.fm/VG2316021744.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/36cbb2cc-4ae1-11f1-8a9a-7b2f04620037/image/5daa9512fc5e383b9098b5681a509dfd.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/36cbb2cc-4ae1-11f1-8a9a-7b2f04620037"
-        },
-        {
-          "id": "art-d2ef7373e47b",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "How to expose the corrupt - Peter Eigen",
-          "description": "Some of the world's most baffling social problems, says Peter Eigen, can be traced to systematic, pervasive government corruption, hand-in-glove with global companies. In his talk, Eigen describes the thrilling counter-attack led by his organization Transparency International. (Filmed at TEDxBerlin.)Uploaded 25-07-13Talk by Peter Eigen. Learn more about your ad choices. Visit megaphone.fm/adchoices Learn more about y",
-          "pubDate": "2026-12-05T03:12:00.000Z",
-          "duration": 1347,
-          "audioUrl": "https://traffic.megaphone.fm/VG8779047725.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/c86e2c24-4a9a-11f1-93ed-573d16f04ff2/image/159513335b2914b69d8187ba0254a887.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/c86e2c24-4a9a-11f1-93ed-573d16f04ff2"
-        },
-        {
-          "id": "art-017c464c80b5",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "This tool will help improve your critical thinking - Erick Wilberding",
-          "description": "Explore the technique known as the Socratic Method, which uses questions to examine a person’s values, principles, and beliefs. Uploaded 12-04-21--Socrates, one of the founding fathers of Western philosophical thought, was on trial. Many believed he was an enemy of the state, accusing the philosopher of corrupting the youth and refusing to recognize their gods. But Socrates wasn’t feared for claiming to have all the ",
-          "pubDate": "2026-12-05T02:56:00.000Z",
+          "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
+          "description": "View full lesson: http://ed.ted.com/lessons/the-silk-road-history-s-first-world-wide-web-shannon-harris-casteloUploaded 03-06-14With modern technology, a global exchange of goods and ideas can happen at the click of a button. But what about 2,000 years ago? Shannon Harris Castelo unfolds the history of the 5,000-mile Silk Road, a network of multiple routes that used the common language of commerce to connect the worl",
+          "pubDate": "2026-12-05T20:16:00.000Z",
           "duration": 514,
-          "audioUrl": "https://traffic.megaphone.fm/VG5333917956.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/bef3fc64-4a9a-11f1-ac65-33217c16c7f6/image/a414369307cf2cc2283fea80b9fb8dac.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/bef3fc64-4a9a-11f1-ac65-33217c16c7f6"
+          "audioUrl": "https://traffic.megaphone.fm/VG5983129769.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/e212f1b0-4acb-11f1-8a8e-1719ed437518/image/a7c1a6d9ee799a40e9840a6585dabdb9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/e212f1b0-4acb-11f1-8a8e-1719ed437518"
         },
         {
-          "id": "art-777c75093da8",
+          "id": "art-2fa83165d294",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "The voice of the natural world - Bernie Krause",
-          "description": "Bernie Krause has been recording wild soundscapes -- the wind in the trees, the chirping of birds, the subtle sounds of insect larvae -- for 45 years. In that time, he has seen many environments radically altered by humans, sometimes even by practices thought to be environmentally safe. A surprising look at what we can learn through nature's symphonies, from the grunting of a sea anemone to the sad calls of a beaver ",
-          "pubDate": "2026-12-05T02:40:00.000Z",
-          "duration": 1206,
-          "audioUrl": "https://traffic.megaphone.fm/VG7305122299.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a212479e-4aaa-11f1-bd27-4ff3b93fee81/image/55d1a8869859ebb7b52c137b67295f5d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/a212479e-4aaa-11f1-bd27-4ff3b93fee81"
+          "title": "How long can your hair grow? - Maksim Plikus",
+          "description": "Dig into what biological factors influence hair growth, how it can change as you age, and how to take control of your scalp.--At age 44, Xie Qiuping cut her hair for the first time in over three decades. Her impressive locks extended over 5 meters — earning the Guinness World Record for the world’s longest hair. But even with this record-setting feat, her hair might not have reached its maximum possible length. So, j",
+          "pubDate": "2026-12-05T20:00:00.000Z",
+          "duration": 498,
+          "audioUrl": "https://traffic.megaphone.fm/VG8635721355.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/d8f12e04-4a43-11f1-8367-fb2da17acebb/image/28b6feff3205b7bffb9b9e5e155a9b76.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/d8f12e04-4a43-11f1-8367-fb2da17acebb"
         },
         {
-          "id": "art-6e9d9e914e99",
+          "id": "art-67dd1c5cfd7b",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "A digital reimagining of Gettysburg - Anne Knowles",
-          "description": "View full lesson: http://ed.ted.com/lessons/a-digital-reimagining-of-gettysburg-anne-knowlesUploaded 26-05-14Geographer Anne Knowles uses digital technologies to reimagine the past. In this fascinating talk, Knowles transports us to the Battle of Gettysburg, the turning point of the Civil War. Using Geographic Information Systems (GIS) and historical maps, she traces the footsteps of Robert E. Lee as he orders Picket",
-          "pubDate": "2026-12-05T02:24:00.000Z",
-          "duration": 798,
-          "audioUrl": "https://traffic.megaphone.fm/VG6883029992.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/692cdac2-4acb-11f1-8360-cf973edc2171/image/64e6e1b2ae9d74ae2831c3ed92ae24d5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/692cdac2-4acb-11f1-8360-cf973edc2171"
+          "title": "The most common blunder lottery winners make",
+          "description": "Dig into the pros and cons of annuity and lump sum lottery payouts, and find out the most common mistakes lottery winners make.--After winning the lottery, one of the first decisions you’d have to make is how you want your winnings to be paid out. You can choose the full jackpot amount, paid out in annual installments over 30 years. Or you can take a much smaller lump sum paid out immediately. So, which is the better",
+          "pubDate": "2026-12-05T19:44:00.000Z",
+          "duration": 577,
+          "audioUrl": "https://traffic.megaphone.fm/VG2381164946.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/8db1795c-4a44-11f1-a051-47cbd5786089/image/d83cd72dbd4e4389e28dc71fdc7a2034.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/8db1795c-4a44-11f1-a051-47cbd5786089"
         },
         {
-          "id": "art-26dfb416d1f3",
+          "id": "art-801a2a39751b",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "How to unboil an egg - Eleanor Nelsen",
-          "description": "View full lesson: http://ed.ted.com/lessons/how-to-unboil-an-egg-eleanor-nelsenUploaded 23-04-15It’s so obvious that it’s practically proverbial: you can’t unboil an egg. But actually, it turns out that you can -- sort of. Eleanor Nelsen explains the process by which mechanical energy can undo what thermal energy has done.Lesson by Eleanor Nelsen, animation by Provincia Studio. Learn more about your ad choices. Visit",
-          "pubDate": "2026-12-05T02:08:00.000Z",
-          "duration": 384,
-          "audioUrl": "https://traffic.megaphone.fm/VG7329337260.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/22f4d7e2-4ae1-11f1-b580-cbad13a77827/image/531a3e788e218c4e59d60468bb479cdc.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/22f4d7e2-4ae1-11f1-b580-cbad13a77827"
+          "title": "The most successful pirate of all time - Dian Murray",
+          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 02-04-18View full lesson: https://ed.ted.com/lessons/the-most-successful-pirate-of-all-time-dian-murrayAt the height of their power, infamous Caribbean pirates like Blackbeard and Henry Morgan commanded as many as ten ships and several hundred men. But their stories pale next to the most successful pirate of all time, who commanded 1,800 vessels, made ",
+          "pubDate": "2026-12-05T19:28:00.000Z",
+          "duration": 511,
+          "audioUrl": "https://traffic.megaphone.fm/VG7939770506.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/297f7efe-4ae2-11f1-a397-df5f6892afde/image/bdb7bddb23df5211359545f29ccf5b08.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/297f7efe-4ae2-11f1-a397-df5f6892afde"
         },
         {
-          "id": "art-d4149e3d804f",
+          "id": "art-023673e4b423",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Newton’s three-body problem explained - Fabio Pacucci",
-          "description": "Download a free audiobook version of \"The Three-Body Problem\" and support TED-Ed's nonprofit mission: https://www.audible.com/ted-ed Uploaded 03-08-20--In 2009, researchers ran a simple experiment. They took everything we know about our solar system and calculated where every planet would be up to 5 billion years in the future. They ran over 2,000 simulations, and the astonishing variety in results revealed that our ",
-          "pubDate": "2026-12-05T01:52:00.000Z",
-          "duration": 525,
-          "audioUrl": "https://traffic.megaphone.fm/VG5243944862.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/20a2d9ca-4aab-11f1-93b2-bb5bc4fc498c/image/e8eb41327bda3cbc452ebf39dca3eabe.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/20a2d9ca-4aab-11f1-93b2-bb5bc4fc498c"
+          "title": "A brief history of the devil - Brian A. Pavlac",
+          "description": "Download a free audiobook version of \"Devil in the White City\" and support TED-Ed's nonprofit mission: https://www.audible.com/ted-edUploaded 30-03-21--Satan, the beast crunching sinners’ bones. Lucifer, the fallen angel. Mephistopheles, the trickster striking deals. These three divergent devils are all based on Satan of the Old Testament. But unlike any of these literary devils, the Satan of the Bible was a relative",
+          "pubDate": "2026-12-05T19:12:00.000Z",
+          "duration": 501,
+          "audioUrl": "https://traffic.megaphone.fm/VG6501581592.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/71cbe536-4a9b-11f1-a8ac-0fcc62d387f0/image/e5c0728ae4557584d9cf6f6efe226c12.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/71cbe536-4a9b-11f1-a8ac-0fcc62d387f0"
         },
         {
-          "id": "art-6b35ec641175",
+          "id": "art-a37a25109ced",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Ethical dilemma: Would you stretch the truth? - Sarah Stroud",
-          "description": "Puzzle through the ethical dilemma of lying to a friend, and decide: is lying always wrong or can it be justifiable?--Your plan to set up your friend Carey with your acquaintance Emerson is finally coming together. You’ve made them a dinner reservation, but suddenly realize that there's a problem: Carey is always late. You really want this relationship to work— what if you told Carey dinner was at 6 instead of 6:30, ",
-          "pubDate": "2026-12-05T01:36:00.000Z",
-          "duration": 394,
-          "audioUrl": "https://traffic.megaphone.fm/VG6958411209.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/732194d2-4a85-11f1-bfe0-13616b864406/image/6172b13febfd76dc419974e468fa41b0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/732194d2-4a85-11f1-bfe0-13616b864406"
+          "title": "3 stories of local eco-entrepreneurship - Majora Carter",
+          "description": "The future of green is local -- and entrepreneurial. In her talk, Majora Carter brings us the stories of three people who are saving their own communities while saving the planet. Call it \"hometown security.\" (Filmed at TEDxMidWest.)Uploaded 25-07-13Talk by Majora Carter. Learn more about your ad choices. Visit megaphone.fm/adchoices Learn more about your ad choices. Visit megaphone.fm/adchoices",
+          "pubDate": "2026-12-05T18:56:00.000Z",
+          "duration": 1369,
+          "audioUrl": "https://traffic.megaphone.fm/VG6204972580.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ec9601ee-4a9a-11f1-998f-23f6a563eec3/image/0f67ec8698a6451da4a6ee77d0204d8a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ec9601ee-4a9a-11f1-998f-23f6a563eec3"
         },
         {
-          "id": "art-0ea165cfc2e5",
+          "id": "art-0b5757a661de",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Can you outsmart this logical fallacy? - Alex Gendler",
-          "description": "Explore the psychology of the cognitive bias known as the conjunction fallacy, where we assume specific conditions are more probable than general ones. Uploaded 25-11-19--Meet Lucy. She was a math major in college, and aced all her courses in probability and statistics. Which do you think is more likely: that Lucy is a portrait artist, or that Lucy is a portrait artist who also plays poker? How do we know which state",
-          "pubDate": "2026-12-05T01:20:00.000Z",
-          "duration": 359,
-          "audioUrl": "https://traffic.megaphone.fm/VG7847756322.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0c852112-4abc-11f1-9138-4376a69b91f5/image/9a1d0c8090250201e26fd7053860ae35.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/0c852112-4abc-11f1-9138-4376a69b91f5"
+          "title": "The Furnace Bots | Think Like A Coder, Ep 3",
+          "description": "The adventure continues! Episode 3: Ethic and Hedge must sabotage the furnace-bots to get to the first artifact. Can they find a way out? Uploaded 18-11-19--This is episode 3 of our animated series “Think Like A Coder.” This 10-episode narrative follows a girl, Ethic, and her robot companion, Hedge, as they attempt to save the world. The two embark on a quest to collect three artifacts and must solve their way throug",
+          "pubDate": "2026-12-05T18:40:00.000Z",
+          "duration": 566,
+          "audioUrl": "https://traffic.megaphone.fm/VG4795289411.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/9080a04a-4abc-11f1-baf3-63f910a0a307/image/bb44b35a9eb2388ae4b17329dbe15460.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/9080a04a-4abc-11f1-baf3-63f910a0a307"
         },
         {
-          "id": "art-ee05292e2f54",
+          "id": "art-5db0080a7d71",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "The intriguing reason you cherished peek-a-boo",
-          "description": "Dig into how the simple game of peek-a-boo contributes to babies developing their cognitive, motor, and social skills.--In Italy, it’s called il gioco del cucù. Palestinians say ba' 'éno. And in Japan, it’s inaīnaibā! Peek-a-boo is a near universal source of laughter and connection for infants and adults— it’s the first game that almost everyone plays. So what is it about this goofy game that babies love so much? Dig",
-          "pubDate": "2026-12-05T01:04:00.000Z",
-          "duration": 523,
-          "audioUrl": "https://traffic.megaphone.fm/VG6330755717.mp3?updated=1778682766",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3ef00b56-4a41-11f1-84a9-233fbfbbf266/image/27c854e4c114cd2eee8ee2a479c454d6.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/3ef00b56-4a41-11f1-84a9-233fbfbbf266"
+          "title": "How does laser eye surgery work? - Dan Reinstein",
+          "description": "Explore the eye-opening science of LASIK: corrective laser eye surgery that focuses on reshaping the cornea to fix blurry vision.Uploaded 19-11-19--In 1948, Spanish ophthalmologist Jose Ignacio Barraquer Moner was fed up with glasses. He wanted a solution for blurry vision that fixed the eye itself, without relying on external aids. The surgery he eventually devised was called “keratomileusis,” and his technique focu",
+          "pubDate": "2026-12-05T18:24:00.000Z",
+          "duration": 531,
+          "audioUrl": "https://traffic.megaphone.fm/VG2661418774.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/5d421bfa-4abc-11f1-a9a7-ebb2299daa52/image/cea4ba1b62236e05bb9d106d3a6d5e1d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/5d421bfa-4abc-11f1-a9a7-ebb2299daa52"
         },
         {
-          "id": "art-1f95d034b0f8",
+          "id": "art-c4589b73bad4",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Why are fish fish-shaped? - Lauren Sallan",
-          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 17-04-18View full lesson: https://ed.ted.com/lessons/the-incredible-evolution-of-fish-bodies-lauren-sallanIn tropical seas, flying fish leap out of the water, gliding for up to 200 meters, before dipping back into the sea. In the Indo-Pacific, a hunting sailfish swims up to 110 kilometers per hour. These feats are made possible by a fish’s form -- whic",
-          "pubDate": "2026-12-05T00:48:00.000Z",
-          "duration": 491,
-          "audioUrl": "https://traffic.megaphone.fm/VG7713597227.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/f663d8c2-4ae0-11f1-aaa7-8fd3e8041da3/image/89094ea2478db87c329bf24b71e38e21.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/f663d8c2-4ae0-11f1-aaa7-8fd3e8041da3"
+          "title": "How in vitro fertilization (IVF) works - Nassim Assefi and Brian A. Levine",
+          "description": "Explore the science of how in vitro fertilization (IVF) works and how it helps people struggling with infertility have babies.Uploaded 07-05-15--Infertility affects 1 in 8 couples worldwide. But in the last 40 years, more than 5 million babies have been born using in vitro fertilization (IVF). How does it work? Nassim Assefi and Brian A. Levine detail the science behind making a baby in a lab.Lesson by Nassim Assefi ",
+          "pubDate": "2026-12-05T18:08:00.000Z",
+          "duration": 597,
+          "audioUrl": "https://traffic.megaphone.fm/VG4300982848.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/180889d6-4ae2-11f1-97e6-e364b3479cba/image/534366023c66c2c6610765778b6e0a30.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/180889d6-4ae2-11f1-97e6-e364b3479cba"
         },
         {
-          "id": "art-d24fd614df82",
+          "id": "art-cf1ae8ad8db3",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "How do hard drives work? - Kanawat Senanan",
-          "description": "View full lesson: http://ed.ted.com/lessons/how-do-hard-drives-work-kanawat-senananUploaded 29-10-15The modern hard drive is an object that can likely hold more information than your local library. But how does it store so much information in such a small space? Kanawat Senanan details the generations of engineers, material scientists, and quantum physicists who influenced the creation of this incredibly powerful and",
-          "pubDate": "2026-12-05T00:37:00.000Z",
-          "duration": 506,
-          "audioUrl": "https://traffic.megaphone.fm/VG3604895681.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/25ea3cda-4af0-11f1-b65a-9b1b713d639c/image/d0503eda60c6184fc5fbaaf8580de68f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/25ea3cda-4af0-11f1-b65a-9b1b713d639c"
+          "title": "TED-Ed Site Walkthrough",
+          "description": "The TED-Ed team provides an in depth look at the powerful features of the newly-launched TED-ED Beta website. You'll learn how TED-Ed videos are created, how they are arranged, about the learning materials that surround each video, and how you can create customized or \"flipped\" lessons based on any TED-Ed video or any video on YouTube.http://ed.ted.com Learn more about your ad choices. Visit megaphone.fm/adchoices",
+          "pubDate": "2026-12-05T17:52:00.000Z",
+          "duration": 322,
+          "audioUrl": "https://traffic.megaphone.fm/VG4947327663.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/cc25f0f0-4a44-11f1-a61a-2b13e6d91daa/image/c4010c1a682a64c35043f930724ec4d1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/cc25f0f0-4a44-11f1-a61a-2b13e6d91daa"
         },
         {
-          "id": "art-b983bee8dbb2",
+          "id": "art-dfbf5888c06d",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "The myth of Ireland's two greatest warriors - Iseult Gillespie",
-          "description": "Dive into the Irish myth of Táin Bò Cuailnge, where Queen Meadhbh of Connaught seeks to capture the fabled brown bull of Ulster. Uploaded 06-08-20--Cú Chulainn, hero of Ulster, stood at the ford at Cooley, ready to face an entire army single handedly— all for the sake of a single bull. The army in question belonged to Queen Meadhbh of Connaught. Enraged at her husband’s possession of a white bull of awesome strength,",
-          "pubDate": "2026-12-05T00:32:00.000Z",
-          "duration": 482,
-          "audioUrl": "https://traffic.megaphone.fm/VG8720664829.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ba18b440-4aaa-11f1-9fcd-8b57c26ae0fc/image/3390b108873772061a6fbaafd0f7093a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/ba18b440-4aaa-11f1-9fcd-8b57c26ae0fc"
+          "title": "Have you ever created an imaginary friend? Watch this",
+          "description": "Explore the psychology behind why children invent imaginary companions and what skills they can develop through pretend play.--Amia and her friend Zelba have been inseparable for nearly a year. They share secrets, play games, and rule over imaginary kingdoms. Amia sometimes has bad ideas, and Zelba goes along with them anyway. Amia is very real, but Zelba... is not. So, what leads kids to create these fictional figur",
+          "pubDate": "2026-12-05T17:36:00.000Z",
+          "duration": 509,
+          "audioUrl": "https://traffic.megaphone.fm/VG3303492259.mp3?updated=1778683374",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/598d7b00-4a42-11f1-8ff4-df4d51a0646e/image/737832e6d1cd879aafb787f6f347e8b8.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/598d7b00-4a42-11f1-8ff4-df4d51a0646e"
         },
         {
-          "id": "art-78516129eab4",
+          "id": "art-fed7c17acc25",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "The history of the world according to corn - Chris A. Kniesly",
-          "description": "Trace the 9,000 year old history of the domestication of corn, or maize, and its effects on global agriculture. Uploaded 26-11-19--Corn currently accounts for more than one tenth of our global crop production. And over 99% of cultivated corn is the exact same type: Yellow Dent #2. This means that humans grow more Yellow Dent #2 than any other plant on the planet. So how did this single variety of this single plant be",
-          "pubDate": "2026-12-05T00:16:00.000Z",
-          "duration": 517,
-          "audioUrl": "https://traffic.megaphone.fm/VG7109243529.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/eb7cb53e-4abb-11f1-8333-3b470e5b210b/image/20b518bcd8e1a49fbc4541b5981efd8e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/eb7cb53e-4abb-11f1-8333-3b470e5b210b"
+          "title": "A brief history of dogs - David Ian Howe",
+          "description": "Trace the history of how wolves, one of humanity’s oldest rivals, evolved into the domesticated dogs we call “man’s best friend.”Uploaded 26-03-19--Since their emergence over 200,000 years ago, modern humans have established communities all over the planet. But they didn’t do it alone. Whatever corner of the globe you find humans in today, you’re likely to find another species as well: dogs. So how did one of our old",
+          "pubDate": "2026-12-05T17:20:00.000Z",
+          "duration": 493,
+          "audioUrl": "https://traffic.megaphone.fm/VG4100614159.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/cd06924a-4acb-11f1-b7ba-4b9796093272/image/3d406383ac952e01e32bb04b4a446133.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/cd06924a-4acb-11f1-b7ba-4b9796093272"
         },
         {
-          "id": "art-3feef6828a4b",
+          "id": "art-f5b0aa02dac2",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Teachers need real feedback - Bill Gates",
-          "description": "Until recently, many teachers only got one word of feedback a year: \"satisfactory.\" And with no feedback, no coaching, there's just no way to improve. Bill Gates suggests that even great teachers can get better with smart feedback -- and lays out a program from his foundation to bring it to every classroom. Uploaded 16-08-13Talk by Bill Gates. Learn more about your ad choices. Visit megaphone.fm/adchoices Learn more ",
-          "pubDate": "2026-12-05T00:00:00.000Z",
-          "duration": 137,
-          "audioUrl": "https://traffic.megaphone.fm/VG6032085929.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0990a4d8-4aab-11f1-838e-776f9a4fa06e/image/3fa7e54e383bd0dcac091506eaab26e0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/0990a4d8-4aab-11f1-838e-776f9a4fa06e"
+          "title": "How I discovered DNA - James Watson",
+          "description": "View full lesson: http://ed.ted.com/lessons/james-watson-on-how-he-discovered-dnaUploaded 26-07-13Nobel laureate James Watson opens TED2005 with the frank and funny story of how he and his research partner, Francis Crick, discovered the structure of DNA. Talk by James Watson. Learn more about your ad choices. Visit megaphone.fm/adchoices Learn more about your ad choices. Visit megaphone.fm/adchoices",
+          "pubDate": "2026-12-05T17:04:00.000Z",
+          "duration": 1649,
+          "audioUrl": "https://traffic.megaphone.fm/VG2028894464.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0abff814-4a9b-11f1-92cc-63ea46a6e2d0/image/4d80c051ae3b176b8cb04dc46408b05f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/0abff814-4a9b-11f1-92cc-63ea46a6e2d0"
         },
         {
-          "id": "art-f8050044ad8f",
+          "id": "art-8d7f2d411377",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "Ugly History: The Khmer Rouge's deadly campaign - Timothy Williams",
-          "description": "Dig into the era of the Khmer Rouge in Cambodia, which perpetuated a genocide that killed a quarter of the country’s population. --From 1975 to 1979, the Communist Party of Kampuchea ruled Cambodia with an iron fist, perpetrating a genocide that killed one fourth of the country’s population. Roughly one million people were executed as suspected political enemies or due to their ethnicities, and another million died o",
-          "pubDate": "2026-12-04T23:44:00.000Z",
-          "duration": 587,
-          "audioUrl": "https://traffic.megaphone.fm/VG5854125198.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/c25e2d44-4a85-11f1-b9aa-8fe3b5e33fc1/image/7b62cd9a5fd1b64224419bacf71f4488.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/c25e2d44-4a85-11f1-b9aa-8fe3b5e33fc1"
-        },
-        {
-          "id": "art-0ce60a9ef487",
-          "showId": "ted-ed",
-          "showName": "TED-Ed",
-          "title": "What really happens to the plastic you throw away - Emma Bryce",
-          "description": "View full lesson: http://ed.ted.com/lessons/what-really-happens-to-the-plastic-you-throw-away-emma-bryceUploaded 21-04-15We’ve all been told that we should recycle plastic bottles and containers. But what actually happens to the plastic if we just throw it away? Emma Bryce traces the life cycles of three different plastic bottles, shedding light on the dangers these disposables present to our world. Lesson by Emma Br",
-          "pubDate": "2026-12-04T23:28:00.000Z",
+          "title": "A simple way to tell insects apart - Anika Hazra",
+          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 03-04-18View full lesson: https://ed.ted.com/lessons/a-simple-way-to-tell-insects-apart-anika-hazraThere are nearly a million known insect species in the world, but most have one of just five common types of mouthparts. Why is this information useful to scientists? Anika Hazra explains how the features of an insect’s mouthparts can help identify which ",
+          "pubDate": "2026-12-05T16:48:00.000Z",
           "duration": 381,
-          "audioUrl": "https://traffic.megaphone.fm/VG5083700414.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/df168638-4ae0-11f1-86e3-8b147a7d19e3/image/5925e8c40b21e5dbf9ec523a4592df9c.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/df168638-4ae0-11f1-86e3-8b147a7d19e3"
+          "audioUrl": "https://traffic.megaphone.fm/VG7231468051.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/fe6d8008-4ae1-11f1-8d1c-e363a1ddc6e5/image/06bc564116288ea01693bdc80c811f52.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/fe6d8008-4ae1-11f1-8d1c-e363a1ddc6e5"
         },
         {
-          "id": "art-69fa7be43296",
+          "id": "art-35ef123a6ac2",
           "showId": "ted-ed",
           "showName": "TED-Ed",
-          "title": "How to spot a pyramid scheme - Stacie Bosley",
-          "description": "Learn the techniques and tricks that pyramid schemes use to recruit new members and how to avoid being fooled yourself. Uploaded 02-04-19--In 2004, a nutrition company offered a life-changing opportunity to earn a full-time income for part-time work. There were only two steps to get started: purchase a $500 kit and recruit two more members. By 2013, the company was making $200 million. There was just one problem -- t",
-          "pubDate": "2026-12-04T23:12:00.000Z",
-          "duration": 496,
-          "audioUrl": "https://traffic.megaphone.fm/VG1636420455.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/47074ba8-4acb-11f1-a888-1399f9bd6633/image/79f16e6eb8728c814bd04599fb05fe59.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/47074ba8-4acb-11f1-a888-1399f9bd6633"
+          "title": "What makes muscles grow? - Jeffrey Siegel",
+          "description": "Explore the science of what helps your muscles grow, and how a mix of sleep, nutrition, and exercise are the keys to this process.Uploaded 03-11-15--We have over 600 muscles in our bodies that help bind us together, hold us up, and help us move. Your muscles also need your constant attention, because the way you treat them on a daily basis determines whether they will wither or grow. Jeffrey Siegel illustrates how a ",
+          "pubDate": "2026-12-05T16:37:00.000Z",
+          "duration": 394,
+          "audioUrl": "https://traffic.megaphone.fm/VG4445957520.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/acd2f57a-4af0-11f1-86fa-f723c79f6be0/image/346ea7a62875deaf32e065204a2b4082.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/acd2f57a-4af0-11f1-86fa-f723c79f6be0"
+        },
+        {
+          "id": "art-1a200be898c7",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Ugly History: The El Mozote deaths - Diana Sierra Becerra",
+          "description": "Get to know the story of Radio Venceremos, an underground radio collective that fought US-backed fascism during the Salvadoran Civil War.--Since the 1800s, a handful of oligarchs had controlled nearly all of El Salvador’s land, forcing laborers to work for almost nothing. But in 1980, farmers and urban workers formed guerrilla groups to overthrow the US-backed dictatorship. These revolutionaries were attacked from ev",
+          "pubDate": "2026-12-05T16:32:00.000Z",
+          "duration": 554,
+          "audioUrl": "https://traffic.megaphone.fm/VG9455442711.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/895a5d14-4a86-11f1-a6c9-27844bd2ee26/image/8144212ae30c4e16dd04b4ad0cfa536a.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/895a5d14-4a86-11f1-a6c9-27844bd2ee26"
+        },
+        {
+          "id": "art-83c1c4a067e3",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "What if your president was determined by lottery? - Michael Vazquez",
+          "description": "Dig into sortition, a system where officials are selected via lottery, and how it could address the problems of modern democracies.--Elections are tools that ensure a nation’s citizens all have an equal political voice. But these so-called “great equalizers” are often plagued by corruption, partisan divides, and uninformed voters. Which is why some of democracy’s first and most famous practitioners used a different a",
+          "pubDate": "2026-12-05T16:16:00.000Z",
+          "duration": 595,
+          "audioUrl": "https://traffic.megaphone.fm/VG2529342009.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7f8264f0-4a43-11f1-9ec4-9f6252a0c52b/image/a2c42dac714c89b377820c2da8cbd777.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/7f8264f0-4a43-11f1-9ec4-9f6252a0c52b"
+        },
+        {
+          "id": "art-3cf87d93d80f",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "The Actual Beginning of the Franchise - Sir Harold Evans",
+          "description": "View full lesson on TED-Ed BETA: http://ed.ted.com/lessons/the-real-origin-of-the-franchiseOne of the most successful business models is the franchise, but it didn't originate with McDonald's. Sir Harold Evans, the author of They Made America, describes the remarkable story of a beauty salon that allowed hundreds of women to own their own businesses.Lesson by Sir Harold Evans. Animation by Sunni Brown. Learn more abo",
+          "pubDate": "2026-12-05T16:00:00.000Z",
+          "duration": 543,
+          "audioUrl": "https://traffic.megaphone.fm/VG5160559572.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/c73ece3c-4a43-11f1-8bde-739d8c4981ae/image/f1e23937ab80f6f4cf24051788de5a55.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/c73ece3c-4a43-11f1-8bde-739d8c4981ae"
+        },
+        {
+          "id": "art-d301ce0532fb",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Exponential growth: How creasing paper can take you to the Moon",
+          "description": "Check out our Patreon page: https://www.patreon.com/tededCan folding a piece of paper 45 times get you to the moon? By seeing what happens when folding just one piece of paper, we see the unbelievable potential of exponential growth. This lesson will leave you wanting to grab a piece of paper to see how many times you can fold it!Lesson by Adrian Paenza, animation by TED-Ed. Learn more about your ad choices. Visit me",
+          "pubDate": "2026-12-05T15:44:00.000Z",
+          "duration": 363,
+          "audioUrl": "https://traffic.megaphone.fm/VG5210058550.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7492d916-4a44-11f1-8039-9757e7551ef4/image/f6840c60e40afe691cdcc1b793db867b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/7492d916-4a44-11f1-8039-9757e7551ef4"
+        },
+        {
+          "id": "art-fbe68792ba12",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Why do your knuckles pop? - Eleanor Nelsen",
+          "description": "View full lesson: http://ed.ted.com/lessons/why-do-your-knuckles-pop-eleanor-nelsenUploaded 05-05-15Some people love the feeling of cracking their knuckles, while others cringe at the sound. But what causes that trademark pop? And is it dangerous? Eleanor Nelsen gives the facts behind joint popping.Lesson by Eleanor Nelsen, animation by Steve Belfer Creative. Learn more about your ad choices. Visit megaphone.fm/adcho",
+          "pubDate": "2026-12-05T15:28:00.000Z",
+          "duration": 396,
+          "audioUrl": "https://traffic.megaphone.fm/VG5909790172.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ea8c73be-4ae1-11f1-a211-7b64bc858572/image/c8f61ed1cbaf22ed25b664446cfb5fb5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ea8c73be-4ae1-11f1-a211-7b64bc858572"
+        },
+        {
+          "id": "art-b06f03697a33",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "How do our brains process speech? - Gareth Gaskell",
+          "description": "Learn how to identify, develop, and share your best ideas with TED Masterclass: http://bit.ly/tedmasterclass Uploaded 23-07-20-- The average 20-year-old knows between 27,000 and 52,000 different words. Spoken out loud, most of these words last less than a second. With every word, the brain has a quick decision to make: which of those thousands of options matches the signal? And about 98% of the time, the brain choose",
+          "pubDate": "2026-12-05T15:12:00.000Z",
+          "duration": 488,
+          "audioUrl": "https://traffic.megaphone.fm/VG6712973144.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/afd34bde-4aab-11f1-b444-873ddb286f68/image/e491ae5cb29184ae44174ba1ef11cbac.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/afd34bde-4aab-11f1-b444-873ddb286f68"
+        },
+        {
+          "id": "art-7620544122a8",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "The Impact of Simple Words - Terin Izil",
+          "description": "Long, fancy words designed to show off your intelligence and vocabulary are all very well, but they aren't always the best words. In this short, playful video Terin Izil explains why simple, punchy language is often the clearest way to convey a message. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+          "pubDate": "2026-12-05T14:56:00.000Z",
+          "duration": 256,
+          "audioUrl": "https://traffic.megaphone.fm/VG2652690194.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4736b2e6-4a42-11f1-8623-1b0060cbd1d7/image/44c5b878b8114e73e73b8b5c795c0056.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/4736b2e6-4a42-11f1-8623-1b0060cbd1d7"
+        },
+        {
+          "id": "art-88007ee1a849",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "unexpected ways microplastics can enter your body",
+          "description": "Explore how the microplastics in your body can affect your health, and how we can regulate the amount of plastic in our world.--Plastic is everywhere. It’s in our clothes, our food, the air we breathe. And plastic is now also in our bodies. Micro and nanoplastics generally enter our bodies in one of three ways: the air, our skin, and what we eat and drink. But how exactly do these microscopic particles affect our hea",
+          "pubDate": "2026-12-05T14:40:00.000Z",
+          "duration": 564,
+          "audioUrl": "https://traffic.megaphone.fm/VG1370316340.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ae275e78-4a43-11f1-b5ba-2b3ac3110bdd/image/fe6e4de2ec5017d896117745851f0a9d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ae275e78-4a43-11f1-b5ba-2b3ac3110bdd"
+        },
+        {
+          "id": "art-e503e79b04c7",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "How does your brain respond to pain? - Karen D. Davis",
+          "description": "View full lesson: http://ed.ted.com/lessons/how-does-your-brain-respond-to-pain-karen-d-davisUploaded 02-06-14Ouch! Everyone experiences pain -- but why do some people react to the same painful stimulus in different ways? And what exactly is pain, anyway? Karen D. Davis walks you through your brain on pain, illuminating why the \"pain experience\" differs from person to person. Lesson by Karen D. Davis, animation by Br",
+          "pubDate": "2026-12-05T14:24:00.000Z",
+          "duration": 492,
+          "audioUrl": "https://traffic.megaphone.fm/VG6166954609.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/baa5c3be-4acb-11f1-8f6f-d717da9f8cf7/image/cb596a91af2d71ab65b9d50dbc9a85fa.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/baa5c3be-4acb-11f1-8f6f-d717da9f8cf7"
+        },
+        {
+          "id": "art-71c0506956ae",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "What causes body odor? - Mel Rosenberg",
+          "description": "Check out our Patreon page: https://www.patreon.com/tededUploaded 05-04-18View full lesson: https://ed.ted.com/lessons/what-causes-body-odor-mel-rosenbergMost of us don’t need more than one whiff to identify that generally unpleasant, characteristic smell we call body odor. But it’s a surprisingly complex phenomenon, influenced by our genetic makeup, age, diet, and hygiene. So what is this odor, exactly? Where does i",
+          "pubDate": "2026-12-05T14:08:00.000Z",
+          "duration": 403,
+          "audioUrl": "https://traffic.megaphone.fm/VG4326938464.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/d2de0278-4ae1-11f1-b8e6-03ee4d49f2d4/image/45ba72b7db79caba9c59cdf51c07e816.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/d2de0278-4ae1-11f1-b8e6-03ee4d49f2d4"
+        },
+        {
+          "id": "art-c31ec76fc1f3",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "How hat fashion has changed through the ages - Alison L. Goodrum",
+          "description": "Trace the illustrious history of hats dating back to the Paleolithic Era, and explore how they were used in different periods.--Humans have been fashioning caps since the dawn of civilization. A bearskin cap from the Bronze Age is one of the earliest surviving hats, discovered alongside Europe’s oldest mummy. Hats aren’t just for keeping heads warm or making a fashion statement— they’ve been used throughout history a",
+          "pubDate": "2026-12-05T13:52:00.000Z",
+          "duration": 492,
+          "audioUrl": "https://traffic.megaphone.fm/VG3923293373.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/63511c12-4a44-11f1-b76f-eb6986c0511c/image/03f85f64f1fa7a0f2640fbdaaded3d6b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/63511c12-4a44-11f1-b76f-eb6986c0511c"
+        },
+        {
+          "id": "art-16a0d6a8aa1d",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Is hypnosis genuinely effective? - Devin Terhune",
+          "description": "Explore the science of hypnosis, and dig into how the practice can affect your body and brain when hypnotic suggestions work.--In the 19th century, Scottish surgeon James Braid revolutionized the field of hypnotism, transitioning the practice towards inducing a sleep-like state. Today, hypnosis is used in psychiatry as a helpful medical tool, yet it still holds an entrancing place in popular fantasy. So, is there any",
+          "pubDate": "2026-12-05T13:36:00.000Z",
+          "duration": 586,
+          "audioUrl": "https://traffic.megaphone.fm/VG3275485562.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/b827e996-4a44-11f1-917f-c71f67a78a1c/image/23a634e237ad85aab7141a8ae988515d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/b827e996-4a44-11f1-917f-c71f67a78a1c"
+        },
+        {
+          "id": "art-03d9f4b3df94",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Can you solve the honeybee riddle? - Dan Finkel",
+          "description": "Practice more problem-solving at https://brilliant.org/TedEd/ Uploaded 30-07-20--You’re a biologist on a mission to keep the rare honeybee Apis Trifecta from going extinct. The last 60 bees of the species are in your terrarium. You’ve already constructed wire frames of the appropriate size and shape. Now you need to turn them into working beehives by filling every hex with wax. Can you help the bees create producing ",
+          "pubDate": "2026-12-05T13:20:00.000Z",
+          "duration": 527,
+          "audioUrl": "https://traffic.megaphone.fm/VG8364608219.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4107395e-4aab-11f1-9ad5-a794a757045f/image/cedd169b23f27c1e00deb0a3937e04bd.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/4107395e-4aab-11f1-9ad5-a794a757045f"
+        },
+        {
+          "id": "art-34931a11c4e1",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "What color is Tuesday? Delving into synesthesia - Richard E. Cytowic",
+          "description": "View full lesson: http://ed.ted.com/lessons/what-color-is-tuesday-exploring-synesthesia-richard-e-cytowicHow does one experience synesthesia -- the neurological trait that combines two or more senses? Synesthetes may taste the number 9 or attach a color to each day of the week. Richard E. Cytowic explains the fascinating world of entangled senses and why we may all have just a touch of synesthesia.Lesson by Richard E",
+          "pubDate": "2026-12-05T13:04:00.000Z",
+          "duration": 371,
+          "audioUrl": "https://traffic.megaphone.fm/VG6977914546.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a0bc6ed4-4a86-11f1-8ce0-ff10839f5ea9/image/4cdd2234b2aa14473db56fb46a719541.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/a0bc6ed4-4a86-11f1-8ce0-ff10839f5ea9"
+        },
+        {
+          "id": "art-07f0d68594ba",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "What causes economic bubbles? - Prateek Singh",
+          "description": "View full lesson: http://ed.ted.com/lessons/what-causes-economic-bubbles-prateek-singhUploaded 04-05-15During the 1600’s, the exotic tulip became a nationwide sensation; some single bulbs even sold for ten times the yearly salary of a skilled craftsman. Suddenly, though, the demand completely plummeted, leaving the tulip market in a depression. What happened? Prateek Singh explains the peak of a business cycle, commo",
+          "pubDate": "2026-12-05T12:48:00.000Z",
+          "duration": 391,
+          "audioUrl": "https://traffic.megaphone.fm/VG2768289823.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/bf4e35d4-4ae1-11f1-be12-a7cb72f87bfb/image/7d73572938d35a506d590855fd56739f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/bf4e35d4-4ae1-11f1-be12-a7cb72f87bfb"
+        },
+        {
+          "id": "art-27054da56ceb",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "How does impeachment work? - Alex Gendler",
+          "description": "What exactly is impeachment and how does the process work? Learn about the checks and balances put in place by the Constitution.Uploaded 24-08-17--For most jobs, it’s understood that you can be fired – whether for crime, incompetence, or just poor performance. But what if your job happens to be the most powerful position in the country – or the world? That's where impeachment comes in. But how does it work? Alex Gend",
+          "pubDate": "2026-12-05T12:37:00.000Z",
+          "duration": 507,
+          "audioUrl": "https://traffic.megaphone.fm/VG8565594180.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/91698164-4af0-11f1-a2f6-979203a6e940/image/de249c99290be5ea445246656b099b05.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/91698164-4af0-11f1-a2f6-979203a6e940"
+        },
+        {
+          "id": "art-3554b5ec77a0",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "No one can figure out how eels have sex - Lucy Cooke",
+          "description": "Check out Lucy Cooke's \"The Truth About Animals\": https://bit.ly/TruthAboutAnimals Uploaded 27-07-20--From Ancient Greece to the 20th century, Aristotle, Freud, and numerous other scholars were all looking for the same thing: eel testicles. Freshwater eels could be found in rivers across Europe, but no one had ever seen them mate and no researcher could find eel eggs or identify their reproductive organs. So how do e",
+          "pubDate": "2026-12-05T12:32:00.000Z",
+          "duration": 556,
+          "audioUrl": "https://traffic.megaphone.fm/VG1380193763.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/90456ea0-4aab-11f1-9b8c-3b7d5345bb10/image/ce958ad31eee818a0203b6ac6c82d6b6.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/90456ea0-4aab-11f1-9b8c-3b7d5345bb10"
+        },
+        {
+          "id": "art-d176309f6171",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Why good ideas get trapped in the valley of death— and how to rescue them",
+          "description": "Explore why zero-carbon technologies are vulnerable to the valley of death in product development and how we can change it.Uploaded 06-04-21--All new products must pass through the \"valley of death\" before they reach the market. Many never make it out, and sometimes that’s ok— if they don’t work, don’t fill a need, or for any number of reasons. One of the fields where this problem is most pressing is zero-carbon tech",
+          "pubDate": "2026-12-05T12:16:00.000Z",
+          "duration": 504,
+          "audioUrl": "https://traffic.megaphone.fm/VG3043187881.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ff1b4d42-4a9a-11f1-a47d-67c563b1a61b/image/008cbcbb51238351fcfda703ceaed959.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ff1b4d42-4a9a-11f1-a47d-67c563b1a61b"
+        },
+        {
+          "id": "art-d927f252bf03",
+          "showId": "ted-ed",
+          "showName": "TED-Ed",
+          "title": "Mysteries of vernacular: Robot - Jessica Oreck and Rachael Teel",
+          "description": "View full lesson: http://ed.ted.com/lessons/mysteries-of-vernacular-robot-jessica-oreck-and-rachael-teelUploaded 31-10-13In 1920, Czech writer Karel Čapek wrote a play about human-like machines, thereby inventing the term robot from the Central European word for forced labor. Jessica Oreck and Rachael Teel explain how the science fiction staple earned its name.Lesson by Jessica Oreck and Rachael Teel, animation by Je",
+          "pubDate": "2026-12-05T12:00:00.000Z",
+          "duration": 272,
+          "audioUrl": "https://traffic.megaphone.fm/VG4037666136.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4b2de552-4abc-11f1-be03-637a4ed1dba2/image/f15a90b4bef6af7c81317cf5ab0db730.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/4b2de552-4abc-11f1-be03-637a4ed1dba2"
         }
       ]
     },
