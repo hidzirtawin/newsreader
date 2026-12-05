@@ -2264,6 +2264,15 @@ export const RADIO_STATIONS = [
   { id: 'now-1fm-top40', name: '1.FM Top 40', region: '2010s to Now', frequency: 'Top 40', language: 'English', description: 'Current top-40 pop and chart hits', stream: 'https://strm112.1.fm/top40_mobile_mp3' },
   { id: 'now-181-power', name: '181.FM Power', region: '2010s to Now', frequency: 'Pop hits', language: 'English', description: 'Today’s pop, dance and chart favourites', stream: 'https://listen.181fm.com/181-power_128k.mp3' },
   { id: 'now-1000hits', name: '1000 HITS Radio', region: '2010s to Now', frequency: 'Pop hits', language: 'Russian', description: 'Modern pop and chart hits from the 2010s onward', stream: 'https://stream.1000hit.ru:8000/stream128' },
+  { id: 'jk-jpop-sakura', name: 'J-Pop Sakura', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'J-pop, city pop and Japanese chart hits', stream: 'https://quincy.torontocast.com:2070/stream.mp3' },
+  { id: 'jk-japan-hits', name: 'asia DREAM radio — Japan Hits', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Current Japanese pop and chart music', stream: 'https://quincy.torontocast.com:2020/stream.mp3' },
+  { id: 'jk-sbs-popasia', name: 'SBS PopAsia', region: 'J-Pop & K-Pop', frequency: 'J/K-pop', language: 'English', description: 'Asian pop, J-pop and K-pop from SBS', stream: 'https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web' },
+  { id: 'jk-japan-citypop', name: 'Japan City Pop', region: 'J-Pop & K-Pop', frequency: 'City pop', language: 'Japanese', description: 'Japanese city pop, funk and 80s grooves', stream: 'https://play.streamafrica.net/japancitypop' },
+  { id: 'jk-tokyo-groove', name: 'Tokyo Groove FM', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Tokyo pop, city pop and electronic grooves', stream: 'https://stm.sistemayuki.com:1155/stream' },
+  { id: 'jk-listenmoe-kpop', name: 'Listen.moe K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Round-the-clock Korean pop', stream: 'https://listen.moe/kpop/fallback' },
+  { id: 'jk-0n-kpop', name: '0N K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Nonstop K-pop and Korean chart hits', stream: 'https://0n-kpop.radionetz.de/0n-kpop.mp3' },
+  { id: 'jk-city-kpop', name: 'City K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Modern K-pop, idols and chart favourites', stream: 'https://play.global.audio/citykpophi.aac' },
+  { id: 'jk-4u-kpop', name: '4U Kpop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'K-pop hits and new Korean releases', stream: 'https://live.4uradios.com/4ukpop.mp3' },
   { id: 'sg-indie', name: 'SG Indie', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Only Singaporean indie bands and singers', playlistId: 'PLxk8SKxKD7btg5DHOGkdxl9R1pENTXwt7' },
 ];
 
