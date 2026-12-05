@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:19:48.321Z",
+  "updatedAt": "2026-12-05T11:47:46.196Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1180,7 +1180,7 @@
     {
       "id": "midcurrent",
       "name": "MidCurrent",
-      "url": "https://news.google.com/rss/search?q=site%3Amidcurrent.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Amidcurrent.com+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -1228,7 +1228,7 @@
     {
       "id": "folha",
       "name": "Folha de S.Paulo",
-      "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+      "url": "https://news.google.com/rss/search?q=site%3Afolha.uol.com.br+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -1942,7 +1942,7 @@
     {
       "id": "mag-vulture",
       "name": "Vulture",
-      "url": "https://news.google.com/rss/search?q=site%3Avulture.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Avulture.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -2045,12 +2045,6 @@
       "id": "revolution-watch",
       "name": "Revolution (Wei Koh)",
       "url": "https://revolutionwatch.com/feed/",
-      "video": false
-    },
-    {
-      "id": "man-of-the-hour",
-      "name": "Man of the Hour",
-      "url": "https://news.google.com/rss/search?q=%28%22Man+of+the+Hour%22+watchmaking+OR+%22Wei+Koh%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -2920,7 +2914,7 @@
     {
       "id": "world-reviews-eater",
       "name": "Eater Reviews",
-      "url": "https://news.google.com/rss/search?q=site%3Aeater.com+review+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Aeater.com+reviews+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
