@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:02:32.924Z",
+  "updatedAt": "2026-12-05T05:55:13.679Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1800,6 +1800,36 @@
       "id": "critical-care-reviews",
       "name": "Critical Care Reviews Podcast",
       "feedUrl": "https://rss.libsyn.com/shows/73236/destinations/316836.xml"
+    },
+    {
+      "id": "underworld-podcast",
+      "name": "The Underworld Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/ARML5333414119"
+    },
+    {
+      "id": "gangland-history",
+      "name": "The Gangland History Podcast",
+      "feedUrl": "https://anchor.fm/s/9e473724/podcast/rss"
+    },
+    {
+      "id": "american-mafia-history",
+      "name": "A History of the American Mafia",
+      "feedUrl": "https://feeds.megaphone.fm/a-history-of-the-american-mafia-podcast"
+    },
+    {
+      "id": "our-thing-sammy",
+      "name": "Our Thing with Sammy The Bull",
+      "feedUrl": "https://www.spreaker.com/show/5134965/episodes/feed"
+    },
+    {
+      "id": "original-gangsters",
+      "name": "Original Gangsters Podcast",
+      "feedUrl": "https://feeds.simplecast.com/t0qOAu2h"
+    },
+    {
+      "id": "the-sit-down",
+      "name": "The Sit Down: A Crime History Podcast",
+      "feedUrl": "https://www.spreaker.com/show/6053266/episodes/feed"
     }
   ]
 }

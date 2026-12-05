@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:08:28.243Z",
+  "updatedAt": "2026-12-05T05:56:19.470Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -3358,6 +3358,94 @@
       "googleNews": true,
       "topics": [
         "sport-bodybuilding"
+      ]
+    },
+    {
+      "id": "jenkem",
+      "name": "Jenkem Magazine",
+      "url": "https://www.jenkemmag.com/home/feed/",
+      "domain": "jenkemmag.com",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "skate-australia",
+      "name": "Skate Australia",
+      "url": "https://www.skateaustralia.org.au/feed/",
+      "domain": "skateaustralia.org.au",
+      "video": false,
+      "googleNews": false,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "thrasher-news",
+      "name": "Thrasher Magazine",
+      "url": "https://news.google.com/rss/search?q=site%3Athrashermagazine.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "boardworld-news",
+      "name": "Boardworld",
+      "url": "https://news.google.com/rss/search?q=site%3Aboardworld.com.au+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "slam-skate-news",
+      "name": "Slam Skateboarding",
+      "url": "https://news.google.com/rss/search?q=site%3Aslamskateboarding.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "free-skate-news",
+      "name": "Free Skate Mag",
+      "url": "https://news.google.com/rss/search?q=site%3Afreeskatemag.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "berrics-news",
+      "name": "The Berrics",
+      "url": "https://news.google.com/rss/search?q=site%3Atheberrics.com+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
+      ]
+    },
+    {
+      "id": "skate-news",
+      "name": "Skateboarding News",
+      "url": "https://news.google.com/rss/search?q=skateboarding+news+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "topics": [
+        "sport-skateboarding"
       ]
     },
     {
@@ -10051,6 +10139,29 @@
       "keywords": [],
       "limit": 0,
       "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "sport-skateboarding",
+      "label": "SKATE",
+      "title": "Skateboarding",
+      "feeds": [
+        "jenkem",
+        "skate-australia",
+        "thrasher-news",
+        "boardworld-news",
+        "slam-skate-news",
+        "free-skate-news",
+        "berrics-news",
+        "skate-news"
+      ],
+      "keywords": [],
+      "limit": 0,
+      "maxAgeHours": 720,
       "video": false,
       "allowVideo": false,
       "country": false,

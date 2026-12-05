@@ -3258,7 +3258,7 @@ const NAV_CATEGORIES = [
   { id: 'top', label: 'TOP', topics: ['top', 'briefing'] },
   { id: 'news', label: 'NEWS', topics: ['world', 'asia', 'europe', 'middle-east', 'africa', 'latin-america', 'us', 'uk', 'canada', 'australia', 'singapore', 'malaysia', 'indonesia', 'china', 'india', 'russia', 'politics', 'aus-politics'] },
   { id: 'business', label: 'BUSINESS', topics: ['business', 'finance', 'technology', 'ai', 'ai-insight'] },
-  { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-fishing'] },
+  { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-skateboarding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
