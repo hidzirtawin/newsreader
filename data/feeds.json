@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:08:28.241Z",
+  "updatedAt": "2026-12-05T06:19:48.321Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -472,7 +472,7 @@
     {
       "id": "tv3-news",
       "name": "TV3 News",
-      "url": "https://news.google.com/rss/search?q=site%3Atv3.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "url": "https://news.google.com/rss/search?q=TV3+Malaysia+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
       "video": false
     },
     {
@@ -1343,6 +1343,54 @@
       "id": "the-nightly",
       "name": "The Nightly",
       "url": "https://thenightly.com.au/feed/",
+      "video": false
+    },
+    {
+      "id": "jenkem",
+      "name": "Jenkem Magazine",
+      "url": "https://www.jenkemmag.com/home/feed/",
+      "video": false
+    },
+    {
+      "id": "skate-australia",
+      "name": "Skate Australia",
+      "url": "https://www.skateaustralia.org.au/feed/",
+      "video": false
+    },
+    {
+      "id": "thrasher-news",
+      "name": "Thrasher Magazine",
+      "url": "https://news.google.com/rss/search?q=site%3Athrashermagazine.com+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "boardworld-news",
+      "name": "Boardworld",
+      "url": "https://news.google.com/rss/search?q=site%3Aboardworld.com.au+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "slam-skate-news",
+      "name": "Slam Skateboarding",
+      "url": "https://news.google.com/rss/search?q=site%3Aslamskateboarding.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "free-skate-news",
+      "name": "Free Skate Mag",
+      "url": "https://news.google.com/rss/search?q=site%3Afreeskatemag.com+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "berrics-news",
+      "name": "The Berrics",
+      "url": "https://news.google.com/rss/search?q=site%3Atheberrics.com+when%3A365d&hl=en-US&gl=US&ceid=US%3Aen",
+      "video": false
+    },
+    {
+      "id": "skate-news",
+      "name": "Skateboarding News",
+      "url": "https://news.google.com/rss/search?q=skateboarding+news+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
@@ -2722,7 +2770,7 @@
     {
       "id": "halal-australia-news",
       "name": "Halal Australia",
-      "url": "https://news.google.com/rss/search?q=%22halal%22+%28Sydney+OR+Brisbane+OR+Perth+OR+Adelaide%29+Australia+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "url": "https://news.google.com/rss/search?q=halal+%28Sydney+OR+Melbourne+OR+Brisbane+OR+Perth%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
       "video": false
     },
     {
@@ -2890,7 +2938,7 @@
     {
       "id": "halal-au-states",
       "name": "Halal Other States",
-      "url": "https://news.google.com/rss/search?q=%22halal%22+%28NSW+OR+Queensland+OR+%22South+Australia%22+OR+%22Western+Australia%22%29+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "url": "https://news.google.com/rss/search?q=halal+%28restaurant+OR+cafe+OR+food%29+Australia+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
       "video": false
     },
     {
@@ -3952,7 +4000,7 @@
     {
       "id": "women-sexual-health-news",
       "name": "Women's Sexual Health",
-      "url": "https://news.google.com/rss/search?q=%22women%27s+sexual+health%22+OR+%22female+sexual+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22women%27s+health%22+%28sexual+OR+reproductive%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "video": false
     },
     {
