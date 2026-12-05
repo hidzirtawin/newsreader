@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:56:19.470Z",
+  "updatedAt": "2026-12-05T06:17:21.662Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -1262,7 +1262,7 @@
     {
       "id": "tv3-news",
       "name": "TV3 News",
-      "url": "https://news.google.com/rss/search?q=site%3Atv3.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
+      "url": "https://news.google.com/rss/search?q=TV3+Malaysia+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams",
       "domain": "tv3.com.my",
       "video": false,
       "googleNews": true,
@@ -4091,7 +4091,7 @@
     {
       "id": "women-sexual-health-news",
       "name": "Women's Sexual Health",
-      "url": "https://news.google.com/rss/search?q=%22women%27s+sexual+health%22+OR+%22female+sexual+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22women%27s+health%22+%28sexual+OR+reproductive%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "domain": "news.google.com",
       "video": false,
       "googleNews": true,
@@ -7087,7 +7087,7 @@
     {
       "id": "halal-australia-news",
       "name": "Halal Australia",
-      "url": "https://news.google.com/rss/search?q=%22halal%22+%28Sydney+OR+Brisbane+OR+Perth+OR+Adelaide%29+Australia+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "url": "https://news.google.com/rss/search?q=halal+%28Sydney+OR+Melbourne+OR+Brisbane+OR+Perth%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
       "domain": "news.google.com",
       "video": false,
       "googleNews": true,
@@ -7409,7 +7409,7 @@
     {
       "id": "halal-au-states",
       "name": "Halal Other States",
-      "url": "https://news.google.com/rss/search?q=%22halal%22+%28NSW+OR+Queensland+OR+%22South+Australia%22+OR+%22Western+Australia%22%29+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
+      "url": "https://news.google.com/rss/search?q=halal+%28restaurant+OR+cafe+OR+food%29+Australia+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen",
       "domain": "news.google.com",
       "video": false,
       "googleNews": true,

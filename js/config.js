@@ -449,7 +449,7 @@ export const FEEDS = [
   { id: 'mstar', name: 'mStar', domain: 'mstar.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amstar.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'astro-awani-news', name: 'Astro Awani', domain: 'astroawani.com', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aastroawani.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'bernama-news', name: 'Bernama', domain: 'bernama.com', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abernama.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
-  { id: 'tv3-news', name: 'TV3 News', domain: 'tv3.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atv3.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
+  { id: 'tv3-news', name: 'TV3 News', domain: 'tv3.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=TV3+Malaysia+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'malaysiakini-news', name: 'Malaysiakini', domain: 'malaysiakini.com', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amalaysiakini.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'the-star-news', name: 'The Star', domain: 'thestar.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Athestar.com.my+when%3A7d&hl=en-MY&gl=MY&ceid=MY%3Aen' },
 
@@ -1291,7 +1291,7 @@ const FOOD_FEEDS = [
   { id: 'world-food-reviews', name: 'World Food Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%28restaurant+review+OR+%22best+restaurants%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   // Halal Melbourne and Australia
   { id: 'halal-melbourne-news', name: 'Halal Melbourne', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%22halal%22+%28Melbourne+OR+%22Victoria%2C+Australia%22%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
-  { id: 'halal-australia-news', name: 'Halal Australia', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%22halal%22+%28Sydney+OR+Brisbane+OR+Perth+OR+Adelaide%29+Australia+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'halal-australia-news', name: 'Halal Australia', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=halal+%28Sydney+OR+Melbourne+OR+Brisbane+OR+Perth%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
   { id: 'halal-timeout-melbourne', name: 'Time Out Melbourne Halal', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atimeout.com%2Fmelbourne+halal+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
   { id: 'halal-urbanlist-melbourne', name: 'Urban List Melbourne Halal', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atheurbanlist.com+halal+Melbourne+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
   { id: 'halal-broadsheet', name: 'Broadsheet Halal', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Abroadsheet.com.au+halal+when%3A365d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
@@ -1321,7 +1321,7 @@ const FOOD_FEEDS = [
   { id: 'world-reviews-eater', name: 'Eater Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aeater.com+review+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'world-reviews-timeout', name: 'Time Out Reviews', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Atimeout.com+restaurant+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'halal-melbourne-hubs', name: 'Halal Melbourne Suburbs', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%22halal%22+%28Carlton+OR+Coburg+OR+Dandenong+OR+Broadmeadows+OR+Preston+OR+Springvale%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
-  { id: 'halal-au-states', name: 'Halal Other States', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=%22halal%22+%28NSW+OR+Queensland+OR+%22South+Australia%22+OR+%22Western+Australia%22%29+%28restaurant+OR+cafe+OR+food%29+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
+  { id: 'halal-au-states', name: 'Halal Other States', domain: 'news.google.com', group: 'Food', googleNews: true, url: 'https://news.google.com/rss/search?q=halal+%28restaurant+OR+cafe+OR+food%29+Australia+when%3A7d&hl=en-AU&gl=AU&ceid=AU%3Aen' },
 ];
 FEEDS.push(...FOOD_FEEDS);
 
@@ -1740,7 +1740,7 @@ const WOMENS_HEALTH_FEEDS = [
   { id: 'medicalxpress-womens-health', name: "Medical Xpress Women's Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amedicalxpress.com+women%27s+health+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'womens-health-magazine', name: "Women's Health", domain: 'womenshealthmag.com', group: 'Health', url: 'https://www.womenshealthmag.com/rss/health.xml' },
   { id: 'women-health-news', name: "Women's Health News", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22women%27s+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
-  { id: 'women-sexual-health-news', name: "Women's Sexual Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22women%27s+sexual+health%22+OR+%22female+sexual+health%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
+  { id: 'women-sexual-health-news', name: "Women's Sexual Health", domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=%22women%27s+health%22+%28sexual+OR+reproductive%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'reproductive-health-news', name: 'Reproductive Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=reproductive+health+women+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'menopause-health-news', name: 'Menopause Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=menopause+health+research+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
   { id: 'fertility-pregnancy-news', name: 'Fertility & Pregnancy Health', domain: 'news.google.com', group: 'Health', googleNews: true, url: 'https://news.google.com/rss/search?q=fertility+pregnancy+health+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen' },
