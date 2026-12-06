@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:22:27.235Z",
+  "updatedAt": "2026-12-06T02:42:13.431Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -5783,31 +5783,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/053184de-200a-4a53-a80c-ab6e006ab608/3b3b9c1a-8ccf-4e6e-8171-b42c007ca3b0/audio.mp3?utm_source=Podcast&in_playlist=22e00ef9-7730-4062-8cd4-ab6e006ab624",
           "imageUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/053184de-200a-4a53-a80c-ab6e006ab608/22e00ef9-7730-4062-8cd4-ab6e006ab624/image.jpg?t=1762421796&size=Large",
           "link": "https://omny.fm/shows/deep-dive-cna/war-on-iran-the-hidden-costs-for-singapore-and-best-worst-case-scenarios"
-        }
-      ]
-    },
-    {
-      "id": "the-chic-code",
-      "name": "The Chic Code",
-      "publisher": "The Chic Code Channel",
-      "hosts": "Wirda Elliesa & Sofia Arissa",
-      "region": "Singapore",
-      "category": "Singapore",
-      "feedUrl": "https://www.spreaker.com/show/7248888/episodes/feed",
-      "site": "https://open.spotify.com/show/0lLGD4pfEsgTg2SAmtwGlZ",
-      "description": "Chic, candid and funny — beauty, lifestyle and honest conversations from Singapore hosts Wirda Elliesa and Sofia Arissa.",
-      "episodes": [
-        {
-          "id": "art-04cc07c1ee33",
-          "showId": "the-chic-code",
-          "showName": "The Chic Code",
-          "title": "Wirda Elliesa Her Birth Experience Storytime!",
-          "description": "We're finally back on set after a month plus of break. You all tak rase tapi kite rase hehe so it feels great to be back! This episode is brought to you by Charmtress SG, Singapore’s first Bali-inspired scalp studio, led by a Certified Trichologist. They offer personalised handmade treatments catered to your scalp & hair needs, all in a calming setting, including dedicated private rooms for our Hijabi sisters.",
-          "pubDate": "2026-08-09T07:30:24.000Z",
-          "duration": 2819,
-          "audioUrl": "https://api.spreaker.com/download/episode/73699813/wirda_elliesa_her_birth_experience_storytime.mp3",
-          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b6a19f5f154b65661cc12e70fb5a37b2.jpg",
-          "link": "https://www.spreaker.com/episode/wirda-elliesa-her-birth-experience-storytime--73699813"
         }
       ]
     },

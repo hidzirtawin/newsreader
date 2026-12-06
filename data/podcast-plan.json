@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:22:27.324Z",
+  "updatedAt": "2026-12-06T02:42:13.536Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -65,11 +65,6 @@
       "id": "cna-deep-dive",
       "name": "CNA Deep Dive",
       "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/053184de-200a-4a53-a80c-ab6e006ab608/22e00ef9-7730-4062-8cd4-ab6e006ab624/podcast.rss"
-    },
-    {
-      "id": "the-chic-code",
-      "name": "The Chic Code",
-      "feedUrl": "https://www.spreaker.com/show/7248888/episodes/feed"
     },
     {
       "id": "three-things",
