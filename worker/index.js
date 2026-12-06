@@ -184,6 +184,30 @@ function hashId(value) {
   return `art-${(hash >>> 0).toString(16).padStart(8, '0')}`;
 }
 
+const MALAYSIA_TIME_OFFSET_HOURS = new Map([
+  ['berita-harian', -8],
+  ['hmetro', -8],
+  ['bharian.com.my', -8],
+  ['hmetro.com.my', -8],
+]);
+
+function feedTimeOffsetHours(feed) {
+  const configured = Number(feed?.timeOffsetHours);
+  if (Number.isFinite(configured) && configured !== 0) return configured;
+  return MALAYSIA_TIME_OFFSET_HOURS.get(feed?.id) ?? MALAYSIA_TIME_OFFSET_HOURS.get(feed?.domain) ?? 0;
+}
+
+function parseFeedTimestamp(dateRaw, feed, now = Date.now()) {
+  let timestamp = Date.parse(dateRaw);
+  if (!Number.isFinite(timestamp)) return NaN;
+  const offset = feedTimeOffsetHours(feed);
+  if (offset) timestamp += offset * 60 * 60 * 1000;
+  // Some Malaysian feeds stamp local time as UTC; don't let a bad zone
+  // push every story hours into the future and fall out of freshness.
+  if (timestamp > now + 3 * 60 * 60 * 1000) timestamp = now;
+  return timestamp;
+}
+
 function parseFeed(xml, feed) {
   const items = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]);
   if (!items.length) {
@@ -201,7 +225,7 @@ function parseFeed(xml, feed) {
       tagValue(block, 'published') ||
       tagValue(block, 'updated') ||
       tagValue(block, 'dc:date');
-    const timestamp = Date.parse(dateRaw);
+    const timestamp = parseFeedTimestamp(dateRaw, feed);
     let summary = cleanText(
       tagValue(block, 'description') ||
         tagValue(block, 'summary') ||

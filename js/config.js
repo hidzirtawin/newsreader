@@ -439,12 +439,12 @@ export const FEEDS = [
   { id: 'business-times-sg', name: 'The Business Times', domain: 'businesstimes.com.sg', group: 'Singapore', url: 'https://www.businesstimes.com.sg/rss/top-stories' },
 
   // Malaysia
-  { id: 'berita-harian', name: 'Berita Harian', domain: 'bharian.com.my', group: 'Malaysia', url: 'https://www.bharian.com.my/feed' },
+  { id: 'berita-harian', name: 'Berita Harian', domain: 'bharian.com.my', group: 'Malaysia', url: 'https://www.bharian.com.my/feed', timeOffsetHours: -8 },
   { id: 'nst', name: 'New Straits Times', domain: 'nst.com.my', group: 'Malaysia', url: 'https://www.nst.com.my/feed' },
   { id: 'fmt', name: 'Free Malaysia Today', domain: 'freemalaysiatoday.com', group: 'Malaysia', url: 'https://www.freemalaysiatoday.com/feed/' },
   { id: 'utusan', name: 'Utusan Malaysia', domain: 'utusan.com.my', group: 'Malaysia', url: 'https://www.utusan.com.my/feed/' },
   { id: 'kosmo', name: 'Kosmo!', domain: 'kosmo.com.my', group: 'Malaysia', url: 'https://www.kosmo.com.my/feed/' },
-  { id: 'hmetro', name: 'Harian Metro', domain: 'hmetro.com.my', group: 'Malaysia', url: 'https://www.hmetro.com.my/feed' },
+  { id: 'hmetro', name: 'Harian Metro', domain: 'hmetro.com.my', group: 'Malaysia', url: 'https://www.hmetro.com.my/feed', timeOffsetHours: -8 },
   { id: 'sinar-harian', name: 'Sinar Harian', domain: 'sinarharian.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Asinarharian.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'mstar', name: 'mStar', domain: 'mstar.com.my', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Amstar.com.my+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
   { id: 'astro-awani-news', name: 'Astro Awani', domain: 'astroawani.com', group: 'Malaysia', googleNews: true, url: 'https://news.google.com/rss/search?q=site%3Aastroawani.com+when%3A7d&hl=ms-MY&gl=MY&ceid=MY%3Ams' },
@@ -6345,15 +6345,15 @@ export const PODCAST_SHOWS = [
     description: 'Sufi spirituality, mysticism and the inward dimension of Islam.',
   },
   {
-    id: 'dergah-sufi',
-    name: 'Dergah Podcast from The Sufi Lodge',
-    publisher: 'Nur Ashki Jerrahi Community',
-    hosts: 'Nur Ashki Jerrahi Community',
-    region: 'United States',
-    category: 'Sufism',
-    feedUrl: 'https://feeds.soundcloud.com/users/soundcloud:users:111492332/sounds.rss',
-    site: 'https://www.sufilodge.org',
-    description: 'Sufi teachings, practice and community from the Nur Ashki Jerrahi order.',
+    id: 'gardening-australia',
+    name: 'Gardening Australia',
+    publisher: 'ABC Radio',
+    hosts: 'Costa Georgiadis',
+    region: 'Australia',
+    category: 'Gardening',
+    feedUrl: 'https://www.abc.net.au/feeds/9478502/podcast.xml',
+    site: 'https://www.abc.net.au/gardening',
+    description: 'Australia’s leading horticultural experts share practical gardening ideas and visit inspiring gardens.',
   },
   {
     id: 'zen-mountain',
@@ -6656,6 +6656,7 @@ export const PODCAST_GROUPS = [
   'Wellness & Beauty',
   'Long-form & Culture',
   'Society & Culture',
+  'Gardening',
   'Philosophy & Fandom',
   'TED',
   'History',
@@ -6679,6 +6680,7 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'gardening-australia': 'Gardening',
   'kickin-it': 'Sports · Premier League',
   'morning-footy': 'Sports · Premier League',
   'call-it-what-you-want': 'Sports · Premier League',
@@ -6700,7 +6702,6 @@ const PODCAST_GROUP_BY_ID = {
   'daily-kabbalah': 'Judaism',
   'jewish-philosophy-gottlieb': 'Judaism',
   'sufi-reverberations': 'Islam',
-  'dergah-sufi': 'Islam',
   'zen-mountain': 'Buddhism',
   'upaya-zen': 'Buddhism',
   'everyday-zen': 'Buddhism',

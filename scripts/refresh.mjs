@@ -149,6 +149,17 @@ function hashId(value) {
   return `art-${createHash('sha1').update(String(value)).digest('hex').slice(0, 12)}`;
 }
 
+function parseFeedTimestamp(dateRaw, feed, now = Date.now()) {
+  let timestamp = Date.parse(dateRaw);
+  if (!Number.isFinite(timestamp)) return NaN;
+  const offset = Number(feed?.timeOffsetHours);
+  if (Number.isFinite(offset) && offset !== 0) timestamp += offset * 60 * 60 * 1000;
+  // Some Malaysian feeds stamp local time as UTC; don't let a bad zone
+  // push every story hours into the future and fall out of freshness.
+  if (timestamp > now + 3 * 60 * 60 * 1000) timestamp = now;
+  return timestamp;
+}
+
 function parseFeed(xml, feed) {
   const blocks = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]);
   if (!blocks.length) {
@@ -162,7 +173,7 @@ function parseFeed(xml, feed) {
     const rawTitle = tagValue(block, 'title');
     if (!rawTitle) continue;
     const dateRaw = tagValue(block, 'pubDate') || tagValue(block, 'published') || tagValue(block, 'updated') || tagValue(block, 'dc:date');
-    const timestamp = Date.parse(dateRaw);
+    const timestamp = parseFeedTimestamp(dateRaw, feed);
     let summary = cleanText(
       tagValue(block, 'description') || tagValue(block, 'summary') || tagValue(block, 'content:encoded') || tagValue(block, 'content')
     ).slice(0, 260);
@@ -754,6 +765,7 @@ async function writeCrawlPlan() {
       domain: feed.domain || normalizeDomain(feed.url),
       video: Boolean(feed.video),
       googleNews: Boolean(feed.googleNews),
+      timeOffsetHours: Number(feed.timeOffsetHours) || 0,
       topics: topicFeeds.get(id),
     };
   });

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:42:13.536Z",
+  "updatedAt": "2026-12-06T02:51:01.960Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1847,9 +1847,9 @@
       "feedUrl": "https://rss.buzzsprout.com/238325.rss"
     },
     {
-      "id": "dergah-sufi",
-      "name": "Dergah Podcast from The Sufi Lodge",
-      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:111492332/sounds.rss"
+      "id": "gardening-australia",
+      "name": "Gardening Australia",
+      "feedUrl": "https://www.abc.net.au/feeds/9478502/podcast.xml"
     },
     {
       "id": "zen-mountain",

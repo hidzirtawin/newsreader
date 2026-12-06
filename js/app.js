@@ -839,6 +839,23 @@ async function fetchReaderText(url, timeoutMs = 8000) {
 
 const feedFullTextCache = new Map();
 const FEED_FULLTEXT_IDS = new Set(['hmetro', 'berita-harian']);
+const FEED_FULLTEXT_HOSTS = new Map([
+  ['bharian.com.my', 'berita-harian'],
+  ['hmetro.com.my', 'hmetro'],
+]);
+
+function feedFullTextFeed(article) {
+  if (!article) return null;
+  const direct = getFeedById(article.feedId);
+  if (direct && FEED_FULLTEXT_IDS.has(direct.id)) return direct;
+  let host = '';
+  try {
+    host = new URL(article.url || '').hostname.replace(/^www\./i, '').toLowerCase();
+  } catch { /* fall through to the configured domain */ }
+  host = host || String(article.domain || '').replace(/^www\./i, '').toLowerCase();
+  const id = FEED_FULLTEXT_HOSTS.get(host);
+  return id ? getFeedById(id) : null;
+}
 
 function decodeHtmlEntities(value) {
   const textarea = document.createElement('textarea');
@@ -885,8 +902,7 @@ async function fetchFeedXml(url) {
 }
 
 async function feedArticleExtraction(article) {
-  if (!FEED_FULLTEXT_IDS.has(article?.feedId)) return null;
-  const feed = getFeedById(article.feedId);
+  const feed = feedFullTextFeed(article);
   if (!feed?.url) return null;
   let xml = feedFullTextCache.get(feed.id);
   if (!xml) {
@@ -1472,7 +1488,7 @@ function readerProviderCandidates(article) {
 }
 
 async function recoverReaderCopy(article, token, statusText = () => {}) {
-  if (FEED_FULLTEXT_IDS.has(article?.feedId)) {
+  if (feedFullTextFeed(article)) {
     statusText('Reading the publisher feed…');
     try {
       const feedExtraction = await feedArticleExtraction(article);
@@ -1593,7 +1609,7 @@ async function renderReaderService(article) {
     }
   };
 
-  if (FEED_FULLTEXT_IDS.has(article.feedId)) {
+  if (feedFullTextFeed(article)) {
     statusText('Reading the publisher feed…');
     try {
       const feedExtraction = await feedArticleExtraction(article);
@@ -2983,7 +2999,7 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
   if (!archiveOnly && (wallhop || canEmbedReaderService(resolved.url))) {
     try {
       els.readerBody.innerHTML = '<div class="reader-service-shell"><div class="reader-service-bar">Preparing reader…</div></div>';
-      if (FEED_FULLTEXT_IDS.has(resolved.feedId)) {
+      if (feedFullTextFeed(resolved)) {
         try {
           const feedExtraction = await feedArticleExtraction(resolved);
           const feedAssessment = assessExtraction(feedExtraction);
