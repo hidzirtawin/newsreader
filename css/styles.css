@@ -4020,6 +4020,11 @@ body.video-open {
   flex-wrap: wrap;
 }
 
+.episode-resume {
+  color: var(--highlight-green);
+  font-weight: 600;
+}
+
 .episode-play {
   width: 36px;
   height: 36px;
