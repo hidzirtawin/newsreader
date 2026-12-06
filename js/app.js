@@ -6292,6 +6292,7 @@ function restorePodcastSession() {
     playing: false,
     artwork: entry.imageUrl || '',
   };
+  state.podcastSwitchUntil = Date.now() + 2000;
   state.pendingPodcastSeek = position;
   els.audioPlayer.src = entry.audioUrl;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
