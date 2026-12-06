@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:36:08.144Z",
+  "updatedAt": "2026-12-06T22:59:04.238Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2180,6 +2180,41 @@
       "id": "prophet-muhammad-muttaqi",
       "name": "Prophet Muhammad Podcast",
       "feedUrl": "https://feed.podbean.com/muttaqi/feed.xml"
+    },
+    {
+      "id": "talking-engagement",
+      "name": "Talking Engagement",
+      "feedUrl": "https://rss.buzzsprout.com/2573528.rss"
+    },
+    {
+      "id": "energetic-radio",
+      "name": "Energetic Radio",
+      "feedUrl": "https://feeds.transistor.fm/energetic-radio"
+    },
+    {
+      "id": "stellar-teacher-podcast",
+      "name": "The Stellar Teacher Podcast",
+      "feedUrl": "https://feeds.captivate.fm/stellar-teacher-podcast/"
+    },
+    {
+      "id": "structured-literacy-podcast",
+      "name": "The Structured Literacy Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/1987785.rss"
+    },
+    {
+      "id": "melissa-lori-literacy",
+      "name": "Melissa & Lori Love Literacy",
+      "feedUrl": "https://rss.buzzsprout.com/287733.rss"
+    },
+    {
+      "id": "heavy-english-head",
+      "name": "Heavy is the English Head",
+      "feedUrl": "https://feed.podbean.com/eminamclean/feed.xml"
+    },
+    {
+      "id": "primary-maths-podcast",
+      "name": "The Primary Maths Podcast",
+      "feedUrl": "https://feeds.captivate.fm/primarymaths/"
     }
   ]
 }
