@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:44:30.349Z",
+  "updatedAt": "2026-12-06T02:00:26.102Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1830,6 +1830,81 @@
       "id": "the-sit-down",
       "name": "The Sit Down: A Crime History Podcast",
       "feedUrl": "https://www.spreaker.com/show/6053266/episodes/feed"
+    },
+    {
+      "id": "kabbalah-for-everyone",
+      "name": "Kabbalah for Everyone",
+      "feedUrl": "https://rss.buzzsprout.com/2186518.rss"
+    },
+    {
+      "id": "daily-kabbalah",
+      "name": "Daily Kabbalah Lesson",
+      "feedUrl": "https://kabbalahmedia.info/feeds/podcast/ENG/A"
+    },
+    {
+      "id": "jewish-philosophy-gottlieb",
+      "name": "Jewish Philosophy with Rabbi Dr. Dovid Gottlieb",
+      "feedUrl": "https://rss.libsyn.com/shows/325823/destinations/2650820.xml"
+    },
+    {
+      "id": "sufi-reverberations",
+      "name": "Sufi Reverberations",
+      "feedUrl": "https://rss.buzzsprout.com/238325.rss"
+    },
+    {
+      "id": "dergah-sufi",
+      "name": "Dergah Podcast from The Sufi Lodge",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:111492332/sounds.rss"
+    },
+    {
+      "id": "zen-mountain",
+      "name": "The Zen Mountain Monastery Podcast",
+      "feedUrl": "https://zmm.org/feed/podcast/"
+    },
+    {
+      "id": "upaya-zen",
+      "name": "Upaya Zen Center’s Dharma Podcast",
+      "feedUrl": "http://feeds.feedburner.com/DharmaPodcast"
+    },
+    {
+      "id": "everyday-zen",
+      "name": "Everyday Zen Podcast",
+      "feedUrl": "http://feeds.feedburner.com/EverydayZenPodcast"
+    },
+    {
+      "id": "gom-jabbar",
+      "name": "Gom Jabbar: A Dune Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/gom-jabbar"
+    },
+    {
+      "id": "office-ladies",
+      "name": "Office Ladies",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/office-ladies"
+    },
+    {
+      "id": "michael-scott-podcast",
+      "name": "The Michael Scott Podcast Company",
+      "feedUrl": "https://feeds.megaphone.fm/HSW8275517553"
+    },
+    {
+      "id": "dude-abides",
+      "name": "The Dude Abides Podcast",
+      "feedUrl": "https://anchor.fm/s/3143c6d8/podcast/rss"
+    },
+    {
+      "id": "philosophy-at-the-movies",
+      "name": "Philosophy at the Movies",
+      "feedUrl": "https://feeds.transistor.fm/philosophy-at-the-movies"
+    },
+    {
+      "id": "grey-jedi-musings",
+      "name": "Grey Jedi Musings",
+      "feedUrl": "https://anchor.fm/s/2d498a18/podcast/rss"
+    },
+    {
+      "id": "philosophy-stoners",
+      "name": "The Philosophy Stoners",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:575800083/sounds.rss"
     }
   ]
 }
