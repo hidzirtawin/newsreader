@@ -1373,7 +1373,7 @@
   },
   "https://www.gmanetwork.com/news/": {
     "imageUrl": "https://images.gmanews.tv/webpics/2015/10/default_new_2015_10_12_15_40_12.jpg",
-    "at": 1795771450793
+    "at": 1796547196856
   },
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916312": {
     "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748198",
@@ -11818,5 +11818,93 @@
   "https://hyrox-training-finder.hyrox.com/gyms/stuttgart/jonny-m-fitness-clubs-HGY_vTw0x9UOdC3Cz3Cx9XPkhsOn4": {
     "imageUrl": "https://hyrox-training-finder.hyrox.com/images/gym-profile-placeholder.png",
     "at": 1796543482622
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796544422.jpg?resize=1620%2C1080&quality=80",
+    "at": 1796547196114
+  },
+  "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14fffbcd3f-1796538363.jpg?resize=1920%2C1440",
+    "at": 1796547196116
+  },
+  "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20341517060767-1796540001.jpg?resize=1920%2C1440",
+    "at": 1796547196119
+  },
+  "https://www.independent.co.uk/travel/news-and-advice/rome-reservoir-colosseum-tickets-seven-halls-cistern-b3097458.html": {
+    "imageUrl": "https://static.independent.co.uk/2026/12/05/08/2026-12-04T123853Z_362850038_RC201PA791W2_RTRMADP_3_ITALY-ART.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "at": 1796547196265
+  },
+  "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%8B%9F%E5%9C%A8%E5%8D%A2%E6%97%BA%E8%BE%BE%E8%AE%BE%E9%81%A3%E8%BF%94%E4%B8%AD%E5%BF%83%E5%BC%95%E4%BA%89%E8%AE%AE/a-80109622?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/79971222_6.jpg",
+    "at": 1796547196339
+  },
+  "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%8A%9B%E6%8C%BA%E5%8C%96%E7%9F%B3%E8%83%BD%E6%BA%90-%E7%BE%8E%E5%9B%BD%E7%BB%BF%E8%89%B2%E7%94%B5%E5%8A%9B%E5%8D%B4%E9%80%86%E5%8A%BF%E5%A4%A7%E6%B6%A8/a-80120709?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/72532268_6.jpg",
+    "at": 1796547196342
+  },
+  "https://au.news.yahoo.com/urgent-search-suspected-shark-attack-224845215.html": {
+    "imageUrl": "https://s.yimg.com/lo/mysterio/api/ef13763fc7fcd1a52312253d367b8b93d5254f50644dd3bacfd60f3f2732797f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnca_newswire_424%2F59f872b84bc173b4272b142024fa3801.jpg",
+    "at": 1796547196384
+  },
+  "https://www.dw.com/zh/%E6%97%A5%E6%9C%AC%E8%80%83%E8%99%91%E5%BC%95%E8%BF%9B%E6%A0%B8%E6%BD%9C%E8%89%87%20%E5%8F%8D%E6%A0%B8%E4%BA%BA%E5%A3%AB%EF%BC%9A%E8%BF%9D%E8%83%8C%E5%92%8C%E5%B9%B3%E5%AE%AA%E6%B3%95/a-80132420?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/77851803_6.jpg",
+    "at": 1796547196418
+  },
+  "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/477e195d-29f0-454c-98cf-17608defc64a/thumbnail/1200x630/cd033aaaa036513fa951b7153f2c905b/gettyimages-2291761313.jpg",
+    "at": 1796547196431
+  },
+  "https://www.cbsnews.com/video/marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/e42af271-0615-44ee-9f20-689d0ad91bc2/thumbnail/1200x630/befd23e5a628b12a3ef02a18c76b8362/cbsn-fusion-marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii-thumbnail.jpg",
+    "at": 1796547196444
+  },
+  "https://au.news.yahoo.com/aussie-calls-out-appalling-act-at-popular-beach-amid-heatwave-warnings-041017189.html": {
+    "imageUrl": "https://s.yimg.com/lo/mysterio/api/89f189de530d865f6ff3c024b87780221f234dd3695383a65aa8133469799513/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdog-beach_1625.jpg",
+    "at": 1796547196560
+  },
+  "https://www.beritaharian.sg/singapura/4000-kanak-kanak-belia-ada-ibu-bapa-di-penjara-proses-baru-pastikan-keluarga-dibantu-tepat-masa": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/9520e54613b96ba090566c688d09e723c03829d116c733ccb42b62b5b0d187a7?t=og",
+    "at": 1796547196730
+  },
+  "https://www.beritaharian.sg/malaysia/kertas-spm-bocor-3-guru-bakal-didakwa-di-ipoh-7-dis": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/4f0c5788fb2ef796b773fee8326983fbfec4bd4ee3cc6d8b456852142d78af09?t=og",
+    "at": 1796547196793
+  },
+  "https://www.astroawani.com/berita-malaysia/empat-kilang-terbakar-di-puchong-satu-musnah-90-peratus": {
+    "imageUrl": "https://media.astroawani.com/awani/media/uploads/image/2026-12/TB_Kebakaran%20Kilang_JBPM%20Selangor.jpg?VersionId=cfb05uyAuyyr3k4zIKEoK1VqOr92bFIO",
+    "at": 1796547196829
+  },
+  "https://www.dw.com/zh/%E7%BE%8E%E4%BC%97%E9%99%A2%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%9B%BD%E4%BC%81%E4%B8%9A%E4%B8%8D%E5%8F%AF%E8%BF%87%E5%BA%A6%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BDai%E6%A8%A1%E5%9E%8B/a-80108009?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/72823253_6.jpg",
+    "at": 1796547196899
+  },
+  "https://www.jpost.com/middle-east/article-917241": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749253",
+    "at": 1796547196969
+  },
+  "https://www.jpost.com/opinion/article-917240": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748214",
+    "at": 1796547197017
+  },
+  "https://www.jpost.com/middle-east/article-917237": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747846",
+    "at": 1796547197060
+  },
+  "https://www.jpost.com/opinion/article-916988": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743935",
+    "at": 1796547197119
+  },
+  "https://www.livemint.com/news/india/pm-modi-joins-spotifys-year-end-trend-shares-2026-wrapped-highlighting-indias-growth-across-sectors-check-11796545941116.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/06/600x338/PM_Modi_India_Wrapped_1796546422239_MGm4_1796546422368_odh1_684e515a-e03f-4d97-b87e-695e82c94967_1kRu.jpg",
+    "at": 1796547197260
+  },
+  "https://www.philstar.com/headlines/2026/12/06/2574989/us-denounces-china-coast-guards-water-cannon-attack-brp-teresa-magbanua": {
+    "imageUrl": "https://media.philstar.com/photos/2026/12/06/brp-teresa-magbanua-china-12-26-attack_2026-12-06_15-33-58.jpg",
+    "at": 1796547197276
+  },
+  "https://tass.com/economy/2230293": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495423.jpg",
+    "at": 1796547198101
   }
 }
