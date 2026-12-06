@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:31:27.406Z",
+  "updatedAt": "2026-12-06T22:36:08.144Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2135,6 +2135,51 @@
       "id": "classroom-management-guy",
       "name": "The Classroom Management Guy Podcast",
       "feedUrl": "https://anchor.fm/s/1124e53a0/podcast/rss"
+    },
+    {
+      "id": "age-of-napoleon",
+      "name": "The Age of Napoleon Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/ADL5280986787"
+    },
+    {
+      "id": "napoleonic-wars-podcast",
+      "name": "The Napoleonic Wars Podcast",
+      "feedUrl": "https://anchor.fm/s/f67a8130/podcast/rss"
+    },
+    {
+      "id": "grey-history",
+      "name": "French Revolution & Napoleon (Grey History)",
+      "feedUrl": "https://rss2.flightcast.com/mig6fxvgqtiz4trphz9b47mv"
+    },
+    {
+      "id": "generals-and-napoleon",
+      "name": "Generals and Napoleon",
+      "feedUrl": "https://anchor.fm/s/2d67663c/podcast/rss"
+    },
+    {
+      "id": "napoleon-bonaparte-podcast",
+      "name": "The Napoleon Bonaparte Podcast",
+      "feedUrl": "https://napoleonbonapartepodcast.com/feed/podcast/"
+    },
+    {
+      "id": "seerah-yasir-qadhi",
+      "name": "Seerah of Prophet Muhammad (sws) — Yasir Qadhi",
+      "feedUrl": "https://anchor.fm/s/1789206c/podcast/rss"
+    },
+    {
+      "id": "life-prophet-muhammad-azhar",
+      "name": "The Life of Prophet Muhammad — Sheikh Azhar Nasser",
+      "feedUrl": "https://rss.buzzsprout.com/1488736.rss"
+    },
+    {
+      "id": "seerah-abdulrahman-hassan",
+      "name": "Seerah of Prophet Muhammad ﷺ — AbdulRahman Hassan",
+      "feedUrl": "https://www.spreaker.com/show/5924406/episodes/feed"
+    },
+    {
+      "id": "prophet-muhammad-muttaqi",
+      "name": "Prophet Muhammad Podcast",
+      "feedUrl": "https://feed.podbean.com/muttaqi/feed.xml"
     }
   ]
 }
