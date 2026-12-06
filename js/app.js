@@ -5562,7 +5562,8 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
   }
-  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized);
+  const episodeHit = (item) => normalized && (state.podcastEpisodeMap[item.id] || []).some((episode) => `${episode.title || ''} ${episode.description || ''}`.toLowerCase().includes(normalized));
+  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized) || episodeHit(item);
   const effectiveFilter = normalized ? 'all' : filter;
   const options = PODCAST_GROUPS.filter((group) => grouped.has(group) && (effectiveFilter === 'all' || group === effectiveFilter))
     .map((group) => {
@@ -5578,12 +5579,30 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
 function podcastSearchResultsMarkup(query = '') {
   const normalized = String(query || '').trim().toLowerCase();
   if (!normalized) return '';
-  const matches = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized)).slice(0, 12);
-  if (!matches.length) return '<p class="podcast-search-empty">No podcasts match that search.</p>';
-  return matches.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
+  const shows = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized)).slice(0, 8);
+  const episodes = [];
+  for (const show of PODCAST_SHOWS) {
+    for (const episode of state.podcastEpisodeMap[show.id] || []) {
+      const haystack = `${episode.title || ''} ${episode.description || ''} ${show.name}`.toLowerCase();
+      if (!haystack.includes(normalized)) continue;
+      episodes.push({ show, episode });
+      if (episodes.length >= 16) break;
+    }
+    if (episodes.length >= 16) break;
+  }
+  if (!shows.length && !episodes.length) return '<p class="podcast-search-empty">No podcasts or episodes match that search.</p>';
+  const showMarkup = shows.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Podcasts</span>${shows.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
     <span class="podcast-search-result-name">${esc(item.name)}</span>
     <span class="podcast-search-result-meta">${esc(item.publisher || item.hosts || item.region || getPodcastGroup(item))}</span>
-  </button>`).join('');
+  </button>`).join('')}</div>` : '';
+  const episodeMarkup = episodes.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Episodes</span>${episodes.map(({ show, episode }) => {
+    const snippet = String(episode.description || '').replace(/\s+/g, ' ').trim().slice(0, 110);
+    return `<button type="button" class="podcast-search-result" data-podcast-episode-result="${esc(show.id)}|${esc(episode.id)}">
+      <span class="podcast-search-result-name">${esc(episode.title || 'Episode')}</span>
+      <span class="podcast-search-result-meta">${esc(show.name)}${snippet ? ` · ${esc(snippet)}` : ''}</span>
+    </button>`;
+  }).join('')}</div>` : '';
+  return showMarkup + episodeMarkup;
 }
 
 function renderPodcastsView() {
@@ -6495,6 +6514,21 @@ els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
 els.feedList.addEventListener('click', (event) => {
+  const podcastEpisodeResult = event.target.closest('[data-podcast-episode-result]');
+  if (podcastEpisodeResult) {
+    const [showId, episodeId] = String(podcastEpisodeResult.dataset.podcastEpisodeResult || '').split('|');
+    state.podcastQuery = '';
+    applyPodcastSelection(showId);
+    setTimeout(() => {
+      const card = document.querySelector(`[data-episode-id="${CSS.escape(episodeId)}"]`);
+      if (card) {
+        card.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        card.classList.add('search-highlight');
+        setTimeout(() => card.classList.remove('search-highlight'), 2400);
+      }
+    }, 80);
+    return;
+  }
   const podcastResult = event.target.closest('[data-podcast-result]');
   if (podcastResult) {
     state.podcastQuery = '';

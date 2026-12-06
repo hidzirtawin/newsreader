@@ -5596,6 +5596,30 @@ body.has-audio-dock .reader-service-frame {
   max-width: 560px;
 }
 
+.podcast-search-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.podcast-search-group + .podcast-search-group {
+  margin-top: 4px;
+}
+
+.podcast-search-group-title {
+  padding: 4px 2px 0;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.episode-card.search-highlight {
+  border-color: var(--highlight-green);
+  box-shadow: 0 0 0 3px var(--highlight-green-light);
+}
+
 .podcast-search-result {
   display: flex;
   flex-direction: column;
