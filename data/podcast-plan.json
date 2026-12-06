@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:52:40.508Z",
+  "updatedAt": "2026-12-06T22:31:27.406Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2065,6 +2065,76 @@
       "id": "whats-that-rash",
       "name": "What’s That Rash?",
       "feedUrl": "https://www.abc.net.au/feeds/12017248/podcast.xml"
+    },
+    {
+      "id": "relief-teachers-podcast",
+      "name": "The Relief Teacher’s Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/5f4eea8f7c32ec2cde4c698b"
+    },
+    {
+      "id": "art-of-teaching",
+      "name": "The Art of Teaching",
+      "feedUrl": "https://feed.podbean.com/theartofteaching/feed.xml"
+    },
+    {
+      "id": "teachers-podcast-primary",
+      "name": "The Teachers’ Podcast",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5cf19235-8fcd-4670-8b80-aa840184523d/f7943dd6-3f7c-43ae-9b45-aa85005540ed/b08ea045-9432-436d-ba46-aa8500561782/podcast.rss"
+    },
+    {
+      "id": "teach-nsw",
+      "name": "Teach NSW Podcast",
+      "feedUrl": "https://anchor.fm/s/f2cad4b8/podcast/rss"
+    },
+    {
+      "id": "beginning-teacher-talk",
+      "name": "Beginning Teacher Talk",
+      "feedUrl": "https://rss.libsyn.com/shows/165506/destinations/1098461.xml"
+    },
+    {
+      "id": "chalk-and-talk",
+      "name": "Chalk & Talk",
+      "feedUrl": "https://feed.podbean.com/chalkandtalkpodcast/feed.xml"
+    },
+    {
+      "id": "unteachables",
+      "name": "The Unteachables Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/2048219.rss"
+    },
+    {
+      "id": "cult-of-pedagogy",
+      "name": "The Cult of Pedagogy Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/46945/destinations/157023.xml"
+    },
+    {
+      "id": "ten-minute-teacher",
+      "name": "10 Minute Teacher Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/93514/destinations/472433.xml"
+    },
+    {
+      "id": "think-udl",
+      "name": "Think UDL",
+      "feedUrl": "https://feed.podbean.com/thinkudl/feed.xml"
+    },
+    {
+      "id": "udl-in-15-minutes",
+      "name": "UDL in 15 Minutes",
+      "feedUrl": "https://feed.podbean.com/udlin15minutes/feed.xml"
+    },
+    {
+      "id": "school-behaviour-secrets",
+      "name": "School Behaviour Secrets",
+      "feedUrl": "https://rss.buzzsprout.com/1606363.rss"
+    },
+    {
+      "id": "enjoy-teaching-again",
+      "name": "Enjoy Teaching Again",
+      "feedUrl": "https://feed.podbean.com/theinspiredclassroom/feed.xml"
+    },
+    {
+      "id": "classroom-management-guy",
+      "name": "The Classroom Management Guy Podcast",
+      "feedUrl": "https://anchor.fm/s/1124e53a0/podcast/rss"
     }
   ]
 }
