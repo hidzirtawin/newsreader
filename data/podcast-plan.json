@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:06:51.959Z",
+  "updatedAt": "2026-12-06T02:22:27.324Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1940,6 +1940,46 @@
       "id": "sushant-pradhan",
       "name": "Sushant Pradhan Podcast",
       "feedUrl": "https://feed.podbean.com/podcast7e6/feed.xml"
+    },
+    {
+      "id": "kickin-it",
+      "name": "Kickin’ It",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/kickinit"
+    },
+    {
+      "id": "morning-footy",
+      "name": "Morning Footy",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/32434ddeac25382c2e048b03693dd51e"
+    },
+    {
+      "id": "call-it-what-you-want",
+      "name": "Call It What You Want",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/insoccerwetrust"
+    },
+    {
+      "id": "overlap-daily",
+      "name": "Overlap Daily",
+      "feedUrl": "https://feeds.acast.com/public/shows/d2a98018-244b-4999-9a83-9c2b9d43a1e3"
+    },
+    {
+      "id": "sky-sports-premier-league",
+      "name": "Sky Sports Premier League Podcast",
+      "feedUrl": "https://feeds.captivate.fm/sky-sports-premierleague/"
+    },
+    {
+      "id": "gary-neville-podcast",
+      "name": "The Gary Neville Podcast",
+      "feedUrl": "https://feeds.captivate.fm/the-gary-neville-podcast/"
+    },
+    {
+      "id": "two-robbies",
+      "name": "The 2 Robbies",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/006cbbeb-1b7a-4729-b380-b3df0127e8db/c10b9dfe-5733-449c-8d2b-b3df0133129b/d7567ff3-c90f-4e8a-be14-b3df013312a5/podcast.rss"
+    },
+    {
+      "id": "football-ramble",
+      "name": "Football Ramble",
+      "feedUrl": "https://feeds.acast.com/public/shows/8af0c347-5e6e-48e2-8fae-3f4e765c84ab"
     }
   ]
 }
