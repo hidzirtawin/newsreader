@@ -6197,6 +6197,7 @@ function closeAudioDock() {
 const PODCAST_PROGRESS_KEY = 'newsreader_podcast_progress_v1';
 const PODCAST_PROGRESS_TTL_MS = 3 * 24 * 60 * 60 * 1000;
 const PODCAST_PROGRESS_LIMIT = 60;
+const PODCAST_PROGRESS_MIN_SECONDS = 10;
 
 function readPodcastProgress() {
   try {
@@ -6209,6 +6210,7 @@ function readPodcastProgress() {
       const position = Number(entry?.position);
       const updatedAt = Number(entry?.updatedAt);
       if (!entry || typeof entry !== 'object' || !Number.isFinite(position) || !Number.isFinite(updatedAt)
+        || position < PODCAST_PROGRESS_MIN_SECONDS
         || now - updatedAt > PODCAST_PROGRESS_TTL_MS) {
         pruned = true;
         continue;
@@ -6251,7 +6253,7 @@ function savePodcastPosition(force = false) {
   state.podcastSavedAt = now;
   const position = Number(els.audioPlayer.currentTime) || 0;
   const progress = readPodcastProgress();
-  if (position < 3 || position >= duration - 12) {
+  if (position < PODCAST_PROGRESS_MIN_SECONDS || position >= duration - 12) {
     if (progress[state.player.id]) {
       delete progress[state.player.id];
       writePodcastProgress(progress);
@@ -6282,7 +6284,7 @@ function restorePodcastSession() {
   const [episodeId, entry] = latest;
   const position = Number(entry.position) || 0;
   const duration = Number(entry.duration) || 0;
-  if (!entry.audioUrl || position < 3) return;
+  if (!entry.audioUrl || position < PODCAST_PROGRESS_MIN_SECONDS) return;
   state.player = {
     type: 'podcast',
     id: episodeId,
@@ -6390,7 +6392,7 @@ function playEpisode(episode) {
   const saved = podcastProgressFor(episode.id);
   const savedPosition = Number(saved?.position) || 0;
   const savedDuration = Number(saved?.duration) || 0;
-  const startAt = savedPosition > 3 && (!savedDuration || savedPosition < savedDuration - 12) ? savedPosition : 0;
+  const startAt = savedPosition > PODCAST_PROGRESS_MIN_SECONDS && (!savedDuration || savedPosition < savedDuration - 12) ? savedPosition : 0;
   startPlayback({
     type: 'podcast',
     id: episode.id,
