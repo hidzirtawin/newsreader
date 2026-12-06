@@ -5575,6 +5575,17 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
   return options || `<option value="">No podcasts match “${esc(query)}”</option>`;
 }
 
+function podcastSearchResultsMarkup(query = '') {
+  const normalized = String(query || '').trim().toLowerCase();
+  if (!normalized) return '';
+  const matches = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized)).slice(0, 12);
+  if (!matches.length) return '<p class="podcast-search-empty">No podcasts match that search.</p>';
+  return matches.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
+    <span class="podcast-search-result-name">${esc(item.name)}</span>
+    <span class="podcast-search-result-meta">${esc(item.publisher || item.hosts || item.region || getPodcastGroup(item))}</span>
+  </button>`).join('');
+}
+
 function renderPodcastsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'podcasts';
@@ -5649,6 +5660,9 @@ function renderPodcastsView() {
         <label class="visually-hidden" for="podcastSearchInput">Search podcasts</label>
         <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search podcasts, hosts or publishers…" value="${esc(query)}" autocomplete="off">
         <button type="button" class="podcast-search-clear" data-clear-podcast-search aria-label="Clear podcast search"${query ? '' : ' hidden'}>×</button>
+      </div>
+      <div class="podcast-search-results" data-podcast-search-results${query ? '' : ' hidden'}>
+        ${podcastSearchResultsMarkup(query)}
       </div>
       <div class="podcast-selects">
         <div class="podcast-picker">
@@ -6481,6 +6495,12 @@ els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
 els.feedList.addEventListener('click', (event) => {
+  const podcastResult = event.target.closest('[data-podcast-result]');
+  if (podcastResult) {
+    state.podcastQuery = '';
+    applyPodcastSelection(podcastResult.dataset.podcastResult);
+    return;
+  }
   if (event.target.closest('[data-podcast-search-focus]')) {
     document.getElementById('podcastSearchInput')?.focus();
     return;
@@ -6492,6 +6512,8 @@ els.feedList.addEventListener('click', (event) => {
     if (input) { input.value = ''; input.focus(); }
     const select = document.getElementById('podcastShowSelect');
     if (select) select.innerHTML = podcastOptionsMarkup('', selectedPodcastShow().id, state.podcastFilter);
+    const results = document.querySelector('[data-podcast-search-results]');
+    if (results) { results.innerHTML = ''; results.hidden = true; }
     clearPodcastSearch.hidden = true;
     return;
   }
@@ -6572,14 +6594,24 @@ els.feedList.addEventListener('input', (event) => {
   if (select) select.innerHTML = podcastOptionsMarkup(state.podcastQuery, selectedPodcastShow().id, state.podcastFilter);
   const clear = document.querySelector('[data-clear-podcast-search]');
   if (clear) clear.hidden = !input.value;
+  const results = document.querySelector('[data-podcast-search-results]');
+  if (results) {
+    results.innerHTML = podcastSearchResultsMarkup(state.podcastQuery);
+    results.hidden = !state.podcastQuery;
+  }
 });
 
 els.feedList.addEventListener('keydown', (event) => {
   const input = event.target.closest('[data-podcast-search]');
   if (!input || event.key !== 'Enter') return;
   event.preventDefault();
+  const firstResult = document.querySelector('[data-podcast-result]');
   const select = document.getElementById('podcastShowSelect');
-  if (select?.value) applyPodcastSelection(select.value);
+  const target = firstResult?.dataset.podcastResult || select?.value;
+  if (target) {
+    state.podcastQuery = '';
+    applyPodcastSelection(target);
+  }
 });
 
 els.feedList.addEventListener('change', (event) => {
