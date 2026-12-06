@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:59:04.238Z",
+  "updatedAt": "2026-12-06T23:19:29.143Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2215,6 +2215,46 @@
       "id": "primary-maths-podcast",
       "name": "The Primary Maths Podcast",
       "feedUrl": "https://feeds.captivate.fm/primarymaths/"
+    },
+    {
+      "id": "naturally-teaching-elementary",
+      "name": "Naturally Teaching Elementary",
+      "feedUrl": "https://feeds.captivate.fm/naturally-teaching/"
+    },
+    {
+      "id": "perspectives-in-stem",
+      "name": "Perspectives in STEM",
+      "feedUrl": "https://anchor.fm/s/1121fe3bc/podcast/rss"
+    },
+    {
+      "id": "hey-history",
+      "name": "Hey History!",
+      "feedUrl": "https://feeds.captivate.fm/heyhistory/"
+    },
+    {
+      "id": "inspiring-design",
+      "name": "Inspiring Design",
+      "feedUrl": "https://feed.podbean.com/rashansenanayake/feed.xml"
+    },
+    {
+      "id": "playing-with-research-hpe",
+      "name": "Playing with Research in Health and Physical Education",
+      "feedUrl": "https://anchor.fm/s/68be4e8/podcast/rss"
+    },
+    {
+      "id": "primary-music-conversation",
+      "name": "Primary Music in Conversation",
+      "feedUrl": "https://feed.podbean.com/primarymusic/feed.xml"
+    },
+    {
+      "id": "voice-of-primary-languages",
+      "name": "The Voice of Primary Languages",
+      "feedUrl": "https://api.riverside.com/hosting/ceo96QqV.rss"
+    },
+    {
+      "id": "teacher-magazine-acer",
+      "name": "Teacher Magazine (ACER)",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:91962341/sounds.rss"
     }
   ]
 }
