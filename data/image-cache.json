@@ -11907,6 +11907,7 @@
     "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495423.jpg",
     "at": 1796547198101
   },
+<<<<<<< Updated upstream
   "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html": {
     "imageUrl": "https://image.cnbcfm.com/api/v1/image/108195452-1757331489454-gettyimages-2233558518-AFP_73NQ8U9.jpeg?v=1770882203&w=1920&h=1080",
     "at": 1796659594944
@@ -12202,5 +12203,246 @@
   "https://www.skateaustralia.org.au/news/skate-australia-brings-its-digital-presence-into-a-new-era/": {
     "imageUrl": "https://www.skateaustralia.org.au/wp-content/uploads/2026/12/Skate-team-announcements-56.png",
     "at": 1796659602419
+=======
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/eight-year-old-boy-seen-surfing-on-train-sparks-concern-in-egypt?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796649725.jpg?resize=1920%2C1080&quality=80",
+    "at": 1796662101363
+  },
+  "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108565297-1796605283747-gettyimages-2299253024-wm020580_braqjaaj.jpeg?v=1796605296&w=1920&h=1080",
+    "at": 1796662101654
+  },
+  "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2019/06/34dd6a7bf8164b9883dbb78f41be78ed_18.jpeg?resize=1200%2C675",
+    "at": 1796662101837
+  },
+  "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/": {
+    "imageUrl": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDCOVS_EC007.jpg?w=650",
+    "at": 1796662102177
+  },
+  "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108195452-1757331489454-gettyimages-2233558518-AFP_73NQ8U9.jpeg?v=1770882203&w=1920&h=1080",
+    "at": 1796662102212
+  },
+  "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2010-04-16T120000Z_16202252_LM1E64G14H601_RTRMADP_3_SOCCER-ENGLAND-LIVERPOOL-SALE-1796648003.jpg?resize=1920%2C1440",
+    "at": 1796662102250
+  },
+  "https://www.dw.com/zh/%E5%BC%A0%E5%9B%BD%E6%B8%85%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0-%E6%8E%A5%E6%9B%BF%E8%90%BD%E9%A9%AC%E7%9A%84%E9%99%88%E5%90%89%E5%AE%81/a-80159346?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/80159763_6.jpg",
+    "at": 1796662102253
+  },
+  "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/14501246-1796634130.jpg?resize=1920%2C1440",
+    "at": 1796662102331
+  },
+  "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16903d-1796640829.jpg?resize=1920%2C1440",
+    "at": 1796662102411
+  },
+  "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E4%B8%AD%E5%9B%BD%E4%B8%80%E6%97%A5%E8%A1%8C%EF%BC%9A%E5%91%BC%E5%90%81%E5%85%AC%E5%B9%B3%E5%B8%82%E5%9C%BA%E5%87%86%E5%85%A5%E5%B9%B6%E4%BF%83%E4%BF%84%E5%81%9C%E6%88%98/a-80158131?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/80155006_6.jpg",
+    "at": 1796662102872
+  },
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108565420-1796631661404-gettyimages-2307887817-REAGAN_DEFENSE_FORUM.jpeg?v=1796631719&w=1920&h=1080",
+    "at": 1796662103333
+  },
+  "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/a778dd59-874b-4a35-9c64-f97b485256ad/thumbnail/1200x630/8e95fc67227ce6d0ed02001cd3d25bf7/gettyimages-2299248528.jpg",
+    "at": 1796662103527
+  },
+  "https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/8d473ccc-b262-40cb-9058-a1fb211b1781/thumbnail/1200x630/5a09760b7de095565d57f9da0109939e/gettyimages-2308677414.jpg",
+    "at": 1796662103530
+  },
+  "https://www.cbsnews.com/news/gayle-king-son-in-law-virgil-a-miller-obituary/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/dba4dfa6-0f53-4b93-855b-8c11e3888b78/thumbnail/1200x630/2e4c739cee06a043dd470b757f287b1e/virgil-a-miller-obit.jpg",
+    "at": 1796662103539
+  },
+  "https://www.cbsnews.com/face-the-nation/transcripts/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/01/08/543c8c4f-2d44-45d9-a052-78d66fa44cbe/thumbnail/1200x630/ab286cb566b4892faa44f20f8ffa4778/screenshot-2026-01-08-at-3-25-32-pm.png",
+    "at": 1796662103544
+  },
+  "https://www.cbsnews.com/news/affordable-debt-relief-options-to-take-advantage-of/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/01/809e6f38-f9c7-4fd2-bd14-bb2aef947713/thumbnail/1200x630/a588fa9c5a49116fccb9bec78d78cff6/gettyimages-2200125278.jpg",
+    "at": 1796662103818
+  },
+  "https://www.cbsnews.com/news/should-you-open-cd-before-next-fed-meeting/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/c14eabd4-a398-4929-960e-cb1b508af8cb/thumbnail/1200x630/61a3e4b8ba39335efd94bb0b9c679f5c/gettyimages-2304428966.jpg",
+    "at": 1796662103821
+  },
+  "https://www.dw.com/zh/%E9%80%86%E9%A3%8E%E8%80%8C%E4%B8%8A%EF%BC%9A%E5%BE%B7%E4%BC%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E8%B5%84%E4%B8%AD%E5%9B%BD/a-80157440?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/70936866_6.jpg",
+    "at": 1796662104017
+  },
+  "https://www.cbsnews.com/news/canadian-pilot-leaflets-cuba-plane-crash-florida-everglades-120626/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/f55b6156-b0ba-4855-9345-e5c0bb345cee/thumbnail/1200x630g4/9c361e0aa6d36aa5cba24a55a4f8947a/cbsmiami-plane-cuba-pilot-everglades-1.jpg",
+    "at": 1796662104462
+  },
+  "https://www.beritaharian.sg/singapura/pm-wong-perkongsian-kisah-spura-bantu-tingkat-persefahaman-antara-kaum": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/7c2eb535cc35f7dc0f5ece397e7e24bec089c9760439aaee0864de1db906aabf?t=og",
+    "at": 1796662104713
+  },
+  "https://www.beritaharian.sg/ekonomi-kerja/jualan-runcit-spura-tumbuh-9-bulan-berturut-turut-okt": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/d389722d69f147f3776a11d3eb2e3b8512a4a7e79e6b7559f97110360487387e?t=og",
+    "at": 1796662104777
+  },
+  "https://www.channelnewsasia.com/sport/verstappen-happy-consign-2026-f1-cars-history-6616046": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--qJzO9gyx--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-07T103442Z_1_LYNXMPEMB60SP_RTROPTP_3_MOTOR-F1-ABUDHABI.JPG?itok=Dz-L0br9",
+    "at": 1796662104852
+  },
+  "https://www.kosmo.com.my/2026/12/07/lelaki-jual-air-ketum-di-cheras-ditahan-polis/?utm_source=rss&utm_medium=rss&utm_campaign=lelaki-jual-air-ketum-di-cheras-ditahan-polis": {
+    "imageUrl": "https://www.kosmo.com.my/wp-content/uploads/2026/12/IMG_5966.jpeg",
+    "at": 1796662104908
+  },
+  "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-06T220956Z_1343930947_RC2XDNAH5GUF_RTRMADP_3_NORTHKOREA-WARSHIP-1796635082.jpg?resize=1920%2C1440",
+    "at": 1796662104975
+  },
+  "https://www.jpost.com/middle-east/article-917402": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749660",
+    "at": 1796662105228
+  },
+  "https://www.jpost.com/israel-news/article-917396": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749648",
+    "at": 1796662105471
+  },
+  "https://www.channelnewsasia.com/sport/sport-us-womens-soccer-and-basketball-teams-get-new-facilities-dollars-pour-in-6616826": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s---M991UFI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-07T113632Z_1_LYNXMPEMB60YY_RTROPTP_3_SPORT-WOMEN.JPG?itok=dlaDxVgP",
+    "at": 1796662105494
+  },
+  "https://www.jpost.com/israel-news/article-917397": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749652",
+    "at": 1796662105648
+  },
+  "https://www.livemint.com/news/india/govt-home-ministry-preparing-sops-secure-officers-laptops-sensitive-data-sanitize-procedures-11796641269894.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/07/600x338/pexels-photo-8052294_1796651870990_B4se_1796651882737_FLHe_5220fc47-f188-4d33-8af9-3898fb7f4646_YVPS.jpeg",
+    "at": 1796662105907
+  },
+  "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/07/600x338/RBI_1796648248306_foAr_1796648248452_lJ8P_a4f5ae99-2b13-4f59-a087-f92500de884d_sI11.jpg",
+    "at": 1796662105915
+  },
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917392": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748423",
+    "at": 1796662105958
+  },
+  "https://www.livemint.com/news/trends/who-are-the-zamzam-brothers-meet-social-media-stars-who-gifted-pakistan-s-mohammad-amir-a-gold-plated-iphone-duo-11796642462975.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/07/600x338/mohammad_amir_1796648124401_A42J_1796648124545_Hcq0_cda4050b-a014-4d62-8917-5618ca1ea346_iS89.png",
+    "at": 1796662105983
+  },
+  "https://www.philstar.com/headlines/2026/12/07/2575251/sandiganbayan-issues-travel-ban-legarda-leviste-cusi-over-plunder-raps": {
+    "imageUrl": "https://media.philstar.com/photos/2026/12/07/legarda-leviste-cusi_2026-12-07_20-39-36.jpg",
+    "at": 1796662106265
+  },
+  "https://www.philstar.com/headlines/2026/12/07/2575268/drug-war-killings-show-pattern-central-control-expert-tells-icc": {
+    "imageUrl": "https://media.philstar.com/photos/2026/12/07/sol-iglesias_2026-12-07_20-15-44.jpg",
+    "at": 1796662106505
+  },
+  "https://tass.com/defense/2230793": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261207/1495529.jpg",
+    "at": 1796662109061
+  },
+  "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108320216-1781185086510-gettyimages-2259073045-AFP_94VL2P9.jpeg?v=1796648051&w=1920&h=1080",
+    "at": 1796662109653
+  },
+  "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108564646-1796400864576-108564646-17963963092025-03-31t013232z_861938462_rc2znda7jijk_rtrmadp_0_usa-election-wisconsin-musk.jpg?v=1796403501&w=1920&h=1080",
+    "at": 1796662110131
+  },
+  "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108519778-1793816598575-gettyimages-2302254350-090a0905_0sccoozp.jpeg?v=1793816622&w=1920&h=1080",
+    "at": 1796662110418
+  },
+  "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
+    "at": 1796662110564
+  },
+  "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108230176-1764603822722-108230176-17637559702025-11-21t201158z_1546648356_rc261iafo6zz_rtrmadp_0_lilly-stocks.jpg?v=1793999866&w=1920&h=1080",
+    "at": 1796662110858
+  },
+  "https://www.businesstimes.com.sg/international/asean/south-east-asia-top-choice-businesses-planning-expansion-abroad-uob-survey": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/ef9db6899384c3126e8a6734a54e1846383440c9a5889e54cbb5be52bbffa221?t=og&f=webp&w=240",
+    "at": 1796662110971
+  },
+  "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/106884021-16212695372021-05-17t162335z_1141132385_rc2shn90m4ou_rtrmadp_0_israel-palestinians.jpeg?v=1621269623&w=1920&h=1080",
+    "at": 1796662111012
+  },
+  "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
+    "at": 1796662111112
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "at": 1796662111227
+  },
+  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+    "at": 1796662111278
+  },
+  "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/107256311-1686729378462-gettyimages-1388383999-935a0459.jpeg?v=1765938310&w=1920&h=1080",
+    "at": 1796662111829
+  },
+  "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": {
+    "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+    "at": 1796662111899
+  },
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
+    "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+    "at": 1796662112174
+  },
+  "https://hai.stanford.edu/news/humans-and-ai-engage-meaningful-collaborations": {
+    "imageUrl": "https://hai.stanford.edu/assets/images/hai-sharecard.jpg?v=1788468629",
+    "at": 1796662112769
+  },
+  "https://bitcoinke.io/2026/12/nsa-weighs-restrictions-on-ai-powered-cryptography/": {
+    "imageUrl": "https://i0.wp.com/bitcoinke.io/wp-content/uploads/2026/12/NSA-AI-Research-Limits-BitKE.png?fit=1024%2C576&ssl=1",
+    "at": 1796662113535
+  },
+  "https://www.goal.com/en/news/he-doesn-t-understand-his-decisions-perez-considering-sacking-mourinho/blt6c2ace0a1a8afd35": {
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2308543602/crop/MM5DIOJSGU5DENZXGA5G433XMU5DAORTGEYA====/GettyImages-2308543602.jpg",
+    "at": 1796662113773
+  },
+  "https://www.sherdog.com/news/news/Ian-Garry-makes-UFC-signing-plea-for-Jason-Jackson-203890": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207043349_garry_jackson_ufc.JPG",
+    "at": 1796662113990
+  },
+  "https://www.sherdog.com/news/news/Tim-Welch-predicts-knockout-in-Charles-Oliveira-vs-Diego-Lopes-203891": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207044333_welch_on_335_headliner.JPG",
+    "at": 1796662114225
+  },
+  "https://www.sherdog.com/news/news/Sergei-Pavlovich-points-to-Khabib-as-a-model-for-Russias-next-UFC-stars-203887": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207032345_pavlovich_on_ruissian_ufc_champs.JPG",
+    "at": 1796662114375
+  },
+  "https://www.sherdog.com/news/news/Sean-OMalley-makes-massive-claim-about-Ian-Garry-203888": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207034846_suga_praises_garry.JPG",
+    "at": 1796662114436
+  },
+  "https://www.sherdog.com/news/news/Diego-Lopes-wants-to-make-the-BMF-great-again-203886": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207025931_oli_lopes_bmf_comp.JPG",
+    "at": 1796662114509
+  },
+  "https://www.sherdog.com/news/news/TUF-finalist-says-ref-Kerry-Hatley-has-wronged-him-twice-after-UFC-debut-203885": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207023320_osmanli_andrusca.JPG",
+    "at": 1796662114689
+  },
+  "https://www.sherdog.com/news/news/Islam-Dulatov-battled-severe-blood-infection-before-UFC-return-203884": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207022301_dulatov_levan.JPG",
+    "at": 1796662115062
+  },
+  "https://www.sherdog.com/news/news/Glover-Teixeira-compares-Alex-Pereira-to-Mike-Tyson-203889": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261207041634_poatan_power_glover.JPG",
+    "at": 1796662115141
+  },
+  "https://www.mmafighting.com/ufc/524627/king-green-vs-jared-gordon-and-another-short-notice-fight-added-to-ufc-335": {
+    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2298460192.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "at": 1796662115353
+>>>>>>> Stashed changes
   }
 }
