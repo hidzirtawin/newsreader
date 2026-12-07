@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:55:22.401Z",
+  "updatedAt": "2026-12-07T07:20:54.422Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2365,6 +2365,26 @@
       "id": "singapore-confidential",
       "name": "Singapore Confidential",
       "feedUrl": "https://anchor.fm/s/101691b60/podcast/rss"
+    },
+    {
+      "id": "i-spy-foreign-policy",
+      "name": "I Spy",
+      "feedUrl": "https://feeds.megaphone.fm/FGP7241363441"
+    },
+    {
+      "id": "foreign-office-michael-weiss",
+      "name": "Foreign Office with Michael Weiss",
+      "feedUrl": "https://feeds.megaphone.fm/TRGM9221546321"
+    },
+    {
+      "id": "espionage-podcast",
+      "name": "The Espionage Podcast",
+      "feedUrl": "https://rss.pdrl.fm/b739bf/feeds.libsyn.com/548372/rss/?redirect=false"
+    },
+    {
+      "id": "wind-of-change",
+      "name": "Wind of Change",
+      "feedUrl": "https://feeds.megaphone.fm/wind-of-change-wide"
     }
   ]
 }

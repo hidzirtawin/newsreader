@@ -7488,6 +7488,50 @@ export const PODCAST_SHOWS = [
     site: 'https://podcasters.spotify.com/pod/show/majulah-presents',
     description: 'Little-known stories from Singapore’s security, defence, espionage and Internal Security Department history.',
   },
+  {
+    id: 'i-spy-foreign-policy',
+    name: 'I Spy',
+    publisher: 'Foreign Policy',
+    hosts: 'Foreign Policy',
+    region: 'United States',
+    category: 'Espionage Interviews',
+    feedUrl: 'https://feeds.megaphone.fm/FGP7241363441',
+    site: 'https://foreignpolicy.com',
+    description: 'Foreign Policy interviews the operations people: spies who steal secrets, run agents and turn double agents.',
+  },
+  {
+    id: 'foreign-office-michael-weiss',
+    name: 'Foreign Office with Michael Weiss',
+    publisher: 'The DSR Network',
+    hosts: 'Michael Weiss',
+    region: 'United States',
+    category: 'Russian Intelligence',
+    feedUrl: 'https://feeds.megaphone.fm/TRGM9221546321',
+    site: 'https://www.thedsrnetwork.com',
+    description: 'Michael Weiss explores Russian intelligence operations, active measures and the people who study them.',
+  },
+  {
+    id: 'espionage-podcast',
+    name: 'The Espionage Podcast',
+    publisher: 'John Smith',
+    hosts: 'John Smith',
+    region: 'Global',
+    category: 'Espionage',
+    feedUrl: 'https://rss.pdrl.fm/b739bf/feeds.libsyn.com/548372/rss/?redirect=false',
+    site: 'https://sites.libsyn.com/548372',
+    description: 'Case files on spies, sabotage, secret networks and intelligence operations from around the world.',
+  },
+  {
+    id: 'wind-of-change',
+    name: 'Wind of Change',
+    publisher: 'Pineapple Street Studios / Crooked Media / Spotify',
+    hosts: 'Patrick Radden Keefe',
+    region: 'United States',
+    category: 'Cold War Espionage',
+    feedUrl: 'https://feeds.megaphone.fm/wind-of-change-wide',
+    site: 'https://crooked.com/podcast-series/wind-of-change/',
+    description: 'Patrick Radden Keefe investigates the CIA rumour behind the Scorpions’ Cold War anthem “Wind of Change”.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7546,6 +7590,11 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'i-spy-foreign-policy': 'Spy & Espionage',
+  'foreign-office-michael-weiss': 'Spy & Espionage',
+  'espionage-podcast': 'Spy & Espionage',
+  'wind-of-change': 'Spy & Espionage',
+
   'story-of-malaysia': 'History',
   'british-history-podcast': 'History',
   'history-of-england': 'History',
