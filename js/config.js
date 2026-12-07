@@ -7565,6 +7565,28 @@ export const PODCAST_SHOWS = [
     site: 'https://www.melisten.sg/',
     description: 'Edutainment stories from Singapore history, including how Lee Kuan Yew handled the Indonesia bombing crisis.',
   },
+  {
+    id: 'bayyinah-podcast',
+    name: 'Nouman Ali Khan: Bayyinah Podcast',
+    publisher: 'Bayyinah',
+    hosts: 'Nouman Ali Khan',
+    region: 'United States',
+    category: 'Quran & Tafsir',
+    feedUrl: 'https://app.fusebox.fm/data/show/VNDXqyNW4X/feed',
+    site: 'https://bayyinah.com',
+    description: 'Bayyinah talks and A Deeper Look surah studies from Nouman Ali Khan.',
+  },
+  {
+    id: 'nouman-ali-khan-qanda',
+    name: 'Nouman Ali Khan: Q&A & Deeper Look',
+    publisher: 'Muslim Central',
+    hosts: 'Nouman Ali Khan',
+    region: 'United States',
+    category: 'Quran & Tafsir',
+    feedUrl: 'https://rss.muslimcentral.com/nouman-ali-khan.rss',
+    site: 'https://muslimcentral.com/audio/nouman-ali-khan',
+    description: 'Nouman Ali Khan’s Bayyinah Q&A sessions and A Deeper Look series, collected by Muslim Central.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7623,6 +7645,9 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'bayyinah-podcast': 'Islam',
+  'nouman-ali-khan-qanda': 'Islam',
+
   'front-row-podcast': 'Singapore Oral History',
   'tell-you-first': 'Singapore Oral History',
 

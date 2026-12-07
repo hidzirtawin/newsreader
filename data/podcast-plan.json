@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:50:28.492Z",
+  "updatedAt": "2026-12-07T08:47:20.290Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2400,6 +2400,16 @@
       "id": "tell-you-first",
       "name": "Tell You First",
       "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/7a14ae68-02bd-4d87-9e62-b06c00478f57/d57d0f48-b5e7-4435-8d7e-b19d0026b6e6/podcast.rss"
+    },
+    {
+      "id": "bayyinah-podcast",
+      "name": "Nouman Ali Khan: Bayyinah Podcast",
+      "feedUrl": "https://app.fusebox.fm/data/show/VNDXqyNW4X/feed"
+    },
+    {
+      "id": "nouman-ali-khan-qanda",
+      "name": "Nouman Ali Khan: Q&A & Deeper Look",
+      "feedUrl": "https://rss.muslimcentral.com/nouman-ali-khan.rss"
     }
   ]
 }
