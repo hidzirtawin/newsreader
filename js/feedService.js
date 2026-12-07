@@ -23,6 +23,8 @@ import {
 } from './config.js';
 import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.js';
 
+const PODCAST_WORKER_MAX_AGE_MS = 20 * 60 * 1000;
+
 const PROXIES = [
   {
     name: 'direct',
@@ -781,7 +783,10 @@ export async function fetchPodcastShow(show) {
         });
         if (response.ok) {
           const data = await response.json();
-          if (Array.isArray(data?.episodes) && data.episodes.length) {
+          const workerUpdatedAt = Date.parse(data?.updatedAt || '');
+          const workerFresh = Number.isFinite(workerUpdatedAt)
+            && Date.now() - workerUpdatedAt <= PODCAST_WORKER_MAX_AGE_MS;
+          if (Array.isArray(data?.episodes) && data.episodes.length && workerFresh) {
             return {
               showId: show.id,
               showName: show.name,

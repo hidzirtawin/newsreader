@@ -7587,6 +7587,17 @@ export const PODCAST_SHOWS = [
     site: 'https://muslimcentral.com/audio/nouman-ali-khan',
     description: 'Nouman Ali Khan’s Bayyinah Q&A sessions and A Deeper Look series, collected by Muslim Central.',
   },
+  {
+    id: 'office-of-mufti-singapore',
+    name: 'Office of Mufti Singapore',
+    publisher: 'Office of Mufti Singapore / MUIS',
+    hosts: 'Mufti Dr Nazirudin Mohd Nasir',
+    region: 'Singapore',
+    category: 'Fatwa & Khutbah',
+    feedUrl: 'https://anchor.fm/s/105cdd6a0/podcast/rss',
+    site: 'https://www.muis.gov.sg/officeofthemufti',
+    description: 'Fatwa, religious guidance, khutbah and lectures from Singapore’s Office of the Mufti.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7645,6 +7656,8 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'office-of-mufti-singapore': 'Islam',
+
   'bayyinah-podcast': 'Islam',
   'nouman-ali-khan-qanda': 'Islam',
 

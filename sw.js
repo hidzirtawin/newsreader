@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v214';
+const VERSION = 'newsreader-v215';
 const SHELL = [
   './',
   './index.html',

@@ -5778,7 +5778,8 @@ function applyPodcastSelection(showId, { fetch = true } = {}) {
   state.podcastError = '';
   safeSet('newsreader_podcast_show', show.id);
   renderPodcastsView();
-  if (fetch && !state.podcastEpisodes.length) fetchPodcastShowLive(show);
+  const stale = podcastFeedAgeMs(show.id) > PODCAST_CACHE_TTL_MS;
+  if (fetch && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
 }
 
 async function fetchPodcastShowLive(show, { force = false } = {}) {
@@ -5819,6 +5820,13 @@ async function fetchPodcastShowLive(show, { force = false } = {}) {
   }
 }
 
+const PODCAST_CACHE_TTL_MS = 15 * 60 * 1000;
+
+function podcastFeedAgeMs(showId) {
+  const timestamp = Date.parse(state.podcastUpdatedMap[showId] || '');
+  return Number.isFinite(timestamp) ? Date.now() - timestamp : Infinity;
+}
+
 async function loadPodcasts({ force = false } = {}) {
   state.listenMode = 'podcasts';
   const savedGroup = safeGet('newsreader_podcast_group');
@@ -5847,7 +5855,7 @@ async function loadPodcasts({ force = false } = {}) {
   }
 
   applyPodcastSelection(initialShow.id, { fetch: false });
-  if (force || !state.podcastEpisodes.length) {
+  if (force || !state.podcastEpisodes.length || podcastFeedAgeMs(initialShow.id) > PODCAST_CACHE_TTL_MS) {
     fetchPodcastShowLive(selectedPodcastShow(), { force: true });
   }
 }

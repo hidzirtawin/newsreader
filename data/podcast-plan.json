@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:47:20.290Z",
+  "updatedAt": "2026-12-07T10:05:01.891Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2410,6 +2410,11 @@
       "id": "nouman-ali-khan-qanda",
       "name": "Nouman Ali Khan: Q&A & Deeper Look",
       "feedUrl": "https://rss.muslimcentral.com/nouman-ali-khan.rss"
+    },
+    {
+      "id": "office-of-mufti-singapore",
+      "name": "Office of Mufti Singapore",
+      "feedUrl": "https://anchor.fm/s/105cdd6a0/podcast/rss"
     }
   ]
 }
