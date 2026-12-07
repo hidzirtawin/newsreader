@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:38:41.706Z",
+  "updatedAt": "2026-12-07T05:48:47.654Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -182970,6 +182970,259 @@
           "audioUrl": "https://mcdn.podbean.com/mf/web/nttg2g2mx66sje62/NORMAN_1_audio7nyug.mp3",
           "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/14903481/SD_PODCAST_LOGO_FA_FEARLESS_BOLD-079hknp.png",
           "link": "https://sinardaily.podbean.com/e/fireside-chat-norman-kru-talks-genkru-success-music-royalties-and-the-growth-of-local-music/"
+        }
+      ]
+    },
+    {
+      "id": "cna-special-albatross",
+      "name": "CNA Special: The Albatross File",
+      "publisher": "CNA",
+      "hosts": "CNA",
+      "region": "Singapore",
+      "category": "Lee Kuan Yew & Singapore",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/75c25b69-5310-4dc3-8c77-afde0008451f/podcast.rss",
+      "site": "https://www.channelnewsasia.com/listen/",
+      "description": "CNA’s two-part Albatross File special on Singapore’s separation from Malaysia, with oral histories including Lee Kuan Yew.",
+      "episodes": [
+        {
+          "id": "art-ab27f9014ce0",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Bangkok’s Loneliest Gorilla: Final destination (Part 3)",
+          "description": "A celebrity-backed campaign to free Bua Noi from her zoo in Bangkok has drawn global attention but the path forward is far from clear. In this final episode, CNA Correspondent Jack Board examines a difficult question: will freeing a long-captive gorilla offer her a better life, or will it expose her to new risks to her survival? See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-04-02T23:00:00.000Z",
+          "duration": 1065,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/253a101d-0405-48d6-88b9-b42000331e42/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/253a101d-0405-48d6-88b9-b42000331e42/image.jpg?t=1775102260&size=Large",
+          "link": "https://omny.fm/shows/cna-special/bangkok-s-loneliest-gorilla-final-destination-part-3"
+        },
+        {
+          "id": "art-324112e3e8cd",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Bangkok’s Loneliest Gorilla: Global wildlife trafficking (Part 2)",
+          "description": "In this episode, CNA Correspondent Jack Board traces the global wildlife trafficking networks that move endangered animals across borders, often with little oversight. From Central Africa to enclosures in Asia and the Middle East, he examines the high profits and enduring demand driving the trade. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-04-02T23:00:00.000Z",
+          "duration": 1024,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/29ea870a-3157-4e22-8e2f-b4200032fc7e/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/29ea870a-3157-4e22-8e2f-b4200032fc7e/image.jpg?t=1775101714&size=Large",
+          "link": "https://omny.fm/shows/cna-special/bangkok-s-loneliest-gorilla-global-wildlife-trafficking-part-2"
+        },
+        {
+          "id": "art-4d8d43248c30",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Bangkok’s Loneliest Gorilla: A mall for a home (Part 1)",
+          "description": "High above Bangkok, Thailand, a gorilla has spent nearly 40 years enclosed in zoo on roof of a shopping mall. Once a popular attraction, Bua Noi now lives a life peppered by the occasional tourist visit. CNA Correspondent Jack Board explores a decades-long battle over whether the primate should be left in her concrete home or set free back to the wild. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-04-02T23:00:00.000Z",
+          "duration": 1200,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/c935f2ed-2297-46d8-b1d5-b4200032c43c/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/c935f2ed-2297-46d8-b1d5-b4200032c43c/image.jpg?t=1775101257&size=Large",
+          "link": "https://omny.fm/shows/cna-special/bangkok-s-loneliest-gorilla-a-mall-for-a-home-part-1"
+        },
+        {
+          "id": "art-35cd7624be97",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Kwa Geok Choo: Shelter in the storm of separation",
+          "description": "Singapore&rsquo;s split from Malaysia is often told as a political story of a short-lived union. But in the background was another, quieter partnership - between Singapore&rsquo;s founding prime minister Lee Kuan Yew and his wife, Kwa Geok Choo. What role did the famously private Mdm Kwa play? In this special standalone episode, we hear her for the first time in her own words, through recently released oral history t",
+          "pubDate": "2025-12-16T23:00:00.000Z",
+          "duration": 1367,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ebaa4712-f152-4e5c-8620-b3b4005735b3/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ebaa4712-f152-4e5c-8620-b3b4005735b3/image.jpg?t=1765776041&size=Large",
+          "link": "https://omny.fm/shows/cna-special/kwa-geok-choo-shelter-in-the-storm-of-separation"
+        },
+        {
+          "id": "art-c1c10b3fefdc",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "The Albatross File (Part 2): How the separation happened",
+          "description": "Singapore&rsquo;s sudden independence on Aug 9,1965 shocked the nation - but Dr Goh Keng Swee&rsquo;s &ldquo;Albatross File&rdquo; shows the split had been taking shape for months. Newly released oral history interviews with key figures, including Singapore&rsquo;s first Prime Minister Mr Lee Kuan Yew, give an intimate look on what unfolded behind the scenes. Producers Peh Yuxin and Clarisse Goh speak with the Minist",
+          "pubDate": "2025-12-08T23:00:00.000Z",
+          "duration": 3379,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/6f7a07cb-a3ae-4877-88b2-b3ad00155bcb/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/6f7a07cb-a3ae-4877-88b2-b3ad00155bcb/image.jpg?t=1765157421&size=Large",
+          "link": "https://omny.fm/shows/cna-special/the-albatross-file-part-2-how-the-separation-happened"
+        },
+        {
+          "id": "art-3b751c2cbbea",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "The Albatross File (Part 1): Why Singapore's merger with Malaysia failed",
+          "description": "When Singapore joined the Federation of Malaysia in 1963, hopes were high. But a secret file kept by then-Finance Minister Dr Goh Keng Swee, code-named the &ldquo;Albatross&rdquo;, reveals a far more fragile union. CNA producers Peh Yuxin and Clarisse Goh sit down with Janadas Devan, senior adviser at the Ministry of Digital Development and Information to unpack the historical reasons, political tensions, clashing ec",
+          "pubDate": "2025-12-08T23:00:00.000Z",
+          "duration": 3012,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/866b1468-7027-475b-b0b8-b3ad0012bcec/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/866b1468-7027-475b-b0b8-b3ad0012bcec/image.jpg?t=1765156506&size=Large",
+          "link": "https://omny.fm/shows/cna-special/the-albatross-file-part-1-why-singapores-merger-with-malaysia-failed"
+        },
+        {
+          "id": "art-3db342332f71",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Age of Anxiety: What’s driving the youth mental health crisis in Singapore? (Part 1)",
+          "description": "It was the call that all parents dread &ndash; news that his 17-year-old son took his life. Five years on, &ldquo;Sean&rdquo; still grapples with the reasons why. The reality is that one in three young people in Singapore experience significant mental health challenges. What&rsquo;s driving these numbers? Crispina Robert goes in search of answers and speaks to people living through their own darkness and professional",
+          "pubDate": "2025-07-21T09:22:30.000Z",
+          "duration": 1509,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/f6bef0a1-fce0-42d2-97f9-b32100971f30/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/f6bef0a1-fce0-42d2-97f9-b32100971f30/image.jpg?t=1753089583&size=Large",
+          "link": "https://omny.fm/shows/cna-special/age-of-anxiety-what-s-driving-the-youth-mental-health-crisis-in-singapore-part-1"
+        },
+        {
+          "id": "art-efc829287223",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Age of Anxiety: A hyper-connected but lonely generation (Part 2)",
+          "description": "When Sneha left the hospital after her suicide attempt, she returned to a reality she loathed. But that proved to be a critical turning point and set her on the road to recovery. With the national infrastructure ramping up to help young people cope with their mental health challenges, other deeper shifts in their personal lives deserve attention too. But who holds the key to tackling these? In part two, Crispina Robe",
+          "pubDate": "2025-07-21T09:21:01.000Z",
+          "duration": 1269,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ce7caa36-21b2-4cd2-ada7-b31d0075f401/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ce7caa36-21b2-4cd2-ada7-b31d0075f401/image.jpg?t=1752736302&size=Large",
+          "link": "https://omny.fm/shows/cna-special/age-of-anxiety-a-hyper-connected-but-lonely-generation-part-2"
+        },
+        {
+          "id": "art-0ffdb4da89a6",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "A Gambler's Bluff: The Downfall (Episode 4)",
+          "description": "Xander traces Chia&rsquo;s final moments before his arrest, uncovering the ridiculous amounts he was betting. As Chia&rsquo;s debts grow and cheques bounce, the consequences catch up. Was he ever in control? Directed by Ken Minehan Written by Juliana Seah Produced by Savitha Arumugam and Toh Shermin Sound Design: Gryd Executive Producers: Audrey Anthoney and Jeevan Nathan Commissioning Editor: Shamala Rajendran This ",
+          "pubDate": "2025-03-26T23:00:00.000Z",
+          "duration": 1921,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/2af9bb9f-2b4f-4729-89e5-b2aa0072bb80/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/2af9bb9f-2b4f-4729-89e5-b2aa0072bb80/image.jpg?t=1742800923&size=Large",
+          "link": "https://omny.fm/shows/cna-special/a-gamblers-bluff-the-downfall"
+        },
+        {
+          "id": "art-633ab2aba0ac",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "A Gambler's Bluff: High-Stakes Love (Episode 3)",
+          "description": "Xander finds out more about the women in Chia&rsquo;s life: true love or part of his scheme? As his fraud and bets escalate, he&rsquo;s trapped in a cycle of deception. How much longer can he play this game? Directed by Ken Minehan Written by Juliana Seah Produced by Savitha Arumugam and Toh Shermin Sound Design: Gryd Executive Producers: Audrey Anthoney and Jeevan Nathan Commissioning Editor: Shamala Rajendran This ",
+          "pubDate": "2025-03-26T23:00:00.000Z",
+          "duration": 1866,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/5de65b2f-f6c7-49a9-b11b-b2aa00700524/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/5de65b2f-f6c7-49a9-b11b-b2aa00700524/image.jpg?t=1742799320&size=Large",
+          "link": "https://omny.fm/shows/cna-special/a-gamblers-bluff-high-stakes-love"
+        },
+        {
+          "id": "art-490a5a5f25ca",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "A Gambler's Bluff: A Dragon Rises (Episode 2)",
+          "description": "Xander uncovers how Chia Teck Leng began his scheme, using APB&rsquo;s name for loans, stealing funds, and silencing doubters. As he gains trust, foreign banks fuel his fraud. How far will he go to hide it? Directed by Ken Minehan Written by Juliana Seah Produced by Savitha Arumugam and Toh Shermin Sound Design: Gryd Executive Producers: Audrey Anthoney and Jeevan Nathan Commissioning Editor: Shamala Rajendran This p",
+          "pubDate": "2025-03-26T23:00:00.000Z",
+          "duration": 1812,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/f77265d9-f1e2-42a0-b568-b2aa006cb858/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/f77265d9-f1e2-42a0-b568-b2aa006cb858/image.jpg?t=1742798757&size=Large",
+          "link": "https://omny.fm/shows/cna-special/a-gamblers-bluff-a-dragon-rises"
+        },
+        {
+          "id": "art-2ac9a945bcdd",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "A Gambler's Bluff: Double Down (Episode 1)",
+          "description": "Podcast host Xander investigates Chia Teck Leng&rsquo;s 20-year-old case, uncovering the truth behind the man and his first taste of gambling. Was Chia a skilled player, or just a man chasing a losing hand? Directed by Ken Minehan Written by Juliana Seah Produced by Savitha Arumugam and Toh Shermin Sound Design: Gryd Executive Producers: Audrey Anthoney and Jeevan Nathan Commissioning Editor: Shamala Rajendran This p",
+          "pubDate": "2025-03-26T23:00:00.000Z",
+          "duration": 1748,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/20e87748-2f2e-4f80-b350-b2aa006961b5/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/20e87748-2f2e-4f80-b350-b2aa006961b5/image.jpg?t=1742797699&size=Large",
+          "link": "https://omny.fm/shows/cna-special/a-gamblers-bluff-double-down"
+        },
+        {
+          "id": "art-1fe25f66799f",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "The Waves That Changed Us: Rising from the Asian tsunami (Part 2)",
+          "description": "From the ashes of the devastation wrought by the 2004 Boxing Day Asian tsunami, emerges a precious chance for peace, change and growth. In the second of a special two-part CNA podcast, survivors talk about overcoming trauma, and how future generations are being prepared for the next natural disaster. This podcast is adapted from the CNA documentary &ldquo;The Waves that Changed Us&rdquo;. See omnystudio.com/listener ",
+          "pubDate": "2024-12-23T02:00:00.000Z",
+          "duration": 1382,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/9659af0f-95b9-4674-987d-b24c00725ed8/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/9659af0f-95b9-4674-987d-b24c00725ed8/image.jpg?t=1734678042&size=Large",
+          "link": "https://omny.fm/shows/cna-special/the-waves-that-changed-us-rising-from-the-asian-ts"
+        },
+        {
+          "id": "art-1b977d00e58d",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "The Waves That Changed Us: Asian tsunami 20 years on (Part 1)",
+          "description": "The devastating Boxing Day tsunami of 2004 swallowed entire communities. Twenty years on, survivors share how the enduring grief lingers on in their lives. In the first of a special two-part CNA podcast, we tell the stories of those whose lives are forever changed. This podcast is adapted from the CNA documentary &ldquo;The Waves that Changed Us&rdquo;. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2024-12-23T02:00:00.000Z",
+          "duration": 1398,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/4a037a53-1a65-4c22-a010-b24c006f6c4d/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/4a037a53-1a65-4c22-a010-b24c006f6c4d/image.jpg?t=1734677737&size=Large",
+          "link": "https://omny.fm/shows/cna-special/the-waves-that-changed-us-asian-tsunami-20-years-o"
+        },
+        {
+          "id": "art-06ef854a6eff",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Red Wall: Inside China’s lockdown (Part 2)",
+          "description": "Getting confined was a shared experience in China during the COVID-19 pandemic. At one point, as many as 300 million people across 70 cities were in some form of a lockdown under the government’s strict zero-COVID policy. But imagine being trapped in a place you can’t leave. In the second of a two-part special, CNA correspondent Wei Du hears the heartbreaking stories of two people who found that the longest journey i",
+          "pubDate": "2023-12-28T23:00:00.000Z",
+          "duration": 1575,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ecb2ec26-a9d9-40ce-915a-b0cb0042638e/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/ecb2ec26-a9d9-40ce-915a-b0cb0042638e/image.jpg?t=1703557752&size=Large",
+          "link": "https://omny.fm/shows/cna-special/red-wall-inside-china-s-lockdown-part-2"
+        },
+        {
+          "id": "art-71bb5222e643",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Red Wall: Inside China’s lockdown (Part 1)",
+          "description": "\"There were only two things on my mind, to find food and to not go crazy.” For millions of residents in China, the mandatory lockdown in mid-2022 still lingers like a recurring nightmare. In the first of a two-part special, CNA correspondent Wei Du traces the steps of people whose lives were upended by China’s zero-COVID policy and who are still grappling with the sudden end of it. See omnystudio.com/listener for pri",
+          "pubDate": "2023-12-27T23:00:00.000Z",
+          "duration": 1537,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/7383cb1e-a943-4e03-b272-b0cb0041dfbb/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/7383cb1e-a943-4e03-b272-b0cb0041dfbb/image.jpg?t=1703557731&size=Large",
+          "link": "https://omny.fm/shows/cna-special/red-wall-inside-china-s-lockdown-part-1"
+        },
+        {
+          "id": "art-1cb8fbbd9d2d",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Serial Swindler: The beginning ... and the end?",
+          "description": "In the second of a two-part special, Singaporean swindler Jerald Low tells his version of the story from behind bars and the interview raises the question: Can you believe every word he says? Singapore’s first criminal forensic psychologist weighs in and gives us a peek into the mind of a serial swindler. For its insightful look into criminal psychology, this narrative podcast won Gold for Crime & Mystery at the w3 a",
+          "pubDate": "2023-12-26T23:00:00.000Z",
+          "duration": 1582,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/7287813e-f646-4448-88e4-b0cb0031761c/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/7287813e-f646-4448-88e4-b0cb0031761c/image.jpg?t=1703557539&size=Large",
+          "link": "https://omny.fm/shows/cna-special/serial-swindler-the-beginning-and-the-end"
+        },
+        {
+          "id": "art-37c4ec3ac551",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Serial Swindler: The man with many faces",
+          "description": "In the first of a two-part special, the Serial Swindler dives into the crimes of 27-year-old Jerald Low, arguably Singapore's most prolific serial scammer. To some of his victims, he’s a shrewd investor who is always on the lookout for the next business opportunity. To others, he’s searching for the love of his life. Who is the real Jerald Low? And how does he convince so many people to believe his web of lies? For i",
+          "pubDate": "2023-12-25T23:00:00.000Z",
+          "duration": 1643,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/1e64ff42-82c9-4f9e-8a69-b0cb0030cb85/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/1e64ff42-82c9-4f9e-8a69-b0cb0030cb85/image.jpg?t=1703557405&size=Large",
+          "link": "https://omny.fm/shows/cna-special/serial-swindler-the-man-with-many-faces"
+        },
+        {
+          "id": "art-d41d067ee4a3",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "The mental health struggles of elite athletes",
+          "description": "Physical injuries are par for the course for any professional athlete. Yet, behind their blood, sweat and tears to achieve sporting success, another foe lurks – an insidious adversary existing in their minds. In this special CNA podcast, national swimmer Quah Ting Wen and mixed martial arts fighter Angela Lee-Pucci share why it took them so long to talk openly about their mental health struggles and how they have lea",
+          "pubDate": "2023-10-09T23:00:00.000Z",
+          "duration": 1564,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/55d78970-8ce0-43f6-a356-b09600315a7d/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/55d78970-8ce0-43f6-a356-b09600315a7d/image.jpg?t=1696820812&size=Large",
+          "link": "https://omny.fm/shows/cna-special/the-mental-health-struggles-of-elite-athletes"
+        },
+        {
+          "id": "art-7de29c1d04ec",
+          "showId": "cna-special-albatross",
+          "showName": "CNA Special: The Albatross File",
+          "title": "Child abuse: When parents attack their own",
+          "description": "The horrific case of a 5-year-old boy who was scalded and abused to death at the hands of his parents has led some people to ask - how can anyone be so cruel to their own child. Forensic psychiatrist Dr Jaydip Sarkar who assessed the boy’s mother and Cindy Ng-Tay, director of Melrose Home, give some answers. See omnystudio.com/listener for privacy information.",
+          "pubDate": "2023-04-11T06:02:42.000Z",
+          "duration": 757,
+          "audioUrl": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/37b9a3cd-bfe6-4651-87a0-afe100455784/audio.mp3?utm_source=Podcast&in_playlist=75c25b69-5310-4dc3-8c77-afde0008451f",
+          "imageUrl": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/37b9a3cd-bfe6-4651-87a0-afe100455784/image.jpg?t=1681203981&size=Large",
+          "link": "https://omny.fm/shows/cna-special/boy-in-a-cage"
         }
       ]
     }
