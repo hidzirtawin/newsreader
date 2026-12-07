@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:05:01.891Z",
+  "updatedAt": "2026-12-07T10:13:00.754Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2415,6 +2415,16 @@
       "id": "office-of-mufti-singapore",
       "name": "Office of Mufti Singapore",
       "feedUrl": "https://anchor.fm/s/105cdd6a0/podcast/rss"
+    },
+    {
+      "id": "ologies-with-alie-ward",
+      "name": "Ologies with Alie Ward",
+      "feedUrl": "https://feeds.simplecast.com/FO6kxYGj"
+    },
+    {
+      "id": "life-kit",
+      "name": "Life Kit",
+      "feedUrl": "https://feeds.npr.org/510338/podcast.xml"
     }
   ]
 }

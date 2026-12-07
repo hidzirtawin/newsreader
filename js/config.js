@@ -7598,6 +7598,28 @@ export const PODCAST_SHOWS = [
     site: 'https://www.muis.gov.sg/officeofthemufti',
     description: 'Fatwa, religious guidance, khutbah and lectures from Singapore’s Office of the Mufti.',
   },
+  {
+    id: 'ologies-with-alie-ward',
+    name: 'Ologies with Alie Ward',
+    publisher: 'Alie Ward',
+    hosts: 'Alie Ward',
+    region: 'United States',
+    category: 'Science & Nature',
+    feedUrl: 'https://feeds.simplecast.com/FO6kxYGj',
+    site: 'https://www.alieward.com/ologies',
+    description: 'Curious, funny and deeply human conversations with scientists about volcanoes, trees, brains, insects and everything in between.',
+  },
+  {
+    id: 'life-kit',
+    name: 'Life Kit',
+    publisher: 'NPR',
+    hosts: 'NPR',
+    region: 'United States',
+    category: 'Life Skills',
+    feedUrl: 'https://feeds.npr.org/510338/podcast.xml',
+    site: 'https://www.npr.org/lifekit',
+    description: 'Practical, expert-backed guidance on health, money, relationships, sleep, work and everyday life.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7623,6 +7645,7 @@ export const PODCAST_GROUPS = [
   'Cycling',
   'Olympic Sport',
   'Health, Diet & Medical',
+  'Science & Nature',
   'Nursing',
   'Medical Lectures',
   'Cardiology & Respiratory',
@@ -7656,6 +7679,9 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'ologies-with-alie-ward': 'Science & Nature',
+  'life-kit': 'Society & Culture',
+
   'office-of-mufti-singapore': 'Islam',
 
   'bayyinah-podcast': 'Islam',
