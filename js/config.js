@@ -7356,6 +7356,28 @@ export const PODCAST_SHOWS = [
     site: 'https://biblioasia.nlb.gov.sg',
     description: 'Forgotten and unfamiliar Singapore stories from the National Library’s BiblioAsia magazine.',
   },
+  {
+    id: 'radio-ddc',
+    name: 'Radio DDC',
+    publisher: 'National Library Board Singapore',
+    hosts: 'NLB arts librarians',
+    region: 'Singapore',
+    category: 'Singapore Music',
+    feedUrl: 'https://anchor.fm/s/1081ae63c/podcast/rss',
+    site: 'https://www.nlb.gov.sg',
+    description: 'A four-part series on Singapore’s musical history, drawing on the library’s MusicSG archive.',
+  },
+  {
+    id: 'moving-art',
+    name: 'Moving Art',
+    publisher: 'National Library Board Singapore',
+    hosts: 'National Library Board Singapore',
+    region: 'Singapore',
+    category: 'Film',
+    feedUrl: 'https://anchor.fm/s/106adf988/podcast/rss',
+    site: 'https://www.nlb.gov.sg',
+    description: 'A four-part NLB series on film and visual storytelling, from documentaries to Hayao Miyazaki.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7393,6 +7415,7 @@ export const PODCAST_GROUPS = [
   'History',
   'World Leaders',
   'Singapore Oral History',
+  'National Library Singapore',
   'Watches',
   'Fashion',
   'Celebrity',
@@ -7413,9 +7436,12 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'radio-ddc': 'National Library Singapore',
+  'moving-art': 'National Library Singapore',
+
   'chronicles-old-singapore': 'Singapore Oral History',
   'historyogi-podcast': 'Singapore Oral History',
-  'biblioasia-podcast': 'Singapore Oral History',
+  'biblioasia-podcast': 'National Library Singapore',
 
   'cna-special-albatross': 'Singapore Oral History',
 

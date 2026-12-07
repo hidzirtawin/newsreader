@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:59:40.862Z",
+  "updatedAt": "2026-12-07T06:31:51.682Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2305,6 +2305,16 @@
       "id": "biblioasia-podcast",
       "name": "BiblioAsia Podcast",
       "feedUrl": "https://feeds.captivate.fm/biblioasia/"
+    },
+    {
+      "id": "radio-ddc",
+      "name": "Radio DDC",
+      "feedUrl": "https://anchor.fm/s/1081ae63c/podcast/rss"
+    },
+    {
+      "id": "moving-art",
+      "name": "Moving Art",
+      "feedUrl": "https://anchor.fm/s/106adf988/podcast/rss"
     }
   ]
 }

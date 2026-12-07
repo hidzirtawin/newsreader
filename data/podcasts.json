@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:59:40.748Z",
+  "updatedAt": "2026-12-07T06:31:51.559Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -184558,6 +184558,140 @@
           "audioUrl": "https://podcasts.captivate.fm/media/2f5a69e4-bb31-424c-8343-69a251f31875/BiblioAsiaPlus-Podcast-Khir.mp3",
           "imageUrl": "https://artwork.captivate.fm/a23f4c14-10ed-433e-b807-465ab0a31487/logo-biblioasia-dec25.jpg",
           "link": "https://biblioasia.nlb.gov.sg/all-sections/podcast-kampong-glam-kitchen-malay-world/"
+        }
+      ]
+    },
+    {
+      "id": "radio-ddc",
+      "name": "Radio DDC",
+      "publisher": "National Library Board Singapore",
+      "hosts": "NLB arts librarians",
+      "region": "Singapore",
+      "category": "Singapore Music",
+      "feedUrl": "https://anchor.fm/s/1081ae63c/podcast/rss",
+      "site": "https://www.nlb.gov.sg",
+      "description": "A four-part series on Singapore’s musical history, drawing on the library’s MusicSG archive.",
+      "episodes": [
+        {
+          "id": "art-1bf333da0523",
+          "showId": "radio-ddc",
+          "showName": "Radio DDC",
+          "title": "4. Campaign Jingles",
+          "description": "Since gaining independence in 1965, Singapore has conducted many nation-wide campaigns to lay the foundation of a young nation. These have covered a wide range of topics such as courtesy, workplace productivity and observing good personal hygiene. As part of these campaigns, songs and jingles were some of the ways used to get the message across more effectively. Dive into the conversation between our arts librarian, ",
+          "pubDate": "2021-04-12T04:20:00.000Z",
+          "duration": 2988,
+          "audioUrl": "https://anchor.fm/s/1081ae63c/podcast/play/106601856/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-8%2F405322989-48000-2-f6bb557181c3ec11.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44209479/ebac2b73d9c8b6f9.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast76/episodes/4--Campaign-Jingles-e36jnu0"
+        },
+        {
+          "id": "art-77a4678ef7c2",
+          "showId": "radio-ddc",
+          "showName": "Radio DDC",
+          "title": "3. Indie Music",
+          "description": "Independent music, or indie music for short, covers a wide spectrum of music genres including pop, rock, metal and folk. It is usually associated with non-mainstream productions, artistes or small independent recording companies. When talking about the Singapore indie scene, we should start with the history of English pop music in Singapore. The first wave of local pop/rock bands began in the 1960s when rock ‘n' roll",
+          "pubDate": "2021-04-12T04:15:00.000Z",
+          "duration": 2565,
+          "audioUrl": "https://anchor.fm/s/1081ae63c/podcast/play/106601857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-8%2F405322991-48000-2-e7382b7365e36160.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44209479/ad5909a980bfdc9c.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast76/episodes/3--Indie-Music-e36jnu1"
+        },
+        {
+          "id": "art-53ac2fdc8de0",
+          "showId": "radio-ddc",
+          "showName": "Radio DDC",
+          "title": "2. Film Songs",
+          "description": "Many would know that the 1950s and 1960s was a golden age for Singapore Malay cinema. But this period was also striving for Mandarin and dialect cinema in Singapore. There were several productions in Singapore and local talents were involved in the productions in Hong Kong including directing, songwriting, acting and others. Dive into the conversation between our Chinese literary arts librarian, Goh Yu Mei,and our gu",
+          "pubDate": "2021-04-12T04:10:00.000Z",
+          "duration": 1864,
+          "audioUrl": "https://anchor.fm/s/1081ae63c/podcast/play/106601852/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-8%2F405322988-48000-2-5bd6a4a0d730c7c1.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44209479/54a0f55966170414.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast76/episodes/2--Film-Songs-e36jnts"
+        },
+        {
+          "id": "art-e2612a43529d",
+          "showId": "radio-ddc",
+          "showName": "Radio DDC",
+          "title": "1. Musical Theatre",
+          "description": "Musical theatre is a form of theatre that combines song, dance and dialogue in a performance to tell a story. Musicals derive their power from words set to music, but equally important, the words of another group of people, the arts journalists and theatre critics, who also give musicals the wings to soar in the public imagination. Singapore's theatre scene became more vibrant in the 1980s, and buoyed by this popular",
+          "pubDate": "2021-04-12T04:05:00.000Z",
+          "duration": 2133,
+          "audioUrl": "https://anchor.fm/s/1081ae63c/podcast/play/106601853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-8%2F405322990-48000-2-f795fa27878f4e55.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44209479/57232165b56f0763.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast76/episodes/1--Musical-Theatre-e36jntt"
+        },
+        {
+          "id": "art-fa83a25fc6f4",
+          "showId": "radio-ddc",
+          "showName": "Radio DDC",
+          "title": "Radio DDC: Trailer",
+          "description": "Welcome to Radio DDC, the National Library's new podcast featuring stories from our collections. In this four-part series, we look into Singapore's musical history, with highlights from the library's digital music archive, MusicSG. Each episode features a conversation with special guests from the industry, and is helmed by our arts librarians who will share their personal experiences and anecdotes as we traverse thro",
+          "pubDate": "2021-04-12T04:00:00.000Z",
+          "duration": 134,
+          "audioUrl": "https://anchor.fm/s/1081ae63c/podcast/play/106601850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-8%2F405322987-48000-1-c3c2090cc852bf39.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44209479/a9b5745f4ff50b96.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast76/episodes/Radio-DDC-Trailer-e36jntq"
+        }
+      ]
+    },
+    {
+      "id": "moving-art",
+      "name": "Moving Art",
+      "publisher": "National Library Board Singapore",
+      "hosts": "National Library Board Singapore",
+      "region": "Singapore",
+      "category": "Film",
+      "feedUrl": "https://anchor.fm/s/106adf988/podcast/rss",
+      "site": "https://www.nlb.gov.sg",
+      "description": "A four-part NLB series on film and visual storytelling, from documentaries to Hayao Miyazaki.",
+      "episodes": [
+        {
+          "id": "art-821a173b0178",
+          "showId": "moving-art",
+          "showName": "Moving Art",
+          "title": "4. Film Talk: The Narratives of Hayao Miyazaki",
+          "description": "Dubbed Walt Disney of Japan, Hayao Miyazaki and Studio Ghibli has enthralled generations of children and adults alike with his Academy Award-winning animated works. Filled with Japanese sensibilities such as Shintoism, his films nonetheless find emotional traction and relevance with audiences throughout the world. The final episode seeks to uncover the common but enduring themes in his works which includes Spirited A",
+          "pubDate": "2021-06-10T05:00:00.000Z",
+          "duration": 1212,
+          "audioUrl": "https://anchor.fm/s/106adf988/podcast/play/104980916/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-3%2F403246877-44100-2-ca4aa214aadcdf54.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43970322/c480da5346e58062.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast05/episodes/4--Film-Talk-The-Narratives-of-Hayao-Miyazaki-e3528vk"
+        },
+        {
+          "id": "art-a0de0860adf8",
+          "showId": "moving-art",
+          "showName": "Moving Art",
+          "title": "3. Film Talk: Adults Love Cartoons Too",
+          "description": "Cartoons are often thought as children's fare, but in recent years, animated shows such as The Simpsons, South Park and Rick and Morty have become mainstream staples on TV. This episode explores the rise of animation for adults, including Japanese anime that has taken the world by storm. [06.26] Fantasia is Disney's first animated film targeted at adults and features abstract animation choreographed to classical musi",
+          "pubDate": "2021-06-04T05:00:00.000Z",
+          "duration": 1311,
+          "audioUrl": "https://anchor.fm/s/106adf988/podcast/play/104980918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-3%2F403246878-44100-2-c456c83b12dd72e2.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43970322/538b90f1afa81168.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast05/episodes/3--Film-Talk-Adults-Love-Cartoons-Too-e3528vm"
+        },
+        {
+          "id": "art-ee25d4434968",
+          "showId": "moving-art",
+          "showName": "Moving Art",
+          "title": "2. Film Talk: How Horror Films Make Us Fear",
+          "description": "What makes a good horror film? Is it the jump-scares, supernatural elements, the expert use of sound, or psychology of the mind that draw us to them? In this episode, find out how horror films bring out our deepest fears, and the cultural differences between American and Asian horror films. [01.49] Horror movies tap into our primal fears and feature many sub-genres that we might be familiar with. [04.48] Sound plays ",
+          "pubDate": "2021-05-27T05:00:00.000Z",
+          "duration": 1380,
+          "audioUrl": "https://anchor.fm/s/106adf988/podcast/play/104980919/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-3%2F403246879-44100-2-6b7eec55fe6c9efd.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43970322/d64766806d47be40.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast05/episodes/2--Film-Talk-How-Horror-Films-Make-Us-Fear-e3528vn"
+        },
+        {
+          "id": "art-7180ec95e55e",
+          "showId": "moving-art",
+          "showName": "Moving Art",
+          "title": "1. Film Talk: Going Beyond BBC Documentaries",
+          "description": "For most people, TV documentaries mean BBC's animal specials voiced by Sir David Attenborough. But documentaries actually encompass a wide range of video content including the first films ever created, as well as accidental recordings like the JFK assassination. Find out how civic discourse and streaming services such as Netflix have brought about the explosive popularity of modern documentaries such as Bowling for C",
+          "pubDate": "2021-05-19T05:00:00.000Z",
+          "duration": 1077,
+          "audioUrl": "https://anchor.fm/s/106adf988/podcast/play/105021762/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-4%2F47cb7346-2daf-21da-11c1-46f077d82893.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43970322/a9631803ef8b6ab2.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/asia-tech-podcast05/episodes/1--Film-Talk-Going-Beyond-BBC-Documentaries-e353gs2"
         }
       ]
     }
