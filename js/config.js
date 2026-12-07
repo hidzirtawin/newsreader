@@ -7620,6 +7620,61 @@ export const PODCAST_SHOWS = [
     site: 'https://www.npr.org/lifekit',
     description: 'Practical, expert-backed guidance on health, money, relationships, sleep, work and everyday life.',
   },
+  {
+    id: 'notes-from-nurhdyhaz',
+    name: 'notes from nurhdyhaz',
+    publisher: 'Ustazah Nur Hidayah Azman',
+    hosts: 'Ustazah Nur Hidayah Azman',
+    region: 'Singapore',
+    category: 'Faith & Life',
+    feedUrl: 'https://anchor.fm/s/8db6e80/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/nurhdyhaz',
+    description: 'Weekly reflections on faith, inspiration and everyday life from Ustazah Nur Hidayah Azman.',
+  },
+  {
+    id: 'cakap-masjid',
+    name: 'Cakap Masjid',
+    publisher: 'Berita Harian',
+    hosts: 'Shahida Sarhid',
+    region: 'Singapore',
+    category: 'Malay · Society & Religion',
+    feedUrl: 'https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/0bf1196e-1108-4d4a-b373-aa0f00180a1f/2a96f193-6695-465e-94dd-aa8f00c8a8fe/podcast.rss',
+    site: 'https://www.beritaharian.sg',
+    description: 'Candid conversations on community and religious issues with Singapore asatizah, hosted by Berita Harian.',
+  },
+  {
+    id: 'the-talking-dome',
+    name: 'The Talking Dome',
+    publisher: 'Masjid Al-Istighfar',
+    hosts: 'Ustaz Ma’az Sallim, Ustaz Md Nazeeh & Ustaz Raja Lutfil Hadi',
+    region: 'Singapore',
+    category: 'Malay · Society & Religion',
+    feedUrl: 'https://anchor.fm/s/f22a5c4/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/the-blue-mosque-of-the-east',
+    description: 'Three religious teachers from Masjid Al-Istighfar discuss socioreligious issues and everyday life.',
+  },
+  {
+    id: 'syukran-talks',
+    name: 'Syukran Talks',
+    publisher: 'Syukran',
+    hosts: 'Nona, Hisham, Shahib & Hidayat',
+    region: 'Singapore',
+    category: 'Islam',
+    feedUrl: 'https://anchor.fm/s/fa79d38/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/syukran',
+    description: 'Diverse Islamic conversations on worship, family, food and everyday questions.',
+  },
+  {
+    id: 'learnislam-podcast',
+    name: 'LearnIslam Podcast',
+    publisher: 'LearnIslam.sg',
+    hosts: 'LearnIslam.sg',
+    region: 'Singapore',
+    category: 'Islamic Education',
+    feedUrl: 'https://feeds.captivate.fm/learnislam-podcast/',
+    site: 'https://learnislam.sg',
+    description: 'Discussions, classes and spiritual enlightenment from Singapore’s LearnIslam.sg.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7679,6 +7734,12 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'notes-from-nurhdyhaz': 'Islam',
+  'cakap-masjid': 'Islam',
+  'the-talking-dome': 'Islam',
+  'syukran-talks': 'Islam',
+  'learnislam-podcast': 'Islam',
+
   'ologies-with-alie-ward': 'Science & Nature',
   'life-kit': 'Society & Culture',
 

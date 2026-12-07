@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:13:00.754Z",
+  "updatedAt": "2026-12-07T10:41:15.114Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2425,6 +2425,31 @@
       "id": "life-kit",
       "name": "Life Kit",
       "feedUrl": "https://feeds.npr.org/510338/podcast.xml"
+    },
+    {
+      "id": "notes-from-nurhdyhaz",
+      "name": "notes from nurhdyhaz",
+      "feedUrl": "https://anchor.fm/s/8db6e80/podcast/rss"
+    },
+    {
+      "id": "cakap-masjid",
+      "name": "Cakap Masjid",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/0bf1196e-1108-4d4a-b373-aa0f00180a1f/2a96f193-6695-465e-94dd-aa8f00c8a8fe/podcast.rss"
+    },
+    {
+      "id": "the-talking-dome",
+      "name": "The Talking Dome",
+      "feedUrl": "https://anchor.fm/s/f22a5c4/podcast/rss"
+    },
+    {
+      "id": "syukran-talks",
+      "name": "Syukran Talks",
+      "feedUrl": "https://anchor.fm/s/fa79d38/podcast/rss"
+    },
+    {
+      "id": "learnislam-podcast",
+      "name": "LearnIslam Podcast",
+      "feedUrl": "https://feeds.captivate.fm/learnislam-podcast/"
     }
   ]
 }

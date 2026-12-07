@@ -5809,6 +5809,20 @@ body.has-audio-dock .reader-service-frame {
   outline-offset: 2px;
 }
 
+.podcast-autoplay-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.podcast-autoplay-toggle input {
+  accent-color: var(--highlight-green);
+}
+
 .podcast-picker-meta {
   display: block;
   margin-top: 8px;

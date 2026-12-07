@@ -325,6 +325,7 @@ const state = {
   podcastQuery: '',
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
+  podcastAutoNext: true,
   podcastSwitchUntil: 0,
   pendingPodcastSeek: 0,
   audiobooks: [],
@@ -5728,6 +5729,10 @@ function renderPodcastsView() {
           </select>
         </div>
       </div>
+      <label class="podcast-autoplay-toggle">
+        <input type="checkbox" data-podcast-autoplay${state.podcastAutoNext ? ' checked' : ''}>
+        <span>Autoplay next episode</span>
+      </label>
       <span class="podcast-picker-meta">${esc(subtitle)}</span>
     </div>
     <div class="listen-section-head">
@@ -5833,6 +5838,7 @@ function podcastFeedAgeMs(showId) {
 
 async function loadPodcasts({ force = false } = {}) {
   state.listenMode = 'podcasts';
+  state.podcastAutoNext = safeGet('newsreader_podcast_autoplay') !== 'off';
   const savedGroup = safeGet('newsreader_podcast_group');
   state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) ? savedGroup : 'all';
   const saved = safeGet('newsreader_podcast_show');
@@ -6369,6 +6375,10 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
 function togglePlayback() {
   if (!els.audioPlayer.src) return;
   if (els.audioPlayer.paused) {
+    if (els.audioPlayer.ended && state.player.type === 'podcast' && state.podcastAutoNext && adjacentEpisode(1, { wrap: false })) {
+      nextPodcastEpisode({ auto: true });
+      return;
+    }
     els.audioPlayer.play().catch(() => showToast('This audio stream could not be played.'));
   } else {
     els.audioPlayer.pause();
@@ -6632,7 +6642,7 @@ els.audioPlayer.addEventListener('ended', () => {
   els.dockSeek.value = '0';
   updateDockControls();
   updateMediaSessionPlayback('paused');
-  if (state.player.type === 'podcast' && adjacentEpisode(1, { wrap: false })) {
+  if (state.player.type === 'podcast' && state.podcastAutoNext && adjacentEpisode(1, { wrap: false })) {
     setTimeout(() => {
       if (state.player.type === 'podcast' && !state.player.playing) nextPodcastEpisode({ auto: true });
     }, 900);
@@ -6850,6 +6860,12 @@ els.feedList.addEventListener('keydown', (event) => {
 });
 
 els.feedList.addEventListener('change', (event) => {
+  const autoplay = event.target.closest('[data-podcast-autoplay]');
+  if (autoplay) {
+    state.podcastAutoNext = autoplay.checked;
+    safeSet('newsreader_podcast_autoplay', autoplay.checked ? 'on' : 'off');
+    return;
+  }
   const select = event.target.closest('[data-podcast-show-select]');
   if (select) {
     applyPodcastSelection(select.value);
