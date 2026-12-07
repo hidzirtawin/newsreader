@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:23:25.583Z",
+  "updatedAt": "2026-12-07T07:50:28.492Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2390,6 +2390,16 @@
       "id": "how-to-take-over-the-world",
       "name": "How to Take Over the World",
       "feedUrl": "https://feeds.megaphone.fm/ATHLLC5883700320"
+    },
+    {
+      "id": "front-row-podcast",
+      "name": "The Front Row Podcast",
+      "feedUrl": "https://anchor.fm/s/f8cb3e98/podcast/rss"
+    },
+    {
+      "id": "tell-you-first",
+      "name": "Tell You First",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/7a14ae68-02bd-4d87-9e62-b06c00478f57/d57d0f48-b5e7-4435-8d7e-b19d0026b6e6/podcast.rss"
     }
   ]
 }

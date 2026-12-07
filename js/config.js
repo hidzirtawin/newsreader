@@ -7543,6 +7543,28 @@ export const PODCAST_SHOWS = [
     site: 'https://takeoverpod.com',
     description: 'How great leaders and builders learned from those before them, from Alexander and Caesar to Napoleon and modern founders.',
   },
+  {
+    id: 'front-row-podcast',
+    name: 'The Front Row Podcast',
+    publisher: 'Keith Yap',
+    hosts: 'Keith Yap',
+    region: 'Singapore',
+    category: 'Lee Kuan Yew & Singapore',
+    feedUrl: 'https://anchor.fm/s/f8cb3e98/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/keith-yap8',
+    description: 'Interviews on Singapore, Asia and the world, including episodes on Lee Kuan Yew’s ideas and Singapore’s separation.',
+  },
+  {
+    id: 'tell-you-first',
+    name: 'Tell You First',
+    publisher: 'Mediacorp',
+    hosts: 'Haresh Tilani & Terence Chia',
+    region: 'Singapore',
+    category: 'Singapore History',
+    feedUrl: 'https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/7a14ae68-02bd-4d87-9e62-b06c00478f57/d57d0f48-b5e7-4435-8d7e-b19d0026b6e6/podcast.rss',
+    site: 'https://www.melisten.sg/',
+    description: 'Edutainment stories from Singapore history, including how Lee Kuan Yew handled the Indonesia bombing crisis.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7601,6 +7623,9 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'front-row-podcast': 'Singapore Oral History',
+  'tell-you-first': 'Singapore Oral History',
+
   'how-to-take-over-the-world': 'History',
 
   'i-spy-foreign-policy': 'Spy & Espionage',
