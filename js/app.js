@@ -5579,6 +5579,206 @@ function renderRadioView() {
   setStatus(`Live radio · ${RADIO_STATIONS.length} stations · streams open in the player below`);
 }
 
+function isExternalPodcast(show) {
+  return ['spotify', 'youtube', 'custom'].includes(show?.sourceType);
+}
+
+const CUSTOM_PODCASTS_KEY = 'newsreader_custom_podcasts_v1';
+
+function readCustomPodcasts() {
+  try {
+    const value = JSON.parse(safeGet(CUSTOM_PODCASTS_KEY) || '[]');
+    return Array.isArray(value) ? value : [];
+  } catch { return []; }
+}
+
+function registerCustomPodcast(show) {
+  if (!show?.id || !show?.name) return false;
+  if (PODCAST_SHOWS.some((item) => item.id === show.id)) return false;
+  PODCAST_SHOWS.push({ ...show, group: 'My podcasts' });
+  if (!PODCAST_GROUPS.includes('My podcasts')) PODCAST_GROUPS.push('My podcasts');
+  return true;
+}
+
+function loadCustomPodcasts() {
+  for (const show of readCustomPodcasts()) registerCustomPodcast(show);
+}
+
+function persistCustomPodcast(show) {
+  const list = readCustomPodcasts().filter((item) => item.id !== show.id);
+  list.unshift(show);
+  safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(list.slice(0, 40)));
+  registerCustomPodcast(show);
+}
+
+function useCustomPodcast(show) {
+  persistCustomPodcast(show);
+  state.podcastFilter = 'My podcasts';
+  safeSet('newsreader_podcast_group', 'My podcasts');
+  state.podcastEpisodeMap[show.id] = [];
+  applyPodcastSelection(show.id);
+  showToast(`Added ${show.name}`);
+}
+
+async function fetchTextForImport(url) {
+  const proxies = [
+    `${REMOTE_DATA_BASE}/feed?url=${encodeURIComponent(url)}`,
+    url,
+  ];
+  for (const target of proxies) {
+    try {
+      const response = await fetch(target, { signal: AbortSignal.timeout(15000) });
+      if (response.ok) {
+        const text = await response.text();
+        if (text && text.length > 200) return text;
+      }
+    } catch { /* try the next source */ }
+  }
+  return '';
+}
+
+function xmlText(doc, selector) {
+  return doc?.querySelector(selector)?.textContent?.trim() || '';
+}
+
+async function addApplePodcast(value) {
+  const id = String(value).match(/id(\d+)/)?.[1] || (/^\d+$/.test(String(value).trim()) ? String(value).trim() : '');
+  if (!id) throw new Error('Paste an Apple Podcasts link or numeric ID.');
+  const response = await fetch(`https://itunes.apple.com/lookup?id=${encodeURIComponent(id)}&entity=podcast`);
+  const data = await response.json();
+  const result = data?.results?.[0];
+  if (!result?.feedUrl) throw new Error('That Apple podcast has no public RSS feed.');
+  useCustomPodcast({
+    id: `custom-apple-${result.collectionId || Date.now()}`,
+    name: result.collectionName || 'Apple podcast',
+    publisher: result.artistName || 'Apple Podcasts',
+    hosts: result.artistName || '',
+    region: result.country || 'Global',
+    category: result.primaryGenreName || 'Podcast',
+    feedUrl: result.feedUrl,
+    site: result.collectionViewUrl || '',
+    description: result.description || 'Podcast imported from Apple Podcasts.',
+    imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
+  });
+}
+
+async function addApplePodcastByName(term) {
+  const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=podcast&limit=1`);
+  const data = await response.json();
+  const result = data?.results?.[0];
+  if (!result?.feedUrl) throw new Error('No podcast with a public RSS feed was found.');
+  useCustomPodcast({
+    id: `custom-apple-${result.collectionId || Date.now()}`,
+    name: result.collectionName || term,
+    publisher: result.artistName || 'Apple Podcasts',
+    hosts: result.artistName || '',
+    region: result.country || 'Global',
+    category: result.primaryGenreName || 'Podcast',
+    feedUrl: result.feedUrl,
+    site: result.collectionViewUrl || '',
+    description: result.description || 'Podcast imported from Apple Podcasts.',
+    imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
+  });
+}
+
+async function addRssPodcast(url) {
+  let name = '';
+  let description = '';
+  let imageUrl = '';
+  const text = await fetchTextForImport(url);
+  if (text) {
+    const doc = new DOMParser().parseFromString(text, 'text/xml');
+    name = xmlText(doc, 'channel > title') || xmlText(doc, 'feed > title');
+    description = xmlText(doc, 'channel > description') || xmlText(doc, 'feed > subtitle');
+    imageUrl = doc.querySelector('channel > image > url')?.textContent?.trim()
+      || doc.querySelector('itunes\\:image')?.getAttribute('href')
+      || '';
+  }
+  if (!name) {
+    try { name = new URL(url).hostname.replace(/^www\./, ''); } catch { name = 'Custom RSS podcast'; }
+  }
+  useCustomPodcast({
+    id: `custom-rss-${Date.now()}`,
+    name,
+    publisher: 'RSS',
+    hosts: '',
+    region: 'Global',
+    category: 'My podcasts',
+    feedUrl: url,
+    site: url,
+    description: description || 'Podcast imported from an RSS feed.',
+    imageUrl,
+  });
+}
+
+async function addSpotifyPodcast(value) {
+  const id = String(value).match(/show\/([A-Za-z0-9]+)/)?.[1];
+  if (!id) throw new Error('Paste a Spotify show link.');
+  let name = 'Spotify podcast';
+  let imageUrl = '';
+  try {
+    const response = await fetch(`https://open.spotify.com/oembed?url=${encodeURIComponent(`https://open.spotify.com/show/${id}`)}`);
+    const data = await response.json();
+    name = data?.title || name;
+    imageUrl = data?.thumbnail_url || '';
+  } catch { /* use the fallback title */ }
+  useCustomPodcast({
+    id: `custom-spotify-${id}`,
+    name,
+    publisher: 'Spotify',
+    hosts: '',
+    region: 'Global',
+    category: 'Spotify',
+    sourceType: 'spotify',
+    embedUrl: `https://open.spotify.com/embed/show/${id}`,
+    externalUrl: `https://open.spotify.com/show/${id}`,
+    site: `https://open.spotify.com/show/${id}`,
+    description: 'Spotify podcast.',
+    imageUrl,
+  });
+}
+
+async function addYouTubePodcast(value) {
+  const channelId = String(value).match(/channel\/(UC[A-Za-z0-9_-]+)/)?.[1];
+  if (!channelId) throw new Error('Paste a YouTube channel URL.');
+  let name = 'YouTube podcast';
+  const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+  const text = await fetchTextForImport(feedUrl);
+  if (text) {
+    const doc = new DOMParser().parseFromString(text, 'text/xml');
+    name = xmlText(doc, 'feed > title') || name;
+  }
+  const uploads = `UU${channelId.slice(2)}`;
+  useCustomPodcast({
+    id: `custom-youtube-${channelId}`,
+    name,
+    publisher: 'YouTube',
+    hosts: '',
+    region: 'Global',
+    category: 'YouTube',
+    sourceType: 'youtube',
+    embedUrl: `https://www.youtube.com/embed/videoseries?list=${uploads}`,
+    externalUrl: `https://www.youtube.com/channel/${channelId}`,
+    site: `https://www.youtube.com/channel/${channelId}`,
+    description: 'YouTube podcast channel.',
+  });
+}
+
+async function addPodcastFromPrompt() {
+  const value = window.prompt('Paste an Apple Podcasts link/ID, RSS feed, Spotify show link or YouTube channel URL:');
+  if (!value || !value.trim()) return;
+  const input = value.trim();
+  try {
+    if (/spotify\.com\/show\//i.test(input)) await addSpotifyPodcast(input);
+    else if (/youtube\.com\/channel\//i.test(input)) await addYouTubePodcast(input);
+    else if (/podcasts\.apple\.com|^id?\d+$/i.test(input)) await addApplePodcast(input);
+    else if (/^https?:\/\//i.test(input)) await addRssPodcast(input);
+    else await addApplePodcastByName(input);
+  } catch (error) {
+    showToast(error?.message || 'Could not add that podcast.');
+  }
+}
+
 function selectedPodcastShow() {
   return PODCAST_SHOWS.find((show) => show.id === state.podcastShowId) || PODCAST_SHOWS[0];
 }
@@ -5675,7 +5875,18 @@ function renderPodcastsView() {
   };
 
   let listMarkup = '';
-  if (episodes.length) {
+  if (isExternalPodcast(show)) {
+    const platform = show.sourceType === 'youtube' ? 'YouTube' : 'Spotify';
+    const embedClass = show.sourceType === 'youtube' ? 'podcast-embed-youtube' : 'podcast-embed-spotify';
+    listMarkup = `<div class="podcast-external">
+      <div class="podcast-external-bar">
+        <span>Listen on ${esc(platform)}</span>
+        <a href="${esc(show.externalUrl || show.embedUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>
+      </div>
+      <iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. Playback stays in this player; ${show.sourceType === 'spotify' ? 'a Spotify login may be required.' : 'YouTube may show ads.'}</p>
+    </div>`;
+  } else if (episodes.length) {
     listMarkup = `<div class="podcast-list">${episodes.map(episodeCard).join('')}</div>`;
   } else if (state.podcastLoading) {
     listMarkup = '<div class="listen-empty">Loading podcast episodes…</div>';
@@ -5733,10 +5944,11 @@ function renderPodcastsView() {
         <input type="checkbox" data-podcast-autoplay${state.podcastAutoNext ? ' checked' : ''}>
         <span>Autoplay next episode</span>
       </label>
+      <button type="button" class="podcast-add-btn" data-add-podcast>Add podcast</button>
       <span class="podcast-picker-meta">${esc(subtitle)}</span>
     </div>
     <div class="listen-section-head">
-      <h3 class="listen-section-title">Latest episodes</h3>
+      <h3 class="listen-section-title">${isExternalPodcast(show) ? 'Listen' : 'Latest episodes'}</h3>
       <span class="listen-section-line" aria-hidden="true"></span>
       ${episodes.length ? `<span class="count-badge">${episodes.length}</span>` : ''}
     </div>
@@ -5781,18 +5993,19 @@ function applyPodcastGroup(group) {
 function applyPodcastSelection(showId, { fetch = true } = {}) {
   const show = PODCAST_SHOWS.find((item) => item.id === showId) || PODCAST_SHOWS[0];
   state.podcastShowId = show.id;
-  state.podcastEpisodes = sortEpisodes(state.podcastEpisodeMap[show.id] || []);
+  const external = isExternalPodcast(show);
+  state.podcastEpisodes = external ? [] : sortEpisodes(state.podcastEpisodeMap[show.id] || []);
   state.podcastUpdatedAt = state.podcastUpdatedMap[show.id] || '';
-  state.podcastLoading = !state.podcastEpisodes.length;
+  state.podcastLoading = external ? false : !state.podcastEpisodes.length;
   state.podcastError = '';
   safeSet('newsreader_podcast_show', show.id);
   renderPodcastsView();
   const stale = podcastFeedAgeMs(show.id) > PODCAST_CACHE_TTL_MS;
-  if (fetch && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
+  if (fetch && !external && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
 }
 
 async function fetchPodcastShowLive(show, { force = false } = {}) {
-  if (!show) return;
+  if (!show || isExternalPodcast(show)) return;
   const request = ++state.podcastRequest;
   if (show.id === state.podcastShowId) {
     state.podcastLoading = true;
@@ -5865,7 +6078,7 @@ async function loadPodcasts({ force = false } = {}) {
   }
 
   applyPodcastSelection(initialShow.id, { fetch: false });
-  if (force || !state.podcastEpisodes.length || podcastFeedAgeMs(initialShow.id) > PODCAST_CACHE_TTL_MS) {
+  if (!isExternalPodcast(initialShow) && (force || !state.podcastEpisodes.length || podcastFeedAgeMs(initialShow.id) > PODCAST_CACHE_TTL_MS)) {
     fetchPodcastShowLive(selectedPodcastShow(), { force: true });
   }
 }
@@ -6725,6 +6938,11 @@ els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
 els.feedList.addEventListener('click', (event) => {
+  if (event.target.closest('[data-add-podcast]')) {
+    event.preventDefault();
+    addPodcastFromPrompt();
+    return;
+  }
   const podcastEpisodeResult = event.target.closest('[data-podcast-episode-result]');
   if (podcastEpisodeResult) {
     const [showId, episodeId] = String(podcastEpisodeResult.dataset.podcastEpisodeResult || '').split('|');
@@ -8413,6 +8631,7 @@ function boot() {
 
   restorePodcastSession();
 
+  loadCustomPodcasts();
   const initial = chooseInitialTopic();
   renderTopicsBar();
   if (initial) {

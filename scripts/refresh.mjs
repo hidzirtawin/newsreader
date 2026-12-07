@@ -903,6 +903,10 @@ async function refreshPodcastsOnly(onlyIds = null) {
       shows.push(previousById.get(show.id) || { ...show, episodes: [] });
       continue;
     }
+    if (!show.feedUrl) {
+      shows.push({ ...show, episodes: [] });
+      continue;
+    }
     let episodes = null;
     let lastError = null;
     for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -1068,6 +1072,10 @@ async function main() {
   const podcastShows = [];
   const skipPodcasts = process.env.SKIP_PODCASTS === '1' || process.argv.includes('--skip-podcasts');
   for (const show of skipPodcasts ? [] : PODCAST_SHOWS) {
+    if (!show.feedUrl) {
+      podcastShows.push({ ...show, episodes: [] });
+      continue;
+    }
     try {
       const response = await fetch(show.feedUrl, {
         headers: { 'User-Agent': USER_AGENT, Accept: '*/*' },

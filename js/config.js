@@ -7768,6 +7768,46 @@ export const PODCAST_SHOWS = [
     site: 'https://www.biolayne.com',
     description: 'Evidence-based answers on calories, protein, fat loss, metabolism and nutrition science.',
   },
+  {
+    id: 'rebuild-podcast-sg',
+    name: 'REBUILD Podcast',
+    publisher: 'Hassan Rahman',
+    hosts: 'Hassan Rahman',
+    region: 'Singapore',
+    category: 'Rebuild & Transformation',
+    sourceType: 'youtube',
+    embedUrl: 'https://www.youtube.com/embed/videoseries?list=UUC31NXIKJlDZRKl0CslNRtw',
+    externalUrl: 'https://www.youtube.com/channel/UCC31NXIKJlDZRKl0CslNRtw',
+    spotifyUrl: 'https://open.spotify.com/show/7CDKFfAlco50SY1Ca3sM1U',
+    site: 'https://www.youtube.com/channel/UCC31NXIKJlDZRKl0CslNRtw',
+    description: 'Reset. Restart. Rebuild. Hassan Rahman shares candid stories of transformation, recovery and rebuilding life.',
+  },
+  {
+    id: 'tune-islam',
+    name: 'Tune Islam',
+    publisher: 'Muslim.Sg',
+    hosts: 'Asatizah Youth Network',
+    region: 'Singapore',
+    category: 'Faith & Life',
+    sourceType: 'spotify',
+    embedUrl: 'https://open.spotify.com/embed/show/0WL9HqQLWC65jylUDfCqSl',
+    externalUrl: 'https://open.spotify.com/show/0WL9HqQLWC65jylUDfCqSl',
+    site: 'https://muslim.sg/collections/best-islamic-podcasts/tune-islam',
+    description: 'Faith, love and happiness for Singapore Muslim millennials, with Asatizah Youth Network. Includes Ustaz Basir Shariff.',
+  },
+  {
+    id: 'ustaz-basir-tune-islam',
+    name: 'Ustaz Basir on Tune Islam',
+    publisher: 'Tune Islam / Muslim.Sg',
+    hosts: 'Ustaz Basir Shariff',
+    region: 'Singapore',
+    category: 'Ustaz Basir & Faith',
+    sourceType: 'spotify',
+    embedUrl: 'https://open.spotify.com/embed/show/0WL9HqQLWC65jylUDfCqSl',
+    externalUrl: 'https://open.spotify.com/show/0WL9HqQLWC65jylUDfCqSl',
+    site: 'https://muslim.sg/collections/best-islamic-podcasts/tune-islam',
+    description: 'Ustaz Basir Shariff’s conversations on Tune Islam, including Journey Towards A Stronger Faith.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7828,6 +7868,10 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'rebuild-podcast-sg': 'Society & Culture',
+  'tune-islam': 'Islam',
+  'ustaz-basir-tune-islam': 'Islam',
+
   'keto-diet-podcast': 'Keto & Calorie Counting',
   'ben-azadi-show': 'Keto & Calorie Counting',
   'low-carb-md': 'Keto & Calorie Counting',
@@ -8403,7 +8447,7 @@ const PODCAST_GROUP_BY_ID = {
 };
 
 export function getPodcastGroup(show) {
-  return PODCAST_GROUP_BY_ID[show?.id] || 'US & Global';
+  return show?.group || PODCAST_GROUP_BY_ID[show?.id] || 'US & Global';
 }
 
 // Complete No Wall News outlet directory. These are listed in the source
