@@ -7532,6 +7532,17 @@ export const PODCAST_SHOWS = [
     site: 'https://crooked.com/podcast-series/wind-of-change/',
     description: 'Patrick Radden Keefe investigates the CIA rumour behind the Scorpions’ Cold War anthem “Wind of Change”.',
   },
+  {
+    id: 'how-to-take-over-the-world',
+    name: 'How to Take Over the World',
+    publisher: 'Ben Wilson',
+    hosts: 'Ben Wilson',
+    region: 'United States',
+    category: 'Leadership & History',
+    feedUrl: 'https://feeds.megaphone.fm/ATHLLC5883700320',
+    site: 'https://takeoverpod.com',
+    description: 'How great leaders and builders learned from those before them, from Alexander and Caesar to Napoleon and modern founders.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7590,6 +7601,8 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'how-to-take-over-the-world': 'History',
+
   'i-spy-foreign-policy': 'Spy & Espionage',
   'foreign-office-michael-weiss': 'Spy & Espionage',
   'espionage-podcast': 'Spy & Espionage',

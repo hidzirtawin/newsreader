@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:20:54.422Z",
+  "updatedAt": "2026-12-07T07:23:25.583Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2385,6 +2385,11 @@
       "id": "wind-of-change",
       "name": "Wind of Change",
       "feedUrl": "https://feeds.megaphone.fm/wind-of-change-wide"
+    },
+    {
+      "id": "how-to-take-over-the-world",
+      "name": "How to Take Over the World",
+      "feedUrl": "https://feeds.megaphone.fm/ATHLLC5883700320"
     }
   ]
 }
