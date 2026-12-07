@@ -5771,7 +5771,7 @@ async function addPodcastFromPrompt() {
   try {
     if (/spotify\.com\/show\//i.test(input)) await addSpotifyPodcast(input);
     else if (/youtube\.com\/channel\//i.test(input)) await addYouTubePodcast(input);
-    else if (/podcasts\.apple\.com|^id?\d+$/i.test(input)) await addApplePodcast(input);
+    else if (/podcasts\.apple\.com|^id\d+$|^\d+$/i.test(input)) await addApplePodcast(input);
     else if (/^https?:\/\//i.test(input)) await addRssPodcast(input);
     else await addApplePodcastByName(input);
   } catch (error) {
