@@ -7323,6 +7323,39 @@ export const PODCAST_SHOWS = [
     site: 'https://www.channelnewsasia.com/listen/',
     description: 'CNA’s two-part Albatross File special on Singapore’s separation from Malaysia, with oral histories including Lee Kuan Yew.',
   },
+  {
+    id: 'chronicles-old-singapore',
+    name: 'Chronicles of Old Singapore',
+    publisher: 'Loh Kah Seng',
+    hosts: 'Loh Kah Seng',
+    region: 'Singapore',
+    category: 'Oral History',
+    feedUrl: 'https://anchor.fm/s/f8688974/podcast/rss',
+    site: 'https://www.patreon.com/ChroniclesofOldSingapore',
+    description: 'Oral history interviews with older Singaporeans about kampongs, trades, schools and everyday life.',
+  },
+  {
+    id: 'historyogi-podcast',
+    name: 'The Historyogi Podcast',
+    publisher: 'Dhevarajan Devadas',
+    hosts: 'Dhevarajan Devadas',
+    region: 'Singapore',
+    category: 'Singapore History',
+    feedUrl: 'https://anchor.fm/s/2b807ca0/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/historyogi',
+    description: 'Singapore history, politics and the Old Guard, with historians, archivists and writers.',
+  },
+  {
+    id: 'biblioasia-podcast',
+    name: 'BiblioAsia Podcast',
+    publisher: 'National Library Board Singapore',
+    hosts: 'National Library Singapore',
+    region: 'Singapore',
+    category: 'Singapore History',
+    feedUrl: 'https://feeds.captivate.fm/biblioasia/',
+    site: 'https://biblioasia.nlb.gov.sg',
+    description: 'Forgotten and unfamiliar Singapore stories from the National Library’s BiblioAsia magazine.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -7359,6 +7392,7 @@ export const PODCAST_GROUPS = [
   'TED',
   'History',
   'World Leaders',
+  'Singapore Oral History',
   'Watches',
   'Fashion',
   'Celebrity',
@@ -7379,9 +7413,13 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
-  'cna-special-albatross': 'World Leaders',
+  'chronicles-old-singapore': 'Singapore Oral History',
+  'historyogi-podcast': 'Singapore Oral History',
+  'biblioasia-podcast': 'Singapore Oral History',
 
-  'augustus-singapuricus': 'World Leaders',
+  'cna-special-albatross': 'Singapore Oral History',
+
+  'augustus-singapuricus': 'Singapore Oral History',
   'mandela-lost-tapes': 'World Leaders',
   'mandela-audio-history': 'World Leaders',
   'churchill-finest-half-hour': 'World Leaders',
