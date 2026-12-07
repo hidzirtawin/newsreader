@@ -5279,6 +5279,10 @@ function scheduleAutoRefresh() {
   state.autoRefreshTimer = setInterval(() => {
     pruneCurrentDeskNews();
     if (Date.now() - state.lastAutoPoll >= minutes * 60 * 1000) pollCurrentTopic({ forceLive: true });
+    if (state.listenMode === 'podcasts') {
+      const show = selectedPodcastShow();
+      if (show && podcastFeedAgeMs(show.id) > PODCAST_CACHE_TTL_MS) fetchPodcastShowLive(show);
+    }
     scheduleIdleCrawl();
   }, 30000);
 }
