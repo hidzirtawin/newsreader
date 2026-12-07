@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:31:51.682Z",
+  "updatedAt": "2026-12-07T06:55:22.401Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2315,6 +2315,56 @@
       "id": "moving-art",
       "name": "Moving Art",
       "feedUrl": "https://anchor.fm/s/106adf988/podcast/rss"
+    },
+    {
+      "id": "story-of-malaysia",
+      "name": "The Story of Malaysia",
+      "feedUrl": "https://feeds.fexingo.com/history/the-story-of-malaysia.xml"
+    },
+    {
+      "id": "british-history-podcast",
+      "name": "The British History Podcast",
+      "feedUrl": "http://feeds.feedburner.com/TheBritishHistoryPodcast"
+    },
+    {
+      "id": "history-of-england",
+      "name": "The History of England",
+      "feedUrl": "https://feeds.acast.com/public/shows/9c4dc3cd-147f-442d-b0d3-033f45c2648c"
+    },
+    {
+      "id": "we-have-ways",
+      "name": "WW2 Pod: We Have Ways of Making You Talk",
+      "feedUrl": "https://feeds.megaphone.fm/GLT8434431415"
+    },
+    {
+      "id": "ww2-podcast",
+      "name": "The WW2 Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/65366/destinations/260446.xml"
+    },
+    {
+      "id": "langley-files",
+      "name": "The Langley Files: CIA’s Podcast",
+      "feedUrl": "https://feeds.transistor.fm/the-langley-files-a-cia-podcast"
+    },
+    {
+      "id": "the-consult",
+      "name": "The Consult: Real FBI Profilers",
+      "feedUrl": "https://rss.art19.com/the-consult-real-fbi-profilers"
+    },
+    {
+      "id": "mossad-files",
+      "name": "The Mossad Files with Dan Raviv",
+      "feedUrl": "https://rss.buzzsprout.com/2452145.rss"
+    },
+    {
+      "id": "secrets-and-spies",
+      "name": "Secrets and Spies",
+      "feedUrl": "https://feeds.simplecast.com/cLTfHjFw"
+    },
+    {
+      "id": "singapore-confidential",
+      "name": "Singapore Confidential",
+      "feedUrl": "https://anchor.fm/s/101691b60/podcast/rss"
     }
   ]
 }
