@@ -7314,11 +7314,11 @@ export const PODCAST_SHOWS = [
   },
   {
     id: 'cna-special-albatross',
-    name: 'CNA Special: The Albatross File',
+    name: 'CNA Special: Singapore History',
     publisher: 'CNA',
     hosts: 'CNA',
     region: 'Singapore',
-    category: 'Lee Kuan Yew & Singapore',
+    category: 'Singapore History',
     feedUrl: 'https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/3234dedc-59af-4dea-9338-afde00075b18/75c25b69-5310-4dc3-8c77-afde0008451f/podcast.rss',
     site: 'https://www.channelnewsasia.com/listen/',
     description: 'CNA’s two-part Albatross File special on Singapore’s separation from Malaysia, with oral histories including Lee Kuan Yew.',
