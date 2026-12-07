@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:41:15.114Z",
+  "updatedAt": "2026-12-07T12:30:20.653Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2450,6 +2450,41 @@
       "id": "learnislam-podcast",
       "name": "LearnIslam Podcast",
       "feedUrl": "https://feeds.captivate.fm/learnislam-podcast/"
+    },
+    {
+      "id": "keto-diet-podcast",
+      "name": "The Keto Diet Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/the-keto-diet-podcast"
+    },
+    {
+      "id": "ben-azadi-show",
+      "name": "The Ben Azadi Show",
+      "feedUrl": "https://feeds.megaphone.fm/KETOKAMP7343763832"
+    },
+    {
+      "id": "low-carb-md",
+      "name": "Low Carb MD Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/131517/destinations/801506.xml"
+    },
+    {
+      "id": "optimal-protein-podcast",
+      "name": "Optimal Protein Podcast",
+      "feedUrl": "https://fastketo.libsyn.com/rss"
+    },
+    {
+      "id": "jordan-syatt-podcast",
+      "name": "The Jordan Syatt Podcast",
+      "feedUrl": "https://anchor.fm/s/c86c34/podcast/rss"
+    },
+    {
+      "id": "energy-balance-podcast",
+      "name": "The Energy Balance Podcast",
+      "feedUrl": "https://feed.podbean.com/energybalance/feed.xml"
+    },
+    {
+      "id": "dr-layne-norton-podcast",
+      "name": "The Dr. Layne Norton Podcast",
+      "feedUrl": "https://feeds.captivate.fm/the-dr-layne-norton-podcast/"
     }
   ]
 }

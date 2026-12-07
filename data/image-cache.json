@@ -4149,11 +4149,7 @@
   },
   "https://www.cbsnews.com/48-hours/episode-schedule/": {
     "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2022/09/22/23f1bcdf-10e4-46e5-914c-8b0bfca1a801/thumbnail/1200x630/029a84c9bdee7c9364620d11e3c20150/48hrs-thumbprint.jpg",
-<<<<<<< Updated upstream
     "at": 1796543478690
-=======
-    "at": 1796542070793
->>>>>>> Stashed changes
   },
   "https://au.news.yahoo.com/bad-chaos-one-nation-function-201053128.html": {
     "imageUrl": "https://s.yimg.com/lo/mysterio/api/dfaabd6cfb59116f308613a5de579e85e7935bf2f9f658dac6da381832779cfd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnca_newswire_424%2F01ffb34228384d2a2d1521f4488a2aa5.jpg",
@@ -11661,7 +11657,6 @@
   },
   "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss": {
     "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f1ddfdd271-1796152799.jpg?resize=1920%2C1440",
-<<<<<<< Updated upstream
     "at": 1796543478603
   },
   "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss": {
@@ -11911,160 +11906,5 @@
   "https://tass.com/economy/2230293": {
     "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495423.jpg",
     "at": 1796547198101
-=======
-    "at": 1796542069451
-  },
-  "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14e0e714c7b-1796530407.jpg?resize=1920%2C1440",
-    "at": 1796542069468
-  },
-  "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T095140Z_267137451_RC28YOA1JXQJ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796539645.jpg?resize=1920%2C1440",
-    "at": 1796542069480
-  },
-  "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T092617Z_533727480_RC2I1PAQ9BV2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796538116.jpg?resize=1920%2C1440",
-    "at": 1796542069483
-  },
-  "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796536089.jpg?resize=1920%2C1080&quality=80",
-    "at": 1796542069500
-  },
-  "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440",
-    "at": 1796542069546
-  },
-  "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss": {
-    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440",
-    "at": 1796542069580
-  },
-  "https://www.cnn.com/2026/12/06/africa/ukraine-threatens-russias-presence-in-libya-intl": {
-    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/ap26327310059538.jpg?c=16x9&q=w_800,c_fill",
-    "at": 1796542069761
-  },
-  "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html": {
-    "imageUrl": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1920&h=1080",
-    "at": 1796542070152
-  },
-  "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html": {
-    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108563240-1796294200709-gettyimages-2193470324-dsc04985copy.jpeg?v=1796294225&w=1920&h=1080",
-    "at": 1796542070301
-  },
-  "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/": {
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/cbb865b2-559e-4147-b714-eb6f63b97cd9/thumbnail/1200x630/a5a7a52ceb2604cd13a0734c4bb54628/kiplyn-davis-missing.jpg",
-    "at": 1796542070640
-  },
-  "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/": {
-    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/02/a95a4098-72e1-45d8-bb34-68c5ca55e5c9/thumbnail/1200x630/1260cd332aa4ce7cc3e5ce459e8071be/mj-auman-victim.jpg",
-    "at": 1796542070857
-  },
-  "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/": {
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/477e195d-29f0-454c-98cf-17608defc64a/thumbnail/1200x630/cd033aaaa036513fa951b7153f2c905b/gettyimages-2291761313.jpg",
-    "at": 1796542071050
-  },
-  "https://www.cbsnews.com/video/marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii/": {
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/e42af271-0615-44ee-9f20-689d0ad91bc2/thumbnail/1200x630/befd23e5a628b12a3ef02a18c76b8362/cbsn-fusion-marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii-thumbnail.jpg",
-    "at": 1796542071115
-  },
-  "https://www.cnn.com/2026/12/05/world/cnn-hero-of-the-year-jaina-spagis-cats-of-san-bernardino-cnnheroes": {
-    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/2000570-1114-cc.jpg?c=16x9&q=w_800,c_fill",
-    "at": 1796542071255
-  },
-  "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/": {
-    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/02/fd2b24fd-2170-4814-82ad-d3358eb47fb1/thumbnail/1200x630/004eeb7c0e211b7967d132585ed521d1/kiplyn-davis-full.jpg",
-    "at": 1796542071293
-  },
-  "https://www.cbsnews.com/video/120526-48-hours-1-who-shot-mj-auman/": {
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/9d9866bf-c7c2-4098-837b-6667a51d116e/thumbnail/1200x630/8fdd387c02ad511f7c7cc8e2dc989c0d/auman-full.jpg",
-    "at": 1796542071434
-  },
-  "https://www.beritaharian.sg/ekonomi-kerja/khidmat-mudah-alih-standard-charted-kembali-pulih-perbankan-talian-masih-tergendala": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/d3ae33cb5d150198873ae3f0eb47e690eb2b39584ad380a67e87471cbd9ffb13?t=og",
-    "at": 1796542072185
-  },
-  "https://www.beritaharian.sg/singapura/kesihatan/rahayu-ekosistem-sokongan-diperlukan-bagi-mereka-yang-mahu-dapatkan-rawatan-kesuburan": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/b82005a87cc4173e2f5db84f2880112fb7fc922611a2d9bed34986d297fc54dc?t=og",
-    "at": 1796542072231
-  },
-  "https://www.beritaharian.sg/malaysia/3-guru-bocorkan-kertas-peperiksaan-spm-akan-didakwa-di-ipoh-7-disember": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/4f0c5788fb2ef796b773fee8326983fbfec4bd4ee3cc6d8b456852142d78af09?t=og",
-    "at": 1796542072289
-  },
-  "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad": {
-    "imageUrl": "https://images.euronews.com/articles/stories/10/02/23/96/1200x675_cmsv2_6b83294c-6d33-56d5-9c84-07f2debdfbca-10022396.jpg",
-    "at": 1796542072706
-  },
-  "https://www.jpost.com/opinion/article-916963": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/538722",
-    "at": 1796542073023
-  },
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749139",
-    "at": 1796542073084
-  },
-  "https://www.jpost.com/american-politics/article-917226": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749186",
-    "at": 1796542073188
-  },
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917224": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/746736",
-    "at": 1796542073318
-  },
-  "https://www.jpost.com/diaspora/antisemitism/article-917223": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/728138",
-    "at": 1796542073397
-  },
-  "https://www.jpost.com/israel-news/defense-news/article-917222": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742066",
-    "at": 1796542073489
-  },
-  "https://www.jpost.com/opinion/article-917212": {
-    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749099",
-    "at": 1796542073578
-  },
-  "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york": {
-    "imageUrl": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.32/79a5e65340c5dd2093693ff30d34c265c8ca2a7f15e0e1b6aeb3a502c1f42277",
-    "at": 1796542074713
-  },
-  "https://tass.com/world/2230259": {
-    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495415.jpg",
-    "at": 1796542076069
-  },
-  "https://tass.com/world/2230237": {
-    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495411.jpg",
-    "at": 1796543021930
-  },
-  "https://www.businesstimes.com.sg/singapore/anti-competition-cases-may-rise-stricter-enforcement-economic-pressure-and-new-tech-lawyers": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/9cc2dc3f5f7145ef82c67a0533dcb6c25adea90fdaeda205229d1a6f6d76a354?t=og&f=webp&w=240",
-    "at": 1796543022468
-  },
-  "https://www.businesstimes.com.sg/companies-markets/attika-all-link-ultragreen-ai-and-aem-directors-raise-stakes": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/210da3fa28a63f8a99f453b0859c54b48479323ebfbc3add670e16d03031e64f?t=og&f=webp&w=240",
-    "at": 1796543022645
-  },
-  "https://www.businesstimes.com.sg/opinion-features/comfortdelgro-sets-sights-major-overseas-transport-contracts-drive-growth": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/492cf0d165b40f981b8be8dcd0c5a6a8bfc795d7f549e775dfbee6f66fd54e60?t=og&f=webp&w=240",
-    "at": 1796543022821
-  },
-  "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/buying-nvidia-lunchtime-what-wall-streets-23-hour-trading-day-means-asia": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/0d5a188a01c97ea9d51c498ff2a87a0b6e18877c7735c96186c8edd42ac5c695?t=og&f=webp&w=240",
-    "at": 1796543022978
-  },
-  "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/lawyers-suing-nvidia-seize-gold-mine-ceo-jensen-huangs-us-senate-testimony": {
-    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/caf233361868384e647d12da147934c5a102d9c652accf440848f43e6e7bdf2d?t=og&f=webp&w=240",
-    "at": 1796543023735
-  },
-  "https://tass.com/politics/2230235": {
-    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261206/1495407.jpg",
-    "at": 1796543024946
-  },
-  "https://www.mmafighting.com/ufc/524805/ufc-saudi-arabia-post-fight-show-reaction-to-israel-adesanyas-fifth-straight-loss-ian-machado-garrys-big-finish": {
-    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308447242.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "at": 1796543025747
-  },
-  "https://www.goal.com/en/news/barcelona-star-fails-to-convince-flick-with-yamal-absent/blt0e87bbb4f59e0a7d": {
-    "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086387321/crop/MM5DGNJQGQ5DCOJXGE5G433XMU5DQMRUHI4TC===/imago-image.jpeg",
-    "at": 1796543026633
->>>>>>> Stashed changes
   }
 }

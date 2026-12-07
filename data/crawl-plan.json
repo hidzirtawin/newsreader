@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:26:20.974Z",
+  "updatedAt": "2026-12-07T12:31:40.443Z",
   "feeds": [
     {
       "id": "bbc-news",
@@ -4034,7 +4034,8 @@
       "googleNews": false,
       "timeOffsetHours": 0,
       "topics": [
-        "health"
+        "health",
+        "health-keto"
       ]
     },
     {
@@ -4046,7 +4047,8 @@
       "googleNews": false,
       "timeOffsetHours": 0,
       "topics": [
-        "health"
+        "health",
+        "health-keto"
       ]
     },
     {
@@ -4058,7 +4060,8 @@
       "googleNews": false,
       "timeOffsetHours": 0,
       "topics": [
-        "health"
+        "health",
+        "health-keto"
       ]
     },
     {
@@ -4070,7 +4073,8 @@
       "googleNews": false,
       "timeOffsetHours": 0,
       "topics": [
-        "health"
+        "health",
+        "health-keto"
       ]
     },
     {
@@ -4094,7 +4098,112 @@
       "googleNews": true,
       "timeOffsetHours": 0,
       "topics": [
-        "health"
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "ketogenic-diet-news",
+      "name": "Ketogenic Diet News",
+      "url": "https://news.google.com/rss/search?q=%22ketogenic+diet%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "keto-research-news",
+      "name": "Keto Research",
+      "url": "https://news.google.com/rss/search?q=%22ketogenic+diet%22+research+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "low-carb-news",
+      "name": "Low-Carb Diet News",
+      "url": "https://news.google.com/rss/search?q=%22low+carb%22+diet+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "calorie-counting-news",
+      "name": "Calorie Counting News",
+      "url": "https://news.google.com/rss/search?q=%22calorie+counting%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "calorie-deficit-news",
+      "name": "Calorie Deficit News",
+      "url": "https://news.google.com/rss/search?q=%22calorie+deficit%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "calorie-restriction-news",
+      "name": "Calorie Restriction Research",
+      "url": "https://news.google.com/rss/search?q=%22calorie+restriction%22+research+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "news.google.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "healthline-keto",
+      "name": "Healthline Keto",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com+keto+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "healthline.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
+      ]
+    },
+    {
+      "id": "medicalnews-keto",
+      "name": "Medical News Today Keto",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalnewstoday.com+keto+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+      "domain": "medicalnewstoday.com",
+      "video": false,
+      "googleNews": true,
+      "timeOffsetHours": 0,
+      "topics": [
+        "health",
+        "health-keto"
       ]
     },
     {
@@ -11014,6 +11123,14 @@
         "precision-nutrition",
         "weight-loss-news",
         "keto-news",
+        "ketogenic-diet-news",
+        "keto-research-news",
+        "low-carb-news",
+        "calorie-counting-news",
+        "calorie-deficit-news",
+        "calorie-restriction-news",
+        "healthline-keto",
+        "medicalnews-keto",
         "glp1-news",
         "obesity-news",
         "healthline-weight",
@@ -11948,6 +12065,34 @@
       "keywords": [],
       "limit": 0,
       "maxAgeHours": 24,
+      "video": false,
+      "allowVideo": false,
+      "country": false,
+      "magazine": false,
+      "briefing": false
+    },
+    {
+      "id": "health-keto",
+      "label": "KETO & CALORIES",
+      "title": "Keto & Calorie Counting",
+      "feeds": [
+        "keto-news",
+        "ketogenic-diet-news",
+        "keto-research-news",
+        "low-carb-news",
+        "calorie-counting-news",
+        "calorie-deficit-news",
+        "calorie-restriction-news",
+        "diet-doctor",
+        "perfect-keto",
+        "ruled-me",
+        "precision-nutrition",
+        "healthline-keto",
+        "medicalnews-keto"
+      ],
+      "keywords": [],
+      "limit": 0,
+      "maxAgeHours": 168,
       "video": false,
       "allowVideo": false,
       "country": false,
