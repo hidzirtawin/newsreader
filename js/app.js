@@ -3362,6 +3362,11 @@ function renderTopicsBar() {
     </select>
   </div>`;
   els.topicsBar.innerHTML = `${mobilePicker}<div class="nav-category-row" role="tablist" aria-label="Desk groups">${countryPill}${categoryPills}${morePill}</div><div class="nav-topic-row" aria-label="Desks">${topicPills}</div>`;
+  document.querySelectorAll('[data-quick-topic]').forEach((button) => {
+    const active = button.dataset.quickTopic === state.topicId;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
   if (!current) loadTopic(categoryTopics[0]?.id || 'top');
 }
 
@@ -7117,6 +7122,13 @@ document.addEventListener('touchend', (event) => {
   showToast(`${direction > 0 ? 'Next' : 'Previous'}: ${next.label}`, { duration: 1200 });
   loadTopic(next.id);
 }, { passive: false });
+
+document.querySelectorAll('[data-quick-topic]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const topic = button.dataset.quickTopic;
+    if (topic && getTopic(topic)) loadTopic(topic);
+  });
+});
 
 els.topicsBar.addEventListener('click', (event) => {
   const categoryBtn = event.target.closest('[data-nav-category]');
