@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:19:29.143Z",
+  "updatedAt": "2026-12-07T05:38:41.818Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2255,6 +2255,36 @@
       "id": "teacher-magazine-acer",
       "name": "Teacher Magazine (ACER)",
       "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:91962341/sounds.rss"
+    },
+    {
+      "id": "augustus-singapuricus",
+      "name": "Augustus Singapuricus",
+      "feedUrl": "https://rss.buzzsprout.com/2667690.rss"
+    },
+    {
+      "id": "mandela-lost-tapes",
+      "name": "Mandela: The Lost Tapes",
+      "feedUrl": "https://rss.art19.com/mandela-the-lost-tapes"
+    },
+    {
+      "id": "mandela-audio-history",
+      "name": "Mandela: An Audio History",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5dcefa8e-00a9-4595-8ce1-a4ab0080f142/f9572ea6-d7c8-46c9-b2de-aca700bc6af4/6715e30a-fc28-48c4-bdcc-aca700bd0307/podcast.rss"
+    },
+    {
+      "id": "churchill-finest-half-hour",
+      "name": "Churchill: The Finest Half Hour",
+      "feedUrl": "https://feeds.acast.com/public/shows/69206d2c087c4173ab6a8c1f"
+    },
+    {
+      "id": "end-of-the-beginning",
+      "name": "The End of the Beginning",
+      "feedUrl": "https://anchor.fm/s/10b202ae0/podcast/rss"
+    },
+    {
+      "id": "sinar-daily",
+      "name": "Sinar Daily Podcast",
+      "feedUrl": "https://feed.podbean.com/sinardaily/feed.xml"
     }
   ]
 }
