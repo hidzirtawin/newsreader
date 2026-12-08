@@ -2278,7 +2278,9 @@ function piperWebAudioProgress() {
 async function getPiperUrl(text, token) {
   if (state.readerSpeechVoice.startsWith('server:')) {
     const voice = state.readerSpeechVoice.slice(7);
-    return `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=${encodeURIComponent(state.piperRate || 1)}`;
+    // Generate at natural speed and let the audio element change pace, so
+    // changing the reader's speed never re-synthesises or doubles the rate.
+    return `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=1`;
   }
   const key = `${state.readerSpeechVoice}|${text}`;
   if (state.readerSpeechCache.has(key)) return state.readerSpeechCache.get(key);
