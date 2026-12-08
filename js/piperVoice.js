@@ -31,6 +31,24 @@ export function defaultPiperVoice() {
   }
 }
 
+/**
+ * Some browsers cannot hold the in-app neural voice in memory. iOS WebKit
+ * kills the page while the model loads, which looks like the app reloading
+ * before a single word is spoken. Low-memory Android devices can do the
+ * same. On those devices the built-in device voice is the safe default.
+ */
+export function preferDeviceVoice() {
+  try {
+    const ua = navigator.userAgent || '';
+    const touchMac = navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1;
+    if (/iPad|iPhone|iPod/i.test(ua) || touchMac) return true;
+    const memory = Number(navigator.deviceMemory);
+    return Number.isFinite(memory) && memory > 0 && memory <= 4;
+  } catch {
+    return false;
+  }
+}
+
 let modulePromise = null;
 let moduleRef = null;
 let session = null;
@@ -38,6 +56,10 @@ let sessionVoice = '';
 let sessionPromise = null;
 let inferenceChain = Promise.resolve();
 let statusHandler = null;
+let worker = null;
+let workerDisabled = false;
+let workerSeq = 0;
+const workerRequests = new Map();
 
 export function setPiperStatusHandler(handler) {
   statusHandler = typeof handler === 'function' ? handler : null;
@@ -45,6 +67,56 @@ export function setPiperStatusHandler(handler) {
 
 function status(message) {
   try { statusHandler?.(message); } catch { /* optional */ }
+}
+
+function failWorker(error) {
+  workerDisabled = true;
+  for (const pending of workerRequests.values()) pending.reject(error);
+  workerRequests.clear();
+  try { worker?.terminate(); } catch { /* already stopped */ }
+  worker = null;
+}
+
+function getWorker() {
+  if (workerDisabled || typeof Worker !== 'function') return null;
+  if (worker) return worker;
+  try {
+    worker = new Worker(new URL('./piperWorker.js', import.meta.url), { type: 'module' });
+    worker.onmessage = (event) => {
+      const data = event.data || {};
+      if (data.type === 'status') {
+        status(data.message);
+        return;
+      }
+      const pending = workerRequests.get(data.id);
+      if (!pending) return;
+      workerRequests.delete(data.id);
+      if (data.ok) pending.resolve(data.buffer ? new Blob([data.buffer], { type: 'audio/wav' }) : null);
+      else pending.reject(new Error(data.error || 'Piper worker failed'));
+    };
+    worker.onerror = () => failWorker(new Error('Piper worker crashed'));
+    worker.onmessageerror = () => failWorker(new Error('Piper worker message failed'));
+  } catch {
+    worker = null;
+  }
+  return worker;
+}
+
+function requestWorker(type, payload, timeoutMs = 120000) {
+  const instance = getWorker();
+  if (!instance) return Promise.reject(new Error('Piper worker unavailable'));
+  const id = ++workerSeq;
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      workerRequests.delete(id);
+      reject(new Error('Piper worker timed out'));
+    }, timeoutMs);
+    workerRequests.set(id, {
+      resolve: (value) => { clearTimeout(timer); resolve(value); },
+      reject: (error) => { clearTimeout(timer); reject(error); },
+    });
+    instance.postMessage({ id, type, ...payload });
+  });
 }
 
 export function piperVoiceFor(lang, voiceId = '') {
@@ -85,6 +157,11 @@ export function releasePiper() {
   session = null;
   sessionVoice = '';
   sessionPromise = null;
+  for (const pending of workerRequests.values()) pending.reject(new Error('Piper released'));
+  workerRequests.clear();
+  try { worker?.terminate(); } catch { /* already stopped */ }
+  worker = null;
+  workerDisabled = false;
 }
 
 async function getSession(voice) {
@@ -111,8 +188,13 @@ async function getSession(voice) {
 }
 
 export async function warmPiper(lang, voiceId = '') {
+  const voice = piperVoiceFor(lang, voiceId);
   try {
-    await getSession(piperVoiceFor(lang, voiceId));
+    if (getWorker()) {
+      await requestWorker('warm', { voice });
+      return true;
+    }
+    await getSession(voice);
     return true;
   } catch {
     return false;
@@ -125,6 +207,7 @@ export async function piperWav(text, voice) {
   // Piper uses one ONNX session; run one inference at a time so playback
   // prefetching cannot collide with the current sentence.
   const run = inferenceChain.then(async () => {
+    if (getWorker()) return requestWorker('synthesize', { text: clean, voice });
     const voiceSession = await getSession(voice);
     status('Synthesising');
     return voiceSession.predict(clean);
