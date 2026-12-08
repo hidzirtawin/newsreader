@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:43:44.119Z",
+  "updatedAt": "2026-12-08T10:47:14.212Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2485,6 +2485,51 @@
       "id": "dr-layne-norton-podcast",
       "name": "The Dr. Layne Norton Podcast",
       "feedUrl": "https://feeds.captivate.fm/the-dr-layne-norton-podcast/"
+    },
+    {
+      "id": "craftcast-freemasons",
+      "name": "Craftcast: The Freemasons Podcast",
+      "feedUrl": "https://feeds.captivate.fm/craftcast/"
+    },
+    {
+      "id": "masonic-roundtable",
+      "name": "The Masonic Roundtable",
+      "feedUrl": "https://themasonicroundtable.libsyn.com/rss"
+    },
+    {
+      "id": "whence-came-you",
+      "name": "Whence Came You?",
+      "feedUrl": "https://rss.libsyn.com/shows/32703/destinations/72040.xml"
+    },
+    {
+      "id": "beyond-the-door-freemasonry",
+      "name": "Beyond the Door: Exploring the Light of Freemasonry",
+      "feedUrl": "https://rss.buzzsprout.com/2516210.rss"
+    },
+    {
+      "id": "stuff-they-dont-want-you-to-know",
+      "name": "Stuff They Don’t Want You To Know",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2e824128-fbd5-4c9e-9a57-ae2f0056b0c4/66d98a23-900c-44b0-a40b-ae2f0056b0db/podcast.rss"
+    },
+    {
+      "id": "qaa-podcast",
+      "name": "QAA Podcast",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:492135420/sounds.rss"
+    },
+    {
+      "id": "knowledge-fight",
+      "name": "Knowledge Fight",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/79e9a3f8-e7fd-4b7b-ad5c-b4ba0139f9ae/f77d6679-1ed3-45cd-8f12-b4d50146a1e3/podcast.rss"
+    },
+    {
+      "id": "historys-greatest-conspiracy-theories",
+      "name": "History’s Greatest Conspiracy Theories",
+      "feedUrl": "https://feeds.megaphone.fm/GLT4527626718"
+    },
+    {
+      "id": "conspiracy-skeptic",
+      "name": "The Conspiracy Skeptic",
+      "feedUrl": "https://yrad.com/cs/feed.xml"
     }
   ]
 }
