@@ -2588,7 +2588,7 @@ function startMobileListening(article) {
   updateListeningMediaSession();
   const spoken = readerSpeechText().replace(/\s+/g, ' ').trim();
   const lead = String(article?.title || 'Reading article').trim();
-  if (spoken.length >= 200) {
+  if (state.readerReady && spoken.length >= 200) {
     speakMobileBrowserText(`${lead}. ${spoken}`, state.readerSpeechToken);
     return true;
   }
@@ -2607,7 +2607,7 @@ function startMobileListening(article) {
   utterance.onend = () => {
     if (!state.listeningActive) return;
     state.listenReadyPending = false;
-    startReaderSpeech({ allowSummary: true, keepEngine: true });
+    startReaderSpeech({ allowSummary: state.readerReady, keepEngine: true });
   };
   utterance.onerror = () => {
     if (state.listeningActive) usePiperFallback('Device voice stopped. Trying the in-app voice.');
@@ -2685,7 +2685,7 @@ function usePiperFallback(message) {
   unlockPiperAudio();
   setListenKicker('In-app voice');
   showToast(message || 'Device voice is unavailable. Trying the in-app voice.');
-  startReaderSpeech({ allowSummary: true });
+  startReaderSpeech({ allowSummary: state.readerReady });
   return true;
 }
 
@@ -2702,7 +2702,7 @@ function finishBrowserPrelude(token) {
   state.listenReadyPending = false;
   // Do not cancel. The headline utterance has ended; continuing from its
   // onend keeps the speech session alive on iOS.
-  startReaderSpeech({ allowSummary: true, keepEngine: true });
+  startReaderSpeech({ allowSummary: state.readerReady, keepEngine: true });
 }
 
 function startBrowserPrelude(article) {
