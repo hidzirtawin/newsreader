@@ -222,6 +222,10 @@ const els = {
   readerBackBtn: $('#readerBackBtn'),
   readerCloseBtn: $('#readerCloseBtn'),
   readerListenBtn: $('#readerListenBtn'),
+  readerChapterNav: $('#readerChapterNav'),
+  readerChapterSelect: $('#readerChapterSelect'),
+  readerPrevChapter: $('#readerPrevChapter'),
+  readerNextChapter: $('#readerNextChapter'),
   readerTypeBtn: $('#readerTypeBtn'),
   readerTypePanel: $('#readerTypePanel'),
   readerFontSize: $('#readerFontSize'),
@@ -327,6 +331,9 @@ const state = {
   listenMode: '',
   libraryQuery: '',
   libraryCollection: 'all',
+  readerChapters: [],
+  readerChapterIndex: 0,
+  readerLibraryDoc: null,
   podcastEpisodes: [],
   podcastEpisodeMap: {},
   podcastUpdatedMap: {},
@@ -3005,10 +3012,53 @@ setPiperStatusHandler((message) => {
   }
 });
 
+function renderLibraryChapter(doc, index = 0) {
+  const chapters = Array.isArray(doc?.chapters) && doc.chapters.length
+    ? doc.chapters
+    : [{ title: 'Full book', text: doc?.text || '' }];
+  const current = Math.max(0, Math.min(chapters.length - 1, Number(index) || 0));
+  const chapter = chapters[current];
+  state.readerLibraryDoc = doc;
+  state.readerChapters = chapters;
+  state.readerChapterIndex = current;
+  els.readerTitle.textContent = doc.title || 'My library';
+  els.readerKicker.textContent = 'MY LIBRARY';
+  els.readerMeta.textContent = [doc.author, chapter.title].filter(Boolean).join(' · ');
+  els.readerToolbarState.textContent = chapters.length > 1
+    ? `Chapter ${current + 1} of ${chapters.length}`
+    : 'My library';
+  els.readerBody.innerHTML = textToParagraphs(chapter.text);
+  state.readerSpeechText = chapter.text;
+  state.readerHasFullText = true;
+  els.readerFallback.hidden = true;
+  els.readerNotice.hidden = true;
+  els.readerStatus.hidden = true;
+  if (els.readerChapterNav) {
+    els.readerChapterNav.hidden = chapters.length <= 1;
+    if (els.readerChapterSelect) {
+      els.readerChapterSelect.innerHTML = chapters.map((item, chapterIndex) => `<option value="${chapterIndex}"${chapterIndex === current ? ' selected' : ''}>${esc(item.title)}</option>`).join('');
+    }
+  }
+  if (els.readerPrevChapter) els.readerPrevChapter.disabled = current <= 0;
+  if (els.readerNextChapter) els.readerNextChapter.disabled = current >= chapters.length - 1;
+  state.readerReady = true;
+  markReaderReady();
+}
+
+async function persistLibraryChapter(index) {
+  if (!state.readerLibraryDoc) return;
+  const next = { ...state.readerLibraryDoc, chapterIndex: Number(index) || 0 };
+  state.readerLibraryDoc = next;
+  try { await putDocument(next); } catch { /* progress is best effort */ }
+}
+
 async function loadReaderContent(article, { archiveOnly = false } = {}) {
   const token = ++state.readerToken;
   const resolved = resolveReaderArticle(article);
   state.readerArticle = resolved;
+  state.readerChapters = [];
+  state.readerLibraryDoc = null;
+  if (els.readerChapterNav) els.readerChapterNav.hidden = true;
   recordReadingHistory(resolved);
   setReaderHeader(resolved);
 
@@ -3022,21 +3072,7 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
     try {
       const doc = await getDocument(resolved.libraryId);
       if (!doc) throw new Error('This document is no longer in your library.');
-      const extraction = {
-        title: doc.title,
-        byline: doc.author || '',
-        siteName: 'My library',
-        publishedTime: new Date(doc.createdAt || Date.now()).toISOString(),
-        image: '',
-        content: textToParagraphs(doc.text),
-        textContent: doc.text,
-        textLength: doc.text.length,
-        kind: 'library',
-        url: '',
-      };
-      renderReaderExtraction(extraction, resolved, { usable: true, good: true, blocked: false, length: doc.text.length });
-      els.readerToolbarState.textContent = 'My library';
-      els.readerNotice.hidden = true;
+      renderLibraryChapter(doc, Number(doc.chapterIndex) || 0);
       return;
     } catch (error) {
       renderReaderFallback({ ...resolved, summary: error?.message || '' }, null, { checking: false });
@@ -8613,6 +8649,29 @@ window.addEventListener('appinstalled', () => {
 
 els.readerBackBtn.addEventListener('click', readerBack);
 els.readerCloseBtn.addEventListener('click', closeReader);
+
+els.readerChapterSelect?.addEventListener('change', (event) => {
+  if (state.listeningActive) stopReaderSpeech();
+  const index = Number(event.target.value) || 0;
+  renderLibraryChapter(state.readerLibraryDoc, index);
+  persistLibraryChapter(index);
+});
+
+els.readerPrevChapter?.addEventListener('click', () => {
+  if (!state.readerChapters.length) return;
+  const index = Math.max(0, state.readerChapterIndex - 1);
+  if (state.listeningActive) stopReaderSpeech();
+  renderLibraryChapter(state.readerLibraryDoc, index);
+  persistLibraryChapter(index);
+});
+
+els.readerNextChapter?.addEventListener('click', () => {
+  if (!state.readerChapters.length) return;
+  const index = Math.min(state.readerChapters.length - 1, state.readerChapterIndex + 1);
+  if (state.listeningActive) stopReaderSpeech();
+  renderLibraryChapter(state.readerLibraryDoc, index);
+  persistLibraryChapter(index);
+});
 
 els.readerTypeBtn?.addEventListener('click', () => {
   const panel = els.readerTypePanel;

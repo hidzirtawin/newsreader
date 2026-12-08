@@ -5513,6 +5513,44 @@ body.has-audio-dock .reader-scroll {
   line-height: 1.45;
 }
 
+.reader-chapter-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-subtle);
+}
+
+.reader-chapter-select {
+  min-width: 0;
+  flex: 1;
+  padding: 7px 9px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.reader-chapter-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.reader-chapter-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
 .reader-body {
   font-family: var(--font-serif);
   font-size: var(--reader-font-size, 1.07rem);

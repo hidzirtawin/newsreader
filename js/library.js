@@ -123,9 +123,14 @@ async function parsePdf(file) {
       pageText += item.str || '';
       pageText += item.hasEOL ? '\n' : ' ';
     }
-    pages.push(pageText.trim());
+    const cleaned = pageText
+      .split('\n')
+      .filter((line) => !/^\s*(?:-?\s*\d{1,4}\s*-?|p\.?\s*\d+|pp\.\s*\d+)\s*$/i.test(line.trim()))
+      .join('\n')
+      .trim();
+    if (cleaned) pages.push(cleaned);
   }
-  return pages.filter(Boolean).join('\n\n');
+  return pages.join('\n\n');
 }
 
 async function parseEpub(file) {
@@ -150,15 +155,56 @@ async function parseEpub(file) {
     .map((item) => manifest.get(item.getAttribute('idref')))
     .filter(Boolean);
   const chapters = [];
-  for (const href of spine) {
+  for (let index = 0; index < spine.length; index += 1) {
+    const href = spine[index];
     const path = decodeURIComponent(`${base}${href}`).replace(/^\.\//, '');
     const entry = zip.file(path) || zip.file(path.replace(/#.*$/, ''));
     if (!entry) continue;
     const html = await entry.async('text');
     const text = htmlToText(html);
-    if (text) chapters.push(text);
+    if (!text) continue;
+    let heading = '';
+    try {
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      heading = doc.querySelector('h1, h2, h3, title')?.textContent?.replace(/\s+/g, ' ').trim() || '';
+    } catch { /* use a numbered section */ }
+    chapters.push({ title: heading || `Section ${index + 1}`, text });
   }
-  return { text: chapters.join('\n\n'), title, author };
+  return {
+    text: chapters.map((chapter) => chapter.text).join('\n\n'),
+    chapters: chapters.length > 1 ? chapters : undefined,
+    title,
+    author,
+  };
+}
+
+const CHAPTER_LINE = /^(?:chapter|part|book|volume|section|act|scene)\s+(?:[ivxlcdm]+|\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b[^\n]{0,100}$/i;
+const SPECIAL_LINE = /^(?:prologue|epilogue|introduction|foreword|preface|afterword|appendix|conclusion)\b[^\n]{0,80}$/i;
+
+function detectChapters(text) {
+  const source = cleanText(text);
+  const lines = source.split('\n');
+  const marks = [];
+  for (let index = 0; index < lines.length; index += 1) {
+    const line = lines[index].trim();
+    if (!line || line.length > 120) continue;
+    if (!CHAPTER_LINE.test(line) && !SPECIAL_LINE.test(line)) continue;
+    if (index > 0 && lines[index - 1].trim()) continue;
+    marks.push({ index, title: line.replace(/\s+/g, ' ') });
+  }
+  if (marks.length < 2) return [{ title: 'Full book', text: source }];
+  const chapters = [];
+  if (marks[0].index > 0) {
+    const opening = lines.slice(0, marks[0].index).join('\n').trim();
+    if (opening.length > 500) chapters.push({ title: 'Opening', text: opening });
+  }
+  for (let i = 0; i < marks.length; i += 1) {
+    const start = marks[i].index + 1;
+    const end = i + 1 < marks.length ? marks[i + 1].index : lines.length;
+    const body = lines.slice(start, end).join('\n').trim();
+    if (body.length > 250) chapters.push({ title: marks[i].title, text: body });
+  }
+  return chapters.length >= 2 ? chapters : [{ title: 'Full book', text: source }];
 }
 
 export async function parseFile(file) {
@@ -166,22 +212,24 @@ export async function parseFile(file) {
   const extension = (name.split('.').pop() || '').toLowerCase();
   if (['txt', 'text', 'md', 'markdown'].includes(extension)) {
     const text = cleanText(await file.text());
-    return { title: titleFromFile(name), text, kind: extension === 'md' || extension === 'markdown' ? 'Markdown' : 'Text' };
+    return { title: titleFromFile(name), text, chapters: detectChapters(text), kind: extension === 'md' || extension === 'markdown' ? 'Markdown' : 'Text' };
   }
   if (['html', 'htm', 'xhtml'].includes(extension)) {
     const text = cleanText(htmlToText(await file.text()));
-    return { title: titleFromFile(name), text, kind: 'Web page' };
+    return { title: titleFromFile(name), text, chapters: detectChapters(text), kind: 'Web page' };
   }
   if (extension === 'pdf') {
     const text = cleanText(await parsePdf(file));
-    return { title: titleFromFile(name), text, kind: 'PDF' };
+    return { title: titleFromFile(name), text, chapters: detectChapters(text), kind: 'PDF' };
   }
   if (extension === 'epub') {
     const parsed = await parseEpub(file);
+    const text = cleanText(parsed.text);
     return {
       title: parsed.title || titleFromFile(name),
       author: parsed.author || '',
-      text: cleanText(parsed.text),
+      text,
+      chapters: parsed.chapters || detectChapters(text),
       kind: 'EPUB',
     };
   }
@@ -196,6 +244,8 @@ export async function importFile(file) {
     title: parsed.title,
     author: parsed.author || '',
     text: parsed.text,
+    chapters: Array.isArray(parsed.chapters) ? parsed.chapters.map((chapter) => ({ title: chapter.title, text: chapter.text })) : [],
+    chapterIndex: 0,
     kind: parsed.kind,
     size: file.size || 0,
     chars: parsed.text.length,

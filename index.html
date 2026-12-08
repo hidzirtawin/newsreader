@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=236">
+  <link rel="stylesheet" href="./css/styles.css?v=237">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -701,6 +701,12 @@
         <h1 id="readerTitle" class="reader-title"></h1>
         <p id="readerMeta" class="reader-meta"></p>
         <div id="readerNotice" class="reader-notice" hidden></div>
+        <nav id="readerChapterNav" class="reader-chapter-nav" aria-label="Book chapters" hidden>
+          <button id="readerPrevChapter" class="reader-chapter-btn" type="button" aria-label="Previous chapter">‹</button>
+          <label class="visually-hidden" for="readerChapterSelect">Choose chapter</label>
+          <select id="readerChapterSelect" class="reader-chapter-select"></select>
+          <button id="readerNextChapter" class="reader-chapter-btn" type="button" aria-label="Next chapter">›</button>
+        </nav>
         <div id="readerStatus" class="reader-status" role="status" aria-live="polite" hidden></div>
         <div id="readerBody" class="reader-body"></div>
         <div id="readerFallback" class="reader-fallback" hidden>
