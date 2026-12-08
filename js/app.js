@@ -3519,6 +3519,7 @@ function libraryItemMeta(doc) {
 async function renderLibraryList() {
   const list = document.getElementById('libraryList');
   if (!list) return;
+  renderReadingRoom();
   try {
     const allItems = await listDocuments();
     const query = String(state.libraryQuery || '').trim().toLowerCase();
