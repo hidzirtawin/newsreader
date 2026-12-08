@@ -326,6 +326,7 @@ const state = {
   toastHideTimer: null,
   listenMode: '',
   libraryQuery: '',
+  libraryCollection: 'all',
   podcastEpisodes: [],
   podcastEpisodeMap: {},
   podcastUpdatedMap: {},
@@ -2975,6 +2976,7 @@ async function loadReaderContent(article, { archiveOnly = false } = {}) {
   const token = ++state.readerToken;
   const resolved = resolveReaderArticle(article);
   state.readerArticle = resolved;
+  recordReadingHistory(resolved);
   setReaderHeader(resolved);
 
   if (!resolved.libraryId) {
@@ -3248,10 +3250,14 @@ async function saveReaderArticle() {
     size: 0,
     chars: text.length,
     source: article.url || '',
+    collections: [],
     createdAt: Date.now(),
   };
   try {
     await putDocument(doc);
+    const stats = readReadingStats();
+    stats.saved += 1;
+    writeReadingStats(stats);
     showToast('Saved to My library');
   } catch {
     showToast('Could not save this article.');
@@ -3280,6 +3286,214 @@ async function copyReaderArticle() {
   }
 }
 
+/* Reading room: history, streaks, reminders and collections             */
+/* ------------------------------------------------------------------ */
+
+const READING_HISTORY_KEY = 'newsreader_reading_history_v1';
+const READING_STATS_KEY = 'newsreader_reading_stats_v1';
+const READING_REMINDER_KEY = 'newsreader_reading_reminder_v1';
+
+function localDateKey(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+function readReadingHistory() {
+  try {
+    const value = JSON.parse(safeGet(READING_HISTORY_KEY) || '[]');
+    return Array.isArray(value) ? value : [];
+  } catch { return []; }
+}
+
+function readReadingStats() {
+  try {
+    const value = JSON.parse(safeGet(READING_STATS_KEY) || '{}');
+    return {
+      days: Array.isArray(value.days) ? value.days.slice(-400) : [],
+      articlesOpened: Number(value.articlesOpened) || 0,
+      saved: Number(value.saved) || 0,
+      shared: Number(value.shared) || 0,
+      lastReadAt: Number(value.lastReadAt) || 0,
+    };
+  } catch { return { days: [], articlesOpened: 0, saved: 0, shared: 0, lastReadAt: 0 }; }
+}
+
+function writeReadingStats(stats) {
+  safeSet(READING_STATS_KEY, JSON.stringify(stats));
+}
+
+function readingStreak(days = readReadingStats().days) {
+  const seen = new Set(days);
+  let streak = 0;
+  const cursor = new Date();
+  while (seen.has(localDateKey(cursor))) {
+    streak += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return streak;
+}
+
+function recordReadingHistory(article) {
+  if (!article?.title) return;
+  const entry = {
+    id: article.id || article.url || article.title,
+    title: article.title,
+    source: article.source || article.siteName || '',
+    url: article.url || '',
+    domain: article.domain || '',
+    summary: article.summary || '',
+    imageUrl: article.imageUrl || '',
+    openedAt: Date.now(),
+  };
+  const history = readReadingHistory().filter((item) => item.id !== entry.id && (!entry.url || item.url !== entry.url));
+  history.unshift(entry);
+  safeSet(READING_HISTORY_KEY, JSON.stringify(history.slice(0, 40)));
+  const stats = readReadingStats();
+  const today = localDateKey();
+  if (!stats.days.includes(today)) stats.days.push(today);
+  stats.days = stats.days.slice(-400);
+  stats.articlesOpened += 1;
+  stats.lastReadAt = Date.now();
+  writeReadingStats(stats);
+}
+
+function readingAchievements(stats) {
+  const list = [];
+  if (stats.articlesOpened >= 1) list.push('First read');
+  if (stats.articlesOpened >= 10) list.push('Curious reader');
+  if (stats.articlesOpened >= 50) list.push('Deep diver');
+  if (stats.articlesOpened >= 100) list.push('Archive explorer');
+  if (readingStreak(stats.days) >= 3) list.push('Three-day streak');
+  if (stats.saved >= 1) list.push('Collector');
+  return list;
+}
+
+function renderReadingRoom() {
+  const statsEl = document.getElementById('readingStats');
+  const historyEl = document.getElementById('readingHistoryList');
+  if (!statsEl || !historyEl) return;
+  const stats = readReadingStats();
+  const streak = readingStreak(stats.days);
+  const achievements = readingAchievements(stats);
+  statsEl.textContent = `${streak ? `${streak}-day streak · ` : ''}${stats.articlesOpened} articles opened · ${stats.saved} saved${achievements.length ? ` · ${achievements.join(' · ')}` : ''}`;
+  const history = readReadingHistory();
+  historyEl.innerHTML = history.length
+    ? history.slice(0, 12).map((item, index) => `<div class="reading-history-item">
+        <div class="library-item-body">
+          <span class="reading-history-title">${esc(item.title)}</span>
+          <span class="reading-history-meta">${esc(item.source || item.domain || 'Article')} · ${esc(formatRelativeTime(item.openedAt))}</span>
+        </div>
+        <button type="button" class="library-open-btn" data-history-open="${index}">Open</button>
+      </div>`).join('')
+    : '<p class="library-empty">Stories you open will appear here.</p>';
+  const reminder = readReadingReminder();
+  const enabled = document.getElementById('readingReminderEnabled');
+  const time = document.getElementById('readingReminderTime');
+  if (enabled) enabled.checked = Boolean(reminder.enabled);
+  if (time) time.value = reminder.time || '20:00';
+}
+
+function readReadingReminder() {
+  try {
+    const value = JSON.parse(safeGet(READING_REMINDER_KEY) || '{}');
+    return {
+      enabled: Boolean(value.enabled),
+      time: /^\d{2}:\d{2}$/.test(value.time || '') ? value.time : '20:00',
+      lastShown: value.lastShown || '',
+    };
+  } catch { return { enabled: false, time: '20:00', lastShown: '' }; }
+}
+
+function writeReadingReminder(patch) {
+  const next = { ...readReadingReminder(), ...patch };
+  safeSet(READING_REMINDER_KEY, JSON.stringify(next));
+  return next;
+}
+
+function checkReadingReminder() {
+  const reminder = readReadingReminder();
+  if (!reminder.enabled || state.readerOpen || state.listeningActive || state.videoOpen) return;
+  const now = new Date();
+  const today = localDateKey(now);
+  if (reminder.lastShown === today) return;
+  const [hours, minutes] = reminder.time.split(':').map(Number);
+  const due = new Date(now);
+  due.setHours(hours, minutes, 0, 0);
+  if (now < due) return;
+  writeReadingReminder({ lastShown: today });
+  if ('Notification' in window && Notification.permission === 'granted') {
+    try {
+      new Notification('Tawin Newsreader', { body: 'A quiet moment for your saved stories.', icon: './icons/icon-192.png' });
+      return;
+    } catch { /* fall back to a toast */ }
+  }
+  showToast('Reading reminder: your saved stories are waiting.');
+}
+
+async function setLibraryCollection(id, name) {
+  const doc = await getDocument(id);
+  if (!doc) return;
+  doc.collections = name
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean)
+    .slice(0, 8);
+  await putDocument(doc);
+  await renderLibraryList();
+}
+
+async function backupLibrary() {
+  const docs = [];
+  for (const meta of await listDocuments()) {
+    const doc = await getDocument(meta.id);
+    if (doc) docs.push(doc);
+  }
+  const payload = {
+    ...exportSettings(),
+    version: 2,
+    library: docs,
+    readingHistory: readReadingHistory(),
+    readingStats: readReadingStats(),
+    readingReminder: readReadingReminder(),
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'newsreader-backup.json';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  showToast('Backup exported.');
+}
+
+async function restoreLibraryBackup(file) {
+  let data = null;
+  try { data = JSON.parse(await file.text()); } catch { throw new Error('That backup is not valid JSON.'); }
+  if (!data || data.app !== 'Newsreader') throw new Error('That is not a Tawin Newsreader backup.');
+  if (data.settings && typeof data.settings === 'object') saveSettings(data.settings);
+  for (const [domain, rule] of Object.entries(data.domainRules || {})) {
+    if (rule?.strategy) setDomainRule(domain, rule);
+  }
+  for (const feed of data.customFeeds || []) {
+    if (feed?.name && feed?.url) addCustomFeed({ name: feed.name, url: feed.url });
+  }
+  for (const topic of data.customTopics || []) {
+    if (topic?.label) addCustomTopic({ label: topic.label, title: topic.title, keywords: topic.keywords, feeds: topic.feeds });
+  }
+  for (const doc of data.library || []) {
+    if (doc?.id && doc?.text) await putDocument(doc);
+  }
+  if (Array.isArray(data.readingHistory)) safeSet(READING_HISTORY_KEY, JSON.stringify(data.readingHistory));
+  if (data.readingStats) safeSet(READING_STATS_KEY, JSON.stringify(data.readingStats));
+  if (data.readingReminder) safeSet(READING_REMINDER_KEY, JSON.stringify(data.readingReminder));
+  showToast('Backup restored. Reloading…');
+  setTimeout(() => location.reload(), 700);
+}
+
 /* My library                                                          */
 /* ------------------------------------------------------------------ */
 
@@ -3297,7 +3511,8 @@ function libraryStatus(message, isError = false) {
 function libraryItemMeta(doc) {
   const words = Math.max(1, Math.round((doc.chars || 0) / 5.5));
   const date = doc.createdAt ? new Date(doc.createdAt).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-  return [doc.kind, `${words.toLocaleString()} words`, date].filter(Boolean).join(' · ');
+  const collections = Array.isArray(doc.collections) && doc.collections.length ? `Collection: ${doc.collections.join(', ')}` : '';
+  return [doc.kind, `${words.toLocaleString()} words`, date, collections].filter(Boolean).join(' · ');
 }
 
 async function renderLibraryList() {
@@ -3306,12 +3521,20 @@ async function renderLibraryList() {
   try {
     const allItems = await listDocuments();
     const query = String(state.libraryQuery || '').trim().toLowerCase();
-    const items = query
-      ? allItems.filter((doc) => `${doc.title} ${doc.author} ${doc.source} ${doc.kind}`.toLowerCase().includes(query))
-      : allItems;
+    const allCollections = [...new Set(allItems.flatMap((doc) => Array.isArray(doc.collections) ? doc.collections : []))].sort();
+    if (state.libraryCollection !== 'all' && !allCollections.includes(state.libraryCollection)) state.libraryCollection = 'all';
+    const collectionSelect = document.getElementById('libraryCollectionSelect');
+    if (collectionSelect) {
+      collectionSelect.innerHTML = `<option value="all">All saved stories</option>${allCollections.map((name) => `<option value="${esc(name)}"${name === state.libraryCollection ? ' selected' : ''}>${esc(name)}</option>`).join('')}`;
+    }
+    const items = allItems.filter((doc) => {
+      if (state.libraryCollection !== 'all' && !(Array.isArray(doc.collections) && doc.collections.includes(state.libraryCollection))) return false;
+      if (!query) return true;
+      return `${doc.title} ${doc.author} ${doc.source} ${doc.kind} ${(doc.collections || []).join(' ')}`.toLowerCase().includes(query);
+    });
     if (!items.length) {
-      list.innerHTML = query
-        ? '<p class="library-empty">No saved stories match that search.</p>'
+      list.innerHTML = (query || state.libraryCollection !== 'all')
+        ? '<p class="library-empty">No saved stories match that filter.</p>'
         : '<p class="library-empty">Nothing saved yet. Upload a book or paste an article link above.</p>';
       return;
     }
@@ -3321,6 +3544,7 @@ async function renderLibraryList() {
         <span class="library-item-meta">${esc(libraryItemMeta(doc))}</span>
       </div>
       <div class="library-item-actions">
+        <button class="library-collect-btn" type="button" data-library-collect="${esc(doc.id)}">Collect</button>
         <button class="library-open-btn" type="button" data-library-open="${esc(doc.id)}">Read</button>
         <button class="library-delete-btn" type="button" data-library-delete="${esc(doc.id)}" aria-label="Delete ${esc(doc.title)}">Delete</button>
       </div>
@@ -3328,6 +3552,7 @@ async function renderLibraryList() {
   } catch (error) {
     list.innerHTML = `<p class="library-empty">${esc(error?.message || 'Library storage is unavailable.')}</p>`;
   }
+  renderReadingRoom();
 }
 
 async function openLibraryModal() {
@@ -8420,11 +8645,70 @@ document.getElementById('libraryList')?.addEventListener('click', async (event) 
     openLibraryDocument(open.dataset.libraryOpen);
     return;
   }
+  const collect = event.target.closest('[data-library-collect]');
+  if (collect) {
+    const doc = await getDocument(collect.dataset.libraryCollect);
+    if (!doc) return;
+    const current = Array.isArray(doc.collections) ? doc.collections.join(', ') : '';
+    const name = window.prompt('Collection name (separate multiple with commas):', current);
+    if (name !== null) await setLibraryCollection(doc.id, name);
+    return;
+  }
   const remove = event.target.closest('[data-library-delete]');
   if (!remove) return;
   await deleteDocument(remove.dataset.libraryDelete);
   if (state.readerArticle?.libraryId === remove.dataset.libraryDelete) closeReader();
   await renderLibraryList();
+});
+
+document.getElementById('libraryCollectionSelect')?.addEventListener('change', (event) => {
+  state.libraryCollection = event.target.value || 'all';
+  renderLibraryList();
+});
+
+document.getElementById('readingHistoryList')?.addEventListener('click', (event) => {
+  const button = event.target.closest('[data-history-open]');
+  if (!button) return;
+  const entry = readReadingHistory()[Number(button.dataset.historyOpen)];
+  if (!entry) return;
+  closeModal(libraryModal());
+  openReader(entry);
+});
+
+document.getElementById('clearReadingHistoryBtn')?.addEventListener('click', () => {
+  if (!window.confirm('Clear your recent reading history?')) return;
+  safeSet(READING_HISTORY_KEY, '[]');
+  renderReadingRoom();
+});
+
+document.getElementById('readingReminderEnabled')?.addEventListener('change', async (event) => {
+  if (event.target.checked && 'Notification' in window && Notification.permission === 'default') {
+    try { await Notification.requestPermission(); } catch { /* toast fallback */ }
+  }
+  writeReadingReminder({ enabled: event.target.checked });
+});
+
+document.getElementById('readingReminderTime')?.addEventListener('change', (event) => {
+  writeReadingReminder({ time: event.target.value || '20:00', lastShown: '' });
+});
+
+document.getElementById('libraryBackupBtn')?.addEventListener('click', () => {
+  backupLibrary().catch(() => showToast('Could not create the backup.'));
+});
+
+document.getElementById('libraryRestoreBtn')?.addEventListener('click', () => {
+  document.getElementById('libraryRestoreInput')?.click();
+});
+
+document.getElementById('libraryRestoreInput')?.addEventListener('change', async (event) => {
+  const file = event.target.files?.[0];
+  event.target.value = '';
+  if (!file) return;
+  try {
+    await restoreLibraryBackup(file);
+  } catch (error) {
+    showToast(error?.message || 'Could not restore that backup.');
+  }
 });
 
 els.readerShareBtn?.addEventListener('click', openShare);
@@ -8782,6 +9066,9 @@ function boot() {
   } else {
     renderFeed();
   }
+
+  checkReadingReminder();
+  setInterval(checkReadingReminder, 60000);
 
   setInterval(() => {
     if (state.listenMode || state.sourceView) return;

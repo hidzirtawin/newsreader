@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=232">
+  <link rel="stylesheet" href="./css/styles.css?v=233">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -351,6 +351,19 @@
       </div>
       <div class="modal-body">
         <p class="modal-intro">Import a book or document, or save an article to read and listen offline. Files stay on this device.</p>
+        <section class="reading-room" aria-label="Reading room">
+          <div id="readingStats" class="reading-stats"></div>
+          <div class="reading-room-head">
+            <h3>Recent reads</h3>
+            <button id="clearReadingHistoryBtn" class="btn-icon btn-danger" type="button">Clear</button>
+          </div>
+          <div id="readingHistoryList" class="reading-history-list"></div>
+          <label class="reading-reminder-row">
+            <input id="readingReminderEnabled" type="checkbox">
+            <span>Daily reading reminder</span>
+            <input id="readingReminderTime" type="time" value="20:00">
+          </label>
+        </section>
         <div class="library-import-row">
           <input id="libraryFileInput" type="file" accept=".txt,.md,.markdown,.html,.htm,.pdf,.epub" multiple hidden>
           <button id="libraryPickBtn" class="form-btn" type="button">Upload file</button>
@@ -364,9 +377,18 @@
         <p id="libraryStatus" class="library-status" role="status" aria-live="polite"></p>
         <label class="visually-hidden" for="librarySearchInput">Search saved stories</label>
         <input id="librarySearchInput" class="form-input library-search-input" type="search" placeholder="Search saved stories…" autocomplete="off">
+        <div class="library-filter-row">
+          <label class="visually-hidden" for="libraryCollectionSelect">Filter by collection</label>
+          <select id="libraryCollectionSelect" class="form-input"></select>
+        </div>
         <div id="libraryList" class="library-list"></div>
       </div>
       <div class="modal-footer">
+        <div class="modal-footer-left">
+          <button id="libraryBackupBtn" class="btn-icon" type="button">Backup</button>
+          <button id="libraryRestoreBtn" class="btn-icon" type="button">Restore</button>
+          <input id="libraryRestoreInput" type="file" accept=".json,application/json" hidden>
+        </div>
         <button id="closeLibraryDoneBtn" class="btn-icon" type="button">Done</button>
       </div>
     </div>
