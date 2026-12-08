@@ -386,6 +386,8 @@ const state = {
   playlistStationId: '',
   skipWarm: false,
   updatePending: false,
+  updateRetryTimer: null,
+  bootedAt: Date.now(),
   listenProgressTimer: null,
   listenProgressTotal: 0,
   listenProgressBase: 0,
@@ -8511,6 +8513,9 @@ function updateIsBusy() {
 
 function applyReadyUpdate(force = false) {
   if (!state.updatePending) return false;
+  // Never reload while the app is still painting its first edition. A reload
+  // during boot is what makes the page appear to stop halfway and refresh.
+  if (!force && Date.now() - Number(state.bootedAt || 0) < 15000) return false;
   if (!force && updateIsBusy()) return false;
   let lastReload = 0;
   try { lastReload = Number(sessionStorage.getItem('newsreader_auto_reload_at') || 0); } catch { /* optional */ }
@@ -8523,6 +8528,15 @@ function markUpdateReady(message) {
   state.updatePending = true;
   if (applyReadyUpdate()) return;
   showToast(message || 'New version downloaded. It will reload when you finish reading.');
+  if (!state.updateRetryTimer) {
+    const retry = () => {
+      state.updateRetryTimer = null;
+      if (!state.updatePending) return;
+      if (applyReadyUpdate()) return;
+      state.updateRetryTimer = setTimeout(retry, 15000);
+    };
+    state.updateRetryTimer = setTimeout(retry, 15000);
+  }
 }
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
