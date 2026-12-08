@@ -222,6 +222,14 @@ const els = {
   readerBackBtn: $('#readerBackBtn'),
   readerCloseBtn: $('#readerCloseBtn'),
   readerListenBtn: $('#readerListenBtn'),
+  readerTypeBtn: $('#readerTypeBtn'),
+  readerTypePanel: $('#readerTypePanel'),
+  readerFontSize: $('#readerFontSize'),
+  readerLineHeight: $('#readerLineHeight'),
+  readerWidth: $('#readerWidth'),
+  readerSaveBtn: $('#readerSaveBtn'),
+  readerCopyBtn: $('#readerCopyBtn'),
+  readerTypeResetBtn: $('#readerTypeResetBtn'),
   listenBar: $('#listenBar'),
   listenBarKicker: $('#listenBarKicker'),
   listenBarTitle: $('#listenBarTitle'),
@@ -317,6 +325,7 @@ const state = {
   toastTimer: null,
   toastHideTimer: null,
   listenMode: '',
+  libraryQuery: '',
   podcastEpisodes: [],
   podcastEpisodeMap: {},
   podcastUpdatedMap: {},
@@ -3187,6 +3196,90 @@ function closeModal(modal) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Reader typography                                                   */
+/* ------------------------------------------------------------------ */
+
+const READER_TYPE_KEY = 'newsreader_reader_type_v1';
+const READER_TYPE_DEFAULT = { size: 17, line: 1.75, width: 760 };
+
+function readReaderType() {
+  try {
+    const value = JSON.parse(safeGet(READER_TYPE_KEY) || '{}');
+    return {
+      size: Math.min(28, Math.max(15, Number(value.size) || READER_TYPE_DEFAULT.size)),
+      line: Math.min(2.2, Math.max(1.3, Number(value.line) || READER_TYPE_DEFAULT.line)),
+      width: Math.min(920, Math.max(560, Number(value.width) || READER_TYPE_DEFAULT.width)),
+    };
+  } catch { return { ...READER_TYPE_DEFAULT }; }
+}
+
+function applyReaderType() {
+  const type = readReaderType();
+  if (els.readerView) {
+    els.readerView.style.setProperty('--reader-font-size', `${type.size}px`);
+    els.readerView.style.setProperty('--reader-line-height', String(type.line));
+    els.readerView.style.setProperty('--reader-width', `${type.width}px`);
+  }
+  if (els.readerFontSize) els.readerFontSize.value = String(type.size);
+  if (els.readerLineHeight) els.readerLineHeight.value = String(type.line);
+  if (els.readerWidth) els.readerWidth.value = String(type.width);
+}
+
+function saveReaderType(patch) {
+  const next = { ...readReaderType(), ...patch };
+  safeSet(READER_TYPE_KEY, JSON.stringify(next));
+  applyReaderType();
+}
+
+async function saveReaderArticle() {
+  const article = state.readerArticle;
+  if (!article) return;
+  const text = (state.readerSpeechText || els.readerBody?.innerText || '').trim();
+  if (text.length < 60) {
+    showToast('There is not enough text to save yet.');
+    return;
+  }
+  const doc = {
+    id: `doc-saved-${article.id || Date.now()}`,
+    title: article.title || 'Saved article',
+    author: article.source || '',
+    text,
+    kind: 'Article',
+    size: 0,
+    chars: text.length,
+    source: article.url || '',
+    createdAt: Date.now(),
+  };
+  try {
+    await putDocument(doc);
+    showToast('Saved to My library');
+  } catch {
+    showToast('Could not save this article.');
+  }
+}
+
+async function copyReaderArticle() {
+  const text = (state.readerSpeechText || els.readerBody?.innerText || '').trim();
+  if (!text) {
+    showToast('No article text to copy yet.');
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast('Article copied');
+  } catch {
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.style.position = 'fixed';
+    area.style.left = '-9999px';
+    document.body.appendChild(area);
+    area.select();
+    try { document.execCommand('copy'); showToast('Article copied'); }
+    catch { showToast('Could not copy the article.'); }
+    area.remove();
+  }
+}
+
 /* My library                                                          */
 /* ------------------------------------------------------------------ */
 
@@ -3211,9 +3304,15 @@ async function renderLibraryList() {
   const list = document.getElementById('libraryList');
   if (!list) return;
   try {
-    const items = await listDocuments();
+    const allItems = await listDocuments();
+    const query = String(state.libraryQuery || '').trim().toLowerCase();
+    const items = query
+      ? allItems.filter((doc) => `${doc.title} ${doc.author} ${doc.source} ${doc.kind}`.toLowerCase().includes(query))
+      : allItems;
     if (!items.length) {
-      list.innerHTML = '<p class="library-empty">Nothing saved yet. Upload a book or paste an article link above.</p>';
+      list.innerHTML = query
+        ? '<p class="library-empty">No saved stories match that search.</p>'
+        : '<p class="library-empty">Nothing saved yet. Upload a book or paste an article link above.</p>';
       return;
     }
     list.innerHTML = items.map((doc) => `<div class="library-item" data-library-id="${esc(doc.id)}">
@@ -3235,6 +3334,9 @@ async function openLibraryModal() {
   const modal = libraryModal();
   if (!modal) return;
   libraryStatus('');
+  state.libraryQuery = '';
+  const search = document.getElementById('librarySearchInput');
+  if (search) search.value = '';
   openModal(modal);
   await renderLibraryList();
 }
@@ -8250,6 +8352,30 @@ window.addEventListener('appinstalled', () => {
 
 els.readerBackBtn.addEventListener('click', readerBack);
 els.readerCloseBtn.addEventListener('click', closeReader);
+
+els.readerTypeBtn?.addEventListener('click', () => {
+  const panel = els.readerTypePanel;
+  if (!panel) return;
+  panel.hidden = !panel.hidden;
+  els.readerTypeBtn.setAttribute('aria-expanded', String(!panel.hidden));
+});
+
+for (const [input, key] of [
+  [els.readerFontSize, 'size'],
+  [els.readerLineHeight, 'line'],
+  [els.readerWidth, 'width'],
+]) {
+  input?.addEventListener('input', () => saveReaderType({ [key]: Number(input.value) }));
+}
+
+els.readerTypeResetBtn?.addEventListener('click', () => saveReaderType({ ...READER_TYPE_DEFAULT }));
+els.readerSaveBtn?.addEventListener('click', saveReaderArticle);
+els.readerCopyBtn?.addEventListener('click', copyReaderArticle);
+
+document.getElementById('librarySearchInput')?.addEventListener('input', (event) => {
+  state.libraryQuery = event.target.value;
+  renderLibraryList();
+});
 document.getElementById('openLibraryBtn')?.addEventListener('click', () => {
   closeMenu();
   openLibraryModal();
@@ -8648,6 +8774,7 @@ function boot() {
   restorePodcastSession();
 
   loadCustomPodcasts();
+  applyReaderType();
   const initial = chooseInitialTopic();
   renderTopicsBar();
   if (initial) {
