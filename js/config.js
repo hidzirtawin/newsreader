@@ -7962,6 +7962,17 @@ export const PODCAST_SHOWS = [
     site: 'https://rss.com/podcasts/the-voice-is-yours/',
     description: 'Public speaking tips, leadership secrets and member stories from Toastmasters District 53.',
   },
+  {
+    id: 'kisah-ruqyah-sg',
+    name: 'KISAH RUQYAH SG',
+    publisher: 'Ustaz Ruknuddin | Ustaz Tamliikhaa',
+    hosts: 'Ustaz Ruknuddin Zainor & Ustaz Tamliikhaa Khamsani',
+    region: 'Singapore',
+    category: 'Ruqyah & Islamic Healing',
+    feedUrl: 'https://anchor.fm/s/72648e18/podcast/rss',
+    site: 'https://linktr.ee/kisahruqyahsg',
+    description: 'Ustaz Ruknuddin Zainor and Ustaz Tamliikhaa Khamsani share their ruqyah experiences and Islamic healing stories.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -8025,6 +8036,8 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'kisah-ruqyah-sg': 'Islam',
+
   'the-toastmasters-podcast': 'Toastmasters & Public Speaking',
   'apex-toastmasters': 'Toastmasters & Public Speaking',
   'speak-arizona': 'Toastmasters & Public Speaking',

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:50:43.875Z",
+  "updatedAt": "2026-12-08T10:58:00.182Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2555,6 +2555,11 @@
       "id": "the-voice-is-yours-d53",
       "name": "The Voice is Yours",
       "feedUrl": "https://media.rss.com/the-voice-is-yours/feed.xml"
+    },
+    {
+      "id": "kisah-ruqyah-sg",
+      "name": "KISAH RUQYAH SG",
+      "feedUrl": "https://anchor.fm/s/72648e18/podcast/rss"
     }
   ]
 }
