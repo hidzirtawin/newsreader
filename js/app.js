@@ -1858,7 +1858,7 @@ function readerSpeechText() {
   return state.readerSpeechText || els.readerBody.innerText || '';
 }
 
-const SILENT_WAV = 'data:audio/wav;base64,UklGRmQGAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+const SILENT_WAV = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 
 function isMobileDevice() {
   try {
@@ -1907,14 +1907,21 @@ function listenProgressActivate(base = 0, chars = 0) {
     if (!total) return;
     let done = state.listenProgressBase;
     const chars = state.listenProgressChars;
+    let progressed = false;
     if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperBuffer?.duration) {
       done += chars * Math.min(1, piperWebAudioProgress() / state.piperBuffer.duration);
+      progressed = true;
     } else if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
       done += chars * Math.min(1, els.piperAudio.currentTime / els.piperAudio.duration);
-    } else {
+      progressed = true;
+    } else if (state.readerSpeechMode !== 'piper') {
       const elapsed = (Date.now() - state.listenProgressStart) / 1000;
       done += Math.min(chars, elapsed * 14 * Math.max(0.5, state.piperRate));
+      progressed = true;
     }
+    // If generated audio has not actually started, leave the bar where it is.
+    // A timer must never walk an unplayed story to 99%.
+    if (!progressed) return;
     listenProgressPaint(Math.min(99, (done / total) * 100));
   }, 450);
 }
@@ -2041,7 +2048,9 @@ function updateListenUi() {
     }
     if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
     if (els.listenBarKicker && !els.listenBarKicker.textContent) {
-      els.listenBarKicker.textContent = state.readerSpeechMode === 'piper' ? 'In-app voice' : 'Device voice';
+      els.listenBarKicker.textContent = state.readerSpeechMode !== 'piper'
+        ? 'Device voice'
+        : (state.readerSpeechVoice.startsWith('server:') ? 'Server voice' : 'In-app voice');
     }
   }
   if (els.readerListenBtn) {
@@ -2057,11 +2066,18 @@ function unlockPiperAudio() {
       const AudioContextClass = window.AudioContext || window.webkitAudioContext;
       if (!AudioContextClass) return;
       if (!state.piperContext) state.piperContext = new AudioContextClass();
-      // This must happen synchronously in the Listen-button tap. Later Piper
-      // chunks are synthesized asynchronously; resuming here keeps iOS Safari
-      // from rejecting their playback as lacking a user gesture.
+      // This must happen synchronously in the Listen-button tap. Later chunks
+      // are fetched asynchronously; resuming and starting one silent sample
+      // here keeps iOS Safari from treating their playback as gestureless.
       const resumed = state.piperContext.resume();
       resumed?.catch?.(() => {});
+      try {
+        const buffer = state.piperContext.createBuffer(1, 1, 22050);
+        const source = state.piperContext.createBufferSource();
+        source.buffer = buffer;
+        source.connect(state.piperContext.destination);
+        source.start(0);
+      } catch { /* the context may already be unlocked */ }
     } catch { /* fall back to the audio element */ }
     return;
   }
@@ -2069,9 +2085,16 @@ function unlockPiperAudio() {
   if (!audio || audio.dataset.unlocked === '1') return;
   try {
     audio.src = SILENT_WAV;
+    const silentSrc = audio.src;
     const played = audio.play();
     if (played?.then) {
       played.then(() => {
+        // A real speech chunk may already have replaced the silent source.
+        // Never pause or clear that chunk while cleaning up the unlock.
+        if (audio.src !== silentSrc) {
+          audio.dataset.unlocked = '1';
+          return;
+        }
         audio.pause();
         audio.removeAttribute('src');
         audio.load();
@@ -2204,6 +2227,7 @@ function playPiperUrl(url, token) {
   audio.onplaying = () => {
     if (token !== state.readerSpeechToken) return;
     safeSet('newsreader_voice_loading_at', '0');
+    setListenKicker(state.readerSpeechVoice.startsWith('server:') ? 'Server voice' : 'In-app voice');
     listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), state.readerSpeechQueue[state.readerSpeechIndex]?.length || 0);
   };
   audio.onended = () => {
@@ -2254,6 +2278,7 @@ async function playPiperWebAudio(url, token) {
   state.piperOffset = 0;
   state.piperStartedAt = context.currentTime;
   source.start(0);
+  setListenKicker(state.readerSpeechVoice.startsWith('server:') ? 'Server voice' : 'In-app voice');
   safeSet('newsreader_voice_loading_at', '0');
   listenProgressActivate(listenCharsBefore(state.readerSpeechIndex), state.readerSpeechQueue[state.readerSpeechIndex]?.length || 0);
   updateMediaSessionPlayback('playing');
@@ -2469,14 +2494,14 @@ async function speakNextChunk(firstImmediate = false) {
   if (mobileChunkKey && state.piperChunkPending === mobileChunkKey) return;
   if (mobileChunkKey) state.piperChunkPending = mobileChunkKey;
   try {
-    setListenKicker('In-app voice · preparing');
+    setListenKicker(state.readerSpeechVoice.startsWith('server:') ? 'Server voice · preparing' : 'In-app voice · preparing');
     const url = await getPiperUrl(chunk, token);
     if (!url || token !== state.readerSpeechToken || !state.readerSpeaking) return;
     if (state.listeningPaused) {
       if (mobileChunkKey) state.piperPendingUrl = url;
       return;
     }
-    setListenKicker('In-app voice');
+    setListenKicker(state.readerSpeechVoice.startsWith('server:') ? 'Server voice' : 'In-app voice');
     playPiperUrl(url, token);
     if (!isMobileDevice()) prefetchPiper(state.readerSpeechIndex + 1, token);
   } catch {
@@ -2631,7 +2656,7 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   state.readerSpeechTotalChars = state.readerSpeechQueue.reduce((sum, chunk) => sum + chunk.length, 0);
   state.listenProgressTotal = state.readerSpeechTotalChars;
   if (!els.audioDock.hidden) closeAudioDock();
-  setListenKicker(state.readerSpeechMode === 'piper' ? 'In-app voice · starting' : 'Device voice');
+  setListenKicker(state.readerSpeechMode !== 'piper' ? 'Device voice' : (state.readerSpeechVoice.startsWith('server:') ? 'Server voice · starting' : 'In-app voice · starting'));
   updateListenUi();
   updateListeningMediaSession();
   if (state.readerSpeechMode === 'browser' && isMobileDevice()) {
@@ -2643,10 +2668,11 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   if (state.readerSpeechMode === 'browser') {
     listenProgressStart(state.readerSpeechTotalChars, 0, state.readerSpeechQueue[0]?.length || 0);
   } else {
-    listenProgressLoading('Preparing in-app voice…');
+    listenProgressLoading(state.readerSpeechVoice.startsWith('server:') ? 'Preparing server voice…' : 'Preparing in-app voice…');
   }
   if (state.readerSpeechMode === 'piper') {
     const piperToken = state.readerSpeechToken;
+    const server = state.readerSpeechVoice.startsWith('server:');
     const startedAt = Date.now();
     safeSet('newsreader_voice_loading_at', String(startedAt));
     const countdown = setInterval(() => {
@@ -2654,22 +2680,25 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
         clearInterval(countdown);
         return;
       }
-      if (els.piperAudio && !els.piperAudio.paused) {
+      if (state.piperSource || (els.piperAudio && !els.piperAudio.paused)) {
         clearInterval(countdown);
         return;
       }
       const seconds = Math.round((Date.now() - startedAt) / 1000);
-      setListenKicker(seconds > 4
-        ? `In-app voice · first-use download ${seconds}s`
-        : 'In-app voice · preparing');
+      setListenKicker(server
+        ? 'Server voice · preparing'
+        : (seconds > 4 ? `In-app voice · first-use download ${seconds}s` : 'In-app voice · preparing'));
     }, 1000);
-    const piperTimeout = isMobileDevice() ? 90000 : 60000;
+    const piperTimeout = server ? 15000 : (isMobileDevice() ? 90000 : 60000);
     setTimeout(() => {
       clearInterval(countdown);
       if (piperToken !== state.readerSpeechToken || !state.readerSpeaking || state.listeningPaused) return;
       if (state.readerSpeechMode !== 'piper') return;
       if (state.piperSource || (els.piperAudio && !els.piperAudio.paused)) return;
-      switchToBrowserVoice('The in-app voice is taking too long. Using the device voice.');
+      if (server && state.piperBuffer && piperWebAudioProgress() > 0.1) return;
+      switchToBrowserVoice(server
+        ? 'The server voice did not start. Using the device voice.'
+        : 'The in-app voice is taking too long. Using the device voice.');
     }, piperTimeout);
   }
   speakNextChunk(keepEngine);
@@ -2933,7 +2962,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
-  listenProgressLoading(useBrowser ? 'Preparing device voice…' : 'Preparing in-app voice…');
+  listenProgressLoading(useBrowser ? 'Preparing device voice…' : (state.piperVoiceId === 'server' ? 'Preparing server voice…' : 'Preparing in-app voice…'));
 
   if (useBrowser) {
     // Phones need the very first utterance inside the tap. On a phone the
