@@ -888,6 +888,20 @@ function feedUrlKey(value) {
   }
 }
 
+async function fetchWorkerArticle(url, timeoutMs = 15000) {
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(url)}`, {
+      signal: AbortSignal.timeout(timeoutMs),
+      cache: 'no-store',
+    });
+    if (!response.ok) return '';
+    const html = await response.text();
+    return html && html.length > 200 ? html : '';
+  } catch {
+    return '';
+  }
+}
+
 async function fetchFeedXml(url) {
   try {
     const response = await fetch(`${REMOTE_DATA_BASE}/feed?url=${encodeURIComponent(url)}`, {
@@ -1059,7 +1073,10 @@ function extractArticle(html, baseUrl) {
     };
   }
 
-  if (json.body && json.body.length > 700) {
+  const jsonBodyFlattened = Boolean(json.body
+    && json.body.length > 1000
+    && (json.body.match(/\n/g) || []).length < 3);
+  if (json.body && json.body.length > 700 && !jsonBodyFlattened) {
     return {
       title: json.title || meta.title,
       byline: json.byline || meta.byline,
@@ -1349,7 +1366,7 @@ function sanitizeReaderHtml(html, baseUrl) {
   const container = document.createElement('div');
   container.innerHTML = html || '';
   container.querySelectorAll('script, style, iframe, frame, object, embed, form, input, button, select, textarea, link, meta, noscript, svg, video, audio, source, track, canvas, nav, footer, aside').forEach((node) => node.remove());
-  container.querySelectorAll('[class*="advert"], [id*="advert"], [class*="newsletter"], [class*="paywall"], [class*="subscribe"]').forEach((node) => node.remove());
+  container.querySelectorAll('[class*="advert"], [id*="advert"], [class*="newsletter"], [class*="paywall"], [class*="subscribe"], [class*="related"], [id*="related"], [class*="recommend"], [class*="more-from"], [class*="you-may"], [class*="trending"], [class*="comments"], [id*="comments"], [class*="author-bio"], [class*="breadcrumb"], [class*="social-share"], [class*="share-tools"]').forEach((node) => node.remove());
 
   container.querySelectorAll('*').forEach((element) => {
     for (const attribute of [...element.attributes]) {
@@ -1534,8 +1551,9 @@ async function recoverReaderCopy(article, token, statusText = () => {}) {
   }
 
   statusText('Looking for a readable copy…');
-  const [directHtml, archive, archived, summary, markdownCopy] = await Promise.all([
+  const [directHtml, workerHtml, archive, archived, summary, markdownCopy] = await Promise.all([
     fetchReaderText(article.url, 12000),
+    fetchWorkerArticle(article.url, 15000),
     tryWayback(article.url),
     tryArchiveIs(article.url),
     trySmry(article.url),
@@ -1544,7 +1562,8 @@ async function recoverReaderCopy(article, token, statusText = () => {}) {
   if (token !== state.readerToken) return false;
 
   const direct = directHtml ? extractArticle(directHtml, article.url) : null;
-  for (const candidate of [direct, markdownCopy, archive, archived, summary]) {
+  const workerDirect = workerHtml ? extractArticle(workerHtml, article.url) : null;
+  for (const candidate of [direct, workerDirect, markdownCopy, archive, archived, summary]) {
     if (!candidate) continue;
     const assessment = assessExtraction(candidate);
     if (assessment.usable) {
@@ -1638,6 +1657,20 @@ async function renderReaderService(article) {
         return;
       }
     } catch { /* continue to the reader services */ }
+  }
+
+  statusText('Reading the publisher directly…');
+  const workerHtml = await fetchWorkerArticle(article.url, 15000);
+  if (token !== state.readerToken) return;
+  if (workerHtml) {
+    const workerExtraction = extractArticle(workerHtml, article.url);
+    const workerAssessment = assessExtraction(workerExtraction);
+    if (workerExtraction && workerAssessment.good) {
+      settled = true;
+      setReaderProviderPref(readerHost(article.url), 'direct-worker');
+      renderReaderExtraction(workerExtraction, article, workerAssessment);
+      return;
+    }
   }
 
   const providers = readerProviderCandidates(article).slice(0, 3);
@@ -5956,6 +5989,7 @@ function useCustomPodcast(show) {
 async function fetchTextForImport(url) {
   const proxies = [
     `${REMOTE_DATA_BASE}/feed?url=${encodeURIComponent(url)}`,
+    `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(url)}`,
     url,
   ];
   for (const target of proxies) {

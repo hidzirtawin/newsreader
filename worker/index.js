@@ -746,6 +746,42 @@ export default {
       return json({ ok: true, meta });
     }
 
+    if (url.pathname === '/article') {
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      if (!parsed || !/^https?:$/.test(parsed.protocol)) {
+        return json({ ok: false, error: 'invalid-url' }, { status: 400 });
+      }
+      const host = parsed.hostname.toLowerCase();
+      if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.local')
+        || /^10\./.test(host) || /^192\.168\./.test(host) || /^169\.254\./.test(host)
+        || /^172\.(1[6-9]|2\d|3[01])\./.test(host)) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      try {
+        const response = await fetchWithTimeout(target, {
+          timeoutMs: 15000,
+          headers: {
+            Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+            'Accept-Language': 'en-US,en;q=0.9',
+            Referer: 'https://www.google.com/',
+          },
+        });
+        if (!response.ok) return json({ ok: false, error: `article-http-${response.status}` }, { status: 502 });
+        const html = (await response.text()).slice(0, 3000000);
+        return new Response(html, {
+          headers: {
+            ...CORS,
+            'Content-Type': 'text/html; charset=utf-8',
+            'Cache-Control': 'public, max-age=300, stale-while-revalidate=3600',
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'article-fetch-failed' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/feed') {
       const target = url.searchParams.get('url') || '';
       let host = '';
