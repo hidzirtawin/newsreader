@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:58:00.182Z",
+  "updatedAt": "2026-12-08T11:43:11.340Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2560,6 +2560,36 @@
       "id": "kisah-ruqyah-sg",
       "name": "KISAH RUQYAH SG",
       "feedUrl": "https://anchor.fm/s/72648e18/podcast/rss"
+    },
+    {
+      "id": "joy-of-why",
+      "name": "The Joy of Why",
+      "feedUrl": "https://www.quantamagazine.org/feed/podcast/"
+    },
+    {
+      "id": "philosophize-this",
+      "name": "Philosophize This!",
+      "feedUrl": "https://feeds.megaphone.fm/QCD6036500916"
+    },
+    {
+      "id": "behind-the-bastards",
+      "name": "Behind the Bastards",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss"
+    },
+    {
+      "id": "hidden-brain",
+      "name": "Hidden Brain",
+      "feedUrl": "https://feeds.simplecast.com/kwWc0lhf"
+    },
+    {
+      "id": "radiolab",
+      "name": "Radiolab",
+      "feedUrl": "https://feeds.simplecast.com/EmVW7VGp"
+    },
+    {
+      "id": "skeptics-guide-universe",
+      "name": "The Skeptics’ Guide to the Universe",
+      "feedUrl": "https://feed.theskepticsguide.org/feed/rss.aspx?feed=sgu"
     }
   ]
 }
