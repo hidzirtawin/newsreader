@@ -2285,7 +2285,9 @@ function speakBrowserChunk(chunk, token, immediate = false) {
     if (watchdog) clearTimeout(watchdog);
     if (token !== state.readerSpeechToken) return;
     state.readerSpeechIndex += 1;
-    speakNextChunk();
+    // Continue inside the utterance's onend call stack. A timer here breaks
+    // the speech-session chain on iOS and stops after the first chunk.
+    speakNextChunk(true);
   };
   const armWatchdog = () => {
     if (watchdog) clearTimeout(watchdog);
