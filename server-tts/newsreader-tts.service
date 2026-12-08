@@ -1,0 +1,14 @@
+[Unit]
+Description=Newsreader Piper speech service
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/newsreader-tts
+Environment=PORT=8081
+EnvironmentFile=/etc/newsreader-tts.env
+ExecStart=/opt/newsreader-tts/.venv/bin/python /opt/newsreader-tts/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

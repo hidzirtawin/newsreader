@@ -746,6 +746,39 @@ export default {
       return json({ ok: true, meta });
     }
 
+    if (url.pathname === '/tts') {
+      const text = String(url.searchParams.get('text') || '').replace(/\s+/g, ' ').trim().slice(0, 1200);
+      if (!text) return json({ ok: false, error: 'missing-text' }, { status: 400 });
+      if (!env.TTS_KEY) return json({ ok: false, error: 'tts-not-configured' }, { status: 503 });
+      const voice = /^(en_US-(?:amy-low|hfc_female-medium)|zh_CN-huayan-(?:x_low|medium))$/.test(url.searchParams.get('voice') || '')
+        ? url.searchParams.get('voice')
+        : 'en_US-amy-low';
+      const rate = Math.max(0.5, Math.min(3, Number(url.searchParams.get('rate')) || 1));
+      const upstream = `http://62-238-108-191.nip.io:8081/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=${rate}`;
+      const headers = { 'X-TTS-KEY': env.TTS_KEY };
+      const range = request.headers.get('Range');
+      if (range) headers.Range = range;
+      try {
+        const response = await fetch(upstream, { headers, cf: { cacheEverything: false } });
+        if (!response.ok && response.status !== 206) {
+          return json({ ok: false, error: `tts-http-${response.status}` }, { status: 502 });
+        }
+        return new Response(response.body, {
+          status: response.status,
+          headers: {
+            ...CORS,
+            'Content-Type': 'audio/mpeg',
+            'Accept-Ranges': 'bytes',
+            'Cache-Control': 'public, max-age=86400',
+            ...(response.headers.get('Content-Range') ? { 'Content-Range': response.headers.get('Content-Range') } : {}),
+            ...(response.headers.get('Content-Length') ? { 'Content-Length': response.headers.get('Content-Length') } : {}),
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'tts-unreachable' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/article') {
       const target = url.searchParams.get('url') || '';
       let parsed = null;
