@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:47:14.212Z",
+  "updatedAt": "2026-12-08T10:50:43.875Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2530,6 +2530,31 @@
       "id": "conspiracy-skeptic",
       "name": "The Conspiracy Skeptic",
       "feedUrl": "https://yrad.com/cs/feed.xml"
+    },
+    {
+      "id": "the-toastmasters-podcast",
+      "name": "The Toastmasters Podcast",
+      "feedUrl": "https://www.toastmasterspodcast.com/uy/accounts/wwwtoastmasterspodcastcom/blog-public/podcast.rss"
+    },
+    {
+      "id": "apex-toastmasters",
+      "name": "The Apex Toastmasters Podcast",
+      "feedUrl": "https://rss.buzzsprout.com/2531834.rss"
+    },
+    {
+      "id": "speak-arizona",
+      "name": "Speak Arizona",
+      "feedUrl": "https://feed.podbean.com/speakarizona/feed.xml"
+    },
+    {
+      "id": "the-megaphone-d38",
+      "name": "The Megaphone",
+      "feedUrl": "https://media.rss.com/the-megaphone/feed.xml"
+    },
+    {
+      "id": "the-voice-is-yours-d53",
+      "name": "The Voice is Yours",
+      "feedUrl": "https://media.rss.com/the-voice-is-yours/feed.xml"
     }
   ]
 }
