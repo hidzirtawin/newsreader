@@ -5841,7 +5841,13 @@ body.has-audio-dock .reader-service-frame {
 }
 
 .podcast-embed-spotify {
-  height: 352px;
+  height: 520px;
+}
+
+@media (max-width: 640px) {
+  .podcast-embed-spotify {
+    height: 460px;
+  }
 }
 
 .podcast-embed-youtube {

@@ -5888,7 +5888,7 @@ function renderPodcastsView() {
         <a href="${esc(show.externalUrl || show.embedUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>
       </div>
       <iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. Playback stays in this player; ${show.sourceType === 'spotify' ? 'a Spotify login may be required.' : 'YouTube may show ads.'}</p>
+      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${show.sourceType === 'spotify' ? 'Spotify’s embedded player shows a limited episode list — use “Open in Spotify” for the full catalogue. A Spotify login may be required.' : 'Playback stays in this player; YouTube may show ads.'}</p>
     </div>`;
   } else if (episodes.length) {
     listMarkup = `<div class="podcast-list">${episodes.map(episodeCard).join('')}</div>`;
