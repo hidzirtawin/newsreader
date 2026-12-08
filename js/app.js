@@ -3095,6 +3095,7 @@ function openReader(article, { fromLink = false } = {}) {
   els.readerScroll.scrollTop = 0;
   els.readerProgressBar.style.width = '0%';
   els.readerBody.innerHTML = '';
+  state.readerSpeechText = '';
   els.readerFallback.hidden = true;
   els.readerNotice.hidden = true;
   state.readerReady = false;
