@@ -8039,6 +8039,19 @@ export const PODCAST_SHOWS = [
     site: 'https://www.theskepticsguide.org',
     description: 'A weekly science podcast promoting critical thinking, skepticism and evidence-based reasoning.',
   },
+  {
+    id: 'david-goggins-motivation',
+    name: 'David Goggins Motivation',
+    publisher: 'Spotify',
+    hosts: 'David Goggins',
+    region: 'United States',
+    category: 'Motivation',
+    sourceType: 'spotify',
+    embedUrl: 'https://open.spotify.com/embed/show/5v5vo77vdQtZ0dOFCmVjyz',
+    externalUrl: 'https://open.spotify.com/show/5v5vo77vdQtZ0dOFCmVjyz',
+    site: 'https://open.spotify.com/show/5v5vo77vdQtZ0dOFCmVjyz',
+    description: 'A Spotify collection of David Goggins motivational speeches. This is a compilation, not an official Goggins podcast.',
+  },
 ];
 
 export const PODCAST_GROUPS = [
@@ -8102,6 +8115,8 @@ export const PODCAST_GROUPS = [
 ];
 
 const PODCAST_GROUP_BY_ID = {
+  'david-goggins-motivation': "Men's Improvement",
+
   'joy-of-why': 'Science & Nature',
   'radiolab': 'Science & Nature',
   'skeptics-guide-universe': 'Science & Nature',
