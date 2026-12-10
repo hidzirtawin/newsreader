@@ -2878,8 +2878,8 @@ function detectSpeechLang(text, domain = '') {
   // Malay and Indonesian share a lot of function words. These markers are
   // the ones that actually separate the two, so an English article on a .my
   // or .id site stays in English while a Bahasa article gets the right accent.
-  const msHits = (sample.match(/\b(tak|boleh|kerana|awak|encik|cik|ialah|kerajaan|selamat|terima|kasih|bagaimana|mengapa)\b/g) || []).length;
-  const idHits = (sample.match(/\b(bisa|karena|sudah|belum|sedang|banget|nggak|gak|udah|aja|sih|dong|pemerintah|terhadap|secara|adalah)\b/g) || []).length;
+  const msHits = (sample.match(/\b(polis|wang|syarikat|kerajaan|siasatan|kerana|boleh|bahawa|sahaja|semalam|esok|kereta|basikal|pejabat|ialah|tak|awak|encik|cik|turut|berikutan|premis|dijangka)\b/g) || []).length;
+  const idHits = (sample.match(/\b(polisi|uang|perusahaan|pemerintah|penyelidikan|karena|bisa|bahwa|saja|kemarin|besok|mobil)\b/g) || []).length;
   const shared = (sample.match(/\b(dan|yang|tidak|dengan|untuk|dari|dalam|pada|akan|ini|itu|saya|kami|mereka|kita|juga|lebih|tahun|hari|baru|kata|berita|negara|rakyat|menteri)\b/g) || []).length;
 
   if (msHits > idHits) return 'ms-MY';
