@@ -250,6 +250,7 @@ const els = {
   listenAutoNext: $('#listenAutoNext'),
   listenVoiceSelect: $('#listenVoiceSelect'),
   listenRateSelect: $('#listenRateSelect'),
+  listenRateValue: $('#listenRateValue'),
   listenStoriesBtn: $('#listenStoriesBtn'),
   readerToolbarSource: $('#readerToolbarSource'),
   readerToolbarState: $('#readerToolbarState'),
@@ -2062,6 +2063,7 @@ function updateListenUi() {
       if (!chinese || browserEngine) els.listenVoiceSelect.value = state.piperVoiceId;
     }
     if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
+    if (els.listenRateValue) els.listenRateValue.textContent = `${formatRate(state.piperRate)}×`;
     if (els.listenBarKicker && !els.listenBarKicker.textContent) {
       els.listenBarKicker.textContent = state.readerSpeechMode !== 'piper'
         ? 'Device voice'
@@ -3376,6 +3378,7 @@ function initPiperControls() {
     els.listenVoiceSelect.value = state.piperVoiceId;
   }
   if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
+  if (els.listenRateValue) els.listenRateValue.textContent = `${formatRate(state.piperRate)}×`;
 }
 
 function setPiperVoice(voiceId) {
@@ -3402,8 +3405,12 @@ function setPiperVoice(voiceId) {
   updateListenUi();
 }
 
+function formatRate(rate) {
+  return (Math.round((Number(rate) || 1) * 100) / 100).toFixed(2).replace(/\.?0+$/, '');
+}
+
 function setPiperRate(rate) {
-  const value = Math.max(0.5, Math.min(4, Number(rate) || 1));
+  const value = Math.round(Math.max(0.5, Math.min(4, Number(rate) || 1)) * 100) / 100;
   state.piperRate = value;
   safeSet('newsreader_piper_rate', String(value));
   if (els.piperAudio) {
@@ -3412,6 +3419,8 @@ function setPiperRate(rate) {
   }
   if (state.piperSource) state.piperSource.playbackRate.value = value;
   try { state.speechQueue?.setRate(value); } catch { /* queue not created yet */ }
+  if (els.listenRateValue) els.listenRateValue.textContent = `${formatRate(value)}×`;
+  if (els.listenRateSelect) els.listenRateSelect.value = String(value);
   updateListenUi();
 }
 
@@ -9240,7 +9249,7 @@ els.listenAutoNext?.addEventListener('change', () => {
   state.listeningAutoNext = Boolean(els.listenAutoNext.checked);
 });
 els.listenVoiceSelect?.addEventListener('change', () => setPiperVoice(els.listenVoiceSelect.value));
-els.listenRateSelect?.addEventListener('change', () => setPiperRate(Number(els.listenRateSelect.value)));
+els.listenRateSelect?.addEventListener('input', () => setPiperRate(Number(els.listenRateSelect.value)));
 els.listenStoriesBtn?.addEventListener('click', () => {
   closeMenu();
   const first = visibleArticleList()[0];

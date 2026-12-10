@@ -117,7 +117,7 @@ export class SpeechQueue {
     this._providedAudio = !!audio;
     this.chunkChars = Math.max(80, Number(chunkChars) || 320);
     this.lookahead = Math.max(1, Number(lookahead) || 8);
-    this.rate = clamp(rate, 0.5, 3);
+    this.rate = clamp(rate, 0.5, 4);
     this.volume = clamp(volume, 0, 1);
     this.voice = voice;
     this.mimeType = mimeType;
@@ -281,7 +281,7 @@ export class SpeechQueue {
   }
 
   setRate(rate) {
-    this.rate = clamp(rate, 0.5, 3);
+    this.rate = clamp(rate, 0.5, 4);
     if (this.audio) { try { this.audio.playbackRate = this.rate; } catch {} }
   }
 

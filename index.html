@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=250">
+  <link rel="stylesheet" href="./css/styles.css?v=251">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -690,19 +690,10 @@
           <span>Voice</span>
           <select id="listenVoiceSelect" aria-label="Reading voice"></select>
         </label>
-        <label class="listen-select" title="Voice speed">
+        <label class="listen-select listen-rate" title="Voice speed — drag for an exact speed">
           <span>Speed</span>
-          <select id="listenRateSelect" aria-label="Voice speed">
-            <option value="0.75">0.75×</option>
-            <option value="1" selected>1×</option>
-            <option value="1.25">1.25×</option>
-            <option value="1.5">1.5×</option>
-            <option value="2">2×</option>
-            <option value="2.5">2.5×</option>
-            <option value="3">3×</option>
-            <option value="3.5">3.5×</option>
-            <option value="4">4×</option>
-          </select>
+          <input id="listenRateSelect" type="range" min="0.5" max="4" step="0.05" value="1" aria-label="Voice speed">
+          <output id="listenRateValue" for="listenRateSelect">1×</output>
         </label>
       </div>
     </div>

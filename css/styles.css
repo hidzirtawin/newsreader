@@ -5333,6 +5333,23 @@ body.reader-open {
   opacity: 0.55;
 }
 
+.listen-rate input[type="range"] {
+  width: 118px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--highlight-green);
+  cursor: pointer;
+}
+
+.listen-rate output {
+  min-width: 42px;
+  color: var(--text-primary);
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 720px) {
   .listen-bar-options {
     width: 100%;
@@ -5347,6 +5364,15 @@ body.reader-open {
   .listen-select select {
     max-width: 132px;
     font-size: 0.64rem;
+  }
+
+  .listen-rate input[type="range"] {
+    width: 96px;
+  }
+
+  .listen-rate output {
+    min-width: 38px;
+    font-size: 0.62rem;
   }
 }
 
