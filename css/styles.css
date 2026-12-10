@@ -257,6 +257,7 @@ a {
   position: relative;
   display: flex;
   align-items: center;
+  gap: 8px;
 }
 
 .hamburger-btn {
@@ -1249,6 +1250,16 @@ a {
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   box-shadow: var(--shadow-md);
+}
+
+.reader-type-check {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.reader-type-check input {
+  width: auto;
 }
 
 .reader-type-panel label {
@@ -3171,6 +3182,117 @@ body.video-open {
 /* ==========================================================================
    Modal tabs
    ========================================================================== */
+
+.sync-code-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.sync-code-row .form-input {
+  flex: 1;
+  min-width: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.06em;
+}
+
+.sync-join {
+  margin: 14px 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.source-health-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.source-health-item {
+  padding: 6px 8px;
+  background: var(--bg-subtle);
+  font-size: 0.76rem;
+}
+
+.source-health-item strong {
+  display: block;
+  font-size: 0.8rem;
+}
+
+.source-health-item small {
+  color: var(--text-muted);
+  font-size: 0.66rem;
+}
+
+.source-health-item.is-bad {
+  border-left: 3px solid #b42318;
+}
+
+.source-health-radio {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.global-search-input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.global-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: min(62vh, 520px);
+  overflow-y: auto;
+}
+
+.global-search-empty {
+  padding: 18px 4px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.global-search-section {
+  margin: 10px 0 3px;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.global-search-result {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.global-search-result:hover,
+.global-search-result:focus-visible {
+  border-color: var(--highlight-green);
+  background: var(--bg-surface-hover);
+}
+
+.global-search-result strong {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.global-search-result small {
+  color: var(--text-muted);
+  font-size: 0.68rem;
+}
 
 .modal-tabs {
   display: flex;
@@ -5589,8 +5711,29 @@ body.has-audio-dock .reader-scroll {
   cursor: default;
 }
 
+.reader-body mark.reader-listen-mark {
+  padding: 0 1px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--highlight-green) 24%, transparent);
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.reader-body .reader-listening {
+  background: color-mix(in srgb, var(--highlight-green) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--highlight-green);
+}
+
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.0.0/files/opendyslexic-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+
 .reader-body {
-  font-family: var(--font-serif);
+  font-family: var(--reader-font-family, var(--font-serif));
+  word-spacing: var(--reader-word-spacing, 0);
   font-size: var(--reader-font-size, 1.07rem);
   line-height: var(--reader-line-height, 1.75);
   color: var(--text-primary);

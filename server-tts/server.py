@@ -19,6 +19,7 @@ import os
 import re
 import subprocess
 import threading
+import time
 import wave
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -39,6 +40,7 @@ VOICES = {
     "en_US-hfc_female-medium": ROOT / "en_US-hfc_female-medium.onnx",
     "en_US-libritts_r-medium": ROOT / "en_US-libritts_r-medium.onnx",
     "en_US-libritts-high": ROOT / "en_US-libritts-high.onnx",
+    "id_ID-news_tts-medium": ROOT / "id_ID-news_tts-medium.onnx",
     "zh_CN-huayan-x_low": ROOT / "zh_CN-huayan-x_low.onnx",
     "zh_CN-huayan-medium": ROOT / "zh_CN-huayan-medium.onnx",
 }
@@ -46,7 +48,10 @@ DEFAULT_VOICE = "en_US-amy-low"
 
 _voices: dict[str, PiperVoice] = {}
 _locks: dict[str, threading.Lock] = {}
+_last_used: dict[str, float] = {}
 _voice_lock = threading.Lock()
+_synth_slots = threading.BoundedSemaphore(2)
+IDLE_UNLOAD_SECONDS = 15 * 60
 
 
 def log(message: str) -> None:
@@ -60,6 +65,7 @@ def voice_for(name: str):
             log(f"loading voice {name}")
             _voices[name] = PiperVoice.load(str(VOICES[name]))
             _locks[name] = threading.Lock()
+        _last_used[name] = time.time()
         return name, _voices[name], _locks[name]
 
 
@@ -96,6 +102,33 @@ def mp3_bytes(wav: bytes) -> bytes:
 
 def cache_path(key: str) -> Path:
     return CACHE_DIR / key[:2] / f"{key}.mp3"
+
+
+def unload_idle_voices() -> None:
+    """Release voices that have not been used recently.
+
+    The VPS is shared with the live Quran recogniser, so holding every voice
+    loaded forever would risk memory pressure. A voice that is currently
+    synthesising holds its lock, so it is never unloaded mid-request.
+    """
+    while True:
+        time.sleep(60)
+        now = time.time()
+        for name in list(_last_used):
+            if now - _last_used.get(name, now) < IDLE_UNLOAD_SECONDS:
+                continue
+            with _voice_lock:
+                lock = _locks.get(name)
+                if lock is None or not lock.acquire(blocking=False):
+                    continue
+                try:
+                    if now - _last_used.get(name, now) >= IDLE_UNLOAD_SECONDS:
+                        _voices.pop(name, None)
+                        _locks.pop(name, None)
+                        _last_used.pop(name, None)
+                        log(f"unloaded idle voice {name}")
+                finally:
+                    lock.release()
 
 
 def trim_cache() -> None:
@@ -195,12 +228,18 @@ class Handler(BaseHTTPRequestHandler):
         except ValueError:
             speaker = None
 
-        try:
-            audio = synthesize(text, voice, rate, speaker)
-        except Exception as error:  # noqa: BLE001 - report and keep serving
-            log(f"synthesis failed: {error}")
-            self.json(502, {"ok": False, "error": "synthesis-failed"})
+        if not _synth_slots.acquire(timeout=25):
+            self.json(503, {"ok": False, "error": "busy"})
             return
+        try:
+            try:
+                audio = synthesize(text, voice, rate, speaker)
+            except Exception as error:  # noqa: BLE001 - report and keep serving
+                log(f"synthesis failed: {error}")
+                self.json(502, {"ok": False, "error": "synthesis-failed"})
+                return
+        finally:
+            _synth_slots.release()
 
         start, end = 0, len(audio) - 1
         status = 200
@@ -237,6 +276,7 @@ def main() -> None:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     if not TTS_KEY:
         log("WARNING: TTS_KEY is unset; every /tts request will be refused")
+    threading.Thread(target=unload_idle_voices, daemon=True).start()
     log(f"listening on :{PORT}")
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
 

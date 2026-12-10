@@ -704,9 +704,30 @@ async function runCrawl(env, { includePodcasts = true } = {}) {
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'GET, OPTIONS',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers': '*',
 };
+
+// Lightweight per-isolate guard. Cloudflare may run several isolates, but
+// this still stops a single client from hammering a warm instance.
+const ttsHits = new Map();
+function ttsRateLimited(ip) {
+  if (!ip) return false;
+  const now = Date.now();
+  const entry = ttsHits.get(ip) || { start: now, count: 0 };
+  if (now - entry.start > 60_000) {
+    entry.start = now;
+    entry.count = 0;
+  }
+  entry.count += 1;
+  ttsHits.set(ip, entry);
+  if (ttsHits.size > 4000) {
+    for (const [key, value] of ttsHits) {
+      if (now - value.start > 120_000) ttsHits.delete(key);
+    }
+  }
+  return entry.count > 120;
+}
 
 function json(body, { status = 200, cache = 'no-store' } = {}) {
   return new Response(typeof body === 'string' ? body : JSON.stringify(body), {
@@ -741,19 +762,84 @@ export default {
     const url = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
 
+    if (url.pathname === '/source-health') {
+      const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+      let names = new Map();
+      try {
+        const plan = await loadPlan(env);
+        names = new Map((plan?.feeds || []).map((feed) => [feed.id, feed.name]));
+      } catch { /* names are optional */ }
+      const entries = Object.entries(meta.feedStatus || {}).map(([id, entry]) => ({
+        id,
+        name: names.get(id) || id,
+        ok: Boolean(entry?.ok),
+        count: Number(entry?.count) || 0,
+        at: entry?.at || '',
+      }));
+      const failed = entries.filter((entry) => !entry.ok).slice(0, 80);
+      return json({
+        updatedAt: meta.updatedAt || null,
+        total: entries.length,
+        ok: entries.length - failed.length,
+        failed,
+      }, { cache: 'public, max-age=60' });
+    }
+
     if (url.pathname === '/health') {
       const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || null;
       return json({ ok: true, meta });
     }
 
+    if (url.pathname === '/sync') {
+      const code = String(url.searchParams.get('code') || '').trim();
+      if (!/^[a-zA-Z0-9_-]{6,32}$/.test(code)) {
+        return json({ ok: false, error: 'invalid-code' }, { status: 400 });
+      }
+      if (request.method === 'POST') {
+        let body = null;
+        try { body = await request.json(); } catch { /* invalid body */ }
+        const payload = body?.payload;
+        if (!payload || typeof payload !== 'object') {
+          return json({ ok: false, error: 'invalid-payload' }, { status: 400 });
+        }
+        const serialized = JSON.stringify(payload);
+        if (serialized.length > 120_000) {
+          return json({ ok: false, error: 'payload-too-large' }, { status: 413 });
+        }
+        const updatedAt = new Date().toISOString();
+        await env.NEWS.put(`sync:${code}`, JSON.stringify({ payload, updatedAt }), {
+          expirationTtl: 90 * 24 * 60 * 60,
+        });
+        return json({ ok: true, updatedAt });
+      }
+      if (request.method === 'GET') {
+        const saved = await env.NEWS.get(`sync:${code}`, 'json');
+        if (!saved) return json({ ok: false, error: 'not-found' }, { status: 404 });
+        return json({ ok: true, payload: saved.payload, updatedAt: saved.updatedAt });
+      }
+      return json({ ok: false, error: 'method-not-allowed' }, { status: 405 });
+    }
+
     if (url.pathname === '/tts') {
+      const origin = request.headers.get('Origin') || '';
+      const referer = request.headers.get('Referer') || '';
+      const source = origin || referer;
+      const allowedSource = /^https:\/\/hidzirtawin\.github\.io(?:\/|$)/i.test(source)
+        || /^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(?:\/|$)/i.test(source);
+      if (source && !allowedSource) {
+        return json({ ok: false, error: 'forbidden-origin' }, { status: 403 });
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (ttsRateLimited(ip)) {
+        return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      }
       const text = String(url.searchParams.get('text') || '').replace(/\s+/g, ' ').trim().slice(0, 1200);
       if (!text) return json({ ok: false, error: 'missing-text' }, { status: 400 });
       if (!env.TTS_KEY) return json({ ok: false, error: 'tts-not-configured' }, { status: 503 });
-      const voice = /^(en_US-(?:amy-low|hfc_female-medium|libritts_r-medium|libritts-high)|zh_CN-huayan-(?:x_low|medium))$/.test(url.searchParams.get('voice') || '')
+      const voice = /^(en_US-(?:amy-low|hfc_female-medium|libritts_r-medium|libritts-high)|id_ID-news_tts-medium|zh_CN-huayan-(?:x_low|medium))$/.test(url.searchParams.get('voice') || '')
         ? url.searchParams.get('voice')
         : 'en_US-amy-low';
-      const rate = Math.max(0.5, Math.min(3, Number(url.searchParams.get('rate')) || 1));
+      const rate = Math.max(0.5, Math.min(4, Number(url.searchParams.get('rate')) || 1));
       const rawSpeaker = url.searchParams.get('speaker');
       const requestedSpeaker = rawSpeaker === null ? NaN : Number(rawSpeaker);
       const speaker = Number.isInteger(requestedSpeaker) && requestedSpeaker >= 0 && requestedSpeaker < 1000

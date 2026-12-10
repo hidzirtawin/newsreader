@@ -21,6 +21,7 @@ on the VPS, reachable only through Cloudflare, with a Worker holding the key.
   en_US-hfc_female-medium.onnx(.json)
   en_US-libritts_r-medium.onnx(.json)
   en_US-libritts-high.onnx(.json)
+  id_ID-news_tts-medium.onnx(.json)
   zh_CN-huayan-x_low.onnx(.json)
   zh_CN-huayan-medium.onnx(.json)
   cache/                  generated MP3s, capped at 512 MB
@@ -44,6 +45,7 @@ uv pip install piper-tts
 python -m piper_tts.download_voices \
   en_US-amy-low en_US-hfc_female-medium \
   en_US-libritts_r-medium en_US-libritts-high \
+  id_ID-news_tts-medium \
   zh_CN-huayan-x_low zh_CN-huayan-medium
 ```
 

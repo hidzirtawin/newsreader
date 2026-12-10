@@ -1,0 +1,195 @@
+#!/usr/bin/env node
+/**
+ * Smoke tests for Tawin Newsreader.
+ *
+ * Static checks run with plain fetch. Browser checks use Playwright when it is
+ * installed. Run against production by default, or a local server:
+ *
+ *   npm run smoke
+ *   SMOKE_URL=http://localhost:8765 npm run smoke
+ */
+
+import assert from 'node:assert/strict';
+
+const BASE = (process.env.SMOKE_URL || 'https://hidzirtawin.github.io/newsreader/').replace(/\/?$/, '/');
+const REMOTE = 'https://newsreader-crawler.hidzir215.workers.dev';
+const results = [];
+
+function pass(name, detail = '') {
+  results.push({ name, ok: true, detail });
+  console.log(`  ok  ${name}${detail ? ` — ${detail}` : ''}`);
+}
+
+function fail(name, error) {
+  results.push({ name, ok: false, detail: String(error?.message || error) });
+  console.error(`FAIL  ${name} — ${error?.message || error}`);
+}
+
+async function check(name, run) {
+  try {
+    const detail = await run();
+    pass(name, typeof detail === 'string' ? detail : '');
+  } catch (error) {
+    fail(name, error);
+  }
+}
+
+async function fetchJson(url, options) {
+  const response = await fetch(url, { ...options, signal: AbortSignal.timeout(30_000) });
+  assert.ok(response.ok, `${url} returned HTTP ${response.status}`);
+  return response.json();
+}
+
+async function staticChecks() {
+  await check('app shell', async () => {
+    const response = await fetch(BASE, { signal: AbortSignal.timeout(20_000) });
+    assert.ok(response.ok, `HTTP ${response.status}`);
+    const html = await response.text();
+    assert.match(html, /Tawin Newsreader/);
+    return 'HTML loaded';
+  });
+
+  await check('service worker version', async () => {
+    const response = await fetch(`${BASE}sw.js`, { signal: AbortSignal.timeout(20_000) });
+    assert.ok(response.ok, `HTTP ${response.status}`);
+    const text = await response.text();
+    const version = text.match(/const VERSION = '([^']+)'/)?.[1];
+    assert.ok(version, 'VERSION missing');
+    return version;
+  });
+
+  await check('news edition', async () => {
+    const data = await fetchJson(`${BASE}data/news.json`);
+    const desks = Object.keys(data);
+    assert.ok(desks.length >= 100, `only ${desks.length} desks`);
+    return `${desks.length} desks`;
+  });
+
+  await check('image cache', async () => {
+    const data = await fetchJson(`${BASE}data/image-cache.json`);
+    assert.ok(Object.keys(data).length > 100, 'image cache too small');
+    return `${Object.keys(data).length} images`;
+  });
+
+  await check('publisher URL cache', async () => {
+    const data = await fetchJson(`${BASE}data/publisher-url-cache.json`);
+    assert.ok(Object.keys(data).length > 100, 'publisher cache too small');
+    return `${Object.keys(data).length} links`;
+  });
+
+  await check('podcast plan', async () => {
+    const data = await fetchJson(`${BASE}data/podcast-plan.json`);
+    assert.ok(Array.isArray(data.shows) && data.shows.length >= 400, `only ${data.shows?.length || 0} shows`);
+    return `${data.shows.length} feeds`;
+  });
+
+  await check('audiobook catalogue', async () => {
+    const data = await fetchJson(`${BASE}data/audiobooks.json`);
+    assert.ok(Array.isArray(data.books) && data.books.length >= 20, `only ${data.books?.length || 0} books`);
+    return `${data.books.length} books`;
+  });
+
+  await check('worker health', async () => {
+    const data = await fetchJson(`${REMOTE}/health`);
+    assert.equal(data.ok, true);
+    return 'ok';
+  });
+
+  await check('worker source health', async () => {
+    const data = await fetchJson(`${REMOTE}/source-health`);
+    assert.ok(Number(data.total) > 0, 'no feed statuses');
+    return `${data.ok}/${data.total} feeds`;
+  });
+
+  await check('server speech audio', async () => {
+    const text = encodeURIComponent('Newsreader smoke test.');
+    const response = await fetch(`${REMOTE}/tts?voice=en_US-libritts_r-medium&speaker=0&rate=1&text=${text}`, {
+      headers: {
+        Origin: 'https://hidzirtawin.github.io',
+        Referer: BASE,
+      },
+      signal: AbortSignal.timeout(45_000),
+    });
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-type') || '', /audio\/mpeg/);
+    const bytes = (await response.arrayBuffer()).byteLength;
+    assert.ok(bytes > 1000, `only ${bytes} bytes`);
+    return `${Math.round(bytes / 1024)} KB`;
+  });
+}
+
+async function browserChecks() {
+  let chromium;
+  try {
+    ({ chromium } = await import('playwright'));
+  } catch {
+    console.log('  skip browser checks — run "npm install" to install Playwright');
+    return;
+  }
+  const browser = await chromium.launch({
+    headless: true,
+    args: ['--mute-audio', '--autoplay-policy=no-user-gesture-required'],
+  });
+  try {
+    const context = await browser.newContext();
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    await page.goto(BASE, { waitUntil: 'domcontentloaded', timeout: 45_000 });
+    await page.waitForTimeout(2200);
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.news-card', { timeout: 30_000 });
+    pass('browser boot', 'news cards rendered');
+
+    await check('global search', async () => {
+      await page.click('#globalSearchBtn');
+      await page.fill('#globalSearchInput', 'Barefoot');
+      await page.waitForTimeout(600);
+      const count = await page.locator('.global-search-result').count();
+      assert.ok(count > 0, 'no search results');
+      await page.click('#closeGlobalSearchBtn');
+      return `${count} results`;
+    });
+
+    await check('podcast search', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(1200);
+      await page.fill('[data-podcast-search]', 'Goggins');
+      await page.waitForTimeout(500);
+      const count = await page.locator('[data-podcast-show-select] option').count();
+      assert.ok(count > 0, 'no podcast options');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      return `${count} options`;
+    });
+
+    await check('read-aloud starts', async () => {
+      await page.waitForSelector('.news-card', { timeout: 20_000 });
+      const card = page.locator('.news-card').first();
+      await card.click();
+      await page.waitForSelector('#readerListenBtn', { timeout: 20_000 });
+      await page.click('#readerListenBtn');
+      await page.waitForTimeout(7000);
+      const state = await page.evaluate(() => {
+        const audio = document.getElementById('piperAudio');
+        return { paused: audio?.paused, currentTime: audio?.currentTime || 0, highlight: Boolean(document.querySelector('mark.reader-listen-mark, .reader-listening')) };
+      });
+      assert.equal(state.paused, false, 'audio is paused');
+      assert.ok(state.currentTime > 0.1, `currentTime ${state.currentTime}`);
+      assert.ok(state.highlight, 'no read-along highlight');
+      return `${state.currentTime.toFixed(1)} s played`;
+    });
+
+    assert.deepEqual(errors, [], `page errors: ${errors.join('; ')}`);
+    pass('no page errors');
+  } finally {
+    await browser.close();
+  }
+}
+
+console.log(`Tawin Newsreader smoke tests — ${BASE}`);
+await staticChecks();
+await browserChecks();
+const failed = results.filter((result) => !result.ok);
+console.log(`\n${results.length - failed.length}/${results.length} checks passed.`);
+if (failed.length) process.exit(1);

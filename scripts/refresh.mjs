@@ -1109,6 +1109,16 @@ async function main() {
 
   await resolveLiveTv();
 
+  // A bad merge once committed conflict markers into these files. Refuse to
+  // leave the tree in that state: every published JSON file must parse.
+  for (const name of ['news.json', 'image-cache.json', 'publisher-url-cache.json', 'podcast-plan.json', 'podcasts.json', 'live.json', 'audiobooks.json', 'version.json']) {
+    try {
+      JSON.parse(await readFile(path.join(DATA, name), 'utf8'));
+    } catch (error) {
+      throw new Error(`data/${name} is not valid JSON: ${error.message}`);
+    }
+  }
+
   const withImages = Object.values(snapshot).flatMap((entry) => entry.articles).filter((article) => article.imageUrl).length;
   const total = Object.values(snapshot).flatMap((entry) => entry.articles).length;
   console.log(`Done. ${total} topic stories, ${withImages} with photos.`);
