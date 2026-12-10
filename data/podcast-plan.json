@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:43:11.340Z",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2590,6 +2590,11 @@
       "id": "skeptics-guide-universe",
       "name": "The Skeptics’ Guide to the Universe",
       "feedUrl": "https://feed.theskepticsguide.org/feed/rss.aspx?feed=sgu"
+    },
+    {
+      "id": "david-goggins-inner-motivation",
+      "name": "Inner Motivation: Raw Mindset by David Goggins",
+      "feedUrl": "https://anchor.fm/s/f9466aa0/podcast/rss"
     }
   ]
 }
