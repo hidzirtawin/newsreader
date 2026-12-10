@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "updatedAt": "2026-12-10T19:19:18.472Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2595,6 +2595,11 @@
       "id": "david-goggins-inner-motivation",
       "name": "Inner Motivation: Raw Mindset by David Goggins",
       "feedUrl": "https://anchor.fm/s/f9466aa0/podcast/rss"
+    },
+    {
+      "id": "kitchen-think",
+      "name": "The Kitchen Think",
+      "feedUrl": "https://anchor.fm/s/11311f8c8/podcast/rss"
     }
   ]
 }
