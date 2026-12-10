@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:19:18.472Z",
+  "updatedAt": "2026-12-10T22:20:09.281Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2082,6 +2082,11 @@
       "feedUrl": "https://www.omnycontent.com/d/playlist/5cf19235-8fcd-4670-8b80-aa840184523d/f7943dd6-3f7c-43ae-9b45-aa85005540ed/b08ea045-9432-436d-ba46-aa8500561782/podcast.rss"
     },
     {
+      "id": "kitchen-think",
+      "name": "The Kitchen Think",
+      "feedUrl": "https://anchor.fm/s/11311f8c8/podcast/rss"
+    },
+    {
       "id": "teach-nsw",
       "name": "Teach NSW Podcast",
       "feedUrl": "https://anchor.fm/s/f2cad4b8/podcast/rss"
@@ -2597,9 +2602,9 @@
       "feedUrl": "https://anchor.fm/s/f9466aa0/podcast/rss"
     },
     {
-      "id": "kitchen-think",
-      "name": "The Kitchen Think",
-      "feedUrl": "https://anchor.fm/s/11311f8c8/podcast/rss"
+      "id": "polymaths-unite",
+      "name": "Polymaths Unite — Polymathic Being",
+      "feedUrl": "https://api.substack.com/feed/podcast/1005334.rss"
     }
   ]
 }
