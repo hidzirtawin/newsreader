@@ -2569,7 +2569,7 @@ function ensureSpeechQueue() {
     endpoint: (text) => serverTtsEndpoint(text),
     method: 'GET',
     buildBody: () => undefined,
-    timeoutMs: 60000,
+    timeoutMs: 30000,
   });
   state.speechTts = tts;
   state.speechQueue = new SpeechQueue({
@@ -2581,7 +2581,7 @@ function ensureSpeechQueue() {
     voice: 'server',
     cache: createClipCache({ maxBytes: 64 * 1024 * 1024, maxAgeMs: 30 * 24 * 60 * 60 * 1000 }),
     memoryClips: 14,
-    loadTimeoutMs: 60000,
+    loadTimeoutMs: 20000,
     maxRetries: 1,
     onState: handleSpeechQueueState,
     onSegment: handleSpeechQueueSegment,
