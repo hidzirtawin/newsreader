@@ -2673,6 +2673,8 @@ const SERVER_ENGINES = new Set([
   'server-libritts-m2',
   'server-libritts-m3',
   'server-libritts-high',
+  'server-malay',
+  'server-malay-male',
 ]);
 
 const SERVER_VOICE_IDS = {
@@ -2693,7 +2695,10 @@ function isServerEngine(value = state.piperVoiceId) {
 function serverVoiceFor(lang, engine = state.piperVoiceId) {
   const mobile = isMobileDevice();
   if (/^zh/i.test(lang || '')) return mobile ? 'zh_CN-huayan-x_low' : 'zh_CN-huayan-medium';
-  if (/^(id|ms)/i.test(lang || '')) return 'id_ID-news_tts-medium';
+  if (/^ms/i.test(lang || '')) {
+    return engine === 'server-malay-male' ? 'ms_MY-kecil-firdaus' : 'ms_MY-kecil-yati';
+  }
+  if (/^id/i.test(lang || '')) return 'id_ID-news_tts-medium';
   if (/^en/i.test(lang || '')) {
     const selected = SERVER_VOICE_IDS[engine];
     if (selected) return selected;
@@ -2868,11 +2873,21 @@ function startServerSpeech() {
 function detectSpeechLang(text, domain = '') {
   if (/[\u3400-\u9fff]/.test(text)) return 'zh-CN';
   const host = String(domain || '').toLowerCase();
-  if (host.endsWith('.id') || host.endsWith('.co.id')) return 'id-ID';
-  if (host.endsWith('.my')) return 'ms-MY';
-  const sample = text.slice(0, 1600).toLowerCase();
-  if (/\b(berita|kata|tidak|yang|dan|dengan|untuk|dari|dalam|adalah|pada|akan)\b/.test(sample)) {
-    return host.endsWith('.id') ? 'id-ID' : 'ms-MY';
+  const sample = String(text || '').slice(0, 1800).toLowerCase();
+
+  // Malay and Indonesian share a lot of function words. These markers are
+  // the ones that actually separate the two, so an English article on a .my
+  // or .id site stays in English while a Bahasa article gets the right accent.
+  const msHits = (sample.match(/\b(tak|boleh|kerana|awak|encik|cik|ialah|kerajaan|selamat|terima|kasih|bagaimana|mengapa)\b/g) || []).length;
+  const idHits = (sample.match(/\b(bisa|karena|sudah|belum|sedang|banget|nggak|gak|udah|aja|sih|dong|pemerintah|terhadap|secara|adalah)\b/g) || []).length;
+  const shared = (sample.match(/\b(dan|yang|tidak|dengan|untuk|dari|dalam|pada|akan|ini|itu|saya|kami|mereka|kita|juga|lebih|tahun|hari|baru|kata|berita|negara|rakyat|menteri)\b/g) || []).length;
+
+  if (msHits > idHits) return 'ms-MY';
+  if (idHits > msHits) return 'id-ID';
+  if (shared >= 3) {
+    if (host.endsWith('.id')) return 'id-ID';
+    if (host.endsWith('.my') || host.endsWith('.sg')) return 'ms-MY';
+    return 'ms-MY';
   }
   return 'en-US';
 }
@@ -3469,6 +3484,8 @@ function initPiperControls() {
       + `<option value="server-libritts-m2">Server · LibriVox male 2</option>`
       + `<option value="server-libritts-m3">Server · LibriVox male 3</option>`
       + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
+      + `<option value="server-malay">Server · Malay female (BM)</option>`
+      + `<option value="server-malay-male">Server · Malay male (BM)</option>`
       + `<option value="server">Server · American voice</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)

@@ -21,6 +21,8 @@ import subprocess
 import threading
 import time
 import wave
+
+import numpy as np
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -46,10 +48,21 @@ VOICES = {
 }
 DEFAULT_VOICE = "en_US-amy-low"
 
+# Kecil-TTS is a tiny (8.5 MB) Malay model. Piper has no Malay voice, so these
+# two IDs route through a separate ONNX engine while sharing the same cache
+# and HTTP surface.
+KECIL_VOICES = {
+    "ms_MY-kecil-yati": "Suarify/kecil-tts-yati-v0.5.0",
+    "ms_MY-kecil-firdaus": "Suarify/kecil-tts-firdaus-v0.1",
+}
+
 _voices: dict[str, PiperVoice] = {}
 _locks: dict[str, threading.Lock] = {}
 _last_used: dict[str, float] = {}
 _voice_lock = threading.Lock()
+_kecil_models: dict[str, object] = {}
+_kecil_locks: dict[str, threading.Lock] = {}
+_kecil_lock = threading.Lock()
 _synth_slots = threading.BoundedSemaphore(2)
 IDLE_UNLOAD_SECONDS = 15 * 60
 
@@ -67,6 +80,31 @@ def voice_for(name: str):
             _locks[name] = threading.Lock()
         _last_used[name] = time.time()
         return name, _voices[name], _locks[name]
+
+
+def kecil_for(name: str):
+    repo = KECIL_VOICES[name]
+    with _kecil_lock:
+        if name not in _kecil_models:
+            from kecil_tts import KecilTTS
+            log(f"loading Kecil voice {name}")
+            _kecil_models[name] = KecilTTS.from_pretrained(repo)
+            _kecil_locks[name] = threading.Lock()
+        return _kecil_models[name], _kecil_locks[name]
+
+
+def kecil_wav(name: str, text: str) -> bytes:
+    model, lock = kecil_for(name)
+    with lock:
+        samples = model(text)
+    pcm = np.clip(np.asarray(samples, dtype=np.float32), -1.0, 1.0)
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as wav:
+        wav.setnchannels(1)
+        wav.setsampwidth(2)
+        wav.setframerate(24000)
+        wav.writeframes((pcm * 32767).astype(np.int16).tobytes())
+    return buffer.getvalue()
 
 
 def wav_bytes(voice: PiperVoice, text: str, rate: float, speaker: int | None = None) -> bytes:
@@ -153,9 +191,12 @@ def synthesize(text: str, voice_name: str, rate: float, speaker: int | None = No
     except OSError:
         pass
 
-    name, voice, lock = voice_for(voice_name)
-    with lock:
-        audio = mp3_bytes(wav_bytes(voice, text, rate, speaker))
+    if voice_name in KECIL_VOICES:
+        audio = mp3_bytes(kecil_wav(voice_name, text))
+    else:
+        name, voice, lock = voice_for(voice_name)
+        with lock:
+            audio = mp3_bytes(wav_bytes(voice, text, rate, speaker))
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(audio)
@@ -203,7 +244,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self, head_only: bool = False) -> None:
         parsed = urlparse(self.path)
         if parsed.path == "/health":
-            self.json(200, {"ok": True, "voices": [name for name, path in VOICES.items() if path.exists()]})
+            self.json(200, {"ok": True, "voices": [name for name, path in VOICES.items() if path.exists()] + list(KECIL_VOICES)})
             return
         if parsed.path != "/tts":
             self.json(404, {"ok": False, "error": "not-found"})
