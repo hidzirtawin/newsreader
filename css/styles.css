@@ -5455,6 +5455,22 @@ body.reader-open {
   opacity: 0.55;
 }
 
+.listen-preview {
+  padding: 4px 7px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.66rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.listen-preview:hover {
+  border-color: var(--highlight-green);
+  color: var(--highlight-green);
+}
+
 .listen-rate input[type="range"] {
   width: 118px;
   height: 18px;

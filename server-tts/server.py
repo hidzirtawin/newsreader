@@ -21,6 +21,8 @@ import subprocess
 import threading
 import time
 import wave
+
+import numpy as np
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -46,10 +48,30 @@ VOICES = {
 }
 DEFAULT_VOICE = "en_US-amy-low"
 
+KOKORO_VOICES = {
+    "en_US-kokoro-heart": "af_heart",
+    "en_US-kokoro-michael": "am_michael",
+    "en_GB-kokoro-emma": "bf_emma",
+    "en_GB-kokoro-george": "bm_george",
+}
+SUPERTONIC_VOICES = {
+    "en_US-supertonic-f1": ("en", "F1"),
+    "en_US-supertonic-f2": ("en", "F2"),
+    "en_US-supertonic-m1": ("en", "M1"),
+    "en_US-supertonic-m2": ("en", "M2"),
+    "id_ID-supertonic-f1": ("id", "F1"),
+}
+KOKORO_MODEL = ROOT / "kokoro" / "kokoro-v1.0.int8.onnx"
+KOKORO_VOICES_FILE = ROOT / "kokoro" / "voices-v1.0.bin"
+
 _voices: dict[str, PiperVoice] = {}
 _locks: dict[str, threading.Lock] = {}
 _last_used: dict[str, float] = {}
 _voice_lock = threading.Lock()
+_kokoro_model = None
+_kokoro_lock = threading.Lock()
+_supertonic_model = None
+_supertonic_lock = threading.Lock()
 _synth_slots = threading.BoundedSemaphore(2)
 IDLE_UNLOAD_SECONDS = 15 * 60
 
@@ -69,6 +91,92 @@ def voice_for(name: str):
         return name, _voices[name], _locks[name]
 
 
+def supertonic_for():
+    global _supertonic_model
+    with _supertonic_lock:
+        if _supertonic_model is None:
+            from supertonic import TTS
+            log("loading Supertonic voice model")
+            _supertonic_model = TTS(auto_download=True)
+        return _supertonic_model
+
+
+def supertonic_wav(voice_name: str, text: str) -> bytes:
+    model = supertonic_for()
+    lang, voice = SUPERTONIC_VOICES[voice_name]
+    style = model.get_voice_style(voice_name=voice)
+    samples, _duration = model.synthesize(
+        text,
+        voice_style=style,
+        total_steps=10,
+        speed=1.0,
+        max_chunk_length=300,
+        silence_duration=0.2,
+        lang=lang,
+    )
+    pcm = np.asarray(samples).reshape(-1)
+    pcm = (pcm * 32767).clip(-32768, 32767).astype("int16")
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as wav:
+        wav.setnchannels(1)
+        wav.setsampwidth(2)
+        wav.setframerate(int(model.sample_rate))
+        wav.writeframes(pcm.tobytes())
+    return buffer.getvalue()
+
+
+def kokoro_for():
+    global _kokoro_model
+    with _kokoro_lock:
+        if _kokoro_model is None:
+            from kokoro_onnx import Kokoro
+            log("loading Kokoro voice model")
+            _kokoro_model = Kokoro(str(KOKORO_MODEL), str(KOKORO_VOICES_FILE))
+        return _kokoro_model
+
+
+def kokoro_wav(voice_name: str, text: str) -> bytes:
+    model = kokoro_for()
+    samples, sample_rate = model.create(
+        text,
+        voice=KOKORO_VOICES[voice_name],
+        speed=1.0,
+        lang="en-us" if "_US-" in voice_name else "en-gb",
+    )
+    pcm = (samples * 32767).clip(-32768, 32767).astype("int16")
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as wav:
+        wav.setnchannels(1)
+        wav.setsampwidth(2)
+        wav.setframerate(int(sample_rate))
+        wav.writeframes(pcm.tobytes())
+    return buffer.getvalue()
+
+
+def normalize_for_speech(text: str) -> str:
+    """Turn newsroom shorthand into words the voice can pronounce cleanly."""
+    value = str(text or "")
+    value = re.sub(r"https?://\S+|www\.\S+", " ", value, flags=re.I)
+    value = re.sub(r"\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b", " ", value)
+    value = value.replace("&", " and ")
+    value = re.sub(r"\*\*|__|`+|^#{1,6}\s*", " ", value, flags=re.M)
+    value = re.sub(r"\bDr\.?\s+", "Doctor ", value, flags=re.I)
+    value = re.sub(r"\bMr\.?\s+", "Mister ", value, flags=re.I)
+    value = re.sub(r"\bMrs\.?\s+", "Missus ", value, flags=re.I)
+    value = re.sub(r"\bMs\.?\s+", "Miss ", value, flags=re.I)
+    value = re.sub(r"\bvs\.?\s+", "versus ", value, flags=re.I)
+    value = re.sub(r"\betc\.", "et cetera", value, flags=re.I)
+    value = re.sub(r"\be\.g\.", "for example", value, flags=re.I)
+    value = re.sub(r"\bi\.e\.", "that is", value, flags=re.I)
+    value = re.sub(r"\bNo\.\s*(?=\d)", "number ", value, flags=re.I)
+    value = re.sub(r"(?:RM|MYR)\s*([\d,.]+)", r"\1 ringgit", value, flags=re.I)
+    value = re.sub(r"\$\s*([\d,.]+)", r"\1 dollars", value)
+    value = re.sub(r"£\s*([\d,.]+)", r"\1 pounds", value)
+    value = re.sub(r"€\s*([\d,.]+)", r"\1 euros", value)
+    value = re.sub(r"(\d)\s*%", r"\1 percent", value)
+    return re.sub(r"\s+", " ", value).strip()
+
+
 def wav_bytes(voice: PiperVoice, text: str, rate: float, speaker: int | None = None) -> bytes:
     available = getattr(voice.config, "num_speakers", 1) or 1
     if speaker is None or not 0 <= speaker < available:
@@ -76,6 +184,7 @@ def wav_bytes(voice: PiperVoice, text: str, rate: float, speaker: int | None = N
     config = SynthesisConfig(
         speaker_id=speaker,
         length_scale=max(0.35, min(3.0, 1.0 / max(0.5, min(3.0, rate)))),
+        sentence_silence=0.15,
     )
     buffer = io.BytesIO()
     with wave.open(buffer, "wb") as wav:
@@ -88,7 +197,8 @@ def mp3_bytes(wav: bytes) -> bytes:
         [
             "ffmpeg", "-hide_banner", "-loglevel", "error",
             "-f", "wav", "-i", "pipe:0",
-            "-codec:a", "libmp3lame", "-b:a", "64k", "-ac", "1", "-ar", "22050",
+            "-codec:a", "libmp3lame", "-b:a", "96k", "-ac", "1", "-ar", "22050",
+            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
             "-f", "mp3", "pipe:1",
         ],
         input=wav,
@@ -153,9 +263,14 @@ def synthesize(text: str, voice_name: str, rate: float, speaker: int | None = No
     except OSError:
         pass
 
-    name, voice, lock = voice_for(voice_name)
-    with lock:
-        audio = mp3_bytes(wav_bytes(voice, text, rate, speaker))
+    if voice_name in SUPERTONIC_VOICES:
+        audio = mp3_bytes(supertonic_wav(voice_name, text))
+    elif voice_name in KOKORO_VOICES:
+        audio = mp3_bytes(kokoro_wav(voice_name, text))
+    else:
+        name, voice, lock = voice_for(voice_name)
+        with lock:
+            audio = mp3_bytes(wav_bytes(voice, text, rate, speaker))
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(audio)
@@ -203,7 +318,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self, head_only: bool = False) -> None:
         parsed = urlparse(self.path)
         if parsed.path == "/health":
-            self.json(200, {"ok": True, "voices": [name for name, path in VOICES.items() if path.exists()]})
+            self.json(200, {"ok": True, "voices": [name for name, path in VOICES.items() if path.exists()] + [name for name in KOKORO_VOICES if KOKORO_MODEL.exists()] + list(SUPERTONIC_VOICES)})
             return
         if parsed.path != "/tts":
             self.json(404, {"ok": False, "error": "not-found"})
@@ -227,6 +342,11 @@ class Handler(BaseHTTPRequestHandler):
             speaker = int((query.get("speaker") or [""])[0])
         except ValueError:
             speaker = None
+
+        text = normalize_for_speech(text)
+        if not text:
+            self.json(400, {"ok": False, "error": "empty-text"})
+            return
 
         if not _synth_slots.acquire(timeout=25):
             self.json(503, {"ok": False, "error": "busy"})

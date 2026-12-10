@@ -836,7 +836,7 @@ export default {
       const text = String(url.searchParams.get('text') || '').replace(/\s+/g, ' ').trim().slice(0, 1200);
       if (!text) return json({ ok: false, error: 'missing-text' }, { status: 400 });
       if (!env.TTS_KEY) return json({ ok: false, error: 'tts-not-configured' }, { status: 503 });
-      const voice = /^(en_US-(?:amy-low|hfc_female-medium|libritts_r-medium|libritts-high)|id_ID-news_tts-medium|zh_CN-huayan-(?:x_low|medium))$/.test(url.searchParams.get('voice') || '')
+      const voice = /^(en_US-(?:amy-low|hfc_female-medium|libritts_r-medium|libritts-high)|id_ID-news_tts-medium|en_US-kokoro-(?:heart|michael)|en_GB-kokoro-(?:emma|george)|en_US-supertonic-(?:f1|f2|m1|m2)|id_ID-supertonic-f1|zh_CN-huayan-(?:x_low|medium))$/.test(url.searchParams.get('voice') || '')
         ? url.searchParams.get('voice')
         : 'en_US-amy-low';
       const rate = Math.max(0.5, Math.min(4, Number(url.searchParams.get('rate')) || 1));

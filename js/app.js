@@ -257,6 +257,7 @@ const els = {
   globalSearchModal: $('#globalSearchModal'),
   globalSearchInput: $('#globalSearchInput'),
   globalSearchResults: $('#globalSearchResults'),
+  voicePreviewAudio: $('#voicePreviewAudio'),
   sourceHealthModal: $('#sourceHealthModal'),
   sourceHealthSummary: $('#sourceHealthSummary'),
   sourceHealthFeedList: $('#sourceHealthFeedList'),
@@ -2673,6 +2674,13 @@ const SERVER_ENGINES = new Set([
   'server-libritts-m2',
   'server-libritts-m3',
   'server-libritts-high',
+  'server-kokoro',
+  'server-kokoro-male',
+  'server-kokoro-uk',
+  'server-kokoro-uk-male',
+  'server-supertonic',
+  'server-supertonic-male',
+  'server-supertonic-id',
 ]);
 
 const SERVER_VOICE_IDS = {
@@ -2684,7 +2692,22 @@ const SERVER_VOICE_IDS = {
   'server-libritts-m2': 'en_US-libritts_r-medium#400',
   'server-libritts-m3': 'en_US-libritts_r-medium#300',
   'server-libritts-high': 'en_US-libritts-high',
+  'server-kokoro': 'en_US-kokoro-heart',
+  'server-kokoro-male': 'en_US-kokoro-michael',
+  'server-kokoro-uk': 'en_GB-kokoro-emma',
+  'server-kokoro-uk-male': 'en_GB-kokoro-george',
+  'server-supertonic': 'en_US-supertonic-f1',
+  'server-supertonic-male': 'en_US-supertonic-m1',
+  'server-supertonic-id': 'id_ID-supertonic-f1',
 };
+
+function isKokoroEngine(value = state.piperVoiceId) {
+  return /^server-kokoro/.test(value || '');
+}
+
+function isSupertonicEngine(value = state.piperVoiceId) {
+  return /^server-supertonic/.test(value || '');
+}
 
 function isServerEngine(value = state.piperVoiceId) {
   return SERVER_ENGINES.has(value);
@@ -2693,8 +2716,12 @@ function isServerEngine(value = state.piperVoiceId) {
 function serverVoiceFor(lang, engine = state.piperVoiceId) {
   const mobile = isMobileDevice();
   if (/^zh/i.test(lang || '')) return mobile ? 'zh_CN-huayan-x_low' : 'zh_CN-huayan-medium';
-  if (/^(id|ms)/i.test(lang || '')) return 'id_ID-news_tts-medium';
+  if (/^(id|ms)/i.test(lang || '')) {
+    return engine === 'server-supertonic-id' ? 'id_ID-supertonic-f1' : 'id_ID-news_tts-medium';
+  }
   if (/^en/i.test(lang || '')) {
+    // The desktop default uses the richer studio model; phones stay on medium.
+    if (engine === 'server-libritts' && !mobile) return 'en_US-libritts-high';
     const selected = SERVER_VOICE_IDS[engine];
     if (selected) return selected;
     return mobile ? 'en_US-amy-low' : 'en_US-hfc_female-medium';
@@ -2706,6 +2733,50 @@ function serverTtsEndpoint(text) {
   const [voice, speaker] = String(state.speechServerVoice || 'en_US-amy-low').split('#');
   const speakerParam = speaker === undefined ? '' : `&speaker=${encodeURIComponent(speaker)}`;
   return `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=1${speakerParam}`;
+}
+
+async function previewSelectedVoice() {
+  const article = state.readerArticle;
+  const lang = detectSpeechLang(`${article?.title || ''} ${article?.summary || ''}`, article?.domain);
+  const sample = /^(id|ms)/i.test(lang)
+    ? 'Selamat pagi. Ini contoh suara untuk berita hari ini.'
+    : (/^zh/i.test(lang) ? '早上好，这是今天的新闻朗读示例。' : 'This is how the news will sound today.');
+  if (isServerEngine()) {
+    const voice = serverVoiceFor(lang, state.piperVoiceId);
+    if (!voice) { showToast('No preview is available for this voice.'); return; }
+    state.speechServerVoice = voice;
+    const [voiceId, speaker] = voice.split('#');
+    const speakerParam = speaker === undefined ? '' : `&speaker=${encodeURIComponent(speaker)}`;
+    const url = `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(sample)}&voice=${encodeURIComponent(voiceId)}&rate=1${speakerParam}`;
+    const audio = els.voicePreviewAudio;
+    if (audio) {
+      audio.pause();
+      audio.src = url;
+      audio.playbackRate = 1;
+      audio.play().catch(() => showToast('Preview could not play. Tap Preview again.'));
+      showToast('Playing voice preview…');
+    }
+    return;
+  }
+  if (state.piperVoiceId === 'browser') {
+    if (!('speechSynthesis' in window)) return showToast('No device voice is available.');
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(sample);
+    utterance.lang = lang;
+    window.speechSynthesis.speak(utterance);
+    return;
+  }
+  try {
+    showToast('Preparing voice preview…');
+    const blob = await piperWav(sample, piperVoiceFor(lang, state.piperVoiceId));
+    const audio = els.voicePreviewAudio;
+    if (!audio) return;
+    audio.pause();
+    audio.src = URL.createObjectURL(blob);
+    audio.play().catch(() => showToast('Preview could not play. Tap Preview again.'));
+  } catch {
+    showToast('That voice is not available for a preview right now.');
+  }
 }
 
 function ensureSpeechQueue() {
@@ -2721,7 +2792,7 @@ function ensureSpeechQueue() {
   state.speechQueue = new SpeechQueue({
     synthesize: tts.synthesize,
     audio: els.piperAudio,
-    chunkChars: isMobileDevice() ? 280 : 400,
+    chunkChars: isSupertonicEngine() ? 300 : (isKokoroEngine() ? 240 : (isMobileDevice() ? 280 : 400)),
     lookahead: isMobileDevice() ? 4 : 6,
     rate: state.piperRate,
     voice: 'server',
@@ -2849,6 +2920,7 @@ function startServerSpeech() {
   state.listeningArticleId = article.id;
   state.listenProgressLoading = true;
   const queue = ensureSpeechQueue();
+  queue.chunkChars = isSupertonicEngine() ? 300 : (isKokoroEngine() ? 240 : (isMobileDevice() ? 280 : 400));
   queue.setRate(state.piperRate);
   queue.setVoice(`server:${voice}`);
   const resume = state.pendingListenResume;
@@ -3483,6 +3555,13 @@ function initPiperControls() {
       + `<option value="server-libritts-m2">Server · LibriVox male 2</option>`
       + `<option value="server-libritts-m3">Server · LibriVox male 3</option>`
       + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
+      + `<option value="server-kokoro">Server · Kokoro natural (female)</option>`
+      + `<option value="server-kokoro-male">Server · Kokoro natural (male)</option>`
+      + `<option value="server-kokoro-uk">Server · Kokoro British (female)</option>`
+      + `<option value="server-kokoro-uk-male">Server · Kokoro British (male)</option>`
+      + `<option value="server-supertonic">Server · Supertonic female</option>`
+      + `<option value="server-supertonic-male">Server · Supertonic male</option>`
+      + `<option value="server-supertonic-id">Server · Supertonic Indonesian</option>`
       + `<option value="server">Server · American voice</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
@@ -9584,6 +9663,8 @@ els.sourceHealthModal?.addEventListener('click', (event) => {
   if (event.target === els.sourceHealthModal) closeModal(els.sourceHealthModal);
 });
 document.getElementById('checkRadioHealthBtn')?.addEventListener('click', checkRadioHealth);
+
+document.getElementById('listenPreviewBtn')?.addEventListener('click', previewSelectedVoice);
 
 els.globalSearchBtn?.addEventListener('click', openGlobalSearch);
 document.getElementById('closeGlobalSearchBtn')?.addEventListener('click', closeGlobalSearch);

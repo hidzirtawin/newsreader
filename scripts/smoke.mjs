@@ -169,7 +169,7 @@ async function browserChecks() {
       await card.click();
       await page.waitForSelector('#readerListenBtn', { timeout: 20_000 });
       await page.click('#readerListenBtn');
-      await page.waitForTimeout(7000);
+      await page.waitForTimeout(12000);
       const state = await page.evaluate(() => {
         const audio = document.getElementById('piperAudio');
         return { paused: audio?.paused, currentTime: audio?.currentTime || 0, highlight: Boolean(document.querySelector('mark.reader-listen-mark, .reader-listening')) };

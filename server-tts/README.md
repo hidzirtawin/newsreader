@@ -22,6 +22,9 @@ on the VPS, reachable only through Cloudflare, with a Worker holding the key.
   en_US-libritts_r-medium.onnx(.json)
   en_US-libritts-high.onnx(.json)
   id_ID-news_tts-medium.onnx(.json)
+  kokoro/
+    kokoro-v1.0.int8.onnx
+    voices-v1.0.bin
   zh_CN-huayan-x_low.onnx(.json)
   zh_CN-huayan-medium.onnx(.json)
   cache/                  generated MP3s, capped at 512 MB
@@ -41,7 +44,13 @@ uv python install 3.12
 mkdir -p /opt/newsreader-tts && cd /opt/newsreader-tts
 uv venv .venv --python 3.12
 . .venv/bin/activate
-uv pip install piper-tts
+uv pip install piper-tts kokoro-onnx supertonic
+# Kokoro models (about 90 MB + 27 MB):
+curl -L -o kokoro/kokoro-v1.0.int8.onnx \
+  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
+curl -L -o kokoro/voices-v1.0.bin \
+  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+# Supertonic downloads its ~400 MB model cache on first use.
 python -m piper_tts.download_voices \
   en_US-amy-low en_US-hfc_female-medium \
   en_US-libritts_r-medium en_US-libritts-high \
@@ -99,6 +108,9 @@ time (280 characters on phones, 400 on desktop). Identical chunks are served
 from the disk cache. `en_US-libritts_r-medium` is the audiobook voice;
 `speaker=0..903` selects one of its 904 LibriVox speakers.
 `en_US-libritts-high` is a larger studio voice that is slower to generate.
+`en_US-kokoro-*` uses Kokoro-82M, and `en_US-supertonic-*` / `id_ID-supertonic-f1`
+use Supertonic 3. Both are optional higher-quality engines; the app falls back
+to Piper when one is unavailable.
 Malay and Indonesian articles both use `id_ID-news_tts-medium`, the closest
 available Piper voice for Bahasa content.
 
