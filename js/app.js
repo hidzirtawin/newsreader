@@ -3329,8 +3329,8 @@ function initPiperControls() {
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
     els.listenVoiceSelect.innerHTML = `<option value="server">Server voice · instant</option>`
-      + `<option value="server-libritts">Server · LibriTTS audiobook</option>`
-      + `<option value="server-libritts-high">Server · LibriTTS studio (slower)</option>`
+      + `<option value="server-libritts">Server · LibriVox / LibriTTS</option>`
+      + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
         .join('')}<option value="browser">Device voice · most reliable on phones</option>`;
@@ -7707,7 +7707,10 @@ window.addEventListener('pagehide', () => {
   if (state.player.playing) savePodcastPosition(true);
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'hidden' && state.player.playing) savePodcastPosition(true);
+  if (document.visibilityState !== 'hidden') return;
+  if (state.player.playing) savePodcastPosition(true);
+  // Re-assert playback after a lock/blackout so iOS keeps narration alive.
+  if (state.listeningActive || state.player.playing) configureAudioSession();
 });
 
 els.dockCloseBtn.addEventListener('click', closeAudioDock);
