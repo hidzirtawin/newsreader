@@ -1890,6 +1890,17 @@ function listenProgressLoading(label = 'Preparing voice…') {
   if (els.listenProgressBar) els.listenProgressBar.style.width = '';
 }
 
+function listenProgressBlocked() {
+  if (!els.listenProgress) return;
+  state.listenProgressLoading = false;
+  if (state.listenProgressTimer) clearInterval(state.listenProgressTimer);
+  state.listenProgressTimer = null;
+  if (els.listenProgressBar) els.listenProgressBar.style.width = '0%';
+  if (els.listenProgressText) els.listenProgressText.textContent = 'Tap Play to resume';
+  els.listenProgress.hidden = false;
+  els.listenProgress.classList.remove('loading');
+}
+
 function listenProgressActivate(base = 0, chars = 0) {
   state.listenProgressLoading = false;
   state.listenProgressBase = Math.max(0, Number(base) || 0);
@@ -1908,10 +1919,7 @@ function listenProgressActivate(base = 0, chars = 0) {
     let done = state.listenProgressBase;
     const chars = state.listenProgressChars;
     let progressed = false;
-    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperBuffer?.duration) {
-      done += chars * Math.min(1, piperWebAudioProgress() / state.piperBuffer.duration);
-      progressed = true;
-    } else if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
+    if (state.readerSpeechMode === 'piper' && els.piperAudio?.duration) {
       done += chars * Math.min(1, els.piperAudio.currentTime / els.piperAudio.duration);
       progressed = true;
     } else if (state.readerSpeechMode !== 'piper') {
@@ -2061,28 +2069,13 @@ function updateListenUi() {
 }
 
 function unlockPiperAudio() {
-  if (isMobileDevice()) {
-    try {
-      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContextClass) return;
-      if (!state.piperContext) state.piperContext = new AudioContextClass();
-      // This must happen synchronously in the Listen-button tap. Later chunks
-      // are fetched asynchronously; resuming and starting one silent sample
-      // here keeps iOS Safari from treating their playback as gestureless.
-      const resumed = state.piperContext.resume();
-      resumed?.catch?.(() => {});
-      try {
-        const buffer = state.piperContext.createBuffer(1, 1, 22050);
-        const source = state.piperContext.createBufferSource();
-        source.buffer = buffer;
-        source.connect(state.piperContext.destination);
-        source.start(0);
-      } catch { /* the context may already be unlocked */ }
-    } catch { /* fall back to the audio element */ }
-    return;
-  }
+  // One native audio element for every platform. Unlocking it inside the tap
+  // lets later server chunks play without a second gesture and keeps the iOS
+  // audio session alive across pauses, calls and screen locks.
   const audio = els.piperAudio;
-  if (!audio || audio.dataset.unlocked === '1') return;
+  if (!audio) return;
+  // Re-unlock on every Listen tap. iOS can drop the media session after a
+  // call or lock screen even when the element worked earlier.
   try {
     audio.src = SILENT_WAV;
     const silentSrc = audio.src;
@@ -2214,16 +2207,9 @@ function switchToBrowserVoice(message) {
 }
 
 function playPiperUrl(url, token) {
-  if (isMobileDevice() && state.piperContext) {
-    playPiperWebAudio(url, token).catch(() => {
-      if (token === state.readerSpeechToken) {
-        switchToBrowserVoice('Piper playback was blocked on this mobile browser. Using the device voice.');
-      }
-    });
-    return true;
-  }
   const audio = els.piperAudio;
   if (!audio || !url) return false;
+  audio.playsInline = true;
   audio.onplaying = () => {
     if (token !== state.readerSpeechToken) return;
     safeSet('newsreader_voice_loading_at', '0');
@@ -2241,11 +2227,24 @@ function playPiperUrl(url, token) {
     failed = true;
     switchToBrowserVoice(message);
   };
-  audio.onerror = () => fallback('The Piper audio could not play on this device. Using the browser voice.');
+  audio.onerror = () => fallback('The audio could not play on this device. Using the browser voice.');
   audio.src = url;
   audio.playbackRate = Math.max(0.5, Math.min(4, Number(state.piperRate) || 1));
   audio.preservesPitch = true;
-  audio.play().catch(() => fallback('Mobile playback blocked the Piper audio. Using the browser voice.'));
+  audio.play().catch((error) => {
+    if (error?.name === 'NotAllowedError' || /gesture|interact/i.test(error?.message || '')) {
+      // Keep the clip and the queue. A call, lock screen or app switch
+      // interrupted autoplay; the next Play tap resumes this same chunk.
+      state.listeningPaused = true;
+      setListenKicker('Autoplay blocked · tap Play');
+      listenProgressBlocked();
+      updateMediaSessionPlayback('paused');
+      updateListenUi();
+      showToast('Audio is ready. Tap Play to resume where it stopped.', { duration: 9000 });
+      return;
+    }
+    fallback('Mobile playback blocked the audio. Using the device voice.');
+  });
   updatePiperMediaPosition();
   return true;
 }
@@ -2340,7 +2339,9 @@ async function getPiperUrl(text, token) {
 function prefetchPiper(index, token) {
   const text = state.readerSpeechQueue[index];
   if (!text) return;
-  getPiperUrl(text, token).catch(() => {});
+  getPiperUrl(text, token).then((url) => {
+    if (typeof url === 'string' && /^https?:/i.test(url)) fetch(url, { cache: 'force-cache' }).catch(() => {});
+  }).catch(() => {});
 }
 
 function speakBrowserChunk(chunk, token, immediate = false) {
@@ -2503,7 +2504,11 @@ async function speakNextChunk(firstImmediate = false) {
     }
     setListenKicker(state.readerSpeechVoice.startsWith('server:') ? 'Server voice' : 'In-app voice');
     playPiperUrl(url, token);
-    if (!isMobileDevice()) prefetchPiper(state.readerSpeechIndex + 1, token);
+    const server = state.readerSpeechVoice.startsWith('server:');
+    if (!isMobileDevice() || server) {
+      const ahead = server ? 3 : 1;
+      for (let offset = 1; offset <= ahead; offset += 1) prefetchPiper(state.readerSpeechIndex + offset, token);
+    }
   } catch {
     if (token !== state.readerSpeechToken) return;
     switchToBrowserVoice('In-app voice could not start. Using the device voice.');
@@ -2633,7 +2638,9 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   const sentences = text.match(/[^.!?。！？]+[.!?。！？]?/g) || [text];
   const chunks = [];
   let current = '';
-  const chunkLimit = state.piperVoiceId !== 'browser' && isMobileDevice() ? 120 : 200;
+  const chunkLimit = state.piperVoiceId === 'server'
+    ? (isMobileDevice() ? 280 : 400)
+    : (state.piperVoiceId !== 'browser' && isMobileDevice() ? 120 : 200);
   for (const sentence of sentences) {
     if ((current + sentence).length > chunkLimit && current) {
       chunks.push(current.trim());
@@ -2677,6 +2684,10 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
     safeSet('newsreader_voice_loading_at', String(startedAt));
     const countdown = setInterval(() => {
       if (piperToken !== state.readerSpeechToken || !state.readerSpeaking) {
+        clearInterval(countdown);
+        return;
+      }
+      if (state.listeningPaused) {
         clearInterval(countdown);
         return;
       }
@@ -3008,25 +3019,26 @@ function toggleListeningPause() {
       state.listenProgressStart += Date.now() - state.listenProgressPauseAt;
       state.listenProgressPauseAt = 0;
     }
-    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperContext) {
-      if (state.piperSource) {
-        pausePiperWebAudio(false).catch(() => {
-          switchToBrowserVoice('Mobile audio could not resume. Using the device voice.');
-        });
-      } else if (state.piperPendingUrl) {
+    if (state.readerSpeechMode === 'piper') {
+      if (state.piperPendingUrl) {
         const url = state.piperPendingUrl;
         state.piperPendingUrl = '';
         playPiperUrl(url, state.readerSpeechToken);
+      } else if (els.piperAudio?.src) {
+        els.piperAudio.play().catch((error) => {
+          if (error?.name === 'NotAllowedError' || /gesture|interact/i.test(error?.message || '')) {
+            state.listeningPaused = true;
+            setListenKicker('Autoplay blocked · tap Play');
+            listenProgressBlocked();
+            updateMediaSessionPlayback('paused');
+            updateListenUi();
+            return;
+          }
+          switchToBrowserVoice('Mobile playback blocked the audio. Using the device voice.');
+        });
       } else if (!state.piperChunkPending) {
         speakNextChunk();
-      } else {
-        // Inference is still running; its completion will start playback now
-        // that the paused flag is clear.
       }
-    } else if (state.readerSpeechMode === 'piper' && els.piperAudio?.src) {
-      els.piperAudio.play().catch(() => {
-        switchToBrowserVoice('Mobile playback blocked the Piper audio. Using the browser voice.');
-      });
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.resume();
     } else {
@@ -3034,12 +3046,7 @@ function toggleListeningPause() {
     }
     updateMediaSessionPlayback('playing');
   } else {
-    if (state.readerSpeechMode === 'piper' && isMobileDevice() && state.piperContext) {
-      const progress = piperWebAudioProgress();
-      if (state.piperBuffer) state.piperOffset = progress;
-      state.piperStartedAt = state.piperContext.currentTime;
-      pausePiperWebAudio(true).catch(() => {});
-    } else if (state.readerSpeechMode === 'piper') {
+    if (state.readerSpeechMode === 'piper') {
       els.piperAudio?.pause();
     } else if (state.readerSpeechMode === 'browser' && 'speechSynthesis' in window) {
       window.speechSynthesis.pause();
