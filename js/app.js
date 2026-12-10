@@ -2075,10 +2075,25 @@ function updateListenUi() {
   }
 }
 
+function configureAudioSession() {
+  // Tell iOS this is media playback, not a short effect. Without this the
+  // system can stop narration when the screen blacks out or the phone locks.
+  try {
+    if ('audioSession' in navigator) navigator.audioSession.type = 'playback';
+  } catch { /* older Safari */ }
+  const audio = els.piperAudio;
+  if (audio) {
+    audio.setAttribute('playsinline', '');
+    audio.setAttribute('webkit-playsinline', '');
+    audio.setAttribute('x-webkit-airplay', 'allow');
+  }
+}
+
 function unlockPiperAudio() {
   // One native audio element for every platform. Unlocking it inside the tap
   // lets later server chunks play without a second gesture and keeps the iOS
   // audio session alive across pauses, calls and screen locks.
+  configureAudioSession();
   const audio = els.piperAudio;
   if (!audio) return;
   // Re-unlock on every Listen tap. iOS can drop the media session after a
@@ -2550,10 +2565,20 @@ function finishReaderSpeech() {
   stopReaderSpeech();
 }
 
-function serverVoiceFor(lang) {
+const SERVER_ENGINES = new Set(['server', 'server-libritts', 'server-libritts-high']);
+
+function isServerEngine(value = state.piperVoiceId) {
+  return SERVER_ENGINES.has(value);
+}
+
+function serverVoiceFor(lang, engine = state.piperVoiceId) {
   const mobile = isMobileDevice();
   if (/^zh/i.test(lang || '')) return mobile ? 'zh_CN-huayan-x_low' : 'zh_CN-huayan-medium';
-  if (/^en/i.test(lang || '')) return mobile ? 'en_US-amy-low' : 'en_US-hfc_female-medium';
+  if (/^en/i.test(lang || '')) {
+    if (engine === 'server-libritts') return 'en_US-libritts_r-medium';
+    if (engine === 'server-libritts-high') return 'en_US-libritts-high';
+    return mobile ? 'en_US-amy-low' : 'en_US-hfc_female-medium';
+  }
   return '';
 }
 
@@ -2602,6 +2627,7 @@ function handleSpeechQueueState(queueState) {
     state.speechStarted = true;
     state.listeningPaused = false;
     state.readerSpeaking = true;
+    configureAudioSession();
     state.listenProgressLoading = false;
     if (els.listenProgress) {
       els.listenProgress.hidden = false;
@@ -2679,7 +2705,7 @@ function startServerSpeech() {
   const text = readerSpeechText().replace(/\s+/g, ' ').trim();
   if (text.length < 30) return false;
   const lang = detectSpeechLang(text, article.domain);
-  const voice = serverVoiceFor(lang);
+  const voice = serverVoiceFor(lang, state.piperVoiceId);
   if (!voice) return false;
   if (state.listeningRetryTimer) {
     clearTimeout(state.listeningRetryTimer);
@@ -2731,7 +2757,7 @@ function detectSpeechLang(text, domain = '') {
 
 function warmInAppVoice(article) {
   if (state.skipWarm || isMobileDevice()) return;
-  if (state.piperVoiceId === 'browser' || state.piperVoiceId === 'server') return;
+  if (state.piperVoiceId === 'browser' || isServerEngine()) return;
   try { if (navigator.connection?.saveData) return; } catch { /* optional */ }
   const lang = detectSpeechLang(`${article?.title || ''} ${article?.summary || ''}`, article?.domain);
   if (!piperSupports(lang)) return;
@@ -2793,9 +2819,9 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
     resetSpeechPlayback();
   }
   state.readerSpeechLang = detectSpeechLang(text, state.readerArticle?.domain);
-  const serverVoice = state.piperVoiceId === 'server' ? serverVoiceFor(state.readerSpeechLang) : '';
+  const serverVoice = isServerEngine() ? serverVoiceFor(state.readerSpeechLang, state.piperVoiceId) : '';
   const canServer = Boolean(serverVoice && els.piperAudio);
-  const canPiper = state.piperVoiceId !== 'browser' && state.piperVoiceId !== 'server'
+  const canPiper = state.piperVoiceId !== 'browser' && !isServerEngine()
     && piperSupports(state.readerSpeechLang) && Boolean(els.piperAudio);
   state.readerSpeechVoice = canServer
     ? `server:${serverVoice}`
@@ -2808,7 +2834,7 @@ function startReaderSpeech({ allowSummary = false, keepEngine = false } = {}) {
   const sentences = text.match(/[^.!?。！？]+[.!?。！？]?/g) || [text];
   const chunks = [];
   let current = '';
-  const chunkLimit = state.piperVoiceId === 'server'
+  const chunkLimit = isServerEngine()
     ? (isMobileDevice() ? 280 : 400)
     : (state.piperVoiceId !== 'browser' && isMobileDevice() ? 120 : 200);
   for (const sentence of sentences) {
@@ -3143,7 +3169,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   updateDockControls();
   setListenKicker(useBrowser ? 'Browser voice' : 'Preparing audio…');
   updateListenUi();
-  listenProgressLoading(useBrowser ? 'Preparing device voice…' : (state.piperVoiceId === 'server' ? 'Preparing server voice…' : 'Preparing in-app voice…'));
+  listenProgressLoading(useBrowser ? 'Preparing device voice…' : (isServerEngine() ? 'Preparing server voice…' : 'Preparing in-app voice…'));
 
   if (useBrowser) {
     // Phones need the very first utterance inside the tap. On a phone the
@@ -3173,7 +3199,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
     return;
   }
 
-  if (state.piperVoiceId === 'server') {
+  if (isServerEngine()) {
     state.speechFallbackTried = false;
     const ready = same && state.readerReady ? Promise.resolve() : waitForReaderReady(12000);
     ready.then(() => {
@@ -3195,7 +3221,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
 
 function toggleListeningPause() {
   if (!state.readerSpeaking) return;
-  if (state.piperVoiceId === 'server' && state.speechQueue) {
+  if (isServerEngine() && state.speechQueue) {
     state.speechQueue.toggle();
     return;
   }
@@ -3267,7 +3293,7 @@ function initPiperControls() {
     safeSet('newsreader_piper_voice', state.piperVoiceId);
     safeSet('newsreader_listen_engine_v2', '1');
     safeSet('newsreader_piper_optin', state.piperVoiceId === 'browser' ? '0' : '1');
-  } else if (savedVoice === 'browser' || savedVoice === 'server' || PIPER_VOICES.some((voice) => voice.id === savedVoice)) {
+  } else if (savedVoice === 'browser' || isServerEngine(savedVoice) || PIPER_VOICES.some((voice) => voice.id === savedVoice)) {
     state.piperVoiceId = savedVoice;
     // Older editions defaulted to the system voice. Move those readers to
     // the in-app engine only where it is safe to load the model.
@@ -3287,7 +3313,7 @@ function initPiperControls() {
     safeSet('newsreader_voice_warm_at', '0');
   }
   const loadingAt = Number(safeGet('newsreader_voice_loading_at') || 0);
-  if (loadingAt && Date.now() - loadingAt < 4 * 60 * 1000 && state.piperVoiceId !== 'browser' && state.piperVoiceId !== 'server') {
+  if (loadingAt && Date.now() - loadingAt < 4 * 60 * 1000 && state.piperVoiceId !== 'browser' && !isServerEngine()) {
     // The last session ended while the neural model was loading, most likely
     // because the browser reloaded the tab for memory. Do not trap the reader
     // in that loop: use the device voice until they choose the in-app voice.
@@ -3303,6 +3329,8 @@ function initPiperControls() {
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
     els.listenVoiceSelect.innerHTML = `<option value="server">Server voice · instant</option>`
+      + `<option value="server-libritts">Server · LibriTTS audiobook</option>`
+      + `<option value="server-libritts-high">Server · LibriTTS studio (slower)</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
         .join('')}<option value="browser">Device voice · most reliable on phones</option>`;
@@ -3312,16 +3340,17 @@ function initPiperControls() {
 }
 
 function setPiperVoice(voiceId) {
-  if (voiceId !== 'browser' && voiceId !== 'server' && !PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
-  if (voiceId === 'browser' || voiceId === 'server') releasePiper();
-  if (voiceId !== 'browser' && voiceId !== 'server' && preferDeviceVoice()) {
+  const server = isServerEngine(voiceId);
+  if (voiceId !== 'browser' && !server && !PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
+  if (voiceId === 'browser' || server) releasePiper();
+  if (voiceId !== 'browser' && !server && preferDeviceVoice()) {
     showToast('In-app voice needs more memory. If this phone reloads while preparing audio, choose Server or Device voice.', { duration: 6500 });
   }
   state.piperVoiceId = voiceId;
   safeSet('newsreader_piper_voice', voiceId);
-  safeSet('newsreader_piper_optin', voiceId === 'browser' || voiceId === 'server' ? '0' : '1');
+  safeSet('newsreader_piper_optin', voiceId === 'browser' || server ? '0' : '1');
   if (state.readerSpeaking) {
-    if (voiceId === 'server') {
+    if (server) {
       resetSpeechPlayback();
       state.speechFallbackTried = false;
       startServerSpeech();
@@ -7427,7 +7456,7 @@ function updateListeningMediaSession() {
       ? 'Server voice'
       : (state.readerSpeechMode === 'piper' ? 'In-app voice' : 'Device voice'),
     album: article.source || 'Tawin Newsreader',
-    artwork: article.imageUrl || '',
+    artwork: article.imageUrl || article.image || '',
   });
   updateMediaSessionPlayback(state.listeningPaused ? 'paused' : 'playing');
 }
@@ -9506,6 +9535,7 @@ function boot() {
   scheduleAutoRefresh();
 
   initPiperControls();
+  configureAudioSession();
 
   const savedFishingSpot = safeGet('newsreader_fishing_spot');
   if (FISHING_SPOTS.some((spot) => spot.id === savedFishingSpot)) state.fishingSpotId = savedFishingSpot;

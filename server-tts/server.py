@@ -37,6 +37,8 @@ MAX_CACHE_BYTES = 512 * 1024 * 1024
 VOICES = {
     "en_US-amy-low": ROOT / "en_US-amy-low.onnx",
     "en_US-hfc_female-medium": ROOT / "en_US-hfc_female-medium.onnx",
+    "en_US-libritts_r-medium": ROOT / "en_US-libritts_r-medium.onnx",
+    "en_US-libritts-high": ROOT / "en_US-libritts-high.onnx",
     "zh_CN-huayan-x_low": ROOT / "zh_CN-huayan-x_low.onnx",
     "zh_CN-huayan-medium": ROOT / "zh_CN-huayan-medium.onnx",
 }

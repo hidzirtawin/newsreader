@@ -19,6 +19,8 @@ on the VPS, reachable only through Cloudflare, with a Worker holding the key.
   en_US-amy-low.onnx
   en_US-amy-low.onnx.json
   en_US-hfc_female-medium.onnx(.json)
+  en_US-libritts_r-medium.onnx(.json)
+  en_US-libritts-high.onnx(.json)
   zh_CN-huayan-x_low.onnx(.json)
   zh_CN-huayan-medium.onnx(.json)
   cache/                  generated MP3s, capped at 512 MB
@@ -41,6 +43,7 @@ uv venv .venv --python 3.12
 uv pip install piper-tts
 python -m piper_tts.download_voices \
   en_US-amy-low en_US-hfc_female-medium \
+  en_US-libritts_r-medium en_US-libritts-high \
   zh_CN-huayan-x_low zh_CN-huayan-medium
 ```
 
@@ -90,8 +93,9 @@ X-TTS-KEY: <secret>
 ```
 
 Text is capped at 1,200 characters. The app sends one narration chunk at a
-time (120 characters on phones, 200 on desktop). Identical chunks are served
-from the disk cache.
+time (280 characters on phones, 400 on desktop). Identical chunks are served
+from the disk cache. `en_US-libritts_r-medium` is the audiobook voice;
+`en_US-libritts-high` is a larger studio voice that is slower to generate.
 
 ## Rotating the key
 
