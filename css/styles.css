@@ -407,7 +407,7 @@ a {
 
 .home-quick-access {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   margin-bottom: 12px;
 }
@@ -463,9 +463,12 @@ a {
 }
 
 .quick-access-text strong {
+  overflow: hidden;
   font-family: var(--font-serif);
   font-size: 0.95rem;
   font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .quick-access-text small {

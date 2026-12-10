@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=245">
+  <link rel="stylesheet" href="./css/styles.css?v=246">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -173,7 +173,19 @@
   <button id="newStoriesBtn" class="new-stories-pill" type="button" hidden></button>
 
   <main id="mainContent" class="feed-container">
-    <section class="home-quick-access" aria-label="Quick audio access">
+    <section class="home-quick-access" aria-label="News, podcasts and radio">
+      <button type="button" class="quick-access-card" data-quick-topic="top" aria-pressed="false" title="Open top news">
+        <span class="quick-access-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 5h13v14H4z"></path>
+            <path d="M17 8h3v9a2 2 0 0 1-2 2"></path>
+            <path d="M7 9h7"></path>
+            <path d="M7 12h7"></path>
+            <path d="M7 15h4"></path>
+          </svg>
+        </span>
+        <span class="quick-access-text"><strong>News</strong><small>Top stories</small></span>
+      </button>
       <button type="button" class="quick-access-card" data-quick-topic="podcasts" aria-pressed="false" title="Open podcasts">
         <span class="quick-access-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
