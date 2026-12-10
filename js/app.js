@@ -2673,8 +2673,6 @@ const SERVER_ENGINES = new Set([
   'server-libritts-m2',
   'server-libritts-m3',
   'server-libritts-high',
-  'server-malay',
-  'server-malay-male',
 ]);
 
 const SERVER_VOICE_IDS = {
@@ -2695,10 +2693,7 @@ function isServerEngine(value = state.piperVoiceId) {
 function serverVoiceFor(lang, engine = state.piperVoiceId) {
   const mobile = isMobileDevice();
   if (/^zh/i.test(lang || '')) return mobile ? 'zh_CN-huayan-x_low' : 'zh_CN-huayan-medium';
-  if (/^ms/i.test(lang || '')) {
-    return engine === 'server-malay-male' ? 'ms_MY-kecil-firdaus' : 'ms_MY-kecil-yati';
-  }
-  if (/^id/i.test(lang || '')) return 'id_ID-news_tts-medium';
+  if (/^(id|ms)/i.test(lang || '')) return 'id_ID-news_tts-medium';
   if (/^en/i.test(lang || '')) {
     const selected = SERVER_VOICE_IDS[engine];
     if (selected) return selected;
@@ -3408,10 +3403,14 @@ function toggleListeningPause() {
 }
 
 function initPiperControls() {
-  const savedVoice = safeGet('newsreader_piper_voice');
+  let savedVoice = safeGet('newsreader_piper_voice');
   const migrated = safeGet('newsreader_listen_engine_v2');
   const serverMigrated = safeGet('newsreader_listen_engine_v3');
   const libriMigrated = safeGet('newsreader_listen_engine_v4');
+  if (/^server-malay/i.test(savedVoice || '')) {
+    savedVoice = 'server-libritts';
+    safeSet('newsreader_piper_voice', savedVoice);
+  }
   const engineChoice = safeGet('newsreader_piper_optin');
   const explicitChoice = engineChoice === '1' || engineChoice === '0';
   if (!libriMigrated) {
@@ -3484,8 +3483,6 @@ function initPiperControls() {
       + `<option value="server-libritts-m2">Server · LibriVox male 2</option>`
       + `<option value="server-libritts-m3">Server · LibriVox male 3</option>`
       + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
-      + `<option value="server-malay">Server · Malay female (BM)</option>`
-      + `<option value="server-malay-male">Server · Malay male (BM)</option>`
       + `<option value="server">Server · American voice</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)

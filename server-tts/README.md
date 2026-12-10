@@ -22,7 +22,6 @@ on the VPS, reachable only through Cloudflare, with a Worker holding the key.
   en_US-libritts_r-medium.onnx(.json)
   en_US-libritts-high.onnx(.json)
   id_ID-news_tts-medium.onnx(.json)
-  (Kecil Malay models are cached by Hugging Face, about 8.5 MB each)
   zh_CN-huayan-x_low.onnx(.json)
   zh_CN-huayan-medium.onnx(.json)
   cache/                  generated MP3s, capped at 512 MB
@@ -42,8 +41,7 @@ uv python install 3.12
 mkdir -p /opt/newsreader-tts && cd /opt/newsreader-tts
 uv venv .venv --python 3.12
 . .venv/bin/activate
-uv pip install piper-tts huggingface_hub soundfile
-uv pip install https://huggingface.co/Suarify/kecil-tts-yati-v0.5.0/resolve/main/dist/kecil_tts-0.5.0-py3-none-any.whl
+uv pip install piper-tts
 python -m piper_tts.download_voices \
   en_US-amy-low en_US-hfc_female-medium \
   en_US-libritts_r-medium en_US-libritts-high \
@@ -101,9 +99,8 @@ time (280 characters on phones, 400 on desktop). Identical chunks are served
 from the disk cache. `en_US-libritts_r-medium` is the audiobook voice;
 `speaker=0..903` selects one of its 904 LibriVox speakers.
 `en_US-libritts-high` is a larger studio voice that is slower to generate.
-`ms_MY-kecil-yati` and `ms_MY-kecil-firdaus` are tiny Malay voices; the app
-routes Bahasa Malaysia/Singapore text to Yati automatically and Indonesian
-text to `id_ID-news_tts-medium`.
+Malay and Indonesian articles both use `id_ID-news_tts-medium`, the closest
+available Piper voice for Bahasa content.
 
 
 ## Rotating the key
@@ -119,5 +116,3 @@ npx wrangler deploy --cwd worker
 ## Voice credits
 
 - Piper voices: Rhasspy/Piper and the individual voice donors.
-- `ms_MY-kecil-yati` and `ms_MY-kecil-firdaus`: Kecil-TTS by Suarify, CC BY 4.0.
-  These are synthetic voices; disclose synthetic speech where required.
