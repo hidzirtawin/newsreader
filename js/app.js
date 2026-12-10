@@ -2565,7 +2565,28 @@ function finishReaderSpeech() {
   stopReaderSpeech();
 }
 
-const SERVER_ENGINES = new Set(['server', 'server-libritts', 'server-libritts-high']);
+const SERVER_ENGINES = new Set([
+  'server',
+  'server-libritts',
+  'server-libritts-f1',
+  'server-libritts-f2',
+  'server-libritts-f3',
+  'server-libritts-m1',
+  'server-libritts-m2',
+  'server-libritts-m3',
+  'server-libritts-high',
+]);
+
+const SERVER_VOICE_IDS = {
+  'server-libritts': 'en_US-libritts_r-medium#0',
+  'server-libritts-f1': 'en_US-libritts_r-medium#20',
+  'server-libritts-f2': 'en_US-libritts_r-medium#150',
+  'server-libritts-f3': 'en_US-libritts_r-medium#10',
+  'server-libritts-m1': 'en_US-libritts_r-medium#50',
+  'server-libritts-m2': 'en_US-libritts_r-medium#400',
+  'server-libritts-m3': 'en_US-libritts_r-medium#300',
+  'server-libritts-high': 'en_US-libritts-high',
+};
 
 function isServerEngine(value = state.piperVoiceId) {
   return SERVER_ENGINES.has(value);
@@ -2575,16 +2596,17 @@ function serverVoiceFor(lang, engine = state.piperVoiceId) {
   const mobile = isMobileDevice();
   if (/^zh/i.test(lang || '')) return mobile ? 'zh_CN-huayan-x_low' : 'zh_CN-huayan-medium';
   if (/^en/i.test(lang || '')) {
-    if (engine === 'server-libritts') return 'en_US-libritts_r-medium';
-    if (engine === 'server-libritts-high') return 'en_US-libritts-high';
+    const selected = SERVER_VOICE_IDS[engine];
+    if (selected) return selected;
     return mobile ? 'en_US-amy-low' : 'en_US-hfc_female-medium';
   }
   return '';
 }
 
 function serverTtsEndpoint(text) {
-  const voice = state.speechServerVoice || 'en_US-amy-low';
-  return `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=1`;
+  const [voice, speaker] = String(state.speechServerVoice || 'en_US-amy-low').split('#');
+  const speakerParam = speaker === undefined ? '' : `&speaker=${encodeURIComponent(speaker)}`;
+  return `${REMOTE_DATA_BASE}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=1${speakerParam}`;
 }
 
 function ensureSpeechQueue() {
@@ -3274,9 +3296,20 @@ function initPiperControls() {
   const savedVoice = safeGet('newsreader_piper_voice');
   const migrated = safeGet('newsreader_listen_engine_v2');
   const serverMigrated = safeGet('newsreader_listen_engine_v3');
+  const libriMigrated = safeGet('newsreader_listen_engine_v4');
   const engineChoice = safeGet('newsreader_piper_optin');
   const explicitChoice = engineChoice === '1' || engineChoice === '0';
-  if (!serverMigrated) {
+  if (!libriMigrated) {
+    // LibriVox/LibriTTS is the default narration voice. The first run of
+    // this build moves every reader onto it once; the voice menu still
+    // allows switching to the American, in-app or device voices.
+    state.piperVoiceId = 'server-libritts';
+    safeSet('newsreader_piper_voice', 'server-libritts');
+    safeSet('newsreader_piper_optin', '0');
+    safeSet('newsreader_listen_engine_v2', '1');
+    safeSet('newsreader_listen_engine_v3', '1');
+    safeSet('newsreader_listen_engine_v4', '1');
+  } else if (!serverMigrated) {
     // The server voice streams ready-made audio, so a phone never loads the
     // neural model that made iOS reload before speaking. This runs once;
     // afterwards the reader's own voice choice is respected.
@@ -3328,9 +3361,15 @@ function initPiperControls() {
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
-    els.listenVoiceSelect.innerHTML = `<option value="server">Server voice · instant</option>`
-      + `<option value="server-libritts">Server · LibriVox / LibriTTS</option>`
+    els.listenVoiceSelect.innerHTML = `<option value="server-libritts">Server · LibriVox (default)</option>`
+      + `<option value="server-libritts-f1">Server · LibriVox female 1</option>`
+      + `<option value="server-libritts-f2">Server · LibriVox female 2</option>`
+      + `<option value="server-libritts-f3">Server · LibriVox female 3</option>`
+      + `<option value="server-libritts-m1">Server · LibriVox male 1</option>`
+      + `<option value="server-libritts-m2">Server · LibriVox male 2</option>`
+      + `<option value="server-libritts-m3">Server · LibriVox male 3</option>`
       + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
+      + `<option value="server">Server · American voice</option>`
       + `${PIPER_VOICES
         .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
         .join('')}<option value="browser">Device voice · most reliable on phones</option>`;

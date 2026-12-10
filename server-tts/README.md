@@ -95,6 +95,7 @@ X-TTS-KEY: <secret>
 Text is capped at 1,200 characters. The app sends one narration chunk at a
 time (280 characters on phones, 400 on desktop). Identical chunks are served
 from the disk cache. `en_US-libritts_r-medium` is the audiobook voice;
+`speaker=0..903` selects one of its 904 LibriVox speakers.
 `en_US-libritts-high` is a larger studio voice that is slower to generate.
 
 ## Rotating the key

@@ -63,8 +63,14 @@ def voice_for(name: str):
         return name, _voices[name], _locks[name]
 
 
-def wav_bytes(voice: PiperVoice, text: str, rate: float) -> bytes:
-    config = SynthesisConfig(length_scale=max(0.35, min(3.0, 1.0 / max(0.5, min(3.0, rate)))))
+def wav_bytes(voice: PiperVoice, text: str, rate: float, speaker: int | None = None) -> bytes:
+    available = getattr(voice.config, "num_speakers", 1) or 1
+    if speaker is None or not 0 <= speaker < available:
+        speaker = None
+    config = SynthesisConfig(
+        speaker_id=speaker,
+        length_scale=max(0.35, min(3.0, 1.0 / max(0.5, min(3.0, rate)))),
+    )
     buffer = io.BytesIO()
     with wave.open(buffer, "wb") as wav:
         voice.synthesize_wav(text, wav, syn_config=config)
@@ -105,8 +111,8 @@ def trim_cache() -> None:
         pass
 
 
-def synthesize(text: str, voice_name: str, rate: float) -> bytes:
-    key = hashlib.sha256(f"{voice_name}|{rate:.3f}|{text}".encode("utf-8")).hexdigest()
+def synthesize(text: str, voice_name: str, rate: float, speaker: int | None = None) -> bytes:
+    key = hashlib.sha256(f"{voice_name}|{rate:.3f}|{speaker}|{text}".encode("utf-8")).hexdigest()
     target = cache_path(key)
     try:
         if target.is_file():
@@ -116,7 +122,7 @@ def synthesize(text: str, voice_name: str, rate: float) -> bytes:
 
     name, voice, lock = voice_for(voice_name)
     with lock:
-        audio = mp3_bytes(wav_bytes(voice, text, rate))
+        audio = mp3_bytes(wav_bytes(voice, text, rate, speaker))
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(audio)
@@ -184,9 +190,13 @@ class Handler(BaseHTTPRequestHandler):
             rate = max(0.5, min(3.0, float((query.get("rate") or ["1"])[0])))
         except ValueError:
             rate = 1.0
+        try:
+            speaker = int((query.get("speaker") or [""])[0])
+        except ValueError:
+            speaker = None
 
         try:
-            audio = synthesize(text, voice, rate)
+            audio = synthesize(text, voice, rate, speaker)
         except Exception as error:  # noqa: BLE001 - report and keep serving
             log(f"synthesis failed: {error}")
             self.json(502, {"ok": False, "error": "synthesis-failed"})

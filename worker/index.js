@@ -754,7 +754,12 @@ export default {
         ? url.searchParams.get('voice')
         : 'en_US-amy-low';
       const rate = Math.max(0.5, Math.min(3, Number(url.searchParams.get('rate')) || 1));
-      const upstream = `http://62-238-108-191.nip.io:8081/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=${rate}`;
+      const rawSpeaker = url.searchParams.get('speaker');
+      const requestedSpeaker = rawSpeaker === null ? NaN : Number(rawSpeaker);
+      const speaker = Number.isInteger(requestedSpeaker) && requestedSpeaker >= 0 && requestedSpeaker < 1000
+        ? `&speaker=${requestedSpeaker}`
+        : '';
+      const upstream = `http://62-238-108-191.nip.io:8081/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&rate=${rate}${speaker}`;
       const headers = { 'X-TTS-KEY': env.TTS_KEY };
       const range = request.headers.get('Range');
       if (range) headers.Range = range;
