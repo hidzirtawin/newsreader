@@ -1172,11 +1172,6 @@
       "feedUrl": "https://feeds.acast.com/public/shows/6a31164c2603763bbffb56e3"
     },
     {
-      "id": "call-her-daddy",
-      "name": "Call Her Daddy",
-      "feedUrl": "https://feeds.simplecast.com/mKn_QmLS"
-    },
-    {
       "id": "stuff-you-should-know",
       "name": "Stuff You Should Know",
       "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss"
@@ -1552,16 +1547,6 @@
       "feedUrl": "https://feeds.feedburner.com/dancarlin/history?format=xml"
     },
     {
-      "id": "no-jumper",
-      "name": "No Jumper",
-      "feedUrl": "https://feeds.megaphone.fm/NJP4856622419"
-    },
-    {
-      "id": "plug-talk",
-      "name": "Plug Talk with Adam22 and Lena The Plug",
-      "feedUrl": "https://www.spreaker.com/show/5781677/episodes/feed"
-    },
-    {
       "id": "drink-champs",
       "name": "Drink Champs",
       "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/9ff2dac3-12fd-4561-b512-ae33005f64f5/df6d181a-09ea-4bf2-adc6-ae33005f650d/podcast.rss"
@@ -1655,16 +1640,6 @@
       "id": "ted-worklife",
       "name": "WorkLife with Molly Graham",
       "feedUrl": "https://feeds.acast.com/public/shows/67585d9cc705e441796ddaf6"
-    },
-    {
-      "id": "rialto-report",
-      "name": "The Rialto Report",
-      "feedUrl": "https://www.therialtoreport.com/feed/podcast/"
-    },
-    {
-      "id": "pillow-talks",
-      "name": "Pillow Talks",
-      "feedUrl": "https://feeds.megaphone.fm/QCD3576983375"
     },
     {
       "id": "black-widow-podcast",
