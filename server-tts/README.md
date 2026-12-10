@@ -115,3 +115,9 @@ systemctl restart newsreader-tts
 printf '%s' "$KEY" | npx wrangler secret put TTS_KEY --cwd worker
 npx wrangler deploy --cwd worker
 ```
+
+## Voice credits
+
+- Piper voices: Rhasspy/Piper and the individual voice donors.
+- `ms_MY-kecil-yati` and `ms_MY-kecil-firdaus`: Kecil-TTS by Suarify, CC BY 4.0.
+  These are synthetic voices; disclose synthetic speech where required.
