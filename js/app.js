@@ -1875,7 +1875,18 @@ async function waitForReaderController(timeoutMs = 8000) {
   });
 }
 
-function readerHighlightClear() {
+const READER_HL_SENTENCE = 'newsreader-tts';
+const READER_HL_WORD = 'newsreader-tts-word';
+const READER_WORD_RE = /[\p{L}\p{M}\p{N}]+(?:[’'\-][\p{L}\p{M}\p{N}]+)*/gu;
+let readerTextMap = null;
+let readerHighlightSegment = null;
+let readerFollow = true;
+
+function readerHighlightPaintClear() {
+  try {
+    CSS.highlights?.delete(READER_HL_SENTENCE);
+    CSS.highlights?.delete(READER_HL_WORD);
+  } catch { /* older browser */ }
   const body = els.readerBody;
   if (!body) return;
   body.querySelectorAll('mark.reader-listen-mark').forEach((mark) => {
@@ -1887,12 +1898,112 @@ function readerHighlightClear() {
   body.querySelectorAll('.reader-listening').forEach((element) => element.classList.remove('reader-listening'));
 }
 
-function readerHighlightScroll(element) {
-  const view = els.readerView?.getBoundingClientRect();
-  if (!view || !element) return;
-  const rect = element.getBoundingClientRect();
-  if (rect.top < view.top + 90 || rect.bottom > view.bottom - 90) {
-    element.scrollIntoView({ block: 'center', behavior: 'smooth' });
+function readerHighlightClear() {
+  readerHighlightPaintClear();
+  readerTextMap = null;
+  readerHighlightSegment = null;
+  readerFollow = true;
+}
+
+function readerBlockOf(node) {
+  let element = node.parentElement;
+  while (element && element !== els.readerBody) {
+    if (/^(P|LI|H[1-6]|BLOCKQUOTE|DIV|SECTION|ARTICLE|TD|FIGCAPTION|PRE)$/.test(element.tagName)) return element;
+    element = element.parentElement;
+  }
+  return els.readerBody;
+}
+
+function readerBuildTextMap() {
+  const body = els.readerBody;
+  if (!body) return null;
+  const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      const parent = node.parentElement;
+      if (!parent || parent.closest('script,style,noscript,.reader-fallback,.reader-service-shell,.reader-preview,mark')) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    },
+  });
+  const nodes = [];
+  let text = '';
+  let previousBlock = null;
+  let node = walker.nextNode();
+  while (node) {
+    const value = node.nodeValue;
+    const block = readerBlockOf(node);
+    if (previousBlock && block !== previousBlock) text += '\n';
+    else if (text && /\S$/.test(text) && /^\S/.test(value)) text += ' ';
+    previousBlock = block;
+    const start = text.length;
+    text += value;
+    nodes.push({ node, start, end: text.length });
+    node = walker.nextNode();
+  }
+  return { root: body, text, nodes };
+}
+
+function readerPointForOffset(map, offset) {
+  if (!map?.nodes.length) return null;
+  let low = 0;
+  let high = map.nodes.length - 1;
+  let found = map.nodes[0];
+  while (low <= high) {
+    const middle = (low + high) >> 1;
+    if (map.nodes[middle].start <= offset) {
+      found = map.nodes[middle];
+      low = middle + 1;
+    } else {
+      high = middle - 1;
+    }
+  }
+  return {
+    node: found.node,
+    offset: Math.max(0, Math.min(offset - found.start, found.node.nodeValue.length)),
+  };
+}
+
+function readerRangeFromOffsets(map, start, end) {
+  const first = readerPointForOffset(map, start);
+  const last = readerPointForOffset(map, end);
+  if (!first || !last) return null;
+  try {
+    const range = document.createRange();
+    range.setStart(first.node, first.offset);
+    range.setEnd(last.node, last.offset);
+    return range;
+  } catch {
+    return null;
+  }
+}
+
+function readerHighlightPaint(range) {
+  if (typeof CSS !== 'undefined' && CSS.highlights && window.Highlight && range) {
+    try {
+      CSS.highlights.set(READER_HL_SENTENCE, new Highlight(range));
+      return true;
+    } catch { /* fall through */ }
+  }
+  try {
+    const block = range?.startContainer?.parentElement?.closest('p, li, blockquote, h1, h2, h3, h4, div');
+    block?.classList.add('reader-listening');
+  } catch { /* optional */ }
+  return false;
+}
+
+function readerHighlightScrollRange(range) {
+  if (!readerFollow || !range || !els.readerScroll) return;
+  const rects = typeof range.getClientRects === 'function' ? range.getClientRects() : null;
+  const rect = rects?.[0];
+  if (!rect) return;
+  const stage = els.readerScroll.getBoundingClientRect();
+  if (rect.top < stage.top + 90 || rect.bottom > stage.bottom - 130) {
+    els.readerScroll.scrollTo({
+      top: els.readerScroll.scrollTop + (rect.top - stage.top) - stage.height * 0.32,
+      behavior: 'smooth',
+    });
   }
 }
 
@@ -1900,58 +2011,75 @@ function readerHighlightText(text) {
   const body = els.readerBody;
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
   if (!body || clean.length < 8) return;
-  const current = body.querySelector('.reader-listen-mark, .reader-listening');
-  if (current && (current.textContent || '').replace(/\s+/g, ' ').includes(clean.slice(0, 36))) return;
-  readerHighlightClear();
+  if (readerHighlightSegment?.text === clean) return;
+  if (!readerTextMap || readerTextMap.root !== body) readerTextMap = readerBuildTextMap();
+  const map = readerTextMap;
+  if (!map?.nodes.length) return;
 
   const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const words = clean.split(' ').slice(0, 16);
-  const pattern = new RegExp(words.map(escape).join('\\s+'), 'i');
-  const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
-    acceptNode(node) {
-      const parent = node.parentElement;
-      if (!parent || parent.closest('script,style,mark')) return NodeFilter.FILTER_REJECT;
-      return NodeFilter.FILTER_ACCEPT;
-    },
-  });
-  const nodes = [];
-  let full = '';
-  let node = walker.nextNode();
-  while (node) {
-    nodes.push({ node, start: full.length });
-    full += node.nodeValue;
-    node = walker.nextNode();
-  }
-  const match = pattern.exec(full);
+  const sourceWords = clean.split(/\s+/).filter(Boolean);
+  if (!sourceWords.length) return;
+  const pattern = new RegExp(sourceWords.map(escape).join('\\s+'), 'i');
+  // Curly quotes and typographic dashes are common in publisher HTML but not
+  // in the speech queue's normalized text. Normalize in place so character
+  // offsets stay valid for the DOM ranges.
+  const searchable = map.text
+    .replace(/[’‘]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/[–—]/g, '-');
+  const match = pattern.exec(searchable);
   if (!match) {
     const blocks = [...body.querySelectorAll('p, li, blockquote, h2, h3, h4')];
     const block = blocks.find((element) => (element.textContent || '').replace(/\s+/g, ' ').includes(clean.slice(0, 60)));
     if (block) {
       block.classList.add('reader-listening');
-      readerHighlightScroll(block);
+      if (readerFollow) {
+        const stage = els.readerScroll?.getBoundingClientRect();
+        const rect = block.getBoundingClientRect();
+        if (stage && (rect.top < stage.top + 90 || rect.bottom > stage.bottom - 130)) {
+          block.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        }
+      }
     }
     return;
   }
+
   const start = match.index;
   const end = start + match[0].length;
-  const startEntry = nodes.find((entry) => start >= entry.start && start < entry.start + entry.node.nodeValue.length);
-  const endEntry = [...nodes].reverse().find((entry) => end > entry.start && end <= entry.start + entry.node.nodeValue.length);
-  if (!startEntry || !endEntry) return;
-  try {
-    const range = document.createRange();
-    range.setStart(startEntry.node, start - startEntry.start);
-    range.setEnd(endEntry.node, end - endEntry.start);
-    const mark = document.createElement('mark');
-    mark.className = 'reader-listen-mark';
-    range.surroundContents(mark);
-    readerHighlightScroll(mark);
-  } catch {
-    const block = startEntry.node.parentElement;
-    if (block) {
-      block.classList.add('reader-listening');
-      readerHighlightScroll(block);
-    }
+  const range = readerRangeFromOffsets(map, start, end);
+  if (!range) return;
+
+  const words = [...match[0].matchAll(READER_WORD_RE)].map((word) => ({
+    text: word[0],
+    range: readerRangeFromOffsets(map, start + word.index, start + word.index + word[0].length),
+    weight: Math.max(1, word[0].length),
+  })).filter((word) => word.range);
+
+  readerHighlightPaintClear();
+  readerHighlightSegment = { text: clean, range, words, currentWord: -1 };
+  readerHighlightPaint(range);
+  readerHighlightWordProgress(0);
+  readerHighlightScrollRange(range);
+}
+
+function readerHighlightWordProgress(progress) {
+  if (!readerHighlightSegment?.words?.length) return;
+  if (typeof CSS === 'undefined' || !CSS.highlights || !window.Highlight) return;
+  const words = readerHighlightSegment.words;
+  const total = words.reduce((sum, word) => sum + word.weight, 0) || 1;
+  const target = Math.max(0, Math.min(0.999, Number(progress) || 0)) * total;
+  let index = 0;
+  let sum = 0;
+  for (let cursor = 0; cursor < words.length; cursor += 1) {
+    sum += words[cursor].weight;
+    if (target < sum) { index = cursor; break; }
+    index = cursor;
   }
+  if (index === readerHighlightSegment.currentWord) return;
+  readerHighlightSegment.currentWord = index;
+  try {
+    CSS.highlights.set(READER_HL_WORD, new Highlight(words[index].range));
+  } catch { /* optional */ }
 }
 
 function readerSpeechText() {
@@ -2293,6 +2421,9 @@ function updatePiperMediaPosition() {
   const audio = els.piperAudio;
   const duration = audio?.duration;
   if (!Number.isFinite(duration) || duration <= 0) return;
+  if (!state.readerSpeechVoice.startsWith('server:')) {
+    readerHighlightWordProgress(audio.currentTime / duration);
+  }
   try {
     navigator.mediaSession.setPositionState({
       duration,
@@ -2487,6 +2618,7 @@ function speakBrowserChunk(chunk, token, immediate = false) {
     if (typeof event.charIndex !== 'number' || token !== state.readerSpeechToken) return;
     const total = state.listenProgressTotal;
     if (!total) return;
+    readerHighlightWordProgress(event.charIndex / Math.max(1, chunk.length));
     listenProgressPaint(((state.listenProgressBase + event.charIndex) / total) * 100);
   };
   const advance = () => {
@@ -2863,6 +2995,7 @@ function handleSpeechQueueProgress({ index = 0, total = 0, position = 0, duratio
   if (!state.listeningActive || !state.speechStarted || !total) return;
   const fraction = duration > 0 ? Math.max(0, Math.min(1, position / duration)) : 0;
   state.listenProgressLoading = false;
+  readerHighlightWordProgress(fraction);
   listenProgressPaint(Math.min(99, ((index + fraction) / total) * 100));
 }
 
@@ -3368,6 +3501,7 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   state.listeningActive = true;
   state.listeningPaused = false;
   state.listeningArticleId = target.id;
+  readerFollow = true;
   els.audioPlayer.pause();
   state.player.playing = false;
   updateDockControls();
@@ -9663,6 +9797,13 @@ els.sourceHealthModal?.addEventListener('click', (event) => {
   if (event.target === els.sourceHealthModal) closeModal(els.sourceHealthModal);
 });
 document.getElementById('checkRadioHealthBtn')?.addEventListener('click', checkRadioHealth);
+
+['wheel', 'touchstart'].forEach((eventName) => {
+  els.readerScroll?.addEventListener(eventName, () => { readerFollow = false; }, { passive: true });
+});
+els.readerScroll?.addEventListener('keydown', (event) => {
+  if (['PageUp', 'PageDown', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) readerFollow = false;
+});
 
 document.getElementById('listenPreviewBtn')?.addEventListener('click', previewSelectedVoice);
 

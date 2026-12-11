@@ -5727,6 +5727,16 @@ body.has-audio-dock .reader-scroll {
   cursor: default;
 }
 
+::highlight(newsreader-tts) {
+  background-color: color-mix(in srgb, var(--highlight-green) 24%, transparent);
+  color: inherit;
+}
+
+::highlight(newsreader-tts-word) {
+  background-color: var(--highlight-green);
+  color: #fff;
+}
+
 .reader-body mark.reader-listen-mark {
   padding: 0 1px;
   border-radius: 2px;

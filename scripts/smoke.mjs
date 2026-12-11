@@ -172,7 +172,10 @@ async function browserChecks() {
       await page.waitForTimeout(12000);
       const state = await page.evaluate(() => {
         const audio = document.getElementById('piperAudio');
-        return { paused: audio?.paused, currentTime: audio?.currentTime || 0, highlight: Boolean(document.querySelector('mark.reader-listen-mark, .reader-listening')) };
+        const highlight = (typeof CSS !== 'undefined' && CSS.highlights)
+          ? Boolean(CSS.highlights.get('newsreader-tts')?.size || CSS.highlights.get('newsreader-tts-word')?.size)
+          : Boolean(document.querySelector('mark.reader-listen-mark, .reader-listening'));
+        return { paused: audio?.paused, currentTime: audio?.currentTime || 0, highlight };
       });
       assert.equal(state.paused, false, 'audio is paused');
       assert.ok(state.currentTime > 0.1, `currentTime ${state.currentTime}`);
