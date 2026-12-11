@@ -6951,3 +6951,14 @@ body.has-audio-dock .reader-service-frame {
   line-height: 1.45;
   color: var(--text-muted);
 }
+
+.podcast-spotify-episodes {
+  margin-top: 16px;
+}
+
+.podcast-spotify-episodes-title {
+  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+}

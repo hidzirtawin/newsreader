@@ -392,6 +392,7 @@ const state = {
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
   podcastAutoNext: true,
+  spotifyEpisodeStatus: {},
   podcastSwitchUntil: 0,
   pendingPodcastSeek: 0,
   audiobooks: [],
@@ -8436,6 +8437,21 @@ function renderPodcastsView() {
         : show.sourceType === 'external'
           ? `This show lives on ${esc(platform)} and cannot be embedded here — “Open” plays it on the original source.`
           : 'Playback stays in this player; YouTube may show ads.';
+    const spotifyStatus = show.sourceType === 'spotify' ? state.spotifyEpisodeStatus[show.id] : '';
+    const recentEpisodes = show.sourceType === 'spotify' ? episodes.slice(0, 10) : [];
+    const spotifyRecentMarkup = show.sourceType !== 'spotify'
+      ? ''
+      : recentEpisodes.length
+        ? `<div class="podcast-spotify-episodes">
+            <h3 class="podcast-spotify-episodes-title">Recent episodes</h3>
+            <div class="podcast-list">${recentEpisodes.map(episodeCard).join('')}</div>
+            <p class="podcast-external-note">Recent episodes from the show’s RSS feed — playable here and downloadable for offline listening. Full catalogue on Spotify.</p>
+          </div>`
+        : spotifyStatus === 'loading'
+          ? '<p class="podcast-external-note">Finding recent episodes…</p>'
+          : spotifyStatus === 'none'
+            ? '<p class="podcast-external-note">Recent episode listings aren’t available for this show here — the Spotify player above has the full catalogue.</p>'
+            : '';
     listMarkup = `<div class="podcast-external">
       <div class="podcast-external-bar">
         <span>Listen on ${esc(platform)}</span>
@@ -8443,6 +8459,7 @@ function renderPodcastsView() {
       </div>
       ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
       <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${platformNote}</p>
+      ${spotifyRecentMarkup}
     </div>`;
   } else if (episodes.length) {
     listMarkup = `<div class="podcast-list">${episodes.map(episodeCard).join('')}</div>`;
@@ -8562,14 +8579,143 @@ function applyPodcastSelection(showId, { fetch = true } = {}) {
   const show = PODCAST_SHOWS.find((item) => item.id === showId) || PODCAST_SHOWS[0];
   state.podcastShowId = show.id;
   const external = isExternalPodcast(show);
-  state.podcastEpisodes = external ? [] : sortEpisodes(state.podcastEpisodeMap[show.id] || []);
+  state.podcastEpisodes = external
+    ? (show.sourceType === 'spotify' ? sortEpisodes(state.podcastEpisodeMap[show.id] || []) : [])
+    : sortEpisodes(state.podcastEpisodeMap[show.id] || []);
   state.podcastUpdatedAt = state.podcastUpdatedMap[show.id] || '';
   state.podcastLoading = external ? false : !state.podcastEpisodes.length;
   state.podcastError = '';
   safeSet('newsreader_podcast_show', show.id);
   renderPodcastsView();
   const stale = podcastFeedAgeMs(show.id) > PODCAST_CACHE_TTL_MS;
-  if (fetch && !external && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
+  if (fetch && show.sourceType === 'spotify' && (!state.podcastEpisodes.length || stale)) fetchSpotifyEpisodes(show);
+  else if (fetch && !external && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
+}
+
+const spotifyEpisodesInFlight = new Set();
+
+function spotifyIdForShow(show) {
+  if (!show) return '';
+  if (String(show.id || '').startsWith('custom-spotify-')) return String(show.id).slice('custom-spotify-'.length);
+  return String(show.embedUrl || show.externalUrl || show.site || '').match(/spotify\.com\/(?:embed\/)?(?:show|episode)\/([A-Za-z0-9]+)/)?.[1] || '';
+}
+
+function looseTitleKey(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .split(/\s+/)
+    .filter((word) => word && !['the', 'podcast', 'show', 'podcasts'].includes(word))
+    .join('');
+}
+
+function rssDurationSeconds(raw) {
+  const text = String(raw || '').trim();
+  if (!text) return 0;
+  if (/^\d+$/.test(text)) return Number(text);
+  const parts = text.split(':').map(Number);
+  if (parts.some((part) => Number.isNaN(part))) return 0;
+  return parts.length === 3 ? parts[0] * 3600 + parts[1] * 60 + parts[2] : parts[0] * 60 + (parts[1] || 0);
+}
+
+function simpleHashCode(text) {
+  let hash = 5381;
+  const value = String(text || '');
+  for (let index = 0; index < value.length; index += 1) {
+    hash = ((hash << 5) + hash + value.charCodeAt(index)) >>> 0;
+  }
+  return hash.toString(36);
+}
+
+async function fetchRssEpisodes(feedUrl, canonicalTitle, showId) {
+  const text = await fetchTextForImport(feedUrl);
+  if (!text) return [];
+  const doc = new DOMParser().parseFromString(text, 'text/xml');
+  const channelImage = doc.querySelector('channel > image > url')?.textContent?.trim()
+    || doc.querySelector('itunes\\:image')?.getAttribute('href')
+    || '';
+  const channelTitle = xmlText(doc, 'channel > title') || canonicalTitle;
+  const episodes = [];
+  for (const item of [...doc.querySelectorAll('item')]) {
+    const audioUrl = item.querySelector('enclosure')?.getAttribute('url')?.trim() || '';
+    if (!audioUrl) continue;
+    const guid = xmlText(item, 'guid') || audioUrl;
+    const pubRaw = xmlText(item, 'pubDate') || xmlText(item, 'published');
+    const when = Date.parse(pubRaw);
+    episodes.push({
+      id: `rss-${simpleHashCode(`${showId}|${guid}`)}`,
+      showId,
+      showName: channelTitle,
+      title: xmlText(item, 'title') || 'Episode',
+      description: String(xmlText(item, 'description') || xmlText(item, 'summary')).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+      pubDate: Number.isFinite(when) ? new Date(when).toISOString() : '',
+      duration: rssDurationSeconds(xmlText(item, 'itunes\\:duration')),
+      audioUrl,
+      imageUrl: item.querySelector('itunes\\:image')?.getAttribute('href')?.trim() || channelImage || '',
+      link: xmlText(item, 'link'),
+    });
+    if (episodes.length >= 40) break;
+  }
+  return sortEpisodes(episodes).slice(0, 10);
+}
+
+async function fetchSpotifyEpisodes(show) {
+  const spotifyId = spotifyIdForShow(show);
+  if (!spotifyId) return;
+  const key = show.id;
+  if (spotifyEpisodesInFlight.has(key)) return;
+  spotifyEpisodesInFlight.add(key);
+  const hadEpisodes = (state.podcastEpisodeMap[key] || []).length > 0;
+  if (!hadEpisodes) state.spotifyEpisodeStatus[key] = 'loading';
+  try {
+    const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
+    const titleUrl = `${REMOTE_DATA_BASE}/spotify-episodes?id=${encodeURIComponent(spotifyId)}&title=${encodeURIComponent(show.name || '')}&country=${country}`;
+    const titleResponse = await fetch(titleUrl, { signal: AbortSignal.timeout(30000) });
+    if (!titleResponse.ok) throw new Error('spotify-title-failed');
+    const titleData = await titleResponse.json();
+    const canonicalTitle = String(titleData?.title || show.name || '').trim();
+    if (canonicalTitle && canonicalTitle !== show.name) {
+      show.name = canonicalTitle;
+      if (isStoredCustomShow(show)) {
+        safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(readCustomPodcasts().map((item) => (
+          item.id === show.id ? { ...item, name: canonicalTitle } : item
+        ))));
+      }
+    }
+    let episodes = [];
+    if (canonicalTitle) {
+      const searchResponse = await fetch(
+        `https://itunes.apple.com/search?term=${encodeURIComponent(canonicalTitle)}&entity=podcast&limit=12&country=${country}`,
+        { signal: AbortSignal.timeout(20000) },
+      );
+      if (searchResponse.ok) {
+        const searchData = await searchResponse.json();
+        const wanted = looseTitleKey(canonicalTitle);
+        const match = (searchData?.results || []).find((item) => (
+          item?.feedUrl && wanted && looseTitleKey(item.collectionName) === wanted
+        ));
+        if (match?.feedUrl) episodes = await fetchRssEpisodes(match.feedUrl, canonicalTitle, show.id);
+      }
+    }
+    if (episodes.length) {
+      state.podcastEpisodeMap[key] = episodes;
+      state.podcastUpdatedMap[key] = new Date().toISOString();
+      savePodcastCache(key, { episodes, fetchedAt: state.podcastUpdatedMap[key] });
+      state.spotifyEpisodeStatus[key] = 'done';
+      if (state.podcastShowId === key) {
+        state.podcastEpisodes = episodes;
+        state.podcastUpdatedAt = state.podcastUpdatedMap[key];
+      }
+    } else {
+      state.spotifyEpisodeStatus[key] = 'none';
+    }
+  } catch {
+    state.spotifyEpisodeStatus[key] = hadEpisodes ? 'done' : 'none';
+  } finally {
+    spotifyEpisodesInFlight.delete(key);
+    if (state.podcastShowId === key && state.listenMode === 'podcasts') renderPodcastsView();
+  }
 }
 
 async function fetchPodcastShowLive(show, { force = false } = {}) {

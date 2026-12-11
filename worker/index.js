@@ -1181,6 +1181,43 @@ async function resolvePodcastUrl(target) {
   return { kind: 'webpage', ...base, title: base.title || tagValue(text, 'title') };
 }
 
+function looseTitleKey(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .split(/\s+/)
+    .filter((word) => word && !['the', 'podcast', 'show', 'podcasts'].includes(word))
+    .join('');
+}
+
+async function spotifyShowTitleFromEmbed(showId) {
+  try {
+    const response = await fetchUpstreamText(`https://open.spotify.com/embed/show/${showId}`, {
+      timeoutMs: 10000,
+      headers: { Accept: 'text/html,application/xhtml+xml' },
+    });
+    if (!response.ok) return '';
+    const html = (await response.text()).slice(0, 400000);
+    const match = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+    if (!match) return '';
+    const data = JSON.parse(match[1]);
+    // The embed entity is the featured episode; its subtitle is the show name.
+    return String(data?.props?.pageProps?.state?.data?.entity?.subtitle || '').trim();
+  } catch {
+    return '';
+  }
+}
+
+async function searchSpotifyRssEpisodes(showId, titleHint) {
+  // The Worker resolves the canonical show name from Spotify's embed page
+  // (the featured episode's subtitle). Feed discovery then happens in the
+  // browser, which can reach the iTunes Search API directly — Worker
+  // egress to iTunes is blocked, while the RSS fetch itself works here.
+  const canonicalTitle = await spotifyShowTitleFromEmbed(showId) || String(titleHint || '').trim();
+  return { episodes: [], matched: false, title: canonicalTitle };
+}
+
 export default {
   async scheduled(event, env, ctx) {
     if (String(event.cron || '') === PODCAST_CRON) {
@@ -1466,6 +1503,24 @@ export default {
           return json({ ok: false, error: message }, { status: 403 });
         }
         return json({ ok: false, error: 'resolve-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/spotify-episodes') {
+      const showId = String(url.searchParams.get('id') || '').trim();
+      if (!/^[A-Za-z0-9]{22}$/.test(showId)) {
+        return json({ ok: false, error: 'invalid-spotify-id' }, { status: 400 });
+      }
+      const titleHint = String(url.searchParams.get('title') || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+      const countryParam = String(url.searchParams.get('country') || 'US').toUpperCase();
+      const country = /^[A-Z]{2}$/.test(countryParam) ? countryParam : 'US';
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (searchRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        const result = await searchSpotifyRssEpisodes(showId, titleHint);
+        return json({ ok: true, id: showId, ...result }, { cache: 'public, max-age=600, stale-while-revalidate=3600' });
+      } catch {
+        return json({ ok: false, error: 'spotify-episodes-failed' }, { status: 502 });
       }
     }
 
