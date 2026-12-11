@@ -6,6 +6,7 @@ import { PIPER_VOICES, defaultPiperVoice, piperSupports, piperVoiceFor, piperWav
 import { SpeechQueue } from './speech-queue/speech-queue.js';
 import { createClipCache } from './speech-queue/clip-cache.js';
 import { createWorkerSynthesizer } from './speech-queue/worker-synthesizer.js';
+import { createHighlighter } from './speech-queue/highlighter.js';
 import {
   STRATEGY_META,
   TOPIC_PRESETS,
@@ -1881,6 +1882,8 @@ const READER_WORD_RE = /[\p{L}\p{M}\p{N}]+(?:[’'\-][\p{L}\p{M}\p{N}]+)*/gu;
 let readerTextMap = null;
 let readerHighlightSegment = null;
 let readerFollow = true;
+let readerHighlighterInstance = null;
+let readerHighlighterRoot = null;
 
 function readerHighlightPaintClear() {
   try {
@@ -1900,9 +1903,29 @@ function readerHighlightPaintClear() {
 
 function readerHighlightClear() {
   readerHighlightPaintClear();
+  try { readerHighlighterInstance?.clear(); } catch { /* optional */ }
+  readerHighlighterInstance = null;
+  readerHighlighterRoot = null;
   readerTextMap = null;
   readerHighlightSegment = null;
   readerFollow = true;
+}
+
+function ensureReaderHighlighter() {
+  if (!els.readerBody) return null;
+  if (!readerHighlighterInstance || readerHighlighterRoot !== els.readerBody) {
+    readerHighlighterInstance = createHighlighter(els.readerBody, {
+      scrollRoot: els.readerScroll || els.readerBody,
+      sentenceName: READER_HL_SENTENCE,
+      wordName: READER_HL_WORD,
+      blockClass: 'reader-listening',
+      filter: (text) => text.length > 2
+        && !/^(topic|posted|updated|image|photo|credit|source|read time|min read)\b/i.test(text)
+        && !/^\d{1,2}:\d{2}\b/.test(text),
+    });
+    readerHighlighterRoot = els.readerBody;
+  }
+  return readerHighlighterInstance;
 }
 
 function readerBlockOf(node) {
@@ -2942,6 +2965,7 @@ function ensureSpeechQueue() {
     maxRetries: 1,
     onState: handleSpeechQueueState,
     onSegment: handleSpeechQueueSegment,
+    onSentence: handleSpeechQueueSentence,
     onProgress: handleSpeechQueueProgress,
     onBlocked: handleSpeechQueueBlocked,
     onError: handleSpeechQueueError,
@@ -2991,19 +3015,28 @@ function handleSpeechQueueState(queueState) {
   }
 }
 
-function handleSpeechQueueSegment({ index = 0, total = 0, text = '' } = {}) {
+function handleSpeechQueueSegment({ index = 0, total = 0 } = {}) {
   if (!state.listeningActive) return;
   state.readerSpeechIndex = index;
   state.speechTotal = total;
-  readerHighlightText(text);
   saveListenSession();
 }
 
-function handleSpeechQueueProgress({ index = 0, total = 0, position = 0, duration = 0 } = {}) {
+function handleSpeechQueueSentence({ index = 0 } = {}) {
+  if (!state.listeningActive) return;
+  try { ensureReaderHighlighter()?.sentence(index); } catch { /* optional */ }
+}
+
+function handleSpeechQueueProgress({
+  index = 0, total = 0, position = 0, duration = 0,
+  sentenceIndex = -1, sentenceFraction = 0,
+} = {}) {
   if (!state.listeningActive || !state.speechStarted || !total) return;
   const fraction = duration > 0 ? Math.max(0, Math.min(1, position / duration)) : 0;
   state.listenProgressLoading = false;
-  readerHighlightWordProgress(fraction);
+  if (sentenceIndex >= 0) {
+    try { ensureReaderHighlighter()?.word(sentenceIndex, sentenceFraction); } catch { /* optional */ }
+  }
   listenProgressPaint(Math.min(99, ((index + fraction) / total) * 100));
 }
 
@@ -3073,7 +3106,12 @@ function startServerSpeech() {
   listenProgressLoading('Preparing server voice…');
   updateListenUi();
   updateListeningMediaSession();
-  queue.load(text, { start: startIndex, autoplay: true });
+  // Build the DOM sentence map once and feed the exact same sentences to the
+  // queue, so onSentence/onProgress indices line up with the highlighted ranges.
+  const highlighter = ensureReaderHighlighter();
+  const sentenceTexts = highlighter ? highlighter.rebuild().map((sentence) => sentence.text) : [];
+  highlighter?.setFollow(true);
+  queue.load(sentenceTexts.length ? sentenceTexts : text, { start: startIndex, autoplay: true });
   saveListenSession();
   return true;
 }
@@ -9807,10 +9845,16 @@ els.sourceHealthModal?.addEventListener('click', (event) => {
 document.getElementById('checkRadioHealthBtn')?.addEventListener('click', checkRadioHealth);
 
 ['wheel', 'touchstart'].forEach((eventName) => {
-  els.readerScroll?.addEventListener(eventName, () => { readerFollow = false; }, { passive: true });
+  els.readerScroll?.addEventListener(eventName, () => {
+    readerFollow = false;
+    readerHighlighterInstance?.setFollow(false);
+  }, { passive: true });
 });
 els.readerScroll?.addEventListener('keydown', (event) => {
-  if (['PageUp', 'PageDown', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) readerFollow = false;
+  if (['PageUp', 'PageDown', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) {
+    readerFollow = false;
+    readerHighlighterInstance?.setFollow(false);
+  }
 });
 
 document.getElementById('listenPreviewBtn')?.addEventListener('click', previewSelectedVoice);

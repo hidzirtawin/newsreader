@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:10:15.234Z",
+  "updatedAt": "2026-12-11T00:23:23.704Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2635,6 +2635,11 @@
       "id": "guys-we-fucked",
       "name": "Guys We F****d",
       "feedUrl": "https://rss.pdrl.fm/5ee0be/feeds.acast.com/public/shows/67894eae7095d15b31e3f226"
+    },
+    {
+      "id": "pillow-talk-ryan-pownall",
+      "name": "Pillow Talk — Ryan Pownall",
+      "feedUrl": "https://rss.buzzsprout.com/1767598.rss"
     }
   ]
 }

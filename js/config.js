@@ -8279,6 +8279,18 @@ export const PODCAST_SHOWS = [
     description: 'Audio, photo and documentary archives from the golden age of adult film in New York.',
   },
   {
+    id: 'pillow-talk-ryan-pownall',
+    name: 'Pillow Talk — Ryan Pownall',
+    publisher: 'Ryan Pownall',
+    hosts: 'Ryan Pownall',
+    region: 'Canada',
+    category: 'After Dark',
+    group: 'After Dark',
+    feedUrl: 'https://rss.buzzsprout.com/1767598.rss',
+    site: 'https://www.buzzsprout.com/1767598',
+    description: 'The #1 podcast in Canada: celebrity interviews about sex, relationships, dating and life, with comedy.',
+  },
+  {
     id: 'pillow-talks',
     name: 'Pillow Talks',
     publisher: 'Vanessa & Xander Marin',
