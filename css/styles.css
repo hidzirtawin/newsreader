@@ -6962,3 +6962,115 @@ body.has-audio-dock .reader-service-frame {
   font-size: 0.98rem;
   font-weight: 700;
 }
+
+.podcast-recent-videos {
+  margin-top: 16px;
+}
+
+.podcast-recent-title {
+  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.recent-video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recent-video-card {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.recent-video-card:hover,
+.recent-video-card:focus-visible {
+  border-color: var(--highlight-green);
+  outline: none;
+}
+
+.recent-video-card.active {
+  border-color: var(--highlight-green);
+  background: var(--highlight-green-light);
+}
+
+.recent-video-thumb {
+  position: relative;
+  flex: 0 0 118px;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+.recent-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.recent-video-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding-left: 2px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 11px;
+  line-height: 1;
+}
+
+.recent-video-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.recent-video-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.recent-video-meta {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.recent-video-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 560px) {
+  .recent-video-thumb { flex-basis: 92px; }
+}

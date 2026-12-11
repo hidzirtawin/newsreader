@@ -237,6 +237,58 @@ async function browserChecks() {
       return `${cards} recent episodes`;
     });
 
+    await check('youtube recent videos', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(900);
+      await page.click('[data-add-shows]');
+      await page.waitForSelector('#addShowsModal.open', { timeout: 10_000 });
+      await page.fill('#addShowsLinkInput', 'https://www.youtube.com/channel/UC-da4R20Nacl2wKYukEGYsg');
+      await page.click('#addShowsLinkBtn');
+      await page.waitForFunction(() => {
+        const btn = document.getElementById('addShowsLinkBtn');
+        const status = document.getElementById('addShowsLinkStatus');
+        return btn && !btn.disabled && status && status.textContent && status.textContent !== 'Adding\u2026';
+      }, null, { timeout: 60_000 });
+      const status = await page.locator('#addShowsLinkStatus').innerText();
+      assert.ok(status.startsWith('Added'), `youtube link not added: ${status}`);
+      await page.click('#addShowsDoneBtn');
+      await page.waitForSelector('.recent-video-card', { timeout: 60_000 });
+      const cards = await page.locator('.recent-video-card').count();
+      assert.ok(cards >= 5, `expected recent youtube videos, got ${cards}`);
+      await page.evaluate(() => { window.confirm = () => true; });
+      await page.click('[data-remove-show]');
+      await page.waitForTimeout(800);
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      return `${cards} recent videos`;
+    });
+
+    await check('deezer recent episodes', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(900);
+      await page.click('[data-add-shows]');
+      await page.waitForSelector('#addShowsModal.open', { timeout: 10_000 });
+      await page.fill('#addShowsLinkInput', 'https://www.deezer.com/show/679102');
+      await page.click('#addShowsLinkBtn');
+      await page.waitForFunction(() => {
+        const btn = document.getElementById('addShowsLinkBtn');
+        const status = document.getElementById('addShowsLinkStatus');
+        return btn && !btn.disabled && status && status.textContent && status.textContent !== 'Adding\u2026';
+      }, null, { timeout: 60_000 });
+      const status = await page.locator('#addShowsLinkStatus').innerText();
+      assert.ok(status.startsWith('Added'), `deezer link not added: ${status}`);
+      await page.click('#addShowsDoneBtn');
+      await page.waitForSelector('.podcast-spotify-episodes .episode-card', { timeout: 60_000 });
+      const cards = await page.locator('.podcast-spotify-episodes .episode-card').count();
+      assert.ok(cards >= 5, `expected recent deezer episodes, got ${cards}`);
+      await page.evaluate(() => { window.confirm = () => true; });
+      await page.click('[data-remove-show]');
+      await page.waitForTimeout(800);
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      return `${cards} recent episodes`;
+    });
+
     await check('read-aloud starts', async () => {
       await page.waitForSelector('.news-card', { timeout: 45_000 });
       const card = page.locator('.news-card').first();

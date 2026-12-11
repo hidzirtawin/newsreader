@@ -392,7 +392,9 @@ const state = {
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
   podcastAutoNext: true,
-  spotifyEpisodeStatus: {},
+  externalEpisodeStatus: {},
+  youtubeRecentVideos: {},
+  youtubeRecentStatus: {},
   podcastSwitchUntil: 0,
   pendingPodcastSeek: 0,
   audiobooks: [],
@@ -8437,20 +8439,48 @@ function renderPodcastsView() {
         : show.sourceType === 'external'
           ? `This show lives on ${esc(platform)} and cannot be embedded here — “Open” plays it on the original source.`
           : 'Playback stays in this player; YouTube may show ads.';
-    const spotifyStatus = show.sourceType === 'spotify' ? state.spotifyEpisodeStatus[show.id] : '';
-    const recentEpisodes = show.sourceType === 'spotify' ? episodes.slice(0, 10) : [];
-    const spotifyRecentMarkup = show.sourceType !== 'spotify'
+    const rssPlatform = show.sourceType === 'spotify' || show.sourceType === 'deezer';
+    const externalStatus = rssPlatform ? state.externalEpisodeStatus[show.id] : '';
+    const recentEpisodes = rssPlatform ? episodes.slice(0, 10) : [];
+    const rssRecentMarkup = !rssPlatform
       ? ''
       : recentEpisodes.length
         ? `<div class="podcast-spotify-episodes">
             <h3 class="podcast-spotify-episodes-title">Recent episodes</h3>
             <div class="podcast-list">${recentEpisodes.map(episodeCard).join('')}</div>
-            <p class="podcast-external-note">Recent episodes from the show’s RSS feed — playable here and downloadable for offline listening. Full catalogue on Spotify.</p>
+            <p class="podcast-external-note">Recent episodes from the show’s RSS feed — playable here and downloadable for offline listening. Full catalogue on ${esc(platform)}.</p>
           </div>`
-        : spotifyStatus === 'loading'
+        : externalStatus === 'loading'
           ? '<p class="podcast-external-note">Finding recent episodes…</p>'
-          : spotifyStatus === 'none'
-            ? '<p class="podcast-external-note">Recent episode listings aren’t available for this show here — the Spotify player above has the full catalogue.</p>'
+          : externalStatus === 'none'
+            ? `<p class="podcast-external-note">Recent episode listings aren’t available for this show here — the ${esc(platform)} player above has the full catalogue.</p>`
+            : '';
+    const isVideoShow = show.sourceType === 'youtube' || show.sourceType === 'ytmusic';
+    const recentVideos = isVideoShow ? (state.youtubeRecentVideos[show.id] || []) : [];
+    const youtubeStatus = isVideoShow ? state.youtubeRecentStatus[show.id] : '';
+    const youtubeRecentMarkup = !isVideoShow
+      ? ''
+      : recentVideos.length
+        ? `<div class="podcast-recent-videos">
+            <h3 class="podcast-recent-title">Recent videos</h3>
+            <div class="recent-video-list">${recentVideos.map((video) => {
+              const viewsLabel = video.views && Number.isFinite(Number(video.views)) ? `${Number(video.views).toLocaleString()} views` : '';
+              const meta = [video.published ? podcastDate(video.published) : '', viewsLabel].filter(Boolean).join(' · ');
+              return `<button type="button" class="recent-video-card" data-play-recent-video="${esc(video.videoId)}" data-embed-url="https://www.youtube-nocookie.com/embed/${esc(video.videoId)}?autoplay=1&rel=0&playsinline=1" aria-label="Play ${esc(video.title)}">
+                <span class="recent-video-thumb">${video.imageUrl ? `<img src="${esc(video.imageUrl)}" alt="" loading="lazy" decoding="async">` : ''}<span class="recent-video-play" aria-hidden="true">\u25B6</span></span>
+                <span class="recent-video-body">
+                  <span class="recent-video-title">${esc(video.title)}</span>
+                  ${meta ? `<span class="recent-video-meta">${esc(meta)}</span>` : ''}
+                  ${video.description ? `<span class="recent-video-desc">${esc(video.description.slice(0, 180))}</span>` : ''}
+                </span>
+              </button>`;
+            }).join('')}</div>
+            <p class="podcast-external-note">Latest videos from the channel feed — tap one to play it above. Full catalogue on ${esc(platform)}.</p>
+          </div>`
+        : youtubeStatus === 'loading'
+          ? '<p class="podcast-external-note">Finding recent videos…</p>'
+          : youtubeStatus === 'none'
+            ? `<p class="podcast-external-note">Recent video listings aren’t available for this show here — the ${esc(platform)} player above has the full catalogue.</p>`
             : '';
     listMarkup = `<div class="podcast-external">
       <div class="podcast-external-bar">
@@ -8459,7 +8489,8 @@ function renderPodcastsView() {
       </div>
       ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
       <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${platformNote}</p>
-      ${spotifyRecentMarkup}
+      ${rssRecentMarkup}
+      ${youtubeRecentMarkup}
     </div>`;
   } else if (episodes.length) {
     listMarkup = `<div class="podcast-list">${episodes.map(episodeCard).join('')}</div>`;
@@ -8580,7 +8611,7 @@ function applyPodcastSelection(showId, { fetch = true } = {}) {
   state.podcastShowId = show.id;
   const external = isExternalPodcast(show);
   state.podcastEpisodes = external
-    ? (show.sourceType === 'spotify' ? sortEpisodes(state.podcastEpisodeMap[show.id] || []) : [])
+    ? ((show.sourceType === 'spotify' || show.sourceType === 'deezer') ? sortEpisodes(state.podcastEpisodeMap[show.id] || []) : [])
     : sortEpisodes(state.podcastEpisodeMap[show.id] || []);
   state.podcastUpdatedAt = state.podcastUpdatedMap[show.id] || '';
   state.podcastLoading = external ? false : !state.podcastEpisodes.length;
@@ -8588,11 +8619,13 @@ function applyPodcastSelection(showId, { fetch = true } = {}) {
   safeSet('newsreader_podcast_show', show.id);
   renderPodcastsView();
   const stale = podcastFeedAgeMs(show.id) > PODCAST_CACHE_TTL_MS;
-  if (fetch && show.sourceType === 'spotify' && (!state.podcastEpisodes.length || stale)) fetchSpotifyEpisodes(show);
+  if (fetch && (show.sourceType === 'spotify' || show.sourceType === 'deezer') && (!state.podcastEpisodes.length || stale)) fetchExternalShowEpisodes(show);
+  else if (fetch && (show.sourceType === 'youtube' || show.sourceType === 'ytmusic') && !state.youtubeRecentVideos[show.id]) fetchYouTubeRecentVideos(show);
   else if (fetch && !external && (stale || !state.podcastEpisodes.length)) fetchPodcastShowLive(show);
 }
 
-const spotifyEpisodesInFlight = new Set();
+const externalEpisodesInFlight = new Set();
+const youtubeRecentInFlight = new Set();
 
 function spotifyIdForShow(show) {
   if (!show) return '';
@@ -8660,27 +8693,32 @@ async function fetchRssEpisodes(feedUrl, canonicalTitle, showId) {
   return sortEpisodes(episodes).slice(0, 10);
 }
 
-async function fetchSpotifyEpisodes(show) {
-  const spotifyId = spotifyIdForShow(show);
-  if (!spotifyId) return;
+async function fetchExternalShowEpisodes(show) {
+  const isSpotify = show?.sourceType === 'spotify';
+  if (!isSpotify && show?.sourceType !== 'deezer') return;
+  const spotifyId = isSpotify ? spotifyIdForShow(show) : '';
+  if (isSpotify && !spotifyId) return;
   const key = show.id;
-  if (spotifyEpisodesInFlight.has(key)) return;
-  spotifyEpisodesInFlight.add(key);
+  if (externalEpisodesInFlight.has(key)) return;
+  externalEpisodesInFlight.add(key);
   const hadEpisodes = (state.podcastEpisodeMap[key] || []).length > 0;
-  if (!hadEpisodes) state.spotifyEpisodeStatus[key] = 'loading';
+  if (!hadEpisodes) state.externalEpisodeStatus[key] = 'loading';
   try {
     const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
-    const titleUrl = `${REMOTE_DATA_BASE}/spotify-episodes?id=${encodeURIComponent(spotifyId)}&title=${encodeURIComponent(show.name || '')}&country=${country}`;
-    const titleResponse = await fetch(titleUrl, { signal: AbortSignal.timeout(30000) });
-    if (!titleResponse.ok) throw new Error('spotify-title-failed');
-    const titleData = await titleResponse.json();
-    const canonicalTitle = String(titleData?.title || show.name || '').trim();
-    if (canonicalTitle && canonicalTitle !== show.name) {
-      show.name = canonicalTitle;
-      if (isStoredCustomShow(show)) {
-        safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(readCustomPodcasts().map((item) => (
-          item.id === show.id ? { ...item, name: canonicalTitle } : item
-        ))));
+    let canonicalTitle = String(show.name || '').trim();
+    if (isSpotify) {
+      const titleUrl = `${REMOTE_DATA_BASE}/spotify-episodes?id=${encodeURIComponent(spotifyId)}&title=${encodeURIComponent(show.name || '')}&country=${country}`;
+      const titleResponse = await fetch(titleUrl, { signal: AbortSignal.timeout(30000) });
+      if (!titleResponse.ok) throw new Error('spotify-title-failed');
+      const titleData = await titleResponse.json();
+      canonicalTitle = String(titleData?.title || canonicalTitle).trim();
+      if (canonicalTitle && canonicalTitle !== show.name) {
+        show.name = canonicalTitle;
+        if (isStoredCustomShow(show)) {
+          safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(readCustomPodcasts().map((item) => (
+            item.id === show.id ? { ...item, name: canonicalTitle } : item
+          ))));
+        }
       }
     }
     let episodes = [];
@@ -8702,18 +8740,79 @@ async function fetchSpotifyEpisodes(show) {
       state.podcastEpisodeMap[key] = episodes;
       state.podcastUpdatedMap[key] = new Date().toISOString();
       savePodcastCache(key, { episodes, fetchedAt: state.podcastUpdatedMap[key] });
-      state.spotifyEpisodeStatus[key] = 'done';
+      state.externalEpisodeStatus[key] = 'done';
       if (state.podcastShowId === key) {
         state.podcastEpisodes = episodes;
         state.podcastUpdatedAt = state.podcastUpdatedMap[key];
       }
     } else {
-      state.spotifyEpisodeStatus[key] = 'none';
+      state.externalEpisodeStatus[key] = 'none';
     }
   } catch {
-    state.spotifyEpisodeStatus[key] = hadEpisodes ? 'done' : 'none';
+    state.externalEpisodeStatus[key] = hadEpisodes ? 'done' : 'none';
   } finally {
-    spotifyEpisodesInFlight.delete(key);
+    externalEpisodesInFlight.delete(key);
+    if (state.podcastShowId === key && state.listenMode === 'podcasts') renderPodcastsView();
+  }
+}
+
+function youTubeFeedTargetForShow(show) {
+  const id = String(show?.id || '');
+  let match = id.match(/^custom-youtube-(UC[A-Za-z0-9_-]+)$/);
+  if (match) return { kind: 'channel', id: match[1] };
+  match = id.match(/^custom-youtube-playlist-([A-Za-z0-9_-]+)$/);
+  if (match) return { kind: 'playlist', id: match[1] };
+  match = id.match(/^custom-ytmusic-([A-Za-z0-9_-]+)$/);
+  if (match) return { kind: 'playlist', id: match[1] };
+  const list = String(show?.embedUrl || '').match(/[?&]list=([A-Za-z0-9_-]+)/)?.[1] || '';
+  if (list.startsWith('UU')) return { kind: 'channel', id: `UC${list.slice(2)}` };
+  if (list) return { kind: 'playlist', id: list };
+  match = String(show?.externalUrl || show?.site || '').match(/channel\/(UC[A-Za-z0-9_-]+)/);
+  if (match) return { kind: 'channel', id: match[1] };
+  return null;
+}
+
+async function fetchYouTubeRecentVideos(show) {
+  const target = youTubeFeedTargetForShow(show);
+  if (!target) return;
+  const feedUrl = target.kind === 'channel'
+    ? `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(target.id)}`
+    : target.id.startsWith('PL')
+      ? `https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent(target.id)}`
+      : '';
+  if (!feedUrl) return;
+  const key = show.id;
+  if (youtubeRecentInFlight.has(key)) return;
+  youtubeRecentInFlight.add(key);
+  if (!state.youtubeRecentVideos[key]) state.youtubeRecentStatus[key] = 'loading';
+  try {
+    const text = await fetchTextForImport(feedUrl);
+    if (!text) throw new Error('youtube-feed-empty');
+    const doc = new DOMParser().parseFromString(text, 'text/xml');
+    const videos = [];
+    for (const entry of [...doc.querySelectorAll('entry')].slice(0, 10)) {
+      const href = entry.querySelector('link')?.getAttribute('href') || '';
+      const videoId = entry.getElementsByTagName('yt:videoId')[0]?.textContent?.trim()
+        || href.match(/[?&]v=([\w-]{6,})/)?.[1]
+        || '';
+      if (!videoId) continue;
+      const views = entry.getElementsByTagName('media:statistics')[0]?.getAttribute('views') || '';
+      videos.push({
+        videoId,
+        title: xmlText(entry, 'title') || 'Video',
+        description: String(entry.getElementsByTagName('media:description')[0]?.textContent || '').replace(/\s+/g, ' ').trim(),
+        published: xmlText(entry, 'published'),
+        views,
+        imageUrl: entry.getElementsByTagName('media:thumbnail')[0]?.getAttribute('url') || '',
+        externalUrl: href || `https://www.youtube.com/watch?v=${videoId}`,
+      });
+    }
+    state.youtubeRecentVideos[key] = videos;
+    state.youtubeRecentStatus[key] = videos.length ? 'done' : 'none';
+  } catch {
+    state.youtubeRecentStatus[key] = state.youtubeRecentVideos[key]?.length ? 'done' : 'none';
+  } finally {
+    youtubeRecentInFlight.delete(key);
     if (state.podcastShowId === key && state.listenMode === 'podcasts') renderPodcastsView();
   }
 }
@@ -9775,6 +9874,18 @@ els.feedList.addEventListener('click', (event) => {
   if (stationEl) {
     const station = RADIO_STATIONS.find((item) => item.id === stationEl.dataset.stationId);
     if (station) playStation(station);
+    return;
+  }
+  const recentVideoBtn = event.target.closest('[data-play-recent-video]');
+  if (recentVideoBtn) {
+    const wrap = recentVideoBtn.closest('.podcast-external');
+    const frame = wrap?.querySelector('iframe.podcast-embed');
+    if (frame && recentVideoBtn.dataset.embedUrl) {
+      frame.src = recentVideoBtn.dataset.embedUrl;
+      frame.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    wrap?.querySelectorAll('.recent-video-card.active').forEach((card) => card.classList.remove('active'));
+    recentVideoBtn.classList.add('active');
     return;
   }
   const episodeEl = event.target.closest('[data-episode-id]');
