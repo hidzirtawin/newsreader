@@ -2827,6 +2827,8 @@ function finishReaderSpeech() {
   stopReaderSpeech();
 }
 
+const ONLY_IN_APP_VOICE = { id: 'en_US-hfc_female-medium', label: 'American female' };
+
 const SERVER_ENGINES = new Set([
   'server',
   'server-libritts',
@@ -3121,19 +3123,19 @@ function detectSpeechLang(text, domain = '') {
   const host = String(domain || '').toLowerCase();
   const sample = String(text || '').slice(0, 1800).toLowerCase();
 
-  // Malay and Indonesian share a lot of function words. These markers are
-  // the ones that actually separate the two, so an English article on a .my
-  // or .id site stays in English while a Bahasa article gets the right accent.
+  const english = (sample.match(/\b(the|and|of|to|in|a|is|that|for|it|as|with|was|on|are|be|this|by|from|at|or|an|not|have|has|but|they|you|we|he|she|will|would|can|about|after|before|more|than|said|new|over|its|their|his|her|which|who|when|where|why|how|all|also|just|up|out|into|if|so)\b/g) || []).length;
   const msHits = (sample.match(/\b(polis|wang|syarikat|kerajaan|siasatan|kerana|boleh|bahawa|sahaja|semalam|esok|kereta|basikal|pejabat|ialah|tak|awak|encik|cik|turut|berikutan|premis|dijangka)\b/g) || []).length;
   const idHits = (sample.match(/\b(polisi|uang|perusahaan|pemerintah|penyelidikan|karena|bisa|bahwa|saja|kemarin|besok|mobil)\b/g) || []).length;
   const shared = (sample.match(/\b(dan|yang|tidak|dengan|untuk|dari|dalam|pada|akan|ini|itu|saya|kami|mereka|kita|juga|lebih|tahun|hari|baru|kata|berita|negara|rakyat|menteri)\b/g) || []).length;
 
-  if (msHits > idHits) return 'ms-MY';
-  if (idHits > msHits) return 'id-ID';
-  if (shared >= 3) {
+  if (english >= 4 && english >= (msHits + idHits + 1) * 2) return 'en-US';
+  if (msHits >= 2 && msHits > idHits) return 'ms-MY';
+  if (idHits >= 2 && idHits > msHits) return 'id-ID';
+  if (msHits === 1 && idHits === 0 && english < 4) return 'ms-MY';
+  if (idHits === 1 && msHits === 0 && english < 4) return 'id-ID';
+  if (shared >= 4 && english < 3) {
     if (host.endsWith('.id')) return 'id-ID';
     if (host.endsWith('.my') || host.endsWith('.sg')) return 'ms-MY';
-    return 'ms-MY';
   }
   return 'en-US';
 }
@@ -3440,7 +3442,7 @@ function usePiperFallback(message) {
   state.audioFallbackTried = true;
   state.listenPreludeActive = false;
   state.listenReadyPending = false;
-  state.piperVoiceId = defaultPiperVoice();
+  state.piperVoiceId = ONLY_IN_APP_VOICE.id;
   safeSet('newsreader_piper_voice', state.piperVoiceId);
   state.readerSpeechMode = 'piper';
   state.readerSpeechVoice = piperVoiceFor(state.readerSpeechLang, state.piperVoiceId);
@@ -3704,6 +3706,12 @@ function initPiperControls() {
     state.piperVoiceId = preferDeviceVoice() ? 'browser' : defaultPiperVoice();
     safeSet('newsreader_piper_voice', state.piperVoiceId);
   }
+  const allowedVoice = new Set(['server-libritts', 'browser', ONLY_IN_APP_VOICE.id]);
+  if (!allowedVoice.has(state.piperVoiceId)) {
+    state.piperVoiceId = 'server-libritts';
+    safeSet('newsreader_piper_voice', state.piperVoiceId);
+    safeSet('newsreader_piper_optin', '0');
+  }
   const warmAt = Number(safeGet('newsreader_voice_warm_at') || 0);
   if (warmAt && Date.now() - warmAt < 4 * 60 * 1000) {
     // Opening the reader previously ended in a reload while the model was
@@ -3727,25 +3735,9 @@ function initPiperControls() {
   const savedRate = Number(safeGet('newsreader_piper_rate'));
   if (Number.isFinite(savedRate) && savedRate >= 0.5 && savedRate <= 4) state.piperRate = savedRate;
   if (els.listenVoiceSelect) {
-    els.listenVoiceSelect.innerHTML = `<option value="server-libritts">Server · LibriVox (default)</option>`
-      + `<option value="server-libritts-f1">Server · LibriVox female 1</option>`
-      + `<option value="server-libritts-f2">Server · LibriVox female 2</option>`
-      + `<option value="server-libritts-f3">Server · LibriVox female 3</option>`
-      + `<option value="server-libritts-m1">Server · LibriVox male 1</option>`
-      + `<option value="server-libritts-m2">Server · LibriVox male 2</option>`
-      + `<option value="server-libritts-m3">Server · LibriVox male 3</option>`
-      + `<option value="server-libritts-high">Server · LibriVox studio (slower)</option>`
-      + `<option value="server-kokoro">Server · Kokoro natural (female)</option>`
-      + `<option value="server-kokoro-male">Server · Kokoro natural (male)</option>`
-      + `<option value="server-kokoro-uk">Server · Kokoro British (female)</option>`
-      + `<option value="server-kokoro-uk-male">Server · Kokoro British (male)</option>`
-      + `<option value="server-supertonic">Server · Supertonic female</option>`
-      + `<option value="server-supertonic-male">Server · Supertonic male</option>`
-      + `<option value="server-supertonic-id">Server · Supertonic Indonesian</option>`
-      + `<option value="server">Server · American voice</option>`
-      + `${PIPER_VOICES
-        .map((voice) => `<option value="${esc(voice.id)}">In-app · ${esc(voice.label)}</option>`)
-        .join('')}<option value="browser">Device voice · most reliable on phones</option>`;
+    els.listenVoiceSelect.innerHTML = `<option value="server-libritts">LibriVox default</option>`
+      + `<option value="${esc(ONLY_IN_APP_VOICE.id)}">In-app · ${esc(ONLY_IN_APP_VOICE.label)}</option>`
+      + `<option value="browser">Device voice</option>`;
     els.listenVoiceSelect.value = state.piperVoiceId;
   }
   if (els.listenRateSelect) els.listenRateSelect.value = String(state.piperRate);
@@ -3753,8 +3745,8 @@ function initPiperControls() {
 }
 
 function setPiperVoice(voiceId) {
-  const server = isServerEngine(voiceId);
-  if (voiceId !== 'browser' && !server && !PIPER_VOICES.some((voice) => voice.id === voiceId)) return;
+  if (!['server-libritts', 'browser', ONLY_IN_APP_VOICE.id].includes(voiceId)) return;
+  const server = voiceId === 'server-libritts';
   if (voiceId === 'browser' || server) releasePiper();
   if (voiceId !== 'browser' && !server && preferDeviceVoice()) {
     showToast('In-app voice needs more memory. If this phone reloads while preparing audio, choose Server or Device voice.', { duration: 6500 });
