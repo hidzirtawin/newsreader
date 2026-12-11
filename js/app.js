@@ -8555,7 +8555,7 @@ function renderPodcastsView() {
           : 'Playback stays in this player; YouTube may show ads.';
     const rssPlatform = show.sourceType === 'spotify' || show.sourceType === 'deezer';
     const externalStatus = rssPlatform ? state.externalEpisodeStatus[show.id] : '';
-    const recentEpisodes = rssPlatform ? episodes.slice(0, 10) : [];
+    const recentEpisodes = rssPlatform ? episodes.slice(0, 30) : [];
     const rssRecentMarkup = !rssPlatform
       ? ''
       : recentEpisodes.length
@@ -8578,8 +8578,10 @@ function renderPodcastsView() {
         ? `<div class="podcast-recent-videos">
             <h3 class="podcast-recent-title">Recent videos</h3>
             <div class="recent-video-list">${recentVideos.map((video) => {
-              const viewsLabel = video.views && Number.isFinite(Number(video.views)) ? `${Number(video.views).toLocaleString()} views` : '';
-              const meta = [video.published ? podcastDate(video.published) : '', viewsLabel].filter(Boolean).join(' · ');
+              const viewsLabel = !video.views
+                ? ''
+                : /^\d+$/.test(String(video.views)) ? `${Number(video.views).toLocaleString()} views` : String(video.views);
+              const meta = [video.published ? podcastDate(video.published) : '', video.publishedText || '', viewsLabel, video.length || ''].filter(Boolean).join(' · ');
               return `<button type="button" class="recent-video-card" data-play-recent-video="${esc(video.videoId)}" data-embed-url="https://www.youtube-nocookie.com/embed/${esc(video.videoId)}?autoplay=1&rel=0&playsinline=1" aria-label="Play ${esc(video.title)}">
                 <span class="recent-video-thumb">${video.imageUrl ? `<img src="${esc(video.imageUrl)}" alt="" loading="lazy" decoding="async">` : ''}<span class="recent-video-play" aria-hidden="true">\u25B6</span></span>
                 <span class="recent-video-body">
@@ -8802,9 +8804,9 @@ async function fetchRssEpisodes(feedUrl, canonicalTitle, showId) {
       imageUrl: item.querySelector('itunes\\:image')?.getAttribute('href')?.trim() || channelImage || '',
       link: xmlText(item, 'link'),
     });
-    if (episodes.length >= 40) break;
+    if (episodes.length >= 120) break;
   }
-  return sortEpisodes(episodes).slice(0, 10);
+  return sortEpisodes(episodes).slice(0, 30);
 }
 
 async function fetchExternalShowEpisodes(show) {
@@ -8889,37 +8891,52 @@ function youTubeFeedTargetForShow(show) {
 async function fetchYouTubeRecentVideos(show) {
   const target = youTubeFeedTargetForShow(show);
   if (!target) return;
-  const feedUrl = target.kind === 'channel'
-    ? `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(target.id)}`
-    : target.id.startsWith('PL')
-      ? `https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent(target.id)}`
-      : '';
-  if (!feedUrl) return;
   const key = show.id;
   if (youtubeRecentInFlight.has(key)) return;
   youtubeRecentInFlight.add(key);
   if (!state.youtubeRecentVideos[key]) state.youtubeRecentStatus[key] = 'loading';
   try {
-    const text = await fetchTextForImport(feedUrl);
-    if (!text) throw new Error('youtube-feed-empty');
-    const doc = new DOMParser().parseFromString(text, 'text/xml');
-    const videos = [];
-    for (const entry of [...doc.querySelectorAll('entry')].slice(0, 10)) {
-      const href = entry.querySelector('link')?.getAttribute('href') || '';
-      const videoId = entry.getElementsByTagName('yt:videoId')[0]?.textContent?.trim()
-        || href.match(/[?&]v=([\w-]{6,})/)?.[1]
-        || '';
-      if (!videoId) continue;
-      const views = entry.getElementsByTagName('media:statistics')[0]?.getAttribute('views') || '';
-      videos.push({
-        videoId,
-        title: xmlText(entry, 'title') || 'Video',
-        description: String(entry.getElementsByTagName('media:description')[0]?.textContent || '').replace(/\s+/g, ' ').trim(),
-        published: xmlText(entry, 'published'),
-        views,
-        imageUrl: entry.getElementsByTagName('media:thumbnail')[0]?.getAttribute('url') || '',
-        externalUrl: href || `https://www.youtube.com/watch?v=${videoId}`,
-      });
+    let videos = [];
+    if (target.kind === 'channel') {
+      try {
+        const response = await fetch(
+          `${REMOTE_DATA_BASE}/youtube-recent?channelId=${encodeURIComponent(target.id)}&limit=30`,
+          { signal: AbortSignal.timeout(30000) },
+        );
+        if (response.ok) {
+          const data = await response.json();
+          videos = Array.isArray(data?.videos) ? data.videos : [];
+        }
+      } catch { /* fall through to the channel RSS feed below */ }
+    }
+    if (!videos.length) {
+      const feedUrl = target.kind === 'channel'
+        ? `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(target.id)}`
+        : target.id.startsWith('PL')
+          ? `https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent(target.id)}`
+          : '';
+      if (!feedUrl) throw new Error('youtube-feed-unsupported');
+      const text = await fetchTextForImport(feedUrl);
+      if (!text) throw new Error('youtube-feed-empty');
+      const doc = new DOMParser().parseFromString(text, 'text/xml');
+      for (const entry of [...doc.querySelectorAll('entry')].slice(0, 30)) {
+        const href = entry.querySelector('link')?.getAttribute('href') || '';
+        const videoId = entry.getElementsByTagName('yt:videoId')[0]?.textContent?.trim()
+          || href.match(/[?&]v=([\w-]{6,})/)?.[1]
+          || '';
+        if (!videoId) continue;
+        videos.push({
+          videoId,
+          title: xmlText(entry, 'title') || 'Video',
+          description: String(entry.getElementsByTagName('media:description')[0]?.textContent || '').replace(/\s+/g, ' ').trim(),
+          published: xmlText(entry, 'published'),
+          publishedText: '',
+          views: entry.getElementsByTagName('media:statistics')[0]?.getAttribute('views') || '',
+          length: '',
+          imageUrl: entry.getElementsByTagName('media:thumbnail')[0]?.getAttribute('url') || '',
+          externalUrl: href || `https://www.youtube.com/watch?v=${videoId}`,
+        });
+      }
     }
     state.youtubeRecentVideos[key] = videos;
     state.youtubeRecentStatus[key] = videos.length ? 'done' : 'none';

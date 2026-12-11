@@ -238,7 +238,7 @@ async function browserChecks() {
       await page.click('#addShowsDoneBtn');
       await page.waitForSelector('.podcast-spotify-episodes .episode-card', { timeout: 60_000 });
       const cards = await page.locator('.podcast-spotify-episodes .episode-card').count();
-      assert.ok(cards >= 5, `expected recent spotify episodes, got ${cards}`);
+      assert.ok(cards >= 20, `expected recent spotify episodes, got ${cards}`);
       await page.evaluate(() => { window.confirm = () => true; });
       await page.click('[data-remove-show]');
       await page.waitForTimeout(800);
@@ -264,7 +264,7 @@ async function browserChecks() {
       await page.click('#addShowsDoneBtn');
       await page.waitForSelector('.recent-video-card', { timeout: 60_000 });
       const cards = await page.locator('.recent-video-card').count();
-      assert.ok(cards >= 5, `expected recent youtube videos, got ${cards}`);
+      assert.ok(cards >= 25, `expected recent youtube videos, got ${cards}`);
       await page.evaluate(() => { window.confirm = () => true; });
       await page.click('[data-remove-show]');
       await page.waitForTimeout(800);
@@ -290,7 +290,7 @@ async function browserChecks() {
       await page.click('#addShowsDoneBtn');
       await page.waitForSelector('.podcast-spotify-episodes .episode-card', { timeout: 60_000 });
       const cards = await page.locator('.podcast-spotify-episodes .episode-card').count();
-      assert.ok(cards >= 5, `expected recent deezer episodes, got ${cards}`);
+      assert.ok(cards >= 20, `expected recent deezer episodes, got ${cards}`);
       await page.evaluate(() => { window.confirm = () => true; });
       await page.click('[data-remove-show]');
       await page.waitForTimeout(800);

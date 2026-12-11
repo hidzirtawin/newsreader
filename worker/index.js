@@ -924,6 +924,120 @@ async function searchYouTubeChannels(q) {
   return mapYouTubeChannels(renderers);
 }
 
+
+async function searchYouTubeRecentVideos(channelId, limit = 30) {
+  const key = await innertubeKey();
+  const client = { clientName: 'WEB', clientVersion: '2.20241127.01.00', hl: 'en', gl: 'US' };
+  async function browse(body) {
+    const response = await fetchUpstreamText(
+      `https://www.youtube.com/youtubei/v1/browse?key=${encodeURIComponent(key)}&prettyPrint=false`,
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Origin: 'https://www.youtube.com',
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+        body: JSON.stringify({ context: { client }, ...body }),
+      },
+    );
+    if (!response.ok) throw new Error(`youtube-browse-http-${response.status}`);
+    return response.json();
+  }
+  const videos = [];
+  const seen = new Set();
+  function collect(data) {
+    const lockups = [];
+    walkCollect(data, 'lockupViewModel', lockups, 120);
+    for (const vm of lockups) {
+      const videoId = vm.contentId || '';
+      if (!videoId || seen.has(videoId)) continue;
+      if (vm.contentType && vm.contentType !== 'LOCKUP_CONTENT_TYPE_VIDEO') continue;
+      seen.add(videoId);
+      const metaModel = vm.metadata?.lockupMetadataViewModel;
+      const rows = metaModel?.metadata?.contentMetadataViewModel?.metadataRows || [];
+      const parts = (rows[0]?.metadataParts || []).map((part) => part.text?.content || '').filter(Boolean);
+      const sources = vm.contentImage?.thumbnailViewModel?.image?.sources || [];
+      const rawThumb = sources.length ? sources[sources.length - 1]?.url || '' : '';
+      let duration = '';
+      for (const overlay of vm.contentImage?.thumbnailViewModel?.overlays || []) {
+        const badge = overlay.thumbnailBottomOverlayViewModel?.badges?.[0]?.thumbnailBadgeViewModel?.text || '';
+        if (badge && /^\d/.test(badge) && !/now playing/i.test(badge)) { duration = badge; break; }
+      }
+      videos.push({
+        videoId,
+        title: metaModel?.title?.content || 'Video',
+        description: '',
+        published: '',
+        publishedText: parts.find((part) => /ago|streamed|premiere/i.test(part)) || '',
+        views: parts.find((part) => /views?$/i.test(part)) || '',
+        length: duration,
+        imageUrl: rawThumb.startsWith('//') ? `https:${rawThumb}` : rawThumb,
+        externalUrl: `https://www.youtube.com/watch?v=${videoId}`,
+      });
+    }
+    if (!lockups.length) {
+      const renderers = [];
+      walkCollect(data, 'videoRenderer', renderers, 60);
+      for (const renderer of renderers) {
+        const videoId = renderer.videoId || '';
+        if (!videoId || seen.has(videoId)) continue;
+        seen.add(videoId);
+        const thumbs = renderer.thumbnail?.thumbnails || [];
+        const rawThumb = thumbs.length ? thumbs[thumbs.length - 1]?.url || '' : '';
+        videos.push({
+          videoId,
+          title: textRuns(renderer.title) || 'Video',
+          description: '',
+          published: '',
+          publishedText: renderer.publishedTimeText?.simpleText || '',
+          views: renderer.viewCountText?.simpleText || '',
+          length: renderer.lengthText?.simpleText || '',
+          imageUrl: rawThumb.startsWith('//') ? `https:${rawThumb}` : rawThumb,
+          externalUrl: `https://www.youtube.com/watch?v=${videoId}`,
+        });
+      }
+    }
+    const continuations = [];
+    walkCollect(data, 'continuationItemRenderer', continuations, 1);
+    return continuations[0]?.continuationEndpoint?.continuationCommand?.token || '';
+  }
+  let token = collect(await browse({ browseId: channelId, params: 'EgZ2aWRlb3PyBgQKAjoA' }));
+  let pages = 0;
+  while (videos.length < limit && token && pages < 3) {
+    token = collect(await browse({ continuation: token }));
+    pages += 1;
+  }
+  return videos.slice(0, limit);
+}
+
+async function fetchYouTubeRssVideos(feedUrl, limit = 30) {
+  const response = await fetchWithTimeout(feedUrl, { timeoutMs: 12000 });
+  if (!response.ok) return [];
+  const text = (await response.text()).slice(0, 2000000);
+  const videos = [];
+  for (const match of text.matchAll(/<entry>([\s\S]*?)<\/entry>/gi)) {
+    const entry = match[1];
+    const videoId = tagValue(entry, 'yt:videoId')
+      || (entry.match(/[?&]v=([\w-]{6,})/) || [])[1]
+      || '';
+    if (!videoId) continue;
+    videos.push({
+      videoId,
+      title: tagValue(entry, 'title') || 'Video',
+      description: tagValue(entry, 'media:description'),
+      published: tagValue(entry, 'published'),
+      publishedText: '',
+      views: tagAttr(entry, 'media:statistics', 'views'),
+      length: '',
+      imageUrl: tagAttr(entry, 'media:thumbnail', 'url'),
+      externalUrl: (entry.match(/<link[^>]*href="([^"]+)"/) || [])[1] || `https://www.youtube.com/watch?v=${videoId}`,
+    });
+    if (videos.length >= limit) break;
+  }
+  return videos;
+}
+
 let youtubeMusicKeyCache = { key: '', at: 0 };
 async function youtubeMusicKey() {
   if (youtubeMusicKeyCache.key && Date.now() - youtubeMusicKeyCache.at < 3600000) {
@@ -1503,6 +1617,31 @@ export default {
           return json({ ok: false, error: message }, { status: 403 });
         }
         return json({ ok: false, error: 'resolve-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/youtube-recent') {
+      const channelId = String(url.searchParams.get('channelId') || '').trim();
+      const playlistId = String(url.searchParams.get('playlistId') || '').trim();
+      const limit = Math.min(50, Math.max(1, Number(url.searchParams.get('limit')) || 30));
+      if (!/^UC[\w-]{10,}$/.test(channelId) && !/^PL[\w-]+$/.test(playlistId)) {
+        return json({ ok: false, error: 'missing-youtube-id' }, { status: 400 });
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (searchRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        let videos = [];
+        if (channelId) {
+          try { videos = await searchYouTubeRecentVideos(channelId, limit); } catch { videos = []; }
+          if (!videos.length) {
+            videos = await fetchYouTubeRssVideos(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channelId)}`, limit);
+          }
+        } else {
+          videos = await fetchYouTubeRssVideos(`https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent(playlistId)}`, limit);
+        }
+        return json({ ok: true, videos }, { cache: 'public, max-age=300, stale-while-revalidate=3600' });
+      } catch {
+        return json({ ok: false, error: 'youtube-recent-failed' }, { status: 502 });
       }
     }
 
