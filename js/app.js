@@ -2017,9 +2017,17 @@ function readerHighlightText(text) {
   if (!map?.nodes.length) return;
 
   const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const sourceWords = clean.split(/\s+/).filter(Boolean);
+  const normalizedClean = clean
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/[’‘]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/[–—]/g, '-');
+  const sourceWords = [...normalizedClean.matchAll(READER_WORD_RE)].map((word) => word[0]);
   if (!sourceWords.length) return;
-  const pattern = new RegExp(sourceWords.map(escape).join('\\s+'), 'i');
+  // Sentence chunks can join two sentences with punctuation but no space.
+  // Allow a few non-word characters between tokens so the same text still
+  // matches the rendered paragraph boundaries.
+  const pattern = new RegExp(sourceWords.map(escape).join('\\W{0,3}'), 'i');
   // Curly quotes and typographic dashes are common in publisher HTML but not
   // in the speech queue's normalized text. Normalize in place so character
   // offsets stay valid for the DOM ranges.
