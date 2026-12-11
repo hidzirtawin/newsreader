@@ -6944,3 +6944,10 @@ body.has-audio-dock .reader-service-frame {
   color: #fff;
   background: var(--danger);
 }
+
+.add-shows-link-note {
+  margin-top: 6px;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
