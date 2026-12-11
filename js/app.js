@@ -3605,6 +3605,8 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   state.listeningPaused = false;
   state.listeningArticleId = target.id;
   readerFollow = true;
+  podcastWantPlaying = false;
+  clearPodcastStallTimer();
   els.audioPlayer.pause();
   state.player.playing = false;
   updateDockControls();
@@ -9232,6 +9234,9 @@ function showDock() {
 }
 
 function closeAudioDock() {
+  podcastWantPlaying = false;
+  clearPodcastStallTimer();
+  podcastResumeAttempts = 0;
   if (state.player.type === 'podcast') savePodcastPosition(true);
   suppressAudioError = true;
   els.audioPlayer.pause();
@@ -9345,6 +9350,7 @@ function restorePodcastSession() {
     playing: false,
     artwork: entry.imageUrl || '',
   };
+  podcastWantPlaying = false;
   state.podcastSwitchUntil = Date.now() + 2000;
   state.pendingPodcastSeek = position;
   els.audioPlayer.src = entry.audioUrl;
@@ -9377,6 +9383,12 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   els.audioPlayer.pause();
   suppressAudioError = false;
   state.player = { type, id, showId, title, kicker, playing: true, artwork };
+  podcastWantPlaying = type === 'podcast';
+  podcastResumeAttempts = 0;
+  podcastStallSince = 0;
+  podcastLastTime = 0;
+  clearPodcastStallTimer();
+  if (type === 'podcast') els.audioPlayer.preload = 'auto';
   state.pendingPodcastSeek = type === 'podcast' && Number(startAt) > 1 ? Number(startAt) : 0;
   els.audioPlayer.src = source;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
@@ -9394,6 +9406,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   }, { once: true });
   els.audioPlayer.load();
   els.audioPlayer.play().catch(() => {
+    podcastWantPlaying = false;
     state.player.playing = false;
     updateDockControls();
     showToast('This audio stream could not be played. Please try another station.');
@@ -9407,8 +9420,13 @@ function togglePlayback() {
       nextPodcastEpisode({ auto: true });
       return;
     }
+    if (state.player.type === 'podcast') podcastWantPlaying = true;
     els.audioPlayer.play().catch(() => showToast('This audio stream could not be played.'));
   } else {
+    podcastWantPlaying = false;
+    clearPodcastStallTimer();
+    podcastWantPlaying = false;
+    clearPodcastStallTimer();
     els.audioPlayer.pause();
     if (state.player.type === 'podcast') savePodcastPosition(true);
   }
@@ -9614,6 +9632,7 @@ function setupMediaSessionHandlers() {
       if (state.listeningPaused) toggleListeningPause();
       return;
     }
+    if (state.player.type === 'podcast') podcastWantPlaying = true;
     if (els.audioPlayer.src) els.audioPlayer.play().catch(() => {});
   });
   set('pause', () => {
@@ -9641,11 +9660,97 @@ function setupMediaSessionHandlers() {
   set('stop', () => {
     if (state.listeningActive) stopReaderSpeech();
     else {
+      podcastWantPlaying = false;
+      clearPodcastStallTimer();
       els.audioPlayer.pause();
       if (state.player.type === 'podcast') savePodcastPosition(true);
     }
   });
 }
+
+/* Podcast stall recovery: when playback was intended but the stream
+ * stalls (waiting/stalled, or a pause/error imposed by the network),
+ * resume quickly — play() first, then reload at the same position,
+ * then the Worker audio proxy — instead of sitting paused. */
+let podcastWantPlaying = false;
+let podcastStallTimer = null;
+let podcastStallSince = 0;
+let podcastResumeAttempts = 0;
+let podcastLastTime = 0;
+const PODCAST_STALL_RESUME_MS = 1200;
+const PODCAST_MAX_RESUME_ATTEMPTS = 3;
+
+function clearPodcastStallTimer() {
+  if (podcastStallTimer) {
+    clearTimeout(podcastStallTimer);
+    podcastStallTimer = null;
+  }
+}
+
+function schedulePodcastResume(delayMs = PODCAST_STALL_RESUME_MS) {
+  if (state.player.type !== 'podcast' || !podcastWantPlaying) return;
+  const forId = state.player.id;
+  clearPodcastStallTimer();
+  podcastStallTimer = setTimeout(() => {
+    podcastStallTimer = null;
+    resumePodcastStall(forId);
+  }, delayMs);
+}
+
+function resumePodcastStall(forId) {
+  const audio = els.audioPlayer;
+  if (state.player.type !== 'podcast' || !podcastWantPlaying || state.player.id !== forId) return;
+  const progressing = !audio.paused && audio.readyState >= 3 && audio.currentTime > podcastLastTime + 0.1;
+  if (progressing) {
+    podcastResumeAttempts = 0;
+    podcastStallSince = 0;
+    return;
+  }
+  if (podcastResumeAttempts >= PODCAST_MAX_RESUME_ATTEMPTS) {
+    podcastWantPlaying = false;
+    state.player.playing = false;
+    updateDockControls();
+    updateMediaSessionPlayback('paused');
+    showToast('Playback paused — connection too slow. Tap Play to resume.');
+    return;
+  }
+  podcastResumeAttempts += 1;
+  if (audio.paused && podcastResumeAttempts === 1) {
+    audio.play().catch(() => schedulePodcastResume(1000));
+    schedulePodcastResume(2500);
+    return;
+  }
+  const position = Math.max(Number(audio.currentTime) || 0, podcastLastTime || 0);
+  const originalSrc = audio.currentSrc || audio.src || '';
+  if (!originalSrc) return;
+  let target = originalSrc;
+  const isBlob = originalSrc.startsWith('blob:');
+  if (podcastResumeAttempts >= 3 && !isBlob && /^https?:\/\//i.test(originalSrc) && !originalSrc.includes('/audio?url=')) {
+    target = `${REMOTE_DATA_BASE}/audio?url=${encodeURIComponent(originalSrc)}`;
+  }
+  state.pendingPodcastSeek = position;
+  suppressAudioError = true;
+  audio.src = target;
+  audio.load();
+  suppressAudioError = false;
+  audio.play().catch(() => schedulePodcastResume(1500));
+  schedulePodcastResume(3000);
+}
+
+function onPodcastStall() {
+  if (state.player.type !== 'podcast' || !podcastWantPlaying) return;
+  if (!podcastStallSince) podcastStallSince = Date.now();
+  schedulePodcastResume(PODCAST_STALL_RESUME_MS);
+}
+
+els.audioPlayer.addEventListener('waiting', onPodcastStall);
+els.audioPlayer.addEventListener('stalled', onPodcastStall);
+els.audioPlayer.addEventListener('playing', () => {
+  clearPodcastStallTimer();
+  podcastStallSince = 0;
+  podcastResumeAttempts = 0;
+  podcastLastTime = els.audioPlayer.currentTime || 0;
+});
 
 let suppressAudioError = false;
 
@@ -9656,6 +9761,10 @@ els.piperAudio?.addEventListener('timeupdate', () => {
 els.piperAudio?.addEventListener('loadedmetadata', updatePiperMediaPosition);
 
 els.audioPlayer.addEventListener('play', () => {
+  if (state.player.type === 'podcast') podcastWantPlaying = true;
+  clearPodcastStallTimer();
+  podcastResumeAttempts = 0;
+  podcastStallSince = 0;
   state.player.playing = true;
   if (state.pendingPodcastSeek > 1 && state.player.type === 'podcast') {
     const target = state.pendingPodcastSeek;
@@ -9670,12 +9779,18 @@ els.audioPlayer.addEventListener('play', () => {
 });
 
 els.audioPlayer.addEventListener('pause', () => {
+  if (state.player.type === 'podcast' && podcastWantPlaying && !els.audioPlayer.ended) {
+    schedulePodcastResume(600);
+    return;
+  }
   state.player.playing = false;
   updateDockControls();
   updateMediaSessionPlayback('paused');
 });
 
 els.audioPlayer.addEventListener('ended', () => {
+  podcastWantPlaying = false;
+  clearPodcastStallTimer();
   state.player.playing = false;
   if (state.player.type === 'podcast') clearPodcastProgress(state.player.id);
   els.dockSeek.value = '0';
@@ -9698,6 +9813,11 @@ els.audioPlayer.addEventListener('timeupdate', () => {
   if (state.player.type !== 'podcast' && state.player.type !== 'audiobook') return;
   const duration = els.audioPlayer.duration;
   if (!Number.isFinite(duration) || duration <= 0) return;
+  if (els.audioPlayer.currentTime > podcastLastTime + 0.25) {
+    podcastLastTime = els.audioPlayer.currentTime;
+    podcastResumeAttempts = 0;
+    podcastStallSince = 0;
+  }
   els.dockCurrentTime.textContent = clock(els.audioPlayer.currentTime);
   els.dockDuration.textContent = clock(duration);
   els.dockSeek.value = String((els.audioPlayer.currentTime / duration) * 100);
@@ -9719,6 +9839,10 @@ els.audioPlayer.addEventListener('loadedmetadata', () => {
 els.audioPlayer.addEventListener('error', () => {
   if (suppressAudioError) return;
   if (!state.player.type) return;
+  if (state.player.type === 'podcast' && podcastWantPlaying) {
+    schedulePodcastResume(800);
+    return;
+  }
   state.player.playing = false;
   updateDockControls();
   showToast('That audio stream is unavailable right now. Try another station.');
@@ -9757,8 +9881,12 @@ window.addEventListener('pagehide', () => {
   if (state.player.playing) savePodcastPosition(true);
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState !== 'hidden') return;
+  if (document.visibilityState === 'visible') {
+    if (state.player.type === 'podcast' && podcastWantPlaying && els.audioPlayer.paused) schedulePodcastResume(400);
+    return;
+  }
   if (state.player.playing) savePodcastPosition(true);
+  if (state.player.type === 'podcast' && podcastWantPlaying && els.audioPlayer.paused) schedulePodcastResume(400);
   // Re-assert playback after a lock/blackout so iOS keeps narration alive.
   if (state.listeningActive || state.player.playing) configureAudioSession();
 });
