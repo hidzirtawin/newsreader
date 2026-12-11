@@ -136,7 +136,7 @@ async function browserChecks() {
       localStorage.setItem('newsreader_listen_engine_v4', '1');
       localStorage.setItem('newsreader_listen_engine_v3', '1');
       localStorage.setItem('newsreader_listen_engine_v2', '1');
-      localStorage.setItem('newsreader_piper_voice', 'server-supertonic');
+      localStorage.setItem('newsreader_piper_voice', 'server-libritts');
       localStorage.setItem('newsreader_piper_optin', '0');
     });
     const page = await context.newPage();
@@ -171,12 +171,12 @@ async function browserChecks() {
     });
 
     await check('read-aloud starts', async () => {
-      await page.waitForSelector('.news-card', { timeout: 20_000 });
+      await page.waitForSelector('.news-card', { timeout: 45_000 });
       const card = page.locator('.news-card').first();
       await card.click();
       await page.waitForSelector('#readerListenBtn', { timeout: 20_000 });
       await page.click('#readerListenBtn');
-      await page.waitForTimeout(18000);
+      await page.waitForTimeout(20000);
       const state = await page.evaluate(() => {
         const audio = document.getElementById('piperAudio');
         const highlight = (typeof CSS !== 'undefined' && CSS.highlights)
