@@ -4113,6 +4113,52 @@ function globalSearchMatch(value, query) {
   return String(value || '').toLowerCase().includes(query);
 }
 
+function searchTokens(query) {
+  return String(query || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+}
+
+/**
+ * Tokenized multi-field search: every query token must match somewhere
+ * (title weighted highest, then author/publisher/hosts, then the rest),
+ * so "keluar shahril" finds Keluar Sekejap. Returns -1 for no match,
+ * otherwise a relevance score (exact phrase and title-prefix win).
+ */
+function searchFieldsScore(fields, query) {
+  const tokens = searchTokens(query);
+  if (!tokens.length) return 0;
+  const lowered = (fields || []).map((field) => String(field || '').toLowerCase());
+  const haystack = lowered.join(' ');
+  const initials = lowered.slice(0, 2).join(' ').split(/[^a-z0-9]+/).filter(Boolean).map((word) => word[0]).join('');
+  let score = 0;
+  for (const token of tokens) {
+    let best = 0;
+    lowered.forEach((field, index) => {
+      if (!field.includes(token)) return;
+      const weight = index === 0 ? 60 : index === 1 ? 40 : 15;
+      const bonus = index === 0 && field.startsWith(token) ? 10 : 0;
+      best = Math.max(best, weight + bonus);
+    });
+    if (!best && initials.includes(token)) best = 20;
+    if (!best) return -1;
+    score += best;
+  }
+  const phrase = String(query || '').trim().toLowerCase();
+  if (phrase && haystack.includes(phrase)) score += 25;
+  return score;
+}
+
+function podcastSearchScore(show, query) {
+  if (!show) return -1;
+  return searchFieldsScore([
+    show.name,
+    [show.publisher, show.hosts].filter(Boolean).join(' '),
+    show.category || '',
+    show.region || '',
+    show.description || '',
+    podcastGroupFor(show),
+  ], query);
+}
+
 async function renderGlobalSearch(rawQuery = '') {
   const results = els.globalSearchResults;
   if (!results) return;
@@ -4131,8 +4177,11 @@ async function renderGlobalSearch(rawQuery = '') {
     }))]);
   }
   const podcasts = PODCAST_SHOWS
-    .filter((show) => globalSearchMatch(`${show.name} ${show.hosts || ''} ${show.publisher || ''} ${show.category || ''} ${show.description || ''} ${podcastGroupFor(show)}`, query))
-    .slice(0, 6);
+    .map((show) => ({ show, score: podcastSearchScore(show, query) }))
+    .filter((entry) => entry.score >= 0)
+    .sort((left, right) => right.score - left.score || left.show.name.localeCompare(right.show.name))
+    .slice(0, 6)
+    .map((entry) => entry.show);
   if (podcasts.length) {
     sections.push(['Podcasts', podcasts.map((show) => ({
       kind: 'podcast', id: show.id, title: show.name, meta: [show.publisher, podcastGroupFor(show)].filter(Boolean).join(' · '),
@@ -7677,35 +7726,63 @@ async function searchAddShows(query) {
   const controller = new AbortController();
   addShowsAbort = controller;
   const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
-  const applePromise = (async () => {
-    const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=podcast&limit=15&country=${country}`, { signal: controller.signal });
+  const appleFor = async (value) => {
+    const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(value)}&entity=podcast&limit=15&country=${country}`, { signal: controller.signal });
     if (!response.ok) throw new Error('search-failed');
     const data = await response.json();
     return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
-  })();
-  const workerPromise = (async () => {
-    const url = `${REMOTE_DATA_BASE}/podcast-search?q=${encodeURIComponent(term)}&country=${country}&sources=youtube,ytmusic,spotify,deezer`;
+  };
+  const workerFor = async (value, isMainQuery) => {
+    const url = `${REMOTE_DATA_BASE}/podcast-search?q=${encodeURIComponent(value)}&country=${country}&sources=youtube,ytmusic,spotify,deezer`;
     const response = await fetch(url, { signal: controller.signal });
     if (!response.ok) throw new Error('search-failed');
     const data = await response.json();
-    state.addShowsSourceErrors = data?.errors && typeof data.errors === 'object' ? data.errors : {};
+    if (isMainQuery) {
+      state.addShowsSourceErrors = data?.errors && typeof data.errors === 'object' ? data.errors : {};
+    }
     return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
-  })();
+  };
+  // Multi-word searches ("keluar shahril") also query the leading title
+  // token, then keep only results matching every token across title and
+  // author — directory APIs alone miss title+author combinations.
+  const tokens = searchTokens(term);
+  const jobs = [appleFor(term), workerFor(term, true)];
+  if (tokens.length > 1 && tokens[0] !== term.toLowerCase()) {
+    jobs.push(appleFor(tokens[0]), workerFor(tokens[0], false));
+  }
   try {
-    const [appleOutcome, workerOutcome] = await Promise.allSettled([applePromise, workerPromise]);
+    const outcomes = await Promise.allSettled(jobs);
     if (controller.signal.aborted) return;
     const seen = new Set();
-    const merged = [];
-    for (const item of [...(appleOutcome.status === 'fulfilled' ? appleOutcome.value : []), ...(workerOutcome.status === 'fulfilled' ? workerOutcome.value : [])]) {
-      const key = item.feedUrl
-        ? `feed:${normalizeFeedUrl(item.feedUrl)}`
-        : `${item.source}:${item.sourceId || item.externalUrl || item.name}`;
-      if (!key || seen.has(key)) continue;
-      seen.add(key);
-      merged.push(item);
+    let merged = [];
+    for (const outcome of outcomes) {
+      if (outcome.status !== 'fulfilled') continue;
+      for (const item of outcome.value) {
+        const key = item.feedUrl
+          ? `feed:${normalizeFeedUrl(item.feedUrl)}`
+          : `${item.source}:${item.sourceId || item.externalUrl || item.name}`;
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        merged.push(item);
+      }
+    }
+    if (tokens.length > 1) {
+      merged = merged
+        .map((item) => ({
+          item,
+          score: searchFieldsScore([
+            item.name,
+            [item.publisher, item.meta].filter(Boolean).join(' '),
+            item.genre || '',
+            item.description || '',
+          ], term),
+        }))
+        .filter((entry) => entry.score >= 0)
+        .sort((left, right) => right.score - left.score)
+        .map((entry) => entry.item);
     }
     state.addShowsResults = merged;
-    state.addShowsError = appleOutcome.status !== 'fulfilled' && workerOutcome.status !== 'fulfilled';
+    state.addShowsError = outcomes.every((outcome) => outcome.status !== 'fulfilled');
   } catch (error) {
     if (error?.name === 'AbortError') return;
     state.addShowsResults = [];
@@ -8240,12 +8317,20 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
   }
-  const episodeHit = (item) => normalized && (state.podcastEpisodeMap[item.id] || []).some((episode) => `${episode.title || ''} ${episode.description || ''}`.toLowerCase().includes(normalized));
-  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${podcastGroupFor(item)}`.toLowerCase().includes(normalized) || episodeHit(item);
+  const tokens = searchTokens(query);
+  const episodeHit = (item) => tokens.length && (state.podcastEpisodeMap[item.id] || []).some((episode) => searchFieldsScore([episode.title, `${item.name} ${item.publisher || ''} ${item.hosts || ''}`, episode.description || ''], query) >= 0);
+  const matches = (item) => !tokens.length || podcastSearchScore(item, query) >= 0 || episodeHit(item);
   const effectiveFilter = normalized ? 'all' : filter;
   const options = PODCAST_GROUPS.filter((group) => grouped.has(group) && (effectiveFilter === 'all' || group === effectiveFilter))
     .map((group) => {
-      const items = [...grouped.get(group)].filter(matches).sort((left, right) => left.name.localeCompare(right.name));
+      const items = [...grouped.get(group)].filter(matches).sort((left, right) => {
+        if (tokens.length) {
+          const leftScore = Math.max(podcastSearchScore(left, query), 0);
+          const rightScore = Math.max(podcastSearchScore(right, query), 0);
+          if (rightScore !== leftScore) return rightScore - leftScore;
+        }
+        return left.name.localeCompare(right.name);
+      });
       if (!items.length) return '';
       return `<optgroup label="${esc(group)}">${items.map((item) => (
         `<option value="${esc(item.id)}"${item.id === selectedId ? ' selected' : ''}>${esc(item.name)} — ${esc(item.publisher || item.region || '')}</option>`
@@ -8255,19 +8340,25 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
 }
 
 function podcastSearchResultsMarkup(query = '') {
-  const normalized = String(query || '').trim().toLowerCase();
-  if (!normalized) return '';
-  const shows = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${podcastGroupFor(item)}`.toLowerCase().includes(normalized)).slice(0, 8);
-  const episodes = [];
+  const tokens = searchTokens(query);
+  if (!tokens.length) return '';
+  const shows = PODCAST_SHOWS
+    .map((item) => ({ item, score: podcastSearchScore(item, query) }))
+    .filter((entry) => entry.score >= 0)
+    .sort((left, right) => right.score - left.score || left.item.name.localeCompare(right.item.name))
+    .slice(0, 8)
+    .map((entry) => entry.item);
+  const scoredEpisodes = [];
   for (const show of PODCAST_SHOWS) {
     for (const episode of state.podcastEpisodeMap[show.id] || []) {
-      const haystack = `${episode.title || ''} ${episode.description || ''} ${show.name}`.toLowerCase();
-      if (!haystack.includes(normalized)) continue;
-      episodes.push({ show, episode });
-      if (episodes.length >= 16) break;
+      const score = searchFieldsScore([episode.title, `${show.name} ${show.publisher || ''} ${show.hosts || ''}`, episode.description || ''], query);
+      if (score < 0) continue;
+      scoredEpisodes.push({ show, episode, score });
     }
-    if (episodes.length >= 16) break;
   }
+  const episodes = scoredEpisodes
+    .sort((left, right) => right.score - left.score)
+    .slice(0, 16);
   const directoryRow = `<button type="button" class="podcast-search-result podcast-search-dir" data-open-add-shows="${esc(query)}">
     <span class="podcast-search-result-name">Search every source for “${esc(query)}”</span>
     <span class="podcast-search-result-meta">Apple Podcasts, YouTube, YouTube Music, Spotify and more — add any show to your library</span>
@@ -8387,7 +8478,7 @@ function renderPodcastsView() {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
         </button>
         <label class="visually-hidden" for="podcastSearchInput">Search podcasts</label>
-        <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search your shows, episodes and hosts…" value="${esc(query)}" autocomplete="off">
+        <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search by show title, author or episode…" value="${esc(query)}" autocomplete="off">
         <button type="button" class="podcast-search-clear" data-clear-podcast-search aria-label="Clear podcast search"${query ? '' : ' hidden'}>×</button>
       </div>
       <div class="podcast-search-results" data-podcast-search-results${query ? '' : ' hidden'}>
