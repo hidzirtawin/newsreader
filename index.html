@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=266">
+  <link rel="stylesheet" href="./css/styles.css?v=267">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -507,11 +507,18 @@
           <label class="visually-hidden" for="addShowsInput">Search for a show</label>
           <input id="addShowsInput" class="add-shows-input" type="search" placeholder="Search for a show" autocomplete="off" spellcheck="false">
         </div>
+        <p class="add-shows-sources">Apple Podcasts · YouTube · YouTube Music · Spotify · Deezer · RSS &amp; more</p>
         <div id="addShowsResults" class="add-shows-results" aria-live="polite"></div>
-        <p class="add-shows-hint">Tap + to add a show. Add as many as you like, then tap Done.</p>
+        <p class="add-shows-hint">Tap + to add a show. Add as many as you like, then tap Done. Tap ✓ to remove a show from My podcasts.</p>
+        <form id="addShowsLinkForm" class="add-shows-link-form">
+          <label class="visually-hidden" for="addShowsLinkInput">Paste a podcast link</label>
+          <input id="addShowsLinkInput" class="add-shows-link-input" type="url" placeholder="Paste a link — Spotify, YouTube, YouTube Music, Apple, Pocket Casts, Deezer or RSS…" autocomplete="off" spellcheck="false">
+          <button id="addShowsLinkBtn" class="add-shows-link-btn" type="submit">Add link</button>
+        </form>
+        <p id="addShowsLinkStatus" class="add-shows-link-status" role="status" aria-live="polite" hidden></p>
         <div class="add-shows-foot">
           <button type="button" class="add-shows-link" data-import-opml>Bring your shows — import OPML</button>
-          <button type="button" class="add-shows-link" data-add-podcast-link>Add by link — RSS, Apple Podcasts, Spotify or YouTube</button>
+          <button type="button" class="add-shows-link" data-add-podcast-link>Add by link (advanced prompt)</button>
         </div>
         <input id="opmlInput" type="file" accept=".opml,.xml,text/x-opml,text/xml,application/xml" hidden>
       </div>

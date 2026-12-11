@@ -6815,3 +6815,132 @@ body.has-audio-dock .reader-service-frame {
   text-decoration: underline;
   cursor: pointer;
 }
+
+/* Multi-source Add Shows + remove from My podcasts */
+
+.add-shows-sources {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+}
+
+.add-shows-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--highlight-green-light);
+  color: var(--highlight-green);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+
+.add-shows-source-note {
+  padding: 10px 4px 2px;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.add-shows-add.added {
+  cursor: pointer;
+}
+
+.add-shows-add.added:hover,
+.add-shows-add.added:focus-visible {
+  border-color: var(--danger);
+  background: var(--danger);
+}
+
+.add-shows-link-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.add-shows-link-input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.86rem;
+  outline: none;
+}
+
+.add-shows-link-input:focus-visible {
+  border-color: var(--highlight-green);
+}
+
+.add-shows-link-btn {
+  flex: 0 0 auto;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--highlight-green);
+  color: #fff;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.add-shows-link-btn:hover,
+.add-shows-link-btn:focus-visible { filter: brightness(1.06); outline: none; }
+
+.add-shows-link-btn:disabled { opacity: 0.55; cursor: default; }
+
+.add-shows-link-status {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.my-shows-tile-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.my-shows-remove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.my-shows-remove:hover,
+.my-shows-remove:focus-visible {
+  background: var(--danger);
+  outline: none;
+}
+
+.podcast-remove-btn {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.podcast-remove-btn:hover,
+.podcast-remove-btn:focus-visible {
+  border-color: var(--danger);
+  color: #fff;
+  background: var(--danger);
+}

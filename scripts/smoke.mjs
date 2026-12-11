@@ -186,6 +186,23 @@ async function browserChecks() {
       return `${rows} directory results`;
     });
 
+    await check('remove podcast from my podcasts', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(1000);
+      await page.click('[data-follow-show]');
+      await page.waitForTimeout(700);
+      const tiles = await page.locator('.my-shows-tile').count();
+      assert.ok(tiles > 0, 'follow did not add a tile to My podcasts');
+      await page.evaluate(() => { window.confirm = () => true; });
+      await page.click('[data-remove-show]');
+      await page.waitForTimeout(900);
+      const remaining = await page.locator('.my-shows-tile').count();
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      assert.equal(remaining, 0, 'show was not removed from My podcasts');
+      return 'follow then remove restored the library';
+    });
+
     await check('read-aloud starts', async () => {
       await page.waitForSelector('.news-card', { timeout: 45_000 });
       const card = page.locator('.news-card').first();

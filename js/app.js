@@ -270,6 +270,10 @@ const els = {
   addShowsModal: $('#addShowsModal'),
   addShowsInput: $('#addShowsInput'),
   addShowsResults: $('#addShowsResults'),
+  addShowsLinkForm: $('#addShowsLinkForm'),
+  addShowsLinkInput: $('#addShowsLinkInput'),
+  addShowsLinkBtn: $('#addShowsLinkBtn'),
+  addShowsLinkStatus: $('#addShowsLinkStatus'),
   voicePreviewAudio: $('#voicePreviewAudio'),
   sourceHealthModal: $('#sourceHealthModal'),
   sourceHealthSummary: $('#sourceHealthSummary'),
@@ -382,6 +386,9 @@ const state = {
   addShowsLoading: false,
   addShowsError: false,
   addShowsAdded: 0,
+  addShowsRemoved: 0,
+  addShowsSourceErrors: {},
+  addShowsLinkBusy: false,
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
   podcastAutoNext: true,
@@ -7158,7 +7165,16 @@ function renderRadioView() {
 }
 
 function isExternalPodcast(show) {
-  return ['spotify', 'youtube', 'custom'].includes(show?.sourceType);
+  return ['spotify', 'youtube', 'ytmusic', 'deezer', 'external', 'custom'].includes(show?.sourceType);
+}
+
+function podcastPlatformLabel(show) {
+  if (show?.sourceType === 'spotify') return 'Spotify';
+  if (show?.sourceType === 'ytmusic') return 'YouTube Music';
+  if (show?.sourceType === 'youtube') return 'YouTube';
+  if (show?.sourceType === 'deezer') return 'Deezer';
+  if (show?.sourceType === 'external') return show.publisher || 'its original source';
+  return show?.publisher || 'its original source';
 }
 
 const CUSTOM_PODCASTS_KEY = 'newsreader_custom_podcasts_v1';
@@ -7237,32 +7253,228 @@ function unfollowPodcastShow(id) {
   writeFollowedShowIds();
 }
 
+function isStoredCustomShow(show) {
+  return Boolean(show?.id) && readCustomPodcasts().some((item) => item.id === show.id);
+}
+
+function isCustomShow(show) {
+  return isStoredCustomShow(show) || String(show?.id || '').startsWith('custom-');
+}
+
+async function removeShowFromLibrary(showId, { confirmRemove = true, render = true, toast = true } = {}) {
+  const show = PODCAST_SHOWS.find((item) => item.id === showId);
+  if (!show) return false;
+  const custom = isCustomShow(show);
+  if (confirmRemove && !window.confirm(`Remove “${show.name}” from My podcasts?${custom ? ' This removes your added copy from this device.' : ''}`)) {
+    return false;
+  }
+  // Drop any offline episodes saved for this show.
+  try {
+    const rows = await listDownloads();
+    const episodeIds = new Set((state.podcastEpisodeMap[showId] || []).map((episode) => String(episode.id)));
+    for (const row of rows) {
+      if (String(row.showId) === String(showId) || episodeIds.has(String(row.id))) {
+        await deleteDownload(row.id);
+        releaseBlobUrl(row.id);
+        state.downloads.delete(String(row.id));
+      }
+    }
+  } catch { /* downloads are best-effort cleanup */ }
+  const wasSelected = state.podcastShowId === showId;
+  if (custom) {
+    safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(readCustomPodcasts().filter((item) => item.id !== showId)));
+    const index = PODCAST_SHOWS.findIndex((item) => item.id === showId);
+    if (index >= 0) PODCAST_SHOWS.splice(index, 1);
+    try { localStorage.removeItem(`newsreader_podcast_${showId}`); } catch { /* optional */ }
+  } else {
+    unfollowPodcastShow(showId);
+  }
+  delete state.podcastEpisodeMap[showId];
+  delete state.podcastUpdatedMap[showId];
+  if (state.player.showId === showId) closeAudioDock();
+  if (!render) return true;
+  if (wasSelected) {
+    const fallback = PODCAST_SHOWS.find((item) => isShowFollowed(item)) || PODCAST_SHOWS[0];
+    const hasMine = PODCAST_SHOWS.some((item) => isShowFollowed(item));
+    state.podcastFilter = hasMine ? 'My podcasts' : 'all';
+    safeSet('newsreader_podcast_group', state.podcastFilter);
+    if (fallback) applyPodcastSelection(fallback.id);
+    else renderPodcastsView();
+  } else {
+    if (state.podcastFilter === 'My podcasts' && !PODCAST_SHOWS.some((item) => isShowFollowed(item))) {
+      state.podcastFilter = 'all';
+      safeSet('newsreader_podcast_group', 'all');
+    }
+    renderPodcastsView();
+  }
+  if (toast) showToast(`Removed “${show.name}” from My podcasts.`);
+  return true;
+}
+
 function normalizeFeedUrl(url) {
   return String(url || '').trim().toLowerCase().replace(/^http:/, 'https:').replace(/\/+$/, '');
 }
 
+const PODCAST_SOURCE_LABELS = {
+  itunes: 'Apple Podcasts',
+  spotify: 'Spotify',
+  youtube: 'YouTube',
+  ytmusic: 'YouTube Music',
+  deezer: 'Deezer',
+  rss: 'RSS',
+};
+
 function findShowInLibrary(item) {
   if (!item) return null;
-  const appleId = item.collectionId ? `custom-apple-${item.collectionId}` : '';
+  if (item.id && PODCAST_SHOWS.some((show) => show.id === item.id)) {
+    return PODCAST_SHOWS.find((show) => show.id === item.id);
+  }
+  const source = item.source || (item.collectionId || item.feedUrl ? 'itunes' : '');
+  const sourceId = String(item.sourceId || item.collectionId || '');
+  const candidateIds = [];
+  if (source === 'spotify' && sourceId) candidateIds.push(`custom-spotify-${sourceId}`);
+  if ((source === 'youtube' || source === 'ytmusic') && sourceId) {
+    const kind = item.kind || '';
+    if (kind === 'playlist') candidateIds.push(`custom-youtube-playlist-${sourceId}`, `custom-ytmusic-${sourceId}`);
+    else candidateIds.push(`custom-youtube-${sourceId}`);
+  }
+  if (source === 'deezer' && sourceId) candidateIds.push(`custom-deezer-${sourceId}`);
+  if (source === 'itunes' && sourceId) candidateIds.push(`custom-apple-${sourceId}`);
   const feed = normalizeFeedUrl(item.feedUrl);
+  const external = String(item.externalUrl || '').trim().toLowerCase().replace(/\/+$/, '');
   return PODCAST_SHOWS.find((show) => (
-    (appleId && show.id === appleId)
+    candidateIds.includes(show.id)
     || (feed && normalizeFeedUrl(show.feedUrl) === feed)
+    || (external && String(show.externalUrl || show.site || '').trim().toLowerCase().replace(/\/+$/, '') === external)
   )) || null;
 }
 
-function directoryShowToConfig(result) {
+function myPodcastsShowFor(item) {
+  const show = findShowInLibrary(item);
+  return show && isShowFollowed(show) ? show : null;
+}
+
+function normalizeDirectoryResult(item) {
+  if (!item) return null;
+  if (item.source && item.name) return item;
+  // Raw iTunes Search API result.
   return {
-    id: `custom-apple-${result.collectionId || Date.now()}`,
-    name: result.collectionName || 'Podcast',
-    publisher: result.artistName || 'Apple Podcasts',
-    hosts: result.artistName || '',
-    region: result.country || 'Global',
-    category: result.primaryGenreName || 'Podcast',
-    feedUrl: result.feedUrl,
-    site: result.collectionViewUrl || '',
-    description: String(result.description || 'Podcast added from the Apple Podcasts directory.').slice(0, 500),
-    imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
+    source: 'itunes',
+    kind: 'show',
+    sourceId: String(item.collectionId || ''),
+    name: item.collectionName || 'Podcast',
+    publisher: item.artistName || 'Apple Podcasts',
+    meta: item.artistName || '',
+    genre: item.primaryGenreName || '',
+    description: String(item.description || '').slice(0, 300),
+    imageUrl: item.artworkUrl600 || item.artworkUrl160 || item.artworkUrl100 || '',
+    externalUrl: item.collectionViewUrl || '',
+    feedUrl: item.feedUrl || '',
+    collectionId: item.collectionId || '',
+  };
+}
+
+function directoryShowToConfig(result) {
+  const item = normalizeDirectoryResult(result);
+  if (!item) return null;
+  const stamp = Date.now();
+  if (item.source === 'spotify' && item.sourceId) {
+    return {
+      id: `custom-spotify-${item.sourceId}`,
+      name: item.name,
+      publisher: item.publisher || 'Spotify',
+      hosts: '',
+      region: 'Global',
+      category: 'Spotify',
+      sourceType: 'spotify',
+      embedUrl: `https://open.spotify.com/embed/show/${item.sourceId}`,
+      externalUrl: item.externalUrl || `https://open.spotify.com/show/${item.sourceId}`,
+      site: item.externalUrl || `https://open.spotify.com/show/${item.sourceId}`,
+      description: String(item.description || 'Spotify podcast.').slice(0, 500),
+      imageUrl: item.imageUrl || '',
+    };
+  }
+  if ((item.source === 'youtube' || item.source === 'ytmusic') && item.sourceId) {
+    const isMusic = item.source === 'ytmusic';
+    if (item.kind === 'playlist') {
+      return {
+        id: isMusic ? `custom-ytmusic-${item.sourceId}` : `custom-youtube-playlist-${item.sourceId}`,
+        name: item.name,
+        publisher: isMusic ? 'YouTube Music' : 'YouTube',
+        hosts: '',
+        region: 'Global',
+        category: isMusic ? 'YouTube Music' : 'YouTube',
+        sourceType: isMusic ? 'ytmusic' : 'youtube',
+        embedUrl: `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(item.sourceId)}`,
+        externalUrl: item.externalUrl || (isMusic
+          ? `https://music.youtube.com/playlist?list=${item.sourceId}`
+          : `https://www.youtube.com/playlist?list=${item.sourceId}`),
+        site: item.externalUrl || '',
+        description: String(item.description || (isMusic ? 'YouTube Music podcast playlist.' : 'YouTube podcast playlist.')).slice(0, 500),
+        imageUrl: item.imageUrl || '',
+      };
+    }
+    const channelId = item.sourceId;
+    const uploads = channelId.startsWith('UC') ? `UU${channelId.slice(2)}` : '';
+    return {
+      id: `custom-youtube-${channelId}`,
+      name: item.name,
+      publisher: isMusic ? 'YouTube Music' : 'YouTube',
+      hosts: '',
+      region: 'Global',
+      category: isMusic ? 'YouTube Music' : 'YouTube',
+      sourceType: isMusic ? 'ytmusic' : 'youtube',
+      embedUrl: uploads ? `https://www.youtube.com/embed/videoseries?list=${uploads}` : '',
+      externalUrl: item.externalUrl || (isMusic
+        ? `https://music.youtube.com/channel/${channelId}`
+        : `https://www.youtube.com/channel/${channelId}`),
+      site: item.externalUrl || '',
+      description: String(item.description || (isMusic ? 'YouTube Music podcast channel.' : 'YouTube podcast channel.')).slice(0, 500),
+      imageUrl: item.imageUrl || '',
+    };
+  }
+  if (item.source === 'deezer' && item.sourceId) {
+    if (item.feedUrl) {
+      return {
+        id: `custom-deezer-${item.sourceId}`,
+        name: item.name,
+        publisher: 'Deezer',
+        hosts: '',
+        region: 'Global',
+        category: 'Deezer',
+        feedUrl: item.feedUrl,
+        site: item.externalUrl || '',
+        description: String(item.description || 'Podcast added from Deezer.').slice(0, 500),
+        imageUrl: item.imageUrl || '',
+      };
+    }
+    return {
+      id: `custom-deezer-${item.sourceId}`,
+      name: item.name,
+      publisher: 'Deezer',
+      hosts: '',
+      region: 'Global',
+      category: 'Deezer',
+      sourceType: 'deezer',
+      embedUrl: `https://widget.deezer.com/plugins/player?format=classic&autoplay=false&playlist=${item.sourceId}&width=100%&height=150&layout=dark&size=medium&type=playlist&theme=1&visual=true`,
+      externalUrl: item.externalUrl || `https://www.deezer.com/show/${item.sourceId}`,
+      site: item.externalUrl || '',
+      description: String(item.description || 'Deezer podcast.').slice(0, 500),
+      imageUrl: item.imageUrl || '',
+    };
+  }
+  // Apple Podcasts / generic RSS results play through their public feed.
+  return {
+    id: `custom-apple-${item.sourceId || item.collectionId || stamp}`,
+    name: item.name,
+    publisher: item.publisher || 'Apple Podcasts',
+    hosts: item.publisher || '',
+    region: 'Global',
+    category: item.genre || item.primaryGenreName || 'Podcast',
+    feedUrl: item.feedUrl,
+    site: item.externalUrl || item.collectionViewUrl || '',
+    description: String(item.description || 'Podcast added from the Apple Podcasts directory.').slice(0, 500),
+    imageUrl: item.imageUrl || item.artworkUrl600 || item.artworkUrl100 || '',
   };
 }
 
@@ -7402,11 +7614,14 @@ function suggestedPodcasts(limit = 12) {
 function yourShowsMarkup() {
   const followed = PODCAST_SHOWS.filter((show) => isShowFollowed(show));
   if (!followed.length) return '';
-  const tiles = followed.map((show) => `<button type="button" class="my-shows-tile" data-my-show="${esc(show.id)}">
-    ${podcastArtworkMarkup(show, 'my-shows-art')}
-    <span class="my-shows-name">${esc(show.name)}</span>
-    <span class="my-shows-meta">${esc(show.publisher || show.hosts || '')}</span>
-  </button>`).join('');
+  const tiles = followed.map((show) => `<div class="my-shows-tile-wrap">
+    <button type="button" class="my-shows-tile" data-my-show="${esc(show.id)}">
+      ${podcastArtworkMarkup(show, 'my-shows-art')}
+      <span class="my-shows-name">${esc(show.name)}</span>
+      <span class="my-shows-meta">${esc(show.publisher || show.hosts || '')}</span>
+    </button>
+    <button type="button" class="my-shows-remove" data-remove-show="${esc(show.id)}" aria-label="Remove ${esc(show.name)} from My podcasts" title="Remove from My podcasts">×</button>
+  </div>`).join('');
   return `<section class="my-shows">
     <div class="my-shows-head"><h3 class="my-shows-title">Your shows</h3><span class="my-shows-count">${followed.length}</span></div>
     <div class="my-shows-grid">${tiles}</div>
@@ -7462,19 +7677,35 @@ async function searchAddShows(query) {
   const controller = new AbortController();
   addShowsAbort = controller;
   const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
-  try {
+  const applePromise = (async () => {
     const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=podcast&limit=15&country=${country}`, { signal: controller.signal });
     if (!response.ok) throw new Error('search-failed');
     const data = await response.json();
+    return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
+  })();
+  const workerPromise = (async () => {
+    const url = `${REMOTE_DATA_BASE}/podcast-search?q=${encodeURIComponent(term)}&country=${country}&sources=youtube,ytmusic,spotify,deezer`;
+    const response = await fetch(url, { signal: controller.signal });
+    if (!response.ok) throw new Error('search-failed');
+    const data = await response.json();
+    state.addShowsSourceErrors = data?.errors && typeof data.errors === 'object' ? data.errors : {};
+    return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
+  })();
+  try {
+    const [appleOutcome, workerOutcome] = await Promise.allSettled([applePromise, workerPromise]);
     if (controller.signal.aborted) return;
     const seen = new Set();
-    state.addShowsResults = (data?.results || []).filter((item) => {
-      if (!item?.feedUrl) return false;
-      const key = normalizeFeedUrl(item.feedUrl) || String(item.collectionId || '');
-      if (!key || seen.has(key)) return false;
+    const merged = [];
+    for (const item of [...(appleOutcome.status === 'fulfilled' ? appleOutcome.value : []), ...(workerOutcome.status === 'fulfilled' ? workerOutcome.value : [])]) {
+      const key = item.feedUrl
+        ? `feed:${normalizeFeedUrl(item.feedUrl)}`
+        : `${item.source}:${item.sourceId || item.externalUrl || item.name}`;
+      if (!key || seen.has(key)) continue;
       seen.add(key);
-      return true;
-    });
+      merged.push(item);
+    }
+    state.addShowsResults = merged;
+    state.addShowsError = appleOutcome.status !== 'fulfilled' && workerOutcome.status !== 'fulfilled';
   } catch (error) {
     if (error?.name === 'AbortError') return;
     state.addShowsResults = [];
@@ -7492,36 +7723,44 @@ function renderAddShowsResults() {
   if (!box) return;
   const query = state.addShowsQuery.trim();
   if (!query) {
-    box.innerHTML = '<p class="add-shows-status">Search Apple Podcasts to find any show, then tap + to add it.</p>';
+    box.innerHTML = '<p class="add-shows-status">Search Apple Podcasts, YouTube, YouTube Music, Spotify and more, then tap + to add a show.</p>';
     return;
   }
   if (state.addShowsLoading) {
-    box.innerHTML = `<p class="add-shows-status">Searching for “${esc(query)}”…</p>`;
+    box.innerHTML = `<p class="add-shows-status">Searching Apple Podcasts, YouTube, YouTube Music, Spotify and more for “${esc(query)}”…</p>`;
     return;
   }
   if (!state.addShowsResults.length) {
-    box.innerHTML = `<p class="add-shows-status">${state.addShowsError ? 'The podcast directory could not be reached.' : `No shows found for “${esc(query)}”.`} Try another name, or add by link below.</p>`;
+    box.innerHTML = `<p class="add-shows-status">${state.addShowsError ? 'The podcast directories could not be reached.' : `No shows found for “${esc(query)}”.`} Try another name, or paste a link below.</p>`;
     return;
   }
-  box.innerHTML = state.addShowsResults.map((item, index) => {
-    const inLibrary = Boolean(findShowInLibrary(item));
-    const name = item.collectionName || 'Podcast';
-    const meta = [item.artistName, item.primaryGenreName].filter(Boolean).join(' · ');
+  const spotifyNote = state.addShowsSourceErrors?.spotify
+    ? `<p class="add-shows-source-note">${esc(state.addShowsSourceErrors.spotify)}</p>`
+    : '';
+  box.innerHTML = state.addShowsResults.map((rawItem, index) => {
+    const item = normalizeDirectoryResult(rawItem) || rawItem;
+    const inLibrary = Boolean(myPodcastsShowFor(item));
+    const name = item.name || 'Podcast';
+    const sourceLabel = PODCAST_SOURCE_LABELS[item.source] || item.source || '';
+    const metaParts = [...new Set([item.meta, item.publisher, item.genre].filter(Boolean).filter((part) => part !== name))];
+    const meta = metaParts.join(' · ');
     return `<div class="add-shows-row">
       <button type="button" class="add-shows-row-main" data-add-show-row="${index}">
-        ${podcastArtworkMarkup({ name, imageUrl: item.artworkUrl160 || item.artworkUrl600 || item.artworkUrl100 || '' }, 'add-shows-art')}
+        ${podcastArtworkMarkup({ name, imageUrl: item.imageUrl || '' }, 'add-shows-art')}
         <span class="add-shows-text">
           <span class="add-shows-name">${esc(name)}</span>
-          <span class="add-shows-meta">${esc(meta)}</span>
+          <span class="add-shows-meta">${sourceLabel ? `<span class="add-shows-badge">${esc(sourceLabel)}</span>` : ''}${esc(meta)}</span>
         </span>
       </button>
-      <button type="button" class="add-shows-add${inLibrary ? ' added' : ''}" data-add-show="${index}" aria-label="${inLibrary ? 'Already in your library' : `Add ${esc(name)}`}"${inLibrary ? ' disabled' : ''}>${inLibrary ? '✓' : '+'}</button>
+      <button type="button" class="add-shows-add${inLibrary ? ' added' : ''}" data-add-show="${index}" aria-label="${inLibrary ? `Remove ${esc(name)} from My podcasts` : `Add ${esc(name)}`}" title="${inLibrary ? 'In your library — tap to remove' : 'Add to My podcasts'}">${inLibrary ? '✓' : '+'}</button>
     </div>`;
-  }).join('');
+  }).join('') + spotifyNote;
 }
 
 function openAddShows(prefill = '') {
   state.addShowsAdded = 0;
+  state.addShowsRemoved = 0;
+  state.addShowsSourceErrors = {};
   state.addShowsResults = [];
   state.addShowsLoading = false;
   state.addShowsError = false;
@@ -7538,13 +7777,16 @@ function closeAddShows({ silent = false } = {}) {
   addShowsAbort?.abort();
   closeModal(els.addShowsModal);
   const added = state.addShowsAdded;
+  const removed = state.addShowsRemoved;
   state.addShowsAdded = 0;
+  state.addShowsRemoved = 0;
   if (state.listenMode !== 'podcasts') return;
   if (added) {
     applyPodcastGroup('My podcasts');
     if (!silent) showToast(`Added ${added} show${added === 1 ? '' : 's'} to My podcasts.`);
   } else {
     renderPodcastsView();
+    if (!silent && removed) showToast(`Removed ${removed} show${removed === 1 ? '' : 's'} from My podcasts.`);
   }
 }
 
@@ -7552,6 +7794,7 @@ function openShowFromAddShows(showId) {
   clearTimeout(addShowsTimer);
   addShowsAbort?.abort();
   state.addShowsAdded = 0;
+  state.addShowsRemoved = 0;
   closeModal(els.addShowsModal);
   state.podcastQuery = '';
   if (state.listenMode === 'podcasts') applyPodcastSelection(showId);
@@ -7560,8 +7803,16 @@ function openShowFromAddShows(showId) {
 function followDirectoryShow(item) {
   if (!item) return null;
   const existing = findShowInLibrary(item);
-  if (existing) return existing;
+  if (existing) {
+    if (!isShowFollowed(existing)) {
+      followPodcastShow(existing.id);
+      state.addShowsAdded += 1;
+      renderAddShowsResults();
+    }
+    return existing;
+  }
   const show = directoryShowToConfig(item);
+  if (!show) return null;
   persistCustomPodcast(show);
   state.addShowsAdded += 1;
   renderAddShowsResults();
@@ -7623,14 +7874,12 @@ function xmlText(doc, selector) {
   return doc?.querySelector(selector)?.textContent?.trim() || '';
 }
 
-async function addApplePodcast(value) {
-  const id = String(value).match(/id(\d+)/)?.[1] || (/^\d+$/.test(String(value).trim()) ? String(value).trim() : '');
-  if (!id) throw new Error('Paste an Apple Podcasts link or numeric ID.');
+async function buildAppleShowById(id) {
   const response = await fetch(`https://itunes.apple.com/lookup?id=${encodeURIComponent(id)}&entity=podcast`);
   const data = await response.json();
   const result = data?.results?.[0];
   if (!result?.feedUrl) throw new Error('That Apple podcast has no public RSS feed.');
-  useCustomPodcast({
+  return {
     id: `custom-apple-${result.collectionId || Date.now()}`,
     name: result.collectionName || 'Apple podcast',
     publisher: result.artistName || 'Apple Podcasts',
@@ -7641,15 +7890,15 @@ async function addApplePodcast(value) {
     site: result.collectionViewUrl || '',
     description: result.description || 'Podcast imported from Apple Podcasts.',
     imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
-  });
+  };
 }
 
-async function addApplePodcastByName(term) {
+async function buildAppleShowByName(term) {
   const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=podcast&limit=1`);
   const data = await response.json();
   const result = data?.results?.[0];
   if (!result?.feedUrl) throw new Error('No podcast with a public RSS feed was found.');
-  useCustomPodcast({
+  return {
     id: `custom-apple-${result.collectionId || Date.now()}`,
     name: result.collectionName || term,
     publisher: result.artistName || 'Apple Podcasts',
@@ -7660,29 +7909,31 @@ async function addApplePodcastByName(term) {
     site: result.collectionViewUrl || '',
     description: result.description || 'Podcast imported from Apple Podcasts.',
     imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
-  });
+  };
 }
 
-async function addRssPodcast(url) {
-  let name = '';
-  let description = '';
-  let imageUrl = '';
+async function buildRssShow(url, hint = {}) {
+  let name = hint.name || '';
+  let description = hint.description || '';
+  let imageUrl = hint.imageUrl || '';
   const text = await fetchTextForImport(url);
   if (text) {
     const doc = new DOMParser().parseFromString(text, 'text/xml');
-    name = xmlText(doc, 'channel > title') || xmlText(doc, 'feed > title');
-    description = xmlText(doc, 'channel > description') || xmlText(doc, 'feed > subtitle');
-    imageUrl = doc.querySelector('channel > image > url')?.textContent?.trim()
-      || doc.querySelector('itunes\\:image')?.getAttribute('href')
-      || '';
+    if (!name) name = xmlText(doc, 'channel > title') || xmlText(doc, 'feed > title');
+    if (!description) description = xmlText(doc, 'channel > description') || xmlText(doc, 'feed > subtitle');
+    if (!imageUrl) {
+      imageUrl = doc.querySelector('channel > image > url')?.textContent?.trim()
+        || doc.querySelector('itunes\\:image')?.getAttribute('href')
+        || '';
+    }
   }
   if (!name) {
     try { name = new URL(url).hostname.replace(/^www\./, ''); } catch { name = 'Custom RSS podcast'; }
   }
-  useCustomPodcast({
+  return {
     id: `custom-rss-${Date.now()}`,
     name,
-    publisher: 'RSS',
+    publisher: hint.publisher || 'RSS',
     hosts: '',
     region: 'Global',
     category: 'My podcasts',
@@ -7690,72 +7941,288 @@ async function addRssPodcast(url) {
     site: url,
     description: description || 'Podcast imported from an RSS feed.',
     imageUrl,
-  });
+  };
 }
 
-async function addSpotifyPodcast(value) {
-  const id = String(value).match(/show\/([A-Za-z0-9]+)/)?.[1];
-  if (!id) throw new Error('Paste a Spotify show link.');
-  let name = 'Spotify podcast';
+async function buildSpotifyShow(id, kind = 'show') {
+  let name = kind === 'episode' ? 'Spotify episode' : 'Spotify podcast';
   let imageUrl = '';
   try {
-    const response = await fetch(`https://open.spotify.com/oembed?url=${encodeURIComponent(`https://open.spotify.com/show/${id}`)}`);
+    const target = kind === 'episode'
+      ? `https://open.spotify.com/episode/${id}`
+      : `https://open.spotify.com/show/${id}`;
+    const response = await fetch(`https://open.spotify.com/oembed?url=${encodeURIComponent(target)}`);
     const data = await response.json();
     name = data?.title || name;
     imageUrl = data?.thumbnail_url || '';
   } catch { /* use the fallback title */ }
-  useCustomPodcast({
-    id: `custom-spotify-${id}`,
+  if (name === 'Spotify podcast' || name === 'Spotify episode') {
+    try {
+      const resolved = await resolvePodcastLink(kind === 'episode'
+        ? `https://open.spotify.com/episode/${id}`
+        : `https://open.spotify.com/show/${id}`);
+      if (resolved?.title) name = resolved.title;
+      if (!imageUrl && resolved?.imageUrl) imageUrl = resolved.imageUrl;
+    } catch { /* keep the fallback title */ }
+  }
+  return {
+    id: kind === 'episode' ? `custom-spotify-episode-${id}` : `custom-spotify-${id}`,
     name,
     publisher: 'Spotify',
     hosts: '',
     region: 'Global',
     category: 'Spotify',
     sourceType: 'spotify',
-    embedUrl: `https://open.spotify.com/embed/show/${id}`,
-    externalUrl: `https://open.spotify.com/show/${id}`,
-    site: `https://open.spotify.com/show/${id}`,
-    description: 'Spotify podcast.',
+    embedUrl: kind === 'episode'
+      ? `https://open.spotify.com/embed/episode/${id}`
+      : `https://open.spotify.com/embed/show/${id}`,
+    externalUrl: kind === 'episode'
+      ? `https://open.spotify.com/episode/${id}`
+      : `https://open.spotify.com/show/${id}`,
+    site: kind === 'episode'
+      ? `https://open.spotify.com/episode/${id}`
+      : `https://open.spotify.com/show/${id}`,
+    description: kind === 'episode' ? 'Spotify episode.' : 'Spotify podcast.',
     imageUrl,
-  });
+  };
 }
 
-async function addYouTubePodcast(value) {
-  const channelId = String(value).match(/channel\/(UC[A-Za-z0-9_-]+)/)?.[1];
-  if (!channelId) throw new Error('Paste a YouTube channel URL.');
-  let name = 'YouTube podcast';
-  const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-  const text = await fetchTextForImport(feedUrl);
-  if (text) {
-    const doc = new DOMParser().parseFromString(text, 'text/xml');
-    name = xmlText(doc, 'feed > title') || name;
+async function buildYouTubeChannelShow(channelId, { music = false, nameHint = '', imageUrl = '' } = {}) {
+  let name = nameHint || (music ? 'YouTube Music podcast' : 'YouTube podcast');
+  if (!nameHint) {
+    const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+    const text = await fetchTextForImport(feedUrl);
+    if (text) {
+      const doc = new DOMParser().parseFromString(text, 'text/xml');
+      name = xmlText(doc, 'feed > title') || name;
+    }
   }
-  const uploads = `UU${channelId.slice(2)}`;
-  useCustomPodcast({
+  const uploads = channelId.startsWith('UC') ? `UU${channelId.slice(2)}` : '';
+  return {
     id: `custom-youtube-${channelId}`,
     name,
-    publisher: 'YouTube',
+    publisher: music ? 'YouTube Music' : 'YouTube',
     hosts: '',
     region: 'Global',
-    category: 'YouTube',
-    sourceType: 'youtube',
-    embedUrl: `https://www.youtube.com/embed/videoseries?list=${uploads}`,
-    externalUrl: `https://www.youtube.com/channel/${channelId}`,
-    site: `https://www.youtube.com/channel/${channelId}`,
-    description: 'YouTube podcast channel.',
-  });
+    category: music ? 'YouTube Music' : 'YouTube',
+    sourceType: music ? 'ytmusic' : 'youtube',
+    embedUrl: uploads ? `https://www.youtube.com/embed/videoseries?list=${uploads}` : '',
+    externalUrl: music
+      ? `https://music.youtube.com/channel/${channelId}`
+      : `https://www.youtube.com/channel/${channelId}`,
+    site: music
+      ? `https://music.youtube.com/channel/${channelId}`
+      : `https://www.youtube.com/channel/${channelId}`,
+    description: music ? 'YouTube Music podcast channel.' : 'YouTube podcast channel.',
+    imageUrl,
+  };
+}
+
+function buildYouTubePlaylistShow(listId, { music = false, name = '', imageUrl = '' } = {}) {
+  return {
+    id: music ? `custom-ytmusic-${listId}` : `custom-youtube-playlist-${listId}`,
+    name: name || (music ? 'YouTube Music playlist' : 'YouTube playlist'),
+    publisher: music ? 'YouTube Music' : 'YouTube',
+    hosts: '',
+    region: 'Global',
+    category: music ? 'YouTube Music' : 'YouTube',
+    sourceType: music ? 'ytmusic' : 'youtube',
+    embedUrl: `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(listId)}`,
+    externalUrl: music
+      ? `https://music.youtube.com/playlist?list=${listId}`
+      : `https://www.youtube.com/playlist?list=${listId}`,
+    site: music
+      ? `https://music.youtube.com/playlist?list=${listId}`
+      : `https://www.youtube.com/playlist?list=${listId}`,
+    description: music ? 'YouTube Music podcast playlist.' : 'YouTube podcast playlist.',
+    imageUrl,
+  };
+}
+
+function buildYouTubeVideoShow(videoId, { music = false, name = '', imageUrl = '' } = {}) {
+  return {
+    id: `custom-youtube-video-${videoId}`,
+    name: name || 'YouTube video podcast',
+    publisher: music ? 'YouTube Music' : 'YouTube',
+    hosts: '',
+    region: 'Global',
+    category: music ? 'YouTube Music' : 'YouTube',
+    sourceType: music ? 'ytmusic' : 'youtube',
+    embedUrl: `https://www.youtube.com/embed/${encodeURIComponent(videoId)}`,
+    externalUrl: `https://www.youtube.com/watch?v=${videoId}`,
+    site: `https://www.youtube.com/watch?v=${videoId}`,
+    description: 'YouTube video podcast.',
+    imageUrl,
+  };
+}
+
+function buildDeezerShow(showId, { name = '', imageUrl = '' } = {}) {
+  return {
+    id: `custom-deezer-${showId}`,
+    name: name || 'Deezer podcast',
+    publisher: 'Deezer',
+    hosts: '',
+    region: 'Global',
+    category: 'Deezer',
+    sourceType: 'deezer',
+    embedUrl: `https://widget.deezer.com/plugins/player?format=classic&autoplay=false&playlist=${showId}&width=100%&height=150&layout=dark&size=medium&type=playlist&theme=1&visual=true`,
+    externalUrl: `https://www.deezer.com/show/${showId}`,
+    site: `https://www.deezer.com/show/${showId}`,
+    description: 'Deezer podcast.',
+    imageUrl,
+  };
+}
+
+async function resolvePodcastLink(inputUrl) {
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/podcast-resolve?url=${encodeURIComponent(inputUrl)}`, {
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!response.ok) return null;
+    const data = await response.json();
+    return data?.ok ? data : null;
+  } catch {
+    return null;
+  }
+}
+
+function externalHostLabel(url) {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, '');
+    if (/amazon\./i.test(host)) return 'Amazon Music';
+    if (/audible\./i.test(host)) return 'Audible';
+    if (/iheart/i.test(host)) return 'iHeartRadio';
+    if (/tunein/i.test(host)) return 'TuneIn';
+    if (/pocketcasts/i.test(host)) return 'Pocket Casts';
+    if (/overcast/i.test(host)) return 'Overcast';
+    if (/deezer/i.test(host)) return 'Deezer';
+    if (/spotify/i.test(host)) return 'Spotify';
+    return host;
+  } catch {
+    return 'External source';
+  }
+}
+
+async function buildShowFromLink(rawValue) {
+  const input = String(rawValue || '').trim();
+  if (!input) throw new Error('Paste a podcast link or type a show name.');
+  let match = input.match(/spotify\.com\/(?:intl-[a-z]{2}\/)?show\/([A-Za-z0-9]+)/i)
+    || input.match(/spotify:show:([A-Za-z0-9]+)/i);
+  if (match) return buildSpotifyShow(match[1], 'show');
+  match = input.match(/spotify\.com\/(?:intl-[a-z]{2}\/)?episode\/([A-Za-z0-9]+)/i)
+    || input.match(/spotify:episode:([A-Za-z0-9]+)/i);
+  if (match) return buildSpotifyShow(match[1], 'episode');
+  match = input.match(/deezer\.com\/(?:[a-z]{2}\/)?show\/(\d+)/i);
+  if (match) {
+    const resolved = await resolvePodcastLink(input);
+    return buildDeezerShow(match[1], { name: resolved?.title || '', imageUrl: resolved?.imageUrl || '' });
+  }
+  match = input.match(/channel\/(UC[A-Za-z0-9_-]+)/i);
+  if (match && /youtube\.com/i.test(input)) {
+    return buildYouTubeChannelShow(match[1], { music: /music\.youtube\.com/i.test(input) });
+  }
+  match = input.match(/[?&]list=([A-Za-z0-9_-]{10,})/i);
+  if (match && /(music\.)?youtube\.com|youtu\.be/i.test(input)) {
+    const resolved = await resolvePodcastLink(input);
+    return buildYouTubePlaylistShow(match[1], {
+      music: /music\.youtube\.com/i.test(input),
+      name: resolved?.title || '',
+      imageUrl: resolved?.imageUrl || '',
+    });
+  }
+  match = input.match(/youtu\.be\/([\w-]{6,})/i) || input.match(/[?&]v=([\w-]{6,})/i);
+  if (match && /youtube\.com|youtu\.be/i.test(input)) {
+    const resolved = await resolvePodcastLink(input);
+    return buildYouTubeVideoShow(match[1], {
+      music: /music\.youtube\.com/i.test(input),
+      name: resolved?.title || '',
+      imageUrl: resolved?.imageUrl || '',
+    });
+  }
+  const appleId = input.match(/podcasts\.apple\.com[^ ]*?id(\d{5,})/i)?.[1]
+    || input.match(/music\.apple\.com[^ ]*?id(\d{5,})/i)?.[1]
+    || input.match(/overcast\.fm\/itunes(\d{5,})/i)?.[1]
+    || (/^id\d{5,}$/i.test(input) ? input.replace(/^id/i, '') : '')
+    || (/^\d{5,}$/.test(input) ? input : '');
+  if (appleId) return buildAppleShowById(appleId);
+  if (/^https?:\/\//i.test(input)) {
+    // Handles @handles, Pocket Casts share pages, redirects and raw RSS.
+    const resolved = await resolvePodcastLink(input);
+    if (resolved) {
+      if (resolved.kind === 'rss' && resolved.feedUrl) {
+        return buildRssShow(resolved.feedUrl, {
+          name: resolved.title || '',
+          description: resolved.description || '',
+          imageUrl: resolved.imageUrl || '',
+        });
+      }
+      if (resolved.kind === 'spotify-show') return buildSpotifyShow(resolved.sourceId, 'show');
+      if (resolved.kind === 'spotify-episode') return buildSpotifyShow(resolved.sourceId, 'episode');
+      if (resolved.kind === 'youtube-channel') {
+        return buildYouTubeChannelShow(resolved.sourceId, {
+          music: /music\.youtube\.com/i.test(resolved.url || input),
+          nameHint: resolved.title || '',
+          imageUrl: resolved.imageUrl || '',
+        });
+      }
+      if (resolved.kind === 'youtube-playlist') {
+        return buildYouTubePlaylistShow(resolved.sourceId, {
+          music: /music\.youtube\.com/i.test(resolved.url || input),
+          name: resolved.title || '',
+          imageUrl: resolved.imageUrl || '',
+        });
+      }
+      if (resolved.kind === 'youtube-video') {
+        return buildYouTubeVideoShow(resolved.sourceId, {
+          music: /music\.youtube\.com/i.test(resolved.url || input),
+          name: resolved.title || '',
+          imageUrl: resolved.imageUrl || '',
+        });
+      }
+      if (resolved.kind === 'apple') return buildAppleShowById(resolved.sourceId);
+      if (resolved.kind === 'deezer-show') {
+        return buildDeezerShow(resolved.sourceId, { name: resolved.title || '', imageUrl: resolved.imageUrl || '' });
+      }
+      if (resolved.kind === 'webpage' && (resolved.title || resolved.url)) {
+        const target = resolved.url || input;
+        const label = externalHostLabel(target);
+        let fallbackName = label;
+        try { fallbackName = new URL(target).hostname.replace(/^www\./, ''); } catch { /* keep the label */ }
+        return {
+          id: `custom-external-${Date.now()}`,
+          name: resolved.title || fallbackName,
+          publisher: label,
+          hosts: '',
+          region: 'Global',
+          category: label,
+          sourceType: 'external',
+          embedUrl: '',
+          externalUrl: target,
+          site: target,
+          description: resolved.description || `${label} podcast.`,
+          imageUrl: resolved.imageUrl || '',
+        };
+      }
+    }
+    return buildRssShow(input);
+  }
+  return buildAppleShowByName(input);
 }
 
 async function addPodcastFromPrompt() {
-  const value = window.prompt('Paste an Apple Podcasts link/ID, RSS feed, Spotify show link or YouTube channel URL:');
+  const value = window.prompt('Paste a link from Apple Podcasts, Spotify, YouTube, YouTube Music, Pocket Casts, Deezer or any RSS feed — or just type a show name:');
   if (!value || !value.trim()) return;
-  const input = value.trim();
   try {
-    if (/spotify\.com\/show\//i.test(input)) await addSpotifyPodcast(input);
-    else if (/youtube\.com\/channel\//i.test(input)) await addYouTubePodcast(input);
-    else if (/podcasts\.apple\.com|^id\d+$|^\d+$/i.test(input)) await addApplePodcast(input);
-    else if (/^https?:\/\//i.test(input)) await addRssPodcast(input);
-    else await addApplePodcastByName(input);
+    const show = await buildShowFromLink(value.trim());
+    const existing = findShowInLibrary(show);
+    if (existing) {
+      const alreadyMine = isShowFollowed(existing);
+      if (!alreadyMine) followPodcastShow(existing.id);
+      showToast(alreadyMine ? `“${existing.name}” is already in your library.` : `Added ${existing.name}`);
+      if (state.listenMode === 'podcasts') applyPodcastSelection(existing.id);
+      return;
+    }
+    useCustomPodcast(show);
   } catch (error) {
     showToast(error?.message || 'Could not add that podcast.');
   }
@@ -7802,8 +8269,8 @@ function podcastSearchResultsMarkup(query = '') {
     if (episodes.length >= 16) break;
   }
   const directoryRow = `<button type="button" class="podcast-search-result podcast-search-dir" data-open-add-shows="${esc(query)}">
-    <span class="podcast-search-result-name">Search the directory for “${esc(query)}”</span>
-    <span class="podcast-search-result-meta">Find any podcast on Apple Podcasts and add it to your library</span>
+    <span class="podcast-search-result-name">Search every source for “${esc(query)}”</span>
+    <span class="podcast-search-result-meta">Apple Podcasts, YouTube, YouTube Music, Spotify and more — add any show to your library</span>
   </button>`;
   if (!shows.length && !episodes.length) return `<p class="podcast-search-empty">No podcasts or episodes match that search.</p>${directoryRow}`;
   const showMarkup = shows.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Podcasts</span>${shows.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
@@ -7867,15 +8334,24 @@ function renderPodcastsView() {
 
   let listMarkup = '';
   if (isExternalPodcast(show)) {
-    const platform = show.sourceType === 'youtube' ? 'YouTube' : 'Spotify';
-    const embedClass = show.sourceType === 'youtube' ? 'podcast-embed-youtube' : 'podcast-embed-spotify';
+    const platform = podcastPlatformLabel(show);
+    const openUrl = show.externalUrl || show.embedUrl || show.site || '';
+    const isVideoPlatform = show.sourceType === 'youtube' || show.sourceType === 'ytmusic';
+    const embedClass = isVideoPlatform ? 'podcast-embed-youtube' : 'podcast-embed-spotify';
+    const platformNote = show.sourceType === 'spotify'
+      ? 'Spotify’s embedded player shows a limited episode list — use “Open in Spotify” for the full catalogue. A Spotify login may be required.'
+      : show.sourceType === 'deezer'
+        ? 'Deezer’s embedded player previews the latest episodes — use “Open in Deezer” for the full catalogue.'
+        : show.sourceType === 'external'
+          ? `This show lives on ${esc(platform)} and cannot be embedded here — “Open” plays it on the original source.`
+          : 'Playback stays in this player; YouTube may show ads.';
     listMarkup = `<div class="podcast-external">
       <div class="podcast-external-bar">
         <span>Listen on ${esc(platform)}</span>
-        <a href="${esc(show.externalUrl || show.embedUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>
+        ${openUrl ? `<a href="${esc(openUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>` : ''}
       </div>
-      <iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${show.sourceType === 'spotify' ? 'Spotify’s embedded player shows a limited episode list — use “Open in Spotify” for the full catalogue. A Spotify login may be required.' : 'Playback stays in this player; YouTube may show ads.'}</p>
+      ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
+      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${platformNote}</p>
     </div>`;
   } else if (episodes.length) {
     listMarkup = `<div class="podcast-list">${episodes.map(episodeCard).join('')}</div>`;
@@ -7937,7 +8413,9 @@ function renderPodcastsView() {
       </label>
       <div class="podcast-actions-row">
         <button type="button" class="podcast-add-btn" data-add-shows>+ Add shows</button>
-        ${getPodcastGroup(show) !== 'My podcasts' && !isExternalPodcast(show) ? `<button type="button" class="podcast-add-btn${isShowFollowed(show) ? ' following' : ''}" data-follow-show="${esc(show.id)}">${isShowFollowed(show) ? 'Following' : 'Follow'}</button>` : ''}
+        ${isShowFollowed(show)
+          ? `<button type="button" class="podcast-add-btn podcast-remove-btn" data-remove-show="${esc(show.id)}" aria-label="Remove ${esc(show.name)} from My podcasts">Remove from My podcasts</button>`
+          : (getPodcastGroup(show) !== 'My podcasts' && !isExternalPodcast(show) ? `<button type="button" class="podcast-add-btn" data-follow-show="${esc(show.id)}">Follow</button>` : '')}
         <button type="button" class="podcast-add-btn podcast-add-link" data-add-podcast>Add by link</button>
       </div>
       <div class="podcast-downloads-meta" id="podcastDownloadsMeta"${state.downloads.size ? '' : ' hidden'}></div>
@@ -8053,7 +8531,8 @@ async function loadPodcasts({ force = false } = {}) {
   await refreshDownloadCache({ render: false });
   state.podcastAutoNext = safeGet('newsreader_podcast_autoplay') !== 'off';
   const savedGroup = safeGet('newsreader_podcast_group');
-  state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) ? savedGroup : 'all';
+  const hasMyPodcasts = PODCAST_SHOWS.some((item) => isShowFollowed(item));
+  state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) && (savedGroup !== 'My podcasts' || hasMyPodcasts) ? savedGroup : 'all';
   const saved = safeGet('newsreader_podcast_show');
   const initialShow = PODCAST_SHOWS.find((show) => show.id === saved) || PODCAST_SHOWS[0];
   state.podcastShowId = initialShow.id;
@@ -8986,6 +9465,12 @@ els.feedList.addEventListener('click', (event) => {
       renderPodcastsView();
       showToast('Offline downloads cleared.');
     });
+    return;
+  }
+  const removeShowBtn = event.target.closest('[data-remove-show]');
+  if (removeShowBtn) {
+    event.preventDefault();
+    removeShowFromLibrary(removeShowBtn.dataset.removeShow || '');
     return;
   }
   const followBtn = event.target.closest('[data-follow-show]');
@@ -10399,14 +10884,24 @@ els.addShowsInput?.addEventListener('input', (event) => {
 els.addShowsInput?.addEventListener('keydown', (event) => {
   if (event.key !== 'Enter') return;
   event.preventDefault();
-  const first = state.addShowsResults.find((item) => !findShowInLibrary(item));
+  const first = state.addShowsResults.find((item) => !myPodcastsShowFor(item));
   if (first) followDirectoryShow(first);
 });
-els.addShowsResults?.addEventListener('click', (event) => {
+els.addShowsResults?.addEventListener('click', async (event) => {
   const addButton = event.target.closest('[data-add-show]');
   if (addButton) {
     const item = state.addShowsResults[Number(addButton.dataset.addShow)];
-    if (item) followDirectoryShow(item);
+    if (!item) return;
+    const existing = myPodcastsShowFor(item);
+    if (existing) {
+      const removed = await removeShowFromLibrary(existing.id, { confirmRemove: false, render: false, toast: false });
+      if (removed) {
+        state.addShowsRemoved += 1;
+        renderAddShowsResults();
+      }
+    } else {
+      followDirectoryShow(item);
+    }
     return;
   }
   const row = event.target.closest('[data-add-show-row]');
@@ -10421,6 +10916,40 @@ document.getElementById('addShowsDoneBtn')?.addEventListener('click', () => clos
 document.getElementById('closeAddShowsBtn')?.addEventListener('click', () => closeAddShows());
 document.querySelector('[data-import-opml]')?.addEventListener('click', () => document.getElementById('opmlInput')?.click());
 document.querySelector('[data-add-podcast-link]')?.addEventListener('click', () => addPodcastFromPrompt());
+els.addShowsLinkForm?.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const input = els.addShowsLinkInput;
+  const status = els.addShowsLinkStatus;
+  const value = (input?.value || '').trim();
+  if (!value || state.addShowsLinkBusy) return;
+  state.addShowsLinkBusy = true;
+  if (els.addShowsLinkBtn) els.addShowsLinkBtn.disabled = true;
+  if (status) { status.hidden = false; status.textContent = 'Adding…'; }
+  try {
+    const show = await buildShowFromLink(value);
+    const existing = findShowInLibrary(show);
+    if (existing && isShowFollowed(existing)) {
+      if (status) status.textContent = `“${existing.name}” is already in your library.`;
+    } else if (existing) {
+      followPodcastShow(existing.id);
+      state.addShowsAdded += 1;
+      if (input) input.value = '';
+      if (status) status.textContent = `Added “${existing.name}”.`;
+      renderAddShowsResults();
+    } else {
+      persistCustomPodcast(show);
+      state.addShowsAdded += 1;
+      if (input) input.value = '';
+      if (status) status.textContent = `Added “${show.name}”.`;
+      renderAddShowsResults();
+    }
+  } catch (error) {
+    if (status) status.textContent = error?.message || 'Could not add that podcast. Check the link and try again.';
+  } finally {
+    state.addShowsLinkBusy = false;
+    if (els.addShowsLinkBtn) els.addShowsLinkBtn.disabled = false;
+  }
+});
 const opmlInput = document.getElementById('opmlInput');
 opmlInput?.addEventListener('change', async (event) => {
   const file = event.target.files?.[0];

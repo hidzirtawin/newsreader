@@ -749,6 +749,438 @@ async function runPodcastCrawl(env) {
   return { ok: true, ...podcast };
 }
 
+/* ------------------------------------------------------------------ */
+/* Multi-source podcast search + link resolver                         */
+/* ------------------------------------------------------------------ */
+
+function isPrivateHost(host) {
+  const value = String(host || '').toLowerCase();
+  return value === 'localhost' || value === '127.0.0.1' || value.endsWith('.local')
+    || /^10\./.test(value) || /^192\.168\./.test(value) || /^169\.254\./.test(value)
+    || /^172\.(1[6-9]|2\d|3[01])\./.test(value);
+}
+
+const searchHits = new Map();
+function searchRateLimited(ip) {
+  if (!ip) return false;
+  const now = Date.now();
+  const entry = searchHits.get(ip) || { start: now, count: 0 };
+  if (now - entry.start > 60_000) {
+    entry.start = now;
+    entry.count = 0;
+  }
+  entry.count += 1;
+  searchHits.set(ip, entry);
+  if (searchHits.size > 4000) {
+    for (const [key, value] of searchHits) {
+      if (now - value.start > 120_000) searchHits.delete(key);
+    }
+  }
+  return entry.count > 90;
+}
+
+function textRuns(node) {
+  if (!node) return '';
+  if (Array.isArray(node.runs)) return node.runs.map((run) => run.text || '').join('');
+  return node.simpleText || '';
+}
+
+function walkCollect(root, key, out, limit = 40) {
+  // Depth-first in document order so ranked search results stay ranked.
+  function visit(node, depth) {
+    if (out.length >= limit || depth > 60 || !node || typeof node !== 'object') return;
+    if (Object.prototype.hasOwnProperty.call(node, key)) out.push(node[key]);
+    for (const value of Object.values(node)) visit(value, depth + 1);
+  }
+  visit(root, 0);
+}
+
+async function fetchUpstreamText(url, { timeoutMs = 10000, headers = {}, method = 'GET', body } = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, {
+      method,
+      headers: { 'User-Agent': USER_AGENT, ...headers },
+      ...(body ? { body } : {}),
+      redirect: 'follow',
+      signal: controller.signal,
+    });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function searchItunesPodcasts(q, country) {
+  const response = await fetchUpstreamText(
+    `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&entity=podcast&limit=15&country=${country}`,
+    { headers: { Accept: 'application/json' } },
+  );
+  if (!response.ok) throw new Error(`itunes-http-${response.status}`);
+  const data = await response.json();
+  return (data.results || []).filter((item) => item?.feedUrl).map((item) => ({
+    source: 'itunes',
+    kind: 'show',
+    sourceId: String(item.collectionId || ''),
+    name: item.collectionName || 'Podcast',
+    publisher: item.artistName || 'Apple Podcasts',
+    meta: item.artistName || '',
+    genre: item.primaryGenreName || '',
+    description: String(item.description || '').slice(0, 300),
+    imageUrl: item.artworkUrl600 || item.artworkUrl160 || item.artworkUrl100 || '',
+    externalUrl: item.collectionViewUrl || '',
+    feedUrl: item.feedUrl,
+  }));
+}
+
+function mapYouTubeChannels(renderers) {
+  const seen = new Set();
+  const results = [];
+  for (const channel of renderers) {
+    const channelId = channel.channelId || channel.navigationEndpoint?.browseEndpoint?.browseId || '';
+    if (!channelId || seen.has(channelId)) continue;
+    seen.add(channelId);
+    const thumbs = channel.thumbnail?.thumbnails || [];
+    const rawThumb = thumbs.length ? thumbs[thumbs.length - 1]?.url || '' : '';
+    const imageUrl = rawThumb.startsWith('//') ? `https:${rawThumb}` : rawThumb;
+    const meta = [channel.subscriberCountText?.simpleText || textRuns(channel.subscriberCountText), channel.videoCountText?.simpleText || textRuns(channel.videoCountText)]
+      .filter(Boolean)
+      .join(' · ');
+    results.push({
+      source: 'youtube',
+      kind: 'channel',
+      sourceId: channelId,
+      name: channel.title?.simpleText || textRuns(channel.title) || 'YouTube channel',
+      publisher: textRuns(channel.shortBylineText) || 'YouTube',
+      meta,
+      genre: '',
+      description: textRuns(channel.descriptionSnippet).slice(0, 300),
+      imageUrl,
+      externalUrl: `https://www.youtube.com/channel/${channelId}`,
+      feedUrl: '',
+    });
+    if (results.length >= 8) break;
+  }
+  return results;
+}
+
+let innertubeKeyCache = { key: '', at: 0 };
+async function innertubeKey() {
+  if (innertubeKeyCache.key && Date.now() - innertubeKeyCache.at < 3600000) {
+    return innertubeKeyCache.key;
+  }
+  const response = await fetchUpstreamText('https://www.youtube.com/', {
+    headers: { 'Accept-Language': 'en-US,en;q=0.9' },
+  });
+  if (!response.ok) throw new Error(`youtube-home-http-${response.status}`);
+  const html = await response.text();
+  const match = html.match(/"INNERTUBE_API_KEY":"([^"]+)"/);
+  if (!match) throw new Error('youtube-no-key');
+  innertubeKeyCache = { key: match[1], at: Date.now() };
+  return match[1];
+}
+
+async function searchYouTubeChannelsInnertube(q) {
+  const key = await innertubeKey();
+  const response = await fetchUpstreamText(
+    `https://www.youtube.com/youtubei/v1/search?key=${encodeURIComponent(key)}&prettyPrint=false`,
+    {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Origin: 'https://www.youtube.com',
+        'Accept-Language': 'en-US,en;q=0.9',
+      },
+      body: JSON.stringify({
+        context: { client: { clientName: 'WEB', clientVersion: '2.20241127.01.00', hl: 'en', gl: 'US' } },
+        query: q,
+        params: 'EgIQAg%3D%3D',
+      }),
+    },
+  );
+  if (!response.ok) throw new Error(`youtube-api-http-${response.status}`);
+  const data = await response.json();
+  const renderers = [];
+  walkCollect(data, 'channelRenderer', renderers, 40);
+  return mapYouTubeChannels(renderers);
+}
+
+async function searchYouTubeChannels(q) {
+  try {
+    const viaApi = await searchYouTubeChannelsInnertube(q);
+    if (viaApi.length) return viaApi;
+  } catch { /* fall back to the results page below */ }
+  const response = await fetchUpstreamText(
+    `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}&sp=EgIQAg%3D%3D`,
+    { headers: { 'Accept-Language': 'en-US,en;q=0.9' } },
+  );
+  if (!response.ok) throw new Error(`youtube-http-${response.status}`);
+  const html = await response.text();
+  const match = html.match(/var ytInitialData = (\{[\s\S]*?\});<\/script>/);
+  if (!match) throw new Error('youtube-no-data');
+  const data = JSON.parse(match[1]);
+  const renderers = [];
+  walkCollect(data, 'channelRenderer', renderers, 40);
+  return mapYouTubeChannels(renderers);
+}
+
+let youtubeMusicKeyCache = { key: '', at: 0 };
+async function youtubeMusicKey() {
+  if (youtubeMusicKeyCache.key && Date.now() - youtubeMusicKeyCache.at < 3600000) {
+    return youtubeMusicKeyCache.key;
+  }
+  const response = await fetchUpstreamText('https://music.youtube.com/', {
+    headers: { 'Accept-Language': 'en-US,en;q=0.9' },
+  });
+  if (!response.ok) throw new Error(`ytmusic-home-http-${response.status}`);
+  const html = await response.text();
+  const match = html.match(/"INNERTUBE_API_KEY":"([^"]+)"/);
+  if (!match) throw new Error('ytmusic-no-key');
+  youtubeMusicKeyCache = { key: match[1], at: Date.now() };
+  return match[1];
+}
+
+async function searchYouTubeMusic(q) {
+  const key = await youtubeMusicKey();
+  async function query(params) {
+    const response = await fetchUpstreamText(
+      `https://music.youtube.com/youtubei/v1/search?key=${encodeURIComponent(key)}&prettyPrint=false`,
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Origin: 'https://music.youtube.com',
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+        body: JSON.stringify({
+          context: { client: { clientName: 'WEB_REMIX', clientVersion: '1.20241127.01.00', hl: 'en', gl: 'US' } },
+          query: q,
+          params,
+        }),
+      },
+    );
+    if (!response.ok) throw new Error(`ytmusic-http-${response.status}`);
+    return response.json();
+  }
+  const pickThumb = (item) => {
+    const thumbs = item?.thumbnail?.musicThumbnailRenderer?.thumbnail?.thumbnails
+      || item?.thumbnail?.thumbnails
+      || [];
+    const url = thumbs.length ? thumbs[thumbs.length - 1]?.url || '' : '';
+    return url.startsWith('//') ? `https:${url}` : url;
+  };
+  const colText = (item, index) => textRuns(item?.flexColumns?.[index]?.musicResponsiveListItemFlexColumnRenderer?.text);
+  // The podcasts/profiles filter returns podcast channels (UC… / MPRE…).
+  const profileData = await query('EgWKAQJYAWoKEAkQChAFEAMQBA%3D%3D');
+  const profileItems = [];
+  walkCollect(profileData, 'musicResponsiveListItemRenderer', profileItems, 40);
+  const seen = new Set();
+  const results = [];
+  for (const item of profileItems) {
+    const browseId = item?.navigationEndpoint?.browseEndpoint?.browseId || '';
+    if (!browseId || seen.has(browseId)) continue;
+    if (!/^(UC[\w-]{20,}|MPRE[\w-]+)$/.test(browseId)) continue;
+    const name = colText(item, 0);
+    if (!name) continue;
+    seen.add(browseId);
+    results.push({
+      source: 'ytmusic',
+      kind: browseId.startsWith('MPRE') ? 'podcast' : 'channel',
+      sourceId: browseId,
+      name,
+      publisher: 'YouTube Music',
+      meta: colText(item, 1),
+      genre: '',
+      description: '',
+      imageUrl: pickThumb(item),
+      externalUrl: browseId.startsWith('MPRE')
+        ? `https://music.youtube.com/browse/${browseId}`
+        : `https://music.youtube.com/channel/${browseId}`,
+      feedUrl: '',
+    });
+    if (results.length >= 8) break;
+  }
+  if (results.length) return results;
+  // Fallback: podcast playlists surfaced by the playlists filter.
+  const playlistData = await query('EgWKAQIoAWoKEAkQChAFEAMQBA%3D%3D');
+  const playlistItems = [];
+  walkCollect(playlistData, 'musicResponsiveListItemRenderer', playlistItems, 40);
+  for (const item of playlistItems) {
+    const browseId = item?.navigationEndpoint?.browseEndpoint?.browseId || '';
+    const playlistId = item?.overlay?.musicItemThumbnailOverlayRenderer?.content?.musicPlayButtonRenderer?.playNavigationEndpoint?.watchPlaylistEndpoint?.playlistId
+      || (browseId.startsWith('VL') ? browseId.slice(2) : '');
+    if (!playlistId || seen.has(playlistId)) continue;
+    const name = colText(item, 0);
+    if (!name) continue;
+    seen.add(playlistId);
+    results.push({
+      source: 'ytmusic',
+      kind: 'playlist',
+      sourceId: playlistId,
+      name,
+      publisher: 'YouTube Music',
+      meta: colText(item, 1),
+      genre: '',
+      description: '',
+      imageUrl: pickThumb(item),
+      externalUrl: `https://music.youtube.com/playlist?list=${playlistId}`,
+      feedUrl: '',
+    });
+    if (results.length >= 5) break;
+  }
+  return results;
+}
+
+async function searchSpotifyShows(q, country) {
+  const tokenResponse = await fetchUpstreamText(
+    'https://open.spotify.com/get_access_token?reason=transport&productType=web_player',
+    { headers: { Accept: 'application/json', Referer: 'https://open.spotify.com/', 'Accept-Language': 'en-US,en;q=0.9' } },
+  );
+  if (!tokenResponse.ok) throw new Error('spotify-token-unavailable');
+  const tokenData = await tokenResponse.json();
+  const token = tokenData?.accessToken || '';
+  if (!token) throw new Error('spotify-token-unavailable');
+  const response = await fetchUpstreamText(
+    `https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=show&limit=10${country ? `&market=${country}` : ''}`,
+    { headers: { Authorization: `Bearer ${token}`, Accept: 'application/json' } },
+  );
+  if (!response.ok) throw new Error(`spotify-http-${response.status}`);
+  const data = await response.json();
+  return (data?.shows?.items || []).filter((show) => show?.id).map((show) => ({
+    source: 'spotify',
+    kind: 'show',
+    sourceId: show.id,
+    name: show.name || 'Spotify podcast',
+    publisher: show.publisher || 'Spotify',
+    meta: show.publisher || '',
+    genre: '',
+    description: String(show.description || '').slice(0, 300),
+    imageUrl: show.images?.[1]?.url || show.images?.[0]?.url || '',
+    externalUrl: show.external_urls?.spotify || `https://open.spotify.com/show/${show.id}`,
+    feedUrl: '',
+  }));
+}
+
+async function searchDeezerPodcasts(q) {
+  const response = await fetchUpstreamText(
+    `https://api.deezer.com/search/podcast?q=${encodeURIComponent(q)}&limit=12`,
+    { headers: { Accept: 'application/json' } },
+  );
+  if (!response.ok) throw new Error(`deezer-http-${response.status}`);
+  const data = await response.json();
+  if (data?.error) throw new Error('deezer-search-unavailable');
+  return (data.data || []).filter((show) => show?.id).map((show) => ({
+    source: 'deezer',
+    kind: show.rss ? 'rss' : 'show',
+    sourceId: String(show.id),
+    name: show.title || 'Deezer podcast',
+    publisher: 'Deezer',
+    meta: '',
+    genre: '',
+    description: String(show.description || '').slice(0, 300),
+    imageUrl: show.picture_big || show.picture_medium || show.picture || '',
+    externalUrl: show.link || `https://www.deezer.com/show/${show.id}`,
+    feedUrl: show.rss || '',
+  }));
+}
+
+function metaContent(html, key) {
+  const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const patterns = [
+    new RegExp(`<meta[^>]+(?:property|name|itemprop)=["']${escaped}["'][^>]*content=["']([^"']+)["']`, 'i'),
+    new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*?(?:property|name|itemprop)=["']${escaped}["']`, 'i'),
+  ];
+  for (const pattern of patterns) {
+    const match = html.match(pattern);
+    if (match) return decodeEntities(match[1]).trim();
+  }
+  return '';
+}
+
+async function resolvePodcastUrl(target) {
+  let parsed = null;
+  try { parsed = new URL(target); } catch { /* invalid target */ }
+  if (!parsed || !/^https?:$/.test(parsed.protocol)) throw new Error('invalid-url');
+  if (isPrivateHost(parsed.hostname)) throw new Error('blocked-host');
+  const response = await fetchUpstreamText(parsed.toString(), {
+    timeoutMs: 15000,
+    headers: {
+      Accept: 'text/html,application/xhtml+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8',
+      'Accept-Language': 'en-US,en;q=0.9',
+    },
+  });
+  if (!response.ok) throw new Error(`resolve-http-${response.status}`);
+  const finalUrl = response.url || parsed.toString();
+  const text = (await response.text()).slice(0, 1500000);
+  const base = {
+    url: finalUrl,
+    title: metaContent(text, 'og:title'),
+    imageUrl: metaContent(text, 'og:image') || metaContent(text, 'twitter:image'),
+    description: metaContent(text, 'og:description') || metaContent(text, 'description'),
+  };
+  const type = String(response.headers.get('content-type') || '').toLowerCase();
+  const trimmed = text.trim();
+  const looksFeed = /^<\?xml/i.test(trimmed)
+    || /^<(rss|feed)[\s>]/i.test(trimmed)
+    || ((type.includes('rss') || type.includes('atom') || type === 'text/xml' || type === 'application/xml')
+      && /<channel\b/i.test(text) && /<item\b/i.test(text));
+  if (looksFeed) {
+    const channel = text.match(/<channel\b[\s\S]*?<\/channel>/i)?.[0] || text;
+    const feedTitle = tagValue(channel, 'title') || tagValue(channel, 'feed > title');
+    if (feedTitle || /<item\b/i.test(channel)) {
+      return {
+        kind: 'rss',
+        ...base,
+        title: feedTitle || base.title,
+        description: tagValue(channel, 'description') || tagValue(channel, 'subtitle') || base.description,
+        imageUrl: tagAttr(channel, 'itunes:image', 'href') || base.imageUrl,
+        feedUrl: finalUrl,
+      };
+    }
+  }
+  // Platform pages first: a YouTube channel page also advertises an RSS
+  // feed, but the embedded channel player is the playable result.
+  const isYouTubeHost = /(^|\.)youtube\.com$|(^|\.)youtu\.be$/i.test(new URL(finalUrl).hostname);
+  const spotifyShow = text.match(/spotify:show:([A-Za-z0-9]{22})/)
+    || text.match(/open\.spotify\.com\/(?:intl-[a-z]{2}\/)?show\/([A-Za-z0-9]{22})/)
+    || finalUrl.match(/open\.spotify\.com\/(?:intl-[a-z]{2}\/)?show\/([A-Za-z0-9]{22})/);
+  if (spotifyShow) return { kind: 'spotify-show', sourceId: spotifyShow[1], ...base };
+  const spotifyEpisode = text.match(/spotify:episode:([A-Za-z0-9]{22})/)
+    || text.match(/open\.spotify\.com\/(?:intl-[a-z]{2}\/)?episode\/([A-Za-z0-9]{22})/);
+  if (spotifyEpisode) return { kind: 'spotify-episode', sourceId: spotifyEpisode[1], ...base };
+  if (isYouTubeHost) {
+    const youtubeChannel = finalUrl.match(/youtube\.com\/channel\/(UC[A-Za-z0-9_-]{20,})/)
+      || text.match(/"channelId":"(UC[A-Za-z0-9_-]{20,})"/)
+      || text.match(/youtube\.com\/channel\/(UC[A-Za-z0-9_-]{20,})/);
+    if (youtubeChannel?.[1]) return { kind: 'youtube-channel', sourceId: youtubeChannel[1], ...base };
+    const listId = finalUrl.match(/[?&]list=([A-Za-z0-9_-]{10,})/);
+    if (listId) return { kind: 'youtube-playlist', sourceId: listId[1], ...base };
+    const videoId = finalUrl.match(/youtu\.be\/([\w-]{6,})/) || finalUrl.match(/[?&]v=([\w-]{6,})/);
+    if (videoId) return { kind: 'youtube-video', sourceId: videoId[1], ...base };
+  }
+  const deezerShow = finalUrl.match(/deezer\.com\/(?:[a-z]{2}\/)?show\/(\d+)/)
+    || text.match(/deezer\.com\/(?:[a-z]{2}\/)?show\/(\d+)/);
+  if (deezerShow) return { kind: 'deezer-show', sourceId: deezerShow[1], ...base };
+  const appleId = finalUrl.match(/podcasts\.apple\.com\/[^\s"'<>]*?id(\d{5,})/)
+    || text.match(/podcasts\.apple\.com\/[^\s"'<>]*?id(\d{5,})/);
+  if (appleId) return { kind: 'apple', sourceId: appleId[1], ...base };
+  const rssCandidates = [...text.matchAll(/<link\b[^>]*type=["']application\/(?:rss\+xml|atom\+xml)["'][^>]*href=["']([^"']+)["']/gi)]
+    .concat([...text.matchAll(/<link\b[^>]*href=["']([^"']+)["'][^>]*type=["']application\/(?:rss\+xml|atom\+xml)["']/gi)])
+    .map((match) => match[1])
+    .filter((href) => href && !/opensearch/i.test(href));
+  const rssMatch = rssCandidates.length ? [null, rssCandidates[0]] : null;
+  if (rssMatch) {
+    try {
+      return { kind: 'rss', ...base, feedUrl: new URL(decodeEntities(rssMatch[1]), finalUrl).toString() };
+    } catch { /* fall through to the generic feed scan */ }
+  }
+  const feedHref = [...text.matchAll(/href=["'](https?:\/\/[^"']+\.(?:rss|xml)(?:\?[^"']*)?)["']/gi)]
+    .map((match) => match[1])
+    .find((href) => href && !/opensearch/i.test(href));
+  if (feedHref) return { kind: 'rss', ...base, feedUrl: decodeEntities(feedHref) };
+  return { kind: 'webpage', ...base, title: base.title || tagValue(text, 'title') };
+}
+
 export default {
   async scheduled(event, env, ctx) {
     if (String(event.cron || '') === PODCAST_CRON) {
@@ -978,6 +1410,62 @@ export default {
         });
       } catch {
         return json({ ok: false, error: 'feed-fetch-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/podcast-search') {
+      const q = String(url.searchParams.get('q') || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+      if (q.length < 2) return json({ ok: false, error: 'missing-query' }, { status: 400 });
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (searchRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      const allowed = ['itunes', 'youtube', 'ytmusic', 'spotify', 'deezer'];
+      const requested = String(url.searchParams.get('sources') || allowed.join(','))
+        .split(',')
+        .map((value) => value.trim().toLowerCase())
+        .filter((value) => allowed.includes(value));
+      const sources = requested.length ? requested : allowed;
+      const countryParam = String(url.searchParams.get('country') || 'US').toUpperCase();
+      const country = /^[A-Z]{2}$/.test(countryParam) ? countryParam : 'US';
+      const jobs = [];
+      if (sources.includes('itunes')) jobs.push({ source: 'itunes', run: () => searchItunesPodcasts(q, country) });
+      if (sources.includes('youtube')) jobs.push({ source: 'youtube', run: () => searchYouTubeChannels(q) });
+      if (sources.includes('ytmusic')) jobs.push({ source: 'ytmusic', run: () => searchYouTubeMusic(q) });
+      if (sources.includes('spotify')) jobs.push({ source: 'spotify', run: () => searchSpotifyShows(q, country) });
+      if (sources.includes('deezer')) jobs.push({ source: 'deezer', run: () => searchDeezerPodcasts(q) });
+      try {
+        const settled = await Promise.allSettled(jobs.map((job) => job.run()));
+        const results = [];
+        const errors = {};
+        settled.forEach((outcome, index) => {
+          const source = jobs[index].source;
+          if (outcome.status === 'fulfilled' && Array.isArray(outcome.value)) {
+            results.push(...outcome.value);
+          } else {
+            errors[source] = source === 'spotify'
+              ? 'Spotify search is unavailable right now — paste a Spotify show link below to add it.'
+              : `${source}-unavailable`;
+          }
+        });
+        return json({ ok: true, q, results: results.slice(0, 40), errors }, { cache: 'public, max-age=120, stale-while-revalidate=600' });
+      } catch {
+        return json({ ok: false, error: 'podcast-search-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/podcast-resolve') {
+      const target = String(url.searchParams.get('url') || '').trim();
+      if (!target) return json({ ok: false, error: 'missing-url' }, { status: 400 });
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (searchRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        const resolved = await resolvePodcastUrl(target);
+        return json({ ok: true, ...resolved }, { cache: 'public, max-age=300, stale-while-revalidate=3600' });
+      } catch (error) {
+        const message = String(error?.message || error);
+        if (message === 'blocked-host' || message === 'invalid-url') {
+          return json({ ok: false, error: message }, { status: 403 });
+        }
+        return json({ ok: false, error: 'resolve-failed' }, { status: 502 });
       }
     }
 
