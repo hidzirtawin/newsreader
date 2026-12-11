@@ -454,14 +454,38 @@ const state = {
 /* Utilities                                                           */
 /* ------------------------------------------------------------------ */
 
+const BASIC_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  hellip: '…', mdash: '—', ndash: '–',
+  lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
+};
+
+function decodeBasicEntities(value) {
+  let text = String(value ?? '');
+  // Two passes handle both normal and double-encoded feed content.
+  for (let pass = 0; pass < 2; pass += 1) {
+    const before = text;
+    text = text
+      .replace(/&#x([0-9a-f]+);/gi, (_, code) => {
+        try { return String.fromCodePoint(parseInt(code, 16)); } catch { return _; }
+      })
+      .replace(/&#(\d+);/g, (_, code) => {
+        try { return String.fromCodePoint(Number(code)); } catch { return _; }
+      })
+      .replace(/&([a-z]+);/gi, (match, name) => BASIC_ENTITIES[name.toLowerCase()] ?? match);
+    if (text === before) break;
+  }
+  return text;
+}
+
 function esc(value) {
-  return String(value ?? '').replace(/[&<>"']/g, (character) => ({
+  return decodeBasicEntities(value).replace(/[&<>"']/g, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   }[character]));
 }
 
 function cleanSummary(value) {
-  const text = String(value || '').trim();
+  const text = decodeBasicEntities(String(value || '')).trim();
   return /^(null|undefined|none)$/i.test(text) ? '' : text;
 }
 

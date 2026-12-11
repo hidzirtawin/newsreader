@@ -13,6 +13,7 @@ for every synthesis request. Only Cloudflare's network can reach the port.
 from __future__ import annotations
 
 import hashlib
+import html
 import io
 import json
 import os
@@ -155,7 +156,7 @@ def kokoro_wav(voice_name: str, text: str) -> bytes:
 
 def normalize_for_speech(text: str) -> str:
     """Turn newsroom shorthand into words the voice can pronounce cleanly."""
-    value = str(text or "")
+    value = html.unescape(str(text or ""))
     value = re.sub(r"https?://\S+|www\.\S+", " ", value, flags=re.I)
     value = re.sub(r"\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b", " ", value)
     value = value.replace("&", " and ")
