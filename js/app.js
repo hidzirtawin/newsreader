@@ -389,6 +389,9 @@ const state = {
   addShowsRemoved: 0,
   addShowsSourceErrors: {},
   addShowsLinkBusy: false,
+  podcastDirectoryResults: [],
+  podcastDirectoryLoading: false,
+  podcastDirectoryQuery: '',
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
   podcastAutoNext: true,
@@ -7705,6 +7708,8 @@ function suggestedShowsMarkup() {
 const ADD_SHOWS_MIN_CHARS = 2;
 let addShowsTimer = null;
 let addShowsAbort = null;
+let podcastDirectoryTimer = null;
+let podcastDirectoryAbort = null;
 
 function scheduleAddShowsSearch(term) {
   state.addShowsQuery = term;
@@ -7724,28 +7729,23 @@ function scheduleAddShowsSearch(term) {
   addShowsTimer = setTimeout(() => searchAddShows(query), 380);
 }
 
-async function searchAddShows(query) {
-  const term = String(query || '').trim();
-  if (term.length < ADD_SHOWS_MIN_CHARS) return;
-  addShowsAbort?.abort();
-  const controller = new AbortController();
-  addShowsAbort = controller;
+async function searchDirectorySources(term, signal) {
   const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
+  let sourceErrors = {};
   const appleFor = async (value) => {
-    const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(value)}&entity=podcast&limit=15&country=${country}`, { signal: controller.signal });
+    const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(value)}&entity=podcast&limit=15&country=${country}`, { signal });
     if (!response.ok) throw new Error('search-failed');
     const data = await response.json();
-    return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
+    return { items: (data?.results || []).map(normalizeDirectoryResult).filter(Boolean), errors: {} };
   };
   const workerFor = async (value, isMainQuery) => {
     const url = `${REMOTE_DATA_BASE}/podcast-search?q=${encodeURIComponent(value)}&country=${country}&sources=youtube,ytmusic,spotify,deezer`;
-    const response = await fetch(url, { signal: controller.signal });
+    const response = await fetch(url, { signal });
     if (!response.ok) throw new Error('search-failed');
     const data = await response.json();
-    if (isMainQuery) {
-      state.addShowsSourceErrors = data?.errors && typeof data.errors === 'object' ? data.errors : {};
-    }
-    return (data?.results || []).map(normalizeDirectoryResult).filter(Boolean);
+    const errors = data?.errors && typeof data.errors === 'object' ? data.errors : {};
+    if (isMainQuery) sourceErrors = errors;
+    return { items: (data?.results || []).map(normalizeDirectoryResult).filter(Boolean), errors };
   };
   // Multi-word searches ("keluar shahril") also query the leading title
   // token, then keep only results matching every token across title and
@@ -7755,39 +7755,59 @@ async function searchAddShows(query) {
   if (tokens.length > 1 && tokens[0] !== term.toLowerCase()) {
     jobs.push(appleFor(tokens[0]), workerFor(tokens[0], false));
   }
+  const outcomes = await Promise.allSettled(jobs);
+  if (signal?.aborted) {
+    const abortError = new Error('Aborted');
+    abortError.name = 'AbortError';
+    throw abortError;
+  }
+  const seen = new Set();
+  let merged = [];
+  for (const outcome of outcomes) {
+    if (outcome.status !== 'fulfilled') continue;
+    for (const item of outcome.value.items || []) {
+      const key = item.feedUrl
+        ? `feed:${normalizeFeedUrl(item.feedUrl)}`
+        : `${item.source}:${item.sourceId || item.externalUrl || item.name}`;
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      merged.push(item);
+    }
+  }
+  if (tokens.length > 1) {
+    merged = merged
+      .map((item) => ({
+        item,
+        score: searchFieldsScore([
+          item.name,
+          [item.publisher, item.meta].filter(Boolean).join(' '),
+          item.genre || '',
+          item.description || '',
+        ], term),
+      }))
+      .filter((entry) => entry.score >= 0)
+      .sort((left, right) => right.score - left.score)
+      .map((entry) => entry.item);
+  }
+  return {
+    results: merged,
+    sourceErrors,
+    failedAll: outcomes.every((outcome) => outcome.status !== 'fulfilled'),
+  };
+}
+
+async function searchAddShows(query) {
+  const term = String(query || '').trim();
+  if (term.length < ADD_SHOWS_MIN_CHARS) return;
+  addShowsAbort?.abort();
+  const controller = new AbortController();
+  addShowsAbort = controller;
   try {
-    const outcomes = await Promise.allSettled(jobs);
+    const { results, sourceErrors, failedAll } = await searchDirectorySources(term, controller.signal);
     if (controller.signal.aborted) return;
-    const seen = new Set();
-    let merged = [];
-    for (const outcome of outcomes) {
-      if (outcome.status !== 'fulfilled') continue;
-      for (const item of outcome.value) {
-        const key = item.feedUrl
-          ? `feed:${normalizeFeedUrl(item.feedUrl)}`
-          : `${item.source}:${item.sourceId || item.externalUrl || item.name}`;
-        if (!key || seen.has(key)) continue;
-        seen.add(key);
-        merged.push(item);
-      }
-    }
-    if (tokens.length > 1) {
-      merged = merged
-        .map((item) => ({
-          item,
-          score: searchFieldsScore([
-            item.name,
-            [item.publisher, item.meta].filter(Boolean).join(' '),
-            item.genre || '',
-            item.description || '',
-          ], term),
-        }))
-        .filter((entry) => entry.score >= 0)
-        .sort((left, right) => right.score - left.score)
-        .map((entry) => entry.item);
-    }
-    state.addShowsResults = merged;
-    state.addShowsError = outcomes.every((outcome) => outcome.status !== 'fulfilled');
+    state.addShowsSourceErrors = sourceErrors;
+    state.addShowsResults = results;
+    state.addShowsError = failedAll;
   } catch (error) {
     if (error?.name === 'AbortError') return;
     state.addShowsResults = [];
@@ -7798,6 +7818,55 @@ async function searchAddShows(query) {
       renderAddShowsResults();
     }
   }
+}
+
+function refreshPodcastSearchResults() {
+  const results = document.querySelector('[data-podcast-search-results]');
+  if (!results) return;
+  results.innerHTML = podcastSearchResultsMarkup(state.podcastQuery);
+  results.hidden = !state.podcastQuery;
+}
+
+function clearPodcastDirectorySearch() {
+  clearTimeout(podcastDirectoryTimer);
+  podcastDirectoryAbort?.abort();
+  podcastDirectoryAbort = null;
+  state.podcastDirectoryResults = [];
+  state.podcastDirectoryLoading = false;
+  state.podcastDirectoryQuery = '';
+}
+
+function schedulePodcastDirectorySearch(query) {
+  const term = String(query || '').trim();
+  state.podcastDirectoryQuery = term;
+  clearTimeout(podcastDirectoryTimer);
+  podcastDirectoryAbort?.abort();
+  podcastDirectoryAbort = null;
+  if (term.length < ADD_SHOWS_MIN_CHARS) {
+    state.podcastDirectoryResults = [];
+    state.podcastDirectoryLoading = false;
+    refreshPodcastSearchResults();
+    return;
+  }
+  state.podcastDirectoryLoading = true;
+  refreshPodcastSearchResults();
+  podcastDirectoryTimer = setTimeout(async () => {
+    if (state.podcastQuery.trim() !== term) return;
+    const controller = new AbortController();
+    podcastDirectoryAbort = controller;
+    try {
+      const { results } = await searchDirectorySources(term, controller.signal);
+      if (controller.signal.aborted || state.podcastQuery.trim() !== term) return;
+      state.podcastDirectoryResults = results;
+      state.podcastDirectoryLoading = false;
+      refreshPodcastSearchResults();
+    } catch (error) {
+      if (error?.name === 'AbortError') return;
+      state.podcastDirectoryResults = [];
+      state.podcastDirectoryLoading = false;
+      refreshPodcastSearchResults();
+    }
+  }, 450);
 }
 
 function renderAddShowsResults() {
@@ -7852,6 +7921,18 @@ function openAddShows(prefill = '') {
   openModal(els.addShowsModal);
   if (state.addShowsQuery.trim().length >= ADD_SHOWS_MIN_CHARS) scheduleAddShowsSearch(state.addShowsQuery);
   setTimeout(() => els.addShowsInput?.focus({ preventScroll: true }), 60);
+}
+
+function openAddShowsLink() {
+  openAddShows('');
+  if (els.addShowsLinkStatus) {
+    els.addShowsLinkStatus.hidden = false;
+    els.addShowsLinkStatus.textContent = 'Paste a link to the show — Spotify, YouTube, YouTube Music, Apple, Pocket Casts, Deezer or RSS — and tap Add link.';
+  }
+  setTimeout(() => {
+    els.addShowsLinkInput?.focus({ preventScroll: true });
+    els.addShowsLinkInput?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }, 120);
 }
 
 function closeAddShows({ silent = false } = {}) {
@@ -8368,7 +8449,38 @@ function podcastSearchResultsMarkup(query = '') {
     <span class="podcast-search-result-name">Search every source for “${esc(query)}”</span>
     <span class="podcast-search-result-meta">Apple Podcasts, YouTube, YouTube Music, Spotify and more — add any show to your library</span>
   </button>`;
-  if (!shows.length && !episodes.length) return `<p class="podcast-search-empty">No podcasts or episodes match that search.</p>${directoryRow}`;
+  const directoryDone = state.podcastDirectoryQuery === String(query || '').trim() && !state.podcastDirectoryLoading;
+  const directoryItems = state.podcastDirectoryResults || [];
+  const directoryMarkup = state.podcastDirectoryLoading
+    ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Add shows</span><p class="podcast-search-empty">Searching shows everywhere…</p></div>`
+    : directoryItems.length
+      ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Add shows</span>${directoryItems.slice(0, 6).map((rawItem, index) => {
+          const item = normalizeDirectoryResult(rawItem) || rawItem;
+          const inMine = Boolean(myPodcastsShowFor(item));
+          const sourceLabel = PODCAST_SOURCE_LABELS[item.source] || item.source || '';
+          const metaParts = [...new Set([item.meta, item.publisher, item.genre].filter(Boolean).filter((part) => part !== item.name))];
+          return `<div class="podcast-directory-row">
+            <button type="button" class="podcast-search-result" data-directory-open="${index}" aria-label="Open ${esc(item.name)}">
+              ${podcastArtworkMarkup({ name: item.name, imageUrl: item.imageUrl || '' }, 'podcast-search-art')}
+              <span class="podcast-directory-text">
+                <span class="podcast-search-result-name">${esc(item.name)}</span>
+                <span class="podcast-search-result-meta">${sourceLabel ? `<span class="add-shows-badge">${esc(sourceLabel)}</span>` : ''}${esc(metaParts.join(' · '))}</span>
+              </span>
+            </button>
+            <button type="button" class="add-shows-add${inMine ? ' added' : ''}" data-directory-add="${index}" aria-label="${inMine ? `Remove ${esc(item.name)} from My podcasts` : `Add ${esc(item.name)} to My podcasts`}" title="${inMine ? 'In your library — tap to remove' : 'Add to My podcasts'}">${inMine ? '✓' : '+'}</button>
+          </div>`;
+        }).join('')}</div>`
+      : '';
+  const addByLinkPrompt = !shows.length && !episodes.length && directoryDone
+    ? `<button type="button" class="podcast-search-result podcast-search-addlink" data-add-by-link>
+        <span class="podcast-search-result-name">Not available yet? Add it by link</span>
+        <span class="podcast-search-result-meta">Paste a Spotify, YouTube, YouTube Music, Apple, Pocket Casts, Deezer or RSS link to add the show to My podcasts</span>
+      </button>`
+    : '';
+  if (!shows.length && !episodes.length) {
+    const emptyNote = directoryItems.length || state.podcastDirectoryLoading ? '' : '<p class="podcast-search-empty">No podcasts or episodes match that search.</p>';
+    return `${directoryMarkup}${emptyNote}${addByLinkPrompt}${directoryRow}`;
+  }
   const showMarkup = shows.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Podcasts</span>${shows.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
     <span class="podcast-search-result-name">${esc(item.name)}</span>
     <span class="podcast-search-result-meta">${esc(item.publisher || item.hosts || item.region || podcastGroupFor(item))}</span>
@@ -8380,7 +8492,7 @@ function podcastSearchResultsMarkup(query = '') {
       <span class="podcast-search-result-meta">${esc(show.name)}${snippet ? ` · ${esc(snippet)}` : ''}</span>
     </button>`;
   }).join('')}</div>` : '';
-  return showMarkup + episodeMarkup + directoryRow;
+  return showMarkup + episodeMarkup + directoryMarkup + addByLinkPrompt + directoryRow;
 }
 
 function renderPodcastsView() {
@@ -9956,6 +10068,50 @@ els.feedList.addEventListener('click', (event) => {
     applyPodcastSelection(myShow.dataset.myShow || '');
     return;
   }
+  const directoryAddBtn = event.target.closest('[data-directory-add]');
+  if (directoryAddBtn) {
+    const item = state.podcastDirectoryResults[Number(directoryAddBtn.dataset.directoryAdd)];
+    if (item) {
+      const mine = myPodcastsShowFor(item);
+      if (mine) {
+        const wasSelected = state.podcastShowId === mine.id;
+        removeShowFromLibrary(mine.id, { confirmRemove: false, render: false, toast: false }).then((removed) => {
+          if (!removed) return;
+          if (wasSelected) renderPodcastsView();
+          else refreshPodcastSearchResults();
+        });
+      } else {
+        followDirectoryShow(item);
+        refreshPodcastSearchResults();
+      }
+    }
+    return;
+  }
+  const directoryOpenBtn = event.target.closest('[data-directory-open]');
+  if (directoryOpenBtn) {
+    const item = state.podcastDirectoryResults[Number(directoryOpenBtn.dataset.directoryOpen)];
+    if (item) {
+      const existing = findShowInLibrary(item);
+      let targetId = '';
+      if (existing) {
+        if (!isShowFollowed(existing)) followPodcastShow(existing.id);
+        targetId = existing.id;
+      } else {
+        targetId = followDirectoryShow(item)?.id || '';
+      }
+      if (targetId) {
+        state.podcastQuery = '';
+        clearPodcastDirectorySearch();
+        applyPodcastSelection(targetId);
+      }
+    }
+    return;
+  }
+  if (event.target.closest('[data-add-by-link]')) {
+    event.preventDefault();
+    openAddShowsLink();
+    return;
+  }
   const podcastEpisodeResult = event.target.closest('[data-podcast-episode-result]');
   if (podcastEpisodeResult) {
     const [showId, episodeId] = String(podcastEpisodeResult.dataset.podcastEpisodeResult || '').split('|');
@@ -9988,6 +10144,7 @@ els.feedList.addEventListener('click', (event) => {
     if (input) { input.value = ''; input.focus(); }
     const select = document.getElementById('podcastShowSelect');
     if (select) select.innerHTML = podcastOptionsMarkup('', selectedPodcastShow().id, state.podcastFilter);
+    clearPodcastDirectorySearch();
     const results = document.querySelector('[data-podcast-search-results]');
     if (results) { results.innerHTML = ''; results.hidden = true; }
     clearPodcastSearch.hidden = true;
@@ -10087,6 +10244,7 @@ els.feedList.addEventListener('input', (event) => {
     results.innerHTML = podcastSearchResultsMarkup(state.podcastQuery);
     results.hidden = !state.podcastQuery;
   }
+  schedulePodcastDirectorySearch(input.value);
 });
 
 els.feedList.addEventListener('keydown', (event) => {

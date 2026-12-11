@@ -7074,3 +7074,38 @@ body.has-audio-dock .reader-service-frame {
 @media (max-width: 560px) {
   .recent-video-thumb { flex-basis: 92px; }
 }
+
+.podcast-directory-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.podcast-directory-row .podcast-search-result {
+  flex: 1;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.podcast-search-art {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--bg-subtle);
+}
+
+.podcast-directory-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  text-align: left;
+}
+
+.podcast-search-addlink {
+  border-style: dashed;
+}

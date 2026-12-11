@@ -173,6 +173,16 @@ async function browserChecks() {
       await page.waitForTimeout(500);
       const titleAuthorOptions = await page.locator('[data-podcast-show-select] option', { hasText: 'Keluar Sekejap' }).count();
       assert.ok(titleAuthorOptions > 0, 'title+author search did not show Keluar Sekejap');
+      await page.fill('[data-podcast-search]', 'keluar');
+      await page.waitForSelector('[data-directory-open]', { timeout: 30_000 });
+      const directoryCount = await page.locator('[data-directory-open]').count();
+      assert.ok(directoryCount > 0, 'no inline add-shows directory results');
+      await page.fill('[data-podcast-search]', 'qxzjwvpodcast');
+      await page.waitForSelector('[data-add-by-link]', { timeout: 60_000 });
+      await page.click('[data-add-by-link]');
+      await page.waitForSelector('#addShowsModal.open', { timeout: 10_000 });
+      await page.click('#addShowsDoneBtn');
+      await page.waitForTimeout(500);
       await page.click('[data-quick-topic="top"]');
       await page.waitForTimeout(900);
       return `${count} options`;
