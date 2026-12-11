@@ -170,6 +170,22 @@ async function browserChecks() {
       return `${count} options`;
     });
 
+    await check('add shows directory', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(900);
+      await page.click('[data-add-shows]');
+      await page.waitForSelector('#addShowsModal.open', { timeout: 10_000 });
+      await page.fill('#addShowsInput', 'keris');
+      await page.waitForSelector('.add-shows-row', { timeout: 25_000 });
+      const rows = await page.locator('.add-shows-row').count();
+      await page.click('#addShowsDoneBtn');
+      await page.waitForTimeout(500);
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      assert.ok(rows > 0, 'no directory results');
+      return `${rows} directory results`;
+    });
+
     await check('read-aloud starts', async () => {
       await page.waitForSelector('.news-card', { timeout: 45_000 });
       const card = page.locator('.news-card').first();

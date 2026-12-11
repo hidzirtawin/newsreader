@@ -906,6 +906,55 @@ export default {
       }
     }
 
+    if (url.pathname === '/audio') {
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      if (!parsed || !/^https?:$/.test(parsed.protocol)) {
+        return json({ ok: false, error: 'invalid-url' }, { status: 400 });
+      }
+      const host = parsed.hostname.toLowerCase();
+      if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.local')
+        || /^10\./.test(host) || /^192\.168\./.test(host) || /^169\.254\./.test(host)
+        || /^172\.(1[6-9]|2\d|3[01])\./.test(host)) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      const range = request.headers.get('Range');
+      try {
+        const response = await fetch(parsed.toString(), {
+          headers: {
+            'User-Agent': USER_AGENT,
+            Accept: 'audio/*,*/*;q=0.8',
+            ...(range ? { Range: range } : {}),
+          },
+          redirect: 'follow',
+        });
+        if (!response.ok && response.status !== 206) {
+          return json({ ok: false, error: `audio-http-${response.status}` }, { status: 502 });
+        }
+        const type = String(response.headers.get('content-type') || '').toLowerCase();
+        if (type.includes('text/html')) {
+          return json({ ok: false, error: 'not-audio' }, { status: 502 });
+        }
+        const headers = new Headers({
+          ...CORS,
+          'Content-Type': type || 'audio/mpeg',
+          'Accept-Ranges': 'bytes',
+          'Cache-Control': 'public, max-age=86400',
+        });
+        const length = response.headers.get('content-length');
+        if (length) headers.set('Content-Length', length);
+        const contentRange = response.headers.get('content-range');
+        if (contentRange) headers.set('Content-Range', contentRange);
+        return new Response(response.body, {
+          status: response.status === 206 ? 206 : 200,
+          headers,
+        });
+      } catch {
+        return json({ ok: false, error: 'audio-fetch-failed' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/feed') {
       const target = url.searchParams.get('url') || '';
       let host = '';

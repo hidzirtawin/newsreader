@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v264';
+const VERSION = 'newsreader-v265';
 const SHELL = [
   './',
   './index.html',
@@ -19,6 +19,7 @@ const SHELL = [
   './js/archive.js',
   './js/library.js',
   './js/swCrawler.js',
+  './js/podcast-downloads.js',
   './js/speech-queue/speech-queue.js',
   './js/speech-queue/highlighter.js',
   './js/speech-queue/text-normalize.js',

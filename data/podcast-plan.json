@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:23:23.704Z",
+  "updatedAt": "2026-12-11T01:32:53.098Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2602,6 +2602,11 @@
       "feedUrl": "https://www.therialtoreport.com/feed/podcast/"
     },
     {
+      "id": "pillow-talk-ryan-pownall",
+      "name": "Pillow Talk — Ryan Pownall",
+      "feedUrl": "https://rss.buzzsprout.com/1767598.rss"
+    },
+    {
       "id": "pillow-talks",
       "name": "Pillow Talks",
       "feedUrl": "https://feeds.megaphone.fm/QCD3576983375"
@@ -2635,11 +2640,6 @@
       "id": "guys-we-fucked",
       "name": "Guys We F****d",
       "feedUrl": "https://rss.pdrl.fm/5ee0be/feeds.acast.com/public/shows/67894eae7095d15b31e3f226"
-    },
-    {
-      "id": "pillow-talk-ryan-pownall",
-      "name": "Pillow Talk — Ryan Pownall",
-      "feedUrl": "https://rss.buzzsprout.com/1767598.rss"
     }
   ]
 }

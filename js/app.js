@@ -8,6 +8,15 @@ import { createClipCache } from './speech-queue/clip-cache.js';
 import { createWorkerSynthesizer } from './speech-queue/worker-synthesizer.js';
 import { createHighlighter } from './speech-queue/highlighter.js';
 import {
+  blobUrlFor,
+  clearDownloads,
+  deleteDownload,
+  downloadEpisode,
+  getDownload,
+  listDownloads,
+  releaseBlobUrl,
+} from './podcast-downloads.js';
+import {
   STRATEGY_META,
   TOPIC_PRESETS,
   TOPICS,
@@ -258,6 +267,9 @@ const els = {
   globalSearchModal: $('#globalSearchModal'),
   globalSearchInput: $('#globalSearchInput'),
   globalSearchResults: $('#globalSearchResults'),
+  addShowsModal: $('#addShowsModal'),
+  addShowsInput: $('#addShowsInput'),
+  addShowsResults: $('#addShowsResults'),
   voicePreviewAudio: $('#voicePreviewAudio'),
   sourceHealthModal: $('#sourceHealthModal'),
   sourceHealthSummary: $('#sourceHealthSummary'),
@@ -361,6 +373,15 @@ const state = {
   podcastShowId: '',
   podcastFilter: 'all',
   podcastQuery: '',
+  podcastFollowed: new Set(),
+  downloads: new Map(),
+  downloadProgress: new Map(),
+  downloadControllers: new Map(),
+  addShowsQuery: '',
+  addShowsResults: [],
+  addShowsLoading: false,
+  addShowsError: false,
+  addShowsAdded: 0,
   podcastUpdatedAt: '',
   podcastSavedAt: 0,
   podcastAutoNext: true,
@@ -4103,11 +4124,11 @@ async function renderGlobalSearch(rawQuery = '') {
     }))]);
   }
   const podcasts = PODCAST_SHOWS
-    .filter((show) => globalSearchMatch(`${show.name} ${show.hosts || ''} ${show.publisher || ''} ${show.category || ''} ${show.description || ''} ${getPodcastGroup(show)}`, query))
+    .filter((show) => globalSearchMatch(`${show.name} ${show.hosts || ''} ${show.publisher || ''} ${show.category || ''} ${show.description || ''} ${podcastGroupFor(show)}`, query))
     .slice(0, 6);
   if (podcasts.length) {
     sections.push(['Podcasts', podcasts.map((show) => ({
-      kind: 'podcast', id: show.id, title: show.name, meta: [show.publisher, getPodcastGroup(show)].filter(Boolean).join(' · '),
+      kind: 'podcast', id: show.id, title: show.name, meta: [show.publisher, podcastGroupFor(show)].filter(Boolean).join(' · '),
     }))]);
   }
   const radio = RADIO_STATIONS
@@ -7164,7 +7185,7 @@ function loadCustomPodcasts() {
 function persistCustomPodcast(show) {
   const list = readCustomPodcasts().filter((item) => item.id !== show.id);
   list.unshift(show);
-  safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(list.slice(0, 40)));
+  safeSet(CUSTOM_PODCASTS_KEY, JSON.stringify(list.slice(0, 100)));
   registerCustomPodcast(show);
 }
 
@@ -7175,6 +7196,409 @@ function useCustomPodcast(show) {
   state.podcastEpisodeMap[show.id] = [];
   applyPodcastSelection(show.id);
   showToast(`Added ${show.name}`);
+}
+
+
+/* ---- Followed shows ---------------------------------------------- */
+
+const FOLLOWED_SHOWS_KEY = 'newsreader_followed_shows_v1';
+
+function readFollowedShowIds() {
+  try {
+    const value = JSON.parse(safeGet(FOLLOWED_SHOWS_KEY) || '[]');
+    return new Set(Array.isArray(value) ? value.filter((id) => typeof id === 'string') : []);
+  } catch { return new Set(); }
+}
+
+function writeFollowedShowIds() {
+  safeSet(FOLLOWED_SHOWS_KEY, JSON.stringify([...state.podcastFollowed]));
+}
+
+function isShowFollowed(show) {
+  if (!show) return false;
+  if (getPodcastGroup(show) === 'My podcasts') return true;
+  return state.podcastFollowed.has(show.id);
+}
+
+function podcastGroupFor(show) {
+  return isShowFollowed(show) ? 'My podcasts' : getPodcastGroup(show);
+}
+
+function followPodcastShow(id) {
+  if (!id) return;
+  state.podcastFollowed.add(id);
+  writeFollowedShowIds();
+  if (!PODCAST_GROUPS.includes('My podcasts')) PODCAST_GROUPS.push('My podcasts');
+}
+
+function unfollowPodcastShow(id) {
+  if (!id) return;
+  state.podcastFollowed.delete(id);
+  writeFollowedShowIds();
+}
+
+function normalizeFeedUrl(url) {
+  return String(url || '').trim().toLowerCase().replace(/^http:/, 'https:').replace(/\/+$/, '');
+}
+
+function findShowInLibrary(item) {
+  if (!item) return null;
+  const appleId = item.collectionId ? `custom-apple-${item.collectionId}` : '';
+  const feed = normalizeFeedUrl(item.feedUrl);
+  return PODCAST_SHOWS.find((show) => (
+    (appleId && show.id === appleId)
+    || (feed && normalizeFeedUrl(show.feedUrl) === feed)
+  )) || null;
+}
+
+function directoryShowToConfig(result) {
+  return {
+    id: `custom-apple-${result.collectionId || Date.now()}`,
+    name: result.collectionName || 'Podcast',
+    publisher: result.artistName || 'Apple Podcasts',
+    hosts: result.artistName || '',
+    region: result.country || 'Global',
+    category: result.primaryGenreName || 'Podcast',
+    feedUrl: result.feedUrl,
+    site: result.collectionViewUrl || '',
+    description: String(result.description || 'Podcast added from the Apple Podcasts directory.').slice(0, 500),
+    imageUrl: result.artworkUrl600 || result.artworkUrl100 || '',
+  };
+}
+
+function podcastArtworkMarkup(show, className = '') {
+  return show?.imageUrl
+    ? `<img class="${className}" src="${esc(show.imageUrl)}" alt="" loading="lazy" decoding="async">`
+    : `<span class="${className} podcast-art-fallback" aria-hidden="true">${esc(initialFor(show?.name || 'P'))}</span>`;
+}
+
+/* ---- Offline episode downloads ----------------------------------- */
+
+function formatBytes(bytes) {
+  const value = Number(bytes) || 0;
+  if (value >= 1024 * 1024 * 1024) return `${(value / (1024 * 1024 * 1024)).toFixed(1)} GB`;
+  if (value >= 1024 * 1024) {
+    const mb = value / (1024 * 1024);
+    return `${mb >= 100 ? Math.round(mb) : mb.toFixed(1)} MB`;
+  }
+  if (value >= 1024) return `${Math.round(value / 1024)} KB`;
+  return `${value} B`;
+}
+
+async function refreshDownloadCache({ render = true } = {}) {
+  try {
+    const rows = await listDownloads();
+    state.downloads = new Map(rows.map((row) => [String(row.id), {
+      size: Number(row.size) || 0,
+      downloadedAt: Number(row.downloadedAt) || 0,
+    }]));
+  } catch {
+    state.downloads = new Map();
+  }
+  if (render && state.listenMode === 'podcasts') renderPodcastsView();
+}
+
+const DOWNLOAD_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11"></path><path d="m7 10 5 5 5-5"></path><path d="M5 20h14"></path></svg>';
+const DOWNLOAD_DONE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 13 4 4L19 7"></path></svg>';
+
+function downloadButtonInner(id) {
+  const key = String(id);
+  if (state.downloads.has(key)) return DOWNLOAD_DONE_ICON;
+  const progress = state.downloadProgress.get(key);
+  if (progress != null) return `<span class="episode-download-pct">${Math.max(1, Math.min(99, Math.round(progress * 100)))}</span>`;
+  return DOWNLOAD_ICON;
+}
+
+function updateDownloadButton(id) {
+  const key = String(id);
+  const button = document.querySelector(`[data-download-episode="${CSS.escape(key)}"]`);
+  if (!button) return;
+  const done = state.downloads.has(key);
+  const progress = state.downloadProgress.get(key);
+  button.dataset.state = done ? 'done' : (progress != null ? 'active' : 'idle');
+  button.style.setProperty('--dl-progress', `${progress != null ? Math.max(1, Math.round(progress * 100)) : 0}%`);
+  button.setAttribute('aria-label', done
+    ? 'Remove the offline download'
+    : (progress != null ? `Downloading ${Math.round(progress * 100)} percent` : 'Download for offline listening'));
+  button.innerHTML = downloadButtonInner(key);
+}
+
+function renderPodcastDownloadsMeta() {
+  const meta = document.getElementById('podcastDownloadsMeta');
+  if (!meta) return;
+  const bytes = [...state.downloads.values()].reduce((sum, item) => sum + (Number(item.size) || 0), 0);
+  meta.hidden = !state.downloads.size;
+  meta.innerHTML = state.downloads.size
+    ? `${state.downloads.size} episode${state.downloads.size === 1 ? '' : 's'} saved · ${formatBytes(bytes)} <button type="button" class="podcast-link-btn" data-clear-downloads>Clear</button>`
+    : '';
+}
+
+async function startEpisodeDownload(episode) {
+  const id = String(episode?.id || '');
+  if (!id || !episode?.audioUrl) {
+    showToast('This episode has no audio link to download.');
+    return;
+  }
+  if (state.downloads.has(id) || state.downloadProgress.has(id)) return;
+  const controller = new AbortController();
+  state.downloadControllers.set(id, controller);
+  state.downloadProgress.set(id, 0);
+  updateDownloadButton(id);
+  try {
+    const record = await downloadEpisode(episode, {
+      signal: controller.signal,
+      onProgress: ({ received, total }) => {
+        const fraction = total > 0 ? Math.min(received / total, 1) : 0;
+        state.downloadProgress.set(id, fraction);
+        updateDownloadButton(id);
+      },
+    });
+    state.downloads.set(id, {
+      size: Number(record.size) || 0,
+      downloadedAt: Number(record.downloadedAt) || Date.now(),
+    });
+    showToast(`Saved “${episode.title}” for offline listening.`);
+    if (!document.getElementById('podcastDownloadsMeta')) renderPodcastsView();
+    else renderPodcastDownloadsMeta();
+  } catch (error) {
+    if (error?.name !== 'AbortError') {
+      showToast(error?.message === 'too-large'
+        ? 'That episode is too large to save on this device.'
+        : 'The episode could not be downloaded. Please try again.');
+    }
+  } finally {
+    state.downloadProgress.delete(id);
+    state.downloadControllers.delete(id);
+    updateDownloadButton(id);
+  }
+}
+
+async function removeEpisodeDownload(id) {
+  const key = String(id);
+  await deleteDownload(key);
+  if (!(state.player.type === 'podcast' && state.player.id === key)) releaseBlobUrl(key);
+  state.downloads.delete(key);
+  updateDownloadButton(key);
+  renderPodcastDownloadsMeta();
+  showToast('Download removed.');
+}
+
+/* ---- Your shows and suggestions ---------------------------------- */
+
+function suggestedPodcasts(limit = 12) {
+  const followed = PODCAST_SHOWS.filter((show) => isShowFollowed(show));
+  const groups = new Set(followed
+    .map((show) => getPodcastGroup(show))
+    .filter((group) => group && group !== 'My podcasts'));
+  const candidates = PODCAST_SHOWS.filter((show) => show?.id && show?.name && !isExternalPodcast(show) && !isShowFollowed(show));
+  let pool = groups.size ? candidates.filter((show) => groups.has(getPodcastGroup(show))) : [];
+  if (pool.length < 4) pool = candidates;
+  if (!pool.length) return [];
+  const day = Math.floor(Date.now() / 86400000);
+  const offset = (day * 5) % pool.length;
+  return [...pool.slice(offset), ...pool.slice(0, offset)].slice(0, limit);
+}
+
+function yourShowsMarkup() {
+  const followed = PODCAST_SHOWS.filter((show) => isShowFollowed(show));
+  if (!followed.length) return '';
+  const tiles = followed.map((show) => `<button type="button" class="my-shows-tile" data-my-show="${esc(show.id)}">
+    ${podcastArtworkMarkup(show, 'my-shows-art')}
+    <span class="my-shows-name">${esc(show.name)}</span>
+    <span class="my-shows-meta">${esc(show.publisher || show.hosts || '')}</span>
+  </button>`).join('');
+  return `<section class="my-shows">
+    <div class="my-shows-head"><h3 class="my-shows-title">Your shows</h3><span class="my-shows-count">${followed.length}</span></div>
+    <div class="my-shows-grid">${tiles}</div>
+  </section>`;
+}
+
+function suggestedShowsMarkup() {
+  const picks = suggestedPodcasts();
+  if (!picks.length) return '';
+  const cards = picks.map((show) => {
+    const following = isShowFollowed(show);
+    return `<article class="suggested-card">
+      ${podcastArtworkMarkup(show, 'suggested-art')}
+      <span class="suggested-name">${esc(show.name)}</span>
+      <button type="button" class="suggested-follow${following ? ' following' : ''}" data-follow-show="${esc(show.id)}">${following ? 'Following' : 'Follow'}</button>
+    </article>`;
+  }).join('');
+  return `<section class="my-shows suggested-shows">
+    <div class="my-shows-head"><h3 class="my-shows-title">Suggested for you</h3></div>
+    <div class="suggested-row">${cards}</div>
+    <p class="my-shows-note">From the categories of shows you follow. Computed on your device; nobody sees your list.</p>
+  </section>`;
+}
+
+/* ---- Add Shows (podcast directory) ------------------------------- */
+
+const ADD_SHOWS_MIN_CHARS = 2;
+let addShowsTimer = null;
+let addShowsAbort = null;
+
+function scheduleAddShowsSearch(term) {
+  state.addShowsQuery = term;
+  clearTimeout(addShowsTimer);
+  const query = term.trim();
+  if (query.length < ADD_SHOWS_MIN_CHARS) {
+    addShowsAbort?.abort();
+    state.addShowsResults = [];
+    state.addShowsLoading = false;
+    state.addShowsError = false;
+    renderAddShowsResults();
+    return;
+  }
+  state.addShowsLoading = true;
+  state.addShowsError = false;
+  renderAddShowsResults();
+  addShowsTimer = setTimeout(() => searchAddShows(query), 380);
+}
+
+async function searchAddShows(query) {
+  const term = String(query || '').trim();
+  if (term.length < ADD_SHOWS_MIN_CHARS) return;
+  addShowsAbort?.abort();
+  const controller = new AbortController();
+  addShowsAbort = controller;
+  const country = /^[A-Za-z]{2}$/.test(state.countryCode || '') ? state.countryCode : 'US';
+  try {
+    const response = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=podcast&limit=15&country=${country}`, { signal: controller.signal });
+    if (!response.ok) throw new Error('search-failed');
+    const data = await response.json();
+    if (controller.signal.aborted) return;
+    const seen = new Set();
+    state.addShowsResults = (data?.results || []).filter((item) => {
+      if (!item?.feedUrl) return false;
+      const key = normalizeFeedUrl(item.feedUrl) || String(item.collectionId || '');
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  } catch (error) {
+    if (error?.name === 'AbortError') return;
+    state.addShowsResults = [];
+    state.addShowsError = true;
+  } finally {
+    if (!controller.signal.aborted) {
+      state.addShowsLoading = false;
+      renderAddShowsResults();
+    }
+  }
+}
+
+function renderAddShowsResults() {
+  const box = els.addShowsResults;
+  if (!box) return;
+  const query = state.addShowsQuery.trim();
+  if (!query) {
+    box.innerHTML = '<p class="add-shows-status">Search Apple Podcasts to find any show, then tap + to add it.</p>';
+    return;
+  }
+  if (state.addShowsLoading) {
+    box.innerHTML = `<p class="add-shows-status">Searching for “${esc(query)}”…</p>`;
+    return;
+  }
+  if (!state.addShowsResults.length) {
+    box.innerHTML = `<p class="add-shows-status">${state.addShowsError ? 'The podcast directory could not be reached.' : `No shows found for “${esc(query)}”.`} Try another name, or add by link below.</p>`;
+    return;
+  }
+  box.innerHTML = state.addShowsResults.map((item, index) => {
+    const inLibrary = Boolean(findShowInLibrary(item));
+    const name = item.collectionName || 'Podcast';
+    const meta = [item.artistName, item.primaryGenreName].filter(Boolean).join(' · ');
+    return `<div class="add-shows-row">
+      <button type="button" class="add-shows-row-main" data-add-show-row="${index}">
+        ${podcastArtworkMarkup({ name, imageUrl: item.artworkUrl160 || item.artworkUrl600 || item.artworkUrl100 || '' }, 'add-shows-art')}
+        <span class="add-shows-text">
+          <span class="add-shows-name">${esc(name)}</span>
+          <span class="add-shows-meta">${esc(meta)}</span>
+        </span>
+      </button>
+      <button type="button" class="add-shows-add${inLibrary ? ' added' : ''}" data-add-show="${index}" aria-label="${inLibrary ? 'Already in your library' : `Add ${esc(name)}`}"${inLibrary ? ' disabled' : ''}>${inLibrary ? '✓' : '+'}</button>
+    </div>`;
+  }).join('');
+}
+
+function openAddShows(prefill = '') {
+  state.addShowsAdded = 0;
+  state.addShowsResults = [];
+  state.addShowsLoading = false;
+  state.addShowsError = false;
+  state.addShowsQuery = String(prefill || '');
+  if (els.addShowsInput) els.addShowsInput.value = state.addShowsQuery;
+  renderAddShowsResults();
+  openModal(els.addShowsModal);
+  if (state.addShowsQuery.trim().length >= ADD_SHOWS_MIN_CHARS) scheduleAddShowsSearch(state.addShowsQuery);
+  setTimeout(() => els.addShowsInput?.focus({ preventScroll: true }), 60);
+}
+
+function closeAddShows({ silent = false } = {}) {
+  clearTimeout(addShowsTimer);
+  addShowsAbort?.abort();
+  closeModal(els.addShowsModal);
+  const added = state.addShowsAdded;
+  state.addShowsAdded = 0;
+  if (state.listenMode !== 'podcasts') return;
+  if (added) {
+    applyPodcastGroup('My podcasts');
+    if (!silent) showToast(`Added ${added} show${added === 1 ? '' : 's'} to My podcasts.`);
+  } else {
+    renderPodcastsView();
+  }
+}
+
+function openShowFromAddShows(showId) {
+  clearTimeout(addShowsTimer);
+  addShowsAbort?.abort();
+  state.addShowsAdded = 0;
+  closeModal(els.addShowsModal);
+  state.podcastQuery = '';
+  if (state.listenMode === 'podcasts') applyPodcastSelection(showId);
+}
+
+function followDirectoryShow(item) {
+  if (!item) return null;
+  const existing = findShowInLibrary(item);
+  if (existing) return existing;
+  const show = directoryShowToConfig(item);
+  persistCustomPodcast(show);
+  state.addShowsAdded += 1;
+  renderAddShowsResults();
+  return show;
+}
+
+async function importOpmlFile(file) {
+  const text = await file.text();
+  const doc = new DOMParser().parseFromString(text, 'text/xml');
+  if (doc.querySelector('parsererror')) throw new Error('That file is not valid OPML.');
+  let added = 0;
+  for (const node of [...doc.getElementsByTagName('outline')]) {
+    if (added >= 40) break;
+    const attrs = {};
+    for (const attr of node.attributes) attrs[attr.name.toLowerCase()] = attr.value;
+    const feedUrl = attrs.xmlurl || '';
+    if (!/^https?:\/\//i.test(feedUrl)) continue;
+    if (findShowInLibrary({ feedUrl })) continue;
+    let name = attrs.title || attrs.text || '';
+    if (!name) {
+      try { name = new URL(feedUrl).hostname.replace(/^www\./, ''); } catch { name = 'Podcast'; }
+    }
+    persistCustomPodcast({
+      id: `custom-rss-${Date.now().toString(36)}-${added}`,
+      name,
+      publisher: 'OPML import',
+      hosts: '',
+      region: 'Global',
+      category: 'My podcasts',
+      feedUrl,
+      site: attrs.htmlurl || feedUrl,
+      description: 'Podcast imported from an OPML file.',
+      imageUrl: '',
+    });
+    added += 1;
+  }
+  return added;
 }
 
 async function fetchTextForImport(url) {
@@ -7345,12 +7769,12 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
   const normalized = String(query || '').trim().toLowerCase();
   const grouped = new Map();
   for (const item of PODCAST_SHOWS) {
-    const group = getPodcastGroup(item);
+    const group = podcastGroupFor(item);
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
   }
   const episodeHit = (item) => normalized && (state.podcastEpisodeMap[item.id] || []).some((episode) => `${episode.title || ''} ${episode.description || ''}`.toLowerCase().includes(normalized));
-  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized) || episodeHit(item);
+  const matches = (item) => !normalized || `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${podcastGroupFor(item)}`.toLowerCase().includes(normalized) || episodeHit(item);
   const effectiveFilter = normalized ? 'all' : filter;
   const options = PODCAST_GROUPS.filter((group) => grouped.has(group) && (effectiveFilter === 'all' || group === effectiveFilter))
     .map((group) => {
@@ -7366,7 +7790,7 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
 function podcastSearchResultsMarkup(query = '') {
   const normalized = String(query || '').trim().toLowerCase();
   if (!normalized) return '';
-  const shows = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${getPodcastGroup(item)}`.toLowerCase().includes(normalized)).slice(0, 8);
+  const shows = PODCAST_SHOWS.filter((item) => `${item.name} ${item.publisher || ''} ${item.hosts || ''} ${item.category || ''} ${podcastGroupFor(item)}`.toLowerCase().includes(normalized)).slice(0, 8);
   const episodes = [];
   for (const show of PODCAST_SHOWS) {
     for (const episode of state.podcastEpisodeMap[show.id] || []) {
@@ -7377,10 +7801,14 @@ function podcastSearchResultsMarkup(query = '') {
     }
     if (episodes.length >= 16) break;
   }
-  if (!shows.length && !episodes.length) return '<p class="podcast-search-empty">No podcasts or episodes match that search.</p>';
+  const directoryRow = `<button type="button" class="podcast-search-result podcast-search-dir" data-open-add-shows="${esc(query)}">
+    <span class="podcast-search-result-name">Search the directory for “${esc(query)}”</span>
+    <span class="podcast-search-result-meta">Find any podcast on Apple Podcasts and add it to your library</span>
+  </button>`;
+  if (!shows.length && !episodes.length) return `<p class="podcast-search-empty">No podcasts or episodes match that search.</p>${directoryRow}`;
   const showMarkup = shows.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Podcasts</span>${shows.map((item) => `<button type="button" class="podcast-search-result" data-podcast-result="${esc(item.id)}">
     <span class="podcast-search-result-name">${esc(item.name)}</span>
-    <span class="podcast-search-result-meta">${esc(item.publisher || item.hosts || item.region || getPodcastGroup(item))}</span>
+    <span class="podcast-search-result-meta">${esc(item.publisher || item.hosts || item.region || podcastGroupFor(item))}</span>
   </button>`).join('')}</div>` : '';
   const episodeMarkup = episodes.length ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Episodes</span>${episodes.map(({ show, episode }) => {
     const snippet = String(episode.description || '').replace(/\s+/g, ' ').trim().slice(0, 110);
@@ -7389,7 +7817,7 @@ function podcastSearchResultsMarkup(query = '') {
       <span class="podcast-search-result-meta">${esc(show.name)}${snippet ? ` · ${esc(snippet)}` : ''}</span>
     </button>`;
   }).join('')}</div>` : '';
-  return showMarkup + episodeMarkup;
+  return showMarkup + episodeMarkup + directoryRow;
 }
 
 function renderPodcastsView() {
@@ -7426,9 +7854,14 @@ function renderPodcastsView() {
           ${resume ? `<span class="episode-resume">Resume at ${esc(clock(resume.position))}</span>` : ''}
         </div>
       </div>
-      <button type="button" class="episode-play" data-play-episode="${esc(episode.id)}" aria-label="${playing ? 'Pause' : 'Play'} ${esc(episode.title)}">
-        ${playerIcon(playing)}
-      </button>
+      <div class="episode-actions">
+        <button type="button" class="episode-download" data-download-episode="${esc(episode.id)}" data-state="${state.downloads.has(String(episode.id)) ? 'done' : (state.downloadProgress.has(String(episode.id)) ? 'active' : 'idle')}" aria-label="${state.downloads.has(String(episode.id)) ? 'Remove the offline download' : 'Download for offline listening'}">
+          ${downloadButtonInner(episode.id)}
+        </button>
+        <button type="button" class="episode-play" data-play-episode="${esc(episode.id)}" aria-label="${playing ? 'Pause' : 'Play'} ${esc(episode.title)}">
+          ${playerIcon(playing)}
+        </button>
+      </div>
     </article>`;
   };
 
@@ -7456,7 +7889,7 @@ function renderPodcastsView() {
 
   const grouped = new Map();
   for (const item of PODCAST_SHOWS) {
-    const group = getPodcastGroup(item);
+    const group = podcastGroupFor(item);
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
   }
@@ -7478,7 +7911,7 @@ function renderPodcastsView() {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
         </button>
         <label class="visually-hidden" for="podcastSearchInput">Search podcasts</label>
-        <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search podcasts, hosts or publishers…" value="${esc(query)}" autocomplete="off">
+        <input id="podcastSearchInput" type="search" class="podcast-search-input" data-podcast-search placeholder="Search your shows, episodes and hosts…" value="${esc(query)}" autocomplete="off">
         <button type="button" class="podcast-search-clear" data-clear-podcast-search aria-label="Clear podcast search"${query ? '' : ' hidden'}>×</button>
       </div>
       <div class="podcast-search-results" data-podcast-search-results${query ? '' : ' hidden'}>
@@ -7502,9 +7935,16 @@ function renderPodcastsView() {
         <input type="checkbox" data-podcast-autoplay${state.podcastAutoNext ? ' checked' : ''}>
         <span>Autoplay next episode</span>
       </label>
-      <button type="button" class="podcast-add-btn" data-add-podcast>Add podcast</button>
+      <div class="podcast-actions-row">
+        <button type="button" class="podcast-add-btn" data-add-shows>+ Add shows</button>
+        ${getPodcastGroup(show) !== 'My podcasts' && !isExternalPodcast(show) ? `<button type="button" class="podcast-add-btn${isShowFollowed(show) ? ' following' : ''}" data-follow-show="${esc(show.id)}">${isShowFollowed(show) ? 'Following' : 'Follow'}</button>` : ''}
+        <button type="button" class="podcast-add-btn podcast-add-link" data-add-podcast>Add by link</button>
+      </div>
+      <div class="podcast-downloads-meta" id="podcastDownloadsMeta"${state.downloads.size ? '' : ' hidden'}></div>
       <span class="podcast-picker-meta">${esc(subtitle)}</span>
     </div>
+    ${yourShowsMarkup()}
+    ${suggestedShowsMarkup()}
     <div class="listen-section-head">
       <h3 class="listen-section-title">${isExternalPodcast(show) ? 'Listen' : 'Latest episodes'}</h3>
       <span class="listen-section-line" aria-hidden="true"></span>
@@ -7513,6 +7953,7 @@ function renderPodcastsView() {
     ${listMarkup}
   </div>`;
 
+  renderPodcastDownloadsMeta();
   if (episodes.length) {
     const updated = state.podcastUpdatedAt ? formatRelativeTime(state.podcastUpdatedAt) : '';
     els.feedUpdateStatus.hidden = false;
@@ -7539,8 +7980,8 @@ function applyPodcastGroup(group) {
     renderPodcastsView();
     return;
   }
-  if (getPodcastGroup(selectedPodcastShow()) !== group) {
-    const first = PODCAST_SHOWS.find((item) => getPodcastGroup(item) === group);
+  if (podcastGroupFor(selectedPodcastShow()) !== group) {
+    const first = PODCAST_SHOWS.find((item) => podcastGroupFor(item) === group);
     if (first) applyPodcastSelection(first.id);
     else renderPodcastsView();
   } else {
@@ -7609,6 +8050,7 @@ function podcastFeedAgeMs(showId) {
 
 async function loadPodcasts({ force = false } = {}) {
   state.listenMode = 'podcasts';
+  await refreshDownloadCache({ render: false });
   state.podcastAutoNext = safeGet('newsreader_podcast_autoplay') !== 'off';
   const savedGroup = safeGet('newsreader_podcast_group');
   state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) ? savedGroup : 'all';
@@ -8182,7 +8624,7 @@ function playStation(station) {
   });
 }
 
-function playEpisode(episode) {
+async function playEpisode(episode) {
   if (state.player.type === 'podcast' && state.player.id === episode.id) {
     togglePlayback();
     return;
@@ -8191,13 +8633,22 @@ function playEpisode(episode) {
   const savedPosition = Number(saved?.position) || 0;
   const savedDuration = Number(saved?.duration) || 0;
   const startAt = savedPosition > PODCAST_PROGRESS_MIN_SECONDS && (!savedDuration || savedPosition < savedDuration - 12) ? savedPosition : 0;
+  let source = episode.audioUrl || '';
+  if (state.downloads.has(String(episode.id))) {
+    const record = await getDownload(episode.id).catch(() => null);
+    if (record?.blob) source = blobUrlFor(episode.id, record.blob);
+  }
+  if (!source) {
+    showToast('This episode has no audio link to play.');
+    return;
+  }
   startPlayback({
     type: 'podcast',
     id: episode.id,
     showId: episode.showId || '',
     title: episode.title,
     kicker: episode.showName || 'Podcast',
-    source: episode.audioUrl,
+    source,
     artwork: episode.imageUrl || '',
     startAt,
   });
@@ -8504,6 +8955,56 @@ els.feedList.addEventListener('click', (event) => {
   if (event.target.closest('[data-add-podcast]')) {
     event.preventDefault();
     addPodcastFromPrompt();
+    return;
+  }
+  if (event.target.closest('[data-add-shows]')) {
+    event.preventDefault();
+    openAddShows();
+    return;
+  }
+  const addShowsFromSearch = event.target.closest('[data-open-add-shows]');
+  if (addShowsFromSearch) {
+    event.preventDefault();
+    openAddShows(addShowsFromSearch.dataset.openAddShows || '');
+    return;
+  }
+  const downloadBtn = event.target.closest('[data-download-episode]');
+  if (downloadBtn) {
+    const episodeId = downloadBtn.dataset.downloadEpisode || '';
+    if (state.downloads.has(episodeId)) {
+      if (window.confirm('Remove this downloaded episode from this device?')) removeEpisodeDownload(episodeId);
+      return;
+    }
+    const episode = state.podcastEpisodes.find((item) => String(item.id) === episodeId);
+    if (episode) startEpisodeDownload(episode);
+    return;
+  }
+  if (event.target.closest('[data-clear-downloads]')) {
+    if (!window.confirm('Remove all downloaded episodes?')) return;
+    clearDownloads().then(() => {
+      state.downloads = new Map();
+      renderPodcastsView();
+      showToast('Offline downloads cleared.');
+    });
+    return;
+  }
+  const followBtn = event.target.closest('[data-follow-show]');
+  if (followBtn) {
+    const show = PODCAST_SHOWS.find((item) => item.id === (followBtn.dataset.followShow || ''));
+    if (!show) return;
+    if (isShowFollowed(show)) unfollowPodcastShow(show.id);
+    else followPodcastShow(show.id);
+    if (state.podcastFilter === 'My podcasts' && !isShowFollowed(selectedPodcastShow())) {
+      state.podcastFilter = 'all';
+      safeSet('newsreader_podcast_group', 'all');
+    }
+    renderPodcastsView();
+    return;
+  }
+  const myShow = event.target.closest('[data-my-show]');
+  if (myShow) {
+    state.podcastQuery = '';
+    applyPodcastSelection(myShow.dataset.myShow || '');
     return;
   }
   const podcastEpisodeResult = event.target.closest('[data-podcast-episode-result]');
@@ -9891,6 +10392,51 @@ els.globalSearchResults?.addEventListener('click', (event) => {
   openGlobalSearchResult(result.dataset.searchKind, result.dataset.searchId);
 });
 
+/* Add Shows (podcast directory) */
+els.addShowsInput?.addEventListener('input', (event) => {
+  scheduleAddShowsSearch(event.target.value || '');
+});
+els.addShowsInput?.addEventListener('keydown', (event) => {
+  if (event.key !== 'Enter') return;
+  event.preventDefault();
+  const first = state.addShowsResults.find((item) => !findShowInLibrary(item));
+  if (first) followDirectoryShow(first);
+});
+els.addShowsResults?.addEventListener('click', (event) => {
+  const addButton = event.target.closest('[data-add-show]');
+  if (addButton) {
+    const item = state.addShowsResults[Number(addButton.dataset.addShow)];
+    if (item) followDirectoryShow(item);
+    return;
+  }
+  const row = event.target.closest('[data-add-show-row]');
+  if (!row) return;
+  const item = state.addShowsResults[Number(row.dataset.addShowRow)];
+  if (!item) return;
+  const existing = findShowInLibrary(item);
+  if (existing) openShowFromAddShows(existing.id);
+  else followDirectoryShow(item);
+});
+document.getElementById('addShowsDoneBtn')?.addEventListener('click', () => closeAddShows());
+document.getElementById('closeAddShowsBtn')?.addEventListener('click', () => closeAddShows());
+document.querySelector('[data-import-opml]')?.addEventListener('click', () => document.getElementById('opmlInput')?.click());
+document.querySelector('[data-add-podcast-link]')?.addEventListener('click', () => addPodcastFromPrompt());
+const opmlInput = document.getElementById('opmlInput');
+opmlInput?.addEventListener('change', async (event) => {
+  const file = event.target.files?.[0];
+  event.target.value = '';
+  if (!file) return;
+  try {
+    const count = await importOpmlFile(file);
+    renderAddShowsResults();
+    showToast(count
+      ? `Imported ${count} show${count === 1 ? '' : 's'} from OPML.`
+      : 'Those shows are already in your library.');
+  } catch (error) {
+    showToast(error?.message || 'Could not read that OPML file.');
+  }
+});
+
 els.readerTypeBtn?.addEventListener('click', () => {
   const panel = els.readerTypePanel;
   if (!panel) return;
@@ -10150,6 +10696,10 @@ document.addEventListener('keydown', (event) => {
     closeReader();
     return;
   }
+  if (els.addShowsModal?.classList.contains('open')) {
+    closeAddShows();
+    return;
+  }
   if (anyModalOpen()) {
     closeAllModals();
   } else {
@@ -10159,7 +10709,9 @@ document.addEventListener('keydown', (event) => {
 
 $$('.modal-overlay').forEach((modal) => {
   modal.addEventListener('click', (event) => {
-    if (event.target === modal) closeModal(modal);
+    if (event.target !== modal) return;
+    if (modal === els.addShowsModal) closeAddShows();
+    else closeModal(modal);
   });
 });
 
@@ -10394,6 +10946,9 @@ function boot() {
   restorePodcastSession();
 
   loadCustomPodcasts();
+  state.podcastFollowed = readFollowedShowIds();
+  if (state.podcastFollowed.size && !PODCAST_GROUPS.includes('My podcasts')) PODCAST_GROUPS.push('My podcasts');
+  refreshDownloadCache();
   applyReaderType();
   const initial = chooseInitialTopic();
   renderTopicsBar();

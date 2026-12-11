@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=264">
+  <link rel="stylesheet" href="./css/styles.css?v=265">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -487,6 +487,33 @@
         <label class="visually-hidden" for="globalSearchInput">Search news, podcasts, radio and books</label>
         <input id="globalSearchInput" class="form-input global-search-input" type="search" placeholder="Search news, podcasts, radio, books…" autocomplete="off" spellcheck="false">
         <div id="globalSearchResults" class="global-search-results" role="listbox" aria-label="Search results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add shows -->
+  <div id="addShowsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="addShowsTitle" aria-hidden="true" inert>
+    <div class="modal-content add-shows-content">
+      <div class="modal-header">
+        <h2 id="addShowsTitle" class="modal-title">Add Shows</h2>
+        <div class="add-shows-header-actions">
+          <button id="addShowsDoneBtn" class="add-shows-done" type="button">Done</button>
+          <button id="closeAddShowsBtn" class="modal-close" type="button" aria-label="Close add shows">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="add-shows-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
+          <label class="visually-hidden" for="addShowsInput">Search for a show</label>
+          <input id="addShowsInput" class="add-shows-input" type="search" placeholder="Search for a show" autocomplete="off" spellcheck="false">
+        </div>
+        <div id="addShowsResults" class="add-shows-results" aria-live="polite"></div>
+        <p class="add-shows-hint">Tap + to add a show. Add as many as you like, then tap Done.</p>
+        <div class="add-shows-foot">
+          <button type="button" class="add-shows-link" data-import-opml>Bring your shows — import OPML</button>
+          <button type="button" class="add-shows-link" data-add-podcast-link>Add by link — RSS, Apple Podcasts, Spotify or YouTube</button>
+        </div>
+        <input id="opmlInput" type="file" accept=".opml,.xml,text/x-opml,text/xml,application/xml" hidden>
       </div>
     </div>
   </div>
