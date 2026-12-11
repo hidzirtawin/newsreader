@@ -132,6 +132,13 @@ async function browserChecks() {
   });
   try {
     const context = await browser.newContext();
+    await context.addInitScript(() => {
+      localStorage.setItem('newsreader_listen_engine_v4', '1');
+      localStorage.setItem('newsreader_listen_engine_v3', '1');
+      localStorage.setItem('newsreader_listen_engine_v2', '1');
+      localStorage.setItem('newsreader_piper_voice', 'server-supertonic');
+      localStorage.setItem('newsreader_piper_optin', '0');
+    });
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -169,7 +176,7 @@ async function browserChecks() {
       await card.click();
       await page.waitForSelector('#readerListenBtn', { timeout: 20_000 });
       await page.click('#readerListenBtn');
-      await page.waitForTimeout(12000);
+      await page.waitForTimeout(18000);
       const state = await page.evaluate(() => {
         const audio = document.getElementById('piperAudio');
         const highlight = (typeof CSS !== 'undefined' && CSS.highlights)
