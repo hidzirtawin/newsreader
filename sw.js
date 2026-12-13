@@ -4,7 +4,7 @@
  * live feeds and streams go straight to the network.
  */
 
-const VERSION = 'newsreader-v284';
+const VERSION = 'newsreader-v285';
 const SHELL = [
   './',
   './index.html',
@@ -302,7 +302,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (request.method !== 'GET') return;
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) {
+    // Delta slices + version markers from the Worker: network-first with
+    // cache fallback so the last-seen desk stays readable offline.
+    if (url.hostname.endsWith('.workers.dev') && /\/data\/(news|version)\.json$/.test(url.pathname)) {
+      event.respondWith(networkFirst(request));
+    }
+    return;
+  }
 
   if (request.mode === 'navigate') {
     event.respondWith(networkFirst(request, './index.html'));

@@ -4304,6 +4304,31 @@ body.video-open {
   animation: pulse 1.6s infinite;
 }
 
+.station-fav {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.station-fav:hover {
+  color: #d97706;
+  border-color: var(--border-color);
+}
+
+.station-fav.active {
+  color: #d97706;
+}
+
 .equalizer {
   display: inline-flex;
   align-items: flex-end;

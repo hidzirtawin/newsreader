@@ -7226,6 +7226,24 @@ function renderLiveTvView() {
   </div>`;
 }
 
+const FAVORITE_STATIONS_KEY = 'newsreader_favorite_stations_v1';
+function readFavoriteStationIds() {
+  try {
+    const parsed = JSON.parse(safeGet(FAVORITE_STATIONS_KEY) || '[]');
+    return new Set(Array.isArray(parsed) ? parsed.filter((id) => typeof id === 'string') : []);
+  } catch { return new Set(); }
+}
+function writeFavoriteStationIds(ids) {
+  try { safeSet(FAVORITE_STATIONS_KEY, JSON.stringify([...ids])); } catch { /* optional */ }
+}
+function toggleFavoriteStation(id) {
+  const favorites = readFavoriteStationIds();
+  if (favorites.has(id)) favorites.delete(id);
+  else favorites.add(id);
+  writeFavoriteStationIds(favorites);
+  return favorites.has(id);
+}
+
 function renderRadioView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'radio';
@@ -7236,8 +7254,11 @@ function renderRadioView() {
   els.feedUpdateStatus.hidden = true;
 
   const regions = [...new Set(RADIO_STATIONS.map((station) => station.region))];
+  const favoriteIds = readFavoriteStationIds();
+  const favoriteStations = RADIO_STATIONS.filter((station) => favoriteIds.has(station.id));
   const stationCard = (station) => {
     const playing = isRadioPlaying(station.id);
+    const favorite = favoriteIds.has(station.id);
     return `<div class="station-card${playing ? ' playing' : ''}" data-station-id="${esc(station.id)}">
       <button type="button" class="station-play" data-play-station="${esc(station.id)}" aria-label="${playing ? 'Pause' : 'Play'} ${esc(station.name)}">
         ${playerIcon(playing)}
@@ -7246,11 +7267,19 @@ function renderRadioView() {
         <span class="station-name">${esc(station.name)}</span>
         <span class="station-meta">${esc(station.frequency ? `${station.frequency} · ` : '')}${esc(station.region)}${station.language ? ` · ${esc(station.language)}` : ''}</span>
       </div>
+      <button type="button" class="station-fav${favorite ? ' active' : ''}" data-fav-station="${esc(station.id)}" aria-pressed="${favorite}" aria-label="${favorite ? 'Remove' : 'Add'} favourite ${esc(station.name)}">${favorite ? '★' : '☆'}</button>
       ${playing
         ? '<span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>'
         : station.playlistId ? '<span class="station-live">Playlist</span>' : '<span class="station-live">Live</span>'}
     </div>`;
   };
+  const regionSection = (title, stations) => `<section class="listen-region">
+      <div class="listen-section-head">
+        <h3 class="listen-section-title">${esc(title)}</h3>
+        <span class="listen-section-line" aria-hidden="true"></span>
+      </div>
+      <div class="station-grid">${stations.map(stationCard).join('')}</div>
+    </section>`;
 
   els.feedList.innerHTML = `<div class="listen-view">
     <div class="listen-hero">
@@ -7258,13 +7287,13 @@ function renderRadioView() {
       <h2>News radio, live</h2>
       <p>Tap any station to listen while you browse. Popular news and current-affairs stations from Malaysia, Singapore, Australia, the UK, the US and around the world.</p>
     </div>
-    ${regions.map((region) => `<section class="listen-region">
-      <div class="listen-section-head">
-        <h3 class="listen-section-title">${esc(region)}</h3>
-        <span class="listen-section-line" aria-hidden="true"></span>
-      </div>
-      <div class="station-grid">${RADIO_STATIONS.filter((station) => station.region === region).map(stationCard).join('')}</div>
-    </section>`).join('')}
+    ${favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : ''}
+    ${regions.map((region) => {
+      const stations = RADIO_STATIONS.filter(
+        (station) => station.region === region && !favoriteIds.has(station.id),
+      );
+      return stations.length ? regionSection(region, stations) : '';
+    }).join('')}
   </div>`;
 
   setStatus(`Live radio · ${RADIO_STATIONS.length} stations · streams open in the player below`);
@@ -9419,6 +9448,7 @@ function closeAudioDock() {
   clearPodcastStallTimer();
   setPodcastReconnecting(null);
   podcastResumeAttempts = 0;
+  clearRadioStallTimer();
   stopRadioTrackPoll();
   clearRadioTrack();
   if (state.player.type === 'podcast') savePodcastPosition(true);
@@ -9941,6 +9971,11 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   if (type === 'podcast') els.audioPlayer.preload = 'auto';
   state.pendingPodcastSeek = type === 'podcast' && Number(startAt) > 1 ? Number(startAt) : 0;
   const usedHls = setAudioSource(source);
+  if (type === 'radio') {
+    radioSrcSetAt = Date.now();
+    radioReconnectAttempts = 0;
+    clearRadioStallTimer();
+  }
   podcastSrcSetAt = Date.now();
   podcastPlayFailedAt = 0;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
@@ -10282,6 +10317,61 @@ function clearPodcastStallTimer() {
   }
 }
 
+/* Radio reconnect ladder: live streams drop (network switches, HLS segment
+ * failures, dead edges). Instead of sitting silently paused, reload the
+ * station a few times with backoff while the dock pill says so. */
+let radioStallTimer = null;
+let radioReconnectAttempts = 0;
+let radioSrcSetAt = 0;
+const RADIO_MAX_RECONNECT_ATTEMPTS = 3;
+function clearRadioStallTimer() {
+  if (radioStallTimer) {
+    clearTimeout(radioStallTimer);
+    radioStallTimer = null;
+  }
+}
+function onRadioStall() {
+  if (state.player.type !== 'radio' || !state.player.playing) return;
+  scheduleRadioReconnect(4000);
+}
+function scheduleRadioReconnect(delayMs = 4000) {
+  if (state.player.type !== 'radio' || !state.player.playing) return;
+  setPodcastReconnecting(Date.now() - radioSrcSetAt < 6000 ? 'buffering' : 'reconnecting');
+  clearRadioStallTimer();
+  const forId = state.player.id;
+  radioStallTimer = setTimeout(() => resumeRadioStall(forId), delayMs);
+}
+function resumeRadioStall(forId) {
+  radioStallTimer = null;
+  if (state.player.type !== 'radio' || state.player.id !== forId || !state.player.playing) return;
+  const audio = els.audioPlayer;
+  if (!audio.paused && audio.readyState >= 3) {
+    radioReconnectAttempts = 0;
+    setPodcastReconnecting(null);
+    return;
+  }
+  if (radioReconnectAttempts >= RADIO_MAX_RECONNECT_ATTEMPTS) {
+    setPodcastReconnecting(null);
+    state.player.playing = false;
+    updateDockControls();
+    updateMediaSessionPlayback('paused');
+    showToast('That station keeps dropping — tap Play to reconnect.');
+    return;
+  }
+  radioReconnectAttempts += 1;
+  const src = state.player.stream || audio.currentSrc || audio.src || '';
+  if (!src) {
+    scheduleRadioReconnect(3000);
+    return;
+  }
+  suppressAudioError = true;
+  setAudioSource(src);
+  radioSrcSetAt = Date.now();
+  suppressAudioError = false;
+  audio.play().catch(() => scheduleRadioReconnect(2500));
+  scheduleRadioReconnect(radioReconnectAttempts >= 2 ? 8000 : 5000);
+}
+
 /* Dock status pill: while the ladder is retrying, the player says so
  * instead of looking frozen. "Buffering…" covers a fresh source inside its
  * grace window; anything harder is a reconnect. */
@@ -10370,8 +10460,12 @@ function onPodcastStall() {
 
 els.audioPlayer.addEventListener('waiting', onPodcastStall);
 els.audioPlayer.addEventListener('stalled', onPodcastStall);
+els.audioPlayer.addEventListener('waiting', onRadioStall);
+els.audioPlayer.addEventListener('stalled', onRadioStall);
 els.audioPlayer.addEventListener('playing', () => {
   clearPodcastStallTimer();
+  clearRadioStallTimer();
+  radioReconnectAttempts = 0;
   podcastStallSince = 0;
   podcastResumeAttempts = 0;
   podcastPlayFailedAt = 0;
@@ -10413,6 +10507,7 @@ els.audioPlayer.addEventListener('pause', () => {
     return;
   }
   setPodcastReconnecting(null);
+  clearRadioStallTimer();
   state.player.playing = false;
   updateDockControls();
   updateMediaSessionPlayback('paused');
@@ -10478,6 +10573,11 @@ els.audioPlayer.addEventListener('error', () => {
   if (!state.player.type) return;
   if (state.player.type === 'podcast' && podcastWantPlaying) {
     schedulePodcastResume(800);
+    return;
+  }
+  if (state.player.type === 'radio' && state.player.playing) {
+    // Transient stream drop: reconnect a few times before giving up.
+    scheduleRadioReconnect(1200);
     return;
   }
   state.player.playing = false;
@@ -10701,6 +10801,12 @@ els.feedList.addEventListener('click', (event) => {
   const groupEl = event.target.closest('[data-podcast-group]');
   if (groupEl) {
     applyPodcastGroup(groupEl.dataset.podcastGroup);
+    return;
+  }
+  const favBtn = event.target.closest('[data-fav-station]');
+  if (favBtn) {
+    toggleFavoriteStation(favBtn.dataset.favStation);
+    renderRadioView();
     return;
   }
   const stationEl = event.target.closest('[data-station-id]');
