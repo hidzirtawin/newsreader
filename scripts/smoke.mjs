@@ -198,6 +198,10 @@ async function browserChecks() {
       const alt = await page.locator('[data-station-id="alt-987"]').count();
       const wmms = await page.locator('[data-station-id="wmms"]').count();
       assert.ok(alt === 1 && wmms === 1, 'KROQ peers missing');
+      const planet = await page.locator('[data-station-id="planet-rock"]').count();
+      const absolute = await page.locator('[data-station-id="absolute-radio"]').count();
+      const nts = await page.locator('[data-station-id="nts1"]').count();
+      assert.ok(planet === 1 && absolute === 1 && nts === 1, 'British rock stations missing');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
       return `${cards} stations`;
@@ -217,6 +221,11 @@ async function browserChecks() {
         return Boolean(el) && !el.hidden;
       });
       assert.ok(voiceBtn, 'voice button missing');
+      const logoSrc = await page.evaluate(() => {
+        const img = document.querySelector('#driveArtwork img');
+        return img ? img.getAttribute('src') || '' : '';
+      });
+      assert.ok(logoSrc.includes('kroq.com') || logoSrc.includes('favicons'), `station logo missing in drive mode: ${logoSrc}`);
       await page.keyboard.press('Escape');
       assert.ok(await page.evaluate(() => document.getElementById('driveOverlay').hidden), 'overlay did not close');
       await page.evaluate(() => document.getElementById('audioPlayer').pause());

@@ -9438,20 +9438,22 @@ function restoreLastStation() {
   let saved = null;
   try { saved = JSON.parse(safeGet(LAST_STATION_KEY) || 'null'); } catch { /* corrupt */ }
   if (!saved?.stream || !saved?.id) return;
+  const station = RADIO_STATIONS.find((item) => item.id === saved.id) || saved;
+  const artwork = stationLogoUrl(station) || './icon-192.png';
   state.player = {
     type: 'radio',
     id: saved.id,
     showId: '',
-    title: saved.name || 'Radio',
-    kicker: `Live radio · ${saved.region || 'Radio'}`,
+    title: saved.name || station.name || 'Radio',
+    kicker: `Live radio · ${saved.region || station.region || 'Radio'}`,
     playing: false,
-    artwork: '',
+    artwork,
     stream: saved.stream,
   };
   els.audioPlayer.src = saved.stream;
   showDock();
   updateDockControls();
-  updatePlaybackMediaSession({ type: 'radio', title: state.player.title, kicker: state.player.kicker, artwork: './icon-192.png' });
+  updatePlaybackMediaSession({ type: 'radio', title: state.player.title, kicker: state.player.kicker, artwork });
   updateMediaSessionPlayback('paused');
   showToast(`Last station: ${state.player.title}. Press Play to resume.`, { duration: 6000 });
 }
@@ -9487,7 +9489,17 @@ function updateDriveOverlay() {
   const art = state.player.artwork;
   if (art && els.driveArtwork.dataset.src !== art) {
     els.driveArtwork.dataset.src = art;
+    const noteSvg = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>';
     els.driveArtwork.innerHTML = `<img src="${esc(art)}" alt="">`;
+    const logoImg = els.driveArtwork.querySelector('img');
+    const onLogoError = () => { els.driveArtwork.innerHTML = noteSvg; };
+    if (logoImg) {
+      logoImg.addEventListener('error', onLogoError, { once: true });
+      if (logoImg.complete && logoImg.naturalWidth === 0) onLogoError();
+    }
+  } else if (!art && els.driveArtwork.dataset.src) {
+    delete els.driveArtwork.dataset.src;
+    els.driveArtwork.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>';
   }
 }
 
@@ -9495,6 +9507,34 @@ function updateDriveOverlay() {
 const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 let voiceRecognition = null;
 let voiceListening = false;
+
+/* ---- Station logos (drive mode / lock screen) ----
+ * Prefer an explicit station.logo. Otherwise resolve a brand domain and use
+ * Google's favicon service (stable, no key). Falls back to the app icon. */
+const RADIO_LOGO_DOMAINS = {
+  // US alt/rock pack + KROQ peers (domains probed: real 128px favicons)
+  'kroq': 'kroq.com', 'alt-987': 'alt987fm.iheart.com', 'dc101': 'dc101.iheart.com',
+  'the-end-clt': '1065.iheart.com', 'buzz-houston': 'thebuzz.iheart.com', 'wjrr-orlando': 'wjrr.iheart.com',
+  'q1033': 'q1033.iheart.com', 'kink-pdx': 'kink.fm', 'alt-x': '113.fm', 'bob-rocks': 'thebobrocks.com',
+  'third-rock': 'thirdrockradio.net', 'wmms': 'wmms.iheart.com', 'wdve': 'dve.iheart.com', 'q1043': 'q1043.iheart.com',
+  'us-kexp': 'kexp.org',
+  // UK
+  'radio-x': 'radiox.co.uk', 'capital-uk': 'capitalfm.com', 'heart-london': 'heart.co.uk',
+  'classic-fm': 'classicfm.com', 'bbc-ws': 'bbc.co.uk', 'lbc-news': 'lbc.co.uk', 'uk-lbc': 'lbc.co.uk',
+  'times-radio': 'thetimes.co.uk', 'talksport': 'talksport.com',
+  // US pop / news / AU majors
+  'z100': 'z100.iheart.com', 'kiis-la': 'kiisfm.iheart.com', 'hot-97': 'hot97.com', 'power-105': 'power1051.iheart.com',
+  'npr': 'npr.org', 'abc-news-radio': 'abc.net.au', 'au-nova969': 'novafm.com.au',
+  'au-kiis1065': 'kiis1065.com.au', 'au-triplem-sydney': 'triplem.com.au',
+};
+
+function stationLogoUrl(station) {
+  if (!station) return '';
+  if (station.logo) return station.logo;
+  const domain = RADIO_LOGO_DOMAINS[station.id] || '';
+  if (!domain) return '';
+  return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`;
+}
 
 /* ---- Radio now-playing: ICY track metadata sampled by the worker ----
  * The <audio> element cannot expose in-stream metadata, so the worker
@@ -9815,7 +9855,10 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   suppressAudioError = true;
   els.audioPlayer.pause();
   suppressAudioError = false;
-  if (type === 'radio' && !artwork) artwork = './icon-192.png'; // app icon as station art
+  if (type === 'radio') {
+    const station = RADIO_STATIONS.find((item) => item.id === id) || { id, name: title, stream: source };
+    artwork = stationLogoUrl(station) || artwork || './icon-192.png';
+  }
   state.player = { type, id, showId, title, kicker, playing: true, artwork, stream: type === 'radio' ? source : '' };
   clearRadioTrack();
   podcastWantPlaying = type === 'podcast';
