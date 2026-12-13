@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:44:48.894Z",
+  "updatedAt": "2026-12-13T07:32:29.698Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-d6074e0d2ec3",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "Serbia in mourning after deadly explosion at weapons factory",
+          "description": "Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing p",
+          "pubDate": "2026-12-13T04:38:00.000Z",
+          "duration": 1606,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pszkgd.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0pszkg4"
+        },
+        {
           "id": "art-470e50bf79e3",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppwplz.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0ppwqvm.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0ppwqrn"
-        },
-        {
-          "id": "art-2faca80b6be9",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "Huawei has been found guilty of bank fraud in the US",
-          "description": "The Chinese telecoms company, which has rejected its convictions in the United States, said the allegations were baseless and has threatened to take legal action. The jury in the landmark trial in New York cleared the firm of a more serious charge of racketeering. Also, a hostage crisis is underway in Colombia where gunmen are holding more than a dozen people captive at a supermarket. Senegal have been reinstated as ",
-          "pubDate": "2026-11-25T06:05:00.000Z",
-          "duration": 1799,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppr6k6.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pprc7c.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pprc4x"
         }
       ]
     },
@@ -17368,6 +17368,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the greek-speaking community.",
       "episodes": [
         {
+          "id": "art-40b9b1a5ec82",
+          "showId": "sbs-greek",
+          "showName": "SBS Greek",
+          "title": "Δελτίο Ειδήσεων Κυριακή 13 Δεκεμβρίου 2026",
+          "description": "Ειδήσεις από την Αυστραλία, την Ελλάδα, την Κύπρο και τον διεθνή χώρο #sbsaudiopodcast",
+          "pubDate": "2026-12-13T06:27:00.000Z",
+          "duration": 590,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261213172717_137831-greek-a4a7bed9-dd7a-4f27-9249-490e80206bf1.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-6dc4-d3bf-a3a6-fdd5864e0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261213172719_612342-sbs-podcasts-sbsgreek-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/news-in-greek13-12-20256/q3vufcx1o"
+        },
+        {
           "id": "art-a8795c8bd2a2",
           "showId": "sbs-greek",
           "showName": "SBS Greek",
@@ -17786,18 +17798,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261207163232_485219-greek-8dbea4df-33fa-49d6-9d84-6404c5d251ee.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-4ede-dc1a-a9ba-cfdfaa4e0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261207163234_665031-sbs-podcasts-sbsgreek-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/news-in-greek-07-12-2026/n9el2h9cd"
-        },
-        {
-          "id": "art-e5dcf6c02b4c",
-          "showId": "sbs-greek",
-          "showName": "SBS Greek",
-          "title": "Στο «σκοτεινό διαδίκτυο» δεδομένα 10,3 εκατομμυρίων πελατών της Woolworths",
-          "description": "Σοβαρές ανησυχίες προκαλεί η αποκάλυψη ότι προσωπικά δεδομένα 10,3 εκατομμυρίων πελατών της Woolworths φέρονται να έχουν τεθεί προς πώληση στο λεγόμενο «σκοτεινό διαδίκτυο», μετά τη μεγάλη κυβερνοεπίθεση στην εταιρεία. Οι χάκερ ζητούν έως και 200.000 αμερικανικά δολάρια για τις πληροφορίες, ενώ αυξάνονται οι φόβοι για νέο κύμα διαδικτυακών απατών. #sbsaudiopodcast",
-          "pubDate": "2026-12-07T04:16:00.000Z",
-          "duration": 292,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261207151659_281407-greek-d766e628-3e64-4a97-bd9e-d95c50183c08.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-4e9c-d703-afe6-efffd8830000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261207151702_195521-sbs-podcasts-sbsgreek-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/data-belonging-to-10-3-million-woolworths-customers-has-been-leaked-onto-the-dark-web/nc5zu94v9"
         }
       ]
     },
@@ -19148,6 +19148,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
         {
+          "id": "art-90b3e7ed7982",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Top News: Woolworths shelves bare as cyber attack hits distribution",
+          "description": "Listen to the Top News of 13/12/2026 in Hindi.",
+          "pubDate": "2026-12-13T06:12:00.000Z",
+          "duration": 281,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261213171253_767673-hindi-44042223-ab86-4742-967d-aa4ce082a3b7.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-6e06-dd0d-afbe-7ebf01bd0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261213171256_643328-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-woolworths-shelves-bare-as-cyber-attack-hits-distribution/rv892quf2"
+        },
+        {
+          "id": "art-d156e6bcde06",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Catch the full radio program of SBS Hindi",
+          "description": "Listen to the full radio program of SBS Hindi from 12 December 2026 with Swati Sharma.",
+          "pubDate": "2026-12-13T04:37:00.000Z",
+          "duration": 2096,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261213153806_816035-hindi-d638264e-40b7-4808-abb9-9225b9fcd98b.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-6d9d-db39-a9a3-efdf98710000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261213161041_825348-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/full-radio-program-13dec26-sbs-hindi/oih0k9u6d"
+        },
+        {
           "id": "art-6946277998ad",
           "showId": "sbs-hindi",
           "showName": "SBS Hindi",
@@ -19554,30 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261203130507_900921-hindi-f42c0105-b392-48dc-8a08-7d0eb056a46d.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-351b-dc19-a1ff-3d7b45750000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261203130510_401526-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/adhd-and-autism-diagnoses-surge-among-multicultural-youth-whats-driving-the-rise/1qzjyeso1"
-        },
-        {
-          "id": "art-ceeb9bb945be",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "What Victoria's new government is promising in its first 100 days and beyond",
-          "description": "From tougher bail laws to three taxes set to go before Christmas, Premier Jess Wilson's Coalition has a long to-do list. Listen to this podcast to find out what's due first, what comes later, and which promise has drawn the strongest opposition. #sbsaudiopodcast",
-          "pubDate": "2026-12-03T00:09:00.000Z",
-          "duration": 432,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261203110912_686406-hindi-3b4d190b-e793-428c-8a8c-59e655a4cb99.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-34b8-d76c-abe2-75b987860000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261203110916_382889-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/what-victorias-new-government-is-promising-in-its-first-100-days-and-beyond/ucv0vn1dg"
-        },
-        {
-          "id": "art-ca7bf8dfca9c",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "'Outstanding leader': Liberal's Roshena Campbell hails Jess Wilson after election win",
-          "description": "In this podcast, we speak to Roshena Campbell, the Liberal Party’s Upper House candidate for the Western Metropolitan Region, about the party’s election campaign and its path to victory. She praises the newly-elected Premier Jess Wilson’s leadership style and highlights how the party’s grassroots approach, getting out into the community, meeting voters and listening to their concerns, helped shape its campaign and co",
-          "pubDate": "2026-12-02T06:21:00.000Z",
-          "duration": 696,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261202172147_483281-hindi-e7bfc33d-21f8-4f7c-8a74-2982a67e34b1.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-3542-de3e-a7eb-f54269a60000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261211114114_285576-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/liberals-roshena-campbell-hails-jess-wilson-as-an-outstanding-leader/hjtw4en0q"
         }
       ]
     },
@@ -20483,6 +20483,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the japanese-speaking community.",
       "episodes": [
         {
+          "id": "art-3659f24fd3f3",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "Redfern: Aboriginal Activism, Community and Self-determination - レッドファーン：アボリジナルの権利運動、コミュニティ、自決への歩み",
+          "description": "Redfern is one of Sydney’s best-known neighbourhoods. But for Aboriginal people, its significance reaches far beyond its streets. Redfern has historically been a centre of Aboriginal community, activism and self-determination. So how did Redfern become such an important place, and why does it continue to matter today? - シドニー南部にあるレッドファーンは、市内でもよく知られた地域のひとつです。しかしアボリジナルの人々にとってレッドファーンは単なるサバーブではありません。レッドファーンは長年、コミュニティの拠点であ",
+          "pubDate": "2026-12-13T07:00:00.000Z",
+          "duration": 750,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261213180151_418259-japanese-08eddd32-1206-401e-95bf-0a5853f0276c.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-62b3-df6a-a9fe-7fff16be0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261213180153_341922-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/redfern-aboriginal-activism-community-and-self-determination/7t3lm54jc"
+        },
+        {
+          "id": "art-32eb17279a73",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "Toshinori Sakamoto of Wadaiko Rindo marks 30 years of sharing wadaiko in Australia - オーストラリアで和太鼓を伝えて30年、和太鼓りんどう・坂本敏範",
+          "description": "Wadaiko Rindo, a Melbourne-based taiko drumming group, is celebrating its 30th anniversary this year. With a branch now established in Sydney, the group continues to share the art of taiko across Australia through performances and workshops. To mark this milestone, we're revisiting our 2020 interview with Toshinori Sakamoto, founder and director of Wadaiko Rindo. - メルボルンを拠点とする和太鼓グループ、和太鼓りんどうが今年30周年を迎えました。現在はシドニーにも支部を",
+          "pubDate": "2026-12-13T06:00:00.000Z",
+          "duration": 781,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261213170027_904856-japanese-ed59afeb-7ec2-4c8d-b8d3-28d4a10e1d54.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-645a-dd0d-afbe-74ffb82e0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261213170029_858211-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/toshinori-sakamoto-of-wadaiko-rindo-marks-30-years-of-sharing-wadaiko-in-australia/b2gc4nkbg"
+        },
+        {
           "id": "art-0da64ce58d02",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
@@ -20889,30 +20913,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261202160048_674215-japanese-44d64ce1-8233-4ade-bd12-2e014329e524.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-337c-d80b-a7b2-3ffdfeb80000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261202160050_887794-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/tokyo-mart-turns-50-a-december-tradition-in-sydney/pj8w3k3ou"
-        },
-        {
-          "id": "art-54f1dbf45d2b",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "This Queensland region was named an International City of Peace. We went there to find out why - SBS Examines: クイーンズランド州の「国際平和都市」を訪れる",
-          "description": "Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - クイーンズランド州南部トゥーンバ（Toowoomba）。昨年、米国の非営利団体から「国際平和都市」に認定されました。住民たちは SBS Examines に対し、調和と結束を保つための努力は続いていると語ります。 #sbsaudiopodcast #SBSExamines - SBSの日本語放送は火木金の午後１時からSBS3で生放送！火木土の夜10時からはおやすみ前にSBS1で再放送が聞けます。SBS日本語放送ポッドキャストから過去のストーリーを聞くこともできます。無料でダウンロードできるSBS Audio Appもどうぞ。SBS 日本語放",
-          "pubDate": "2026-12-02T03:00:00.000Z",
-          "duration": 694,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-japanese/20261202140017_986236-japanese-4056101d-3af7-4238-a728-62c436f5e7c0.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-2a94-d298-afe3-2afc49e70000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-japanese/20261202140020_335805-japanese-1.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/toowoomba-queensland-international-city-of-peace/drytgdxzq"
-        },
-        {
-          "id": "art-d8257c59628d",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "From Japan's Coast Guard Officer to cleaning business owner: Ryo’s working holiday journey - 海上保安官から起業家へ、ワーホリでクリーニング事業を立ち上げたリョーさん",
-          "description": "After spending five years working as a Coast Guard officer in Japan before moving to Australia on a working holiday visa, with a clear goal of starting a cleaning business in Australia. - ブリスベンを拠点に活動するリョーさんは、来豪前、日本で5年間にわたり海上保安官として勤務していました。なぜ安定した公務員の仕事を離れ、クリーニングビジネスへの挑戦を決意したのでしょうか。そして、なぜその舞台にオーストラリアを選んだのでしょうか。 Listen to SBS Japanese Audio on Tue, Thu and Fri from 1pm on SBS 3. Replays from 10pm on Tue, Thu and Sat on ",
-          "pubDate": "2026-12-01T08:00:00.000Z",
-          "duration": 1022,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261201190120_633392-japanese-a5791c0a-4ba0-465f-ac63-47f8bfa679c9.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-29d7-d76c-abe2-7dffdb870000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261201202247_576346-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/from-coast-guard-officer-to-cleaning-entrepreneur-ryos-working-holiday-journey/b6ahjrveg"
         }
       ]
     },
@@ -22263,18 +22263,6 @@
       "description": "Independent SBS Audio news and stories from Australia and the korean-speaking community.",
       "episodes": [
         {
-          "id": "art-624e870753c4",
-          "showId": "sbs-korean",
-          "showName": "SBS Korean",
-          "title": "컬처인: 연말 인사도 이모지로?...작은 그림이 바꾼 소통의 세계",
-          "description": "하트와 웃는 얼굴, 크리스마스 트리까지. 이제는 문자보다 이모지로 마음을 전하는 시대가 됐습니다. 작은 그림 문자는 어떻게 전 세계인의 공통 언어가 됐을까요? 이모지의 탄생과 확산 과정부터 세대와 문화에 따라 달라지는 의미, 그리고 연말 인사에 담긴 작은 그림의 역할까지 살펴봅니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
-          "pubDate": "2026-12-13T04:32:00.000Z",
-          "duration": 614,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/culturtainment/20261213153228_710894-korean-24a4718b-3847-497b-80e5-21be071b988a.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-33ef-d4d6-a5bb-f3fff8af0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261213153230_940271-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
-          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/emoji-changing-the-way-we-communicate/sffn6b4lz"
-        },
-        {
           "id": "art-43db7cf059ac",
           "showId": "sbs-korean",
           "showName": "SBS Korean",
@@ -22283,7 +22271,7 @@
           "pubDate": "2026-12-13T04:01:00.000Z",
           "duration": 614,
           "audioUrl": "https://sbs-podcast.streamguys1.com/culturtainment/20261213150216_253344-korean-24a4718b-3847-497b-80e5-21be071b988a.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-66fd-ddca-a5ae-feff96b20000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261213150218_794572-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261213172300_767071-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/emoji-the-small-pictures-changing-how-we-communicate/3atxjo0p2"
         },
         {
@@ -22693,6 +22681,18 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261207100201_296757-korean-ae507f0a-a5e1-445c-98dc-ed61073953e8.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-4d5a-d208-abfa-df7ad8080000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261207100635_423093-sbs-podcasts-sbskorean-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/audio-news-0712/k0bl2de42"
+        },
+        {
+          "id": "art-cbd3fa859980",
+          "showId": "sbs-korean",
+          "showName": "SBS Korean",
+          "title": "컬처인: 호주 점심의 반전...고기 뺀 한 끼가 건강·환경·지갑 지킨다",
+          "description": "최근 호주에서 발표된 보고서에 따르면, 점심 한 끼만 식물성 식단으로 바꿔도 건강 증진과 환경 보호는 물론 가계 식비까지 크게 줄일 수 있는 것으로 나타났습니다. 육류 중심의 전통적인 호주 점심 식탁에 불고 있는 새로운 변화의 바람을 짚어봅니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
+          "pubDate": "2026-12-06T04:00:00.000Z",
+          "duration": 607,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/culturtainment/20261206162744_279111-korean-63c08238-8cdf-43b9-86dd-093b58d6c9d6.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-33a9-d76c-abe2-77b9cd350000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261206162938_530032-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
+          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/australia-plant-based-lunch-health-cost-benefits/5hqmwlef7"
         }
       ]
     },
@@ -25378,6 +25378,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-86f4789ee443",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "Bonus Practice: #125 Returning or exchanging an item (Med) - 【SBS学英语】第125集附加版：退换商品的英语对话",
+          "description": "Practise speaking the dialogue from episode #125 Returning or exchanging an item. - 通过本期播客，跟着第125集《退换商品 如何用英语表达？》一起开口练练对话吧！ Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish",
+          "pubDate": "2026-12-13T07:00:00.000Z",
+          "duration": 236,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-xue-ying-yu/20261213180117_748378-mandarin-912fa524-0adb-42a9-a42f-7c2ccf72f91f.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-5f34-d7bd-a9e3-ff3c4d640000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-xue-ying-yu/20261213180119_764931-learn-english-in-mandarin-3000-x-3000.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/bonus-practice-125-returning-or-exchanging-an-item/hquw1lkhu"
+        },
+        {
           "id": "art-1a11a807ea39",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25796,18 +25808,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/mandarin-news-flash/20261209083941_309177-mandarin-cf45aefc-0bfa-4f7c-a516-acbfc65f0bde.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-5792-dec4-adee-5f9e50360000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/mandarin-news-flash/20261209083946_247301-sbs-podcasts-mandarin-news-flash-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/mandarin-09122026-morning-news/nulhfd226"
-        },
-        {
-          "id": "art-456c7e758dae",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "After Bondi: How the tragedy brought out the best of Australia - SBS Examines：邦迪恐袭一周年 这场悲剧如何激发出澳大利亚社会最美好的一面？",
-          "description": "From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 从食品援助到为儿童提供创伤知情支持，在邦迪恐怖袭击事件发生后的一年里，澳大利亚各地的社区团结起来，互相扶持。（点击上方收听音频） #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbsexamines #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
-          "pubDate": "2026-12-08T20:48:00.000Z",
-          "duration": 602,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-mandarin/20261209074906_220021-mandarin-accac2b3-8dae-401b-9f30-832e508a876d.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-5763-de8e-a3ea-5777cdbd0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-mandarin/20261209074909_406544-sbs-podcasts-sbs-examines-mandarin-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/bsbick3m5"
         }
       ]
     },
@@ -26268,6 +26268,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the nepali-speaking community.",
       "episodes": [
         {
+          "id": "art-610c4db4c4c5",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "NSW cities and Canberra to swelter with hot weather forecasted: Monday, 14 December weather update - न्युकासलमा ४०, सिड्नीमा ३७ र वलङगङमा ३८: सोमवार, १४ डिसेम्बरको मौसम",
+          "description": "Weather update for major cities across Australia in Nepali. This update features tomorrow’s forecast for the following cities: Broome, Perth, Adelaide, Melbourne, Hobart, Albury-Wodonga, Canberra, Wollongong, Sydney, Newcastle, Brisbane, Townsville, Cairns, Darwin and Alice Springs. - अस्ट्रेलियाका १५ मुख्य शहरहरूमा भोलि मौसम कस्तो होला? यस अपडेटमा निम्न स्थानको मौसमी पूर्वानुमान समावेश छ: ब्रूम, पर्थ, एडिलेड, मेलबर्",
+          "pubDate": "2026-12-13T05:45:00.000Z",
+          "duration": 157,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261213164528_941306-nepali-weatherupdateformon-remote-141226-mixdown.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-6281-d208-abb6-e2c76ff30000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261213164531_813684-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-141226/czjoyl4wv"
+        },
+        {
           "id": "art-e0905b720f33",
           "showId": "sbs-nepali",
           "showName": "SBS Nepali",
@@ -26686,18 +26698,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261203135144_354949-nepali-760cc33c-baf5-4944-b5ee-04d3264486f8.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-398a-de3e-a7eb-fd8aaf600000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261203183003_187138-sbs-podcasts-sbsnepali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-rising-mortgage-pressure-031226/gjrpcdzk0"
-        },
-        {
-          "id": "art-a0bdc0995a79",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "Will the economy give Australians the Christmas they want? - ब्ल्याक फ्राइडेमा थुप्रो खर्च गरियो, अब क्रिसमससम्म खल्ती नै रित्तिने हो त?",
-          "description": "Nearly three in four Australians say they'll spend the same or more this Christmas, yet new figures from the Bureau of Statistics shows consumer confidence is gloomy. In the lead up to Christmas and going into next year, what can we expect? - करिब चारमध्ये तीन अस्ट्रेलियनले यस वर्षको क्रिसमसमा अघिल्ला वर्षसरह वा त्योभन्दा बढी खर्च गर्ने बताएका छन्। तर, अस्ट्रेलियन ब्युरो अफ स्टाटिस्टिक्सको नयाँ तथ्याङ्कले ‘कन्जुमर कन",
-          "pubDate": "2026-12-03T00:30:00.000Z",
-          "duration": 409,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261203113116_790512-nepali-031226-economyexplainer-rnf-pod-sbs-id-34467103.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-38a2-d76c-abe2-7dbbee4e0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261203113119_679688-sbs-podcasts-sbsnepali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-economyexplainer-031226/q9nskscpv"
         }
       ]
     },
@@ -34723,6 +34723,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the tigrinya-speaking community.",
       "episodes": [
         {
+          "id": "art-c5c5d688ce0a",
+          "showId": "sbs-tigrinya",
+          "showName": "SBS Tigrinya",
+          "title": "ኣዛረብቲ ፍጻመታት ናይ’ዚ ቕነ: (SBS ትግርኛ)",
+          "description": "ሰላም ክቡራት ሰማዕቲ። ናብ ‘ኣዛረብቲ ፍጻመታት ናይ’ዚ ቕነ’ እንቋዕ ብደሓን መጻእኩም። ኣብዚ መደብና፡ ኣብ ዝተፈላለዩ ኩርናዓት ዓለም ካብ ዝተኸስቱ ኣዛረብቲ ፍጻመታት፡ ገለ መሪጽና ክነቕርብ ኢና። ካብቲ ዝተፈጸመ ሓሊፍና፡ ድሕረ ባይታን ሳዕቤናትን ናይቶም ፍጻመታት ክንድህስስ ኢና። ብሪጣንያ ንኤርትራውያን ናይ ምብጻሕ ቪዛ ምሃብ ኣጊዳ። እዚ ውሳነ’ዚ ኣብ ልዕሊ መንግስቲ ኤርትራ ዝዓለመ ድዩ፡ ወይስ ብቐጥታ ንዜጋታት ዝጸሉ፧ ኣብ ሱዳን፡ ተራ ግዳማውያን ሓይልታት ኣብቲ ኲናት፡ ኣብ ኣህጉራዊ መድረኽ ከም ብሓድሽ ኣዛራቢ ኮይኑ ኣሎ። ኣብ ኣውስትራልያ ድማ፡ ተኸታተልቲ መጥቃዕትታት ሳይበር፡ ውሕስነት ውልቃዊ ሓበሬታ ዜጋታት ኣብ ሕቶ ኣእትዮምዎ ኣለዉ። #sbsa",
+          "pubDate": "2026-12-13T06:08:00.000Z",
+          "duration": 490,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261213170845_921662-tigrinya-13122026-weekly-neews-wrap.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a2-6dfe-ddca-a5ae-fffe96260000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261213170848_615674-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/weekly-news-wrap/1wbv0ss6o"
+        },
+        {
           "id": "art-8cba64e0b5ec",
           "showId": "sbs-tigrinya",
           "showName": "SBS Tigrinya",
@@ -35141,18 +35153,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261119182817_122424-tigrinya-19112026-full-program-podcast-sbs-tigrinya.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a1-f191-d826-a1bd-fbd544380000&dur_cat=4",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261119182822_131559-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/sbs-tigrinya-full-podcast-19112026/izp3u1vm2"
-        },
-        {
-          "id": "art-a5b14b5e71ea",
-          "showId": "sbs-tigrinya",
-          "showName": "SBS Tigrinya",
-          "title": "ቀዳማይ ሚኒስተር ኣውስትራልያ ምስ ፕረዚደንት ፑቲን ከይሰኣል ምሕጽንታ ቀሪቡሉ እንተነበረ'ኳ ንክብሪ ኣአንጋዲት ሃገር'የ ፈጺመዮ ይብል",
-          "description": "ንሎሚ ዝተዳለወ ዜና ኤስቢኤስ ትግርኛ (ኣርእስታቱ)፡ * ልዑል ትጽቢት ዝተገብረሉ ስሉሳዊ ርክብ ሺ ጂንፒንግ፡ ዶናልድ ትራምፕን ቭላድሚር ፑቲንን ኣብ’ቲ ኣብ ሸንዘን ዝካየድ ዋዕላ ኤፔክ ይካየድ፡ * ቀዳማይ ሚኒስተር ኣውስትራልያ ኣንቶኒ ኣልባነዚ ኣብ መኽፈቲ ዋዕላ ኤፔክ ሩስያዊ ቭላድሚር ፑቲን ኣብ ዝነበሮ ናይ ሓባር ስእሊ ተረኪቡ። * መዝገበ ቃላት ካምብሪጅ፡ ኣርቲፊሻል ኢንተለጀንስ እናወሰኸ ኣብ ዝኸደሉ ዘሎ እዋን፡ ዓመታዊ ቃል 2026 ክከውን ዝመረጾ ‘Human’ ዝብል ቃል ምዃኑ ኣፍሊጡ #sbsaudiopodcast",
-          "pubDate": "2026-11-19T06:20:00.000Z",
-          "duration": 480,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261119172048_926075-tigrinya-19112026-daily-news-sbs-tigrinya.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a1-f164-dc44-a5f3-f16ea5a10000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261119172051_912039-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/sbs-tigrinya-daily-news-19112026/ks0yi6trd"
         }
       ]
     },
@@ -36509,9 +36509,9 @@
           "title": "Khi cả Bắc Kinh lẫn Moscow đều chào đón: Bắc Hàn đang bước vào chu kỳ mới hay chỉ đón cơn gió thuận tạm thời?",
           "description": "Từng bị cô lập bởi các lệnh trừng phạt quốc tế, Triều Tiên đang khép lại năm 2026 với vị thế chiến lược khác biệt. Được Nga hỗ trợ về kinh tế và quân sự, đồng thời được Trung Quốc trải thảm đỏ đón tiếp, nhà lãnh đạo Kim Jong Un dường như đang nắm trong tay nhiều lợi thế chưa từng có. Nhưng liệu đây là khởi đầu của một chu kỳ phát triển mới, hay chỉ là thời cơ ngắn ngủi nhờ những biến động địa chính trị? #sbsaudiopodc",
           "pubDate": "2026-12-13T02:27:00.000Z",
-          "duration": 1366,
+          "duration": 1380,
           "audioUrl": "https://sbs-podcast.streamguys1.com/a-chau-ngay-nay/20261213132801_632373-vietnamese-at131226-podam-final.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-6d33-dd0d-afbe-7dbf6d3a0000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/a-chau-ngay-nay/20261213132805_933532-sbs-vietnamese-a-chau-ngay-nay-3000x3000px-v3.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/a-chau-ngay-nay/20261213170236_635410-sbs-vietnamese-a-chau-ngay-nay-3000x3000px-v3.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/khi-ca-bac-kinh-lan-moscow-%C4%91eu-chao-%C4%91on-bac-han-%C4%91ang-buoc-vao-chu-ky-moi-hay-chi-%C4%91on-con-gio-thuan-tam-thoi/9w5h8esws"
         },
         {
@@ -49159,11 +49159,11 @@
           "id": "art-15b30c3bf61d",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "AI Safety Researcher Nate Soares: Why Superintelligence Could End Humanity",
+          "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
           "description": "What if humanity has less than 18 months before an uncontrollable intelligence renders our species obsolete? In this urgent conversation, Nate Soares exposes the realities of AI extinction risk and superintelligence, revealing why the reckless race to build godlike machines could end humanity and the exact steps we must take to stop it. Nate Soares is a former Google and Microsoft engineer and a pioneering AI safety ",
           "pubDate": "2026-11-30T06:00:00.000Z",
           "duration": 7396,
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8ATTNEJNH9PEBAS9ZJASH81.mp3?fcv=f9clqpt74k9rw1cxeaa3s6vo",
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8ATTNEJNH9PEBAS9ZJASH81.mp3",
           "imageUrl": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M8AV064BC4YXC2QM17RF9KJC/nate_soares.ep_cover.jpg",
           "link": ""
         },
@@ -98506,6 +98506,18 @@
       "description": "Full-cast horror fiction and original scary stories.",
       "episodes": [
         {
+          "id": "art-9dd721758270",
+          "showId": "nosleep",
+          "showName": "The NoSleep Podcast",
+          "title": "S25 Ep16: NoSleep Podcast S25E16",
+          "description": "It's Episode 16 of Season 25. The frequency of fear brings you tales about perilous perception. \" The Hollow One \" by Jye Sorensen (Story starts around 00:03:35) TRIGGER WARNING! Produced by Phil Michalski Cast: Narrator - Mike DelGaudio, Crase - Graham Rowat, Boban - Jesse Cornett, Layna - Nikolle Doolin, Luca - Jeff Clement, Torn - Atticus Jackson, Elda - Nichole Goodnight \" The Color of Happiness \" by Stephanie Sm",
+          "pubDate": "2026-12-13T05:00:00.000Z",
+          "duration": 5040,
+          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991844.mp3?modified=1797082163&sid=5101646&source=rss",
+          "imageUrl": "https://audioboom.com/i/43994531.jpg",
+          "link": "https://audioboom.com/posts/8991844"
+        },
+        {
           "id": "art-a820e2e8bbce",
           "showId": "nosleep",
           "showName": "The NoSleep Podcast",
@@ -98924,18 +98936,6 @@
           "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8887054.mp3?modified=1779858502&sid=5101646&source=rss",
           "imageUrl": "https://audioboom.com/i/43581961.jpg",
           "link": "https://audioboom.com/posts/8887054"
-        },
-        {
-          "id": "art-20d6c2850d0e",
-          "showId": "nosleep",
-          "showName": "The NoSleep Podcast",
-          "title": "S24 Ep10: NoSleep Podcast S24E10",
-          "description": "It's Episode 10 of Season 24. Enter the dark waters of the Cape Fear River as we present tales about fledgling fears. \"Phobia\" by John Beardify (Story starts around 00:03:45) TRIGGER WARNING! Produced by Claudius Moore Cast: Brady - Atticus Jackson, Dr. Oberon - Peter Lewis, Aunt Kelly - Danielle McRae, Father - Graham Rowat \"Beacons\" by Beth Carpenter (Story starts around 00:46:10) TRIGGER WARNING! Produced by Phil ",
-          "pubDate": "2026-04-05T04:30:00.000Z",
-          "duration": 4387,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8883140.mp3?modified=1779253701&sid=5101646&source=rss",
-          "imageUrl": "https://audioboom.com/i/43565788.jpg",
-          "link": "https://audioboom.com/posts/8883140"
         }
       ]
     },
@@ -101619,440 +101619,7 @@
       "feedUrl": "https://audioboom.com/channels/4322549.rss",
       "site": "https://astonishinglegends.com",
       "description": "Paranormal mysteries, legends and high-strangeness investigations.",
-      "episodes": [
-        {
-          "id": "art-5e508d5db40c",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "341: The Star of Bethlehem",
-          "description": "For centuries, the Star of Bethlehem has been one of history's most enduring celestial mysteries. Was it a comet, a divine sign, or something even stranger? Ancient Chinese astronomers recorded a mysterious object in the sky around the time of Jesus's birth, while medieval accounts describe kings who witnessed a star descend to Earth. Now, a new scientific theory may offer an explanation. In our first holiday episode",
-          "pubDate": "2026-12-13T02:00:00.000Z",
-          "duration": 7751,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8992070.mp3?modified=1797117628&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43995293.png",
-          "link": "https://audioboom.com/posts/8992070"
-        },
-        {
-          "id": "art-35e786ce53ea",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep44: The Girl...I see the Girl",
-          "description": "In tonight’s dead letter, longtime listener James Koppert, a paranormal investigator and host of the Fortean News Podcast, sends us his son Charlie’s story from his family’s home on the North Yorkshire coast. As a little boy, Charlie would always run whenever he had to go upstairs to use the bathroom in their house, and he even kept doing it when his dad asked him to stop because he was waking up his little sister. W",
-          "pubDate": "2026-12-08T21:00:00.000Z",
-          "duration": 2776,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8989390.mp3?modified=1796602212&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8989390"
-        },
-        {
-          "id": "art-750e1ed1a245",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "340: The Lost Treasure of Victorio Peak Part 2",
-          "description": "In the early 1960s, treasure hunter W. C. Jameson received a startling invitation from Ova Noss, widow of the man who claimed to have discovered a fortune inside New Mexico's Victorio Peak. Convinced the U.S. Army was secretly excavating the mountain, she sent Jameson to investigate. What he claimed to witness under cover of darkness raised even more questions about the treasure's fate. In part 2, we investigate the ",
-          "pubDate": "2026-11-22T03:22:43.000Z",
-          "duration": 9736,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8979877.mp3?modified=1795318031&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8979877"
-        },
-        {
-          "id": "art-c284f4246d34",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep43: I Wanna Be Around",
-          "description": "In tonight's dead letter, our listener Todd takes us back to the mid-'90s and the tiny apartment he shared with his wife. His grandfather, a man who’d got him into the big bands and jazz singers of the '40s and '50s, had passed three weeks earlier, and Todd had just brought home a shoebox of his CDs. He put one on, turned to walk to the couch, and quickly found out he wasn’t as alone as he thought he was. Relevant Pr",
-          "pubDate": "2026-11-17T21:00:00.000Z",
-          "duration": 1840,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8978119.mp3?modified=1794947006&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8978119"
-        },
-        {
-          "id": "art-6aa545f303f9",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "339: The Lost Treasure of Victorio Peak Part 1",
-          "description": "In 1937, a New Mexico man known as Doc Noss claimed to have discovered a hidden chamber deep inside a mountain, filled with gold bars, treasure chests, and precious gems. What followed was a decades-long mystery involving a suspicious death, government intervention, and a fortune that seemingly vanished. Join us for part 1 as we begin to investigate the legendary Treasure of Victorio Peak, one of America’s most endur",
-          "pubDate": "2026-11-15T20:00:00.000Z",
-          "duration": 6567,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8977104.mp3?modified=1794759064&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8977104"
-        },
-        {
-          "id": "art-f522e540f458",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep42: Beneath the Haunted Dorm",
-          "description": "In tonight's dead letter, we're back in Athens, Ohio, with our listener Evan, who was a sophomore engineering student at Ohio University around 2015. He was thrilled to get room 328 in Wilson Hall, directly below room 428, the \"haunted room\" we asked about at the end of Dead Letter Office episode 52. He thought bunking below that haunted room would be fun. Maybe it was, but there was a price to pay. Relevant Prior Ep",
-          "pubDate": "2026-11-12T01:48:49.000Z",
-          "duration": 2980,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8976175.mp3?modified=1794448224&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8976175"
-        },
-        {
-          "id": "art-9b6eb3a5e72c",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep41: The Dog Saw it First",
-          "description": "In tonight's dead letter, Patrick writes to us from Northcote, a suburb on the north side of Melbourne, Australia, where his son James, thirteen at the time, took Cookie, the family's Boston terrier, out before dawn one morning in the autumn of 2024, through a reserve that used to be part of a golf course. Cookie never barks at anyone, but at the top of the hill, beside a stand of gum trees, he stopped, stared, and s",
-          "pubDate": "2026-11-06T00:42:09.000Z",
-          "duration": 1857,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8973925.mp3?modified=1793925793&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8973925"
-        },
-        {
-          "id": "art-a0a698a683ca",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep40: The Visitor in Clothier Hall",
-          "description": "In tonight's dead letter, Keith takes us back to the spring of 1997, when he was a freshman at Rutgers living on the third floor of Clothier Hall, a brick dorm in downtown New Brunswick, New Jersey. Early one Saturday morning, with the first light coming in around the curtain, he opened his eyes and someone was sitting on the floor against his roommate's bed, six feet away, in a room he had locked the night before. S",
-          "pubDate": "2026-10-28T02:42:53.000Z",
-          "duration": 2085,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8970087.mp3?modified=1793155432&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8970087"
-        },
-        {
-          "id": "art-18b86071dcf6",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Your True Halloween Stories IV Part 3",
-          "description": "We're back, and this time we’re lucky enough to have paranormal investigator, researcher and author Michelle Belanger join us to help answer the question connecting this week's stories: does this phenomenon have a name? At a Southern California shopping mall, Amy gets in line for food when two young women behind her suddenly fill her with an intense feeling of dread. In Los Angeles, Zee picks up two young women from ",
-          "pubDate": "2026-10-25T02:00:00.000Z",
-          "duration": 8817,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8968815.mp3?modified=1793062037&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43128929.png",
-          "link": "https://audioboom.com/posts/8968815"
-        },
-        {
-          "id": "art-f63888dd9e68",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep39: Above the Top Floor",
-          "description": "In tonight's dead letter, we're in Cluj-Napoca, Transylvania in the 1990s, a few years after the revolution, where our listener Nadina, six at the time, had the run of a Soviet-era apartment block with her older sister and their best friend while their nanny visited a friend upstairs. They climbed past the last floor of apartments to the metal door at the top, and before anyone could touch it, something huge, aggress",
-          "pubDate": "2026-10-20T23:05:57.000Z",
-          "duration": 2565,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8967228.mp3?modified=1792537633&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8967228"
-        },
-        {
-          "id": "art-17b7c70e9e28",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Your True Halloween Stories IV Part 2",
-          "description": "Our Halloween tradition continues with three more listeners sharing encounters they still can’t explain. At a church summer camp in the mountains above Southern California, Ray and two fellow counselors spot a girl standing alone in the parking lot after lights-out. She silently returns to the bunkhouse when they call to her… but that won’t be the last time they see her. In San Luis Obispo, Brian and his wife move in",
-          "pubDate": "2026-10-18T02:00:00.000Z",
-          "duration": 7758,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8966042.mp3?modified=1793062057&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43128929.png",
-          "link": "https://audioboom.com/posts/8966042"
-        },
-        {
-          "id": "art-3d2fa5ddcd27",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep38: Hello, James.",
-          "description": "In tonight's dead letter, our listener TM was the office manager at a Catholic parish in the upper Mississippi river area, and part of her job was digitizing the cemetery's paper records, so she'd walk the rows with a camera, say hello to everyone, and tell them what she was there to do. One marker sat outside the cemetery’s plot map entirely: a boy who drowned in the river in 1936, with fresh flowers by his stone an",
-          "pubDate": "2026-10-13T20:00:00.000Z",
-          "duration": 3044,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8962605.mp3?modified=1791562133&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8962605"
-        },
-        {
-          "id": "art-50d767157462",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Your True Halloween Stories IV Part 1",
-          "description": "Once more, our favorite Halloween tradition rises from the grave, as three listeners join us to personally share encounters they still can’t explain. In the North of England, district nurse Luke and a trainee see someone inside the home of a patient who lives alone. In Idaho Falls, Krystina tells us about small dark figures lurking at the edge of a woman’s vision and their attempt to get answers. Then, Jennifer takes",
-          "pubDate": "2026-10-11T02:00:00.000Z",
-          "duration": 11074,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8962946.mp3?modified=1793062138&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43128929.png",
-          "link": "https://audioboom.com/posts/8962946"
-        },
-        {
-          "id": "art-4dc0abc46f41",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep37: The Old Man on the Gravestone",
-          "description": "In tonight's dead letter, Corey takes us back to Omaha, Nebraska in the year 2000, when he was the overnight host on a Top 40 station and a call-in topic about haunted places kept circling back to one private family cemetery. He sent a carload of listeners out there on a Friday night to report back live on the air. A few days later his boss got a phone call from the cemetery's caretakers. And, to paraphrase a Datelin",
-          "pubDate": "2026-10-06T20:00:00.000Z",
-          "duration": 3105,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8960180.mp3?modified=1791078047&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8960180"
-        },
-        {
-          "id": "art-2cf70def855f",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "A Tale of Ghost Ships Three!",
-          "description": "In 1933, a Scottish botanist watched a seemingly abandoned steamship drift past the Alaskan coast on an ice floe. It appeared upside down in a strange mirage, with no crew and no one at the wheel. This ship was the Baychimo, which was abandoned two years earlier, but refused to disappear. Having repeatedly resurfaced across the Arctic, it earning a reputation as one of history’s great ghost ships. In this episode, we",
-          "pubDate": "2026-09-27T02:15:00.000Z",
-          "duration": 8219,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8957540.mp3?modified=1790473942&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8957540"
-        },
-        {
-          "id": "art-382c0adc9b8f",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep36: The Mimic",
-          "description": "In tonight's dead letter, our listener Ed and his wife are newlyweds, sharing the apartment he's lived in for about two years in Clay Center, Nebraska. One morning in early 2020, he hits snooze on his alarm and sees a figure walking out of their bedroom, silhouetted by the living room lights he'd set on a timer, and it looks just like his wife, but it’s not. Relevant Prior Episodes Ep 26: Shadow People Astonishing Le",
-          "pubDate": "2026-09-22T20:00:00.000Z",
-          "duration": 1927,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8954743.mp3?modified=1789870813&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8954743"
-        },
-        {
-          "id": "art-af3b859b5015",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep35: The Benevolent Warning",
-          "description": "In tonight's dead letter, our listener named Mark is driving through western Michigan at two in the morning in 1978, working off a paper map and handwritten directions to a house he's never been to. He comes up a hill and into a curve on US 131, and there are four people standing in his lane. Two of them are waving him over to the right, and the other two have their arms raised above their heads in an X. Had they not",
-          "pubDate": "2026-09-15T20:52:27.000Z",
-          "duration": 2431,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8953145.mp3?modified=1789505609&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8953145"
-        },
-        {
-          "id": "art-1fdf0cf95306",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep34: The Lady in the Rocking Chair",
-          "description": "In tonight's dead letter, listener Mothmaiden remembers a time when she was four years old and an only child in a neighborhood with no other kids, and she had an imaginary friend named Cindy Cora who looked exactly like Betty Rubble from The Flintstones. Then on a sunny afternoon, in her own bedroom with the light coming through the window, she saw an elderly woman with white and gray hair piled high on her head, sit",
-          "pubDate": "2026-09-08T20:00:00.000Z",
-          "duration": 2815,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8949175.mp3?modified=1788567372&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8949175"
-        },
-        {
-          "id": "art-d0db43c51cb7",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Special: Richard Hatem's Light in the Dark Tour 2026",
-          "description": "Hey folks! We're gearing up to go to the Wet Hot Bad Magic Summercamp next week but after that we're back on our regular schedule! In the meanwhile here's a chat Scott and Richard had just a week ago about his new tour which is also CLOSE ABOARD! >>>>>>>>>> A special episode from our friend Richard Hatem. Richard is the screenwriter behind The Mothman Prophecies and a longtime friend of the show, and he hosts Richard",
-          "pubDate": "2026-09-04T00:30:44.000Z",
-          "duration": 3125,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8948765.mp3?modified=1788481914&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43212836/s=1400x1400/el=1/rt=fill.png",
-          "link": "https://audioboom.com/posts/8948765"
-        },
-        {
-          "id": "art-585e3f99e43b",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep33: The Inn at Folck's Mill",
-          "description": "In tonight's dead letter, listener Chris takes us back to the early 2000s, when he was the head brewer at a restaurant on the east side of Cumberland, Maryland, in a building so old it served as a Civil War field hospital. One night after close, he and three coworkers were having a beer in the basement bar when the loudest sound he'd ever heard slammed into the floorboards right above their heads, shaking dust from t",
-          "pubDate": "2026-09-01T20:00:00.000Z",
-          "duration": 3199,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8946927.mp3?modified=1788102688&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8946927"
-        },
-        {
-          "id": "art-b561c71247ef",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Richard Hatem's Light in the Dark Tour 2026!",
-          "description": "Our friend Richard Hatem is taking his Paranormal Bookshelf on the road! The Light in the Dark Tour 2026 is an all new live show playing six cities in seven days, September 13th through 19th, and it winds up at the Mothman Festival in Point Pleasant, West Virginia. Richard and Susan Lambert will be at the festival both days selling Mothman and podcast merch, and on Saturday night, September 19th, he's performing an e",
-          "pubDate": "2026-08-29T19:27:11.000Z",
-          "duration": 127,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8946847.mp3?modified=1788031639&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/43212836/s=1400x1400/el=1/rt=fill.png",
-          "link": "https://audioboom.com/posts/8946847"
-        },
-        {
-          "id": "art-7781bb4f784c",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep32: But We didn't Break the Glass",
-          "description": "In tonight's dead letter, a teenager in rural Arkansas in the late 2000s goes poking around an abandoned schoolhouse and comes home with a mirror she likes the look of. Years later it's hanging in her first Los Angeles apartment, and one evening while she's in the bath she catches the towel on the back of the door swinging wildly but the moment she turns to look, it stops dead. But that’s only part of the story. Rele",
-          "pubDate": "2026-08-25T20:00:00.000Z",
-          "duration": 3142,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8943695.mp3?modified=1787272340&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8943695"
-        },
-        {
-          "id": "art-421a57ebb5a7",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep31: DLO-231: The Kids in the Parking Lot",
-          "description": "In tonight's dead letter, in the summer of 1996, two college kids from New Jersey were road-tripping to Gen Con when they got off I-80 near Lock Haven, Pennsylvania, looking for food and a place to stay. Around 11:30 PM, at a gas station that turned out to be closed for the night, three blonde kids in bathing suits were standing under a light, saying something to them that neither of them could make out. Relevant Pri",
-          "pubDate": "2026-08-20T23:16:21.000Z",
-          "duration": 3550,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8943675.mp3?modified=1787267910&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8943675"
-        },
-        {
-          "id": "art-dd87daeaf8cd",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep30: DLO-230: A Finger Down the spine",
-          "description": "In tonight's dead letter, listener John is nineteen, home from his freshman year and a few shifts into a summer dishwashing job at a grand old house on Michigan's Old Mission Peninsula that has been a restaurant since the 1950s. The staff there blame anything strange in the building on a ghost they call Genevieve, and John doesn't believe in any of that. One warm night he goes upstairs to change out of his kitchen cl",
-          "pubDate": "2026-08-11T23:19:51.000Z",
-          "duration": 3054,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8938664.mp3?modified=1786490497&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8938664"
-        },
-        {
-          "id": "art-8ad10c0ae1af",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Amy Bruni’s Cuisine to Kill For",
-          "description": "In 1673, Rebecca Cornell was found dead beside the hearth in her Rhode Island home. Afterward, her ghost allegedly appeared to accuse someone of murder and her son was tried and hanged. Her story is just one of nearly sixty strange intersections of true crime, hauntings, history, and food collected in Cuisine to Kill For , the new cookbook from veteran paranormal investigator and television personality Amy Bruni. Thi",
-          "pubDate": "2026-08-09T01:00:00.000Z",
-          "duration": 4464,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8937601.mp3?modified=1796620040&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8937601"
-        },
-        {
-          "id": "art-f344227d8a92",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep29: The Boy Who Wanted her Hand",
-          "description": "In tonight's dead letter, listener Mary is on a ghost tour in Key West when the guide stands her group under an old, unmarked movie marquee and asks them what happened there. Before he says another word, Mary smells smoke. The story he tells the group involves a church fire, and more strange events unfold from there. Relevant Prior Episodes Conjuring Philip Part 1 The True Story behind the Conjuring Part 1 Resurrecti",
-          "pubDate": "2026-08-04T20:00:00.000Z",
-          "duration": 2895,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8935541.mp3?modified=1785775333&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8935541"
-        },
-        {
-          "id": "art-bc4728894015",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep28: Milo",
-          "description": "In tonight's dead letter, a truck-riding barn cat named Milo becomes the witness our listener Amy needs to affirm that she’s not seeing and hearing things. The old stone house they occupy seems to have some very strange and unusual visitors. One defying any conventional explanation or even paranormal categorization. Related Astonishing Legends Episodes Dyatlov Pass Part 1 Monsters Among Us Background & Further Readin",
-          "pubDate": "2026-07-28T20:01:09.000Z",
-          "duration": 2636,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8933524.mp3?modified=1785268941&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8933524"
-        },
-        {
-          "id": "art-52e7b6c8d678",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep27: The Light Beneath the Boats",
-          "description": "In tonight's dead letter, Eric, a longtime listener on active duty in the Navy, pulls into Juneau, Alaska for a port call in the summer of 2009 and hikes up the Mount Roberts trail for the view over the harbor. Around eleven in the morning, in full daylight, he watches a perfectly round patch of light — a little bigger than a manhole cover, a shade lighter than the water — glide from boat to boat, slip under the crui",
-          "pubDate": "2026-07-21T20:00:00.000Z",
-          "duration": 3050,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8930018.mp3?modified=1784500268&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8930018"
-        },
-        {
-          "id": "art-3b031f7f4622",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep26: The Ghost with No Nose",
-          "description": "In tonight's dead letter, our listener Kayla takes her two-and-a-half-year-old son to a private family viewing for his great-grandmother and keeps him in a back room so his last memory won't be the casket. All night, unprompted, he pulls relatives into that room to show them a ghost sitting in the corner with an unusual facial feature…or lack of one. As they leave, his mother — who'll tell you straight out she's a sk",
-          "pubDate": "2026-07-14T20:00:00.000Z",
-          "duration": 1909,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8925999.mp3?modified=1783627380&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8925999"
-        },
-        {
-          "id": "art-de1ac05d0e22",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "Chris McKinnell and the Warren Legacy",
-          "description": "Chris McKinnell grew up as the grandson of Ed and Lorraine Warren, surrounded by haunted objects and terrifying investigations that left him afraid of the dark until one unforgettable night changed everything. In this special interview, he shares firsthand stories from inside the Warren family, including the infamous Lee, Massachusetts haunting, and why, after a lifetime chasing the paranormal, he's convinced the ans",
-          "pubDate": "2026-07-12T18:16:13.000Z",
-          "duration": 8542,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8926732.mp3?modified=1794200961&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8926732"
-        },
-        {
-          "id": "art-96773e544274",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep25: Old Man Dayton",
-          "description": "In tonight's dead letter… three families lived in the same old house across the years, none of them knowing each other, and each one wound up sharing the place with the same two ghostly visitors. As kids, our listener Heather and her sister kept seeing a little boy who was never actually there when they looked closer. The adults saw someone different — an old man, solid enough that Heather's stepmother screamed for h",
-          "pubDate": "2026-07-07T20:00:00.000Z",
-          "duration": 2274,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8924221.mp3?modified=1783281453&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8924221"
-        },
-        {
-          "id": "art-a27a9a464625",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep24: Pitched in Blue",
-          "description": "In tonight's dead letter… our listener Daniel moves into a freshly built ranch house in the Salt Lake Valley back in 2011 — a house barely five years old, no tragic past, nothing \"old and storied\" about it. The first odd thing he notices is that every doorknob in the basement is on backwards, rigged to lock someone in from the outside. He's sixteen, he's got the whole basement to himself, and from the very first nigh",
-          "pubDate": "2026-06-30T20:00:00.000Z",
-          "duration": 2524,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8921852.mp3?modified=1782680115&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8921852"
-        },
-        {
-          "id": "art-e62d61dfa95f",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep23: Pop's Cat",
-          "description": "In tonight's dead letter, we head about as far from the Office as you can get — the Hutt Valley near Wellington, New Zealand — for a story from Billy, a working artist who'd call himself a cautious skeptic. His wife was deep into a spiritualist church and her own psychic abilities, and he mostly kept his distance from all of it. Then something started visiting their bed at night, something that felt exactly like a ca",
-          "pubDate": "2026-06-23T20:00:00.000Z",
-          "duration": 2030,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8919071.mp3?modified=1782006141&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8919071"
-        },
-        {
-          "id": "art-af77a679eec1",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep22: The Mechanic and Mr. Machine",
-          "description": "In tonight's dead letter, listener Dean takes us to his grandmother's old Victorian house in a region of Scott’s home state of North Carolina known as the Sandhills. His family has traded strange stories about the family home for generations, from slamming doors in an empty house to a lady in white under the apple tree. He spent years as the family skeptic, right up until he started helping his aunt sort through the ",
-          "pubDate": "2026-06-19T00:47:53.000Z",
-          "duration": 3114,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8918454.mp3?modified=1781830290&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8918454"
-        },
-        {
-          "id": "art-8587721f8f18",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "The Uninvited: The Ripperston Farm Invasion",
-          "description": "In 1977, a remote dairy farm on the cliffs of southwest Wales became the center of one of the strangest and most enduring UFO cases in British history. What began with a glowing object hovering over Ripperston Farm escalated into months of unexplained phenomena: failing electronics, mysterious figures at the windows, silent visitors in a silver car, missing cattle that appeared miles away, and an encounter Pauline Co",
-          "pubDate": "2026-06-14T01:00:00.000Z",
-          "duration": 7793,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8916231.mp3?modified=1791781699&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/37374824.jpg",
-          "link": "https://audioboom.com/posts/8916231"
-        },
-        {
-          "id": "art-0a2651eb54ea",
-          "showId": "astonishing-legends",
-          "showName": "Astonishing Legends",
-          "title": "S2 Ep21: The Emerald Valley",
-          "description": "In tonight's dead letter, Daniel, a self-described skeptic writes in about the one thing he's never been able to explain away. He was a third-grader in northeast Washington in 1985, riding home one evening, when an intense green light blinded him and his mom in their car. For years he figured he'd made it up, or pulled it from some movie. Then it came up years later over lunch with his sister, and he found out he was",
-          "pubDate": "2026-06-09T20:00:00.000Z",
-          "duration": 2720,
-          "audioUrl": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8913595.mp3?modified=1780892434&sid=4322549&source=rss&rssua=Mozilla",
-          "imageUrl": "https://audioboom.com/i/42472353.jpg",
-          "link": "https://audioboom.com/posts/8913595"
-        }
-      ]
+      "episodes": []
     },
     {
       "id": "yah-lah-but",
@@ -103401,6 +102968,18 @@
       "description": "A new idea every weekday from the world’s best TED talks.",
       "episodes": [
         {
+          "id": "art-cfecb79d2470",
+          "showId": "ted-talks-daily",
+          "showName": "TED Talks Daily",
+          "title": "Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human",
+          "description": "If you’re planning on hosting (or attending) a party for the holiday season, you might be feeling the pressure to create the perfect meal to impress your guests. What if you could let go of expectations and embrace the joy of sharing food with others? Phoebe Lapine is a cookbook author and novelist who also writes a newsletter about feeding young kids. Phoebe shares tips and tricks for hosting a memorable dinner part",
+          "pubDate": "2026-12-13T07:00:00.000Z",
+          "duration": 2584,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/1796832276035-5c758565-e7af-4bea-8c6b-61e4b064aeb2.jpeg",
+          "link": "http://ted.com/podcasts"
+        },
+        {
           "id": "art-c24ae72a0c63",
           "showId": "ted-talks-daily",
           "showName": "TED Talks Daily",
@@ -103819,18 +103398,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af5e8e843d8776fbbb21b34/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
           "link": "http://go.ted.com/michaelliebreich"
-        },
-        {
-          "id": "art-2cd2f333ebe2",
-          "showId": "ted-talks-daily",
-          "showName": "TED Talks Daily",
-          "title": "How to repair harm — in relationships and nations | Aria Florant",
-          "description": "Aria Florant cofounded a nonprofit to help accelerate the reparations movement in the US … but less than a year in, her partnership with her own cofounder fell apart. Drawing on what brought the two of them back together — plus lessons from South Africa, Germany and Colombia — she lays out a four-step process for repairing harm between two people or across an entire nation. Most people think reparations are all about",
-          "pubDate": "2026-11-11T16:29:36.000Z",
-          "duration": 1041,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af38974ac84158342c9ed3d/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
-          "link": "http://go.ted.com/ariaflorant"
         }
       ]
     },
@@ -158381,6 +157948,42 @@
       "description": "Everyday practice, Zen teaching and dharma talks in the Suzuki Roshi lineage.",
       "episodes": [
         {
+          "id": "art-c449528a3d82",
+          "showId": "everyday-zen",
+          "showName": "Everyday Zen Podcast",
+          "title": "Kannon Do Sesshin – Talk 3 (2026)",
+          "description": "Norman gives his final talk to the Kannon Do sesshin on December 12, 2026, discussing Chapter 14 of the Diamond Sutra and ritual. He gives an overview of the Shuso Hossenshiki that will conclude Kannon Do’s 43-day practice period. https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.12-Norman-Fischer-Kannondo-sesshin_3_Diamond-Sutra14_ritual_12_12_26.mp3",
+          "pubDate": "2026-12-13T04:43:37.000Z",
+          "duration": 2595,
+          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.11-Norman-Kannondo-sesshin_2_afflictive-emotions-and-Diamond-Sutra-14_12_11_26.mp3",
+          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
+          "link": "https://everydayzen.org/teachings/kannon-do-sesshin-talk-3-2026/"
+        },
+        {
+          "id": "art-d42dd9f93c53",
+          "showId": "everyday-zen",
+          "showName": "Everyday Zen Podcast",
+          "title": "Kannon Do Sesshin – Talk 2 (2026)",
+          "description": "Norman discusses afflictive emotions in his second talk to the Kannon Do sesshin on December 11, 2026 in Mountain View. https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.11-Norman-Kannondo-sesshin_2_afflictive-emotions-and-Diamond-Sutra-14_12_11_26.mp3",
+          "pubDate": "2026-12-13T04:28:49.000Z",
+          "duration": 2595,
+          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.11-Norman-Kannondo-sesshin_2_afflictive-emotions-and-Diamond-Sutra-14_12_11_26.mp3",
+          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
+          "link": "https://everydayzen.org/teachings/kannon-do-sesshin-talk-2-2026/"
+        },
+        {
+          "id": "art-a742bf945479",
+          "showId": "everyday-zen",
+          "showName": "Everyday Zen Podcast",
+          "title": "Kannon Do Sesshin – Talk 1 (2026)",
+          "description": "Norman provides an introduction to the Kannon Do sesshin on December 10, 2026 in Mountain View. https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.10-Kannondo-sesshin-Talk-1.mp3",
+          "pubDate": "2026-12-13T04:15:34.000Z",
+          "duration": 1943,
+          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/12/2026.12.10-Kannondo-sesshin-Talk-1.mp3",
+          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
+          "link": "https://everydayzen.org/teachings/kannon-do-sesshin-talk-1-2026/"
+        },
+        {
           "id": "art-5e07a48b31de",
           "showId": "everyday-zen",
           "showName": "Everyday Zen Podcast",
@@ -158775,42 +158378,6 @@
           "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/06/Seeing-One-Thing-Through-Talk-2.mp3",
           "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
           "link": "https://everydayzen.org/teachings/seeing-one-thing-through-talk-2/"
-        },
-        {
-          "id": "art-01db38facb3b",
-          "showId": "everyday-zen",
-          "showName": "Everyday Zen Podcast",
-          "title": "Seeing One Thing Through – Talk 1",
-          "description": "Norman gives his first talk on “Seeing One Thing Through” based on Sojun Mel Weitsman’s book of the same name. Mel Weitsman was abbot of the Berkeley Zen Center for 55 years. Norman is one of Mel’s dharma heirs. https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/06/Seeing-One-Thing-Through-Talk-1.mp3",
-          "pubDate": "2026-06-06T20:11:07.000Z",
-          "duration": 3248,
-          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/06/Seeing-One-Thing-Through-Talk-1.mp3",
-          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
-          "link": "https://everydayzen.org/teachings/seeing-one-thing-through-talk-1/"
-        },
-        {
-          "id": "art-ba597bfe180f",
-          "showId": "everyday-zen",
-          "showName": "Everyday Zen Podcast",
-          "title": "Awakening of Faith in Mahayana – Talk 14",
-          "description": "Norman gives his fourteenth and last talk on the “Awakening of Faith in the Mahayana” referencing the book “The Awakening of Faith: Attributed to Asvaghosa.” Asvaghosha’s text, translated into Chinese in 500 AD, was written as a comprehensive summary of the essentials of Mahayana Buddhism. We study it as deep background on the principles that animate Suzuki Roshi’s teaching in his book “Becoming Yourself.” We cannot ",
-          "pubDate": "2026-05-28T21:43:04.000Z",
-          "duration": 1635,
-          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/05/Awakening-of-Faith-in-Mahayana-Talk-14.mp3",
-          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
-          "link": "https://everydayzen.org/teachings/awakening-of-faith-in-mahayana-talk-14/"
-        },
-        {
-          "id": "art-f3815de212e6",
-          "showId": "everyday-zen",
-          "showName": "Everyday Zen Podcast",
-          "title": "Awakening of Faith in Mahayana – Talk 13 – Sesshin Villa Maria del Mar – Talk 7",
-          "description": "Norman gives his thirteenth talk on the “Awakening of Faith in the Mahayana” at the 2026 Villa Maria del Mar Sesshin – Talk 7 referencing the book “The Awakening of Faith: Attributed to Asvaghosa.” Asvaghosha’s text, translated into Chinese in 500 AD, was written as a comprehensive summary of the essentials of Mahayana Buddhism. We study it as deep background on the principles that animate Suzuki Roshi’s teaching in ",
-          "pubDate": "2026-05-24T04:46:23.000Z",
-          "duration": 2849,
-          "audioUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2026/05/Awakening-of-Faith-in-the-Mahayana-Talk-13-Sesshin-Villa-Maria-Del-Mar-2026-Talk-6.mp3",
-          "imageUrl": "https://s3.us-west-1.amazonaws.com/edz.assets/wp-content/uploads/2021/09/02152311/edz-podcast-logo.png",
-          "link": "https://everydayzen.org/teachings/awakening-of-faith-in-mahayana-talk-13-sesshin-villa-maria-del-mar-talk-7/"
         }
       ]
     },
@@ -167386,7 +166953,7 @@
           "title": "Considerations in Geriatric Pharmacology - ENCORE! #157",
           "description": "Did you know there are age-related considerations to look at when it comes to your elderly patients? Hit play and we'll talk through pharmacologic differences in elderly patients, including: absorption, distribution, metabolism, excretion, and some other important factors that come in to play. If you found this episode helpful, my audio-based program Fast Pharmacology is right up your alley! With over 100 lessons, ea",
           "pubDate": "2026-12-10T08:00:00.000Z",
-          "duration": 1778,
+          "duration": 1898,
           "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8111235407.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/db5384e8-532a-11ee-90c1-430082e36c24/image/c7c3c99406a7630b4635b1d69846e95a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/cb0127e0-ac95-11f1-99a8-f7bc5ab51e9b"
@@ -175681,7 +175248,440 @@
       "feedUrl": "https://api.substack.com/feed/podcast/1005334.rss",
       "site": "https://www.polymathicbeing.com",
       "description": "Counterintuitive essays and conversations across disciplines, including the Polymaths Unite episode on curiosity, versatility and breaking down silos.",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "art-d2aae82ebe2c",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "A Simple Leadership Test",
+          "description": "Today’s topic builds off of a recent LinkedIn post where I shared a study about Leaders’s aversion to remote work and how that links to narcissism. The post generated a lot of support, but there’s more to the story than simple ego. Managing remote teams provides a great litmus test for measuring overall leadership capability. It measures whether a leader is binary and authoritarian or nuanced and collaborative. The l",
+          "pubDate": "2026-12-06T08:02:01.000Z",
+          "duration": 738,
+          "audioUrl": "https://api.substack.com/feed/podcast/227555778/668f6cb6ba43c4cba22059fa503cc7b2.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/227555778/d622c6dc5f6114dcabbc4322c8a22be9.jpg",
+          "link": "https://www.polymathicbeing.com/p/a-simple-leadership-test"
+        },
+        {
+          "id": "art-eb8dcdd017cd",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Even Cultures Have Personality",
+          "description": "Today’s topic expands on our previous explorations into personality and uncovers that even cultures have different styles of engagement which, if we aren’t careful in understanding, can result in the perception that an individual may have a pathology, not a cultural personality. Let’s discover how to reclaim appreciation of personality. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-29T08:02:56.000Z",
+          "duration": 919,
+          "audioUrl": "https://api.substack.com/feed/podcast/192988121/75bcdba0a81b2e734afb240a757f1550.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192988121/5d7a9d0c099a3fe6f715386bcb6dbc8e.jpg",
+          "link": "https://www.polymathicbeing.com/p/even-cultures-have-personality"
+        },
+        {
+          "id": "art-bab267a8bf2e",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Pearls Before Swine",
+          "description": "Today’s topic is Mixed Mental Art , which addresses a classic maxim and shows how important it can be to our sanity in a world that demands affiliation and compliance. We’ll explore the nature of arguments and when it’s no longer prudent to continue. We’ll also learn that, while you might not cast your pearls today, you can help others refine their iron for tomorrow. Get full access to Polymathic Being at www.polymat",
+          "pubDate": "2026-11-22T08:01:45.000Z",
+          "duration": 666,
+          "audioUrl": "https://api.substack.com/feed/podcast/224074578/406cf1871ac497b608f7e805675c2855.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/224074578/76ffad6b414c8181c0b4f57149ff5b25.jpg",
+          "link": "https://www.polymathicbeing.com/p/pearls-before-swine"
+        },
+        {
+          "id": "art-80ab4ca135f6",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Just Do the Things",
+          "description": "Today’s topic examines the secrets Army Rangers use to succeed. It’s an insight that offers a slightly different view on discipline and shows how many benefits in work and life are right at your fingertips. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-15T08:02:30.000Z",
+          "duration": 707,
+          "audioUrl": "https://api.substack.com/feed/podcast/223422395/74dcd3df5605a2c34476018da5be1c73.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/223422395/018d299402268c3efd27faf42f43771d.jpg",
+          "link": "https://www.polymathicbeing.com/p/just-do-the-things"
+        },
+        {
+          "id": "art-f2730e57bf28",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Psychotherapy Lies",
+          "description": "Today’s topic shows how psychotherapy language is so powerful it can even uncover “trauma” in AI large language models. It’s a fascinating case that highlights the risks of therapy done wrong while also showing the value of therapy when done right. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-08T08:01:16.000Z",
+          "duration": 1038,
+          "audioUrl": "https://api.substack.com/feed/podcast/214736953/bc7c6df1c49e39f2fd3f9ca97654cbea.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214736953/e2accbf0cadfca5ba81221fe92d48ff5.jpg",
+          "link": "https://www.polymathicbeing.com/p/psychotherapy-lies"
+        },
+        {
+          "id": "art-6403146e49ee",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Devouring Mothers",
+          "description": "Today’s topic pairs with a previous essay, Damn the Patriarchy, and continues the exploration of the male and female structures that have been developed over the millennia to guide human social systems. It’s a deep look at history, archetypes, and societies to help uncover the good, the bad, and the ugly of who we are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-31T08:01:08.000Z",
+          "duration": 1295,
+          "audioUrl": "https://api.substack.com/feed/podcast/188949845/daf3ab109ef5caa0be6cdb453bd3f879.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188949845/eebafbd03a0dbd9cc39e42c11db38715.jpg",
+          "link": "https://www.polymathicbeing.com/p/devouring-mothers"
+        },
+        {
+          "id": "art-4c5b1a34b889",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Water Off a Duck’s Back",
+          "description": "Today’s topic is a reminder that we have a lot more control over our lives than many actually manage to apply. We’ll look at how much of our chaos is based on the demand that we react to everything, and how avoiding that unlocks calmness, clarity, insight, and peace as you handle chaos like water off a duck’s back. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-25T08:02:30.000Z",
+          "duration": 672,
+          "audioUrl": "https://api.substack.com/feed/podcast/218025316/487d95ec70ebe2ab89f84df0f8291e17.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/218025316/ac04cad9c063dea2c47b41271833b29e.jpg",
+          "link": "https://www.polymathicbeing.com/p/water-off-a-ducks-back"
+        },
+        {
+          "id": "art-097e47d8b841",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "B******t Jobs",
+          "description": "Today’s topic dives into the idea of b******t jobs, the misunderstandings of why they exist, and how misaligned incentives reward them. Once we untangle the foundational economics, we’ll explore how to eliminate the b******t to achieve meaning and satisfaction in your job. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-18T08:02:05.000Z",
+          "duration": 1134,
+          "audioUrl": "https://api.substack.com/feed/podcast/214049767/66fcfc409671b32bf11bf12ab2f2c41d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214049767/b7fc6bdcb1346393cbb4792b4a5fd55d.jpg",
+          "link": "https://www.polymathicbeing.com/p/bullshit-jobs"
+        },
+        {
+          "id": "art-ddc3e6e31de4",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Mansplaining vs. Shelaborating",
+          "description": "Today’s topic risks the accusation of mansplaining to explain the nuance behind how humanity has evolved both mansplaining and shelaborating to communicate important information for our survival. By understanding the value and the difference, we can learn how to interact and communicate better. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-11T14:10:45.000Z",
+          "duration": 648,
+          "audioUrl": "https://api.substack.com/feed/podcast/213739591/45848f32a7501dfc7e3b82567bd19a40.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/213739591/141b428898559b1d1ff3886e594c11d3.jpg",
+          "link": "https://www.polymathicbeing.com/p/mansplaining-vs-shelaborating"
+        },
+        {
+          "id": "art-a8c2983cc4b6",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "From Front Porch Neighbors to Backyard Strangers",
+          "description": "Today’s topic explores the consequences of how our social lives transitioned from the front porch to the backyard and what that’s done to our sense of community. We’ll also look at some simple steps you can take to reconnect with those around you! Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-04T08:02:04.000Z",
+          "duration": 386,
+          "audioUrl": "https://api.substack.com/feed/podcast/211880416/884c71c19858c7122249aff208e76af2.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211880416/45fdc24b1b344b980107a682e57a13f5.jpg",
+          "link": "https://www.polymathicbeing.com/p/from-front-porch-neighbors-to-backyard"
+        },
+        {
+          "id": "art-d971bc7b15aa",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "How to Die Like a Boss",
+          "description": "Today's topic stares death in the eye in order to help identify what really matters regarding your legacy, your impact on life, and your ability to let it go for what comes after. Today, we’re going to learn how to die like a boss. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-27T08:01:49.000Z",
+          "duration": 840,
+          "audioUrl": "https://api.substack.com/feed/podcast/156786243/31baf9068b39d5f2b5eeec2b7b71ce86.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/156786243/6bb744ef17032f46c2bcc645f3ad0dd5.jpg",
+          "link": "https://www.polymathicbeing.com/p/how-to-die-like-a-boss"
+        },
+        {
+          "id": "art-84b9694ff0fc",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Problem with Polymaths",
+          "description": "Today’s topic directly addresses a critique of those who claim polymathy as their focus. We’ll explore how to balance the ego of titles, the hubris of credentials, and uncover the truth of polymathy and its value in solving wicked problems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-20T08:01:39.000Z",
+          "duration": 676,
+          "audioUrl": "https://api.substack.com/feed/podcast/211887958/e3c698df4f44f2887bac74fb687198f3.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211887958/c03af505472b158a704c0e8dca843e75.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-problem-with-polymaths"
+        },
+        {
+          "id": "art-da02334dc7b4",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Chit-Chat",
+          "description": "Today’s topic works through a great deal of angst surrounding small talk that too many of us dismiss as shallow or irrelevant. However, the research tells a different story of how it unlocks our superpower of social learning and rewards us with feelings of belonging, involvement, and camaraderie. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-13T08:01:43.000Z",
+          "duration": 552,
+          "audioUrl": "https://api.substack.com/feed/podcast/209810097/7c31a1c03158a8c8ce75b06493e0b0e6.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/209810097/6104b23ae1f906e265d338692c55ce6f.jpg",
+          "link": "https://www.polymathicbeing.com/p/chit-chat"
+        },
+        {
+          "id": "art-b332e3a64b89",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Bunnies and the Bears",
+          "description": "Today’s topic investigates two views of the world that exist across societies. It’s a simplified view with significant consequences for understanding different perspectives. It’s critical to personal relationships as well as how we can view larger social systems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-06T08:01:31.000Z",
+          "duration": 546,
+          "audioUrl": "https://api.substack.com/feed/podcast/191526230/f5fd6121fbe7ee6d6ffbe51234239a11.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/191526230/46443b61638c871c34b2a961e85002a7.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-bunnies-and-the-bears"
+        },
+        {
+          "id": "art-114b26557f60",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "How to be Right",
+          "description": "Today’s topic explores an old axiom of mine and how that ties into the core philosophy of Polymathic Being. The goal is to improve our ways of thinking, open ourselves to new information, and to truly learn how to be right in our search for truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-30T08:01:37.000Z",
+          "duration": 679,
+          "audioUrl": "https://api.substack.com/feed/podcast/206701253/59d34b601e3840cc0bf3820530c47355.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206701253/c4851bde9a801438f3d8c8467f8959e5.jpg",
+          "link": "https://www.polymathicbeing.com/p/how-to-be-right"
+        },
+        {
+          "id": "art-030d289c4c5b",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Rediscovering Awe",
+          "description": "Today’s topic is a quick reminder to slow down and appreciate the complexity of the world around you. It’s a great antidote to misery and doesn’t require anything special. We’ll introduce a simple technique that can help you find awe in almost anything. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-23T08:02:07.000Z",
+          "duration": 409,
+          "audioUrl": "https://api.substack.com/feed/podcast/200921698/e856902dd2facd45c5cc56008d140fce.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200921698/5b0b84d582bb71e22b91250be9c49f07.jpg",
+          "link": "https://www.polymathicbeing.com/p/rediscovering-awe"
+        },
+        {
+          "id": "art-83d283bda891",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Masking as Neurodivergent",
+          "description": "Today’s topic attempts to unmask true anti-social behaviors from the protective cover of neurodivergence. We’ll explore the current state of the neurodivergent world, identify key patterns to pay attention to, and in doing so, I truly believe that once we pull off that mask, we can create healthy, inclusive cultures. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-16T08:01:50.000Z",
+          "duration": 1299,
+          "audioUrl": "https://api.substack.com/feed/podcast/204272926/d6697a04d0b67bd59dd267dd53adeee7.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/204272926/99d9f4909d943af9eeebc69de1744218.jpg",
+          "link": "https://www.polymathicbeing.com/p/masking-as-nuerodivergent"
+        },
+        {
+          "id": "art-32ad172ec194",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Catastrophe of Smokey Bear",
+          "description": "Today's topic ignites the conversation about human hubris and its ecological impact when we view ourselves as masters of nature, or set apart from the consequences. It looks at the recent focus on wildfires and how they’re largely of our own creation, though, not through the reasons that are often provided. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-09T08:00:28.000Z",
+          "duration": 653,
+          "audioUrl": "https://api.substack.com/feed/podcast/155961963/7279d9439249887b6484a4a40b0e6245.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/155961963/48d8474ab6c21d6fe63531147171a0ad.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-catastrophe-of-smoky-the-bear"
+        },
+        {
+          "id": "art-44c4fc8483e7",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Noble Savage",
+          "description": "Today’s topic explores the mythos of tribal cultures worldwide. When we dig just below the surface, we find the same humans, the same issues, and the same struggles, whether in the Amazon jungles, among American tribes, or in the cities of the world. We’ll also discover how to reconnect with the land to ensure thriving. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-02T08:00:55.000Z",
+          "duration": 904,
+          "audioUrl": "https://api.substack.com/feed/podcast/202459162/e2ae2fe3721a8650c32bdf8e1b801c92.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/202459162/39013506b45e261692d4412536fb4421.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-noble-savage"
+        },
+        {
+          "id": "art-103790cf0fbc",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Hack Your Brain! A dynamic exploration into Counterintelligence and Mixed Mental Arts",
+          "description": "Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-29T17:41:24.000Z",
+          "duration": 4404,
+          "audioUrl": "https://api.substack.com/feed/podcast/208857381/0ef661e74de60a6dbc248b93550bdaf9.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/208857381/e53c1ee31b13c3c2018dcf5046d802b5.jpg",
+          "link": "https://www.polymathicbeing.com/p/hack-your-brain-a-dynamic-exploration"
+        },
+        {
+          "id": "art-659e775eb834",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Damn the Patriarchy",
+          "description": "Today’s topic investigates the nuance between the Patriarchy and the Matriarchy and how our common misunderstandings of what they really are deny us an understanding of what it truly means to be human. Let’s strip back the false binaries and fictions to find out how nature optimized us for both. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-26T08:01:20.000Z",
+          "duration": 1053,
+          "audioUrl": "https://api.substack.com/feed/podcast/201486135/fa580c30730c2eec582c6a1dd524fd3d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/201486135/fc7faaa4d55a35b231e653df640d06d3.jpg",
+          "link": "https://www.polymathicbeing.com/p/damn-the-patriarchy"
+        },
+        {
+          "id": "art-173447d323d9",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Earning Life",
+          "description": "Today’s topic addresses a common misunderstanding that our survival in a hostile natural world has become systematized through complex transactional mediums which are misinterpreted as requiring humans to pay to live. We’ll step back from the moral language and dive into evolutionary biology to see the truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-19T08:01:10.000Z",
+          "duration": 594,
+          "audioUrl": "https://api.substack.com/feed/podcast/206055175/c03f58b91317cbdde3de969f9018eaa6.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206055175/08c8ed99857cd8fd61ae537ef6e880ff.jpg",
+          "link": "https://www.polymathicbeing.com/p/earning-life"
+        },
+        {
+          "id": "art-f1d774afa107",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Laugh at Yourself",
+          "description": "Today’s topic adds to our toolkit of Mixed Mental Arts and provides another way to embrace humility, which we first explored in Embracing our White Belts . This powerful art can be applied to politics, our life circumstances, and to our own behaviors to uncover the absurd things we do, and then laugh them away. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-12T08:02:18.000Z",
+          "duration": 710,
+          "audioUrl": "https://api.substack.com/feed/podcast/188314704/2f90921b53c5bd297f14056c62d2b02d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188314704/b544bd66ef711796b4a4b34a77d6f11c.jpg",
+          "link": "https://www.polymathicbeing.com/p/laugh-at-yourself"
+        },
+        {
+          "id": "art-ce8343b59233",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "A Defense of Populism",
+          "description": "Today’s topic strives to untangle and understand what is actually meant when we use populism as a pejorative. As with much of politics, we find that its use reflects a fundamental misunderstanding of a critically important concept, and that the solution is far easier to achieve individually than we’re told. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-05T08:01:58.000Z",
+          "duration": 735,
+          "audioUrl": "https://api.substack.com/feed/podcast/184383367/e144902bb61c5b363e25e2d29e695c8c.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/184383367/641f84a849223edc05aa9e4228c51b18.jpg",
+          "link": "https://www.polymathicbeing.com/p/a-defense-of-populism"
+        },
+        {
+          "id": "art-9fed9a217d26",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Original Porn",
+          "description": "Today’s topic wrangles with a contradiction between male and female consumption of erotic content. Men tend to prefer visual, and women tend to prefer verbal. This, in itself, isn’t the contradiction; that occurs when we have such different perspectives on the acceptability of those media as well as the twists and turns of female sexuality we aren’t supposed to discuss in polite company. Let’s go deeper! Get full acc",
+          "pubDate": "2026-06-28T12:02:45.000Z",
+          "duration": 996,
+          "audioUrl": "https://api.substack.com/feed/podcast/197283999/d55202f873f8f8bc8ad30c601f60e95c.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/197283999/497271a86db93ff0a24943b5a346bb00.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-original-porn"
+        },
+        {
+          "id": "art-a196f96d684a",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Don't Lose Your Voice",
+          "description": "Today’s topic addresses the challenges of an uncritical use of AI in writing. On the one hand, AI represents a transformative tool that can help unlock creativity, improve research, sharpen arguments, and challenge bias. On the other hand, it can lull the author into a sense of agreement, feeding their ego, and drowning their voice in the banality of the average. Let’s dig into the consequences and the solution. Get ",
+          "pubDate": "2026-06-21T11:02:49.000Z",
+          "duration": 991,
+          "audioUrl": "https://api.substack.com/feed/podcast/200481113/9f66694e392e0604b0cdf79b4141df34.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200481113/f2317b1dad5a655bef527b2ec99b42c5.jpg",
+          "link": "https://www.polymathicbeing.com/p/dont-lose-your-voice"
+        },
+        {
+          "id": "art-e83b4198d2c3",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Unsettling Science",
+          "description": "Today’s Topic is Part 11 in our Keys to Innovation series and tackles the idea of “Settled Science,” showing just how myopic and resistant to new information that idea really is. Worse, it lacks creativity and locks out innovation when consensus can no longer be challenged, preventing us from learning, unlearning, and relearning. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-06-14T08:01:09.000Z",
+          "duration": 699,
+          "audioUrl": "https://api.substack.com/feed/podcast/198284827/7d70e5a0c2f3bdb5727525e2b10470ba.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/198284827/0afa83cb0b259f21b5be71fabf09388f.jpg",
+          "link": "https://www.polymathicbeing.com/p/unsettling-science"
+        },
+        {
+          "id": "art-13863a39d93f",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Two Rules of Life",
+          "description": "Today’s topic forces us to face two rules that govern our lives. The first is evolutionary biology, and the second is soul maturation. We’ll see how ignoring these two rules creates chaos in society and how understanding, appreciating, and embracing them creates fulfillment. A quick caveat before we get going: This topic is going to make many people uncomfortable, and my intent isn’t to offend. I’m trying, without mo",
+          "pubDate": "2026-06-07T08:01:00.000Z",
+          "duration": 1808,
+          "audioUrl": "https://api.substack.com/feed/podcast/196486718/d914b5cb1845f53d2509948da91470f4.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/196486718/0bef03d80ead69bc68d1485ef77c7bd8.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-two-rules-of-life"
+        },
+        {
+          "id": "art-f90ffabf7124",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Functional Fittness",
+          "description": "Today’s topic introduces two amazing writers on Substack who are helping improve the health and resilience of… anyone. The focus is on Functional Fitness, which simply means being able to do what you want, when you want, without significant limitations, no matter your age, condition, or experience. You’ll discover that, when you embrace the challenge, how much potential you’ve left on the table. Get full access to Po",
+          "pubDate": "2026-05-31T08:02:22.000Z",
+          "duration": 779,
+          "audioUrl": "https://api.substack.com/feed/podcast/189898491/5e83ca54964d0251ce0bccb97c280554.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/189898491/8b11c7eac957ea3f9bf3723ad81b3c26.jpg",
+          "link": "https://www.polymathicbeing.com/p/functional-fittness"
+        },
+        {
+          "id": "art-84b59dd3b9bd",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Embracing PolyPaths",
+          "description": "Today’s topic builds on a new concept that resonated with me: the idea of a PolyPath as opposed to a Polymath. It’s the same thing from a different framing that I’ll exemplify as we explore the multiple paths my career has taken. It’s been both an asset and a liability, but understanding what it means can also help take the fear away from others who would like to try something new. This one is extra special as it’s m",
+          "pubDate": "2026-05-24T08:02:06.000Z",
+          "duration": 644,
+          "audioUrl": "https://api.substack.com/feed/podcast/193255367/2e20fc3f405b88e11db652d06529210b.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/193255367/eb00c3e2552e5f40aabba630d50431a1.jpg",
+          "link": "https://www.polymathicbeing.com/p/embracing-polypaths"
+        },
+        {
+          "id": "art-cfd6e484dc05",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "\"I Am\"",
+          "description": "Today’s topic is another collaboration with my cousin and co-conspirator Jared Bruder . It explores the idea of embodying Christian ideals and the challenge to be Christ-like. We also explore how this same pattern exists across multiple religions and philosophies, and how it is the most rewarding place to be. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-05-17T08:01:38.000Z",
+          "duration": 1468,
+          "audioUrl": "https://api.substack.com/feed/podcast/183685427/28e8e8625031988dc0b23ceb9c5547df.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/183685427/7cadf2b2fe427a79ff762ea71350417a.jpg",
+          "link": "https://www.polymathicbeing.com/p/i-am"
+        },
+        {
+          "id": "art-a773048a0379",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Maiden, Mother, and Crone",
+          "description": "Today’s topic looks at the importance of the unique phases of human femininity that differentiate us from much of the natural world. We’ll explore the power behind each of the three phases as well as the shadow archetypes that emerge when we don’t properly mature through those phases. At the end, you’ll get a preview of my third novel, Rebirth, where these ideas are fused together. Music credit to @meditativemind htt",
+          "pubDate": "2026-05-10T08:01:58.000Z",
+          "duration": 1042,
+          "audioUrl": "https://api.substack.com/feed/podcast/180275740/c6a398fa8065e767b2a3a8064c77c076.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/180275740/54a92e03caeac24e8e79d0443f6502b1.jpg",
+          "link": "https://www.polymathicbeing.com/p/maiden-mother-and-crone"
+        },
+        {
+          "id": "art-075ae5f613bb",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "True Neurodivergence",
+          "description": "Today’s topic introduces a new systems thinker as we collaborate to tease apart the drivers of the nerodivergent craze. In doing so, we’ll discover just how broad neurotypical really is, how that unlocks appreciation of diversity, and how the truly neurodivergent aren’t who we, or they, think they are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-05-03T08:01:28.000Z",
+          "duration": 985,
+          "audioUrl": "https://api.substack.com/feed/podcast/192868565/e91becdf84885e90c4ff8852b62d1a3e.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192868565/70701ebeb0d1e0a816bb09a4c504a549.jpg",
+          "link": "https://www.polymathicbeing.com/p/true-neurodivergence"
+        },
+        {
+          "id": "art-26bef7d1195b",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Science of Good Enough",
+          "description": "Today’s topic is Part Ten in the Keys to Innovation series, continuing to explore how to unlock your capability both personally and professionally. The Science of Good Enough helps to put aside the fear of imperfection, bracket the outcome against continuous maturation, and reduce the overall effort of success. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-04-26T08:02:56.000Z",
+          "duration": 463,
+          "audioUrl": "https://api.substack.com/feed/podcast/194930840/a0ffd4ee6d3c5136efcb6f3f892166e0.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/194930840/60440f6ad93a5586009efc72c4e0d9e9.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-science-of-good-enough"
+        },
+        {
+          "id": "art-212fc038aa20",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Introspect Don't Project",
+          "description": "Today’s topic addresses our desire to change the world as we see best while failing to change the one thing we can: ourselves. This is where these topics become so important because the real work is facing what we see in the mirror and recognizing that we have the power to fix what we see… as long as we understand the reflection. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-04-19T08:01:02.000Z",
+          "duration": 534,
+          "audioUrl": "https://api.substack.com/feed/podcast/191629852/aa2a74b8d3fe9471f6916d78cc139107.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/191629852/85680253f95ee43642c27d85e4c68fcf.jpg",
+          "link": "https://www.polymathicbeing.com/p/introspect-dont-project"
+        },
+        {
+          "id": "art-716e176f47f4",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Involve, Align, and Empower",
+          "description": "Today's topic dusts off some critical leadership lessons from my time working in Lean Six Sigma that I’ve incorporated into every job I’ve had since. It’s a critical lesson in both leadership and followership to ensure we are involved, aligned, and empowered. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-04-12T08:01:55.000Z",
+          "duration": 580,
+          "audioUrl": "https://api.substack.com/feed/podcast/152446673/0d5567288a71a40f608ca68ad162bc1a.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/152446673/b066cdbda6294a9b84f13a80d5d9b734.jpg",
+          "link": "https://www.polymathicbeing.com/p/involve-align-and-empower"
+        }
+      ]
     },
     {
       "id": "kitchen-think",
@@ -208754,6 +208754,18 @@
       "description": "Conspiracy theories, online communities and cursed media, analysed rather than promoted.",
       "episodes": [
         {
+          "id": "art-a939987b15e7",
+          "showId": "qaa-podcast",
+          "showName": "QAA Podcast",
+          "title": "Rebel Canners: The Xtreme Homesteaders (Premium E366) Sample",
+          "description": "Travis introduces Jake and Jack to the “rebel canners,” a loose community of people who take issue with the USDA telling them the safest methods for preserving their green beans. Though some members of the community take it to such an extreme that they attempt to can foods that should never be canned, like cooked hamburger patties and sushi. We trace the origins of the largest Facebook rebel canning group to a disput",
+          "pubDate": "2026-12-13T05:43:15.000Z",
+          "duration": 620,
+          "audioUrl": "https://feeds.soundcloud.com/stream/2455824273-qanonanonymous-rebel-canners-the-xtreme.mp3",
+          "imageUrl": "https://i1.sndcdn.com/avatars-6HNQGYQmLLoob4ny-cozHHg-original.jpg",
+          "link": "https://soundcloud.com/qanonanonymous/rebel-canners-the-xtreme"
+        },
+        {
           "id": "art-993b0b76f63d",
           "showId": "qaa-podcast",
           "showName": "QAA Podcast",
@@ -209172,18 +209184,6 @@
           "audioUrl": "https://feeds.soundcloud.com/stream/2381406606-qanonanonymous-the-flabbergastingly.mp3",
           "imageUrl": "https://i1.sndcdn.com/avatars-6HNQGYQmLLoob4ny-cozHHg-original.jpg",
           "link": "https://soundcloud.com/qanonanonymous/the-flabbergastingly"
-        },
-        {
-          "id": "art-967866d145c3",
-          "showId": "qaa-podcast",
-          "showName": "QAA Podcast",
-          "title": "The Chinese Manchurian Baby Coup Conspiracy Theory (Premium E348) Sample",
-          "description": "Read any geopolitical article from the past 20 years and you will find the growing concern that the U.S. may be falling behind China is a recurring theme. These articles cite reasons like manufacturing, technology, and geopolitical leverage. Author and political consultant Peter Schweizer, however, offers an alternative theory - one centered on hundreds of thousands of Chinese women traveling to the U.S. to give birt",
-          "pubDate": "2026-08-08T21:39:49.000Z",
-          "duration": 573,
-          "audioUrl": "https://feeds.soundcloud.com/stream/2378102960-qanonanonymous-the-chinese-manchurian-baby.mp3",
-          "imageUrl": "https://i1.sndcdn.com/avatars-6HNQGYQmLLoob4ny-cozHHg-original.jpg",
-          "link": "https://soundcloud.com/qanonanonymous/the-chinese-manchurian-baby"
         }
       ]
     },
