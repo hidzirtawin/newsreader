@@ -907,20 +907,19 @@ function resolveReaderArticle(article) {
 }
 
 async function fetchReaderText(url, timeoutMs = 8000) {
+  // The public CORS proxies (allorigins, codetabs) are dead, so pages travel
+  // through our Worker's /article route (CORS + browser-cached five minutes)
+  // with a direct fetch behind it for CORS-enabled targets.
   const proxies = [
     {
-      build: (target) => `https://api.allorigins.win/get?url=${encodeURIComponent(target)}`,
-      read: async (response) => {
-        const payload = await response.json();
-        if (typeof payload?.contents === 'string') return payload.contents;
-        throw new Error('No contents');
-      },
+      build: (target) => `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(target)}`,
+      read: (response) => response.text(),
       timeoutMs: 8000,
     },
     {
-      build: (target) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(target)}`,
+      build: (target) => target,
       read: (response) => response.text(),
-      timeoutMs: 4000,
+      timeoutMs: 5000,
     },
   ];
 
@@ -8016,8 +8015,10 @@ async function importOpmlFile(file) {
 }
 
 async function fetchTextForImport(url) {
+  // /rss caches feed XML at the edge with CORS; /article stays as the
+  // non-cached Worker fallback for anything the feed sniff rejects (OPML…).
   const proxies = [
-    `${REMOTE_DATA_BASE}/feed?url=${encodeURIComponent(url)}`,
+    `${REMOTE_DATA_BASE}/rss?url=${encodeURIComponent(url)}`,
     `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(url)}`,
     url,
   ];

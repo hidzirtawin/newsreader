@@ -101,6 +101,24 @@ async function staticChecks() {
     return `${data.ok}/${data.total} feeds`;
   });
 
+  await check('worker rss feed cache', async () => {
+    const target = encodeURIComponent('https://audioboom.com/channels/2399216.rss');
+    const fetchRss = () => fetch(`${REMOTE}/rss?url=${target}`, {
+      headers: { Origin: 'https://hidzirtawin.github.io', Referer: BASE },
+      signal: AbortSignal.timeout(45_000),
+    });
+    const first = await fetchRss();
+    assert.equal(first.status, 200, `first /rss HTTP ${first.status}`);
+    const body = await first.text();
+    const items = (body.match(/<item>/g) || []).length;
+    assert.ok(items > 10, `only ${items} items in cached feed`);
+    assert.ok(first.headers.get('x-cache'), 'missing x-cache header');
+    const second = await fetchRss();
+    assert.equal(second.status, 200, `second /rss HTTP ${second.status}`);
+    await second.text();
+    return `${items} items, cache ${first.headers.get('x-cache')}→${second.headers.get('x-cache')}`;
+  });
+
   await check('server speech audio', async () => {
     const text = encodeURIComponent('Newsreader smoke test.');
     const response = await fetch(`${REMOTE}/tts?voice=en_US-libritts_r-medium&speaker=0&rate=1&text=${text}`, {

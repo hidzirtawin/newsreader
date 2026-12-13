@@ -761,6 +761,28 @@ function isPrivateHost(host) {
 }
 
 const searchHits = new Map();
+const RSS_CACHE_TTL_MS = 15 * 60 * 1000;
+/* The /rss feed cache gets its own, more generous bucket: opening a topic
+ * can miss on dozens of feeds at once, which must not starve podcast
+ * search of its shared allowance. */
+const rssHits = new Map();
+function rssRateLimited(ip) {
+  if (!ip) return false;
+  const now = Date.now();
+  const entry = rssHits.get(ip) || { start: now, count: 0 };
+  if (now - entry.start > 60_000) {
+    entry.start = now;
+    entry.count = 0;
+  }
+  entry.count += 1;
+  rssHits.set(ip, entry);
+  if (rssHits.size > 4000) {
+    for (const [key, value] of rssHits) {
+      if (now - value.start > 120_000) rssHits.delete(key);
+    }
+  }
+  return entry.count > 240;
+}
 function searchRateLimited(ip) {
   if (!ip) return false;
   const now = Date.now();
@@ -1535,6 +1557,67 @@ export default {
         });
       } catch {
         return json({ ok: false, error: 'audio-fetch-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/rss') {
+      // Cached RSS/Atom proxy: every feed response is stored in the Cache API
+      // for fifteen minutes with CORS headers, so repeated opens of the same
+      // show or topic are served from the edge without touching upstream.
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      if (!parsed || !/^https?:$/.test(parsed.protocol)) {
+        return json({ ok: false, error: 'invalid-url' }, { status: 400 });
+      }
+      if (isPrivateHost(parsed.hostname.toLowerCase())) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      const cacheKey = new Request(`${url.origin}/rss?u=${encodeURIComponent(parsed.toString())}`);
+      let hit = null;
+      try { hit = await caches.default.match(cacheKey); } catch { /* cache unavailable */ }
+      if (hit) {
+        const fetchedAt = Number(hit.headers.get('x-fetched-at') || 0);
+        if (fetchedAt && Date.now() - fetchedAt < RSS_CACHE_TTL_MS) {
+          const body = await hit.text();
+          return new Response(body, {
+            headers: {
+              ...CORS,
+              'Content-Type': 'text/xml; charset=utf-8',
+              'Cache-Control': 'public, max-age=300, stale-while-revalidate=1800',
+              'X-Cache': 'HIT',
+              'X-Fetched-At': String(fetchedAt),
+            },
+          });
+        }
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (rssRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        const response = await fetchWithTimeout(parsed.toString(), { timeoutMs: 12000 });
+        if (!response.ok) return json({ ok: false, error: `rss-http-${response.status}` }, { status: 502 });
+        const text = (await response.text()).slice(0, 5000000);
+        // Never cache an HTML error page or captcha as if it were a feed.
+        if (!/<(rss|feed|rdf:RDF)[\s>]/i.test(text.slice(0, 5000))) {
+          return json({ ok: false, error: 'not-a-feed' }, { status: 502 });
+        }
+        const fetchedAt = Date.now();
+        try {
+          await caches.default.put(cacheKey, new Response(text, {
+            headers: { 'Content-Type': 'text/xml; charset=utf-8', 'X-Fetched-At': String(fetchedAt) },
+          }));
+        } catch { /* cache unavailable — still serve the feed */ }
+        return new Response(text, {
+          headers: {
+            ...CORS,
+            'Content-Type': 'text/xml; charset=utf-8',
+            'Cache-Control': 'public, max-age=300, stale-while-revalidate=1800',
+            'X-Cache': 'MISS',
+            'X-Fetched-At': String(fetchedAt),
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'rss-fetch-failed' }, { status: 502 });
       }
     }
 

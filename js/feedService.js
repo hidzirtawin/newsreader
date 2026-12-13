@@ -25,44 +25,21 @@ import { getDomainRule, getSettings, getFeed, readArchiveCache } from './store.j
 
 const PODCAST_WORKER_MAX_AGE_MS = 20 * 60 * 1000;
 
-/* The Worker's /article route fetches any URL with CORS headers, so podcast
- * feeds (many hosts send none) resolve through our own Worker first instead
- * of depending on the flaky public proxies. Scoped to podcasts only — news
- * topics fetch dozens of feeds at once and keep the public waterfall. */
-const WORKER_FEED_PROXY = {
-  name: 'worker',
-  timeoutMs: 15000,
-  build: (url) => `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(url)}`,
-  read: (response) => response.text(),
-};
-
 const PROXIES = [
+  {
+    // Our Worker caches every feed for fifteen minutes with CORS headers,
+    // so this rung is both the fastest and the most reliable. The dead
+    // public proxies (allorigins, codetabs) are gone; direct and jina
+    // remain as fallbacks for when the Worker itself is unreachable.
+    name: 'worker-rss',
+    timeoutMs: 15000,
+    build: (url) => `${REMOTE_DATA_BASE}/rss?url=${encodeURIComponent(url)}`,
+    read: (response) => response.text(),
+  },
   {
     name: 'direct',
     timeoutMs: 5000,
     build: (url) => url,
-    read: (response) => response.text(),
-  },
-  {
-    name: 'allorigins-raw',
-    timeoutMs: 5000,
-    build: (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
-    read: (response) => response.text(),
-  },
-  {
-    name: 'allorigins',
-    timeoutMs: 5000,
-    build: (url) => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
-    read: async (response) => {
-      const payload = await response.json();
-      if (typeof payload?.contents === 'string') return payload.contents;
-      throw new Error('Proxy returned no contents');
-    },
-  },
-  {
-    name: 'codetabs',
-    timeoutMs: 4000,
-    build: (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`,
     read: (response) => response.text(),
   },
   {
@@ -100,7 +77,7 @@ function timeoutSignal(ms) {
   return { signal: controller.signal, done: () => clearTimeout(timer) };
 }
 
-async function fetchThroughProxies(url, { timeoutMs = 7500, parse, extraProxies = [] } = {}) {
+async function fetchThroughProxies(url, { timeoutMs = 7500, parse } = {}) {
   // The service worker crawls feeds in the background and stores the raw XML.
   // Use that copy first so a desk opens instantly with fresh headlines.
   const backgroundText = await readBackgroundFeed(url);
@@ -113,7 +90,7 @@ async function fetchThroughProxies(url, { timeoutMs = 7500, parse, extraProxies 
     }
   }
   let lastError = null;
-  for (const proxy of [...extraProxies, ...PROXIES]) {
+  for (const proxy of PROXIES) {
     const { signal, done } = timeoutSignal(Math.min(proxy.timeoutMs || timeoutMs, timeoutMs));
     try {
       const response = await fetch(proxy.build(url), {
@@ -816,7 +793,6 @@ export async function fetchPodcastShow(show) {
   const payload = await fetchThroughProxies(show.feedUrl, {
     timeoutMs: 30000,
     parse: (text) => parsePodcastText(text, show),
-    extraProxies: [WORKER_FEED_PROXY],
   });
   return {
     showId: show.id,

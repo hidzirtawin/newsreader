@@ -7,6 +7,7 @@
  */
 
 import { readArchiveCache, writeArchiveCache } from './store.js';
+import { REMOTE_DATA_BASE } from './config.js';
 
 const inFlight = new Map();
 
@@ -17,16 +18,16 @@ function withTimeout(ms) {
 }
 
 async function proxyText(target, timeoutMs) {
+  // The public CORS proxies (allorigins, codetabs) are dead; the Worker's
+  // /article route returns the raw body with CORS, direct covers endpoints
+  // that already send CORS headers (archive.org does).
   const proxies = [
     {
-      url: `https://api.allorigins.win/get?url=${encodeURIComponent(target)}`,
-      read: async (response) => {
-        const payload = await response.json();
-        return typeof payload?.contents === 'string' ? payload.contents : '';
-      },
+      url: `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(target)}`,
+      read: (response) => response.text(),
     },
     {
-      url: `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(target)}`,
+      url: target,
       read: (response) => response.text(),
     },
   ];

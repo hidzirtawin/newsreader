@@ -24,6 +24,15 @@
 
   const PROXIES = [
     {
+      // Our Worker caches feed XML for fifteen minutes with CORS headers, so
+      // it is the fastest and most reliable rung. The dead public proxies
+      // (allorigins, codetabs) are gone; direct and jina stay as fallbacks.
+      name: 'worker-rss',
+      timeoutMs: 15000,
+      url: (target) => `https://newsreader-crawler.hidzir215.workers.dev/rss?url=${encodeURIComponent(target)}`,
+      read: (response) => response.text(),
+    },
+    {
       name: 'direct',
       timeoutMs: 5000,
       url: (target) => target,
@@ -31,33 +40,11 @@
     },
     {
       // Jina Reader returns raw XML and sends CORS headers, so it is the most
-      // reliable fallback when the public proxies are down or rate-limited.
+      // reliable fallback when the Worker itself is unreachable.
       name: 'jina',
       timeoutMs: 30000,
       headers: { 'X-Return-Format': 'text' },
       url: (target) => `https://r.jina.ai/${target}`,
-      read: (response) => response.text(),
-    },
-    {
-      name: 'allorigins-raw',
-      timeoutMs: 5000,
-      url: (target) => `https://api.allorigins.win/raw?url=${encodeURIComponent(target)}`,
-      read: (response) => response.text(),
-    },
-    {
-      name: 'allorigins',
-      timeoutMs: 5000,
-      url: (target) => `https://api.allorigins.win/get?url=${encodeURIComponent(target)}`,
-      read: async (response) => {
-        const payload = await response.json();
-        if (typeof payload?.contents === 'string') return payload.contents;
-        throw new Error('Proxy returned no contents');
-      },
-    },
-    {
-      name: 'codetabs',
-      timeoutMs: 4000,
-      url: (target) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(target)}`,
       read: (response) => response.text(),
     },
   ];
