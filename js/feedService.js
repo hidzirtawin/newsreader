@@ -656,6 +656,54 @@ function articleIsRecentForTopic(article, topic) {
     && publishedAt <= Date.now() + 6 * 60 * 60 * 1000;
 }
 
+/* Delta caching for snapshot desks: the full edition is multi-MB, but the
+ * Worker serves per-topic slices (?topic=) and version.json is a few bytes.
+ * Cache entries per edition version so topic switches and polls only ever
+ * download the desk that changed. */
+const topicEntryCache = new Map(); // topicId -> { entry, version }
+const fullDocCache = new Map(); // url -> { data, version }
+let snapshotVersionCache = { token: '', at: 0 };
+
+async function fetchSnapshotVersion() {
+  const now = Date.now();
+  if (snapshotVersionCache.token && now - snapshotVersionCache.at < 30_000) return snapshotVersionCache.token;
+  for (const url of dataSources('version.json', Date.now())) {
+    try {
+      const response = await fetch(url, { cache: 'no-store' });
+      if (!response.ok) continue;
+      const data = await response.json();
+      if (data?.news) {
+        snapshotVersionCache = { token: data.news, at: now };
+        return data.news;
+      }
+    } catch { /* try the next source */ }
+  }
+  return snapshotVersionCache.token || '';
+}
+
+async function fetchTopicSlice(topicId) {
+  if (!REMOTE_DATA_BASE) return null;
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/data/news.json?topic=${encodeURIComponent(topicId)}`, { cache: 'no-cache' });
+    if (!response.ok) return null;
+    const candidate = await response.json();
+    if (Array.isArray(candidate?.articles)) return candidate;
+    return candidate?.[topicId] || null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchFullDoc(url, version) {
+  const cached = fullDocCache.get(url);
+  if (cached && version && cached.version === version) return cached.data;
+  const response = await fetch(url, { cache: 'no-cache' });
+  if (!response.ok) return null;
+  const data = await response.json();
+  if (version && data && typeof data === 'object') fullDocCache.set(url, { data, version });
+  return data;
+}
+
 export async function getSnapshotForTopic(topic) {
   const build = (entry) => {
     if (!entry || !Array.isArray(entry.articles)) return null;
@@ -682,6 +730,24 @@ export async function getSnapshotForTopic(topic) {
     };
   };
 
+  const version = await fetchSnapshotVersion();
+  const cachedHit = topicEntryCache.get(topic.id);
+  if (cachedHit && version && cachedHit.version === version) {
+    const built = build(cachedHit.entry);
+    if (built?.articles.length) return built;
+  }
+
+  // Fast path (unless the desk prefers the bundled edition): the Worker's
+  // per-topic slice instead of the full multi-MB edition.
+  if (!topic?.preferBundled) {
+    const slice = await fetchTopicSlice(topic.id);
+    const built = build(slice);
+    if (built?.articles.length) {
+      if (version) topicEntryCache.set(topic.id, { entry: slice, version });
+      return built;
+    }
+  }
+
   const sources = dataSources('news.json', Date.now());
   // Review/recipe desks are published on a slower cadence, so the bundled
   // edition is usually fuller than a partially crawled Worker slice.
@@ -689,11 +755,12 @@ export async function getSnapshotForTopic(topic) {
   let best = null;
   for (const url of ordered) {
     try {
-      const response = await fetch(url, { cache: 'no-cache' });
-      if (!response.ok) continue;
-      const candidate = await response.json();
-      const built = build(candidate?.[topic.id]);
+      const candidate = await fetchFullDoc(url, version);
+      if (!candidate) continue;
+      const entry = candidate?.[topic.id];
+      const built = build(entry);
       if (built?.articles.length) {
+        if (version && entry) topicEntryCache.set(topic.id, { entry, version });
         if (!topic?.preferBundled) return built;
         if (!best || built.articles.length > best.articles.length) best = built;
       }

@@ -555,7 +555,26 @@ function hueFor(text) {
 }
 
 function faviconMarkup(article) {
-  return `<span class="favicon-fallback" style="--fav-hue:${hueFor(article.domain)}" aria-hidden="true">${esc(initialFor(article.source))}</span>`;
+  const domain = String(article.domain || '').trim();
+  const img = domain
+    ? `<img class="favicon-img" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64" alt="" loading="lazy">`
+    : '';
+  return `<span class="favicon-fallback" style="--fav-hue:${hueFor(article.domain)}" aria-hidden="true">${img}${esc(initialFor(article.source))}</span>`;
+}
+
+/* Outlet logos: drop the <img> when the favicon fails to load or Google
+ * only has a 16px placeholder, revealing the letter tile underneath. */
+let faviconFallbackWired = false;
+function wireFaviconFallback() {
+  if (faviconFallbackWired) return;
+  faviconFallbackWired = true;
+  document.addEventListener('error', (event) => {
+    if (event.target?.classList?.contains('favicon-img')) event.target.remove();
+  }, true);
+  document.addEventListener('load', (event) => {
+    const img = event.target;
+    if (img?.classList?.contains('favicon-img') && img.naturalWidth < 32) img.remove();
+  }, true);
 }
 
 function badgeClass(article) {
@@ -6436,9 +6455,9 @@ async function loadSnapshotVersion() {
 
 async function pollSnapshotTopic(topic, { token = state.fetchToken, force = false, initial = false } = {}) {
   if (!topic || topic.custom) return false;
-  // The cloud edition is ~2.5 MB. The Worker rebuilds every desk every ten
-  // minutes, so refresh the full edition on the same cadence; the live poll
-  // keeps the visible desk current between those updates.
+  // The cloud edition is ~3 MB. The Worker rebuilds every desk every ten
+  // minutes; version.json gates the check, and the per-topic slice route
+  // means a changed edition only downloads this desk's entry.
   if (!initial && !force && Date.now() - (state.lastCloudPoll || 0) < 10 * 60 * 1000) return true;
   state.lastCloudPoll = Date.now();
   try {
@@ -6463,22 +6482,33 @@ async function pollSnapshotTopic(topic, { token = state.fetchToken, force = fals
       return true;
     }
 
-    let snapshot = null;
-    for (const url of dataSources('news.json', Date.now())) {
+    let entry = null;
+    if (REMOTE_DATA_BASE) {
       try {
-        const response = await fetch(url, { cache: 'no-store' });
-        if (!response.ok) continue;
-        const candidate = await response.json();
-        if (candidate && typeof candidate === 'object' && Object.keys(candidate).length) {
-          snapshot = candidate;
-          break;
+        const sliceResponse = await fetch(`${REMOTE_DATA_BASE}/data/news.json?topic=${encodeURIComponent(topic.id)}`, { cache: 'no-store' });
+        if (sliceResponse.ok) {
+          const slice = await sliceResponse.json();
+          entry = Array.isArray(slice?.articles) ? slice : slice?.[topic.id] || null;
         }
-      } catch {
-        // Try the next snapshot source.
-      }
+      } catch { /* fall back to the full edition below */ }
     }
-    if (!snapshot) return false;
-    const entry = snapshot?.[topic.id];
+    if (!entry) {
+      let snapshot = null;
+      for (const url of dataSources('news.json', Date.now())) {
+        try {
+          const response = await fetch(url, { cache: 'no-store' });
+          if (!response.ok) continue;
+          const candidate = await response.json();
+          if (candidate && typeof candidate === 'object' && Object.keys(candidate).length) {
+            snapshot = candidate;
+            break;
+          }
+        } catch {
+          // Try the next snapshot source.
+        }
+      }
+      entry = snapshot?.[topic.id] || null;
+    }
     if (!entry || !Array.isArray(entry.articles)) return false;
     if (token !== state.fetchToken) return false;
 
@@ -9762,6 +9792,12 @@ const PODCAST_PROGRESS_KEY = 'newsreader_podcast_progress_v1';
 const PODCAST_PROGRESS_TTL_MS = 3 * 24 * 60 * 60 * 1000;
 const PODCAST_PROGRESS_LIMIT = 60;
 const PODCAST_PROGRESS_MIN_SECONDS = 10;
+/* "Finished" means inside the last 12 seconds AND past 90% — a fixed 12s
+ * tail would mark a short clip finished halfway through. */
+function podcastNearEnd(position, duration) {
+  return Number.isFinite(duration) && duration > 0
+    && position >= duration - 12 && position >= duration * 0.9;
+}
 
 function readPodcastProgress() {
   try {
@@ -9817,7 +9853,7 @@ function savePodcastPosition(force = false) {
   state.podcastSavedAt = now;
   const position = Number(els.audioPlayer.currentTime) || 0;
   const progress = readPodcastProgress();
-  if (position < PODCAST_PROGRESS_MIN_SECONDS || position >= duration - 12) {
+  if (position < PODCAST_PROGRESS_MIN_SECONDS || podcastNearEnd(position, duration)) {
     if (progress[state.player.id]) {
       delete progress[state.player.id];
       writePodcastProgress(progress);
@@ -10009,7 +10045,7 @@ async function playEpisode(episode) {
   const saved = podcastProgressFor(episode.id);
   const savedPosition = Number(saved?.position) || 0;
   const savedDuration = Number(saved?.duration) || 0;
-  const startAt = savedPosition > PODCAST_PROGRESS_MIN_SECONDS && (!savedDuration || savedPosition < savedDuration - 12) ? savedPosition : 0;
+  const startAt = savedPosition > PODCAST_PROGRESS_MIN_SECONDS && (!savedDuration || !podcastNearEnd(savedPosition, savedDuration)) ? savedPosition : 0;
   let source = episode.audioUrl || '';
   if (state.downloads.has(String(episode.id))) {
     const record = await getDownload(episode.id).catch(() => null);
@@ -10381,6 +10417,10 @@ els.audioPlayer.addEventListener('pause', () => {
   updateDockControls();
   updateMediaSessionPlayback('paused');
   releaseWakeLock();
+  // Force-save on pause: timeupdate saves are throttled to 5s, so without
+  // this a pause just after a save can leave nothing resumable behind.
+  if (state.player.type === 'podcast') savePodcastPosition(true);
+  else if (state.player.type === 'audiobook') saveAudiobookPosition(true);
   if (state.player.type === 'radio') stopRadioTrackPoll();
 });
 
@@ -12619,6 +12659,7 @@ function boot() {
 
   restorePodcastSession();
   restoreLastStation();
+  wireFaviconFallback();
 
   loadCustomPodcasts();
   state.podcastFollowed = readFollowedShowIds();

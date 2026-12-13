@@ -1997,6 +1997,14 @@ export default {
       const plan = (await env.NEWS.get(KV_KEYS.plan, 'json')) || null;
       const topicById = new Map((plan?.topics || []).map((topic) => [topic.id, topic]));
       pruneEditionFreshness(edition, topicById);
+      // Delta slice: ?topic=<desk> returns only that desk's entry (~20 KB
+      // instead of the multi-MB full edition) for topic switches and polls.
+      const topicId = url.searchParams.get('topic') || '';
+      if (topicId) {
+        const entry = edition[topicId];
+        if (!entry) return json({ error: 'unknown-topic' }, { status: 404, cache: 'no-store' });
+        return json(entry, { cache: 'public, max-age=60, stale-while-revalidate=600' });
+      }
       return json(edition, { cache: 'public, max-age=60, stale-while-revalidate=600' });
     }
 
