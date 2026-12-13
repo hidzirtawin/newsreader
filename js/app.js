@@ -324,6 +324,23 @@ const els = {
   dockVolume: $('#dockVolume'),
   dockCloseBtn: $('#dockCloseBtn'),
   dockBookmarkBtn: $('#dockBookmarkBtn'),
+  dockDriveBtn: $('#dockDriveBtn'),
+  dockVoiceBtn: $('#dockVoiceBtn'),
+  driveOverlay: $('#driveOverlay'),
+  driveCloseBtn: $('#driveCloseBtn'),
+  drivePlayBtn: $('#drivePlayBtn'),
+  drivePrevBtn: $('#drivePrevBtn'),
+  driveNextBtn: $('#driveNextBtn'),
+  driveBackBtn: $('#driveBackBtn'),
+  driveFwdBtn: $('#driveFwdBtn'),
+  driveVoiceBtn: $('#driveVoiceBtn'),
+  driveVoiceLabel: $('#driveVoiceLabel'),
+  driveTitle: $('#driveTitle'),
+  driveSub: $('#driveSub'),
+  driveKicker: $('#driveKicker'),
+  driveArtwork: $('#driveArtwork'),
+  driveStatus: $('#driveStatus'),
+  driveVoiceHint: $('#driveVoiceHint'),
 };
 
 const state = {
@@ -9342,6 +9359,7 @@ function updateDockControls() {
   els.dockPlayBtn.innerHTML = playerIcon(playing);
   els.dockPlayBtn.setAttribute('aria-label', playing ? 'Pause' : 'Play');
   updatePlayingCards();
+  updateDriveOverlay();
 }
 
 function showDock() {
@@ -9380,6 +9398,208 @@ function closeAudioDock() {
   document.body.classList.remove('has-audio-dock');
   updatePlayingCards();
   updateMediaSessionPlayback('none');
+  closeDriveMode();
+  releaseWakeLock();
+}
+
+/* ---- Drive mode: glanceable full-screen controls, wake lock, voice ---- */
+const LAST_STATION_KEY = 'newsreader_last_station_v1';
+let screenWakeLock = null;
+
+async function acquireWakeLock() {
+  try {
+    if (!('wakeLock' in navigator)) return;
+    screenWakeLock = await navigator.wakeLock.request('screen');
+    screenWakeLock.addEventListener('release', () => { screenWakeLock = null; });
+  } catch { /* wake lock unsupported or denied */ }
+}
+
+function releaseWakeLock() {
+  try { screenWakeLock?.release(); } catch { /* already released */ }
+  screenWakeLock = null;
+}
+
+// The screen may sleep and the lock dropped while backgrounded: take it
+// again whenever playback is still running and the tab becomes visible.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && state.player.playing) acquireWakeLock();
+});
+
+function saveLastStation(station) {
+  try { safeSet(LAST_STATION_KEY, JSON.stringify(station)); } catch { /* optional */ }
+}
+
+function restoreLastStation() {
+  if (state.player.type) return; // a saved podcast session owns playback
+  let saved = null;
+  try { saved = JSON.parse(safeGet(LAST_STATION_KEY) || 'null'); } catch { /* corrupt */ }
+  if (!saved?.stream || !saved?.id) return;
+  state.player = {
+    type: 'radio',
+    id: saved.id,
+    showId: '',
+    title: saved.name || 'Radio',
+    kicker: `Live radio · ${saved.region || 'Radio'}`,
+    playing: false,
+    artwork: '',
+  };
+  els.audioPlayer.src = saved.stream;
+  showDock();
+  updateDockControls();
+  updatePlaybackMediaSession({ type: 'radio', title: state.player.title, kicker: state.player.kicker, artwork: './icon-192.png' });
+  updateMediaSessionPlayback('paused');
+  showToast(`Last station: ${state.player.title}. Press Play to resume.`, { duration: 6000 });
+}
+
+function openDriveMode() {
+  els.driveOverlay.hidden = false;
+  document.body.classList.add('drive-active');
+  updateDriveOverlay();
+}
+
+function closeDriveMode() {
+  els.driveOverlay.hidden = true;
+  document.body.classList.remove('drive-active');
+  if (els.driveStatus) els.driveStatus.textContent = '';
+}
+
+function updateDriveOverlay() {
+  if (els.driveOverlay.hidden) return;
+  const radio = state.player.type === 'radio';
+  els.driveKicker.textContent = state.player.kicker || 'Now playing';
+  els.driveTitle.textContent = state.player.title || 'Nothing playing';
+  const parts = [];
+  if (radio) parts.push('Live');
+  if (els.audioPlayer.src) parts.push(state.player.playing ? 'Playing' : 'Paused');
+  if (!radio && Number.isFinite(els.audioPlayer.duration) && els.audioPlayer.duration > 0) {
+    parts.push(`${clock(els.audioPlayer.currentTime)} / ${clock(els.audioPlayer.duration)}`);
+  }
+  els.driveSub.textContent = parts.join(' · ');
+  els.drivePlayBtn.innerHTML = playerIcon(state.player.playing);
+  els.drivePlayBtn.setAttribute('aria-label', state.player.playing ? 'Pause' : 'Play');
+  els.driveBackBtn.hidden = radio;
+  els.driveFwdBtn.hidden = radio;
+  const art = state.player.artwork;
+  if (art && els.driveArtwork.dataset.src !== art) {
+    els.driveArtwork.dataset.src = art;
+    els.driveArtwork.innerHTML = `<img src="${esc(art)}" alt="">`;
+  }
+}
+
+/* ---- Hands-free voice commands (on-device Web Speech API) ---- */
+const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
+let voiceRecognition = null;
+let voiceListening = false;
+
+function voiceSupported() { return Boolean(SpeechRecognitionCtor); }
+
+// Narrow hook: lets automated tests (and keyboard/automation fans) run the
+// same command parser the microphone uses.
+globalThis.tawinVoice = { run: runVoiceCommand, find: findStationByName, supported: voiceSupported };
+
+function setVoiceListening(on, label) {
+  voiceListening = on;
+  els.driveVoiceBtn.classList.toggle('listening', on);
+  els.driveVoiceLabel.textContent = label || (on ? 'Listening…' : 'Say a command');
+  els.dockVoiceBtn.classList.toggle('listening', on);
+}
+
+function adjustVoiceVolume(delta) {
+  const next = Math.min(1, Math.max(0, Number(els.dockVolume.value) + delta));
+  els.dockVolume.value = String(next);
+  els.audioPlayer.volume = next;
+  safeSet('newsreader_volume', String(next));
+  showToast(`Volume ${Math.round(next * 100)}%`);
+}
+
+function findStationByName(query) {
+  const clean = query.toLowerCase().replace(/[^a-z0-9. ]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!clean) return null;
+  let best = null;
+  let bestScore = 0;
+  for (const station of RADIO_STATIONS) {
+    const name = station.name.toLowerCase();
+    let score = 0;
+    if (clean === name) score = 100;
+    else if (name.includes(clean) || clean.includes(name)) score = 80;
+    else {
+      const words = name.split(/[\s.]+/).filter((word) => word.length >= 3);
+      const hits = words.filter((word) => clean.includes(word)).length;
+      if (hits && hits === words.length) score = 60;
+      else if (hits) score = 20 + hits * 10;
+    }
+    if (score > bestScore) { bestScore = score; best = station; }
+  }
+  return bestScore >= 60 ? best : null;
+}
+
+function pauseForVoice() {
+  if (state.player.type === 'podcast') {
+    podcastWantPlaying = false;
+    clearPodcastStallTimer();
+  }
+  els.audioPlayer.pause();
+  if (state.player.type === 'podcast') savePodcastPosition(true);
+}
+
+function runVoiceCommand(raw) {
+  const text = String(raw || '').toLowerCase().trim();
+  if (!text) return;
+  showToast(`Heard: “${raw}”`);
+  if (!els.driveOverlay.hidden) els.driveStatus.textContent = `“${raw}”`;
+  if (/\bnext\b.*(station|song|track)|^(next|forward)$/.test(text)) { stepPlayback(1); return; }
+  if (/\b(previous|back|last)\b.*(station|song|track)|^(previous|back)$/.test(text)) { stepPlayback(-1); return; }
+  if (/\b(pause|stop)\b/.test(text)) { pauseForVoice(); return; }
+  if (/\b(resume|continue|unpause)\b/.test(text) || /^play$/.test(text)) { togglePlayback(); return; }
+  if (/\b(louder|volume up)\b/.test(text)) { adjustVoiceVolume(0.1); return; }
+  if (/\b(quieter|softer|volume down)\b/.test(text)) { adjustVoiceVolume(-0.1); return; }
+  if (/\b(play|listen)\b/.test(text)) {
+    const query = text.replace(/\b(play|listen to|listen|radio|station|please|fm)\b/g, ' ');
+    const station = findStationByName(query);
+    if (station) { playStation(station); return; }
+    if (els.audioPlayer.src) { togglePlayback(); return; }
+    showToast('No station matched. Try “Play KROQ”.');
+    return;
+  }
+  showToast('Try: “Play KROQ”, “Next station”, or “Pause”.');
+}
+
+function startVoiceCommand() {
+  if (!voiceSupported()) {
+    showToast('Voice commands are not supported in this browser.');
+    return;
+  }
+  if (voiceListening) {
+    try { voiceRecognition?.stop(); } catch { /* already stopping */ }
+    return;
+  }
+  try {
+    if (!voiceRecognition) {
+      voiceRecognition = new SpeechRecognitionCtor();
+      voiceRecognition.lang = 'en-US';
+      voiceRecognition.interimResults = false;
+      voiceRecognition.maxAlternatives = 1;
+      voiceRecognition.onresult = (event) => {
+        const transcript = event.results?.[0]?.[0]?.transcript || '';
+        runVoiceCommand(transcript);
+      };
+      voiceRecognition.onerror = (event) => {
+        setVoiceListening(false);
+        if (event.error === 'not-allowed' || event.error === 'service-not-allowed') {
+          showToast('Microphone access is needed for voice commands.');
+        } else if (event.error !== 'aborted' && event.error !== 'no-speech') {
+          showToast('Did not catch that. Try again.');
+        }
+      };
+      voiceRecognition.onend = () => setVoiceListening(false);
+    }
+    voiceRecognition.start();
+    setVoiceListening(true, 'Listening…');
+    if (!els.driveOverlay.hidden) els.driveStatus.textContent = 'Listening…';
+  } catch {
+    setVoiceListening(false);
+    showToast('Voice commands are not available right now.');
+  }
 }
 
 const PODCAST_PROGRESS_KEY = 'newsreader_podcast_progress_v1';
@@ -9514,6 +9734,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   suppressAudioError = true;
   els.audioPlayer.pause();
   suppressAudioError = false;
+  if (type === 'radio' && !artwork) artwork = './icon-192.png'; // app icon as station art
   state.player = { type, id, showId, title, kicker, playing: true, artwork };
   podcastWantPlaying = type === 'podcast';
   podcastResumeAttempts = 0;
@@ -9540,6 +9761,9 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
     state.pendingPodcastSeek = 0;
   }, { once: true });
   els.audioPlayer.load();
+  if (type === 'radio') {
+    saveLastStation({ id, name: title, region: String(kicker || '').replace(/^Live radio · /, ''), stream: source });
+  }
   els.audioPlayer.play().catch((error) => {
     // A source switch or a stall-ladder reload interrupts play() with
     // AbortError — that is not a real failure, so recovery must continue.
@@ -9654,12 +9878,14 @@ function mediaSessionReady() {
 
 function setMediaMetadata({ title, artist, album = 'Tawin Newsreader', artwork = '' }) {
   if (!mediaSessionReady() || !title) return;
+  let art = artwork;
+  try { if (art) art = new URL(art, location.href).href; } catch { /* keep as-is */ }
   try {
     navigator.mediaSession.metadata = new MediaMetadata({
       title,
       artist: artist || 'Tawin Newsreader',
       album,
-      artwork: artwork ? [{ src: artwork }] : [],
+      artwork: art ? [{ src: art, sizes: '192x192', type: 'image/png' }] : [],
     });
   } catch { /* metadata is optional */ }
 }
@@ -9981,6 +10207,7 @@ els.audioPlayer.addEventListener('play', () => {
   updateDockControls();
   updateMediaSessionPlayback('playing');
   updateMediaSessionPosition();
+  acquireWakeLock();
 });
 
 els.audioPlayer.addEventListener('pause', () => {
@@ -9992,6 +10219,7 @@ els.audioPlayer.addEventListener('pause', () => {
   state.player.playing = false;
   updateDockControls();
   updateMediaSessionPlayback('paused');
+  releaseWakeLock();
 });
 
 els.audioPlayer.addEventListener('ended', () => {
@@ -10027,6 +10255,7 @@ els.audioPlayer.addEventListener('timeupdate', () => {
   els.dockCurrentTime.textContent = clock(els.audioPlayer.currentTime);
   els.dockDuration.textContent = clock(duration);
   els.dockSeek.value = String((els.audioPlayer.currentTime / duration) * 100);
+  updateDriveOverlay();
   updateMediaSessionPosition();
   if (state.player.type === 'podcast') savePodcastPosition();
   else if (state.player.type === 'audiobook') saveAudiobookPosition();
@@ -10099,6 +10328,29 @@ document.addEventListener('visibilitychange', () => {
 
 els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
+
+/* Drive mode + voice controls */
+els.dockDriveBtn.addEventListener('click', openDriveMode);
+els.dockVoiceBtn.addEventListener('click', startVoiceCommand);
+els.driveCloseBtn.addEventListener('click', closeDriveMode);
+els.drivePlayBtn.addEventListener('click', togglePlayback);
+els.drivePrevBtn.addEventListener('click', () => stepPlayback(-1));
+els.driveNextBtn.addEventListener('click', () => stepPlayback(1));
+els.driveBackBtn.addEventListener('click', () => {
+  els.audioPlayer.currentTime = Math.max(0, els.audioPlayer.currentTime - 15);
+});
+els.driveFwdBtn.addEventListener('click', () => {
+  els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + 15);
+});
+els.driveVoiceBtn.addEventListener('click', startVoiceCommand);
+if (!voiceSupported()) {
+  els.dockVoiceBtn.hidden = true;
+  els.driveVoiceBtn.hidden = true;
+  els.driveVoiceHint.hidden = true;
+}
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !els.driveOverlay.hidden) closeDriveMode();
+});
 
 els.feedList.addEventListener('click', (event) => {
   if (event.target.closest('[data-add-podcast]')) {
@@ -12204,6 +12456,7 @@ function boot() {
   els.audioPlayer.volume = Number(els.dockVolume.value);
 
   restorePodcastSession();
+  restoreLastStation();
 
   loadCustomPodcasts();
   state.podcastFollowed = readFollowedShowIds();

@@ -189,6 +189,29 @@ async function browserChecks() {
       return `${cards} stations`;
     });
 
+    await check('drive mode', async () => {
+      await page.click('[data-quick-topic="radio"]');
+      await page.waitForSelector('.station-card', { timeout: 15_000 });
+      await page.click('[data-station-id="kroq"] .station-play');
+      await page.waitForSelector('#audioDock:not([hidden])', { timeout: 15_000 });
+      await page.click('#dockDriveBtn');
+      await page.waitForSelector('#driveOverlay:not([hidden])', { timeout: 5_000 });
+      const title = (await page.textContent('#driveTitle')).trim();
+      assert.ok(title === 'KROQ', `drive title is ${title}`);
+      const voiceBtn = await page.evaluate(() => {
+        const el = document.getElementById('dockVoiceBtn');
+        return Boolean(el) && !el.hidden;
+      });
+      assert.ok(voiceBtn, 'voice button missing');
+      await page.keyboard.press('Escape');
+      assert.ok(await page.evaluate(() => document.getElementById('driveOverlay').hidden), 'overlay did not close');
+      await page.evaluate(() => document.getElementById('audioPlayer').pause());
+      await page.click('#dockCloseBtn');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return 'big controls + voice ready';
+    });
+
     await check('podcast search', async () => {
       await page.click('[data-quick-topic="podcasts"]');
       await page.waitForTimeout(1200);

@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=279">
+  <link rel="stylesheet" href="./css/styles.css?v=280">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -938,6 +938,12 @@
     <button id="dockBackBtn" class="dock-skip" type="button" aria-label="Back 15 seconds">−15</button>
     <button id="dockForwardBtn" class="dock-skip" type="button" aria-label="Forward 15 seconds">+15</button>
     <button id="dockNextBtn" class="dock-skip dock-nav" type="button" aria-label="Next episode" title="Next">›</button>
+    <button id="dockVoiceBtn" class="dock-skip dock-voice" type="button" aria-label="Voice command" title="Voice command">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v3"/></svg>
+    </button>
+    <button id="dockDriveBtn" class="dock-skip dock-drive" type="button" aria-label="Drive mode" title="Drive mode — big controls and voice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M4.5 16.5l5.2-3M19.5 16.5l-5.2-3"/></svg>
+    </button>
     <button id="dockBookmarkBtn" class="dock-skip dock-bookmark" type="button" aria-label="Bookmark this spot" title="Bookmark this spot" hidden>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg>
     </button>
@@ -954,6 +960,40 @@
     <audio id="audioPlayer" preload="none"></audio>
     <audio id="piperAudio" preload="none" playsinline webkit-playsinline></audio>
     <audio id="voicePreviewAudio" preload="none" playsinline webkit-playsinline></audio>
+  </div>
+
+  <!-- Drive mode: full-screen, glanceable controls for in-car use. -->
+  <div id="driveOverlay" class="drive-overlay" hidden role="dialog" aria-modal="true" aria-label="Drive mode">
+    <div class="drive-head">
+      <span id="driveKicker" class="drive-kicker">Live radio</span>
+      <button id="driveCloseBtn" class="drive-close" type="button" aria-label="Close drive mode">&times;</button>
+    </div>
+    <div id="driveArtwork" class="drive-artwork" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+    </div>
+    <div id="driveTitle" class="drive-title">Nothing playing</div>
+    <div id="driveSub" class="drive-sub"></div>
+    <div class="drive-controls">
+      <button id="drivePrevBtn" class="drive-btn" type="button" aria-label="Previous">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+      </button>
+      <button id="drivePlayBtn" class="drive-btn drive-btn-main" type="button" aria-label="Play">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button id="driveNextBtn" class="drive-btn" type="button" aria-label="Next">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+      </button>
+    </div>
+    <div class="drive-seek-row">
+      <button id="driveBackBtn" class="drive-btn drive-btn-small" type="button" aria-label="Back 15 seconds">−15</button>
+      <button id="driveFwdBtn" class="drive-btn drive-btn-small" type="button" aria-label="Forward 15 seconds">+15</button>
+    </div>
+    <div id="driveStatus" class="drive-status" role="status"></div>
+    <button id="driveVoiceBtn" class="drive-voice" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v3"/></svg>
+      <span id="driveVoiceLabel">Say a command</span>
+    </button>
+    <div id="driveVoiceHint" class="drive-voice-hint">“Play KROQ” · “Next station” · “Pause”</div>
   </div>
 
   <div id="appToast" class="toast" role="status" aria-live="polite" hidden>
