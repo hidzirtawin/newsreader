@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:44:49.180Z",
+  "updatedAt": "2026-12-13T13:17:03.729Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2640,6 +2640,81 @@
       "id": "guys-we-fucked",
       "name": "Guys We F****d",
       "feedUrl": "https://rss.pdrl.fm/5ee0be/feeds.acast.com/public/shows/67894eae7095d15b31e3f226"
+    },
+    {
+      "id": "armchair-expert",
+      "name": "Armchair Expert with Dax Shepard",
+      "feedUrl": "https://rss.art19.com/armchair-expert"
+    },
+    {
+      "id": "my-favorite-murder",
+      "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss"
+    },
+    {
+      "id": "this-american-life",
+      "name": "This American Life",
+      "feedUrl": "https://www.thisamericanlife.org/podcast/rss.xml"
+    },
+    {
+      "id": "99-percent-invisible",
+      "name": "99% Invisible",
+      "feedUrl": "https://feeds.simplecast.com/BqbsxVfO"
+    },
+    {
+      "id": "song-exploder",
+      "name": "Song Exploder",
+      "feedUrl": "https://feed.songexploder.net/SongExploder"
+    },
+    {
+      "id": "good-hang",
+      "name": "Good Hang with Amy Poehler",
+      "feedUrl": "https://feeds.megaphone.fm/good-hang-with-amy-poehler"
+    },
+    {
+      "id": "new-heights",
+      "name": "New Heights with Jason & Travis Kelce",
+      "feedUrl": "https://rss.art19.com/new-heights"
+    },
+    {
+      "id": "empire-podcast",
+      "name": "Empire: World History",
+      "feedUrl": "https://feeds.megaphone.fm/empirepodcast"
+    },
+    {
+      "id": "las-culturistas",
+      "name": "Las Culturistas with Matt Rogers and Bowen Yang",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss"
+    },
+    {
+      "id": "the-dollop",
+      "name": "The Dollop with Dave Anthony and Gareth Reynolds",
+      "feedUrl": "https://rss.art19.com/dollop"
+    },
+    {
+      "id": "last-podcast-on-the-left",
+      "name": "Last Podcast On The Left",
+      "feedUrl": "https://feeds.simplecast.com/dCXMIpJz"
+    },
+    {
+      "id": "two-hot-takes",
+      "name": "Two Hot Takes",
+      "feedUrl": "https://feeds.megaphone.fm/GLT3561373177"
+    },
+    {
+      "id": "up-and-vanished",
+      "name": "Up and Vanished",
+      "feedUrl": "https://feeds.simplecast.com/TMJbmOlL"
+    },
+    {
+      "id": "anatomy-of-murder",
+      "name": "Anatomy of Murder",
+      "feedUrl": "https://feeds.simplecast.com/GdzgJRQH"
+    },
+    {
+      "id": "bear-brook",
+      "name": "Bear Brook",
+      "feedUrl": "https://feeds.megaphone.fm/TPG7540613670"
     }
   ]
 }

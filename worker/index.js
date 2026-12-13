@@ -1920,6 +1920,36 @@ export default {
       }
     }
 
+    if (url.pathname === '/podcast-charts') {
+      /* Live chart pull (no API key): Deezer's Top Podcasts chart. This is
+       * the "what's #1 right now" source behind the Listen trending row. */
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (searchRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        const response = await fetchUpstreamText('https://api.deezer.com/chart/0/podcasts?limit=25', { headers: { Accept: 'application/json' } });
+        if (!response.ok) return json({ ok: false, error: 'deezer-chart-unavailable' }, { status: 502 });
+        const data = await response.json();
+        if (data?.error) return json({ ok: false, error: 'deezer-chart-unavailable' }, { status: 502 });
+        const results = (data.data || []).filter((show) => show?.id).map((show, index) => ({
+          source: 'deezer',
+          kind: show.rss ? 'rss' : 'show',
+          sourceId: String(show.id),
+          rank: index + 1,
+          name: show.title || 'Deezer podcast',
+          publisher: 'Deezer',
+          meta: '',
+          genre: '',
+          description: String(show.description || '').slice(0, 300),
+          imageUrl: show.picture_big || show.picture_medium || show.picture || '',
+          externalUrl: show.link || `https://www.deezer.com/show/${show.id}`,
+          feedUrl: show.rss || '',
+        }));
+        return json({ ok: true, results }, { cache: 'public, max-age=1800, stale-while-revalidate=7200' });
+      } catch {
+        return json({ ok: false, error: 'podcast-charts-failed' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/podcast-resolve') {
       const target = String(url.searchParams.get('url') || '').trim();
       if (!target) return json({ ok: false, error: 'missing-url' }, { status: 400 });

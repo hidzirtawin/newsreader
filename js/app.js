@@ -4155,12 +4155,31 @@ function closeModal(modal) {
 
 let globalSearchTimer = null;
 
+function foldSearchText(value) {
+  return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
 function globalSearchMatch(value, query) {
-  return String(value || '').toLowerCase().includes(query);
+  // Token-AND (diacritic-folded): "bbc london" finds "BBC Radio London".
+  return searchFieldsScore([value], query) >= 0;
 }
 
 function searchTokens(query) {
-  return String(query || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  return foldSearchText(query).split(/[^a-z0-9]+/).filter(Boolean);
+}
+
+function editDistance(a, b) {
+  const rows = a.length + 1;
+  const cols = b.length + 1;
+  let prev = Array.from({ length: cols }, (_v, i) => i);
+  for (let i = 1; i < rows; i += 1) {
+    const cur = [i];
+    for (let j = 1; j < cols; j += 1) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[cols - 1];
 }
 
 /**
@@ -4172,8 +4191,9 @@ function searchTokens(query) {
 function searchFieldsScore(fields, query) {
   const tokens = searchTokens(query);
   if (!tokens.length) return 0;
-  const lowered = (fields || []).map((field) => String(field || '').toLowerCase());
+  const lowered = (fields || []).map((field) => foldSearchText(field));
   const haystack = lowered.join(' ');
+  const words = haystack.split(/[^a-z0-9]+/).filter(Boolean);
   const initials = lowered.slice(0, 2).join(' ').split(/[^a-z0-9]+/).filter(Boolean).map((word) => word[0]).join('');
   let score = 0;
   for (const token of tokens) {
@@ -4185,17 +4205,24 @@ function searchFieldsScore(fields, query) {
       best = Math.max(best, weight + bonus);
     });
     if (!best && initials.includes(token)) best = 20;
+    if (!best && token.length >= 5) {
+      // Typo tolerance: one edit (two for long words) against any field word.
+      const maxDistance = token.length >= 8 ? 2 : 1;
+      const fuzzy = words.some((word) => Math.abs(word.length - token.length) <= maxDistance
+        && editDistance(token, word) <= maxDistance);
+      if (fuzzy) best = 25;
+    }
     if (!best) return -1;
     score += best;
   }
-  const phrase = String(query || '').trim().toLowerCase();
+  const phrase = foldSearchText(query).trim();
   if (phrase && haystack.includes(phrase)) score += 25;
   return score;
 }
 
 function podcastSearchScore(show, query) {
   if (!show) return -1;
-  return searchFieldsScore([
+  const base = searchFieldsScore([
     show.name,
     [show.publisher, show.hosts].filter(Boolean).join(' '),
     show.category || '',
@@ -4203,6 +4230,12 @@ function podcastSearchScore(show, query) {
     show.description || '',
     podcastGroupFor(show),
   ], query);
+  if (base < 0) return base;
+  // Chart-toppers win ties: a #1 show should outrank an obscure exact-name hit.
+  let bonus = 0;
+  if (show.trending) bonus += 15;
+  if (Number.isFinite(Number(show.chartRank))) bonus += Math.max(0, 20 - Number(show.chartRank));
+  return base + bonus;
 }
 
 async function renderGlobalSearch(rawQuery = '') {
@@ -7286,7 +7319,14 @@ function renderRadioView() {
       <span class="listen-hero-kicker"><span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span> Live audio</span>
       <h2>News radio, live</h2>
       <p>Tap any station to listen while you browse. Popular news and current-affairs stations from Malaysia, Singapore, Australia, the UK, the US and around the world.</p>
+      <div class="podcast-search-box radio-search-box">
+        <label class="visually-hidden" for="radioSearchInput">Search stations</label>
+        <input id="radioSearchInput" type="search" class="podcast-search-input" data-radio-search placeholder="Search stations — name, city, country, language…" value="${esc(state.radioQuery || '')}" autocomplete="off">
+        <button type="button" class="podcast-search-clear" data-clear-radio-search aria-label="Clear station search"${state.radioQuery ? '' : ' hidden'}>×</button>
+      </div>
+      <p class="radio-search-status" data-radio-search-status hidden></p>
     </div>
+    <p class="listen-empty" data-radio-no-results hidden>No stations match your search.</p>
     ${favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : ''}
     ${regions.map((region) => {
       const stations = RADIO_STATIONS.filter(
@@ -7297,6 +7337,41 @@ function renderRadioView() {
   </div>`;
 
   setStatus(`Live radio · ${RADIO_STATIONS.length} stations · streams open in the player below`);
+  applyRadioFilter();
+}
+
+function applyRadioFilter() {
+  const query = String(state.radioQuery || '').trim();
+  const cards = [...document.querySelectorAll('.station-card[data-station-id]')];
+  const status = document.querySelector('[data-radio-search-status]');
+  const noResults = document.querySelector('[data-radio-no-results]');
+  const clearBtn = document.querySelector('[data-clear-radio-search]');
+  if (!query) {
+    cards.forEach((card) => { card.hidden = false; });
+    document.querySelectorAll('.listen-region').forEach((section) => { section.hidden = false; });
+    if (status) status.hidden = true;
+    if (noResults) noResults.hidden = true;
+    if (clearBtn) clearBtn.hidden = true;
+    return;
+  }
+  let visible = 0;
+  cards.forEach((card) => {
+    const station = RADIO_STATIONS.find((item) => item.id === card.dataset.stationId);
+    const match = station && searchFieldsScore([
+      station.name, station.region, station.frequency || '', station.language || '', station.description || '',
+    ], query) >= 0;
+    card.hidden = !match;
+    if (match) visible += 1;
+  });
+  document.querySelectorAll('.listen-region').forEach((section) => {
+    section.hidden = ![...section.querySelectorAll('.station-card')].some((card) => !card.hidden);
+  });
+  if (status) {
+    status.textContent = `${visible} station${visible === 1 ? '' : 's'} match “${query}”`;
+    status.hidden = false;
+  }
+  if (noResults) noResults.hidden = visible > 0;
+  if (clearBtn) clearBtn.hidden = false;
 }
 
 function isExternalPodcast(show) {
@@ -7761,6 +7836,44 @@ function yourShowsMarkup() {
     <div class="my-shows-head"><h3 class="my-shows-title">Your shows</h3><span class="my-shows-count">${followed.length}</span></div>
     <div class="my-shows-grid">${tiles}</div>
   </section>`;
+}
+
+/* Live chart pull: Deezer's Top Podcasts via the Worker (/podcast-charts).
+ * Rendered as a trending row in the Listen view; tapping a card follows the
+ * show and opens it, exactly like an Add-shows directory result. */
+function trendingShowsMarkup() {
+  const items = state.podcastTrendingResults || [];
+  if (!items.length) return '';
+  const cards = items.slice(0, 12).map((item, index) => `
+    <button type="button" class="trending-card" data-trending-open="${index}" aria-label="Open ${esc(item.name)}">
+      <span class="trending-rank">${index + 1}</span>
+      ${podcastArtworkMarkup({ name: item.name, imageUrl: item.imageUrl || '' }, 'trending-art')}
+      <span class="trending-name">${esc(item.name)}</span>
+      <span class="trending-meta">${esc(item.publisher || 'Deezer')}</span>
+    </button>`).join('');
+  return `<div class="listen-section-head">
+      <h3 class="listen-section-title">Trending now</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      <span class="count-badge">Top charts</span>
+    </div>
+    <div class="trending-row">${cards}</div>`;
+}
+
+async function ensurePodcastTrending() {
+  if (state.podcastTrendingResults?.length || state.podcastTrendingLoading || !REMOTE_DATA_BASE) return;
+  state.podcastTrendingLoading = true;
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/podcast-charts`, { cache: 'no-cache' });
+    if (!response.ok) return;
+    const data = await response.json();
+    const items = (data?.results || []).map((item) => normalizeDirectoryResult(item)).filter(Boolean);
+    if (!items.length) return;
+    state.podcastTrendingResults = items;
+    const host = document.querySelector('[data-podcast-trending]');
+    if (host && state.listenMode === 'podcasts') host.innerHTML = trendingShowsMarkup();
+  } catch { /* trending is optional garnish — never disturb the view */ } finally {
+    state.podcastTrendingLoading = false;
+  }
 }
 
 function suggestedShowsMarkup() {
@@ -8758,6 +8871,7 @@ function renderPodcastsView() {
     </div>
     ${yourShowsMarkup()}
     ${suggestedShowsMarkup()}
+    <div data-podcast-trending>${trendingShowsMarkup()}</div>
     <div class="listen-section-head">
       <h3 class="listen-section-title">${isExternalPodcast(show) ? 'Listen' : 'Latest episodes'}</h3>
       <span class="listen-section-line" aria-hidden="true"></span>
@@ -8767,6 +8881,7 @@ function renderPodcastsView() {
   </div>`;
 
   renderPodcastDownloadsMeta();
+  ensurePodcastTrending();
   if (episodes.length) {
     const updated = state.podcastUpdatedAt ? formatRelativeTime(state.podcastUpdatedAt) : '';
     els.feedUpdateStatus.hidden = false;
@@ -9743,6 +9858,9 @@ function findStationByName(query) {
       const hits = words.filter((word) => clean.includes(word)).length;
       if (hits && hits === words.length) score = 60;
       else if (hits) score = 20 + hits * 10;
+      // "play BBC London": every spoken token in the station name scores high.
+      const spoken = clean.split(/[\s.]+/).filter((word) => word.length >= 3);
+      if (spoken.length && spoken.every((word) => name.includes(word))) score = Math.max(score, 75);
     }
     if (score > bestScore) { bestScore = score; best = station; }
   }
@@ -10735,6 +10853,26 @@ els.feedList.addEventListener('click', (event) => {
     }
     return;
   }
+  const trendingOpenBtn = event.target.closest('[data-trending-open]');
+  if (trendingOpenBtn) {
+    const item = (state.podcastTrendingResults || [])[Number(trendingOpenBtn.dataset.trendingOpen)];
+    if (item) {
+      const existing = findShowInLibrary(item);
+      let targetId = '';
+      if (existing) {
+        if (!isShowFollowed(existing)) followPodcastShow(existing.id);
+        targetId = existing.id;
+      } else {
+        targetId = followDirectoryShow(item)?.id || '';
+      }
+      if (targetId) {
+        state.podcastQuery = '';
+        clearPodcastDirectorySearch();
+        applyPodcastSelection(targetId);
+      }
+    }
+    return;
+  }
   const directoryOpenBtn = event.target.closest('[data-directory-open]');
   if (directoryOpenBtn) {
     const item = state.podcastDirectoryResults[Number(directoryOpenBtn.dataset.directoryOpen)];
@@ -10783,6 +10921,14 @@ els.feedList.addEventListener('click', (event) => {
   }
   if (event.target.closest('[data-podcast-search-focus]')) {
     document.getElementById('podcastSearchInput')?.focus();
+    return;
+  }
+  const clearRadioSearch = event.target.closest('[data-clear-radio-search]');
+  if (clearRadioSearch) {
+    state.radioQuery = '';
+    const input = document.getElementById('radioSearchInput');
+    if (input) { input.value = ''; input.focus(); }
+    applyRadioFilter();
     return;
   }
   const clearPodcastSearch = event.target.closest('[data-clear-podcast-search]');
@@ -10881,6 +11027,12 @@ els.feedList.addEventListener('click', (event) => {
 });
 
 els.feedList.addEventListener('input', (event) => {
+  const radioInput = event.target.closest('[data-radio-search]');
+  if (radioInput) {
+    state.radioQuery = radioInput.value;
+    applyRadioFilter();
+    return;
+  }
   const input = event.target.closest('[data-podcast-search]');
   if (!input) return;
   state.podcastQuery = input.value;
@@ -10902,6 +11054,15 @@ els.feedList.addEventListener('input', (event) => {
 });
 
 els.feedList.addEventListener('keydown', (event) => {
+  const radioInput = event.target.closest('[data-radio-search]');
+  if (radioInput && event.key === 'Enter') {
+    event.preventDefault();
+    const firstVisible = [...document.querySelectorAll('.station-card[data-station-id]')]
+      .find((card) => !card.hidden);
+    const station = firstVisible && RADIO_STATIONS.find((item) => item.id === firstVisible.dataset.stationId);
+    if (station) playStation(station);
+    return;
+  }
   const input = event.target.closest('[data-podcast-search]');
   if (!input || event.key !== 'Enter') return;
   event.preventDefault();
