@@ -988,6 +988,94 @@ function walkCollect(root, key, out, limit = 40) {
   visit(root, 0);
 }
 
+/* Google News redirect resolution (ported from scripts/refresh.mjs):
+ * scrape data-n-a-sg / data-n-a-ts off the article page, then ask the
+ * DotsSplashUi batchexecute RPC (Fbv4je garturlreq) for the real URL. */
+function googleArticleIdFromUrl(value) {
+  try {
+    const url = new URL(value);
+    if (url.hostname !== 'news.google.com') return '';
+    return url.pathname.match(/^\/(?:rss\/)?(?:articles|read)\/([^/]+)/)?.[1] || '';
+  } catch {
+    return '';
+  }
+}
+
+function buildGoogleBatchBody(items) {
+  const context = [
+    ['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1],
+    'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0,
+  ];
+  const envelopes = items.map((item, index) => {
+    const inner = ['garturlreq', context, item.id, Number(item.timestamp), item.signature];
+    return ['Fbv4je', JSON.stringify(inner), null, String(index)];
+  });
+  return `f.req=${encodeURIComponent(JSON.stringify([envelopes]))}`;
+}
+
+function parseGoogleBatch(text) {
+  let body = String(text || '');
+  if (body.includes('\n\n')) body = body.split('\n\n').slice(1).join('\n\n');
+  body = body.trim().replace(/^\)\]\}'\s*/, '');
+  let rows = null;
+  try { rows = JSON.parse(body); } catch { return []; }
+  const pairs = [];
+  for (const row of rows || []) {
+    if (!Array.isArray(row) || row[0] !== 'wrb.fr' || row[1] !== 'Fbv4je') continue;
+    let payload = row[2];
+    if (typeof payload === 'string') {
+      try { payload = JSON.parse(payload); } catch { continue; }
+    }
+    if (!Array.isArray(payload) || payload[0] !== 'garturlres' || !payload[1]) continue;
+    let requestId = null;
+    for (const cell of row.slice(3).reverse()) {
+      if (cell !== null && cell !== undefined) { requestId = String(cell); break; }
+    }
+    pairs.push({ requestId, url: payload[1] });
+  }
+  return pairs;
+}
+
+async function resolveGoogleNewsUrl(target) {
+  const id = googleArticleIdFromUrl(target);
+  if (!id) return '';
+  try {
+    const page = await fetchUpstreamText(
+      `https://news.google.com/rss/articles/${id}?hl=en-US&gl=US&ceid=US:en`,
+      { timeoutMs: 12000, headers: { Accept: '*/*' } },
+    );
+    if (!page.ok) return '';
+    // The signature attributes sit near the end of the ~600 KB page — do
+    // not truncate before they appear.
+    const html = (await page.text()).slice(0, 2000000);
+    const signature = html.match(/data-n-a-sg="([^"]+)"/)?.[1];
+    const timestamp = html.match(/data-n-a-ts="([^"]+)"/)?.[1];
+    if (!signature || !timestamp) return '';
+    const response = await fetchUpstreamText('https://news.google.com/_/DotsSplashUi/data/batchexecute', {
+      method: 'POST',
+      timeoutMs: 15000,
+      headers: {
+        'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+        Referer: 'https://news.google.com/',
+      },
+      body: buildGoogleBatchBody([{ id, signature, timestamp }]),
+    });
+    if (!response.ok) return '';
+    const pairs = parseGoogleBatch(await response.text());
+    const url = pairs[0]?.url || '';
+    if (!url) return '';
+    try {
+      const parsed = new URL(url);
+      if (parsed.hostname.endsWith('google.com')) return '';
+      return parsed.toString();
+    } catch {
+      return '';
+    }
+  } catch {
+    return '';
+  }
+}
+
 async function fetchUpstreamText(url, { timeoutMs = 10000, headers = {}, method = 'GET', body } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -1647,7 +1735,7 @@ export default {
     }
 
     if (url.pathname === '/article') {
-      const target = url.searchParams.get('url') || '';
+      let target = url.searchParams.get('url') || '';
       let parsed = null;
       try { parsed = new URL(target); } catch { /* invalid target */ }
       if (!parsed || !/^https?:$/.test(parsed.protocol)) {
@@ -1658,6 +1746,22 @@ export default {
         || /^10\./.test(host) || /^192\.168\./.test(host) || /^169\.254\./.test(host)
         || /^172\.(1[6-9]|2\d|3[01])\./.test(host)) {
         return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      // Google News redirect links (news.google.com/rss/articles/…) cannot be
+      // fetched directly — they 403 bots. Resolve the real publisher URL
+      // on-the-fly (same protocol as scripts/refresh.mjs) whenever the
+      // client's publisher-URL cache missed, then fetch that instead.
+      if (host === 'news.google.com' || host.endsWith('.google.com')) {
+        const resolved = await resolveGoogleNewsUrl(target);
+        if (resolved) {
+          let resolvedParsed = null;
+          try { resolvedParsed = new URL(resolved); } catch { /* keep original */ }
+          if (resolvedParsed && /^https?:$/.test(resolvedParsed.protocol)
+            && !isPrivateHost(resolvedParsed.hostname.toLowerCase())) {
+            target = resolved;
+            parsed = resolvedParsed;
+          }
+        }
       }
       try {
         const response = await fetchWithTimeout(target, {

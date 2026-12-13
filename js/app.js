@@ -10086,7 +10086,9 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   setPodcastReconnecting(null);
   podcastLastTime = 0;
   clearPodcastStallTimer();
-  if (type === 'podcast') els.audioPlayer.preload = 'auto';
+  // Buffer aggressively from the tap: sharp-stream edges (NME) answer in
+  // ~2s and live MP3 needs seconds of audio before Chrome will play.
+  els.audioPlayer.preload = 'auto';
   state.pendingPodcastSeek = type === 'podcast' && Number(startAt) > 1 ? Number(startAt) : 0;
   const usedHls = setAudioSource(source);
   if (type === 'radio') {
