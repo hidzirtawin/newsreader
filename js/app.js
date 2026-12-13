@@ -9520,6 +9520,8 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   if (type === 'podcast') els.audioPlayer.preload = 'auto';
   state.pendingPodcastSeek = type === 'podcast' && Number(startAt) > 1 ? Number(startAt) : 0;
   els.audioPlayer.src = source;
+  podcastSrcSetAt = Date.now();
+  podcastPlayFailedAt = 0;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
   els.dockSeek.value = '0';
   els.dockCurrentTime.textContent = '0:00';
@@ -9534,7 +9536,20 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
     state.pendingPodcastSeek = 0;
   }, { once: true });
   els.audioPlayer.load();
-  els.audioPlayer.play().catch(() => {
+  els.audioPlayer.play().catch((error) => {
+    // A source switch or a stall-ladder reload interrupts play() with
+    // AbortError — that is not a real failure, so recovery must continue.
+    if (error?.name === 'AbortError') return;
+    if (state.player.type !== type || state.player.id !== id) return; // a newer playback owns the state
+    if (type === 'podcast' && podcastWantPlaying && error?.name !== 'NotAllowedError') {
+      // Keep the stall ladder alive (play → reload → Worker proxy) instead of
+      // giving up on the first failure; it reports the final verdict.
+      podcastPlayFailedAt = Date.now();
+      state.player.playing = false;
+      updateDockControls();
+      schedulePodcastResume(800);
+      return;
+    }
     podcastWantPlaying = false;
     state.player.playing = false;
     updateDockControls();
@@ -9549,8 +9564,20 @@ function togglePlayback() {
       nextPodcastEpisode({ auto: true });
       return;
     }
-    if (state.player.type === 'podcast') podcastWantPlaying = true;
-    els.audioPlayer.play().catch(() => showToast('This audio stream could not be played.'));
+    if (state.player.type === 'podcast') {
+      podcastWantPlaying = true;
+      podcastResumeAttempts = 0;
+    }
+    els.audioPlayer.play().catch((error) => {
+      if (state.player.type === 'podcast' && podcastWantPlaying && error?.name !== 'NotAllowedError') {
+        podcastPlayFailedAt = Date.now();
+        state.player.playing = false;
+        updateDockControls();
+        schedulePodcastResume(800);
+        return;
+      }
+      showToast('This audio stream could not be played.');
+    });
   } else {
     podcastWantPlaying = false;
     clearPodcastStallTimer();
@@ -9769,6 +9796,12 @@ function setupMediaSessionHandlers() {
       if (!state.listeningPaused) toggleListeningPause();
       return;
     }
+    // A lock-screen/headset pause is a deliberate user action: never
+    // let the stall ladder auto-resume over it.
+    if (state.player.type === 'podcast') {
+      podcastWantPlaying = false;
+      clearPodcastStallTimer();
+    }
     els.audioPlayer.pause();
     if (state.player.type === 'podcast') savePodcastPosition(true);
   });
@@ -9808,6 +9841,13 @@ let podcastResumeAttempts = 0;
 let podcastLastTime = 0;
 const PODCAST_STALL_RESUME_MS = 1200;
 const PODCAST_MAX_RESUME_ATTEMPTS = 3;
+/* A freshly-set source needs time to walk redirect chains and buffer.
+ * Reloading it too early aborts a healthy first load — the aborted play()
+ * then used to tear this ladder down — so gentle nudges run during the
+ * grace window before any src mutation or give-up is allowed. */
+const PODCAST_FIRST_LOAD_GRACE_MS = 8000;
+let podcastSrcSetAt = 0;
+let podcastPlayFailedAt = 0;
 
 function clearPodcastStallTimer() {
   if (podcastStallTimer) {
@@ -9835,6 +9875,17 @@ function resumePodcastStall(forId) {
     podcastStallSince = 0;
     return;
   }
+  // Grace window for a fresh source: only nudge playback. A hard media error
+  // or a recent play() rejection skips the wait because reloading a failing
+  // stream is the right move — only slow-but-healthy loads get the grace.
+  const playFailing = podcastPlayFailedAt && Date.now() - podcastPlayFailedAt < 2500;
+  if (!audio.error && !playFailing && Date.now() - (podcastSrcSetAt || 0) < PODCAST_FIRST_LOAD_GRACE_MS) {
+    if (audio.paused && !audio.ended) {
+      audio.play().catch(() => { podcastPlayFailedAt = Date.now(); });
+    }
+    schedulePodcastResume(2000);
+    return;
+  }
   if (podcastResumeAttempts >= PODCAST_MAX_RESUME_ATTEMPTS) {
     podcastWantPlaying = false;
     state.player.playing = false;
@@ -9845,7 +9896,7 @@ function resumePodcastStall(forId) {
   }
   podcastResumeAttempts += 1;
   if (audio.paused && podcastResumeAttempts === 1) {
-    audio.play().catch(() => schedulePodcastResume(1000));
+    audio.play().catch(() => { podcastPlayFailedAt = Date.now(); schedulePodcastResume(1000); });
     schedulePodcastResume(2500);
     return;
   }
@@ -9860,9 +9911,10 @@ function resumePodcastStall(forId) {
   state.pendingPodcastSeek = position;
   suppressAudioError = true;
   audio.src = target;
+  podcastSrcSetAt = Date.now();
   audio.load();
   suppressAudioError = false;
-  audio.play().catch(() => schedulePodcastResume(1500));
+  audio.play().catch(() => { podcastPlayFailedAt = Date.now(); schedulePodcastResume(1500); });
   schedulePodcastResume(3000);
 }
 
@@ -9878,6 +9930,7 @@ els.audioPlayer.addEventListener('playing', () => {
   clearPodcastStallTimer();
   podcastStallSince = 0;
   podcastResumeAttempts = 0;
+  podcastPlayFailedAt = 0;
   podcastLastTime = els.audioPlayer.currentTime || 0;
 });
 
@@ -11984,6 +12037,9 @@ function updateIsBusy() {
     || state.videoOpen
     || anyModalOpen()
     || mediaIsPlaying()
+    // A podcast that still intends to play (buffering, stall recovery) counts
+    // as busy: reloading mid-recovery would strand the episode at 0:00.
+    || (state.player?.type === 'podcast' && podcastWantPlaying)
     || state.pendingListenResume,
   );
 }

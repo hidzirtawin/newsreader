@@ -299,6 +299,46 @@ async function browserChecks() {
       return `${cards} recent episodes`;
     });
 
+    await check('slow-feed first episode plays', async () => {
+      // No Such Thing As A Fish streams through a five-hop redirect chain that
+      // takes seconds to produce metadata; the first play must survive that
+      // without the stall ladder aborting the load or the user switching away.
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(900);
+      await page.fill('[data-podcast-search]', 'no such thing as a fish');
+      await page.waitForSelector('[data-directory-open]', { timeout: 60_000 });
+      await page.click('[data-directory-open="0"]');
+      await page.waitForSelector('.episode-card', { timeout: 90_000 });
+      const cards = await page.locator('.episode-card').count();
+      assert.ok(cards > 0, 'no episodes listed for no-such-thing-as-a-fish');
+      await page.evaluate(() => {
+        window.__failToasts = [];
+        new MutationObserver(() => {
+          document.querySelectorAll('.toast, #toast, [class*="toast"]').forEach((el) => {
+            const text = el.textContent || '';
+            if (/could not be played|unavailable right now/i.test(text) && !window.__failToasts.includes(text)) {
+              window.__failToasts.push(text);
+            }
+          });
+        }).observe(document.body, { childList: true, subtree: true, characterData: true });
+      });
+      await page.click('.episode-card .episode-play');
+      await page.waitForFunction(() => {
+        const audio = document.getElementById('audioPlayer');
+        return audio && !audio.paused && audio.currentTime > 1;
+      }, null, { timeout: 45_000 });
+      const failureToasts = await page.evaluate(() => window.__failToasts || []);
+      assert.deepEqual(failureToasts, [], `first play reported a failure: ${failureToasts.join('; ')}`);
+      await page.click('#dockPlayBtn');
+      await page.waitForTimeout(500);
+      await page.evaluate(() => { window.confirm = () => true; });
+      await page.click('[data-remove-show]');
+      await page.waitForTimeout(800);
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(900);
+      return `${cards} episodes, first played without switching`;
+    });
+
     await check('read-aloud starts', async () => {
       await page.waitForSelector('.news-card', { timeout: 45_000 });
       const card = page.locator('.news-card').first();
