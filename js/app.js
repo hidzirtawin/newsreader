@@ -9393,6 +9393,7 @@ function closeAudioDock() {
   clearRadioTrack();
   if (state.player.type === 'podcast') savePodcastPosition(true);
   suppressAudioError = true;
+  destroyHlsPlayer();
   els.audioPlayer.pause();
   els.audioPlayer.removeAttribute('src');
   els.audioPlayer.load();
@@ -9429,6 +9430,39 @@ document.addEventListener('visibilitychange', () => {
   if (!document.hidden && state.player.playing) acquireWakeLock();
 });
 
+/* ---- HLS sources (BBC streams) ----
+ * Safari plays .m3u8 natively in <audio>; other browsers get the vendored
+ * hls.js (js/vendor/hls.min.js) driving Media Source Extensions. Returns
+ * true when hls.js owns the element (callers then skip audio.load()). */
+let hlsPlayer = null;
+function isHlsSource(src) { return /\.m3u8(?:\?|$)/i.test(String(src || '')); }
+function destroyHlsPlayer() {
+  if (!hlsPlayer) return;
+  try { hlsPlayer.destroy(); } catch { /* already gone */ }
+  hlsPlayer = null;
+}
+function setAudioSource(src) {
+  destroyHlsPlayer();
+  const audio = els.audioPlayer;
+  const HlsCtor = globalThis.Hls;
+  if (isHlsSource(src) && !audio.canPlayType('application/vnd.apple.mpegurl') && HlsCtor?.isSupported?.()) {
+    hlsPlayer = new HlsCtor({ enableWorker: true, backBufferLength: 90 });
+    hlsPlayer.on(HlsCtor.Events.ERROR, (_event, data) => {
+      if (!data?.fatal || !hlsPlayer) return;
+      if (data.type === HlsCtor.ErrorTypes.NETWORK_ERROR) {
+        try { hlsPlayer.startLoad(); } catch { /* retrying via playlist */ }
+      } else if (data.type === HlsCtor.ErrorTypes.MEDIA_ERROR) {
+        try { hlsPlayer.recoverMediaError(); } catch { /* next segment usually heals */ }
+      }
+    });
+    hlsPlayer.loadSource(src);
+    hlsPlayer.attachMedia(audio);
+    return true;
+  }
+  audio.src = src;
+  return false;
+}
+
 function saveLastStation(station) {
   try { safeSet(LAST_STATION_KEY, JSON.stringify(station)); } catch { /* optional */ }
 }
@@ -9450,7 +9484,7 @@ function restoreLastStation() {
     artwork,
     stream: saved.stream,
   };
-  els.audioPlayer.src = saved.stream;
+  setAudioSource(saved.stream);
   showDock();
   updateDockControls();
   updatePlaybackMediaSession({ type: 'radio', title: state.player.title, kicker: state.player.kicker, artwork });
@@ -9531,7 +9565,8 @@ const RADIO_LOGO_DOMAINS = {
 function stationLogoUrl(station) {
   if (!station) return '';
   if (station.logo) return station.logo;
-  const domain = RADIO_LOGO_DOMAINS[station.id] || '';
+  const domain = RADIO_LOGO_DOMAINS[station.id]
+    || (String(station.id || '').startsWith('bbc-') ? 'bbc.co.uk' : '');
   if (!domain) return '';
   return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`;
 }
@@ -9826,7 +9861,7 @@ function restorePodcastSession() {
   podcastWantPlaying = false;
   state.podcastSwitchUntil = Date.now() + 2000;
   state.pendingPodcastSeek = position;
-  els.audioPlayer.src = entry.audioUrl;
+  const usedHlsRestore = setAudioSource(entry.audioUrl);
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
   els.dockCurrentTime.textContent = clock(position);
   els.dockDuration.textContent = duration > 0 ? clock(duration) : '0:00';
@@ -9843,7 +9878,7 @@ function restorePodcastSession() {
   };
   if (els.audioPlayer.readyState >= 1) apply();
   else els.audioPlayer.addEventListener('loadedmetadata', apply, { once: true });
-  els.audioPlayer.load();
+  if (!usedHlsRestore) els.audioPlayer.load();
   showToast(`Last podcast saved at ${clock(position)}. Press Play to resume.`);
 }
 
@@ -9869,7 +9904,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   clearPodcastStallTimer();
   if (type === 'podcast') els.audioPlayer.preload = 'auto';
   state.pendingPodcastSeek = type === 'podcast' && Number(startAt) > 1 ? Number(startAt) : 0;
-  els.audioPlayer.src = source;
+  const usedHls = setAudioSource(source);
   podcastSrcSetAt = Date.now();
   podcastPlayFailedAt = 0;
   els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
@@ -9885,7 +9920,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
     }
     state.pendingPodcastSeek = 0;
   }, { once: true });
-  els.audioPlayer.load();
+  if (!usedHls) els.audioPlayer.load();
   if (type === 'radio') {
     saveLastStation({ id, name: title, region: String(kicker || '').replace(/^Live radio · /, ''), stream: source });
   }
@@ -10283,9 +10318,9 @@ function resumePodcastStall(forId) {
   }
   state.pendingPodcastSeek = position;
   suppressAudioError = true;
-  audio.src = target;
+  const usedHlsResume = setAudioSource(target);
   podcastSrcSetAt = Date.now();
-  audio.load();
+  if (!usedHlsResume) audio.load();
   suppressAudioError = false;
   audio.play().catch(() => { podcastPlayFailedAt = Date.now(); schedulePodcastResume(1500); });
   schedulePodcastResume(3000);

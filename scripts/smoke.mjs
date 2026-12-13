@@ -202,6 +202,10 @@ async function browserChecks() {
       const absolute = await page.locator('[data-station-id="absolute-radio"]').count();
       const nts = await page.locator('[data-station-id="nts1"]').count();
       assert.ok(planet === 1 && absolute === 1 && nts === 1, 'British rock stations missing');
+      const bbc6 = await page.locator('[data-station-id="bbc-6-music"]').count();
+      const bbcLondon = await page.locator('[data-station-id="bbc-radio-london"]').count();
+      assert.ok(bbc6 === 1 && bbcLondon === 1, 'BBC stations missing');
+      assert.ok(cards >= 280, `only ${cards} stations after BBC pack`);
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
       return `${cards} stations`;

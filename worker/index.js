@@ -779,6 +779,50 @@ function cleanStreamTitle(raw) {
   return { title: text, trackId: '' };
 }
 
+/* BBC streams are HLS (MPEG-TS segments carry no song metadata), but the
+ * BBC Sounds RMS segments API publishes the current track per service.
+ * The service id is the folder/filename in the stream URL itself
+ * (.../pool_…/live/ww/bbc_radio_two/… or …/ak/bbc_radio_sheffield.m3u8). */
+function bbcServiceFromUrl(parsed) {
+  const path = parsed.pathname || '';
+  const poolMatch = /\/pool_\d+\/live\/ww\/([^/]+)\//.exec(path);
+  if (poolMatch) return poolMatch[1];
+  const fileMatch = /\/([^/]+)\.m3u8$/i.exec(path);
+  if (fileMatch) return fileMatch[1];
+  return '';
+}
+
+function isBbcStreamUrl(parsed) {
+  const host = parsed.hostname.toLowerCase();
+  return (host.endsWith('.bbci.co.uk') || host === 'bbci.co.uk' || host.endsWith('akamaized.net'))
+    && Boolean(bbcServiceFromUrl(parsed));
+}
+
+async function sampleBbcTrack(parsed) {
+  const service = bbcServiceFromUrl(parsed);
+  if (!/^[a-z0-9_]+$/.test(service)) return { ok: false, error: 'bbc-unknown-service' };
+  try {
+    const api = `https://rms.api.bbc.co.uk/v2/services/${service}/segments/latest?experience=domestic&offset=0&limit=3`;
+    const response = await fetchWithTimeout(api, { timeoutMs: 10000, headers: { Accept: 'application/json' } });
+    if (!response.ok) return { ok: true, title: '', trackId: '', at: Date.now() };
+    const data = await response.json().catch(() => null);
+    const items = Array.isArray(data?.data) ? data.data : [];
+    const labelOf = (item) => String(item?.offset?.label || '');
+    const current = items.find((item) => labelOf(item) === 'Now Playing')
+      || (items.length && labelOf(items[0]) === 'Less Than a Minute Ago' ? items[0] : null);
+    if (!current || current.segment_type !== 'music') {
+      return { ok: true, title: '', trackId: '', at: Date.now() };
+    }
+    const clean = (value) => String(value || '').trim().replace(/\s+/g, ' ');
+    const artist = clean(current.titles?.primary);
+    const track = clean(current.titles?.secondary);
+    const title = artist && track ? `${artist} - ${track}` : (artist || track);
+    return { ok: true, title, trackId: '', at: Date.now() };
+  } catch {
+    return { ok: true, title: '', trackId: '', at: Date.now() };
+  }
+}
+
 async function sampleIcyTrack(target) {
   let lastError = 'radio-meta-failed';
   // Connection resets happen on some stream edges; one retry is cheap.
@@ -1691,7 +1735,9 @@ export default {
       /* Now-playing sampler: the <audio> element cannot expose ICY stream
        * metadata, so the app asks the worker to open the stream with
        * Icy-MetaData: 1, read up to the first metadata block, and report
-       * the TrackTitle — then hang up instead of streaming the audio. */
+       * the TrackTitle — then hang up instead of streaming the audio.
+       * BBC HLS streams have no ICY blocks; for those the worker reads the
+       * BBC Sounds RMS segments API instead (see sampleBbcTrack). */
       const target = url.searchParams.get('url') || '';
       let parsed = null;
       try { parsed = new URL(target); } catch { /* invalid target */ }
@@ -1722,7 +1768,9 @@ export default {
         }
       }
       try {
-        const track = await sampleIcyTrack(parsed.toString());
+        const track = isBbcStreamUrl(parsed)
+          ? await sampleBbcTrack(parsed)
+          : await sampleIcyTrack(parsed.toString());
         const fetchedAt = Date.now();
         const body = JSON.stringify(track);
         if (track.ok) {
