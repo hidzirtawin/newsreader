@@ -4612,6 +4612,21 @@ body.has-audio-dock {
   white-space: nowrap;
 }
 
+/* Now-playing song pulled from the stream's ICY metadata. */
+.dock-track {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #93c5fd;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dock-track::before {
+  content: "♪ ";
+  color: #6ee7b7;
+}
+
 .dock-progress {
   flex: 1 1 auto;
   display: flex;
@@ -4820,6 +4835,19 @@ body.has-audio-dock {
   min-height: 1.2em;
   font-size: clamp(0.95rem, 2.4vh, 1.25rem);
   color: #94a3b8;
+}
+
+.drive-track {
+  max-width: 92vw;
+  font-size: clamp(1.05rem, 3vh, 1.6rem);
+  font-weight: 600;
+  color: #93c5fd;
+  overflow-wrap: anywhere;
+}
+
+.drive-track::before {
+  content: "♪ ";
+  color: var(--highlight-green, #22c55e);
 }
 
 .drive-controls {

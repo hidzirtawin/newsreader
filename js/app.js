@@ -310,6 +310,7 @@ const els = {
   dockPlayBtn: $('#dockPlayBtn'),
   dockKicker: $('#dockKicker'),
   dockTitle: $('#dockTitle'),
+  dockTrack: $('#dockTrack'),
   dockLive: $('#dockLive'),
   dockStatus: $('#dockStatus'),
   dockProgress: $('#dockProgress'),
@@ -337,6 +338,7 @@ const els = {
   driveVoiceLabel: $('#driveVoiceLabel'),
   driveTitle: $('#driveTitle'),
   driveSub: $('#driveSub'),
+  driveTrack: $('#driveTrack'),
   driveKicker: $('#driveKicker'),
   driveArtwork: $('#driveArtwork'),
   driveStatus: $('#driveStatus'),
@@ -9387,6 +9389,8 @@ function closeAudioDock() {
   clearPodcastStallTimer();
   setPodcastReconnecting(null);
   podcastResumeAttempts = 0;
+  stopRadioTrackPoll();
+  clearRadioTrack();
   if (state.player.type === 'podcast') savePodcastPosition(true);
   suppressAudioError = true;
   els.audioPlayer.pause();
@@ -9442,6 +9446,7 @@ function restoreLastStation() {
     kicker: `Live radio · ${saved.region || 'Radio'}`,
     playing: false,
     artwork: '',
+    stream: saved.stream,
   };
   els.audioPlayer.src = saved.stream;
   showDock();
@@ -9490,6 +9495,82 @@ function updateDriveOverlay() {
 const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 let voiceRecognition = null;
 let voiceListening = false;
+
+/* ---- Radio now-playing: ICY track metadata sampled by the worker ----
+ * The <audio> element cannot expose in-stream metadata, so the worker
+ * opens the stream with Icy-MetaData: 1 and reports the current title.
+ * Polled only while a station is actually playing. */
+let radioTrackTimer = null;
+let radioTrackToken = 0;
+
+function stopRadioTrackPoll() {
+  if (radioTrackTimer) {
+    clearInterval(radioTrackTimer);
+    radioTrackTimer = null;
+  }
+  radioTrackToken += 1;
+}
+
+function clearRadioTrack() {
+  state.player.track = '';
+  state.player.trackId = '';
+  if (els.dockTrack) {
+    els.dockTrack.hidden = true;
+    els.dockTrack.textContent = '';
+  }
+  if (els.driveTrack) {
+    els.driveTrack.hidden = true;
+    els.driveTrack.textContent = '';
+  }
+}
+
+function applyRadioTrack(title, trackId) {
+  const clean = String(title || '').trim();
+  if (!clean || clean === state.player.track) return;
+  state.player.track = clean;
+  state.player.trackId = String(trackId || '');
+  if (els.dockTrack) {
+    els.dockTrack.textContent = clean;
+    els.dockTrack.hidden = false;
+  }
+  if (els.driveTrack) {
+    els.driveTrack.textContent = clean;
+    els.driveTrack.hidden = false;
+  }
+  // The lock screen and drive mode should show the song, not the station:
+  // station name moves to the artist slot.
+  setMediaMetadata({
+    title: clean,
+    artist: state.player.title || 'Live radio',
+    album: 'Tawin Newsreader',
+    artwork: state.player.artwork || './icon-192.png',
+  });
+}
+
+async function pollRadioTrack(token) {
+  if (token !== radioTrackToken) return;
+  const stream = state.player.stream;
+  if (state.player.type !== 'radio' || !stream) {
+    stopRadioTrackPoll();
+    return;
+  }
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/radio-meta?url=${encodeURIComponent(stream)}`, { cache: 'no-store' });
+    if (!response.ok) return;
+    const data = await response.json();
+    if (token !== radioTrackToken || state.player.type !== 'radio') return;
+    if (!data?.ok || !data.title) return;
+    applyRadioTrack(data.title, data.trackId);
+  } catch { /* metadata is optional — never disturb playback */ }
+}
+
+function startRadioTrackPoll() {
+  stopRadioTrackPoll();
+  if (state.player.type !== 'radio' || !state.player.stream) return;
+  const token = radioTrackToken;
+  pollRadioTrack(token);
+  radioTrackTimer = setInterval(() => pollRadioTrack(token), 25000);
+}
 
 function voiceSupported() { return Boolean(SpeechRecognitionCtor); }
 
@@ -9735,7 +9816,8 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   els.audioPlayer.pause();
   suppressAudioError = false;
   if (type === 'radio' && !artwork) artwork = './icon-192.png'; // app icon as station art
-  state.player = { type, id, showId, title, kicker, playing: true, artwork };
+  state.player = { type, id, showId, title, kicker, playing: true, artwork, stream: type === 'radio' ? source : '' };
+  clearRadioTrack();
   podcastWantPlaying = type === 'podcast';
   podcastResumeAttempts = 0;
   podcastStallSince = 0;
@@ -10208,6 +10290,7 @@ els.audioPlayer.addEventListener('play', () => {
   updateMediaSessionPlayback('playing');
   updateMediaSessionPosition();
   acquireWakeLock();
+  if (state.player.type === 'radio') startRadioTrackPoll();
 });
 
 els.audioPlayer.addEventListener('pause', () => {
@@ -10220,6 +10303,7 @@ els.audioPlayer.addEventListener('pause', () => {
   updateDockControls();
   updateMediaSessionPlayback('paused');
   releaseWakeLock();
+  if (state.player.type === 'radio') stopRadioTrackPoll();
 });
 
 els.audioPlayer.addEventListener('ended', () => {

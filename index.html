@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=280">
+  <link rel="stylesheet" href="./css/styles.css?v=281">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -926,6 +926,7 @@
     <div class="dock-info">
       <span id="dockKicker" class="dock-kicker">Live radio</span>
       <span id="dockTitle" class="dock-title">Station</span>
+      <span id="dockTrack" class="dock-track" hidden></span>
     </div>
     <span id="dockLive" class="dock-live">Live</span>
     <span id="dockStatus" class="dock-status" role="status" hidden>Reconnecting…</span>
@@ -973,6 +974,7 @@
     </div>
     <div id="driveTitle" class="drive-title">Nothing playing</div>
     <div id="driveSub" class="drive-sub"></div>
+    <div id="driveTrack" class="drive-track" hidden></div>
     <div class="drive-controls">
       <button id="drivePrevBtn" class="drive-btn" type="button" aria-label="Previous">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>

@@ -119,6 +119,20 @@ async function staticChecks() {
     return `${items} items, cache ${first.headers.get('x-cache')}→${second.headers.get('x-cache')}`;
   });
 
+  await check('worker radio track metadata', async () => {
+    const target = encodeURIComponent('https://live.amperwave.net/direct/audacy-kroqfmaac-imc');
+    const response = await fetch(`${REMOTE}/radio-meta?url=${target}`, {
+      headers: { Origin: 'https://hidzirtawin.github.io', Referer: BASE },
+      signal: AbortSignal.timeout(45_000),
+    });
+    assert.equal(response.status, 200, `HTTP ${response.status}`);
+    const data = await response.json();
+    assert.equal(data.ok, true, `not ok: ${data.error || 'unknown'}`);
+    assert.ok(typeof data.title === 'string', 'missing title');
+    assert.ok(response.headers.get('x-cache'), 'missing x-cache header');
+    return data.title ? `“${data.title}”` : 'ok (silent block)';
+  });
+
   await check('server speech audio', async () => {
     const text = encodeURIComponent('Newsreader smoke test.');
     const response = await fetch(`${REMOTE}/tts?voice=en_US-libritts_r-medium&speaker=0&rate=1&text=${text}`, {

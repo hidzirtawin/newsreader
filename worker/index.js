@@ -753,6 +753,113 @@ async function runPodcastCrawl(env) {
 /* Multi-source podcast search + link resolver                         */
 /* ------------------------------------------------------------------ */
 
+/* ICY (Shoutcast/Icecast) in-stream metadata: request the stream with
+ * Icy-MetaData: 1, skip the first audio block of icy-metaint bytes, then
+ * read the metadata block that follows. Hang up as soon as the title is
+ * known — we never want to relay the audio itself. */
+const RADIO_META_TTL_MS = 20 * 1000;
+
+/* iHeart packs vendor attributes into StreamTitle
+ * ("Artist - text=\"Song\" song_spot=... itunesTrackId=..."). Keep only
+ * the human-readable song, plus its track id when present. */
+function cleanStreamTitle(raw) {
+  let text = String(raw || '').trim();
+  if (!text) return { title: '' };
+  const textMatch = /(?:^|[\s;])text="([^"]*)"/.exec(text);
+  const idMatch = /itunesTrackId="(\d+)"/.exec(text);
+  if (textMatch) {
+    const artist = text.split(/\s-\s*text="/)[0].trim().replace(/\s*;.*$/, '').trim();
+    const song = textMatch[1].trim();
+    // iHeart writes itunesTrackId="0" when it has no real identifier.
+    const trackId = idMatch && idMatch[1] !== '0' ? idMatch[1] : '';
+    return { title: artist && song ? `${artist} - ${song}` : (song || artist), trackId };
+  }
+  // Plain "Artist - Title" — drop any trailing key="value" attributes.
+  text = text.replace(/[\s;][a-zA-Z_][a-zA-Z0-9_]*="[^"]*"/g, '').trim();
+  return { title: text, trackId: '' };
+}
+
+async function sampleIcyTrack(target) {
+  let lastError = 'radio-meta-failed';
+  // Connection resets happen on some stream edges; one retry is cheap.
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      return await sampleIcyTrackOnce(target);
+    } catch (error) {
+      lastError = error?.name === 'AbortError' ? 'stream-timeout' : 'stream-fetch-failed';
+      if (error?.name === 'AbortError') break; // a timeout will not be faster on retry
+    }
+  }
+  return { ok: false, error: lastError };
+}
+
+async function sampleIcyTrackOnce(target) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
+  try {
+    const response = await fetch(target, {
+      headers: {
+        'User-Agent': USER_AGENT,
+        'Icy-MetaData': '1',
+        Accept: 'audio/*,*/*;q=0.8',
+      },
+      redirect: 'follow',
+      signal: controller.signal,
+    });
+    if (!response.ok || !response.body) {
+      return { ok: false, error: `stream-http-${response.status}` };
+    }
+    const type = String(response.headers.get('content-type') || '').toLowerCase();
+    if (type.includes('text/html')) return { ok: false, error: 'not-audio' };
+    const metaint = Number(response.headers.get('icy-metaint') || 0);
+    if (!metaint) return { ok: false, error: 'no-icy-metadata' };
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder('utf-8');
+    // Accumulate raw bytes until the metadata block is complete.
+    let pending = new Uint8Array(0);
+    const fill = async (bytes) => {
+      while (pending.length < bytes) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        const merged = new Uint8Array(pending.length + value.length);
+        merged.set(pending);
+        merged.set(value, pending.length);
+        pending = merged;
+      }
+      return pending.length >= bytes;
+    };
+
+    // Titles often arrive one or two blocks late, so scan a few metadata
+    // blocks (cheap: read speed, not playback speed) before giving up.
+    let title = '';
+    let trackId = '';
+    for (let block = 0; block < 8 && !title; block += 1) {
+      if (!(await fill(metaint))) return title ? { ok: true, title, trackId, at: Date.now() } : { ok: false, error: 'stream-ended' };
+      pending = pending.subarray(metaint);
+      if (!(await fill(1))) return title ? { ok: true, title, trackId, at: Date.now() } : { ok: false, error: 'stream-ended' };
+      const metaLength = pending[0] * 16;
+      pending = pending.subarray(1);
+      if (metaLength > 0) {
+        if (!(await fill(metaLength))) return title ? { ok: true, title, trackId, at: Date.now() } : { ok: false, error: 'stream-ended' };
+        const text = decoder.decode(pending.subarray(0, metaLength)).split('\x00')[0];
+        const match = /StreamTitle='([^']*)'/.exec(text);
+        if (match) {
+          const cleaned = cleanStreamTitle(match[1]);
+          if (cleaned.title) title = cleaned.title;
+          if (cleaned.trackId) trackId = cleaned.trackId;
+        }
+        pending = pending.subarray(metaLength);
+      }
+    }
+    try { await reader.cancel(); } catch { /* already closed */ }
+    return { ok: true, title, trackId, at: Date.now() };
+  } finally {
+    clearTimeout(timer);
+    controller.abort();
+  }
+}
+
 function isPrivateHost(host) {
   const value = String(host || '').toLowerCase();
   return value === 'localhost' || value === '127.0.0.1' || value.endsWith('.local')
@@ -762,6 +869,26 @@ function isPrivateHost(host) {
 
 const searchHits = new Map();
 const RSS_CACHE_TTL_MS = 15 * 60 * 1000;
+/* Now-playing samples are polled once per playing station, so this bucket
+ * only needs to stop a runaway client, not a topic open. */
+const radioHits = new Map();
+function radioRateLimited(ip) {
+  if (!ip) return false;
+  const now = Date.now();
+  const entry = radioHits.get(ip) || { start: now, count: 0 };
+  if (now - entry.start > 60_000) {
+    entry.start = now;
+    entry.count = 0;
+  }
+  entry.count += 1;
+  radioHits.set(ip, entry);
+  if (radioHits.size > 4000) {
+    for (const [key, value] of radioHits) {
+      if (now - value.start > 120_000) radioHits.delete(key);
+    }
+  }
+  return entry.count > 60;
+}
 /* The /rss feed cache gets its own, more generous bucket: opening a topic
  * can miss on dozens of feeds at once, which must not starve podcast
  * search of its shared allowance. */
@@ -1557,6 +1684,65 @@ export default {
         });
       } catch {
         return json({ ok: false, error: 'audio-fetch-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/radio-meta') {
+      /* Now-playing sampler: the <audio> element cannot expose ICY stream
+       * metadata, so the app asks the worker to open the stream with
+       * Icy-MetaData: 1, read up to the first metadata block, and report
+       * the TrackTitle — then hang up instead of streaming the audio. */
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      if (!parsed || !/^https?:$/.test(parsed.protocol)) {
+        return json({ ok: false, error: 'invalid-url' }, { status: 400 });
+      }
+      if (isPrivateHost(parsed.hostname.toLowerCase())) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (radioRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429 });
+      const cacheKey = new Request(`${url.origin}/radio-meta?u=${encodeURIComponent(parsed.toString())}`);
+      let hit = null;
+      try { hit = await caches.default.match(cacheKey); } catch { /* cache unavailable */ }
+      if (hit) {
+        const fetchedAt = Number(hit.headers.get('x-fetched-at') || 0);
+        if (fetchedAt && Date.now() - fetchedAt < RADIO_META_TTL_MS) {
+          const body = await hit.text();
+          return new Response(body, {
+            headers: {
+              ...CORS,
+              'Content-Type': 'application/json; charset=utf-8',
+              'Cache-Control': 'public, max-age=15',
+              'X-Cache': 'HIT',
+              'X-Fetched-At': String(fetchedAt),
+            },
+          });
+        }
+      }
+      try {
+        const track = await sampleIcyTrack(parsed.toString());
+        const fetchedAt = Date.now();
+        const body = JSON.stringify(track);
+        if (track.ok) {
+          try {
+            await caches.default.put(cacheKey, new Response(body, {
+              headers: { 'Content-Type': 'application/json; charset=utf-8', 'X-Fetched-At': String(fetchedAt) },
+            }));
+          } catch { /* cache unavailable — still serve the sample */ }
+        }
+        return new Response(body, {
+          headers: {
+            ...CORS,
+            'Content-Type': 'application/json; charset=utf-8',
+            'Cache-Control': 'public, max-age=15',
+            'X-Cache': 'MISS',
+            'X-Fetched-At': String(fetchedAt),
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'radio-meta-failed' }, { status: 502 });
       }
     }
 
