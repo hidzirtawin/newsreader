@@ -176,6 +176,19 @@ async function browserChecks() {
       return `${count} results`;
     });
 
+    await check('rock station pack', async () => {
+      await page.click('[data-quick-topic="radio"]');
+      await page.waitForSelector('.station-card', { timeout: 15_000 });
+      const cards = await page.locator('.station-card').count();
+      assert.ok(cards >= 200, `only ${cards} stations`);
+      const alt = await page.locator('[data-station-id="alt-987"]').count();
+      const wmms = await page.locator('[data-station-id="wmms"]').count();
+      assert.ok(alt === 1 && wmms === 1, 'KROQ peers missing');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return `${cards} stations`;
+    });
+
     await check('podcast search', async () => {
       await page.click('[data-quick-topic="podcasts"]');
       await page.waitForTimeout(1200);

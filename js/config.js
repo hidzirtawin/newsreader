@@ -2167,6 +2167,22 @@ export const RADIO_STATIONS = [
   { id: 'power-105', name: 'Power 105.1', region: 'United States', frequency: '105.1 FM · New York', language: 'English', description: 'Hip hop and R&B', stream: 'https://stream.revma.ihrhls.com/zc1481' },
   { id: 'kroq', name: 'KROQ', region: 'United States', frequency: '106.7 FM · Los Angeles', language: 'English', description: 'Rock and alternative', stream: 'https://live.amperwave.net/direct/audacy-kroqfmaac-imc' },
 
+  // US rock and alternative — KROQ peers. Every stream probed live before shipping.
+  { id: 'alt-987', name: 'ALT 98.7', region: 'United States', frequency: '98.7 FM · Los Angeles', language: 'English', description: 'LA alternative rock', stream: 'https://stream.revma.ihrhls.com/zc201' },
+  { id: 'dc101', name: 'DC101', region: 'United States', frequency: '101.1 FM · Washington DC', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc2525' },
+  { id: 'the-end-clt', name: '106.5 The End', region: 'United States', frequency: '106.5 FM · Charlotte', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc1597' },
+  { id: 'buzz-houston', name: 'The Buzz 94.5', region: 'United States', frequency: '94.5 FM · Houston', language: 'English', description: 'Houston rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc2281' },
+  { id: 'wjrr-orlando', name: 'WJRR 101.1', region: 'United States', frequency: '101.1 FM · Orlando', language: 'English', description: 'Orlando rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc593' },
+  { id: 'q1033', name: 'Q103.3', region: 'United States', frequency: '103.3 FM · Temecula', language: 'English', description: 'Alternative and hard rock', stream: 'https://stream.revma.ihrhls.com/zc5130' },
+  { id: 'kink-pdx', name: 'KINK 101.9', region: 'United States', frequency: '101.9 FM · Portland', language: 'English', description: 'Portland modern rock and indie', stream: 'https://live.amperwave.net/direct/alphacorporate-kinkfmmp3-ibc4' },
+  { id: 'wtts-indy', name: '92.3 WTTS', region: 'United States', frequency: '92.3 FM · Indianapolis', language: 'English', description: 'Alternative and new music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WTTSAAC.aac' },
+  { id: 'alt-x', name: '113.FM Alt-X', region: 'United States', frequency: 'Digital', language: 'English', description: '90s and 2000s alternative', stream: 'https://113fm-atunwadigital.streamguys1.com/1001' },
+  { id: 'bob-rocks', name: '92.1 Bob Rocks', region: 'United States', frequency: '92.1 FM · Alabama', language: 'English', description: 'Rock and alternative', stream: 'https://hjv.streamguys1.com/wbhb.mp3' },
+  { id: 'third-rock', name: 'Third Rock Radio', region: 'United States', frequency: 'Digital', language: 'English', description: 'Indie and alternative', stream: 'https://rfcm.streamguys1.com/thirdrock-mp3' },
+  { id: 'wmms', name: '100.7 WMMS', region: 'United States', frequency: '100.7 FM · Cleveland', language: 'English', description: 'The Buzzard — classic and modern rock', stream: 'https://stream.revma.ihrhls.com/zc1741' },
+  { id: 'wdve', name: '102.5 WDVE', region: 'United States', frequency: '102.5 FM · Pittsburgh', language: 'English', description: 'Pittsburgh rock', stream: 'https://stream.revma.ihrhls.com/zc2017' },
+  { id: 'q1043', name: 'Q104.3', region: 'United States', frequency: '104.3 FM · New York', language: 'English', description: 'New York classic rock', stream: 'https://stream.revma.ihrhls.com/zc1465' },
+
   // China pop and entertainment
   { id: 'shanghai-101', name: 'Shanghai FM 101', region: 'China', frequency: '101.7 FM · Shanghai', language: 'Chinese', description: 'Pop music and entertainment', stream: 'https://lhttp.qingting.fm/live/274/64k.mp3' },
   { id: 'sdba-947', name: 'SDBA Classics 94.7', region: 'China', frequency: '94.7 FM · Shanghai', language: 'Chinese', description: 'Classical and easy listening', stream: 'https://lhttp.qingting.fm/live/267/64k.mp3' },
