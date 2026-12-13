@@ -311,6 +311,7 @@ const els = {
   dockKicker: $('#dockKicker'),
   dockTitle: $('#dockTitle'),
   dockLive: $('#dockLive'),
+  dockStatus: $('#dockStatus'),
   dockProgress: $('#dockProgress'),
   dockSeek: $('#dockSeek'),
   dockCurrentTime: $('#dockCurrentTime'),
@@ -9366,6 +9367,7 @@ function showDock() {
 function closeAudioDock() {
   podcastWantPlaying = false;
   clearPodcastStallTimer();
+  setPodcastReconnecting(null);
   podcastResumeAttempts = 0;
   if (state.player.type === 'podcast') savePodcastPosition(true);
   suppressAudioError = true;
@@ -9516,6 +9518,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   podcastWantPlaying = type === 'podcast';
   podcastResumeAttempts = 0;
   podcastStallSince = 0;
+  setPodcastReconnecting(null);
   podcastLastTime = 0;
   clearPodcastStallTimer();
   if (type === 'podcast') els.audioPlayer.preload = 'auto';
@@ -9857,8 +9860,25 @@ function clearPodcastStallTimer() {
   }
 }
 
+/* Dock status pill: while the ladder is retrying, the player says so
+ * instead of looking frozen. "Buffering…" covers a fresh source inside its
+ * grace window; anything harder is a reconnect. */
+function setPodcastReconnecting(mode) {
+  const el = els.dockStatus;
+  if (!el) return;
+  if (!mode) {
+    el.hidden = true;
+    return;
+  }
+  const text = mode === 'buffering' ? 'Buffering…' : 'Reconnecting…';
+  if (el.textContent !== text) el.textContent = text;
+  el.hidden = false;
+}
+
 function schedulePodcastResume(delayMs = PODCAST_STALL_RESUME_MS) {
   if (state.player.type !== 'podcast' || !podcastWantPlaying) return;
+  const freshLoad = !podcastPlayFailedAt && Date.now() - (podcastSrcSetAt || 0) < PODCAST_FIRST_LOAD_GRACE_MS;
+  setPodcastReconnecting(freshLoad ? 'buffering' : 'reconnecting');
   const forId = state.player.id;
   clearPodcastStallTimer();
   podcastStallTimer = setTimeout(() => {
@@ -9890,6 +9910,7 @@ function resumePodcastStall(forId) {
   if (podcastResumeAttempts >= PODCAST_MAX_RESUME_ATTEMPTS) {
     podcastWantPlaying = false;
     state.player.playing = false;
+    setPodcastReconnecting(null);
     updateDockControls();
     updateMediaSessionPlayback('paused');
     showToast('Playback paused — connection too slow. Tap Play to resume.');
@@ -9933,6 +9954,7 @@ els.audioPlayer.addEventListener('playing', () => {
   podcastResumeAttempts = 0;
   podcastPlayFailedAt = 0;
   podcastLastTime = els.audioPlayer.currentTime || 0;
+  setPodcastReconnecting(null);
 });
 
 let suppressAudioError = false;
@@ -9966,6 +9988,7 @@ els.audioPlayer.addEventListener('pause', () => {
     schedulePodcastResume(600);
     return;
   }
+  setPodcastReconnecting(null);
   state.player.playing = false;
   updateDockControls();
   updateMediaSessionPlayback('paused');

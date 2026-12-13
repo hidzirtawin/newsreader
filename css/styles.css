@@ -4717,6 +4717,29 @@ body.has-audio-dock {
   animation: pulse 1.6s infinite;
 }
 
+/* Shown only while the podcast stall ladder is retrying, so a slow stream
+ * reads as "recovering" instead of a frozen player. */
+.dock-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fbbf24;
+  flex-shrink: 0;
+}
+
+.dock-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fbbf24;
+  animation: pulse 1.2s infinite;
+}
+
 @media (max-width: 720px) {
   .station-grid {
     grid-template-columns: 1fr;
