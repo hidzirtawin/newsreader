@@ -933,6 +933,27 @@ function radioRateLimited(ip) {
   }
   return entry.count > 60;
 }
+
+/* HLS proxy traffic: one player polls playlist + segments (~20 req/min), so
+ * this bucket is generous — it only stops runaway clients. */
+const hlsHits = new Map();
+function hlsRateLimited(ip) {
+  if (!ip) return false;
+  const now = Date.now();
+  const entry = hlsHits.get(ip) || { start: now, count: 0 };
+  if (now - entry.start > 60_000) {
+    entry.start = now;
+    entry.count = 0;
+  }
+  entry.count += 1;
+  hlsHits.set(ip, entry);
+  if (hlsHits.size > 4000) {
+    for (const [key, value] of hlsHits) {
+      if (now - value.start > 120_000) hlsHits.delete(key);
+    }
+  }
+  return entry.count > 300;
+}
 /* The /rss feed cache gets its own, more generous bucket: opening a topic
  * can miss on dozens of feeds at once, which must not starve podcast
  * search of its shared allowance. */
@@ -2051,6 +2072,69 @@ export default {
         return json({ ok: true, results }, { cache: 'public, max-age=1800, stale-while-revalidate=7200' });
       } catch {
         return json({ ok: false, error: 'podcast-charts-failed' }, { status: 502 });
+      }
+    }
+
+    if (url.pathname === '/hls' || url.pathname === '/hls-seg') {
+      /* HLS proxy for CORS-blocked streams (e.g. qtfm.cn sends no
+       * Access-Control-Allow-Origin, so hls.js cannot fetch it in Chrome).
+       * /hls rewrites playlist URLs back through /hls-seg; segments stream
+       * straight through. Native-Safari playback never needs this. */
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      if (!parsed || !/^https?:$/.test(parsed.protocol)) {
+        return json({ ok: false, error: 'invalid-url' }, { status: 400 });
+      }
+      if (isPrivateHost(parsed.hostname.toLowerCase())) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (hlsRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      try {
+        if (url.pathname === '/hls-seg') {
+          const segment = await fetch(target, {
+            headers: { 'User-Agent': USER_AGENT, Accept: '*/*' },
+            redirect: 'follow',
+          });
+          if (!segment.ok || !segment.body) return json({ ok: false, error: `hls-seg-http-${segment.status}` }, { status: 502 });
+          return new Response(segment.body, {
+            headers: {
+              ...CORS,
+              'Content-Type': segment.headers.get('content-type') || 'video/MP2T',
+              'Cache-Control': 'public, max-age=120',
+            },
+          });
+        }
+        const playlist = await fetchUpstreamText(target, { timeoutMs: 12000, headers: { Accept: '*/*' } });
+        if (!playlist.ok) return json({ ok: false, error: `hls-http-${playlist.status}` }, { status: 502 });
+        const base = playlist.url || target;
+        const text = (await playlist.text()).slice(0, 2000000);
+        const proxied = (value) => {
+          try {
+            const absolute = new URL(value, base).toString();
+            return `${url.origin}/hls-seg?url=${encodeURIComponent(absolute)}`;
+          } catch {
+            return value;
+          }
+        };
+        const rewritten = text.split('\n').map((line) => {
+          const trimmed = line.trim();
+          if (!trimmed) return line;
+          if (trimmed.startsWith('#')) {
+            return line.replace(/URI="([^"]+)"/g, (_m, uri) => `URI="${proxied(uri)}"`);
+          }
+          return proxied(trimmed);
+        }).join('\n');
+        return new Response(rewritten, {
+          headers: {
+            ...CORS,
+            'Content-Type': 'application/vnd.apple.mpegurl',
+            'Cache-Control': 'no-store',
+          },
+        });
+      } catch {
+        return json({ ok: false, error: 'hls-proxy-failed' }, { status: 502 });
       }
     }
 

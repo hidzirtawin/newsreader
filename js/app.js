@@ -9611,6 +9611,19 @@ document.addEventListener('visibilitychange', () => {
  * true when hls.js owns the element (callers then skip audio.load()). */
 let hlsPlayer = null;
 function isHlsSource(src) { return /\.m3u8(?:\?|$)/i.test(String(src || '')); }
+/* Hosts whose HLS CDNs send no usable CORS headers (qtfm.cn family) must go
+ * through the Worker HLS proxy in Chrome; Safari/native HLS needs neither. */
+const HLS_PROXY_HOSTS = ['qtfm.cn', 'qingting.fm', 'cnr.cn'];
+function hlsPlayableSource(src) {
+  if (!isHlsSource(src) || !REMOTE_DATA_BASE) return src;
+  try {
+    const host = new URL(src).hostname.toLowerCase();
+    if (HLS_PROXY_HOSTS.some((suffix) => host.endsWith(suffix))) {
+      return `${REMOTE_DATA_BASE}/hls?url=${encodeURIComponent(src)}`;
+    }
+  } catch { /* fall through to the direct URL */ }
+  return src;
+}
 function destroyHlsPlayer() {
   if (!hlsPlayer) return;
   try { hlsPlayer.destroy(); } catch { /* already gone */ }
@@ -9620,17 +9633,30 @@ function setAudioSource(src) {
   destroyHlsPlayer();
   const audio = els.audioPlayer;
   const HlsCtor = globalThis.Hls;
-  if (isHlsSource(src) && !audio.canPlayType('application/vnd.apple.mpegurl') && HlsCtor?.isSupported?.()) {
+  // MSE-first (hls.js) whenever available: some Chromium builds answer
+  // "maybe" for HLS without actually playing it natively, which would bypass
+  // the proxy/error handling below. Only a confident native "probably"
+  // (real Safari) takes the direct <audio> path.
+  if (isHlsSource(src) && HlsCtor?.isSupported?.() && audio.canPlayType('application/vnd.apple.mpegurl') !== 'probably') {
+    const effectiveSrc = hlsPlayableSource(src);
+    let proxyRetried = false;
     hlsPlayer = new HlsCtor({ enableWorker: true, backBufferLength: 90 });
     hlsPlayer.on(HlsCtor.Events.ERROR, (_event, data) => {
       if (!data?.fatal || !hlsPlayer) return;
       if (data.type === HlsCtor.ErrorTypes.NETWORK_ERROR) {
+        // First fatal network failure on a direct URL is often CORS — retry
+        // once through the Worker HLS proxy before generic reloads.
+        if (!proxyRetried && effectiveSrc === src && REMOTE_DATA_BASE && isHlsSource(src)) {
+          proxyRetried = true;
+          try { hlsPlayer.loadSource(`${REMOTE_DATA_BASE}/hls?url=${encodeURIComponent(src)}`); } catch { /* generic retry below */ }
+          return;
+        }
         try { hlsPlayer.startLoad(); } catch { /* retrying via playlist */ }
       } else if (data.type === HlsCtor.ErrorTypes.MEDIA_ERROR) {
         try { hlsPlayer.recoverMediaError(); } catch { /* next segment usually heals */ }
       }
     });
-    hlsPlayer.loadSource(src);
+    hlsPlayer.loadSource(effectiveSrc);
     hlsPlayer.attachMedia(audio);
     return true;
   }
@@ -10456,7 +10482,7 @@ function onRadioStall() {
 }
 function scheduleRadioReconnect(delayMs = 4000) {
   if (state.player.type !== 'radio' || !state.player.playing) return;
-  setPodcastReconnecting(Date.now() - radioSrcSetAt < 6000 ? 'buffering' : 'reconnecting');
+  setPodcastReconnecting(Date.now() - radioSrcSetAt < 15000 ? 'buffering' : 'reconnecting');
   clearRadioStallTimer();
   const forId = state.player.id;
   radioStallTimer = setTimeout(() => resumeRadioStall(forId), delayMs);
@@ -10468,6 +10494,13 @@ function resumeRadioStall(forId) {
   if (!audio.paused && audio.readyState >= 3) {
     radioReconnectAttempts = 0;
     setPodcastReconnecting(null);
+    return;
+  }
+  // First-load grace: slow CDNs (qtfm segments answer in ~4s) need well over
+  // 10s of uninterrupted buffering before Chrome will play. Reloading
+  // mid-fill resets that progress forever, so just re-check.
+  if (Date.now() - radioSrcSetAt < 15000) {
+    scheduleRadioReconnect(4000);
     return;
   }
   if (radioReconnectAttempts >= RADIO_MAX_RECONNECT_ATTEMPTS) {
