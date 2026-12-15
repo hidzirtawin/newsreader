@@ -1189,7 +1189,7 @@ function textToParagraphs(text) {
  * while the full public preview (Description + Main Ideas up to their
  * "Continue reading with Deepstash app" gate) sits in plain SSR sections.
  * Extract exactly that public section — nothing behind their app gate. */
-function extractDeepstashPublic(doc) {
+function extractDeepstashPublic(doc, baseUrl = '') {
   const main = doc.querySelector('main') || doc.body;
   if (!main) return null;
   const parts = [];
@@ -1221,6 +1221,9 @@ function extractDeepstashPublic(doc) {
   if (gated) {
     parts.push('<p><em>Continue reading the remaining ideas with the Deepstash app.</em></p>');
     textParts.push('Continue reading the remaining ideas with the Deepstash app.');
+    if (baseUrl) {
+      parts.push(`<p><a href="${esc(baseUrl)}" data-external="1" class="ds-full-link">Open the full lesson in Deepstash ↗</a></p>`);
+    }
   }
   const textContent = textParts.join('\n\n');
   if (textContent.length < 700) return null;
@@ -1250,7 +1253,7 @@ function extractBalancedJson(text, openIdx) {
   return null;
 }
 
-function extractDeepstashPayload(html) {
+function extractDeepstashPayload(html, baseUrl = '') {
   try {
     let full = '';
     for (const match of String(html || '').matchAll(/self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)/g)) {
@@ -1312,6 +1315,9 @@ function extractDeepstashPayload(html) {
     if (outro) {
       parts.push(`<p><em>${esc(outro.replace(/<[^>]+>/g, ' '))}</em></p>`);
       pushText(outro.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+    }
+    if (baseUrl) {
+      parts.push(`<p><a href="${esc(baseUrl)}" data-external="1" class="ds-full-link">Open the full lesson in Deepstash ↗</a></p>`);
     }
     const bio = String(book.seo?.source?.description || book.source?.description || '').trim();
     if (bio.length > 60) {
@@ -1427,7 +1433,7 @@ function extractArticle(html, baseUrl) {
   try {
     const parsedBase = new URL(baseUrl || '');
     if (parsedBase.hostname === 'deepstash.com' && /^\/book\//.test(parsedBase.pathname)) {
-      const deepstash = extractDeepstashPayload(html) || extractDeepstashPublic(doc);
+      const deepstash = extractDeepstashPayload(html, baseUrl) || extractDeepstashPublic(doc, baseUrl);
       if (deepstash) {
         return {
           title: meta.title.replace(/\s*Summary\s*\d{4}.*$/, '').trim() || meta.title,
@@ -4280,6 +4286,25 @@ function openReader(article, { fromLink = false } = {}) {
   state.readerReady = false;
   state.readerHasFullText = false;
   state.readerReadyWaiters = [];
+  if (String(article.url || '').startsWith('deepstash-stash://')) {
+    const resolved = resolveReaderArticle(article);
+    state.readerArticle = resolved;
+    setReaderHeader(resolved);
+    const body = article.stashBody || article.summary || '';
+    renderReaderExtraction({
+      title: article.title,
+      byline: 'My Deepstash export',
+      siteName: 'My Stash',
+      publishedTime: '',
+      image: '',
+      content: textToParagraphs(body),
+      textContent: body,
+      textLength: body.length,
+      kind: 'stash',
+      url: article.url,
+    }, resolved, { usable: true, good: true, length: body.length });
+    return;
+  }
   if (isDeepstashBookUrl(article.url)) {
     const openingArticle = resolveReaderArticle(article);
     state.readerArticle = openingArticle;
@@ -9723,6 +9748,70 @@ async function loadLessonsData(force = false) {
 /* Deepstash-style lessons: bite-size book summaries. Cards carry metadata
  * only; tapping one opens the lesson in the reader (fetched live from
  * Deepstash), where Listen reads it aloud with our voices. */
+/* My Stash: the user's OWN Deepstash data export (Privacy → Right to Data
+ * Portability: Deepstash provides a structured copy of your data on
+ * request). Importing that file here keeps saved ideas on this device only —
+ * the sanctioned way to bring layer-2 content into the app. */
+const STASH_KEY = 'newsreader_deepstash_stash_v1';
+function readStashItems() {
+  try {
+    const parsed = JSON.parse(safeGet(STASH_KEY) || '[]');
+    return Array.isArray(parsed) ? parsed : [];
+  } catch { return []; }
+}
+function writeStashItems(items) {
+  try { safeSet(STASH_KEY, JSON.stringify(items.slice(0, 200))); } catch { /* storage full — best effort */ }
+}
+function parseStashExport(text) {
+  const items = [];
+  const seen = new Set();
+  const push = (title, body, url) => {
+    const t = String(title || '').trim();
+    const b = String(body || '').trim();
+    if (!t && !b) return;
+    const key = `${t}|${b.slice(0, 80)}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    items.push({
+      title: t || 'Untitled idea',
+      body: b.slice(0, 4000),
+      url: String(url || '').trim(),
+    });
+  };
+  try {
+    const data = JSON.parse(text);
+    const walk = (node) => {
+      if (Array.isArray(node)) { node.forEach(walk); return; }
+      if (!node || typeof node !== 'object') return;
+      const title = node.title || node.name || node.book_title || node.headline || '';
+      const body = node.text || node.content || node.idea || node.description || node.body || node.note || '';
+      if (body) {
+        push(title, body, node.url || node.link || node.source_url || '');
+        return;
+      }
+      Object.values(node).forEach(walk);
+    };
+    walk(data);
+  } catch {
+    for (const chunk of String(text || '').split(/\n\s*\n/).filter(Boolean).slice(0, 200)) {
+      const lines = chunk.split('\n').map((line) => line.trim()).filter(Boolean);
+      if (!lines.length) continue;
+      push(lines[0], lines.slice(1).join(' ') || lines[0], chunk.match(/https?:\/\/\S+/)?.[0] || '');
+    }
+  }
+  return items.slice(0, 200);
+}
+async function importStashFile(file) {
+  const text = await file.text();
+  const incoming = parseStashExport(text);
+  if (!incoming.length) return 0;
+  const existing = readStashItems();
+  const keys = new Set(existing.map((item) => `${item.title}|${String(item.body || '').slice(0, 80)}`));
+  const fresh = incoming.filter((item) => !keys.has(`${item.title}|${item.body.slice(0, 80)}`));
+  writeStashItems([...fresh, ...existing]);
+  return fresh.length;
+}
+
 function renderLessonsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'lessons';
@@ -9779,6 +9868,22 @@ function renderLessonsView() {
       </span>
     </button>`;
   }).join('');
+  const stashItems = readStashItems();
+  const stashMarkup = stashItems.length ? `<div class="listen-section-head">
+      <h3 class="listen-section-title">📥 My Stash</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      <span class="count-badge">${stashItems.length} saved</span>
+      <button type="button" class="form-btn" data-clear-stash>Clear</button>
+    </div>
+    <div class="lesson-grid">${stashItems.map((item, i) => `
+      <button type="button" class="lesson-card" data-open-stash="${i}">
+        <span class="lesson-card-main">
+          <span class="lesson-badge">📥 My Deepstash data</span>
+          <span class="lesson-title">${esc(item.title)}</span>
+          ${item.body ? `<span class="lesson-author">${esc(item.body.slice(0, 110))}…</span>` : ''}
+          <span class="lesson-cta">Read mine →</span>
+        </span>
+      </button>`).join('')}</div>` : '';
   const topicChips = (state.lessonTopics || [])
     .filter((t) => t.slug !== 'books')
     .slice(0, 10)
@@ -9819,7 +9924,13 @@ function renderLessonsView() {
           <option value="saves"${state.lessonSort === 'saves' ? ' selected' : ''}>Most saved</option>
         </select>
       </div>
+      <div class="lesson-import-row">
+        <button type="button" class="form-btn" data-import-stash>📥 Import my Deepstash data</button>
+        <input type="file" data-stash-file accept=".json,.csv,.txt,application/json,text/plain,text/csv" hidden>
+        <span class="lesson-import-hint">Request your data copy from Deepstash (Privacy → Right to Data Portability), then import the file here — your saved ideas stay on this device. <a href="https://deepstash.com/privacy-policy" data-external="1">Privacy policy</a></span>
+      </div>
     </div>
+    ${stashMarkup}
     <div data-deepstash-videos>${deepstashVideosMarkup()}</div>
     <div class="lesson-grid">${cards}</div>
     <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
@@ -11407,6 +11518,13 @@ els.feedList.addEventListener('click', (event) => {
     }
     return;
   }
+  const externalLink = event.target.closest('[data-external]');
+  if (externalLink) {
+    event.preventDefault();
+    const target = externalLink.dataset.readerHref || externalLink.getAttribute('href') || '';
+    if (/^https?:/i.test(target)) window.open(target, '_blank', 'noopener');
+    return;
+  }
   const dsVideoBtn = event.target.closest('[data-ds-video], [data-ds-video-all]');
   if (dsVideoBtn) {
     applyPodcastSelection('deepstash-youtube');
@@ -11506,6 +11624,32 @@ els.feedList.addEventListener('click', (event) => {
   const groupEl = event.target.closest('[data-podcast-group]');
   if (groupEl) {
     applyPodcastGroup(groupEl.dataset.podcastGroup);
+    return;
+  }
+  if (event.target.closest('[data-import-stash]')) {
+    document.querySelector('[data-stash-file]')?.click();
+    return;
+  }
+  if (event.target.closest('[data-clear-stash]')) {
+    writeStashItems([]);
+    renderLessonsView();
+    showToast('My Stash cleared.');
+    return;
+  }
+  const stashEl = event.target.closest('[data-open-stash]');
+  if (stashEl) {
+    const item = readStashItems()[Number(stashEl.dataset.openStash)];
+    if (item) {
+      openArticle({
+        id: `stash-${stashEl.dataset.openStash}`,
+        url: `deepstash-stash://${stashEl.dataset.openStash}`,
+        title: item.title,
+        source: 'My Deepstash export',
+        domain: 'deepstash.com',
+        summary: item.body || '',
+        stashBody: item.body || item.title,
+      });
+    }
     return;
   }
   const lessonTopicChip = event.target.closest('[data-lesson-topic]');
@@ -11688,6 +11832,20 @@ els.feedList.addEventListener('keydown', (event) => {
 });
 
 els.feedList.addEventListener('change', (event) => {
+  const stashFile = event.target.closest('[data-stash-file]');
+  if (stashFile && stashFile.files?.[0]) {
+    const file = stashFile.files[0];
+    stashFile.value = '';
+    importStashFile(file).then((count) => {
+      if (count > 0) {
+        renderLessonsView();
+        showToast(`Imported ${count} saved idea${count === 1 ? '' : 's'} into My Stash.`);
+      } else {
+        showToast('No ideas found in that file — try the copy Deepstash sends you.');
+      }
+    }).catch(() => showToast('That file could not be read.'));
+    return;
+  }
   const lessonCollection = event.target.closest('[data-lesson-collection]');
   if (lessonCollection) {
     state.lessonCollection = lessonCollection.value;
@@ -13244,6 +13402,13 @@ els.readerScroll.addEventListener('scroll', () => {
 }, { passive: true });
 
 els.readerBody.addEventListener('click', (event) => {
+  const external = event.target.closest('[data-external]');
+  if (external) {
+    event.preventDefault();
+    const target = external.dataset.readerHref || external.getAttribute('href') || '';
+    if (/^https?:/i.test(target)) window.open(target, '_blank', 'noopener');
+    return;
+  }
   const ideaPlay = event.target.closest('.ds-idea-play');
   if (ideaPlay) {
     event.preventDefault();

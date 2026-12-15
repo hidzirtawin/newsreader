@@ -7243,6 +7243,31 @@ body.has-audio-dock .reader-service-frame {
   color: var(--text-secondary);
 }
 
+.lesson-import-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.lesson-import-hint {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+}
+
+.ds-full-link {
+  display: inline-flex;
+  padding: 9px 16px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #fff !important;
+  background: var(--primary, #2563eb);
+  border-radius: 999px;
+  text-decoration: none !important;
+}
+
 /* Per-idea narration buttons inside Deepstash lessons */
 .ds-idea-play {
   display: inline-flex;
