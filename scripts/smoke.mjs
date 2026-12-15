@@ -248,12 +248,14 @@ async function browserChecks() {
     });
 
     await check('lessons desk', async () => {
-      await page.evaluate(() => document.querySelector('[data-nav-category="media"]')?.click());
-      await page.waitForTimeout(600);
-      await page.evaluate(() => document.querySelector('[data-topic="lessons"]')?.click());
+      await page.click('[data-quick-topic="lessons"]');
       await page.waitForSelector('.lesson-card', { timeout: 20_000 });
       const cards = await page.locator('.lesson-card').count();
       assert.ok(cards >= 300, `only ${cards} lessons`);
+      const firstYear = await page.evaluate(
+        () => document.querySelector('.lesson-card')?.textContent.match(/\b(20\d\d)\b/)?.[1] || '',
+      );
+      assert.ok(firstYear === '2026', `newest-first broken (first card year ${firstYear})`);
       const lennyValue = await page.evaluate(() => {
         const sel = document.querySelector('[data-lesson-collection]');
         const opt = [...(sel?.options || [])].find((o) => /Lenny/.test(o.textContent));

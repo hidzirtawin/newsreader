@@ -429,7 +429,7 @@ const state = {
   lessonCollection: '',
   lessonTopics: [],
   lessonTopic: '',
-  lessonSort: 'title',
+  lessonSort: 'newest',
   lessonQuery: '',
   audiobookBookId: '',
   audiobookLoading: false,
@@ -1269,6 +1269,15 @@ function extractDeepstashPayload(html) {
     if (context) { parts.push(`<p><em>${esc(context)}</em></p>`); pushText(context); }
     const subtitle = String(book.subtitle || '').trim();
     if (subtitle) { parts.push(`<p><strong>${esc(subtitle)}</strong></p>`); pushText(subtitle); }
+    const publishedYear = String(book.published_at || book.created_at || '').slice(0, 4);
+    const readCount = Number(book.total_reads) || 0;
+    if (/^\d{4}$/.test(publishedYear) || readCount > 0) {
+      const bits = [];
+      if (/^\d{4}$/.test(publishedYear)) bits.push(`Published ${publishedYear}`);
+      if (readCount > 0) bits.push(`${readCount.toLocaleString()} reads on Deepstash`);
+      parts.push(`<p>${esc(bits.join(' · '))}</p>`);
+      pushText(bits.join(' · '));
+    }
     const description = String(book.description || '').trim();
     if (description) {
       parts.push(description);
@@ -1281,10 +1290,14 @@ function extractDeepstashPayload(html) {
       if (title) { parts.push(`<h2>${esc(title)}</h2>`); pushText(title); }
       const image = String(block.image || '').trim();
       if (image) parts.push(`<p><img src="${esc(image)}" alt="" loading="lazy"></p>`);
+      const frontNarrative = String(block.front_narrative || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (frontNarrative.length > 20) { parts.push(`<p><em>${esc(frontNarrative)}</em></p>`); pushText(frontNarrative); }
       if (body) {
         parts.push(body);
         pushText(body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
       }
+      const backNarrative = String(block.back_narrative || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (backNarrative.length > 20) { parts.push(`<p><em>${esc(backNarrative)}</em></p>`); pushText(backNarrative); }
       const audioUrl = String(block.idea_audio_url || '').trim();
       if (audioUrl) {
         const icon = String(block.idea_icon_url || '').trim();
@@ -1297,6 +1310,11 @@ function extractDeepstashPayload(html) {
     if (outro) {
       parts.push(`<p><em>${esc(outro.replace(/<[^>]+>/g, ' '))}</em></p>`);
       pushText(outro.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+    }
+    const bio = String(book.seo?.source?.description || book.source?.description || '').trim();
+    if (bio.length > 60) {
+      parts.push(`<h2>About the author</h2><p>${esc(bio.slice(0, 1200))}</p>`);
+      pushText(bio.slice(0, 1200));
     }
     const tagNames = [];
     for (const tag of book.hashtags || []) {
@@ -9643,7 +9661,9 @@ function renderLessonsView() {
   const sortedEntries = state.lessons.map((lesson, index) => ({ lesson, index }));
   if (state.lessonSort === 'reads') sortedEntries.sort((a, b) => (b.lesson.reads || 0) - (a.lesson.reads || 0));
   else if (state.lessonSort === 'saves') sortedEntries.sort((a, b) => (b.lesson.saves || 0) - (a.lesson.saves || 0));
-  else sortedEntries.sort((a, b) => a.lesson.title.localeCompare(b.lesson.title));
+  else if (state.lessonSort === 'title') sortedEntries.sort((a, b) => a.lesson.title.localeCompare(b.lesson.title));
+  else sortedEntries.sort((a, b) => String(b.lesson.publishedAt || '').localeCompare(String(a.lesson.publishedAt || ''))
+    || a.lesson.title.localeCompare(b.lesson.title));
   const cards = sortedEntries.map(({ lesson, index }) => {
     const collIds = Array.isArray(lesson.collections) ? lesson.collections.map(String) : [];
     const firstCollName = collIds.length ? collectionNameById.get(collIds[0]) : '';
@@ -9654,7 +9674,7 @@ function renderLessonsView() {
       <span class="lesson-card-main">
         <span class="lesson-badge">🐺 Deepstash</span>
         <span class="lesson-title">${esc(lesson.title)}</span>
-        ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}</span>` : ''}
+        ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}${lesson.publishedAt ? ` · ${String(lesson.publishedAt).slice(0, 4)}` : ''}</span>` : (lesson.publishedAt ? `<span class="lesson-author">${String(lesson.publishedAt).slice(0, 4)}</span>` : '')}
         ${firstCollName ? `<span class="lesson-author">📂 ${esc(firstCollName)}</span>` : ''}
         ${lesson.reads ? `<span class="lesson-author">👁 ${formatCount(lesson.reads)} reads</span>` : ''}
         <span class="lesson-cta">Read · Listen →</span>
@@ -9695,6 +9715,7 @@ function renderLessonsView() {
       <div class="podcast-picker" style="margin-top:10px;max-width:220px">
         <label class="podcast-picker-label" for="lessonSortSelect">Sort</label>
         <select id="lessonSortSelect" class="podcast-select" data-lesson-sort aria-label="Sort lessons">
+          <option value="newest"${state.lessonSort === 'newest' ? ' selected' : ''}>Newest first</option>
           <option value="title"${state.lessonSort === 'title' ? ' selected' : ''}>Title A–Z</option>
           <option value="reads"${state.lessonSort === 'reads' ? ' selected' : ''}>Most read</option>
           <option value="saves"${state.lessonSort === 'saves' ? ' selected' : ''}>Most saved</option>

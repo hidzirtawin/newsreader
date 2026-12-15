@@ -1187,6 +1187,11 @@ async function fetchDeepstashBookMeta(url) {
     if (Number(book.total_saves) > 0) meta.saves = Number(book.total_saves);
     if (book.image) meta.cover = String(book.image);
     if (String(book.subtitle || '').trim()) meta.subtitle = String(book.subtitle).trim();
+    const publishedAt = String(book.published_at || book.created_at || '').slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)) meta.publishedAt = publishedAt;
+  } else {
+    const created = page.match(/"created_at":"(\d{4}-\d{2}-\d{2})/)?.[1] || '';
+    if (created) meta.publishedAt = created;
   }
   return meta;
 }

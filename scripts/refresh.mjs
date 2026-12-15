@@ -789,6 +789,10 @@ async function syncLessonsCatalogue() {
       author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
     }
     const meta = { id, title, author, url };
+    if (!book) {
+      const created = page.match(/"created_at":"(\d{4}-\d{2}-\d{2})/)?.[1] || '';
+      if (created) meta.publishedAt = created;
+    }
     if (book) {
       const topics = [];
       for (const tag of book.hashtags || []) {
@@ -803,6 +807,8 @@ async function syncLessonsCatalogue() {
       if (Number(book.total_reads) > 0) meta.reads = Number(book.total_reads);
       if (Number(book.total_saves) > 0) meta.saves = Number(book.total_saves);
       if (book.image) meta.cover = String(book.image);
+      const publishedAt = String(book.published_at || book.created_at || '').slice(0, 10);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)) meta.publishedAt = publishedAt;
       if (String(book.subtitle || '').trim()) meta.subtitle = String(book.subtitle).trim();
     }
     return meta;
