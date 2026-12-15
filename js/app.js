@@ -1177,6 +1177,48 @@ function textToParagraphs(text) {
     .join('');
 }
 
+/* Deepstash book pages: Readability only finds the short Description block,
+ * while the full public preview (Description + Main Ideas up to their
+ * "Continue reading with Deepstash app" gate) sits in plain SSR sections.
+ * Extract exactly that public section — nothing behind their app gate. */
+function extractDeepstashPublic(doc) {
+  const main = doc.querySelector('main') || doc.body;
+  if (!main) return null;
+  const parts = [];
+  const textParts = [];
+  let mode = null;
+  let gated = false;
+  const clean = (value) => String(value || '').replace(/\s+/g, ' ').trim();
+  for (const node of main.querySelectorAll('h2, h3, p')) {
+    const text = clean(node.textContent);
+    if (!text) continue;
+    if (node.tagName === 'H2') {
+      if (/continue reading/i.test(text)) { gated = true; break; }
+      if (/^description$/i.test(text)) { mode = 'desc'; continue; }
+      if (/^main ideas$/i.test(text)) { mode = 'ideas'; continue; }
+      if (mode) mode = null;
+      continue;
+    }
+    if (mode === 'desc' && node.tagName === 'P' && text.length > 40) {
+      parts.push(`<p>${esc(text)}</p>`);
+      textParts.push(text);
+    } else if (mode === 'ideas' && node.tagName === 'H3') {
+      parts.push(`<h3>${esc(text)}</h3>`);
+      textParts.push(text);
+    } else if (mode === 'ideas' && node.tagName === 'P' && text.length > 40) {
+      parts.push(`<p>${esc(text)}</p>`);
+      textParts.push(text);
+    }
+  }
+  if (gated) {
+    parts.push('<p><em>Continue reading the remaining ideas with the Deepstash app.</em></p>');
+    textParts.push('Continue reading the remaining ideas with the Deepstash app.');
+  }
+  const textContent = textParts.join('\n\n');
+  if (textContent.length < 700) return null;
+  return { content: parts.join('\n'), textContent };
+}
+
 function extractArticle(html, baseUrl) {
   if (!html) return null;
   const doc = new DOMParser().parseFromString(html, 'text/html');
@@ -1223,6 +1265,27 @@ function extractArticle(html, baseUrl) {
       url: baseUrl,
     };
   }
+
+  try {
+    const parsedBase = new URL(baseUrl || '');
+    if (parsedBase.hostname === 'deepstash.com' && /^\/book\//.test(parsedBase.pathname)) {
+      const deepstash = extractDeepstashPublic(doc);
+      if (deepstash) {
+        return {
+          title: meta.title.replace(/\s*Summary\s*\d{4}.*$/, '').trim() || meta.title,
+          byline: meta.byline,
+          siteName: meta.site || 'Deepstash',
+          publishedTime: meta.date,
+          image: meta.image,
+          content: deepstash.content,
+          textContent: deepstash.textContent,
+          textLength: deepstash.textContent.length,
+          kind: 'deepstash',
+          url: baseUrl,
+        };
+      }
+    }
+  } catch { /* fall through to the generic readers */ }
 
   let readable = null;
   try {
