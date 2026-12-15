@@ -2433,8 +2433,10 @@ function configureAudioSession() {
   try {
     if ('audioSession' in navigator) navigator.audioSession.type = 'playback';
   } catch { /* older Safari */ }
-  const audio = els.piperAudio;
-  if (audio) {
+  // Both media elements get the inline-playback treatment so iOS keeps
+  // them going through lock/blackout instead of treating them as page media.
+  for (const audio of [els.audioPlayer, els.piperAudio]) {
+    if (!audio) continue;
     audio.setAttribute('playsinline', '');
     audio.setAttribute('webkit-playsinline', '');
     audio.setAttribute('x-webkit-airplay', 'allow');
@@ -9599,10 +9601,11 @@ function releaseWakeLock() {
   screenWakeLock = null;
 }
 
-// The screen may sleep and the lock dropped while backgrounded: take it
-// again whenever playback is still running and the tab becomes visible.
+// Wake lock is a Drive-mode-only tool (screen stays on while the overlay is
+// up). Ordinary pocket listening must NOT hold the screen on: on lock the
+// playback continues via the media session with the screen dark.
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && state.player.playing) acquireWakeLock();
+  if (!document.hidden && state.player.playing && !els.driveOverlay.hidden) acquireWakeLock();
 });
 
 /* ---- HLS sources (BBC streams) ----
@@ -9697,11 +9700,13 @@ function openDriveMode() {
   els.driveOverlay.hidden = false;
   document.body.classList.add('drive-active');
   updateDriveOverlay();
+  if (state.player.playing) acquireWakeLock();
 }
 
 function closeDriveMode() {
   els.driveOverlay.hidden = true;
   document.body.classList.remove('drive-active');
+  releaseWakeLock();
   if (els.driveStatus) els.driveStatus.textContent = '';
 }
 
@@ -10650,7 +10655,10 @@ els.audioPlayer.addEventListener('play', () => {
   updateDockControls();
   updateMediaSessionPlayback('playing');
   updateMediaSessionPosition();
-  acquireWakeLock();
+  // Re-assert the iOS playback audio session on every play (calls and Siri
+  // can reset it), and hold the screen wake lock only in Drive mode.
+  configureAudioSession();
+  if (!els.driveOverlay.hidden) acquireWakeLock();
   if (state.player.type === 'radio') startRadioTrackPoll();
 });
 
