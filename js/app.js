@@ -9765,9 +9765,16 @@ function writeStashItems(items) {
 function parseStashExport(text) {
   const items = [];
   const seen = new Set();
+  const stripTags = (value) => String(value || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"')
+    .replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ').trim();
   const push = (title, body, url) => {
-    const t = String(title || '').trim();
-    const b = String(body || '').trim();
+    const t = stripTags(title);
+    const b = stripTags(body);
     if (!t && !b) return;
     const key = `${t}|${b.slice(0, 80)}`;
     if (seen.has(key)) return;
@@ -9793,10 +9800,25 @@ function parseStashExport(text) {
     };
     walk(data);
   } catch {
-    for (const chunk of String(text || '').split(/\n\s*\n/).filter(Boolean).slice(0, 200)) {
-      const lines = chunk.split('\n').map((line) => line.trim()).filter(Boolean);
+    // Plain-text / CSV / saved-HTML fallback: strip markup (keeping line
+    // breaks), then split into title + body chunks (blank-line separated).
+    const noMarkup = String(text || '')
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, '\n')
+      .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"')
+      .replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+    for (const chunk of noMarkup.split(/\n\s*\n/).filter(Boolean).slice(0, 200)) {
+      const lines = chunk.split('\n').map((line) => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
       if (!lines.length) continue;
-      push(lines[0], lines.slice(1).join(' ') || lines[0], chunk.match(/https?:\/\/\S+/)?.[0] || '');
+      if (lines.length === 1) {
+        // Lone short lines are page furniture (e.g. <title>); lone long
+        // lines are whole paragraphs from saved pages — keep those.
+        if (lines[0].length < 61) continue;
+        push(`${lines[0].slice(0, 70)}…`, lines[0], '');
+      } else {
+        push(lines[0], lines.slice(1).join(' '), '');
+      }
     }
   }
   return items.slice(0, 200);
@@ -9927,8 +9949,8 @@ function renderLessonsView() {
       <div class="lesson-import-row">
         <button type="button" class="form-btn" data-import-stash>📥 Import my Deepstash data</button>
         <button type="button" class="form-btn" data-external-url="https://deepstash.com">Sign in to Deepstash ↗</button>
-        <input type="file" data-stash-file accept=".json,.csv,.txt,application/json,text/plain,text/csv" hidden>
-        <span class="lesson-import-hint">Members-only full text lives in your own Deepstash account — free accounts can read everything; Pro adds audio for all ideas + offline in their app. Get it: <a href="https://apps.apple.com/us/app/deepstash-smarter-every-day/id1445023295?uo=4" data-external="1">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.deepstash" data-external="1">Android</a>. To bring your saved ideas here, request your data copy (Privacy → Right to Data Portability), then import the file — it stays on this device. <a href="https://deepstash.com/privacy-policy" data-external="1">Privacy policy</a></span>
+        <input type="file" data-stash-file accept=".json,.csv,.txt,.html,.htm,application/json,text/plain,text/csv,text/html" hidden>
+        <span class="lesson-import-hint">Members-only full text lives in your own Deepstash account — free accounts can read everything; Pro adds audio for all ideas + offline in their app. Get it: <a href="https://apps.apple.com/us/app/deepstash-smarter-every-day/id1445023295?uo=4" data-external="1">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.deepstash" data-external="1">Android</a>. To bring your saved ideas here, request your data copy (Privacy → Right to Data Portability), then import the file — it stays on this device. You can also save any lesson page from your browser (Save Page As) and import that file. <a href="https://deepstash.com/privacy-policy" data-external="1">Privacy policy</a></span>
       </div>
     </div>
     ${stashMarkup}
