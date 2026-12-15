@@ -424,6 +424,7 @@ const state = {
   lessons: [],
   lessonsLoading: false,
   lessonsError: '',
+  lessonsVersion: '',
   lessonQuery: '',
   audiobookBookId: '',
   audiobookLoading: false,
@@ -9437,17 +9438,41 @@ function resumeAudiobookMark(markId) {
 
 async function loadLessonsData(force = false) {
   if (state.lessonsLoading) return;
-  if (state.lessons.length && !force) return;
   state.lessonsLoading = true;
   state.lessonsError = '';
   try {
-    const response = await fetch(`./data/lessons.json?ts=${Date.now()}`, { cache: 'no-cache' });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    state.lessons = Array.isArray(data?.lessons) ? data.lessons : [];
-    if (!state.lessons.length) throw new Error('No lessons available.');
+    // Version gate: version.json carries the lessons sync timestamp, so an
+    // unchanged catalogue costs one tiny request and no re-download. New
+    // Deepstash releases bump the token (Worker cron + refresh pipeline).
+    let token = '';
+    if (!force) {
+      for (const url of dataSources('version.json', Date.now())) {
+        try {
+          const response = await fetch(url, { cache: 'no-store' });
+          if (!response.ok) continue;
+          const data = await response.json();
+          if (data?.lessons) { token = data.lessons; break; }
+        } catch { /* try the next source */ }
+      }
+      if (token && state.lessons.length && token === state.lessonsVersion) return;
+    }
+    // Worker KV catalogue first, bundled static file as fallback — keep
+    // whichever is fuller so a warming KV never shrinks the desk.
+    let best = null;
+    for (const url of dataSources('lessons.json', Date.now())) {
+      try {
+        const response = await fetch(url, { cache: 'no-cache' });
+        if (!response.ok) continue;
+        const data = await response.json();
+        const arr = Array.isArray(data?.lessons) ? data.lessons : [];
+        if (!best || arr.length > best.length) best = arr;
+      } catch { /* try the next source */ }
+    }
+    if (!best?.length) throw new Error('No lessons available.');
+    state.lessons = best;
+    if (token) state.lessonsVersion = token;
   } catch (error) {
-    state.lessonsError = error?.message || 'Lessons could not be loaded.';
+    if (!state.lessons.length) state.lessonsError = error?.message || 'Lessons could not be loaded.';
   } finally {
     state.lessonsLoading = false;
   }
@@ -9509,6 +9534,12 @@ function renderLessonsView() {
   </div>`;
   setStatus(`Lessons · ${state.lessons.length} bite-size book summaries from Deepstash`);
   applyLessonFilter();
+  // Revalidate against the synced catalogue in the background: new Deepstash
+  // releases show up the next time this desk is opened.
+  const renderedCount = state.lessons.length;
+  loadLessonsData().then(() => {
+    if (state.listenMode === 'lessons' && state.lessons.length !== renderedCount) renderLessonsView();
+  });
 }
 
 function applyLessonFilter() {

@@ -718,6 +718,84 @@ async function writeJson(file, value) {
 /**
  * Feed list for the Worker's always-on podcast refresher.
  */
+/* Deepstash lessons catalogue: syncs data/lessons.json from Deepstash's
+ * public book sitemap. Metadata only (title/author/link); new books are
+ * picked up incrementally (25 head fetches per run) so the Lessons desk
+ * gains every new release within one refresh cycle. Returns an ISO
+ * timestamp when the catalogue changed, else null. */
+async function syncLessonsCatalogue() {
+  const lessonsPath = path.join(DATA, 'lessons.json');
+  const unescapeText = (value) => String(value || '')
+    .replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  const fetchMeta = async (url) => {
+    const match = url.match(/\/book\/(\d+)\/(.+)$/);
+    if (!match) return null;
+    const [, id, slug] = match;
+    let page = '';
+    try {
+      const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(15000) });
+      if (response.ok) page = (await response.text()).slice(0, 90000);
+    } catch { /* slug fallback below */ }
+    let title = unescapeText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
+      .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
+      .replace(/\s*\|\s*Deepstash\s*$/, '').trim();
+    if (!title) {
+      title = slug.replace(/-/g, ' ').split(' ')
+        .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+    }
+    let author = unescapeText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+    if (!author) {
+      const desc = unescapeText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
+      author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
+    }
+    return { id, title, author, url };
+  };
+
+  try {
+    const sitemapRes = await fetch('https://deepstash.com/sitemap-books.xml', {
+      headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000),
+    });
+    if (!sitemapRes.ok) return null;
+    const xml = await sitemapRes.text();
+    const urls = [...xml.matchAll(/<loc>(https:\/\/deepstash\.com\/book\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+    if (!urls.length) return null;
+
+    let existing = { lessons: [] };
+    try { existing = JSON.parse(await readFile(lessonsPath, 'utf8')); } catch { /* first run */ }
+    let catalogue = Array.isArray(existing.lessons) ? existing.lessons : [];
+    const idOf = (value) => String(value || '').match(/\/book\/(\d+)\//)?.[1] || '';
+    const known = new Set(catalogue.map((item) => String(item.id)));
+    const fresh = urls.filter((url) => { const id = idOf(url); return id && !known.has(id); });
+    const batch = fresh.slice(0, 25);
+    for (const url of batch) {
+      const item = await fetchMeta(url);
+      if (item) catalogue.push(item);
+    }
+    let pruned = false;
+    if (!fresh.length) {
+      const live = new Set(urls.map(idOf).filter(Boolean));
+      const before = catalogue.length;
+      catalogue = catalogue.filter((item) => live.has(String(item.id)));
+      pruned = catalogue.length !== before;
+    }
+    if (!batch.length && !pruned) return null;
+    const seen = new Set();
+    catalogue = catalogue.filter((item) => (seen.has(String(item.id)) ? false : (seen.add(String(item.id)), true)));
+    await writeJson(lessonsPath, {
+      updatedAt: new Date().toISOString().slice(0, 10),
+      source: 'Deepstash (deepstash.com)',
+      note: 'Catalogue metadata from Deepstash public sitemap-books.xml (all books). Lesson text opens live from Deepstash public previews.',
+      lessons: catalogue,
+    });
+    console.log(`Lessons catalogue: ${catalogue.length} books (+${batch.length} new).`);
+    return new Date().toISOString();
+  } catch (error) {
+    console.warn(`Lessons sync failed: ${error?.message || error}`);
+    return null;
+  }
+}
+
 async function writePodcastPlan() {
   const shows = PODCAST_SHOWS
     .filter((show) => show && show.feedUrl)
@@ -1098,10 +1176,12 @@ async function main() {
     });
   }
 
+  const lessonsVersion = await syncLessonsCatalogue();
   const newsVersion = new Date().toISOString();
   await writeJson(path.join(DATA, 'version.json'), {
     news: newsVersion,
     podcasts: skipPodcasts ? (previousVersion.podcasts || newsVersion) : newsVersion,
+    lessons: lessonsVersion || previousVersion.lessons || null,
   });
   await writeFeedIndex();
   await writeCrawlPlan();
@@ -1111,7 +1191,7 @@ async function main() {
 
   // A bad merge once committed conflict markers into these files. Refuse to
   // leave the tree in that state: every published JSON file must parse.
-  for (const name of ['news.json', 'image-cache.json', 'publisher-url-cache.json', 'podcast-plan.json', 'podcasts.json', 'live.json', 'audiobooks.json', 'version.json']) {
+  for (const name of ['news.json', 'image-cache.json', 'publisher-url-cache.json', 'podcast-plan.json', 'podcasts.json', 'live.json', 'audiobooks.json', 'lessons.json', 'version.json']) {
     try {
       JSON.parse(await readFile(path.join(DATA, name), 'utf8'));
     } catch (error) {

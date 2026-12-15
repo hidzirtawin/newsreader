@@ -1,6 +1,7 @@
 {
  "updatedAt": "2026-12-15",
  "source": "Deepstash (deepstash.com)",
+ "note": "Catalogue metadata from Deepstash public sitemap-books.xml (all books). Lesson text opens live from Deepstash public previews.",
  "lessons": [
   {
    "id": "291579",
@@ -35,7 +36,7 @@
   {
    "id": "291589",
    "title": "Parenting with Love and Logic",
-   "author": "",
+   "author": "Foster Cline & Jim Fay",
    "url": "https://deepstash.com/book/291589/parenting-with-love-and-logic"
   },
   {
@@ -209,7 +210,7 @@
   {
    "id": "311339",
    "title": "Zero to One",
-   "author": "",
+   "author": "Peter Thiel & Blake Masters",
    "url": "https://deepstash.com/book/311339/zero-to-one"
   },
   {
@@ -269,13 +270,13 @@
   {
    "id": "311355",
    "title": "Never Eat Alone",
-   "author": "",
+   "author": "Tahl Raz & Keith Ferrazzi",
    "url": "https://deepstash.com/book/311355/never-eat-alone"
   },
   {
    "id": "311356",
    "title": "Mistakes Were Made (But Not by Me)",
-   "author": "",
+   "author": "Carol Tavris & Elliot Aronson",
    "url": "https://deepstash.com/book/311356/mistakes-were-made-but-not-by-me"
   },
   {
@@ -298,8 +299,8 @@
   },
   {
    "id": "311360",
-   "title": "The Lessons of History",
-   "author": "",
+   "title": "the Lessons of History",
+   "author": "Will Durant & Ariel Durant",
    "url": "https://deepstash.com/book/311360/the-lessons-of-history"
   },
   {
@@ -496,14 +497,14 @@
   },
   {
    "id": "317262",
-   "title": "The Monk Who Sold His Ferrari",
+   "title": "the Monk Who Sold His Ferrari",
    "author": "Robin Sharma",
    "url": "https://deepstash.com/book/317262/the-monk-who-sold-his-ferrari"
   },
   {
    "id": "317263",
    "title": "Ikigai",
-   "author": "",
+   "author": "Héctor García",
    "url": "https://deepstash.com/book/317263/ikigai"
   },
   {
@@ -601,6 +602,1404 @@
    "title": "The Devil in the White City",
    "author": "Erik Larson",
    "url": "https://deepstash.com/book/317282/the-devil-in-the-white-city"
+  },
+  {
+   "id": "317283",
+   "title": "Elon Musk",
+   "author": "Walter Isaacson",
+   "url": "https://deepstash.com/book/317283/elon-musk"
+  },
+  {
+   "id": "317285",
+   "title": "Being Mortal",
+   "author": "Atul Gawande",
+   "url": "https://deepstash.com/book/317285/being-mortal"
+  },
+  {
+   "id": "317286",
+   "title": "Prisoners of Geography",
+   "author": "Tim Marshall",
+   "url": "https://deepstash.com/book/317286/prisoners-of-geography"
+  },
+  {
+   "id": "317287",
+   "title": "Say Nothing",
+   "author": "Patrick Radden Keefe",
+   "url": "https://deepstash.com/book/317287/say-nothing"
+  },
+  {
+   "id": "317288",
+   "title": "Bad Blood",
+   "author": "John Carreyrou",
+   "url": "https://deepstash.com/book/317288/bad-blood"
+  },
+  {
+   "id": "317289",
+   "title": "The Big Short",
+   "author": "Michael Lewis",
+   "url": "https://deepstash.com/book/317289/the-big-short"
+  },
+  {
+   "id": "317290",
+   "title": "the Science of Getting Rich",
+   "author": "Wallace D. Wattles",
+   "url": "https://deepstash.com/book/317290/the-science-of-getting-rich"
+  },
+  {
+   "id": "317291",
+   "title": "Build",
+   "author": "Tony Fadell",
+   "url": "https://deepstash.com/book/317291/build"
+  },
+  {
+   "id": "317293",
+   "title": "Superfreakonomics",
+   "author": "Levitt & Dubner",
+   "url": "https://deepstash.com/book/317293/superfreakonomics"
+  },
+  {
+   "id": "317294",
+   "title": "The Obstacle Is the Way",
+   "author": "Ryan Holiday",
+   "url": "https://deepstash.com/book/317294/the-obstacle-is-the-way"
+  },
+  {
+   "id": "317295",
+   "title": "Justice",
+   "author": "Michael Sandel",
+   "url": "https://deepstash.com/book/317295/justice"
+  },
+  {
+   "id": "317296",
+   "title": "Loonshots",
+   "author": "Safi Bahcall",
+   "url": "https://deepstash.com/book/317296/loonshots"
+  },
+  {
+   "id": "317298",
+   "title": "Sleep Smarter",
+   "author": "Shawn Stevenson",
+   "url": "https://deepstash.com/book/317298/sleep-smarter"
+  },
+  {
+   "id": "317299",
+   "title": "The Millionaire Fastlane",
+   "author": "MJ DeMarco",
+   "url": "https://deepstash.com/book/317299/the-millionaire-fastlane"
+  },
+  {
+   "id": "317300",
+   "title": "No Excuses!",
+   "author": "Brian Tracy",
+   "url": "https://deepstash.com/book/317300/no-excuses"
+  },
+  {
+   "id": "317301",
+   "title": "Do It Today",
+   "author": "Darius Foroux",
+   "url": "https://deepstash.com/book/317301/do-it-today"
+  },
+  {
+   "id": "317303",
+   "title": "Unfu*k Yourself",
+   "author": "Gary John Bishop",
+   "url": "https://deepstash.com/book/317303/unfuk-yourself"
+  },
+  {
+   "id": "317305",
+   "title": "The Daily Stoic",
+   "author": "Ryan Holiday",
+   "url": "https://deepstash.com/book/317305/the-daily-stoic"
+  },
+  {
+   "id": "317306",
+   "title": "Glucose Revolution",
+   "author": "Jessie Inchauspé",
+   "url": "https://deepstash.com/book/317306/glucose-revolution"
+  },
+  {
+   "id": "317307",
+   "title": "A Beginner's Guide to the Stock Market",
+   "author": "Matthew Kratter",
+   "url": "https://deepstash.com/book/317307/a-beginners-guide-to-the-stock-market"
+  },
+  {
+   "id": "317308",
+   "title": "Mating in Captivity",
+   "author": "Esther Perel",
+   "url": "https://deepstash.com/book/317308/mating-in-captivity"
+  },
+  {
+   "id": "317309",
+   "title": "Breath",
+   "author": "James Nestor",
+   "url": "https://deepstash.com/book/317309/breath"
+  },
+  {
+   "id": "317310",
+   "title": "Dopamine Nation",
+   "author": "Anna Lembke",
+   "url": "https://deepstash.com/book/317310/dopamine-nation"
+  },
+  {
+   "id": "317311",
+   "title": "Hooked",
+   "author": "Nir Eyal",
+   "url": "https://deepstash.com/book/317311/hooked"
+  },
+  {
+   "id": "317312",
+   "title": "The Hard Thing About Hard Things",
+   "author": "Ben Horowitz",
+   "url": "https://deepstash.com/book/317312/the-hard-thing-about-hard-things"
+  },
+  {
+   "id": "317313",
+   "title": "A Guide to the Good Life",
+   "author": "William B. Irvine",
+   "url": "https://deepstash.com/book/317313/a-guide-to-the-good-life"
+  },
+  {
+   "id": "317314",
+   "title": "Greenlights",
+   "author": "Matthew McConaughey",
+   "url": "https://deepstash.com/book/317314/greenlights"
+  },
+  {
+   "id": "317315",
+   "title": "Napoleon: A Life",
+   "author": "Andrew Roberts",
+   "url": "https://deepstash.com/book/317315/napoleon-a-life"
+  },
+  {
+   "id": "317316",
+   "title": "Moneyball",
+   "author": "Michael Lewis",
+   "url": "https://deepstash.com/book/317316/moneyball"
+  },
+  {
+   "id": "317317",
+   "title": "Outliers",
+   "author": "Malcolm Gladwell",
+   "url": "https://deepstash.com/book/317317/outliers"
+  },
+  {
+   "id": "317318",
+   "title": "Made to Stick",
+   "author": "Chip & Dan Heath",
+   "url": "https://deepstash.com/book/317318/made-to-stick"
+  },
+  {
+   "id": "317319",
+   "title": "Nudge",
+   "author": "Richard Thaler",
+   "url": "https://deepstash.com/book/317319/nudge"
+  },
+  {
+   "id": "317321",
+   "title": "Originals",
+   "author": "Adam Grant",
+   "url": "https://deepstash.com/book/317321/originals"
+  },
+  {
+   "id": "317325",
+   "title": "The Body Keeps the Score",
+   "author": "Bessel van der Kolk",
+   "url": "https://deepstash.com/book/317325/the-body-keeps-the-score"
+  },
+  {
+   "id": "317327",
+   "title": "Shoe Dog",
+   "author": "Phil Knight",
+   "url": "https://deepstash.com/book/317327/shoe-dog"
+  },
+  {
+   "id": "317328",
+   "title": "Getting Things Done",
+   "author": "David Allen",
+   "url": "https://deepstash.com/book/317328/getting-things-done"
+  },
+  {
+   "id": "317330",
+   "title": "Daring Greatly",
+   "author": "Brené Brown",
+   "url": "https://deepstash.com/book/317330/daring-greatly"
+  },
+  {
+   "id": "317331",
+   "title": "Guns Germs and Steel",
+   "author": "Jared Diamond",
+   "url": "https://deepstash.com/book/317331/guns-germs-and-steel"
+  },
+  {
+   "id": "317332",
+   "title": "Chip War",
+   "author": "Chris Miller",
+   "url": "https://deepstash.com/book/317332/chip-war"
+  },
+  {
+   "id": "317333",
+   "title": "The Molecule of More",
+   "author": "Daniel Z. Lieberman",
+   "url": "https://deepstash.com/book/317333/the-molecule-of-more"
+  },
+  {
+   "id": "317334",
+   "title": "The Magic Pill",
+   "author": "Johann Hari",
+   "url": "https://deepstash.com/book/317334/the-magic-pill"
+  },
+  {
+   "id": "317335",
+   "title": "The Emperor of All Maladies",
+   "author": "Siddhartha Mukherjee",
+   "url": "https://deepstash.com/book/317335/the-emperor-of-all-maladies"
+  },
+  {
+   "id": "317336",
+   "title": "Creativity Inc",
+   "author": "Ed Catmull",
+   "url": "https://deepstash.com/book/317336/creativity-inc"
+  },
+  {
+   "id": "317337",
+   "title": "The Tipping Point",
+   "author": "Malcolm Gladwell",
+   "url": "https://deepstash.com/book/317337/the-tipping-point"
+  },
+  {
+   "id": "317338",
+   "title": "Alexander Hamilton",
+   "author": "Ron Chernow",
+   "url": "https://deepstash.com/book/317338/alexander-hamilton"
+  },
+  {
+   "id": "317339",
+   "title": "The Compound Effect",
+   "author": "Darren Hardy",
+   "url": "https://deepstash.com/book/317339/the-compound-effect"
+  },
+  {
+   "id": "317341",
+   "title": "Into Thin Air",
+   "author": "Jon Krakauer",
+   "url": "https://deepstash.com/book/317341/into-thin-air"
+  },
+  {
+   "id": "317342",
+   "title": "Midnight in Chernobyl",
+   "author": "Adam Higginbotham",
+   "url": "https://deepstash.com/book/317342/midnight-in-chernobyl"
+  },
+  {
+   "id": "317343",
+   "title": "Barbarians at the Gate",
+   "author": "Bryan Burrough",
+   "url": "https://deepstash.com/book/317343/barbarians-at-the-gate"
+  },
+  {
+   "id": "319242",
+   "title": "The Millionaire Next Door",
+   "author": "Thomas Stanley & William Danko",
+   "url": "https://deepstash.com/book/319242/the-millionaire-next-door"
+  },
+  {
+   "id": "322546",
+   "title": "Why Buddhism is True",
+   "author": "Robert Wright",
+   "url": "https://deepstash.com/book/322546/why-buddhism-is-true"
+  },
+  {
+   "id": "323369",
+   "title": "The Iliad",
+   "author": "Homer",
+   "url": "https://deepstash.com/book/323369/the-iliad"
+  },
+  {
+   "id": "323401",
+   "title": "The Odyssey",
+   "author": "Homer",
+   "url": "https://deepstash.com/book/323401/the-odyssey"
+  },
+  {
+   "id": "323403",
+   "title": "Troy",
+   "author": "Stephen Fry",
+   "url": "https://deepstash.com/book/323403/troy"
+  },
+  {
+   "id": "324693",
+   "title": "The Beauty Myth",
+   "author": "Naomi Wolf, Suzy Jackson",
+   "url": "https://deepstash.com/book/324693/the-beauty-myth"
+  },
+  {
+   "id": "324768",
+   "title": "Chop Wood, Carry Water",
+   "author": "Andrew Taggart",
+   "url": "https://deepstash.com/book/324768/chop-wood-carry-water"
+  },
+  {
+   "id": "325297",
+   "title": "The Toyota Way",
+   "author": "Jeffrey K. Liker",
+   "url": "https://deepstash.com/book/325297/the-toyota-way"
+  },
+  {
+   "id": "325690",
+   "title": "Animal Farm",
+   "author": "George Orwell",
+   "url": "https://deepstash.com/book/325690/animal-farm"
+  },
+  {
+   "id": "325700",
+   "title": "What Do We Do with All These Fools?",
+   "author": "Theodor Paleologu",
+   "url": "https://deepstash.com/book/325700/what-do-we-do-with-all-these-fools"
+  },
+  {
+   "id": "325707",
+   "title": "Masters of Doom",
+   "author": "David Kushner",
+   "url": "https://deepstash.com/book/325707/masters-of-doom"
+  },
+  {
+   "id": "325726",
+   "title": "The Subtle Art of Not Giving a F*ck",
+   "author": "Mark Manson",
+   "url": "https://deepstash.com/book/325726/the-subtle-art-of-not-giving-a-fck"
+  },
+  {
+   "id": "325754",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "url": "https://deepstash.com/book/325754/thinking-fast-and-slow"
+  },
+  {
+   "id": "325852",
+   "title": "the Five Love Languages",
+   "author": "Gary Chapman",
+   "url": "https://deepstash.com/book/325852/the-five-love-languages"
+  },
+  {
+   "id": "325855",
+   "title": "Steal Like an Artist",
+   "author": "Austin Kleon",
+   "url": "https://deepstash.com/book/325855/steal-like-an-artist"
+  },
+  {
+   "id": "325856",
+   "title": "Lean Marketing",
+   "author": "Allan Dib",
+   "url": "https://deepstash.com/book/325856/lean-marketing"
+  },
+  {
+   "id": "325916",
+   "title": "The Art of War",
+   "author": "Sun Tzu",
+   "url": "https://deepstash.com/book/325916/the-art-of-war"
+  },
+  {
+   "id": "325920",
+   "title": "Deep Work",
+   "author": "Cal Newport",
+   "url": "https://deepstash.com/book/325920/deep-work"
+  },
+  {
+   "id": "326054",
+   "title": "The Art of Seduction",
+   "author": "Robert Greene",
+   "url": "https://deepstash.com/book/326054/the-art-of-seduction"
+  },
+  {
+   "id": "326105",
+   "title": "Make It Stick",
+   "author": "Peter Brown, Henry Roediger & Mark McDaniel",
+   "url": "https://deepstash.com/book/326105/make-it-stick"
+  },
+  {
+   "id": "326128",
+   "title": "Spark",
+   "author": "John J. Ratey",
+   "url": "https://deepstash.com/book/326128/spark"
+  },
+  {
+   "id": "326140",
+   "title": "Algorithms to Live By",
+   "author": "Brian Christian & Tom Griffiths",
+   "url": "https://deepstash.com/book/326140/algorithms-to-live-by"
+  },
+  {
+   "id": "326173",
+   "title": "The Status Game",
+   "author": "Will Storr",
+   "url": "https://deepstash.com/book/326173/the-status-game"
+  },
+  {
+   "id": "326207",
+   "title": "The Mind of Napoleon",
+   "author": "Napoléon Bonaparte",
+   "url": "https://deepstash.com/book/326207/the-mind-of-napoleon"
+  },
+  {
+   "id": "326273",
+   "title": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "url": "https://deepstash.com/book/326273/the-lord-of-the-rings"
+  },
+  {
+   "id": "326276",
+   "title": "Valuable Humans in Transit and Other Stories",
+   "author": "qntm",
+   "url": "https://deepstash.com/book/326276/valuable-humans-in-transit-and-other-stories"
+  },
+  {
+   "id": "326277",
+   "title": "The Culture Code",
+   "author": "Daniel Coyle",
+   "url": "https://deepstash.com/book/326277/the-culture-code"
+  },
+  {
+   "id": "326282",
+   "title": "No Rules Rules",
+   "author": "Reed Hastings, Erin Meyer",
+   "url": "https://deepstash.com/book/326282/no-rules-rules"
+  },
+  {
+   "id": "326283",
+   "title": "the Prince",
+   "author": "Niccolo Machiavelli",
+   "url": "https://deepstash.com/book/326283/the-prince"
+  },
+  {
+   "id": "326284",
+   "title": "the Abilene Paradox and Other Meditations on Management",
+   "author": "Jerry B. Harvey",
+   "url": "https://deepstash.com/book/326284/the-abilene-paradox-and-other-meditations-on-management"
+  },
+  {
+   "id": "326290",
+   "title": "Show Your Work!",
+   "author": "Austin Kleon",
+   "url": "https://deepstash.com/book/326290/show-your-work"
+  },
+  {
+   "id": "326301",
+   "title": "Conversation",
+   "author": "Vanessa Van Edwards",
+   "url": "https://deepstash.com/book/326301/conversation"
+  },
+  {
+   "id": "326305",
+   "title": "Why Fish Dont Exist",
+   "author": "Lulu Miller",
+   "url": "https://deepstash.com/book/326305/why-fish-dont-exist"
+  },
+  {
+   "id": "326308",
+   "title": "The Courage to Be Disliked",
+   "author": "Ichiro Kishimi & Fumitake Koga",
+   "url": "https://deepstash.com/book/326308/the-courage-to-be-disliked"
+  },
+  {
+   "id": "326323",
+   "title": "How to Win Friends and Influence People",
+   "author": "Dale Carnegie",
+   "url": "https://deepstash.com/book/326323/how-to-win-friends-and-influence-people"
+  },
+  {
+   "id": "326333",
+   "title": "Dracula",
+   "author": "Bram Stoker",
+   "url": "https://deepstash.com/book/326333/dracula"
+  },
+  {
+   "id": "326348",
+   "title": "Anything You Want",
+   "author": "Derek Sivers",
+   "url": "https://deepstash.com/book/326348/anything-you-want"
+  },
+  {
+   "id": "326412",
+   "title": "Danse Macabre",
+   "author": "Stephen King",
+   "url": "https://deepstash.com/book/326412/danse-macabre"
+  },
+  {
+   "id": "326493",
+   "title": "The Mountain Is You",
+   "author": "Brianna Wiest",
+   "url": "https://deepstash.com/book/326493/the-mountain-is-you"
+  },
+  {
+   "id": "326518",
+   "title": "Our Vampires, Ourselves",
+   "author": "Nina Auerbach",
+   "url": "https://deepstash.com/book/326518/our-vampires-ourselves"
+  },
+  {
+   "id": "326535",
+   "title": "Awareness",
+   "author": "Anthony De Mello",
+   "url": "https://deepstash.com/book/326535/awareness"
+  },
+  {
+   "id": "326541",
+   "title": "The Let Them Theory",
+   "author": "Mel Robbins",
+   "url": "https://deepstash.com/book/326541/the-let-them-theory"
+  },
+  {
+   "id": "326550",
+   "title": "Prophet of Innovation",
+   "author": "Thomas K. McCraw",
+   "url": "https://deepstash.com/book/326550/prophet-of-innovation"
+  },
+  {
+   "id": "326571",
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "url": "https://deepstash.com/book/326571/frankenstein"
+  },
+  {
+   "id": "326622",
+   "title": "How to Talk to Anyone",
+   "author": "Leil Lowndes",
+   "url": "https://deepstash.com/book/326622/how-to-talk-to-anyone"
+  },
+  {
+   "id": "326623",
+   "title": "The Almanack of Naval Ravikant",
+   "author": "Eric Jorgenson",
+   "url": "https://deepstash.com/book/326623/the-almanack-of-naval-ravikant"
+  },
+  {
+   "id": "326638",
+   "title": "The Republic",
+   "author": "Plato",
+   "url": "https://deepstash.com/book/326638/the-republic"
+  },
+  {
+   "id": "326643",
+   "title": "1984",
+   "author": "George Orwell",
+   "url": "https://deepstash.com/book/326643/1984"
+  },
+  {
+   "id": "326649",
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "url": "https://deepstash.com/book/326649/the-psychology-of-money"
+  },
+  {
+   "id": "326656",
+   "title": "Incorruptible",
+   "author": "Eric Ries",
+   "url": "https://deepstash.com/book/326656/incorruptible"
+  },
+  {
+   "id": "326668",
+   "title": "Essays and Aphorisms",
+   "author": "Arthur Schopenhauer",
+   "url": "https://deepstash.com/book/326668/essays-and-aphorisms"
+  },
+  {
+   "id": "326677",
+   "title": "Brave New World",
+   "author": "Aldous Huxley",
+   "url": "https://deepstash.com/book/326677/brave-new-world"
+  },
+  {
+   "id": "326712",
+   "title": "To Sell Is Human",
+   "author": "Daniel H. Pink",
+   "url": "https://deepstash.com/book/326712/to-sell-is-human"
+  },
+  {
+   "id": "326713",
+   "title": "10% Happier",
+   "author": "Dan Harris",
+   "url": "https://deepstash.com/book/326713/10-happier"
+  },
+  {
+   "id": "326735",
+   "title": "Rich Dad Poor Dad",
+   "author": "Robert T. Kiyosaki",
+   "url": "https://deepstash.com/book/326735/rich-dad-poor-dad"
+  },
+  {
+   "id": "326744",
+   "title": "Kitchen Confidential",
+   "author": "Anthony Bourdain",
+   "url": "https://deepstash.com/book/326744/kitchen-confidential"
+  },
+  {
+   "id": "326746",
+   "title": "Friends, Lovers, and the Big Terrible Thing",
+   "author": "Matthew Perry",
+   "url": "https://deepstash.com/book/326746/friends-lovers-and-the-big-terrible-thing"
+  },
+  {
+   "id": "326747",
+   "title": "The 12 Week Year",
+   "author": "Brian P. Moran and Michael Lennington",
+   "url": "https://deepstash.com/book/326747/the-12-week-year"
+  },
+  {
+   "id": "326749",
+   "title": "Eat That Frog!",
+   "author": "Brian Tracy",
+   "url": "https://deepstash.com/book/326749/eat-that-frog"
+  },
+  {
+   "id": "326750",
+   "title": "You Are Not So Smart",
+   "author": "David McRaney",
+   "url": "https://deepstash.com/book/326750/you-are-not-so-smart"
+  },
+  {
+   "id": "326768",
+   "title": "The Art of Impossible",
+   "author": "Steven Kotler",
+   "url": "https://deepstash.com/book/326768/the-art-of-impossible"
+  },
+  {
+   "id": "326786",
+   "title": "Propaganda",
+   "author": "Edward L. Bernays",
+   "url": "https://deepstash.com/book/326786/propaganda"
+  },
+  {
+   "id": "326789",
+   "title": "Predictably Irrational",
+   "author": "Dan Ariely",
+   "url": "https://deepstash.com/book/326789/predictably-irrational"
+  },
+  {
+   "id": "326793",
+   "title": "Status and Culture",
+   "author": "W. David Marx",
+   "url": "https://deepstash.com/book/326793/status-and-culture"
+  },
+  {
+   "id": "326800",
+   "title": "Sapiens: A Brief History of Humankind",
+   "author": "Yuval Noah Harari",
+   "url": "https://deepstash.com/book/326800/sapiens-a-brief-history-of-humankind"
+  },
+  {
+   "id": "326802",
+   "title": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "url": "https://deepstash.com/book/326802/crime-and-punishment"
+  },
+  {
+   "id": "326804",
+   "title": "The Silence of the Lambs",
+   "author": "Thomas Harris",
+   "url": "https://deepstash.com/book/326804/the-silence-of-the-lambs"
+  },
+  {
+   "id": "326805",
+   "title": "How to Be an Epicurean: The Ancient Art of Living Well",
+   "author": "Catherine Wilson",
+   "url": "https://deepstash.com/book/326805/how-to-be-an-epicurean-the-ancient-art-of-living-well"
+  },
+  {
+   "id": "326807",
+   "title": "All About Love",
+   "author": "bell hooks",
+   "url": "https://deepstash.com/book/326807/all-about-love"
+  },
+  {
+   "id": "326809",
+   "title": "You’re Not Listening",
+   "author": "Kate Murphy",
+   "url": "https://deepstash.com/book/326809/youre-not-listening"
+  },
+  {
+   "id": "326811",
+   "title": "Feline Philosophy Cats and the Meaning of Life",
+   "author": "John Gray",
+   "url": "https://deepstash.com/book/326811/feline-philosophy-cats-and-the-meaning-of-life"
+  },
+  {
+   "id": "326812",
+   "title": "The Anatomy of Violence",
+   "author": "Adrian Raine",
+   "url": "https://deepstash.com/book/326812/the-anatomy-of-violence"
+  },
+  {
+   "id": "326839",
+   "title": "At the Existentialist Café",
+   "author": "Sarah Bakewell",
+   "url": "https://deepstash.com/book/326839/at-the-existentialist-cafe"
+  },
+  {
+   "id": "326840",
+   "title": "Attached",
+   "author": "Amir Levine and Rachel Heller",
+   "url": "https://deepstash.com/book/326840/attached"
+  },
+  {
+   "id": "326847",
+   "title": "Red Dead's History",
+   "author": "Tore C. Olsson",
+   "url": "https://deepstash.com/book/326847/red-deads-history"
+  },
+  {
+   "id": "326854",
+   "title": "Ego Is the Enemy",
+   "author": "Ryan Holiday",
+   "url": "https://deepstash.com/book/326854/ego-is-the-enemy"
+  },
+  {
+   "id": "326855",
+   "title": "The Four Agreements",
+   "author": "Don Miguel Ruiz",
+   "url": "https://deepstash.com/book/326855/the-four-agreements"
+  },
+  {
+   "id": "326860",
+   "title": "I'm Glad My Mom Died",
+   "author": "Jennette McCurdy",
+   "url": "https://deepstash.com/book/326860/im-glad-my-mom-died"
+  },
+  {
+   "id": "326863",
+   "title": "Amusing Ourselves to Death",
+   "author": "Neil Postman",
+   "url": "https://deepstash.com/book/326863/amusing-ourselves-to-death"
+  },
+  {
+   "id": "326889",
+   "title": "Blood, Sweat, and Pixels",
+   "author": "Jason Schreier",
+   "url": "https://deepstash.com/book/326889/blood-sweat-and-pixels"
+  },
+  {
+   "id": "326890",
+   "title": "Narconomics",
+   "author": "Tom Wainwright",
+   "url": "https://deepstash.com/book/326890/narconomics"
+  },
+  {
+   "id": "326893",
+   "title": "Lord of the Flies",
+   "author": "William Golding",
+   "url": "https://deepstash.com/book/326893/lord-of-the-flies"
+  },
+  {
+   "id": "326894",
+   "title": "Jacked: The Outlaw Story of Grand Theft Auto",
+   "author": "David Kushner",
+   "url": "https://deepstash.com/book/326894/jacked-the-outlaw-story-of-grand-theft-auto"
+  },
+  {
+   "id": "326895",
+   "title": "the Science of Trust",
+   "author": "John Gottman",
+   "url": "https://deepstash.com/book/326895/the-science-of-trust"
+  },
+  {
+   "id": "326896",
+   "title": "Midlife: A Philosophical Guide",
+   "author": "Kieran Setiya",
+   "url": "https://deepstash.com/book/326896/midlife-a-philosophical-guide"
+  },
+  {
+   "id": "326897",
+   "title": "How to Argue With a Racist: History, Science, Race and Reality",
+   "author": "Adam Rutherford",
+   "url": "https://deepstash.com/book/326897/how-to-argue-with-a-racist-history-science-race-and-reality"
+  },
+  {
+   "id": "326898",
+   "title": "Astrophysics for People in a Hurry",
+   "author": "Neil deGrasse Tyson",
+   "url": "https://deepstash.com/book/326898/astrophysics-for-people-in-a-hurry"
+  },
+  {
+   "id": "326903",
+   "title": "Ways of Seeing",
+   "author": "John Berger",
+   "url": "https://deepstash.com/book/326903/ways-of-seeing"
+  },
+  {
+   "id": "326938",
+   "title": "Mothering Our Boys",
+   "author": "Maggie Dent",
+   "url": "https://deepstash.com/book/326938/mothering-our-boys"
+  },
+  {
+   "id": "326952",
+   "title": "Notes on Being a Man",
+   "author": "Scott Galloway",
+   "url": "https://deepstash.com/book/326952/notes-on-being-a-man"
+  },
+  {
+   "id": "326953",
+   "title": "Savage Appetites: Four True Stories of Women, Crime, and Obsession",
+   "author": "Rachel Monroe",
+   "url": "https://deepstash.com/book/326953/savage-appetites-four-true-stories-of-women-crime-and-obsession"
+  },
+  {
+   "id": "326957",
+   "title": "Pale Blue Dot",
+   "author": "Carl Sagan",
+   "url": "https://deepstash.com/book/326957/pale-blue-dot"
+  },
+  {
+   "id": "326968",
+   "title": "A Brief History of Time",
+   "author": "Stephen Hawking",
+   "url": "https://deepstash.com/book/326968/a-brief-history-of-time"
+  },
+  {
+   "id": "327002",
+   "title": "The Great CEO Within",
+   "author": "Matt Mochary",
+   "url": "https://deepstash.com/book/327002/the-great-ceo-within"
+  },
+  {
+   "id": "327019",
+   "title": "Thus Spoke Zarathustra",
+   "author": "Friedrich Nietzsche",
+   "url": "https://deepstash.com/book/327019/thus-spoke-zarathustra"
+  },
+  {
+   "id": "327021",
+   "title": "The Art of Thinking Clearly",
+   "author": "Rolf Dobelli",
+   "url": "https://deepstash.com/book/327021/the-art-of-thinking-clearly"
+  },
+  {
+   "id": "327031",
+   "title": "Leviathan",
+   "author": "Thomas Hobbes",
+   "url": "https://deepstash.com/book/327031/leviathan"
+  },
+  {
+   "id": "327037",
+   "title": "Lifespan",
+   "author": "David A. Sinclair, with Matthew D. LaPlante",
+   "url": "https://deepstash.com/book/327037/lifespan"
+  },
+  {
+   "id": "327041",
+   "title": "The 5 AM Club",
+   "author": "Robin Sharma",
+   "url": "https://deepstash.com/book/327041/the-5-am-club"
+  },
+  {
+   "id": "327058",
+   "title": "All Quiet on the Western Front",
+   "author": "Erich Maria Remarque",
+   "url": "https://deepstash.com/book/327058/all-quiet-on-the-western-front"
+  },
+  {
+   "id": "327068",
+   "title": "Influence",
+   "author": "Robert B. Cialdini",
+   "url": "https://deepstash.com/book/327068/influence"
+  },
+  {
+   "id": "327069",
+   "title": "The Motivation Manifesto",
+   "author": "Brendon Burchard",
+   "url": "https://deepstash.com/book/327069/the-motivation-manifesto"
+  },
+  {
+   "id": "327077",
+   "title": "The Storytelling Animal",
+   "author": "Jonathan Gottschall",
+   "url": "https://deepstash.com/book/327077/the-storytelling-animal"
+  },
+  {
+   "id": "327078",
+   "title": "Why Won't You Apologize?",
+   "author": "Harriet Lerner",
+   "url": "https://deepstash.com/book/327078/why-wont-you-apologize"
+  },
+  {
+   "id": "327079",
+   "title": "Quit",
+   "author": "Annie Duke",
+   "url": "https://deepstash.com/book/327079/quit"
+  },
+  {
+   "id": "327082",
+   "title": "Tell Me the Truth About Love",
+   "author": "Susanna Abse",
+   "url": "https://deepstash.com/book/327082/tell-me-the-truth-about-love"
+  },
+  {
+   "id": "327084",
+   "title": "Neuro-Habits",
+   "author": "Peter Hollins",
+   "url": "https://deepstash.com/book/327084/neuro-habits"
+  },
+  {
+   "id": "327085",
+   "title": "Poor",
+   "author": "Katriona O'Sullivan",
+   "url": "https://deepstash.com/book/327085/poor"
+  },
+  {
+   "id": "327086",
+   "title": "The Reality Slap",
+   "author": "Russ Harris",
+   "url": "https://deepstash.com/book/327086/the-reality-slap"
+  },
+  {
+   "id": "327087",
+   "title": "Good to Great",
+   "author": "Jim Collins",
+   "url": "https://deepstash.com/book/327087/good-to-great"
+  },
+  {
+   "id": "327090",
+   "title": "Alchemy",
+   "author": "Rory Sutherland",
+   "url": "https://deepstash.com/book/327090/alchemy"
+  },
+  {
+   "id": "327108",
+   "title": "On Writing",
+   "author": "Stephen King",
+   "url": "https://deepstash.com/book/327108/on-writing"
+  },
+  {
+   "id": "327109",
+   "title": "The Intelligent Investor",
+   "author": "Benjamin Graham",
+   "url": "https://deepstash.com/book/327109/the-intelligent-investor"
+  },
+  {
+   "id": "327110",
+   "title": "Never Split the Difference",
+   "author": "Chris Voss with Tahl Raz",
+   "url": "https://deepstash.com/book/327110/never-split-the-difference"
+  },
+  {
+   "id": "327111",
+   "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+   "author": "Adele Faber & Elaine Mazlish",
+   "url": "https://deepstash.com/book/327111/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk"
+  },
+  {
+   "id": "327154",
+   "title": "The 4-Hour Workweek",
+   "author": "Timothy Ferriss",
+   "url": "https://deepstash.com/book/327154/the-4-hour-workweek"
+  },
+  {
+   "id": "327155",
+   "title": "The 7 Habits of Highly Effective People",
+   "author": "Stephen R. Covey",
+   "url": "https://deepstash.com/book/327155/the-7-habits-of-highly-effective-people"
+  },
+  {
+   "id": "327158",
+   "title": "Becoming",
+   "author": "Michelle Obama",
+   "url": "https://deepstash.com/book/327158/becoming"
+  },
+  {
+   "id": "327159",
+   "title": "Mere Christianity",
+   "author": "C. S. Lewis",
+   "url": "https://deepstash.com/book/327159/mere-christianity"
+  },
+  {
+   "id": "327168",
+   "title": "The Lean Startup",
+   "author": "Eric Ries",
+   "url": "https://deepstash.com/book/327168/the-lean-startup"
+  },
+  {
+   "id": "327175",
+   "title": "Eat, Pray, Love",
+   "author": "Elizabeth Gilbert",
+   "url": "https://deepstash.com/book/327175/eat-pray-love"
+  },
+  {
+   "id": "327181",
+   "title": "Driven to Distraction",
+   "author": "Edward M. Hallowell, John J. Ratey",
+   "url": "https://deepstash.com/book/327181/driven-to-distraction"
+  },
+  {
+   "id": "327189",
+   "title": "Slaughterhouse-Five",
+   "author": "Kurt Vonnegut",
+   "url": "https://deepstash.com/book/327189/slaughterhouse-five"
+  },
+  {
+   "id": "327190",
+   "title": "Salt, Fat, Acid, Heat",
+   "author": "Samin Nosrat",
+   "url": "https://deepstash.com/book/327190/salt-fat-acid-heat"
+  },
+  {
+   "id": "327191",
+   "title": "The Charisma Myth",
+   "author": "Olivia Fox Cabane",
+   "url": "https://deepstash.com/book/327191/the-charisma-myth"
+  },
+  {
+   "id": "327192",
+   "title": "The Year of Magical Thinking",
+   "author": "Joan Didion",
+   "url": "https://deepstash.com/book/327192/the-year-of-magical-thinking"
+  },
+  {
+   "id": "327193",
+   "title": "On Writing Well",
+   "author": "William Zinsser",
+   "url": "https://deepstash.com/book/327193/on-writing-well"
+  },
+  {
+   "id": "327194",
+   "title": "Reminiscences of a Stock Operator",
+   "author": "Edwin Lefèvre",
+   "url": "https://deepstash.com/book/327194/reminiscences-of-a-stock-operator"
+  },
+  {
+   "id": "327195",
+   "title": "Four Thousand Weeks",
+   "author": "Oliver Burkeman",
+   "url": "https://deepstash.com/book/327195/four-thousand-weeks"
+  },
+  {
+   "id": "327196",
+   "title": "Educated",
+   "author": "Tara Westover",
+   "url": "https://deepstash.com/book/327196/educated"
+  },
+  {
+   "id": "327197",
+   "title": "The Gift of Fear",
+   "author": "Gavin de Becker",
+   "url": "https://deepstash.com/book/327197/the-gift-of-fear"
+  },
+  {
+   "id": "327198",
+   "title": "The Symposium",
+   "author": "Plato",
+   "url": "https://deepstash.com/book/327198/the-symposium"
+  },
+  {
+   "id": "327200",
+   "title": "Letter to My Daughter",
+   "author": "Maya Angelou",
+   "url": "https://deepstash.com/book/327200/letter-to-my-daughter"
+  },
+  {
+   "id": "327202",
+   "title": "God Is Not Great",
+   "author": "Christopher Hitchens",
+   "url": "https://deepstash.com/book/327202/god-is-not-great"
+  },
+  {
+   "id": "327203",
+   "title": "The Expectation Effect",
+   "author": "David Robson",
+   "url": "https://deepstash.com/book/327203/the-expectation-effect"
+  },
+  {
+   "id": "327205",
+   "title": "Extreme Ownership",
+   "author": "Jocko Willink and Leif Babin",
+   "url": "https://deepstash.com/book/327205/extreme-ownership"
+  },
+  {
+   "id": "327206",
+   "title": "The Immortal Life of Henrietta Lacks",
+   "author": "Rebecca Skloot",
+   "url": "https://deepstash.com/book/327206/the-immortal-life-of-henrietta-lacks"
+  },
+  {
+   "id": "327230",
+   "title": "Start With Why",
+   "author": "Simon Sinek",
+   "url": "https://deepstash.com/book/327230/start-with-why"
+  },
+  {
+   "id": "327232",
+   "title": "You Are a Badass",
+   "author": "Jen Sincero",
+   "url": "https://deepstash.com/book/327232/you-are-a-badass"
+  },
+  {
+   "id": "327233",
+   "title": "The Life-Changing Magic of Tidying Up",
+   "author": "Marie Kondo",
+   "url": "https://deepstash.com/book/327233/the-life-changing-magic-of-tidying-up"
+  },
+  {
+   "id": "327242",
+   "title": "Crucial Conversations: Tools for Talking When Stakes are High",
+   "author": "Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler",
+   "url": "https://deepstash.com/book/327242/crucial-conversations-tools-for-talking-when-stakes-are-high"
+  },
+  {
+   "id": "327244",
+   "title": "In a Sunburned Country",
+   "author": "Bill Bryson",
+   "url": "https://deepstash.com/book/327244/in-a-sunburned-country"
+  },
+  {
+   "id": "327245",
+   "title": "The Little Book of Hygge",
+   "author": "Meik Wiking",
+   "url": "https://deepstash.com/book/327245/the-little-book-of-hygge"
+  },
+  {
+   "id": "327246",
+   "title": "Into the Wild",
+   "author": "Jon Krakauer",
+   "url": "https://deepstash.com/book/327246/into-the-wild"
+  },
+  {
+   "id": "327247",
+   "title": "Revenge of the Tipping Point",
+   "author": "Malcolm Gladwell",
+   "url": "https://deepstash.com/book/327247/revenge-of-the-tipping-point"
+  },
+  {
+   "id": "327248",
+   "title": "What to Expect When You're Expecting",
+   "author": "Heidi Murkoff",
+   "url": "https://deepstash.com/book/327248/what-to-expect-when-youre-expecting"
+  },
+  {
+   "id": "327250",
+   "title": "The War of Art",
+   "author": "Steven Pressfield",
+   "url": "https://deepstash.com/book/327250/the-war-of-art"
+  },
+  {
+   "id": "327251",
+   "title": "Think and Grow Rich",
+   "author": "Napoleon Hill",
+   "url": "https://deepstash.com/book/327251/think-and-grow-rich"
+  },
+  {
+   "id": "327310",
+   "title": "Boundaries",
+   "author": "Dr. Henry Cloud and Dr. John Townsend",
+   "url": "https://deepstash.com/book/327310/boundaries"
+  },
+  {
+   "id": "327335",
+   "title": "Drive",
+   "author": "Daniel H. Pink",
+   "url": "https://deepstash.com/book/327335/drive"
+  },
+  {
+   "id": "327341",
+   "title": "Steve Jobs",
+   "author": "Walter Isaacson",
+   "url": "https://deepstash.com/book/327341/steve-jobs"
+  },
+  {
+   "id": "327360",
+   "title": "The Power of Moments",
+   "author": "Chip Heath and Dan Heath",
+   "url": "https://deepstash.com/book/327360/the-power-of-moments"
+  },
+  {
+   "id": "327361",
+   "title": "Life",
+   "author": "Keith Richards",
+   "url": "https://deepstash.com/book/327361/life"
+  },
+  {
+   "id": "327364",
+   "title": "The Black Swan",
+   "author": "Nassim Nicholas Taleb",
+   "url": "https://deepstash.com/book/327364/the-black-swan"
+  },
+  {
+   "id": "327365",
+   "title": "Girl, Interrupted",
+   "author": "Susanna Kaysen",
+   "url": "https://deepstash.com/book/327365/girl-interrupted"
+  },
+  {
+   "id": "327368",
+   "title": "Freakonomics",
+   "author": "Steven D. Levitt & Stephen J. Dubner",
+   "url": "https://deepstash.com/book/327368/freakonomics"
+  },
+  {
+   "id": "327369",
+   "title": "Tiny Beautiful Things",
+   "author": "Cheryl Strayed",
+   "url": "https://deepstash.com/book/327369/tiny-beautiful-things"
+  },
+  {
+   "id": "327371",
+   "title": "A Christmas Carol",
+   "author": "Charles Dickens",
+   "url": "https://deepstash.com/book/327371/a-christmas-carol"
+  },
+  {
+   "id": "327373",
+   "title": "The Power of Habit",
+   "author": "Charles Duhigg",
+   "url": "https://deepstash.com/book/327373/the-power-of-habit"
+  },
+  {
+   "id": "327388",
+   "title": "Girlhood",
+   "author": "Maggie Dent",
+   "url": "https://deepstash.com/book/327388/girlhood"
+  },
+  {
+   "id": "327390",
+   "title": "The Princess Diarist",
+   "author": "Carrie Fisher",
+   "url": "https://deepstash.com/book/327390/the-princess-diarist"
+  },
+  {
+   "id": "327391",
+   "title": "How Not to Die",
+   "author": "Michael Grefer",
+   "url": "https://deepstash.com/book/327391/how-not-to-die"
+  },
+  {
+   "id": "327392",
+   "title": "I Am Malala",
+   "author": "Malala Yousafzai with Christina Lamb",
+   "url": "https://deepstash.com/book/327392/i-am-malala"
+  },
+  {
+   "id": "327406",
+   "title": "How to Stop Worrying and Start Living",
+   "author": "Dale Carnegie",
+   "url": "https://deepstash.com/book/327406/how-to-stop-worrying-and-start-living"
+  },
+  {
+   "id": "327419",
+   "title": "Who Moved My Cheese?",
+   "author": "Spencer Johnson",
+   "url": "https://deepstash.com/book/327419/who-moved-my-cheese"
+  },
+  {
+   "id": "327422",
+   "title": "Lean In",
+   "author": "Sheryl Sandberg",
+   "url": "https://deepstash.com/book/327422/lean-in"
+  },
+  {
+   "id": "327473",
+   "title": "The Magic of Thinking Big",
+   "author": "David J. Schwartz",
+   "url": "https://deepstash.com/book/327473/the-magic-of-thinking-big"
+  },
+  {
+   "id": "327476",
+   "title": "Beyond Good and Evil",
+   "author": "Friedrich Nietzsche",
+   "url": "https://deepstash.com/book/327476/beyond-good-and-evil"
+  },
+  {
+   "id": "327479",
+   "title": "An Astronaut's Guide to Life on Earth",
+   "author": "Chris Hadfield",
+   "url": "https://deepstash.com/book/327479/an-astronauts-guide-to-life-on-earth"
+  },
+  {
+   "id": "327480",
+   "title": "Bullshit Jobs",
+   "author": "David Graeber",
+   "url": "https://deepstash.com/book/327480/bullshit-jobs"
+  },
+  {
+   "id": "327501",
+   "title": "Good Inside",
+   "author": "Becky Kennedy",
+   "url": "https://deepstash.com/book/327501/good-inside"
+  },
+  {
+   "id": "327504",
+   "title": "The Glass Castle",
+   "author": "Jeannette Walls",
+   "url": "https://deepstash.com/book/327504/the-glass-castle"
+  },
+  {
+   "id": "327507",
+   "title": "Me Talk Pretty One Day",
+   "author": "David Sedaris",
+   "url": "https://deepstash.com/book/327507/me-talk-pretty-one-day"
+  },
+  {
+   "id": "327508",
+   "title": "The Social Contract",
+   "author": "Jean-Jacques Rousseau",
+   "url": "https://deepstash.com/book/327508/the-social-contract"
+  },
+  {
+   "id": "327522",
+   "title": "Cosmos",
+   "author": "Carl Sagan",
+   "url": "https://deepstash.com/book/327522/cosmos"
+  },
+  {
+   "id": "327523",
+   "title": "Modern Romance",
+   "author": "Aziz Ansari and Eric Klinenberg",
+   "url": "https://deepstash.com/book/327523/modern-romance"
+  },
+  {
+   "id": "327535",
+   "title": "Killers of the Flower Moon",
+   "author": "David Grann",
+   "url": "https://deepstash.com/book/327535/killers-of-the-flower-moon"
+  },
+  {
+   "id": "327536",
+   "title": "Dare to Lead",
+   "author": "Brené Brown",
+   "url": "https://deepstash.com/book/327536/dare-to-lead"
+  },
+  {
+   "id": "327566",
+   "title": "Make Your Bed",
+   "author": "William H. McRaven",
+   "url": "https://deepstash.com/book/327566/make-your-bed"
+  },
+  {
+   "id": "327568",
+   "title": "Maybe You Should Talk to Someone",
+   "author": "Lori Gottlieb",
+   "url": "https://deepstash.com/book/327568/maybe-you-should-talk-to-someone"
+  },
+  {
+   "id": "327584",
+   "title": "Getting to Yes",
+   "author": "Roger Fisher, William Ury and Bruce Patton",
+   "url": "https://deepstash.com/book/327584/getting-to-yes"
+  },
+  {
+   "id": "327612",
+   "title": "A Room of One's Own",
+   "author": "Virginia Woolf",
+   "url": "https://deepstash.com/book/327612/a-room-of-ones-own"
+  },
+  {
+   "id": "327631",
+   "title": "What Happened to You?",
+   "author": "Oprah Winfrey and Bruce D. Perry",
+   "url": "https://deepstash.com/book/327631/what-happened-to-you"
+  },
+  {
+   "id": "327634",
+   "title": "A Short History of Nearly Everything",
+   "author": "Bill Bryson",
+   "url": "https://deepstash.com/book/327634/a-short-history-of-nearly-everything"
   }
  ]
 }

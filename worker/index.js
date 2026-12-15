@@ -37,6 +37,7 @@ const KV_KEYS = {
   podcasts: 'podcasts',
   plan: 'plan',
   podcastPlan: 'podcastPlan',
+  lessons: 'lessons',
 };
 
 const PROMO_MARKERS = [
@@ -1097,6 +1098,85 @@ async function resolveGoogleNewsUrl(target) {
   }
 }
 
+/* Deepstash lessons catalogue sync: Deepstash publishes every book in its
+ * public sitemap. We keep only metadata (title/author/link) in KV and add
+ * new books incrementally (25 head fetches per run — new releases appear in
+ * the app within one cron cycle of being published). Lesson text itself is
+ * fetched live from Deepstash by the reader (public previews only). */
+function unescapeHtmlText(value) {
+  return String(value || '')
+    .replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+}
+
+async function fetchDeepstashBookMeta(url) {
+  const match = url.match(/\/book\/(\d+)\/(.+)$/);
+  if (!match) return null;
+  const [, id, slug] = match;
+  let page = '';
+  try {
+    const response = await fetchUpstreamText(url, { timeoutMs: 15000, headers: { Accept: '*/*' } });
+    if (response.ok) page = (await response.text()).slice(0, 90000);
+  } catch { /* fall back to the slug title */ }
+  let title = unescapeHtmlText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
+    .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
+    .replace(/\s*\|\s*Deepstash\s*$/, '').trim();
+  if (!title) {
+    title = slug.replace(/-/g, ' ').split(' ')
+      .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+  }
+  let author = unescapeHtmlText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+  if (!author) {
+    const desc = unescapeHtmlText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
+    author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
+  }
+  return { id, title, author, url };
+}
+
+async function syncLessons(env) {
+  try {
+    const sitemapRes = await fetchUpstreamText('https://deepstash.com/sitemap-books.xml', { timeoutMs: 20000, headers: { Accept: '*/*' } });
+    if (!sitemapRes.ok) return { ok: false, error: `sitemap-http-${sitemapRes.status}` };
+    const xml = await sitemapRes.text();
+    const urls = [...xml.matchAll(/<loc>(https:\/\/deepstash\.com\/book\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+    if (!urls.length) return { ok: false, error: 'sitemap-empty' };
+
+    let catalogue = await env.NEWS.get(KV_KEYS.lessons, 'json');
+    if (!Array.isArray(catalogue) || !catalogue.length) {
+      catalogue = [];
+      try {
+        const seedRes = await fetch('https://hidzirtawin.github.io/newsreader/data/lessons.json', { headers: { 'User-Agent': USER_AGENT } });
+        if (seedRes.ok) {
+          const seed = await seedRes.json();
+          if (Array.isArray(seed.lessons)) catalogue = seed.lessons;
+        }
+      } catch { /* start empty; incremental batches fill it */ }
+    }
+
+    const idOf = (value) => String(value || '').match(/\/book\/(\d+)\//)?.[1] || '';
+    const known = new Set(catalogue.map((item) => String(item.id)));
+    const fresh = urls.filter((url) => { const id = idOf(url); return id && !known.has(id); });
+    const batch = fresh.slice(0, 25);
+    for (const url of batch) {
+      const item = await fetchDeepstashBookMeta(url);
+      if (item) catalogue.push(item);
+    }
+    if (!fresh.length) {
+      const live = new Set(urls.map(idOf).filter(Boolean));
+      catalogue = catalogue.filter((item) => live.has(String(item.id)));
+    }
+
+    await env.NEWS.put(KV_KEYS.lessons, JSON.stringify(catalogue));
+    const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+    meta.lessonsUpdatedAt = new Date().toISOString();
+    meta.lessonsCount = catalogue.length;
+    await env.NEWS.put(KV_KEYS.meta, JSON.stringify(meta));
+    return { ok: true, total: catalogue.length, added: batch.length, pending: fresh.length - batch.length };
+  } catch (error) {
+    return { ok: false, error: String(error?.message || error).slice(0, 120) };
+  }
+}
+
 async function fetchUpstreamText(url, { timeoutMs = 10000, headers = {}, method = 'GET', body } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -1640,7 +1720,10 @@ export default {
       ctx.waitUntil(runPodcastCrawl(env));
       return;
     }
-    ctx.waitUntil(runCrawl(env, { includePodcasts: false }));
+    ctx.waitUntil((async () => {
+      try { await runCrawl(env, { includePodcasts: false }); } catch { /* crawl errors are reported via source health */ }
+      try { await syncLessons(env); } catch { /* lessons sync retries next tick */ }
+    })());
   },
 
   async fetch(request, env) {
@@ -2228,7 +2311,30 @@ export default {
 
     if (url.pathname === '/data/version.json') {
       const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
-      return json({ news: meta.updatedAt || null, podcasts: meta.podcastUpdatedAt || null }, { cache: 'public, max-age=30' });
+      return json({ news: meta.updatedAt || null, podcasts: meta.podcastUpdatedAt || null, lessons: meta.lessonsUpdatedAt || null }, { cache: 'public, max-age=30' });
+    }
+
+    if (url.pathname === '/data/lessons.json') {
+      let lessons = null;
+      let updatedAt = null;
+      try {
+        lessons = await env.NEWS.get(KV_KEYS.lessons, 'json');
+        const meta = (await env.NEWS.get(KV_KEYS.meta, 'json')) || {};
+        updatedAt = meta.lessonsUpdatedAt || null;
+      } catch { /* fall through to lazy seed below */ }
+      if (!Array.isArray(lessons) || !lessons.length) {
+        // First run after deploy: seed from the bundled static catalogue
+        // (one fetch), then serve from KV. Cron keeps it current after that.
+        try { await syncLessons(env); } catch { /* client falls back to bundled */ }
+        try { lessons = await env.NEWS.get(KV_KEYS.lessons, 'json'); } catch { /* unavailable */ }
+      }
+      if (!Array.isArray(lessons) || !lessons.length) {
+        return json({ error: 'lessons-unavailable' }, { status: 503, cache: 'no-store' });
+      }
+      return json(
+        { updatedAt, source: 'Deepstash (deepstash.com)', lessons },
+        { cache: 'public, max-age=300, stale-while-revalidate=3600' },
+      );
     }
 
     const podcastMatch = url.pathname.match(/^\/data\/podcast\/([\w-]+)\.json$/);
