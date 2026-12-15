@@ -429,6 +429,8 @@ const state = {
   lessonCollection: '',
   lessonTopics: [],
   lessonTopic: '',
+  deepstashVideos: [],
+  deepstashVideosLoading: false,
   lessonSort: 'newest',
   lessonQuery: '',
   audiobookBookId: '',
@@ -9553,6 +9555,47 @@ function resumeAudiobookMark(markId) {
   if (state.listenMode === 'audiobooks') renderAudiobooksView();
 }
 
+/* Deepstash's official YouTube channel (already catalogued as the
+ * deepstash-youtube show): recent videos via the Worker, rendered as a
+ * Watch strip in Lessons; tapping opens the full show page. */
+const DEEPSTASH_YOUTUBE_CHANNEL_ID = 'UCXh3Zca5WIW0C_tQJrDoa1w';
+function deepstashVideosMarkup() {
+  const videos = state.deepstashVideos || [];
+  if (!videos.length) return '';
+  const cards = videos.slice(0, 12).map((v) => `
+    <button type="button" class="ds-video-card" data-ds-video="${esc(v.videoId || '')}" aria-label="Watch ${esc(v.title || 'Deepstash video')}">
+      <span class="ds-video-thumb"><img src="${esc(v.imageUrl || '')}" alt="" loading="lazy" decoding="async">${v.length ? `<span class="ds-video-len">${esc(v.length)}</span>` : ''}</span>
+      <span class="ds-video-title">${esc(v.title || '')}</span>
+      <span class="ds-video-meta">${esc([v.publishedText, v.views].filter(Boolean).join(' · '))}</span>
+    </button>`).join('');
+  return `<div class="listen-section-head">
+      <h3 class="listen-section-title">▶ Watch · Deepstash videos</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      <button type="button" class="form-btn" data-ds-video-all>All videos</button>
+    </div>
+    <div class="ds-video-row">${cards}</div>`;
+}
+
+async function ensureDeepstashVideos() {
+  if (state.deepstashVideos?.length || state.deepstashVideosLoading || !REMOTE_DATA_BASE) return;
+  state.deepstashVideosLoading = true;
+  try {
+    const response = await fetch(
+      `${REMOTE_DATA_BASE}/youtube-recent?channelId=${DEEPSTASH_YOUTUBE_CHANNEL_ID}&limit=12`,
+      { cache: 'no-cache' },
+    );
+    if (!response.ok) return;
+    const data = await response.json();
+    if (Array.isArray(data?.videos) && data.videos.length) {
+      state.deepstashVideos = data.videos;
+      const host = document.querySelector('[data-deepstash-videos]');
+      if (host && state.listenMode === 'lessons') host.innerHTML = deepstashVideosMarkup();
+    }
+  } catch { /* videos are garnish — never disturb the desk */ } finally {
+    state.deepstashVideosLoading = false;
+  }
+}
+
 async function loadLessonsData(force = false) {
   if (state.lessonsLoading) return;
   state.lessonsLoading = true;
@@ -9722,6 +9765,7 @@ function renderLessonsView() {
         </select>
       </div>
     </div>
+    <div data-deepstash-videos>${deepstashVideosMarkup()}</div>
     <div class="lesson-grid">${cards}</div>
     <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
   </div>`;
@@ -9733,6 +9777,7 @@ function renderLessonsView() {
   loadLessonsData().then(() => {
     if (state.listenMode === 'lessons' && state.lessons.length !== renderedCount) renderLessonsView();
   });
+  ensureDeepstashVideos();
 }
 
 function applyLessonFilter() {
@@ -11305,6 +11350,11 @@ els.feedList.addEventListener('click', (event) => {
         refreshPodcastSearchResults();
       }
     }
+    return;
+  }
+  const dsVideoBtn = event.target.closest('[data-ds-video], [data-ds-video-all]');
+  if (dsVideoBtn) {
+    applyPodcastSelection('deepstash-youtube');
     return;
   }
   const trendingOpenBtn = event.target.closest('[data-trending-open]');

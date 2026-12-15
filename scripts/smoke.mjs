@@ -278,6 +278,9 @@ async function browserChecks() {
       assert.ok(psychVisible >= 100, `psychology topic filter wrong: ${psychVisible}`);
       await page.click('[data-lesson-topic=""]');
       await page.waitForTimeout(400);
+      await page.waitForSelector('.ds-video-card', { timeout: 45_000 });
+      const videoCards = await page.locator('.ds-video-card').count();
+      assert.ok(videoCards >= 4, `only ${videoCards} Deepstash video cards`);
       await page.evaluate(() => {
         const card = [...document.querySelectorAll('.lesson-card')].find((e) => (e.dataset.lessonTitle || '').includes('search for meaning'));
         card?.click();
