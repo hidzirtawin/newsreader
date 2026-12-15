@@ -1187,6 +1187,18 @@ async function fetchDeepstashBookMeta(url) {
     if (Number(book.total_saves) > 0) meta.saves = Number(book.total_saves);
     if (book.image) meta.cover = String(book.image);
     if (String(book.subtitle || '').trim()) meta.subtitle = String(book.subtitle).trim();
+    {
+      const blocks = Array.isArray(book.blocks) ? book.blocks : [];
+      const ideaTitles = blocks.map((b) => String(b.title || '').trim()).filter(Boolean);
+      if (ideaTitles.length) meta.ideaTitles = ideaTitles;
+      const ideaCount = Number(book.total_blocks) || blocks.length;
+      if (ideaCount) meta.ideaCount = ideaCount;
+      const audioMs = blocks.reduce((sum, b) => sum + (Number(b.idea_audio_duration_ms) || 0), 0);
+      if (audioMs) meta.audioMin = Math.round(audioMs / 60000);
+      if (Array.isArray(book.available_languages) && book.available_languages.length) meta.languages = book.available_languages;
+      const reactions = (book.top_reactions || []).reduce((sum, r) => sum + (Number(r.total_users) || 0), 0);
+      if (reactions) meta.reactions = reactions;
+    }
     const publishedAt = String(book.published_at || book.created_at || '').slice(0, 10);
     if (/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)) meta.publishedAt = publishedAt;
   } else {

@@ -294,6 +294,13 @@ async function browserChecks() {
       assert.ok(len > 400, `lesson reader too thin: ${len} chars`);
       const ideaButtons = await page.evaluate(() => document.querySelectorAll('.ds-idea-play').length);
       assert.ok(ideaButtons >= 10, `expected full-idea extraction with narration buttons, got ${ideaButtons}`);
+      const cachedLessons = await page.evaluate(async () => {
+        try {
+          const cache = await caches.open('deepstash-lessons-v1');
+          return (await cache.keys()).length;
+        } catch { return 0; }
+      });
+      assert.ok(cachedLessons >= 1, 'opened lesson was not cached for offline use');
       await page.click('#readerCloseBtn');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });

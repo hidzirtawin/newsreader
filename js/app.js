@@ -1339,6 +1339,44 @@ function extractDeepstashPayload(html) {
   }
 }
 
+/* Offline lesson packs: a Deepstash lesson the user has opened is cached
+ * on-device (full ideas + narration links), so it reopens instantly with
+ * no network. Cache Storage keeps this out of quota-tight localStorage. */
+const DEEPSTASH_LESSON_CACHE = 'deepstash-lessons-v1';
+function isDeepstashBookUrl(url) {
+  try {
+    const parsed = new URL(url || '');
+    return parsed.hostname === 'deepstash.com' && /^\/book\//.test(parsed.pathname);
+  } catch { return false; }
+}
+async function readCachedLesson(url) {
+  try {
+    const cache = await caches.open(DEEPSTASH_LESSON_CACHE);
+    const response = await cache.match(url);
+    if (!response) return null;
+    return await response.json();
+  } catch { return null; }
+}
+async function cacheLessonPack(article, extraction) {
+  try {
+    const cache = await caches.open(DEEPSTASH_LESSON_CACHE);
+    const payload = {
+      title: extraction.title, byline: extraction.byline, siteName: extraction.siteName,
+      publishedTime: extraction.publishedTime, image: extraction.image,
+      content: extraction.content, textContent: extraction.textContent,
+      textLength: extraction.textLength, kind: extraction.kind, url: extraction.url,
+      savedAt: Date.now(),
+    };
+    await cache.put(article.url, new Response(JSON.stringify(payload), {
+      headers: { 'Content-Type': 'application/json' },
+    }));
+    const keys = await cache.keys();
+    while (keys.length > 60) {
+      await cache.delete(keys.shift());
+    }
+  } catch { /* caching is best-effort */ }
+}
+
 function extractArticle(html, baseUrl) {
   if (!html) return null;
   const doc = new DOMParser().parseFromString(html, 'text/html');
@@ -1772,6 +1810,7 @@ function renderReaderExtraction(extraction, article, assessment) {
   }
 
   els.readerBody.innerHTML = sanitizeReaderHtml(extraction.content, extraction.url);
+  if (extraction.kind === 'deepstash') cacheLessonPack(article, extraction);
   state.readerSpeechText = extraction.textContent || els.readerBody.innerText || '';
   els.readerScroll.scrollTop = 0;
   els.readerProgressBar.style.width = '0%';
@@ -4241,6 +4280,21 @@ function openReader(article, { fromLink = false } = {}) {
   state.readerReady = false;
   state.readerHasFullText = false;
   state.readerReadyWaiters = [];
+  if (isDeepstashBookUrl(article.url)) {
+    const openingArticle = resolveReaderArticle(article);
+    state.readerArticle = openingArticle;
+    setReaderHeader(openingArticle);
+    readCachedLesson(article.url).then((cached) => {
+      if (!cached || !state.readerOpen || state.readerArticle !== openingArticle) {
+        loadReaderContent(article);
+        return;
+      }
+      renderReaderExtraction(cached, openingArticle, {
+        usable: true, good: true, length: String(cached.textContent || '').length,
+      });
+    }).catch(() => loadReaderContent(article));
+    return;
+  }
   loadReaderContent(article);
 }
 
@@ -9720,6 +9774,7 @@ function renderLessonsView() {
         ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}${lesson.publishedAt ? ` · ${String(lesson.publishedAt).slice(0, 4)}` : ''}</span>` : (lesson.publishedAt ? `<span class="lesson-author">${String(lesson.publishedAt).slice(0, 4)}</span>` : '')}
         ${firstCollName ? `<span class="lesson-author">📂 ${esc(firstCollName)}</span>` : ''}
         ${lesson.reads ? `<span class="lesson-author">👁 ${formatCount(lesson.reads)} reads</span>` : ''}
+        ${lesson.ideaCount ? `<span class="lesson-author">💡 ${lesson.ideaCount} ideas${lesson.audioMin ? ` · ~${lesson.audioMin} min 🎧` : ''}</span>` : ''}
         <span class="lesson-cta">Read · Listen →</span>
       </span>
     </button>`;
