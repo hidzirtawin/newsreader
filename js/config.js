@@ -1173,6 +1173,18 @@ const AUDIOBOOKS_TOPIC = {
 const podcastTopicIndex = TOPICS.findIndex((topic) => topic.id === 'podcasts');
 TOPICS.splice(podcastTopicIndex === -1 ? TOPICS.length : podcastTopicIndex + 1, 0, AUDIOBOOKS_TOPIC);
 
+/* Deepstash-style bite-size book lessons. Metadata (title/author/link) only;
+ * the lesson text itself is fetched from Deepstash in the reader on tap. */
+const LESSONS_TOPIC = {
+  id: 'lessons',
+  label: 'LESSONS',
+  title: 'Lessons',
+  type: 'lessons',
+  feeds: [],
+};
+const audiobooksTopicIndex = TOPICS.findIndex((topic) => topic.id === 'audiobooks');
+TOPICS.splice(audiobooksTopicIndex === -1 ? TOPICS.length : audiobooksTopicIndex + 1, 0, LESSONS_TOPIC);
+
 const COMEDY_TOPIC = {
   id: 'comedy',
   label: 'COMEDY',

@@ -421,6 +421,10 @@ const state = {
   podcastSwitchUntil: 0,
   pendingPodcastSeek: 0,
   audiobooks: [],
+  lessons: [],
+  lessonsLoading: false,
+  lessonsError: '',
+  lessonQuery: '',
   audiobookBookId: '',
   audiobookLoading: false,
   audiobookError: '',
@@ -4999,7 +5003,7 @@ const NAV_CATEGORIES = [
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
   { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
-  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'audiobooks', 'radio'] },
+  { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'audiobooks', 'lessons', 'radio'] },
 ];
 
 function navVisibleTopics() {
@@ -6637,6 +6641,11 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
   if (topic.type === 'audiobooks') {
     state.listenMode = 'audiobooks';
     renderAudiobooksView();
+    return;
+  }
+  if (topic.type === 'lessons') {
+    state.listenMode = 'lessons';
+    renderLessonsView();
     return;
   }
   state.listenMode = '';
@@ -9363,6 +9372,111 @@ function resumeAudiobookMark(markId) {
   if (state.listenMode === 'audiobooks') renderAudiobooksView();
 }
 
+async function loadLessonsData(force = false) {
+  if (state.lessonsLoading) return;
+  if (state.lessons.length && !force) return;
+  state.lessonsLoading = true;
+  state.lessonsError = '';
+  try {
+    const response = await fetch(`./data/lessons.json?ts=${Date.now()}`, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    state.lessons = Array.isArray(data?.lessons) ? data.lessons : [];
+    if (!state.lessons.length) throw new Error('No lessons available.');
+  } catch (error) {
+    state.lessonsError = error?.message || 'Lessons could not be loaded.';
+  } finally {
+    state.lessonsLoading = false;
+  }
+}
+
+/* Deepstash-style lessons: bite-size book summaries. Cards carry metadata
+ * only; tapping one opens the lesson in the reader (fetched live from
+ * Deepstash), where Listen reads it aloud with our voices. */
+function renderLessonsView() {
+  if (els.marketPanel) els.marketPanel.hidden = true;
+  state.listenMode = 'lessons';
+  hideFeedStates();
+  setRefreshSpinning(false);
+  els.feedList.hidden = false;
+  els.feedSourcesDetails.hidden = true;
+  els.feedUpdateStatus.hidden = true;
+
+  if (!state.lessons.length && !state.lessonsError) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Lessons</span>
+      <h2>LESSONS</h2>
+      <p>Bite-size book lessons in minutes — read here, or press Listen in the reader to hear them.</p>
+      <div class="listen-empty">Loading lessons…</div>
+    </div></div>`;
+    loadLessonsData().then(() => { if (state.listenMode === 'lessons') renderLessonsView(); });
+    return;
+  }
+  if (state.lessonsError) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Lessons</span>
+      <h2>LESSONS</h2>
+      <div class="listen-empty">${esc(state.lessonsError)}<br><button type="button" class="form-btn" data-retry-lessons style="margin-top:10px;">Try again</button></div>
+    </div></div>`;
+    return;
+  }
+
+  const cards = state.lessons.map((lesson, index) => `
+    <button type="button" class="lesson-card" data-lesson-open="${index}" data-lesson-title="${esc(foldSearchText(lesson.title))}" data-lesson-author="${esc(foldSearchText(lesson.author || ''))}">
+      <span class="lesson-badge">🐺 Deepstash</span>
+      <span class="lesson-title">${esc(lesson.title)}</span>
+      ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}</span>` : ''}
+      <span class="lesson-cta">Read · Listen →</span>
+    </button>`).join('');
+
+  els.feedList.innerHTML = `<div class="listen-view">
+    <div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Lessons · Book ideas in minutes</span>
+      <h2>LESSONS</h2>
+      <p>Bite-size book summaries from Deepstash. Tap a lesson to read it here — or press Listen in the reader and hear it read aloud.</p>
+      <div class="podcast-search-box">
+        <label class="visually-hidden" for="lessonSearchInput">Search lessons</label>
+        <input id="lessonSearchInput" type="search" class="podcast-search-input" data-lesson-search placeholder="Search lessons by title or author…" value="${esc(state.lessonQuery || '')}" autocomplete="off">
+        <button type="button" class="podcast-search-clear" data-clear-lesson-search aria-label="Clear lesson search"${state.lessonQuery ? '' : ' hidden'}>×</button>
+      </div>
+      <p class="radio-search-status" data-lesson-status hidden></p>
+    </div>
+    <div class="lesson-grid">${cards}</div>
+    <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
+  </div>`;
+  setStatus(`Lessons · ${state.lessons.length} bite-size book summaries from Deepstash`);
+  applyLessonFilter();
+}
+
+function applyLessonFilter() {
+  const query = foldSearchText(state.lessonQuery || '').trim();
+  const cards = [...document.querySelectorAll('.lesson-card[data-lesson-open]')];
+  const status = document.querySelector('[data-lesson-status]');
+  const empty = document.querySelector('[data-lesson-empty]');
+  const clearBtn = document.querySelector('[data-clear-lesson-search]');
+  if (!query) {
+    cards.forEach((card) => { card.hidden = false; });
+    if (status) status.hidden = true;
+    if (empty) empty.hidden = true;
+    if (clearBtn) clearBtn.hidden = true;
+    return;
+  }
+  const tokens = searchTokens(query);
+  let visible = 0;
+  cards.forEach((card) => {
+    const hay = `${card.dataset.lessonTitle || ''} ${card.dataset.lessonAuthor || ''}`;
+    const match = tokens.every((token) => hay.includes(token));
+    card.hidden = !match;
+    if (match) visible += 1;
+  });
+  if (status) {
+    status.textContent = `${visible} lesson${visible === 1 ? '' : 's'} match “${state.lessonQuery}”`;
+    status.hidden = false;
+  }
+  if (empty) empty.hidden = visible > 0;
+  if (clearBtn) clearBtn.hidden = false;
+}
+
 function renderAudiobooksView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'audiobooks';
@@ -10992,6 +11106,34 @@ els.feedList.addEventListener('click', (event) => {
     applyPodcastGroup(groupEl.dataset.podcastGroup);
     return;
   }
+  const lessonEl = event.target.closest('[data-lesson-open]');
+  if (lessonEl) {
+    const lesson = (state.lessons || [])[Number(lessonEl.dataset.lessonOpen)];
+    if (lesson?.url) {
+      openArticle({
+        id: `lesson-${lesson.id}`,
+        url: lesson.url,
+        title: lesson.title,
+        source: 'Deepstash',
+        domain: 'deepstash.com',
+        summary: lesson.author ? `Book lesson by ${lesson.author}` : 'Book lesson from Deepstash',
+      });
+    }
+    return;
+  }
+  if (event.target.closest('[data-retry-lessons]')) {
+    state.lessonsError = '';
+    loadLessonsData(true).then(() => renderLessonsView());
+    return;
+  }
+  const clearLessonSearch = event.target.closest('[data-clear-lesson-search]');
+  if (clearLessonSearch) {
+    state.lessonQuery = '';
+    const input = document.getElementById('lessonSearchInput');
+    if (input) { input.value = ''; input.focus(); }
+    applyLessonFilter();
+    return;
+  }
   const favBtn = event.target.closest('[data-fav-station]');
   if (favBtn) {
     toggleFavoriteStation(favBtn.dataset.favStation);
@@ -11070,6 +11212,12 @@ els.feedList.addEventListener('click', (event) => {
 });
 
 els.feedList.addEventListener('input', (event) => {
+  const lessonInput = event.target.closest('[data-lesson-search]');
+  if (lessonInput) {
+    state.lessonQuery = lessonInput.value;
+    applyLessonFilter();
+    return;
+  }
   const radioInput = event.target.closest('[data-radio-search]');
   if (radioInput) {
     state.radioQuery = radioInput.value;
@@ -11097,6 +11245,14 @@ els.feedList.addEventListener('input', (event) => {
 });
 
 els.feedList.addEventListener('keydown', (event) => {
+  const lessonInput = event.target.closest('[data-lesson-search]');
+  if (lessonInput && event.key === 'Enter') {
+    event.preventDefault();
+    const firstVisible = [...document.querySelectorAll('.lesson-card[data-lesson-open]')]
+      .find((card) => !card.hidden);
+    firstVisible?.click();
+    return;
+  }
   const radioInput = event.target.closest('[data-radio-search]');
   if (radioInput && event.key === 'Enter') {
     event.preventDefault();

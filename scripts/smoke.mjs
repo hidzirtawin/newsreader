@@ -247,6 +247,30 @@ async function browserChecks() {
       return 'big controls + voice ready';
     });
 
+    await check('lessons desk', async () => {
+      await page.evaluate(() => document.querySelector('[data-nav-category="media"]')?.click());
+      await page.waitForTimeout(600);
+      await page.evaluate(() => document.querySelector('[data-topic="lessons"]')?.click());
+      await page.waitForSelector('.lesson-card', { timeout: 20_000 });
+      const cards = await page.locator('.lesson-card').count();
+      assert.ok(cards >= 50, `only ${cards} lessons`);
+      await page.evaluate(() => {
+        const card = [...document.querySelectorAll('.lesson-card')].find((e) => (e.dataset.lessonTitle || '').includes('search for meaning'));
+        card?.click();
+      });
+      await page.waitForSelector('#readerBody', { timeout: 20_000 });
+      let len = 0;
+      for (let i = 0; i < 25 && len <= 400; i++) {
+        await page.waitForTimeout(1000);
+        len = await page.evaluate(() => document.getElementById('readerBody')?.innerText.trim().length || 0);
+      }
+      assert.ok(len > 400, `lesson reader too thin: ${len} chars`);
+      await page.click('#readerCloseBtn');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return `${cards} lessons, reader ${len} chars`;
+    });
+
     await check('podcast search', async () => {
       await page.click('[data-quick-topic="podcasts"]');
       await page.waitForTimeout(1200);
