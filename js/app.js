@@ -9834,6 +9834,67 @@ async function importStashFile(file) {
   return fresh.length;
 }
 
+/* Brainstash sister apps (same family as Deepstash). Their catalogues are
+ * app-only — no public sitemap — so Lessons surfaces them honestly: watch
+ * their official YouTube lessons here, or open the app (your own account). */
+const SISTER_APPS = [
+  {
+    id: 'empirio', name: 'Empirio', icon: '💼',
+    tagline: 'Business lessons in 5 minutes a day — finance, strategy & growth.',
+    youtubeShowId: 'empirio-youtube',
+    ios: 'https://apps.apple.com/us/app/empirio-learn-business/id6759285666?uo=4',
+    android: '',
+    site: 'https://empirioapp.com',
+  },
+  {
+    id: 'dilemmo', name: 'Dilemmo', icon: '⚖️',
+    tagline: 'Make better decisions — daily dilemmas, Stoic quotes & shortcasts.',
+    youtubeShowId: 'dilemmo-youtube',
+    ios: 'https://apps.apple.com/us/app/dilemmo-make-better-decisions/id6758148536?uo=4',
+    android: 'https://play.google.com/store/apps/details?id=app.dilemmo',
+    site: 'https://dilemmo.app',
+  },
+  {
+    id: 'paladin', name: 'Paladin', icon: '🏛️',
+    tagline: 'Learn history in 5 minutes a day — legendary figures & epic stories.',
+    youtubeShowId: 'paladin-youtube',
+    ios: 'https://apps.apple.com/us/app/paladin-learn-history/id6511242367?uo=4',
+    android: 'https://play.google.com/store/apps/details?id=com.learnpaladin',
+    site: 'https://learnpaladin.com',
+  },
+  {
+    id: 'protocol', name: 'Protocol', icon: '🧬',
+    tagline: 'Health & longevity protocols — habits for a longer, healthier life.',
+    youtubeShowId: '',
+    ios: 'https://apps.apple.com/us/app/protocol-health-longevity/id6748813085?uo=4',
+    android: 'https://play.google.com/store/apps/details?id=app.protocolhealth',
+    site: '',
+  },
+];
+
+function sisterAppsMarkup() {
+  const cards = SISTER_APPS.map((app) => `
+    <article class="sister-card">
+      <span class="sister-icon" aria-hidden="true">${app.icon}</span>
+      <span class="lesson-card-main">
+        <span class="lesson-title">${esc(app.name)}</span>
+        <span class="lesson-author">${esc(app.tagline)}</span>
+        <span class="sister-actions">
+          ${app.youtubeShowId ? `<button type="button" class="form-btn" data-sister-watch="${app.youtubeShowId}">▶ Watch lessons</button>` : ''}
+          ${app.ios ? `<button type="button" class="form-btn" data-external-url="${esc(app.ios)}">iOS ↗</button>` : ''}
+          ${app.android ? `<button type="button" class="form-btn" data-external-url="${esc(app.android)}">Android ↗</button>` : ''}
+          ${app.site ? `<button type="button" class="form-btn" data-external-url="${esc(app.site)}">Website ↗</button>` : ''}
+        </span>
+      </span>
+    </article>`).join('');
+  return `<div class="listen-section-head">
+      <h3 class="listen-section-title">More from Brainstash · Sister apps</h3>
+      <span class="listen-section-line" aria-hidden="true"></span>
+      <span class="count-badge">Deepstash family</span>
+    </div>
+    <div class="sister-grid">${cards}</div>`;
+}
+
 function renderLessonsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'lessons';
@@ -9955,6 +10016,7 @@ function renderLessonsView() {
     </div>
     ${stashMarkup}
     <div data-deepstash-videos>${deepstashVideosMarkup()}</div>
+    ${sisterAppsMarkup()}
     <div class="lesson-grid">${cards}</div>
     <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
   </div>`;
@@ -11553,6 +11615,11 @@ els.feedList.addEventListener('click', (event) => {
     event.preventDefault();
     const target = externalLink.dataset.readerHref || externalLink.getAttribute('href') || '';
     if (/^https?:/i.test(target)) window.open(target, '_blank', 'noopener');
+    return;
+  }
+  const sisterWatchBtn = event.target.closest('[data-sister-watch]');
+  if (sisterWatchBtn) {
+    applyPodcastSelection(sisterWatchBtn.dataset.sisterWatch);
     return;
   }
   const dsVideoBtn = event.target.closest('[data-ds-video], [data-ds-video-all]');
