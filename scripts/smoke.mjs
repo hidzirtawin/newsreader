@@ -279,6 +279,8 @@ async function browserChecks() {
         len = await page.evaluate(() => document.getElementById('readerBody')?.innerText.trim().length || 0);
       }
       assert.ok(len > 400, `lesson reader too thin: ${len} chars`);
+      const ideaButtons = await page.evaluate(() => document.querySelectorAll('.ds-idea-play').length);
+      assert.ok(ideaButtons >= 10, `expected full-idea extraction with narration buttons, got ${ideaButtons}`);
       await page.click('#readerCloseBtn');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });

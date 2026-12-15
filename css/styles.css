@@ -7136,6 +7136,26 @@ body.has-audio-dock .reader-service-frame {
   color: var(--highlight-green, #16a34a);
 }
 
+/* Per-idea narration buttons inside Deepstash lessons */
+.ds-idea-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #fff !important;
+  background: #b45309;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none !important;
+}
+
+.ds-idea-play:hover {
+  background: #92400e;
+}
+
 .suggested-name {
   display: -webkit-box;
   -webkit-line-clamp: 2;

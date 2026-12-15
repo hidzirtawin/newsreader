@@ -1222,6 +1222,66 @@ function extractDeepstashPublic(doc) {
   return { content: parts.join('\n'), textContent };
 }
 
+/* Deepstash book payload: the page's RSC stream carries the complete book
+ * object (every idea block with full body text + narration audio URL) —
+ * it's what Deepstash's own web player hydrates from. Extract it whole so
+ * a lesson shows ALL its main ideas, each playable in our own player. */
+function extractDeepstashPayload(html) {
+  try {
+    let full = '';
+    for (const match of String(html || '').matchAll(/self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)/g)) {
+      try { full += JSON.parse(`"${match[1]}"`); } catch { /* skip garbled chunk */ }
+    }
+    const bookIndex = full.indexOf('"book":{');
+    if (bookIndex < 0) return null;
+    const rest = full.slice(bookIndex);
+    const blocksKey = rest.indexOf('"blocks":[');
+    if (blocksKey < 0) return null;
+    const arrStart = rest.indexOf('[', blocksKey);
+    let depth = 0;
+    let inString = false;
+    let escaped = false;
+    let arrEnd = -1;
+    for (let i = arrStart; i < rest.length; i += 1) {
+      const ch = rest[i];
+      if (escaped) { escaped = false; continue; }
+      if (ch === '\\') { escaped = true; continue; }
+      if (ch === '"') { inString = !inString; continue; }
+      if (inString) continue;
+      if (ch === '[') depth += 1;
+      else if (ch === ']') { depth -= 1; if (!depth) { arrEnd = i; break; } }
+    }
+    if (arrEnd < 0) return null;
+    const blocks = JSON.parse(rest.slice(arrStart, arrEnd + 1));
+    if (!Array.isArray(blocks) || !blocks.length) return null;
+    const authorMatch = rest.match(/^"book":\{"author":"([^"]+)"/);
+    const parts = [];
+    const textParts = [];
+    for (const block of blocks) {
+      const title = String(block.title || '').trim();
+      const body = String(block.content || '').trim();
+      if (!title && !body) continue;
+      if (title) { parts.push(`<h2>${esc(title)}</h2>`); textParts.push(title); }
+      if (body) {
+        parts.push(body);
+        textParts.push(body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+      }
+      const audioUrl = String(block.idea_audio_url || '').trim();
+      if (audioUrl) {
+        const icon = String(block.idea_icon_url || '').trim();
+        // An <a>, not a <button>: the reader sanitizer strips buttons but
+        // keeps links; the click handler intercepts .ds-idea-play first.
+        parts.push(`<p><a href="${esc(audioUrl)}" class="ds-idea-play" data-idea-audio="${esc(audioUrl)}" data-idea-title="${esc(title)}" data-idea-art="${esc(icon)}">▶ Listen — hear this idea narrated</a></p>`);
+      }
+    }
+    const textContent = textParts.join('\n\n');
+    if (textContent.length < 700) return null;
+    return { content: parts.join('\n'), textContent, author: authorMatch?.[1] || '' };
+  } catch {
+    return null;
+  }
+}
+
 function extractArticle(html, baseUrl) {
   if (!html) return null;
   const doc = new DOMParser().parseFromString(html, 'text/html');
@@ -1272,11 +1332,11 @@ function extractArticle(html, baseUrl) {
   try {
     const parsedBase = new URL(baseUrl || '');
     if (parsedBase.hostname === 'deepstash.com' && /^\/book\//.test(parsedBase.pathname)) {
-      const deepstash = extractDeepstashPublic(doc);
+      const deepstash = extractDeepstashPayload(html) || extractDeepstashPublic(doc);
       if (deepstash) {
         return {
           title: meta.title.replace(/\s*Summary\s*\d{4}.*$/, '').trim() || meta.title,
-          byline: meta.byline,
+          byline: meta.byline || deepstash.author || '',
           siteName: meta.site || 'Deepstash',
           publishedTime: meta.date,
           image: meta.image,
@@ -12961,6 +13021,20 @@ els.readerScroll.addEventListener('scroll', () => {
 }, { passive: true });
 
 els.readerBody.addEventListener('click', (event) => {
+  const ideaPlay = event.target.closest('.ds-idea-play');
+  if (ideaPlay) {
+    event.preventDefault();
+    const bookTitle = document.getElementById('readerTitle')?.textContent?.trim() || 'Deepstash lesson';
+    startPlayback({
+      type: 'podcast',
+      id: `deepstash-${ideaPlay.dataset.ideaTitle || ''}-${(ideaPlay.dataset.ideaAudio || '').slice(-24)}`,
+      title: ideaPlay.dataset.ideaTitle || 'Deepstash idea',
+      kicker: `${bookTitle} · Deepstash`,
+      source: ideaPlay.dataset.ideaAudio || '',
+      artwork: ideaPlay.dataset.ideaArt || '',
+    });
+    return;
+  }
   const link = event.target.closest('[data-reader-href]');
   if (!link) return;
   event.preventDefault();
