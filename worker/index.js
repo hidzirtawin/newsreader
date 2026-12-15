@@ -1120,12 +1120,15 @@ async function fetchDeepstashBookMeta(url) {
   } catch { /* fall back to the slug title */ }
   let title = unescapeHtmlText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
     .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
-    .replace(/\s*\|\s*Deepstash\s*$/, '').trim();
+    .replace(/\s*\|\s*(Key Ideas|Deepstash).*$/, '').trim();
   if (!title) {
     title = slug.replace(/-/g, ' ').split(' ')
       .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
   }
   let author = unescapeHtmlText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+  if (!author) {
+    author = unescapeHtmlText(page.match(/<\/h1>(.{0,300}?)by(?:<!--\s*-->\s*)?<span[^>]*>([^<]+)<\/span>/)?.[2] || '').trim();
+  }
   if (!author) {
     const desc = unescapeHtmlText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
     author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
@@ -1162,8 +1165,11 @@ async function syncLessons(env) {
       if (item) catalogue.push(item);
     }
     if (!fresh.length) {
+      // Prune only books missing from the books sitemap AND untagged by any
+      // collection — collection-only catalogue entries must survive.
       const live = new Set(urls.map(idOf).filter(Boolean));
-      catalogue = catalogue.filter((item) => live.has(String(item.id)));
+      catalogue = catalogue.filter((item) => live.has(String(item.id))
+        || (Array.isArray(item.collections) && item.collections.length));
     }
 
     await env.NEWS.put(KV_KEYS.lessons, JSON.stringify(catalogue));

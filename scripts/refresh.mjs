@@ -739,12 +739,15 @@ async function syncLessonsCatalogue() {
     } catch { /* slug fallback below */ }
     let title = unescapeText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
       .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
-      .replace(/\s*\|\s*Deepstash\s*$/, '').trim();
+      .replace(/\s*\|\s*(Key Ideas|Deepstash).*$/, '').trim();
     if (!title) {
       title = slug.replace(/-/g, ' ').split(' ')
         .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
     }
     let author = unescapeText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+    if (!author) {
+      author = unescapeText(page.match(/<\/h1>(.{0,300}?)by(?:<!--\s*-->\s*)?<span[^>]*>([^<]+)<\/span>/)?.[2] || '').trim();
+    }
     if (!author) {
       const desc = unescapeText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
       author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
@@ -753,42 +756,100 @@ async function syncLessonsCatalogue() {
   };
 
   try {
-    const sitemapRes = await fetch('https://deepstash.com/sitemap-books.xml', {
-      headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000),
-    });
-    if (!sitemapRes.ok) return null;
-    const xml = await sitemapRes.text();
-    const urls = [...xml.matchAll(/<loc>(https:\/\/deepstash\.com\/book\/[^<]+)<\/loc>/g)].map((m) => m[1]);
-    if (!urls.length) return null;
+    const fetchSitemap = async (name) => {
+      const res = await fetch(`https://deepstash.com/${name}`, {
+        headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000),
+      });
+      if (!res.ok) return [];
+      const xml = await res.text();
+      return [...xml.matchAll(/<loc>(https:\/\/deepstash\.com\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+    };
+    const bookUrls = (await fetchSitemap('sitemap-books.xml')).filter((u) => u.includes('/book/'));
+    const collectionUrls = await fetchSitemap('sitemap-collections.xml');
+    if (!bookUrls.length) return null;
 
-    let existing = { lessons: [] };
+    let existing = { lessons: [], collections: [] };
     try { existing = JSON.parse(await readFile(lessonsPath, 'utf8')); } catch { /* first run */ }
     let catalogue = Array.isArray(existing.lessons) ? existing.lessons : [];
+    let collections = Array.isArray(existing.collections) ? existing.collections : [];
     const idOf = (value) => String(value || '').match(/\/book\/(\d+)\//)?.[1] || '';
     const known = new Set(catalogue.map((item) => String(item.id)));
-    const fresh = urls.filter((url) => { const id = idOf(url); return id && !known.has(id); });
+    const fresh = bookUrls.filter((url) => { const id = idOf(url); return id && !known.has(id); });
     const batch = fresh.slice(0, 25);
     for (const url of batch) {
       const item = await fetchMeta(url);
-      if (item) catalogue.push(item);
+      if (item) { catalogue.push({ ...item, collections: [] }); known.add(String(item.id)); }
     }
-    let pruned = false;
-    if (!fresh.length) {
-      const live = new Set(urls.map(idOf).filter(Boolean));
-      const before = catalogue.length;
-      catalogue = catalogue.filter((item) => live.has(String(item.id)));
-      pruned = catalogue.length !== before;
+    let changed = batch.length > 0;
+
+    // Collections union + tags: only re-fetch collection pages when the
+    // collections sitemap itself changed (new/removed collections).
+    const storedCollUrls = new Set(collections.map((c) => c.url));
+    const collectionsChanged = collectionUrls.length > 0
+      && (collectionUrls.length !== storedCollUrls.size || collectionUrls.some((u) => !storedCollUrls.has(u)));
+    if (collectionsChanged) {
+      const fetched = await pool(collectionUrls, 8, async (url) => {
+        const cid = url.split('/')[4] || url;
+        let page = '';
+        try {
+          const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000) });
+          if (res.ok) page = await res.text();
+        } catch { /* unreadable collection keeps its stored name below */ }
+        const name = unescapeText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
+          .replace(/\s*\|\s*(Key Ideas|Deepstash).*$/, '').trim();
+        const bookRefs = [...page.matchAll(/\/book\/(\d+)\/([a-z0-9-]+)/g)].map((m) => [m[1], m[2]]);
+        return { cid, url, name, bookRefs };
+      });
+      const collMap = new Map();
+      const unionRefs = new Map();
+      const nameByCid = new Map();
+      for (const entry of fetched) {
+        if (!entry || entry.error) continue;
+        if (entry.name) nameByCid.set(entry.cid, entry.name);
+        for (const [bid, slug] of entry.bookRefs) {
+          if (!unionRefs.has(bid)) unionRefs.set(bid, slug);
+          if (!collMap.has(bid)) collMap.set(bid, new Set());
+          collMap.get(bid).add(entry.cid);
+        }
+      }
+      const unionFresh = [...unionRefs.entries()].filter(([bid]) => !known.has(bid));
+      for (const [bid, slug] of unionFresh.slice(0, 25)) {
+        const item = await fetchMeta(`https://deepstash.com/book/${bid}/${slug}`);
+        if (item) { catalogue.push({ ...item, collections: [...(collMap.get(bid) || [])].sort() }); known.add(bid); }
+      }
+      for (const book of catalogue) {
+        const tags = [...(collMap.get(String(book.id)) || [])].sort();
+        if (JSON.stringify(tags) !== JSON.stringify(book.collections || [])) {
+          book.collections = tags;
+          changed = true;
+        }
+      }
+      const counts = new Map();
+      for (const book of catalogue) for (const cid of (book.collections || [])) counts.set(cid, (counts.get(cid) || 0) + 1);
+      const previousNames = new Map(collections.map((c) => [String(c.id), c.name]));
+      collections = fetched
+        .filter((entry) => entry && !entry.error)
+        .map((entry) => ({
+          id: entry.cid,
+          name: entry.name || previousNames.get(String(entry.cid)) || entry.cid,
+          url: entry.url,
+          count: counts.get(entry.cid) || 0,
+        }))
+        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+      changed = true;
     }
-    if (!batch.length && !pruned) return null;
+
+    if (!changed) return null;
     const seen = new Set();
     catalogue = catalogue.filter((item) => (seen.has(String(item.id)) ? false : (seen.add(String(item.id)), true)));
     await writeJson(lessonsPath, {
       updatedAt: new Date().toISOString().slice(0, 10),
       source: 'Deepstash (deepstash.com)',
-      note: 'Catalogue metadata from Deepstash public sitemap-books.xml (all books). Lesson text opens live from Deepstash public previews.',
+      note: 'Catalogue metadata from Deepstash public sitemaps (books + collections). Lesson text opens live from Deepstash public previews.',
+      collections,
       lessons: catalogue,
     });
-    console.log(`Lessons catalogue: ${catalogue.length} books (+${batch.length} new).`);
+    console.log(`Lessons catalogue: ${catalogue.length} books, ${collections.length} collections.`);
     return new Date().toISOString();
   } catch (error) {
     console.warn(`Lessons sync failed: ${error?.message || error}`);

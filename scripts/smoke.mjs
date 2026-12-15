@@ -253,7 +253,21 @@ async function browserChecks() {
       await page.evaluate(() => document.querySelector('[data-topic="lessons"]')?.click());
       await page.waitForSelector('.lesson-card', { timeout: 20_000 });
       const cards = await page.locator('.lesson-card').count();
-      assert.ok(cards >= 50, `only ${cards} lessons`);
+      assert.ok(cards >= 300, `only ${cards} lessons`);
+      const lennyValue = await page.evaluate(() => {
+        const sel = document.querySelector('[data-lesson-collection]');
+        const opt = [...(sel?.options || [])].find((o) => /Lenny/.test(o.textContent));
+        return opt?.value || '';
+      });
+      assert.ok(lennyValue, 'collections filter missing');
+      await page.selectOption('[data-lesson-collection]', lennyValue);
+      await page.waitForTimeout(500);
+      const filteredVisible = await page.evaluate(
+        () => [...document.querySelectorAll('.lesson-card[data-lesson-open]')].filter((e) => !e.hidden).length,
+      );
+      assert.ok(filteredVisible >= 10 && filteredVisible < cards, `collection filter wrong: ${filteredVisible}/${cards}`);
+      await page.selectOption('[data-lesson-collection]', '');
+      await page.waitForTimeout(400);
       await page.evaluate(() => {
         const card = [...document.querySelectorAll('.lesson-card')].find((e) => (e.dataset.lessonTitle || '').includes('search for meaning'));
         card?.click();
