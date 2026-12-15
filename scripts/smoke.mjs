@@ -303,6 +303,8 @@ async function browserChecks() {
       assert.ok(cachedLessons >= 1, 'opened lesson was not cached for offline use');
       const fullLink = await page.evaluate(() => document.querySelector('.ds-full-link')?.dataset.readerHref || document.querySelector('.ds-full-link')?.getAttribute('href') || '');
       assert.ok(/deepstash\.com\/book\//.test(fullLink), 'full-lesson Deepstash link missing');
+      const signInBtn = await page.locator('[data-external-url="https://deepstash.com"]').count();
+      assert.ok(signInBtn === 1, 'Deepstash sign-in door missing from Lessons');
       await page.click('#readerCloseBtn');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });

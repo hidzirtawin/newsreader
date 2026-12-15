@@ -9926,8 +9926,9 @@ function renderLessonsView() {
       </div>
       <div class="lesson-import-row">
         <button type="button" class="form-btn" data-import-stash>📥 Import my Deepstash data</button>
+        <button type="button" class="form-btn" data-external-url="https://deepstash.com">Sign in to Deepstash ↗</button>
         <input type="file" data-stash-file accept=".json,.csv,.txt,application/json,text/plain,text/csv" hidden>
-        <span class="lesson-import-hint">Request your data copy from Deepstash (Privacy → Right to Data Portability), then import the file here — your saved ideas stay on this device. <a href="https://deepstash.com/privacy-policy" data-external="1">Privacy policy</a></span>
+        <span class="lesson-import-hint">Members-only full text lives in your own Deepstash account — free accounts can read everything; Pro adds audio for all ideas + offline in their app. Get it: <a href="https://apps.apple.com/us/app/deepstash-smarter-every-day/id1445023295?uo=4" data-external="1">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.deepstash" data-external="1">Android</a>. To bring your saved ideas here, request your data copy (Privacy → Right to Data Portability), then import the file — it stays on this device. <a href="https://deepstash.com/privacy-policy" data-external="1">Privacy policy</a></span>
       </div>
     </div>
     ${stashMarkup}
@@ -11516,6 +11517,13 @@ els.feedList.addEventListener('click', (event) => {
         refreshPodcastSearchResults();
       }
     }
+    return;
+  }
+  const externalUrlBtn = event.target.closest('[data-external-url]');
+  if (externalUrlBtn) {
+    event.preventDefault();
+    const target = externalUrlBtn.dataset.externalUrl || '';
+    if (/^https?:/i.test(target)) window.open(target, '_blank', 'noopener');
     return;
   }
   const externalLink = event.target.closest('[data-external]');
