@@ -427,6 +427,9 @@ const state = {
   lessonsVersion: '',
   lessonCollections: [],
   lessonCollection: '',
+  lessonTopics: [],
+  lessonTopic: '',
+  lessonSort: 'title',
   lessonQuery: '',
   audiobookBookId: '',
   audiobookLoading: false,
@@ -1226,6 +1229,25 @@ function extractDeepstashPublic(doc) {
  * object (every idea block with full body text + narration audio URL) —
  * it's what Deepstash's own web player hydrates from. Extract it whole so
  * a lesson shows ALL its main ideas, each playable in our own player. */
+function extractBalancedJson(text, openIdx) {
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let i = openIdx; i < text.length; i += 1) {
+    const ch = text[i];
+    if (escaped) { escaped = false; continue; }
+    if (ch === '\\') { escaped = true; continue; }
+    if (ch === '"') { inString = !inString; continue; }
+    if (inString) continue;
+    if (ch === '{' || ch === '[') depth += 1;
+    else if (ch === '}' || ch === ']') {
+      depth -= 1;
+      if (!depth) return text.slice(openIdx, i + 1);
+    }
+  }
+  return null;
+}
+
 function extractDeepstashPayload(html) {
   try {
     let full = '';
@@ -1235,36 +1257,33 @@ function extractDeepstashPayload(html) {
     const bookIndex = full.indexOf('"book":{');
     if (bookIndex < 0) return null;
     const rest = full.slice(bookIndex);
-    const blocksKey = rest.indexOf('"blocks":[');
-    if (blocksKey < 0) return null;
-    const arrStart = rest.indexOf('[', blocksKey);
-    let depth = 0;
-    let inString = false;
-    let escaped = false;
-    let arrEnd = -1;
-    for (let i = arrStart; i < rest.length; i += 1) {
-      const ch = rest[i];
-      if (escaped) { escaped = false; continue; }
-      if (ch === '\\') { escaped = true; continue; }
-      if (ch === '"') { inString = !inString; continue; }
-      if (inString) continue;
-      if (ch === '[') depth += 1;
-      else if (ch === ']') { depth -= 1; if (!depth) { arrEnd = i; break; } }
-    }
-    if (arrEnd < 0) return null;
-    const blocks = JSON.parse(rest.slice(arrStart, arrEnd + 1));
-    if (!Array.isArray(blocks) || !blocks.length) return null;
-    const authorMatch = rest.match(/^"book":\{"author":"([^"]+)"/);
+    const bookJson = extractBalancedJson(rest, rest.indexOf('{'));
+    if (!bookJson) return null;
+    const book = JSON.parse(bookJson);
+    const blocks = Array.isArray(book.blocks) ? book.blocks : [];
+    if (!blocks.length) return null;
     const parts = [];
     const textParts = [];
+    const pushText = (value) => { if (value) textParts.push(value); };
+    const context = String(book.context || '').trim();
+    if (context) { parts.push(`<p><em>${esc(context)}</em></p>`); pushText(context); }
+    const subtitle = String(book.subtitle || '').trim();
+    if (subtitle) { parts.push(`<p><strong>${esc(subtitle)}</strong></p>`); pushText(subtitle); }
+    const description = String(book.description || '').trim();
+    if (description) {
+      parts.push(description);
+      pushText(description.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+    }
     for (const block of blocks) {
       const title = String(block.title || '').trim();
       const body = String(block.content || '').trim();
       if (!title && !body) continue;
-      if (title) { parts.push(`<h2>${esc(title)}</h2>`); textParts.push(title); }
+      if (title) { parts.push(`<h2>${esc(title)}</h2>`); pushText(title); }
+      const image = String(block.image || '').trim();
+      if (image) parts.push(`<p><img src="${esc(image)}" alt="" loading="lazy"></p>`);
       if (body) {
         parts.push(body);
-        textParts.push(body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+        pushText(body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
       }
       const audioUrl = String(block.idea_audio_url || '').trim();
       if (audioUrl) {
@@ -1274,9 +1293,27 @@ function extractDeepstashPayload(html) {
         parts.push(`<p><a href="${esc(audioUrl)}" class="ds-idea-play" data-idea-audio="${esc(audioUrl)}" data-idea-title="${esc(title)}" data-idea-art="${esc(icon)}">▶ Listen — hear this idea narrated</a></p>`);
       }
     }
+    const outro = String(book.book_outro || '').trim();
+    if (outro) {
+      parts.push(`<p><em>${esc(outro.replace(/<[^>]+>/g, ' '))}</em></p>`);
+      pushText(outro.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+    }
+    const tagNames = [];
+    for (const tag of book.hashtags || []) {
+      const name = String(tag?.title || tag?.name || '').trim();
+      if (name && !tagNames.includes(name)) tagNames.push(name);
+    }
+    for (const name of book.suggested_hashtags || []) {
+      const clean = String(name || '').trim();
+      if (clean && !tagNames.includes(clean)) tagNames.push(clean);
+    }
+    if (tagNames.length) {
+      parts.push(`<p>🏷 ${esc(tagNames.join(' · '))}</p>`);
+      pushText(tagNames.join(', '));
+    }
     const textContent = textParts.join('\n\n');
     if (textContent.length < 700) return null;
-    return { content: parts.join('\n'), textContent, author: authorMatch?.[1] || '' };
+    return { content: parts.join('\n'), textContent, author: String(book.author || '') };
   } catch {
     return null;
   }
@@ -9523,7 +9560,8 @@ async function loadLessonsData(force = false) {
     // collection tags from both (the static file carries the rich tagging).
     let best = null;
     let bestCollections = [];
-    const tagsById = new Map();
+    let bestTopics = [];
+    const enrichById = new Map();
     for (const url of dataSources('lessons.json', Date.now())) {
       try {
         const response = await fetch(url, { cache: 'no-cache' });
@@ -9534,22 +9572,31 @@ async function loadLessonsData(force = false) {
         if (Array.isArray(data?.collections) && data.collections.length > bestCollections.length) {
           bestCollections = data.collections;
         }
+        if (Array.isArray(data?.topics) && data.topics.length > bestTopics.length) {
+          bestTopics = data.topics;
+        }
         for (const item of arr) {
-          if (Array.isArray(item.collections) && item.collections.length) {
-            const tags = tagsById.get(String(item.id)) || new Set();
-            item.collections.forEach((cid) => tags.add(String(cid)));
-            tagsById.set(String(item.id), tags);
+          const rich = {};
+          if (Array.isArray(item.collections) && item.collections.length) rich.collections = item.collections;
+          if (Array.isArray(item.topics) && item.topics.length) rich.topics = item.topics;
+          if (Number(item.reads) > 0) rich.reads = Number(item.reads);
+          if (Number(item.saves) > 0) rich.saves = Number(item.saves);
+          if (item.cover) rich.cover = item.cover;
+          if (item.subtitle) rich.subtitle = item.subtitle;
+          if (Object.keys(rich).length) {
+            enrichById.set(String(item.id), { ...(enrichById.get(String(item.id)) || {}), ...rich });
           }
         }
       } catch { /* try the next source */ }
     }
     if (!best?.length) throw new Error('No lessons available.');
     best.forEach((item) => {
-      const tags = tagsById.get(String(item.id));
-      if (tags?.size) item.collections = [...tags];
+      const rich = enrichById.get(String(item.id));
+      if (rich) Object.assign(item, rich);
     });
     state.lessons = best;
     state.lessonCollections = bestCollections;
+    state.lessonTopics = bestTopics;
     if (token) state.lessonsVersion = token;
   } catch (error) {
     if (!state.lessons.length) state.lessonsError = error?.message || 'Lessons could not be loaded.';
@@ -9590,18 +9637,35 @@ function renderLessonsView() {
   }
 
   const collectionNameById = new Map((state.lessonCollections || []).map((c) => [String(c.id), c.name]));
-  const cards = state.lessons.map((lesson, index) => {
+  const formatCount = (n) => (n >= 1_000_000
+    ? `${(n / 1_000_000).toFixed(1).replace(/\.0$/, '')}M`
+    : (n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(n)));
+  const sortedEntries = state.lessons.map((lesson, index) => ({ lesson, index }));
+  if (state.lessonSort === 'reads') sortedEntries.sort((a, b) => (b.lesson.reads || 0) - (a.lesson.reads || 0));
+  else if (state.lessonSort === 'saves') sortedEntries.sort((a, b) => (b.lesson.saves || 0) - (a.lesson.saves || 0));
+  else sortedEntries.sort((a, b) => a.lesson.title.localeCompare(b.lesson.title));
+  const cards = sortedEntries.map(({ lesson, index }) => {
     const collIds = Array.isArray(lesson.collections) ? lesson.collections.map(String) : [];
     const firstCollName = collIds.length ? collectionNameById.get(collIds[0]) : '';
+    const topicSlugs = Array.isArray(lesson.topics) ? lesson.topics : [];
     return `
-    <button type="button" class="lesson-card" data-lesson-open="${index}" data-lesson-title="${esc(foldSearchText(lesson.title))}" data-lesson-author="${esc(foldSearchText(lesson.author || ''))}" data-lesson-collections="${esc(collIds.join(','))}">
-      <span class="lesson-badge">🐺 Deepstash</span>
-      <span class="lesson-title">${esc(lesson.title)}</span>
-      ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}</span>` : ''}
-      ${firstCollName ? `<span class="lesson-author">📂 ${esc(firstCollName)}</span>` : ''}
-      <span class="lesson-cta">Read · Listen →</span>
+    <button type="button" class="lesson-card" data-lesson-open="${index}" data-lesson-title="${esc(foldSearchText(lesson.title))}" data-lesson-author="${esc(foldSearchText(lesson.author || ''))}" data-lesson-collections="${esc(collIds.join(','))}" data-lesson-topics="${esc(topicSlugs.join(','))}">
+      ${lesson.cover ? `<img class="lesson-cover" src="${esc(lesson.cover)}" alt="" loading="lazy" decoding="async">` : ''}
+      <span class="lesson-card-main">
+        <span class="lesson-badge">🐺 Deepstash</span>
+        <span class="lesson-title">${esc(lesson.title)}</span>
+        ${lesson.author ? `<span class="lesson-author">by ${esc(lesson.author)}</span>` : ''}
+        ${firstCollName ? `<span class="lesson-author">📂 ${esc(firstCollName)}</span>` : ''}
+        ${lesson.reads ? `<span class="lesson-author">👁 ${formatCount(lesson.reads)} reads</span>` : ''}
+        <span class="lesson-cta">Read · Listen →</span>
+      </span>
     </button>`;
   }).join('');
+  const topicChips = (state.lessonTopics || [])
+    .filter((t) => t.slug !== 'books')
+    .slice(0, 10)
+    .map((t) => `<button type="button" class="lesson-chip${state.lessonTopic === t.slug ? ' active' : ''}" data-lesson-topic="${esc(t.slug)}" aria-pressed="${state.lessonTopic === t.slug}">${esc(t.name)} · ${t.count}</button>`)
+    .join('');
   const collectionOptions = (state.lessonCollections || []).map((c) => (
     `<option value="${esc(String(c.id))}"${state.lessonCollection === String(c.id) ? ' selected' : ''}>${esc(c.name)} (${c.count})</option>`
   )).join('');
@@ -9624,6 +9688,18 @@ function renderLessonsView() {
           ${collectionOptions}
         </select>
       </div>` : ''}
+      ${topicChips ? `<div class="lesson-chips" role="group" aria-label="Filter by topic">
+        <button type="button" class="lesson-chip${!state.lessonTopic ? ' active' : ''}" data-lesson-topic="" aria-pressed="${!state.lessonTopic}">All topics</button>
+        ${topicChips}
+      </div>` : ''}
+      <div class="podcast-picker" style="margin-top:10px;max-width:220px">
+        <label class="podcast-picker-label" for="lessonSortSelect">Sort</label>
+        <select id="lessonSortSelect" class="podcast-select" data-lesson-sort aria-label="Sort lessons">
+          <option value="title"${state.lessonSort === 'title' ? ' selected' : ''}>Title A–Z</option>
+          <option value="reads"${state.lessonSort === 'reads' ? ' selected' : ''}>Most read</option>
+          <option value="saves"${state.lessonSort === 'saves' ? ' selected' : ''}>Most saved</option>
+        </select>
+      </div>
     </div>
     <div class="lesson-grid">${cards}</div>
     <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
@@ -9641,11 +9717,12 @@ function renderLessonsView() {
 function applyLessonFilter() {
   const query = foldSearchText(state.lessonQuery || '').trim();
   const collection = String(state.lessonCollection || '');
+  const topic = String(state.lessonTopic || '');
   const cards = [...document.querySelectorAll('.lesson-card[data-lesson-open]')];
   const status = document.querySelector('[data-lesson-status]');
   const empty = document.querySelector('[data-lesson-empty]');
   const clearBtn = document.querySelector('[data-clear-lesson-search]');
-  if (!query && !collection) {
+  if (!query && !collection && !topic) {
     cards.forEach((card) => { card.hidden = false; });
     if (status) status.hidden = true;
     if (empty) empty.hidden = true;
@@ -9659,13 +9736,16 @@ function applyLessonFilter() {
     const textMatch = tokens.every((token) => hay.includes(token));
     const collMatch = !collection
       || (card.dataset.lessonCollections || '').split(',').filter(Boolean).includes(collection);
-    const match = textMatch && collMatch;
+    const topicMatch = !topic
+      || (card.dataset.lessonTopics || '').split(',').filter(Boolean).includes(topic);
+    const match = textMatch && collMatch && topicMatch;
     card.hidden = !match;
     if (match) visible += 1;
   });
   if (status) {
     const collName = (state.lessonCollections || []).find((c) => String(c.id) === collection)?.name || '';
-    const what = [query ? `“${state.lessonQuery}”` : '', collName].filter(Boolean).join(' in ');
+    const topicName = (state.lessonTopics || []).find((t) => t.slug === topic)?.name || '';
+    const what = [query ? `“${state.lessonQuery}”` : '', collName, topicName].filter(Boolean).join(' · ');
     status.textContent = `${visible} lesson${visible === 1 ? '' : 's'} match ${what}`;
     status.hidden = false;
   }
@@ -11302,6 +11382,17 @@ els.feedList.addEventListener('click', (event) => {
     applyPodcastGroup(groupEl.dataset.podcastGroup);
     return;
   }
+  const lessonTopicChip = event.target.closest('[data-lesson-topic]');
+  if (lessonTopicChip) {
+    state.lessonTopic = lessonTopicChip.dataset.lessonTopic || '';
+    document.querySelectorAll('[data-lesson-topic]').forEach((chip) => {
+      const active = (chip.dataset.lessonTopic || '') === state.lessonTopic;
+      chip.classList.toggle('active', active);
+      chip.setAttribute('aria-pressed', String(active));
+    });
+    applyLessonFilter();
+    return;
+  }
   const lessonEl = event.target.closest('[data-lesson-open]');
   if (lessonEl) {
     const lesson = (state.lessons || [])[Number(lessonEl.dataset.lessonOpen)];
@@ -11475,6 +11566,12 @@ els.feedList.addEventListener('change', (event) => {
   if (lessonCollection) {
     state.lessonCollection = lessonCollection.value;
     applyLessonFilter();
+    return;
+  }
+  const lessonSort = event.target.closest('[data-lesson-sort]');
+  if (lessonSort) {
+    state.lessonSort = lessonSort.value;
+    renderLessonsView();
     return;
   }
   const autoplay = event.target.closest('[data-podcast-autoplay]');

@@ -268,6 +268,14 @@ async function browserChecks() {
       assert.ok(filteredVisible >= 10 && filteredVisible < cards, `collection filter wrong: ${filteredVisible}/${cards}`);
       await page.selectOption('[data-lesson-collection]', '');
       await page.waitForTimeout(400);
+      await page.click('[data-lesson-topic="psychology"]');
+      await page.waitForTimeout(500);
+      const psychVisible = await page.evaluate(
+        () => [...document.querySelectorAll('.lesson-card[data-lesson-open]')].filter((e) => !e.hidden).length,
+      );
+      assert.ok(psychVisible >= 100, `psychology topic filter wrong: ${psychVisible}`);
+      await page.click('[data-lesson-topic=""]');
+      await page.waitForTimeout(400);
       await page.evaluate(() => {
         const card = [...document.querySelectorAll('.lesson-card')].find((e) => (e.dataset.lessonTitle || '').includes('search for meaning'));
         card?.click();

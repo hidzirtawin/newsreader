@@ -7077,9 +7077,9 @@ body.has-audio-dock .reader-service-frame {
 
 .lesson-card {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: flex-start;
-  gap: 6px;
+  gap: 14px;
   padding: 18px;
   text-align: left;
   background: var(--bg-surface);
@@ -7088,6 +7088,48 @@ body.has-audio-dock .reader-service-frame {
   box-shadow: var(--shadow-sm);
   cursor: pointer;
   transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.lesson-cover {
+  width: 62px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  background: var(--bg-subtle);
+}
+
+.lesson-card-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.lesson-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.lesson-chip {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.lesson-chip.active {
+  color: #fff;
+  background: #b45309;
+  border-color: #b45309;
 }
 
 .lesson-card:hover {

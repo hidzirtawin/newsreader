@@ -728,23 +728,59 @@ async function syncLessonsCatalogue() {
   const unescapeText = (value) => String(value || '')
     .replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&quot;/g, '"')
     .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  const TOPIC_NAME_OVERRIDES = {
+    personaldevelopment: 'Personal Development', mentalhealth: 'Mental Health',
+    artsandculture: 'Arts & Culture', motivationandinspiration: 'Motivation & Inspiration',
+    scienceandnature: 'Science & Nature', loveandrelationships: 'Love & Relationships',
+    artificialintelligence: 'Artificial Intelligence', selfimprovement: 'Self Improvement',
+    timemanagement: 'Time Management',
+  };
+  const extractBalanced = (text, openIdx) => {
+    let depth = 0; let inString = false; let escaped = false;
+    for (let i = openIdx; i < text.length; i += 1) {
+      const ch = text[i];
+      if (escaped) { escaped = false; continue; }
+      if (ch === '\\') { escaped = true; continue; }
+      if (ch === '"') { inString = !inString; continue; }
+      if (inString) continue;
+      if (ch === '{' || ch === '[') depth += 1;
+      else if (ch === '}' || ch === ']') { depth -= 1; if (!depth) return text.slice(openIdx, i + 1); }
+    }
+    return null;
+  };
+  const parseBookObject = (html) => {
+    try {
+      let full = '';
+      for (const match of String(html || '').matchAll(/self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)/g)) {
+        try { full += JSON.parse(`"${match[1]}"`); } catch { /* garbled chunk */ }
+      }
+      const at = full.indexOf('"book":{');
+      if (at < 0) return null;
+      const rest = full.slice(at);
+      const json = extractBalanced(rest, rest.indexOf('{'));
+      return json ? JSON.parse(json) : null;
+    } catch { return null; }
+  };
   const fetchMeta = async (url) => {
     const match = url.match(/\/book\/(\d+)\/(.+)$/);
     if (!match) return null;
     const [, id, slug] = match;
     let page = '';
     try {
-      const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(15000) });
-      if (response.ok) page = (await response.text()).slice(0, 90000);
+      const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000) });
+      if (response.ok) page = await response.text();
     } catch { /* slug fallback below */ }
+    const book = parseBookObject(page);
     let title = unescapeText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
       .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
       .replace(/\s*\|\s*(Key Ideas|Deepstash).*$/, '').trim();
+    if (!title) title = String(book?.title || '').trim();
     if (!title) {
       title = slug.replace(/-/g, ' ').split(' ')
         .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
     }
-    let author = unescapeText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+    let author = String(book?.author || '').trim()
+      || unescapeText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
     if (!author) {
       author = unescapeText(page.match(/<\/h1>(.{0,300}?)by(?:<!--\s*-->\s*)?<span[^>]*>([^<]+)<\/span>/)?.[2] || '').trim();
     }
@@ -752,7 +788,24 @@ async function syncLessonsCatalogue() {
       const desc = unescapeText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
       author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
     }
-    return { id, title, author, url };
+    const meta = { id, title, author, url };
+    if (book) {
+      const topics = [];
+      for (const tag of book.hashtags || []) {
+        const name = String(tag?.name || tag?.title || '').trim();
+        if (name && !topics.includes(name)) topics.push(name);
+      }
+      for (const name of book.suggested_hashtags || []) {
+        const clean = String(name || '').trim();
+        if (clean && !topics.includes(clean)) topics.push(clean);
+      }
+      if (topics.length) meta.topics = topics;
+      if (Number(book.total_reads) > 0) meta.reads = Number(book.total_reads);
+      if (Number(book.total_saves) > 0) meta.saves = Number(book.total_saves);
+      if (book.image) meta.cover = String(book.image);
+      if (String(book.subtitle || '').trim()) meta.subtitle = String(book.subtitle).trim();
+    }
+    return meta;
   };
 
   try {
@@ -842,11 +895,17 @@ async function syncLessonsCatalogue() {
     if (!changed) return null;
     const seen = new Set();
     catalogue = catalogue.filter((item) => (seen.has(String(item.id)) ? false : (seen.add(String(item.id)), true)));
+    const topicCounts = new Map();
+    for (const book of catalogue) for (const slug of book.topics || []) topicCounts.set(slug, (topicCounts.get(slug) || 0) + 1);
+    const topics = [...topicCounts.entries()]
+      .map(([slug, count]) => ({ slug, name: TOPIC_NAME_OVERRIDES[slug] || slug.charAt(0).toUpperCase() + slug.slice(1), count }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
     await writeJson(lessonsPath, {
       updatedAt: new Date().toISOString().slice(0, 10),
       source: 'Deepstash (deepstash.com)',
-      note: 'Catalogue metadata from Deepstash public sitemaps (books + collections). Lesson text opens live from Deepstash public previews.',
+      note: 'Catalogue metadata from Deepstash public sitemaps (books + collections) and embedded book objects. Lesson text opens live from Deepstash.',
       collections,
+      topics,
       lessons: catalogue,
     });
     console.log(`Lessons catalogue: ${catalogue.length} books, ${collections.length} collections.`);

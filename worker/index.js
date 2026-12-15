@@ -1109,6 +1109,41 @@ function unescapeHtmlText(value) {
     .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 }
 
+function extractBalancedJsonText(text, openIdx) {
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let i = openIdx; i < text.length; i += 1) {
+    const ch = text[i];
+    if (escaped) { escaped = false; continue; }
+    if (ch === '\\') { escaped = true; continue; }
+    if (ch === '"') { inString = !inString; continue; }
+    if (inString) continue;
+    if (ch === '{' || ch === '[') depth += 1;
+    else if (ch === '}' || ch === ']') {
+      depth -= 1;
+      if (!depth) return text.slice(openIdx, i + 1);
+    }
+  }
+  return null;
+}
+
+function parseDeepstashBookObject(html) {
+  try {
+    let full = '';
+    for (const match of String(html || '').matchAll(/self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)/g)) {
+      try { full += JSON.parse(`"${match[1]}"`); } catch { /* garbled chunk */ }
+    }
+    const at = full.indexOf('"book":{');
+    if (at < 0) return null;
+    const rest = full.slice(at);
+    const json = extractBalancedJsonText(rest, rest.indexOf('{'));
+    return json ? JSON.parse(json) : null;
+  } catch {
+    return null;
+  }
+}
+
 async function fetchDeepstashBookMeta(url) {
   const match = url.match(/\/book\/(\d+)\/(.+)$/);
   if (!match) return null;
@@ -1116,16 +1151,19 @@ async function fetchDeepstashBookMeta(url) {
   let page = '';
   try {
     const response = await fetchUpstreamText(url, { timeoutMs: 15000, headers: { Accept: '*/*' } });
-    if (response.ok) page = (await response.text()).slice(0, 90000);
+    if (response.ok) page = await response.text();
   } catch { /* fall back to the slug title */ }
+  const book = parseDeepstashBookObject(page);
   let title = unescapeHtmlText(page.match(/<title>([^<]*)<\/title>/)?.[1] || '')
     .replace(/\s*Summary\s*\d{4}\s*\|\s*Deepstash\s*$/, '')
     .replace(/\s*\|\s*(Key Ideas|Deepstash).*$/, '').trim();
+  if (!title) title = String(book?.title || '').trim();
   if (!title) {
     title = slug.replace(/-/g, ' ').split(' ')
       .map((w) => ('the a an of and with in on to'.includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
   }
-  let author = unescapeHtmlText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
+  let author = String(book?.author || '').trim()
+    || unescapeHtmlText(page.match(/"author":\[\{"@type":"Person","name":"([^"]+)"/)?.[1] || '');
   if (!author) {
     author = unescapeHtmlText(page.match(/<\/h1>(.{0,300}?)by(?:<!--\s*-->\s*)?<span[^>]*>([^<]+)<\/span>/)?.[2] || '').trim();
   }
@@ -1133,7 +1171,24 @@ async function fetchDeepstashBookMeta(url) {
     const desc = unescapeHtmlText(page.match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
     author = desc.match(/\bby\s+([A-Z][A-Za-z .'-]+?)\s+in\s+\d/)?.[1]?.trim() || '';
   }
-  return { id, title, author, url };
+  const meta = { id, title, author, url };
+  if (book) {
+    const topics = [];
+    for (const tag of book.hashtags || []) {
+      const name = String(tag?.name || tag?.title || '').trim();
+      if (name && !topics.includes(name)) topics.push(name);
+    }
+    for (const name of book.suggested_hashtags || []) {
+      const clean = String(name || '').trim();
+      if (clean && !topics.includes(clean)) topics.push(clean);
+    }
+    if (topics.length) meta.topics = topics;
+    if (Number(book.total_reads) > 0) meta.reads = Number(book.total_reads);
+    if (Number(book.total_saves) > 0) meta.saves = Number(book.total_saves);
+    if (book.image) meta.cover = String(book.image);
+    if (String(book.subtitle || '').trim()) meta.subtitle = String(book.subtitle).trim();
+  }
+  return meta;
 }
 
 async function syncLessons(env) {

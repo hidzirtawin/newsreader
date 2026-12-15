@@ -898,7 +898,18 @@
    "title": "10% Happier",
    "author": "Dan Harris",
    "url": "https://deepstash.com/book/326713/10-happier",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mindfulness",
+    "meditation",
+    "books"
+   ],
+   "reads": 86093,
+   "saves": 15976,
+   "cover": "https://static.deepstash.com/book-covers/326713_cover_1793622718262.png",
+   "subtitle": "Tame the voice in your head"
   },
   {
    "id": "1541",
@@ -914,7 +925,16 @@
    "title": "12 Rules for Life",
    "author": "Jordan Peterson",
    "url": "https://deepstash.com/book/317245/12-rules-for-life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 874791,
+   "saves": 183987,
+   "cover": "https://static.deepstash.com/book-covers/317245_12_rules_for_life.webp",
+   "subtitle": "How to Build Order From Chaos"
   },
   {
    "id": "30",
@@ -930,7 +950,15 @@
    "title": "1491",
    "author": "Charles C. Mann",
    "url": "https://deepstash.com/book/311374/1491",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 112540,
+   "saves": 12837,
+   "cover": "https://static.deepstash.com/book-covers/311374_1491.webp",
+   "subtitle": "The hidden history of the Americas"
   },
   {
    "id": "1736",
@@ -946,14 +974,33 @@
    "title": "17 Anti-Procrastination Hacks",
    "author": "Dominic Mann",
    "url": "https://deepstash.com/book/317254/17-anti-procrastination-hacks",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 115634,
+   "saves": 26691,
+   "cover": "https://static.deepstash.com/book-covers/317254_17_anti_procrastination_hacks.webp",
+   "subtitle": "Stop stalling and start finishing"
   },
   {
    "id": "326643",
    "title": "1984",
    "author": "George Orwell",
    "url": "https://deepstash.com/book/326643/1984",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "politics",
+    "books"
+   ],
+   "reads": 92833,
+   "saves": 21785,
+   "cover": "https://static.deepstash.com/book-covers/326643_cover_1793209297659.png",
+   "subtitle": "How total control takes hold of a mind"
   },
   {
    "id": "1769",
@@ -1134,7 +1181,15 @@
    "title": "A Beginner's Guide to the Stock Market",
    "author": "Matthew Kratter",
    "url": "https://deepstash.com/book/317307/a-beginners-guide-to-the-stock-market",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 127897,
+   "saves": 29205,
+   "cover": "https://static.deepstash.com/book-covers/317307_a_beginner_s_guide_to_the_stock_market.webp",
+   "subtitle": "Everything You Need to Start Making Money"
   },
   {
    "id": "4744",
@@ -1151,35 +1206,84 @@
    "title": "A Brief History of Time",
    "author": "Stephen Hawking",
    "url": "https://deepstash.com/book/326968/a-brief-history-of-time",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "education",
+    "scienceandnature",
+    "space",
+    "books"
+   ],
+   "reads": 74404,
+   "saves": 11561,
+   "cover": "https://static.deepstash.com/book-covers/326968_cover_1794842087611.png",
+   "subtitle": "From the Big Bang to Black Holes"
   },
   {
    "id": "327371",
    "title": "A Christmas Carol",
    "author": "Charles Dickens",
    "url": "https://deepstash.com/book/327371/a-christmas-carol",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 33411,
+   "saves": 2006,
+   "cover": "https://static.deepstash.com/book-covers/327371_cover_1796312851725.jpg",
+   "subtitle": "What really makes a rich life"
   },
   {
    "id": "317313",
    "title": "A Guide to the Good Life",
    "author": "William B. Irvine",
    "url": "https://deepstash.com/book/317313/a-guide-to-the-good-life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 146179,
+   "saves": 30083,
+   "cover": "https://static.deepstash.com/book-covers/317313_a_guide_to_the_good_life.webp",
+   "subtitle": "How to Want What You Have"
   },
   {
    "id": "327612",
    "title": "A Room of One's Own",
    "author": "Virginia Woolf",
    "url": "https://deepstash.com/book/327612/a-room-of-ones-own",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "mindfulness",
+    "writing",
+    "creativity",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 47484,
+   "saves": 302,
+   "cover": "https://static.deepstash.com/book-covers/327612_cover_1797177729251.png",
+   "subtitle": "An Essay on Women and Fiction"
   },
   {
    "id": "327634",
    "title": "A Short History of Nearly Everything",
    "author": "Bill Bryson",
    "url": "https://deepstash.com/book/327634/a-short-history-of-nearly-everything",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 47905,
+   "saves": 1437,
+   "cover": "https://static.deepstash.com/book-covers/327634_cover_1797269592179.png",
+   "subtitle": "How science works, and why it still surprises"
   },
   {
    "id": "4142",
@@ -1204,91 +1308,221 @@
    "title": "Alchemy",
    "author": "Rory Sutherland",
    "url": "https://deepstash.com/book/327090/alchemy",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "economics",
+    "marketingandsales",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 68796,
+   "saves": 9349,
+   "cover": "https://static.deepstash.com/book-covers/327090_cover_1795105635036.jpg",
+   "subtitle": "Why logic isn't the whole story"
   },
   {
    "id": "317338",
    "title": "Alexander Hamilton",
    "author": "Ron Chernow",
    "url": "https://deepstash.com/book/317338/alexander-hamilton",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 69088,
+   "saves": 5239,
+   "cover": "https://static.deepstash.com/book-covers/317338_alexander_hamilton.webp",
+   "subtitle": "How an Outsider Built America"
   },
   {
    "id": "326140",
    "title": "Algorithms to Live By",
    "author": "Brian Christian & Tom Griffiths",
    "url": "https://deepstash.com/book/326140/algorithms-to-live-by",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "psychology",
+    "computerscience",
+    "books"
+   ],
+   "reads": 251992,
+   "saves": 47810,
+   "cover": "https://static.deepstash.com/book-covers/326140_cover_1790174512257.jpg",
+   "subtitle": "Think like a computer, decide better"
   },
   {
    "id": "326807",
    "title": "All About Love",
    "author": "bell hooks",
    "url": "https://deepstash.com/book/326807/all-about-love",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 32207,
+   "saves": 4683,
+   "cover": "https://static.deepstash.com/book-covers/326807_cover_1794068649918.jpg",
+   "subtitle": "Choose love as a daily practice"
   },
   {
    "id": "327058",
    "title": "All Quiet on the Western Front",
    "author": "Erich Maria Remarque",
    "url": "https://deepstash.com/book/327058/all-quiet-on-the-western-front",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 28906,
+   "saves": 1281,
+   "cover": "https://static.deepstash.com/book-covers/327058_cover_1794993350035.jpg",
+   "subtitle": "What war takes from the young"
   },
   {
    "id": "317267",
    "title": "American Kingpin",
    "author": "Nick Bilton",
    "url": "https://deepstash.com/book/317267/american-kingpin",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "technologyandthefuture",
+    "books"
+   ],
+   "reads": 79947,
+   "saves": 5143,
+   "cover": "https://static.deepstash.com/book-covers/317267_american_kingpin.webp",
+   "subtitle": "The Hunt for the Silk Road Kingpin"
   },
   {
    "id": "326863",
    "title": "Amusing Ourselves to Death",
    "author": "Neil Postman",
    "url": "https://deepstash.com/book/326863/amusing-ourselves-to-death",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "technologyandthefuture",
+    "communication",
+    "books"
+   ],
+   "reads": 68463,
+   "saves": 7165,
+   "cover": "https://static.deepstash.com/book-covers/326863_cover_1794437735422.jpg",
+   "subtitle": "How entertainment conquered reality"
   },
   {
    "id": "327479",
    "title": "An Astronaut's Guide to Life on Earth",
    "author": "Chris Hadfield",
    "url": "https://deepstash.com/book/327479/an-astronauts-guide-to-life-on-earth",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 38871,
+   "saves": 1443,
+   "cover": "https://static.deepstash.com/book-covers/327479_cover_1796746734689.png",
+   "subtitle": "Calm, prepared habits from a veteran"
   },
   {
    "id": "325690",
    "title": "Animal Farm",
    "author": "George Orwell",
    "url": "https://deepstash.com/book/325690/animal-farm",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "history",
+    "economics",
+    "politics",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 200187,
+   "saves": 41811,
+   "cover": "https://static.deepstash.com/book-covers/325690_cover_1787924371.jpg",
+   "subtitle": "Decode how revolutions get hijacked"
   },
   {
    "id": "311365",
    "title": "Antifragile",
    "author": "Nassim Nicholas Taleb",
    "url": "https://deepstash.com/book/311365/antifragile",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "economics",
+    "books"
+   ],
+   "reads": 136351,
+   "saves": 26166,
+   "cover": "https://static.deepstash.com/book-covers/311365_antifragile.webp",
+   "subtitle": "How to thrive in a world of chaos"
   },
   {
    "id": "326348",
    "title": "Anything You Want",
    "author": "Derek Sivers",
    "url": "https://deepstash.com/book/326348/anything-you-want",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "motivationandinspiration",
+    "entrepreneurship",
+    "business",
+    "startup",
+    "books"
+   ],
+   "reads": 85796,
+   "saves": 18183,
+   "cover": "https://static.deepstash.com/book-covers/326348_cover_1791783830270.jpg",
+   "subtitle": "Build a business you actually love"
   },
   {
    "id": "326898",
    "title": "Astrophysics for People in a Hurry",
    "author": "Neil deGrasse Tyson",
    "url": "https://deepstash.com/book/326898/astrophysics-for-people-in-a-hurry",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "scienceandnature",
+    "space",
+    "books"
+   ],
+   "reads": 34784,
+   "saves": 5380,
+   "cover": "https://static.deepstash.com/book-covers/326898_cover_1794581744400.png",
+   "subtitle": "Use the cosmos to see life more clearly"
   },
   {
    "id": "326839",
    "title": "At the Existentialist Café",
    "author": "Sarah Bakewell",
    "url": "https://deepstash.com/book/326839/at-the-existentialist-cafe",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 49436,
+   "saves": 4241,
+   "cover": "https://static.deepstash.com/book-covers/326839_cover_1794237633297.jpg",
+   "subtitle": "Big ideas for everyday choices"
   },
   {
    "id": "291592",
@@ -1441,7 +1675,18 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "habits",
+    "books"
+   ],
+   "reads": 1990465,
+   "saves": 277123,
+   "cover": "https://static.deepstash.com/site/hardcoded-books/atomic_habits.webp",
+   "subtitle": "Build habits that actually stick"
   },
   {
    "id": "3",
@@ -1462,35 +1707,83 @@
    "title": "Attached",
    "author": "Amir Levine and Rachel Heller",
    "url": "https://deepstash.com/book/326840/attached",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 99349,
+   "saves": 19621,
+   "cover": "https://static.deepstash.com/book-covers/326840_cover_1794240823781.jpg",
+   "subtitle": "Know your style, build secure love"
   },
   {
    "id": "291581",
    "title": "Awaken the Giant Within",
    "author": "Tony Robbins",
    "url": "https://deepstash.com/book/291581/awaken-the-giant-within",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 467750,
+   "saves": 94536,
+   "cover": "https://static.deepstash.com/book-covers/291581_awaken_the_giant_within.webp",
+   "subtitle": "Reprogram your brain for success"
   },
   {
    "id": "326535",
    "title": "Awareness",
    "author": "Anthony De Mello",
    "url": "https://deepstash.com/book/326535/awareness",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "religionandspirituality",
+    "mindfulness",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 110193,
+   "saves": 18763,
+   "cover": "https://static.deepstash.com/book-covers/326535_cover_1792522251083.png",
+   "subtitle": "Wake up to what's actually there"
   },
   {
    "id": "317288",
    "title": "Bad Blood",
    "author": "John Carreyrou",
    "url": "https://deepstash.com/book/317288/bad-blood",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "technologyandthefuture",
+    "startup",
+    "books"
+   ],
+   "reads": 66783,
+   "saves": 7493,
+   "cover": "https://static.deepstash.com/book-covers/317288_bad_blood.webp",
+   "subtitle": "Secrets and Lies in Silicon Valley"
   },
   {
    "id": "311335",
    "title": "Badass: Making Users Awesome",
    "author": "Kathy Sierra",
    "url": "https://deepstash.com/book/311335/badass-making-users-awesome",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 57417,
+   "saves": 7864,
+   "cover": "https://static.deepstash.com/book-covers/311335_badass_making_users_awesome.webp",
+   "subtitle": "Build products that make people amazing"
   },
   {
    "id": "1104",
@@ -1508,91 +1801,213 @@
    "title": "Barbarians at the Gate",
    "author": "Bryan Burrough",
    "url": "https://deepstash.com/book/317343/barbarians-at-the-gate",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "startup",
+    "books"
+   ],
+   "reads": 101596,
+   "saves": 6625,
+   "cover": "https://static.deepstash.com/book-covers/317343_barbarians_at_the_gate.webp",
+   "subtitle": "The Greed That Killed a Giant"
   },
   {
    "id": "327158",
    "title": "Becoming",
    "author": "Michelle Obama",
    "url": "https://deepstash.com/book/327158/becoming",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 44276,
+   "saves": 3291,
+   "cover": "https://static.deepstash.com/book-covers/327158_cover_1795449916952.jpg",
+   "subtitle": "Find your voice and own your story"
   },
   {
    "id": "311361",
    "title": "Behave",
    "author": "Robert M. Sapolsky",
    "url": "https://deepstash.com/book/311361/behave",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 139593,
+   "saves": 32960,
+   "cover": "https://static.deepstash.com/book-covers/311361_behave.webp",
+   "subtitle": "The hidden biology of human actions"
   },
   {
    "id": "317285",
    "title": "Being Mortal",
    "author": "Atul Gawande",
    "url": "https://deepstash.com/book/317285/being-mortal",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "health",
+    "books"
+   ],
+   "reads": 122203,
+   "saves": 14185,
+   "cover": "https://static.deepstash.com/book-covers/317285_being_mortal.webp",
+   "subtitle": "How to Live Well Until the End"
   },
   {
    "id": "311371",
    "title": "Benjamin Franklin: An American Life",
    "author": "Walter Isaacson",
    "url": "https://deepstash.com/book/311371/benjamin-franklin-an-american-life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 96743,
+   "saves": 13628,
+   "cover": "https://static.deepstash.com/book-covers/311371_benjamin_franklin_an_american_life.webp",
+   "subtitle": "The man who invented the American dream"
   },
   {
    "id": "327476",
    "title": "Beyond Good and Evil",
    "author": "Friedrich Nietzsche",
    "url": "https://deepstash.com/book/327476/beyond-good-and-evil",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 59249,
+   "saves": 7083,
+   "cover": "https://static.deepstash.com/book-covers/327476_cover_1796744453961.png",
+   "subtitle": "Prelude to a Philosophy of the Future"
   },
   {
    "id": "326889",
    "title": "Blood, Sweat, and Pixels",
    "author": "Jason Schreier",
    "url": "https://deepstash.com/book/326889/blood-sweat-and-pixels",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "business",
+    "creativity",
+    "entertainment",
+    "books"
+   ],
+   "reads": 38700,
+   "saves": 3264,
+   "cover": "https://static.deepstash.com/book-covers/326889_cover_1794558287374.jpg",
+   "subtitle": "Creative work lessons from game studios"
   },
   {
    "id": "317269",
    "title": "Born a Crime",
    "author": "Trevor Noah",
    "url": "https://deepstash.com/book/317269/born-a-crime",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 61558,
+   "saves": 3018,
+   "cover": "https://static.deepstash.com/book-covers/317269_born_a_crime.webp",
+   "subtitle": "Growing Up Illegal in South Africa"
   },
   {
    "id": "327310",
    "title": "Boundaries",
    "author": "Dr. Henry Cloud and Dr. John Townsend",
    "url": "https://deepstash.com/book/327310/boundaries",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 78350,
+   "saves": 11784,
+   "cover": "https://static.deepstash.com/book-covers/327310_cover_1796136508908.png",
+   "subtitle": "Know what is yours to carry"
   },
   {
    "id": "317272",
    "title": "Brain Energy",
    "author": "Chris Palmer",
    "url": "https://deepstash.com/book/317272/brain-energy",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 123637,
+   "saves": 21279,
+   "cover": "https://static.deepstash.com/book-covers/317272_brain_energy.webp",
+   "subtitle": "Mental health is a metabolic problem"
   },
   {
    "id": "326677",
    "title": "Brave New World",
    "author": "Aldous Huxley",
    "url": "https://deepstash.com/book/326677/brave-new-world",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "technologyandthefuture",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 74782,
+   "saves": 9925,
+   "cover": "https://static.deepstash.com/book-covers/326677_cover_1793379590606.png",
+   "subtitle": "Comfort as the best argument for a cage"
   },
   {
    "id": "317309",
    "title": "Breath",
    "author": "James Nestor",
    "url": "https://deepstash.com/book/317309/breath",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "health",
+    "books"
+   ],
+   "reads": 139387,
+   "saves": 24711,
+   "cover": "https://static.deepstash.com/book-covers/317309_breath.webp",
+   "subtitle": "Fix Your Health With Every Breath"
   },
   {
    "id": "317291",
    "title": "Build",
    "author": "Tony Fadell",
    "url": "https://deepstash.com/book/317291/build",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "technologyandthefuture",
+    "startup",
+    "books"
+   ],
+   "reads": 87701,
+   "saves": 10878,
+   "cover": "https://static.deepstash.com/book-covers/317291_build.webp",
+   "subtitle": "An Unorthodox Guide to Making Things"
   },
   {
    "id": "22003",
@@ -1608,21 +2023,49 @@
    "title": "Building a StoryBrand",
    "author": "Donald Miller",
    "url": "https://deepstash.com/book/291588/building-a-storybrand",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "marketingandsales",
+    "books"
+   ],
+   "reads": 150281,
+   "saves": 25120,
+   "cover": "https://static.deepstash.com/book-covers/291588_building_a_storybrand.webp",
+   "subtitle": "Make Your Customers Pay Attention"
   },
   {
    "id": "327480",
    "title": "Bullshit Jobs",
    "author": "David Graeber",
    "url": "https://deepstash.com/book/327480/bullshit-jobs",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "economics",
+    "career",
+    "corporateculture",
+    "books"
+   ],
+   "reads": 46728,
+   "saves": 3495,
+   "cover": "https://static.deepstash.com/book-covers/327480_cover_1796748553541.png",
+   "subtitle": "Why so many jobs feel pointless"
   },
   {
    "id": "317275",
    "title": "Burn",
    "author": "Herman Pontzer",
    "url": "https://deepstash.com/book/317275/burn",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 114761,
+   "saves": 15641,
+   "cover": "https://static.deepstash.com/book-covers/317275_burn.webp",
+   "subtitle": "Why You Can't Run Off Fat"
   },
   {
    "id": "516",
@@ -1638,7 +2081,15 @@
    "title": "Can't Hurt Me",
    "author": "David Goggins",
    "url": "https://deepstash.com/book/291607/cant-hurt-me",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 292966,
+   "saves": 54577,
+   "cover": "https://static.deepstash.com/book-covers/291607_cant_hurt_me.webp",
+   "subtitle": "Master your mind and defy the odds"
   },
   {
    "id": "147",
@@ -1654,14 +2105,30 @@
    "title": "Chip War",
    "author": "Chris Miller",
    "url": "https://deepstash.com/book/317332/chip-war",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "technologyandthefuture",
+    "books"
+   ],
+   "reads": 72008,
+   "saves": 7968,
+   "cover": "https://static.deepstash.com/book-covers/317332_chip_war.webp",
+   "subtitle": "The Fight for the World's Brain"
   },
   {
    "id": "324768",
    "title": "Chop Wood, Carry Water",
    "author": "Andrew Taggart",
    "url": "https://deepstash.com/book/324768/chop-wood-carry-water",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 55484,
+   "saves": 8316,
+   "cover": "https://static.deepstash.com/book-covers/324768_cover_1784565146.jpg",
+   "subtitle": "The Yoga of Work"
   },
   {
    "id": "899",
@@ -1695,7 +2162,19 @@
    "title": "Conversation",
    "author": "Vanessa Van Edwards",
    "url": "https://deepstash.com/book/326301/conversation",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "education",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 685511,
+   "saves": 132269,
+   "cover": "https://static.deepstash.com/book-covers/326301_cover_1791460084873.png",
+   "subtitle": "How to Connect with Anyone and Make Every Interaction Count"
   },
   {
    "id": "434",
@@ -1711,7 +2190,18 @@
    "title": "Cosmos",
    "author": "Carl Sagan",
    "url": "https://deepstash.com/book/327522/cosmos",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "history",
+    "scienceandnature",
+    "space",
+    "books"
+   ],
+   "reads": 45431,
+   "saves": 4275,
+   "cover": "https://static.deepstash.com/book-covers/327522_cover_1796846540830.png",
+   "subtitle": "Think clearly in a vast universe"
   },
   {
    "id": "562",
@@ -1736,7 +2226,16 @@
    "title": "Creativity Inc",
    "author": "Ed Catmull",
    "url": "https://deepstash.com/book/317336/creativity-inc",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "startup",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 82862,
+   "saves": 10305,
+   "cover": "https://static.deepstash.com/book-covers/317336_creativity_inc.webp",
+   "subtitle": "Unlocking your team's best work"
   },
   {
    "id": "2460",
@@ -1752,7 +2251,17 @@
    "title": "Crime and Punishment",
    "author": "Fyodor Dostoevsky",
    "url": "https://deepstash.com/book/326802/crime-and-punishment",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 52396,
+   "saves": 10330,
+   "cover": "https://static.deepstash.com/book-covers/326802_cover_1794063354072.png",
+   "subtitle": "Guilt, Pride and the Way Back"
   },
   {
    "id": "29093",
@@ -1922,21 +2431,54 @@
    "title": "Crucial Conversations: Tools for Talking When Stakes are High",
    "author": "Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler",
    "url": "https://deepstash.com/book/327242/crucial-conversations-tools-for-talking-when-stakes-are-high",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "teamwork",
+    "books"
+   ],
+   "reads": 62709,
+   "saves": 10261,
+   "cover": "https://static.deepstash.com/book-covers/327242_cover_1795775121967.jpg",
+   "subtitle": "Speak honestly without starting a fight"
   },
   {
    "id": "326412",
    "title": "Danse Macabre",
    "author": "Stephen King",
    "url": "https://deepstash.com/book/326412/danse-macabre",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "movies",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 56731,
+   "saves": 8503,
+   "cover": "https://static.deepstash.com/book-covers/326412_cover_1792152586574.png",
+   "subtitle": "What Our Monsters Reveal About Us"
   },
   {
    "id": "327536",
    "title": "Dare to Lead",
    "author": "Brené Brown",
    "url": "https://deepstash.com/book/327536/dare-to-lead",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 34890,
+   "saves": 4469,
+   "cover": "https://static.deepstash.com/book-covers/327536_cover_1796904106943.png",
+   "subtitle": "Courage for hard conversations"
   },
   {
    "id": "845",
@@ -1952,7 +2494,16 @@
    "title": "Daring Greatly",
    "author": "Brené Brown",
    "url": "https://deepstash.com/book/317330/daring-greatly",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 141661,
+   "saves": 24761,
+   "cover": "https://static.deepstash.com/book-covers/317330_daring_greatly.webp",
+   "subtitle": "Courage Starts When You Show Up"
   },
   {
    "id": "483",
@@ -1978,7 +2529,19 @@
    "title": "Deep Work",
    "author": "Cal Newport",
    "url": "https://deepstash.com/book/325920/deep-work",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "career",
+    "personaldevelopment",
+    "habits",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 111474,
+   "saves": 31411,
+   "cover": "https://static.deepstash.com/book-covers/325920_cover_1789055730130.jpg",
+   "subtitle": "Focus deeply and produce your best work"
   },
   {
    "id": "5590",
@@ -1994,7 +2557,16 @@
    "title": "Die With Zero",
    "author": "Bill Perkins",
    "url": "https://deepstash.com/book/311327/die-with-zero",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 105247,
+   "saves": 14588,
+   "cover": "https://static.deepstash.com/book-covers/311327_die_with_zero.webp",
+   "subtitle": "Stop saving and start living your life"
   },
   {
    "id": "1079",
@@ -2012,7 +2584,16 @@
    "title": "Digital Minimalism",
    "author": "Cal Newport",
    "url": "https://deepstash.com/book/311330/digital-minimalism",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "technologyandthefuture",
+    "books"
+   ],
+   "reads": 123673,
+   "saves": 23731,
+   "cover": "https://static.deepstash.com/book-covers/311330_digital_minimalism.webp",
+   "subtitle": "Take back your time from your screen"
   },
   {
    "id": "458",
@@ -2029,7 +2610,16 @@
    "title": "Do It Today",
    "author": "Darius Foroux",
    "url": "https://deepstash.com/book/317301/do-it-today",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 253694,
+   "saves": 59392,
+   "cover": "https://static.deepstash.com/book-covers/317301_do_it_today.webp",
+   "subtitle": "Overcome Procrastination and Work Smarter"
   },
   {
    "id": "4131",
@@ -2045,35 +2635,86 @@
    "title": "Dopamine Detox",
    "author": "Thibaut Meurisse",
    "url": "https://deepstash.com/book/317248/dopamine-detox",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "habits",
+    "books"
+   ],
+   "reads": 834419,
+   "saves": 139266,
+   "cover": "https://static.deepstash.com/book-covers/317248_dopamine_detox.webp",
+   "subtitle": "Reset your brain for hard work"
   },
   {
    "id": "317310",
    "title": "Dopamine Nation",
    "author": "Anna Lembke",
    "url": "https://deepstash.com/book/317310/dopamine-nation",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 170239,
+   "saves": 37100,
+   "cover": "https://static.deepstash.com/book-covers/317310_dopamine_nation.webp",
+   "subtitle": "Why We Can't Stop Wanting More"
   },
   {
    "id": "326333",
    "title": "Dracula",
    "author": "Bram Stoker",
    "url": "https://deepstash.com/book/326333/dracula",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 57333,
+   "saves": 7062,
+   "cover": "https://static.deepstash.com/book-covers/326333_cover_1791720923451.jpg",
+   "subtitle": "What Makes a Life Worth Living?"
   },
   {
    "id": "327335",
    "title": "Drive",
    "author": "Daniel H. Pink",
    "url": "https://deepstash.com/book/327335/drive",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 67818,
+   "saves": 6597,
+   "cover": "https://static.deepstash.com/book-covers/327335_cover_1796223015455.jpg",
+   "subtitle": "The truth about what motivates us"
   },
   {
    "id": "327181",
    "title": "Driven to Distraction",
    "author": "Edward M. Hallowell, John J. Ratey",
    "url": "https://deepstash.com/book/327181/driven-to-distraction",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "habits",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 37237,
+   "saves": 3485,
+   "cover": "https://static.deepstash.com/book-covers/327181_cover_1795545807398.jpg",
+   "subtitle": "Recognizing and Coping with Attention Deficit Disorder"
   },
   {
    "id": "11047",
@@ -2090,35 +2731,86 @@
    "title": "Eat That Frog!",
    "author": "Brian Tracy",
    "url": "https://deepstash.com/book/326749/eat-that-frog",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "habits",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 80314,
+   "saves": 14752,
+   "cover": "https://static.deepstash.com/book-covers/326749_cover_1793808729652.jpg",
+   "subtitle": "Beat procrastination and get more done"
   },
   {
    "id": "327175",
    "title": "Eat, Pray, Love",
    "author": "Elizabeth Gilbert",
    "url": "https://deepstash.com/book/327175/eat-pray-love",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 29751,
+   "saves": 1277,
+   "cover": "https://static.deepstash.com/book-covers/327175_cover_1795531102766.jpg",
+   "subtitle": "Rebuild a life that fits you"
   },
   {
    "id": "327196",
    "title": "Educated",
    "author": "Tara Westover",
    "url": "https://deepstash.com/book/327196/educated",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "education",
+    "books"
+   ],
+   "reads": 35203,
+   "saves": 1522,
+   "cover": "https://static.deepstash.com/book-covers/327196_cover_1795608189478.png",
+   "subtitle": "What it takes to think for yourself"
   },
   {
    "id": "326854",
    "title": "Ego Is the Enemy",
    "author": "Ryan Holiday",
    "url": "https://deepstash.com/book/326854/ego-is-the-enemy",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "career",
+    "personaldevelopment",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 164125,
+   "saves": 35657,
+   "cover": "https://static.deepstash.com/book-covers/326854_cover_1794319868148.jpg",
+   "subtitle": "Keep ego in check at every stage"
   },
   {
    "id": "317283",
    "title": "Elon Musk",
    "author": "Walter Isaacson",
    "url": "https://deepstash.com/book/317283/elon-musk",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 92078,
+   "saves": 10150,
+   "cover": "https://static.deepstash.com/book-covers/317283_elon_musk.webp",
+   "subtitle": "How he breaks every rule"
   },
   {
    "id": "2069",
@@ -2135,7 +2827,16 @@
    "title": "Emotional Intelligence",
    "author": "Daniel Goleman",
    "url": "https://deepstash.com/book/317251/emotional-intelligence",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 499678,
+   "saves": 137852,
+   "cover": "https://static.deepstash.com/book-covers/317251_emotional_intelligence.webp",
+   "subtitle": "Why EQ Matters More Than IQ"
   },
   {
    "id": "374",
@@ -2152,7 +2853,15 @@
    "title": "Empire of the Summer Moon",
    "author": "S.C. Gwynne",
    "url": "https://deepstash.com/book/317250/empire-of-the-summer-moon",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 87083,
+   "saves": 7217,
+   "cover": "https://static.deepstash.com/book-covers/317250_empire_of_the_summer_moon.webp",
+   "subtitle": "Rise and Fall of the Comanches"
   },
   {
    "id": "13506",
@@ -2168,21 +2877,50 @@
    "title": "Endurance",
    "author": "Alfred Lansing",
    "url": "https://deepstash.com/book/311353/endurance",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 75670,
+   "saves": 10769,
+   "cover": "https://static.deepstash.com/book-covers/311353_endurance.webp",
+   "subtitle": "Survive the frozen impossible"
   },
   {
    "id": "326668",
    "title": "Essays and Aphorisms",
    "author": "Arthur Schopenhauer",
    "url": "https://deepstash.com/book/326668/essays-and-aphorisms",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 46383,
+   "saves": 5473,
+   "cover": "https://static.deepstash.com/book-covers/326668_cover_1793359592297.jpg",
+   "subtitle": "Bad news on life, good advice for living"
   },
   {
    "id": "311357",
    "title": "Essentialism",
    "author": "Greg McKeown",
    "url": "https://deepstash.com/book/311357/essentialism",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 138682,
+   "saves": 31860,
+   "cover": "https://static.deepstash.com/book-covers/311357_essentialism.webp",
+   "subtitle": "Master the art of doing less"
   },
   {
    "id": "825",
@@ -2198,14 +2936,33 @@
    "title": "Eve",
    "author": "Cat Bohannon",
    "url": "https://deepstash.com/book/311342/eve",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 104394,
+   "saves": 12682,
+   "cover": "https://static.deepstash.com/book-covers/311342_eve.webp",
+   "subtitle": "The untold story of female biology"
   },
   {
    "id": "327205",
    "title": "Extreme Ownership",
    "author": "Jocko Willink and Leif Babin",
    "url": "https://deepstash.com/book/327205/extreme-ownership",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "teamwork",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 61607,
+   "saves": 8204,
+   "cover": "https://static.deepstash.com/book-covers/327205_cover_1795625115922.png",
+   "subtitle": "Battlefield lessons for everyday leaders"
   },
   {
    "id": "512",
@@ -2221,7 +2978,16 @@
    "title": "Factfulness",
    "author": "Hans Rosling",
    "url": "https://deepstash.com/book/317256/factfulness",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 124689,
+   "saves": 18337,
+   "cover": "https://static.deepstash.com/book-covers/317256_factfulness.webp",
+   "subtitle": "Why The World Is Better Than You Think"
   },
   {
    "id": "317279",
@@ -2374,7 +3140,16 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 139308,
+   "saves": 28505,
+   "cover": "https://static.deepstash.com/site/hardcoded-books/failing_forwardjohn_c_maxwell_cover_v1_s0_f0.webp",
+   "subtitle": "Turn Your Setbacks into Comebacks"
   },
   {
    "id": "3363",
@@ -2399,28 +3174,66 @@
    "title": "Feline Philosophy Cats and the Meaning of Life",
    "author": "John Gray",
    "url": "https://deepstash.com/book/326811/feline-philosophy-cats-and-the-meaning-of-life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 44450,
+   "saves": 5297,
+   "cover": "https://static.deepstash.com/book-covers/326811_cover_1794083863971.png",
+   "subtitle": "What cats teach about living lighter"
   },
   {
    "id": "311354",
    "title": "Finite and Infinite Games",
    "author": "James Carse",
    "url": "https://deepstash.com/book/311354/finite-and-infinite-games",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 88823,
+   "saves": 16093,
+   "cover": "https://static.deepstash.com/book-covers/311354_finite_and_infinite_games.webp",
+   "subtitle": "Stop playing to win - play to play"
   },
   {
    "id": "312397",
    "title": "Flow",
    "author": "Mihaly Csikszentmihalyi",
    "url": "https://deepstash.com/book/312397/flow",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "psychology",
+    "books"
+   ],
+   "reads": 208567,
+   "saves": 48626,
+   "cover": "https://static.deepstash.com/book-covers/312397_flow.webp",
+   "subtitle": "The secret to peak human experience"
   },
   {
    "id": "327195",
    "title": "Four Thousand Weeks",
    "author": "Oliver Burkeman",
    "url": "https://deepstash.com/book/327195/four-thousand-weeks",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "philosophy",
+    "personaldevelopment",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 55220,
+   "saves": 5679,
+   "cover": "https://static.deepstash.com/book-covers/327195_cover_1795607777207.png",
+   "subtitle": "Time Management for Mortals"
   },
   {
    "id": "1264",
@@ -2436,91 +3249,217 @@
    "title": "Frankenstein",
    "author": "Mary Shelley",
    "url": "https://deepstash.com/book/326571/frankenstein",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 55702,
+   "saves": 6257,
+   "cover": "https://static.deepstash.com/book-covers/326571_cover_1792764069855.png",
+   "subtitle": "Lessons on ambition, blame and belonging"
   },
   {
    "id": "327368",
    "title": "Freakonomics",
    "author": "Steven D. Levitt & Stephen J. Dubner",
    "url": "https://deepstash.com/book/327368/freakonomics",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "economics",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 50099,
+   "saves": 4044,
+   "cover": "https://static.deepstash.com/book-covers/327368_cover_1796309398318.png",
+   "subtitle": "Hearts, Coins and Hidden Rewards"
   },
   {
    "id": "326746",
    "title": "Friends, Lovers, and the Big Terrible Thing",
    "author": "Matthew Perry",
    "url": "https://deepstash.com/book/326746/friends-lovers-and-the-big-terrible-thing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 28052,
+   "saves": 2982,
+   "cover": "https://static.deepstash.com/book-covers/326746_cover_1793798681035.png",
+   "subtitle": "Six ideas on fame, pain and getting help"
   },
   {
    "id": "311350",
    "title": "Genghis Khan and the Modern World",
    "author": "Jack Weatherford",
    "url": "https://deepstash.com/book/311350/genghis-khan-and-the-modern-world",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 126019,
+   "saves": 28533,
+   "cover": "https://static.deepstash.com/book-covers/311350_genghis_khan_and_the_modern_world.webp",
+   "subtitle": "The slave who built a global empire"
   },
   {
    "id": "317328",
    "title": "Getting Things Done",
    "author": "David Allen",
    "url": "https://deepstash.com/book/317328/getting-things-done",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 106564,
+   "saves": 23773,
+   "cover": "https://static.deepstash.com/book-covers/317328_getting_things_done.webp",
+   "subtitle": "Clear Your Head and Focus"
   },
   {
    "id": "327584",
    "title": "Getting to Yes",
    "author": "Roger Fisher, William Ury and Bruce Patton",
    "url": "https://deepstash.com/book/327584/getting-to-yes",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "problemsolving",
+    "communication",
+    "books"
+   ],
+   "reads": 50644,
+   "saves": 1241,
+   "cover": "https://static.deepstash.com/book-covers/327584_cover_1797086697339.png",
+   "subtitle": "Negotiating Agreement Without Giving In"
   },
   {
    "id": "327365",
    "title": "Girl, Interrupted",
    "author": "Susanna Kaysen",
    "url": "https://deepstash.com/book/327365/girl-interrupted",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "mentalhealth",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 27416,
+   "saves": 1124,
+   "cover": "https://static.deepstash.com/book-covers/327365_cover_1796301498891.png",
+   "subtitle": "A way to look back at a hard stretch"
   },
   {
    "id": "327388",
    "title": "Girlhood",
    "author": "Maggie Dent",
    "url": "https://deepstash.com/book/327388/girlhood",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "parenting",
+    "books"
+   ],
+   "reads": 27895,
+   "saves": 798,
+   "cover": "https://static.deepstash.com/book-covers/327388_cover_1796389260726.png",
+   "subtitle": "Raise a girl who keeps her voice"
   },
   {
    "id": "317306",
    "title": "Glucose Revolution",
    "author": "Jessie Inchauspé",
    "url": "https://deepstash.com/book/317306/glucose-revolution",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "books"
+   ],
+   "reads": 115773,
+   "saves": 20150,
+   "cover": "https://static.deepstash.com/book-covers/317306_glucose_revolution.webp",
+   "subtitle": "Stop cravings and reclaim energy"
   },
   {
    "id": "327202",
    "title": "God Is Not Great",
    "author": "Christopher Hitchens",
    "url": "https://deepstash.com/book/327202/god-is-not-great",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "religionandspirituality",
+    "books"
+   ],
+   "reads": 49479,
+   "saves": 2917,
+   "cover": "https://static.deepstash.com/book-covers/327202_cover_1795614975581.png",
+   "subtitle": "Think clearly about big claims"
   },
   {
    "id": "327501",
    "title": "Good Inside",
    "author": "Becky Kennedy",
    "url": "https://deepstash.com/book/327501/good-inside",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "parenting",
+    "communication",
+    "books"
+   ],
+   "reads": 29486,
+   "saves": 1237,
+   "cover": "https://static.deepstash.com/book-covers/327501_cover_1796808939239.png",
+   "subtitle": "Become the Parent You Want to Be"
   },
   {
    "id": "327087",
    "title": "Good to Great",
    "author": "Jim Collins",
    "url": "https://deepstash.com/book/327087/good-to-great",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "strategy",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 54274,
+   "saves": 8102,
+   "cover": "https://static.deepstash.com/book-covers/327087_cover_1795094294830.png",
+   "subtitle": "Why Some Companies Make the Leap and Others Don't"
   },
   {
    "id": "317314",
    "title": "Greenlights",
    "author": "Matthew McConaughey",
    "url": "https://deepstash.com/book/317314/greenlights",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 112838,
+   "saves": 17521,
+   "cover": "https://static.deepstash.com/book-covers/317314_cover_1785942674.jpg",
+   "subtitle": "Catch More Greenlights in Life"
   },
   {
    "id": "315",
@@ -2536,14 +3475,31 @@
    "title": "Guns Germs and Steel",
    "author": "Jared Diamond",
    "url": "https://deepstash.com/book/317331/guns-germs-and-steel",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 128199,
+   "saves": 17506,
+   "cover": "https://static.deepstash.com/book-covers/317331_guns_germs_and_steel.webp",
+   "subtitle": "Why Geography Rules the World"
   },
   {
    "id": "317274",
    "title": "Gut",
    "author": "Giulia Enders",
    "url": "https://deepstash.com/book/317274/gut",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 115651,
+   "saves": 24649,
+   "cover": "https://static.deepstash.com/book-covers/317274_gut.webp",
+   "subtitle": "The Secret Ruler of Your Body"
   },
   {
    "id": "274",
@@ -2560,7 +3516,16 @@
    "title": "High Output Management",
    "author": "Andrew S. Grove",
    "url": "https://deepstash.com/book/311368/high-output-management",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 117298,
+   "saves": 21757,
+   "cover": "https://static.deepstash.com/book-covers/311368_high_output_management.webp",
+   "subtitle": "The real mechanics of a great boss"
   },
   {
    "id": "1007",
@@ -2578,7 +3543,16 @@
    "title": "Hooked",
    "author": "Nir Eyal",
    "url": "https://deepstash.com/book/317311/hooked",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "startup",
+    "books"
+   ],
+   "reads": 93703,
+   "saves": 14001,
+   "cover": "https://static.deepstash.com/book-covers/317311_hooked.webp",
+   "subtitle": "Building Products People Can't Put Down"
   },
   {
    "id": "496",
@@ -2613,21 +3587,51 @@
    "title": "How Music Works",
    "author": "David Byrne",
    "url": "https://deepstash.com/book/311343/how-music-works",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "artsandculture",
+    "books"
+   ],
+   "reads": 119180,
+   "saves": 14915,
+   "cover": "https://static.deepstash.com/book-covers/311343_how_music_works.webp",
+   "subtitle": "The hidden architecture of sound"
   },
   {
    "id": "327391",
    "title": "How Not to Die",
    "author": "Michael Grefer",
    "url": "https://deepstash.com/book/327391/how-not-to-die",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "food",
+    "health",
+    "scienceandnature",
+    "longevity",
+    "books"
+   ],
+   "reads": 78292,
+   "saves": 7956,
+   "cover": "https://static.deepstash.com/book-covers/327391_cover_1796392582106.png",
+   "subtitle": "Discover the Foods Scientifically Proven to Prevent and Reverse Disease"
   },
   {
    "id": "326897",
    "title": "How to Argue With a Racist: History, Science, Race and Reality",
    "author": "Adam Rutherford",
    "url": "https://deepstash.com/book/326897/how-to-argue-with-a-racist-history-science-race-and-reality",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "politics",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 36815,
+   "saves": 4276,
+   "cover": "https://static.deepstash.com/book-covers/326897_cover_1794581738499.png",
+   "subtitle": "Use real science to answer race myths"
   },
   {
    "id": "279",
@@ -2644,14 +3648,33 @@
    "title": "How to Be a Stoic",
    "author": "Massimo Pigliucci",
    "url": "https://deepstash.com/book/317264/how-to-be-a-stoic",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 257122,
+   "saves": 54878,
+   "cover": "https://static.deepstash.com/book-covers/317264_cover_1786463639.jpg",
+   "subtitle": "Master what you can, release the rest"
   },
   {
    "id": "326805",
    "title": "How to Be an Epicurean: The Ancient Art of Living Well",
    "author": "Catherine Wilson",
    "url": "https://deepstash.com/book/326805/how-to-be-an-epicurean-the-ancient-art-of-living-well",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 51734,
+   "saves": 5513,
+   "cover": "https://static.deepstash.com/book-covers/326805_cover_1794065458077.jpg",
+   "subtitle": "Enjoy more, fear less, live well"
   },
   {
    "id": "2338",
@@ -2694,7 +3717,16 @@
    "title": "How to Fail at Almost Everything",
    "author": "Scott Adams",
    "url": "https://deepstash.com/book/317244/how-to-fail-at-almost-everything",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 104780,
+   "saves": 20821,
+   "cover": "https://static.deepstash.com/book-covers/317244_how_to_fail_at_almost_everything.webp",
+   "subtitle": "Build Systems That Generate Luck"
   },
   {
    "id": "529",
@@ -2757,35 +3789,86 @@
    "title": "How to Stop Worrying and Start Living",
    "author": "Dale Carnegie",
    "url": "https://deepstash.com/book/327406/how-to-stop-worrying-and-start-living",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mindfulness",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 105128,
+   "saves": 14706,
+   "cover": "https://static.deepstash.com/book-covers/327406_cover_1796469597935.jpg",
+   "subtitle": "Tested ways to calm a worried mind"
   },
   {
    "id": "327111",
    "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
    "author": "Adele Faber & Elaine Mazlish",
    "url": "https://deepstash.com/book/327111/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "parenting",
+    "communication",
+    "books"
+   ],
+   "reads": 84972,
+   "saves": 19214,
+   "cover": "https://static.deepstash.com/book-covers/327111_cover_1795200610365.png",
+   "subtitle": "Talk with kids in ways that work"
   },
   {
    "id": "326622",
    "title": "How to Talk to Anyone",
    "author": "Leil Lowndes",
    "url": "https://deepstash.com/book/326622/how-to-talk-to-anyone",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 206018,
+   "saves": 38831,
+   "cover": "https://static.deepstash.com/book-covers/326622_cover_1793091650827.png",
+   "subtitle": "Small moves that make people feel seen"
   },
   {
    "id": "326323",
    "title": "How to Win Friends and Influence People",
    "author": "Dale Carnegie",
    "url": "https://deepstash.com/book/326323/how-to-win-friends-and-influence-people",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 416693,
+   "saves": 97561,
+   "cover": "https://static.deepstash.com/book-covers/326323_cover_1791566588110.jpg",
+   "subtitle": "Timeless rules for dealing with people"
   },
   {
    "id": "311372",
    "title": "Humankind",
    "author": "Rutger Bregman",
    "url": "https://deepstash.com/book/311372/humankind",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "books"
+   ],
+   "reads": 111019,
+   "saves": 15055,
+   "cover": "https://static.deepstash.com/book-covers/311372_humankind.webp",
+   "subtitle": "A radical new view of human nature"
   },
   {
    "id": "747",
@@ -2801,35 +3884,81 @@
    "title": "I Am Malala",
    "author": "Malala Yousafzai with Christina Lamb",
    "url": "https://deepstash.com/book/327392/i-am-malala",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "motivationandinspiration",
+    "education",
+    "books"
+   ],
+   "reads": 42498,
+   "saves": 1040,
+   "cover": "https://static.deepstash.com/book-covers/327392_cover_1796395478108.png",
+   "subtitle": "The girl who stood up for education"
   },
   {
    "id": "317273",
    "title": "I Contain Multitudes",
    "author": "Ed Yong",
    "url": "https://deepstash.com/book/317273/i-contain-multitudes",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 114785,
+   "saves": 15187,
+   "cover": "https://static.deepstash.com/book-covers/317273_i_contain_multitudes.webp",
+   "subtitle": "The Microbes That Run Our Lives"
   },
   {
    "id": "311329",
    "title": "I Will Teach You To Be Rich",
    "author": "Ramit Sethi",
    "url": "https://deepstash.com/book/311329/i-will-teach-you-to-be-rich",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 133910,
+   "saves": 20334,
+   "cover": "https://static.deepstash.com/book-covers/311329_i_will_teach_you_to_be_rich.webp",
+   "subtitle": "Master your money without the guilt"
   },
   {
    "id": "326860",
    "title": "I'm Glad My Mom Died",
    "author": "Jennette McCurdy",
    "url": "https://deepstash.com/book/326860/im-glad-my-mom-died",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "parenting",
+    "mentalhealth",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 26389,
+   "saves": 2858,
+   "cover": "https://static.deepstash.com/book-covers/326860_cover_1794413732288.jpg",
+   "subtitle": "Find your voice beyond a parent's shadow"
   },
   {
    "id": "317263",
    "title": "Ikigai",
    "author": "Héctor García",
    "url": "https://deepstash.com/book/317263/ikigai",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 188200,
+   "saves": 45035,
+   "cover": "https://static.deepstash.com/book-covers/321545_ikigai_updated.webp",
+   "subtitle": "Find Your Reason to Wake Up"
   },
   {
    "id": "32",
@@ -2846,7 +3975,17 @@
    "title": "In a Sunburned Country",
    "author": "Bill Bryson",
    "url": "https://deepstash.com/book/327244/in-a-sunburned-country",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "travel",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 32864,
+   "saves": 711,
+   "cover": "https://static.deepstash.com/book-covers/327244_cover_1795778510532.png",
+   "subtitle": "A country the world keeps overlooking"
   },
   {
    "id": "306",
@@ -2882,14 +4021,36 @@
    "title": "Incorruptible",
    "author": "Eric Ries",
    "url": "https://deepstash.com/book/326656/incorruptible",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "strategy",
+    "entrepreneurship",
+    "business",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 100839,
+   "saves": 20395,
+   "cover": "https://static.deepstash.com/book-covers/326656_cover_1793301131751.png",
+   "subtitle": "Build a company that keeps its promises"
   },
   {
    "id": "327068",
    "title": "Influence",
    "author": "Robert B. Cialdini",
    "url": "https://deepstash.com/book/327068/influence",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "marketingandsales",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 59306,
+   "saves": 10626,
+   "cover": "https://static.deepstash.com/book-covers/327068_cover_1795033231434.jpg",
+   "subtitle": "The Psychology of Persuasion"
   },
   {
    "id": "351",
@@ -2907,14 +4068,33 @@
    "title": "Into the Wild",
    "author": "Jon Krakauer",
    "url": "https://deepstash.com/book/327246/into-the-wild",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 43764,
+   "saves": 2671,
+   "cover": "https://static.deepstash.com/book-covers/327246_cover_1795782530847.png",
+   "subtitle": "Taking your wounds to the wilderness"
   },
   {
    "id": "317341",
    "title": "Into Thin Air",
    "author": "Jon Krakauer",
    "url": "https://deepstash.com/book/317341/into-thin-air",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 66345,
+   "saves": 3513,
+   "cover": "https://static.deepstash.com/book-covers/317341_into_thin_air.webp",
+   "subtitle": "The true story of death on Everest"
   },
   {
    "id": "1663",
@@ -2941,7 +4121,18 @@
    "title": "Jacked: The Outlaw Story of Grand Theft Auto",
    "author": "David Kushner",
    "url": "https://deepstash.com/book/326894/jacked-the-outlaw-story-of-grand-theft-auto",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "technologyandthefuture",
+    "business",
+    "entertainment",
+    "books"
+   ],
+   "reads": 68196,
+   "saves": 6707,
+   "cover": "https://static.deepstash.com/book-covers/326894_cover_1794582325092.png",
+   "subtitle": "Lessons in risk, backlash and control"
   },
   {
    "id": "2332",
@@ -2958,21 +4149,49 @@
    "title": "Justice",
    "author": "Michael Sandel",
    "url": "https://deepstash.com/book/317295/justice",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 125931,
+   "saves": 18504,
+   "cover": "https://static.deepstash.com/book-covers/317295_justice.webp",
+   "subtitle": "How to Decide What Is Fair"
   },
   {
    "id": "327535",
    "title": "Killers of the Flower Moon",
    "author": "David Grann",
    "url": "https://deepstash.com/book/327535/killers-of-the-flower-moon",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 30559,
+   "saves": 1930,
+   "cover": "https://static.deepstash.com/book-covers/327535_cover_1796897207314.png",
+   "subtitle": "Think like an investigator"
   },
   {
    "id": "326744",
    "title": "Kitchen Confidential",
    "author": "Anthony Bourdain",
    "url": "https://deepstash.com/book/326744/kitchen-confidential",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "food",
+    "career",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 47564,
+   "saves": 2883,
+   "cover": "https://static.deepstash.com/book-covers/326744_cover_1793793178329.jpg",
+   "subtitle": "Adventures in the Culinary Underbelly"
   },
   {
    "id": "1686",
@@ -2988,7 +4207,15 @@
    "title": "Leaders Eat Last",
    "author": "Simon Sinek",
    "url": "https://deepstash.com/book/291620/leaders-eat-last",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 184290,
+   "saves": 50471,
+   "cover": "https://static.deepstash.com/book-covers/291620_leaders_eat_last.webp",
+   "subtitle": "Build teams that trust you"
   },
   {
    "id": "883",
@@ -3005,49 +4232,122 @@
    "title": "Lean In",
    "author": "Sheryl Sandberg",
    "url": "https://deepstash.com/book/327422/lean-in",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "career",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "entrepreneurship",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 43558,
+   "saves": 1954,
+   "cover": "https://static.deepstash.com/book-covers/327422_cover_1796568111916.png",
+   "subtitle": "Women, Work, and the Will to Lead"
   },
   {
    "id": "325856",
    "title": "Lean Marketing",
    "author": "Allan Dib",
    "url": "https://deepstash.com/book/325856/lean-marketing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "marketingandsales",
+    "strategy",
+    "entrepreneurship",
+    "business",
+    "product",
+    "books"
+   ],
+   "reads": 73766,
+   "saves": 15857,
+   "cover": "https://static.deepstash.com/book-covers/325856_cover_1788797985483.png",
+   "subtitle": "More leads, more profit, less marketing"
   },
   {
    "id": "327200",
    "title": "Letter to My Daughter",
    "author": "Maya Angelou",
    "url": "https://deepstash.com/book/327200/letter-to-my-daughter",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 39630,
+   "saves": 1538,
+   "cover": "https://static.deepstash.com/book-covers/327200_cover_1795611734888.png",
+   "subtitle": "Wisdom for living with dignity and voice"
   },
   {
    "id": "311369",
    "title": "Letters from a Stoic",
    "author": "Lucius Annaeus Seneca",
    "url": "https://deepstash.com/book/311369/letters-from-a-stoic",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 183284,
+   "saves": 38981,
+   "cover": "https://static.deepstash.com/book-covers/311369_letters_from_a_stoic.webp",
+   "subtitle": "Ancient wisdom for modern chaos"
   },
   {
    "id": "327031",
    "title": "Leviathan",
    "author": "Thomas Hobbes",
    "url": "https://deepstash.com/book/327031/leviathan",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "politics",
+    "books"
+   ],
+   "reads": 60960,
+   "saves": 6920,
+   "cover": "https://static.deepstash.com/book-covers/327031_cover_1794915850978.jpg",
+   "subtitle": "Fear, Pride and the Deals We Live By"
   },
   {
    "id": "327361",
    "title": "Life",
    "author": "Keith Richards",
    "url": "https://deepstash.com/book/327361/life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "motivationandinspiration",
+    "music",
+    "creativity",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 32215,
+   "saves": 1058,
+   "cover": "https://static.deepstash.com/book-covers/327361_cover_1796295104870.png",
+   "subtitle": "Lessons from a life in rock and roll"
   },
   {
    "id": "327037",
    "title": "Lifespan",
    "author": "David A. Sinclair, with Matthew D. LaPlante",
    "url": "https://deepstash.com/book/327037/lifespan",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "longevity",
+    "books"
+   ],
+   "reads": 40278,
+   "saves": 3206,
+   "cover": "https://static.deepstash.com/book-covers/327037_cover_1794919948346.png",
+   "subtitle": "Slow aging, plan for a longer life"
   },
   {
    "id": "291593",
@@ -3207,14 +4507,33 @@
    "title": "Loonshots",
    "author": "Safi Bahcall",
    "url": "https://deepstash.com/book/317296/loonshots",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "startup",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 115755,
+   "saves": 13197,
+   "cover": "https://static.deepstash.com/book-covers/317296_loonshots.webp",
+   "subtitle": "How crazy ideas win wars"
   },
   {
    "id": "326893",
    "title": "Lord of the Flies",
    "author": "William Golding",
    "url": "https://deepstash.com/book/326893/lord-of-the-flies",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "politics",
+    "books"
+   ],
+   "reads": 37033,
+   "saves": 2841,
+   "cover": "https://static.deepstash.com/book-covers/326893_cover_1794563203321.png",
+   "subtitle": "How order breaks and what holds it"
   },
   {
    "id": "647",
@@ -3230,28 +4549,66 @@
    "title": "Made to Stick",
    "author": "Chip & Dan Heath",
    "url": "https://deepstash.com/book/317318/made-to-stick",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "marketingandsales",
+    "communication",
+    "books"
+   ],
+   "reads": 63398,
+   "saves": 10649,
+   "cover": "https://static.deepstash.com/book-covers/317318_made_to_stick.webp",
+   "subtitle": "Why Some Ideas Survive and Others Die"
   },
   {
    "id": "326105",
    "title": "Make It Stick",
    "author": "Peter Brown, Henry Roediger & Mark McDaniel",
    "url": "https://deepstash.com/book/326105/make-it-stick",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "education",
+    "books"
+   ],
+   "reads": 154497,
+   "saves": 61755,
+   "cover": "https://static.deepstash.com/book-covers/326105_cover_1790009025830.jpg",
+   "subtitle": "Learn in ways that actually last"
   },
   {
    "id": "327566",
    "title": "Make Your Bed",
    "author": "William H. McRaven",
    "url": "https://deepstash.com/book/327566/make-your-bed",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "habits",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 74387,
+   "saves": 9134,
+   "cover": "https://static.deepstash.com/book-covers/327566_cover_1797007332733.jpg",
+   "subtitle": "Little Things That Can Change Your Life"
   },
   {
    "id": "291579",
    "title": "Man's Search for Meaning",
    "author": "Viktor Frankl",
    "url": "https://deepstash.com/book/291579/mans-search-for-meaning",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 242207,
+   "saves": 61788,
+   "cover": "https://static.deepstash.com/book-covers/291579_mans_search_for_meaning.webp",
+   "subtitle": "Find your purpose to survive anything"
   },
   {
    "id": "2070",
@@ -3267,7 +4624,19 @@
    "title": "Masters of Doom",
    "author": "David Kushner",
    "url": "https://deepstash.com/book/325707/masters-of-doom",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "business",
+    "startup",
+    "entertainment",
+    "softwareengineering",
+    "books"
+   ],
+   "reads": 54316,
+   "saves": 8210,
+   "cover": "https://static.deepstash.com/book-covers/325707_cover.jpg",
+   "subtitle": "The Rivalry That Built Modern Gaming"
   },
   {
    "id": "4189",
@@ -3283,21 +4652,51 @@
    "title": "Mating in Captivity",
    "author": "Esther Perel",
    "url": "https://deepstash.com/book/317308/mating-in-captivity",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 142779,
+   "saves": 23094,
+   "cover": "https://static.deepstash.com/book-covers/317308_mating_in_captivity.webp",
+   "subtitle": "Why domestic bliss kills desire"
   },
   {
    "id": "327568",
    "title": "Maybe You Should Talk to Someone",
    "author": "Lori Gottlieb",
    "url": "https://deepstash.com/book/327568/maybe-you-should-talk-to-someone",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 29597,
+   "saves": 950,
+   "cover": "https://static.deepstash.com/book-covers/327568_cover_1797008802688.png",
+   "subtitle": "See the patterns that keep you stuck"
   },
   {
    "id": "327507",
    "title": "Me Talk Pretty One Day",
    "author": "David Sedaris",
    "url": "https://deepstash.com/book/327507/me-talk-pretty-one-day",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "communication",
+    "books"
+   ],
+   "reads": 40874,
+   "saves": 3430,
+   "cover": "https://static.deepstash.com/book-covers/327507_cover_1796822760856.png",
+   "subtitle": "Laugh at the shame that holds you back"
   },
   {
    "id": "2132",
@@ -3313,7 +4712,15 @@
    "title": "Meditations",
    "author": "Marcus Aurelius",
    "url": "https://deepstash.com/book/291609/meditations",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 829344,
+   "saves": 190038,
+   "cover": "https://static.deepstash.com/book-covers/291609_meditations.webp",
+   "subtitle": "The emperor's guide to a calm mind"
   },
   {
    "id": "109",
@@ -3329,28 +4736,64 @@
    "title": "Mere Christianity",
    "author": "C. S. Lewis",
    "url": "https://deepstash.com/book/327159/mere-christianity",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "religionandspirituality",
+    "books"
+   ],
+   "reads": 63440,
+   "saves": 9098,
+   "cover": "https://static.deepstash.com/book-covers/327159_cover_1795450663726.jpg",
+   "subtitle": "Clues to the meaning of everything"
   },
   {
    "id": "326896",
    "title": "Midlife: A Philosophical Guide",
    "author": "Kieran Setiya",
    "url": "https://deepstash.com/book/326896/midlife-a-philosophical-guide",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 44229,
+   "saves": 3353,
+   "cover": "https://static.deepstash.com/book-covers/326896_cover_1794578691659.png",
+   "subtitle": "Philosophy for the middle of life"
   },
   {
    "id": "317342",
    "title": "Midnight in Chernobyl",
    "author": "Adam Higginbotham",
    "url": "https://deepstash.com/book/317342/midnight-in-chernobyl",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 72865,
+   "saves": 10356,
+   "cover": "https://static.deepstash.com/book-covers/317342_midnight_in_chernobyl.webp",
+   "subtitle": "The Story of a Nuclear Nightmare"
   },
   {
    "id": "291627",
    "title": "Mindset",
    "author": "Carol Dweck",
    "url": "https://deepstash.com/book/291627/mindset",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "education",
+    "books"
+   ],
+   "reads": 256424,
+   "saves": 61555,
+   "cover": "https://static.deepstash.com/book-covers/291627_mindset.webp",
+   "subtitle": "The power of believing you can improve"
   },
   {
    "id": "1312",
@@ -3376,28 +4819,64 @@
    "title": "Mistakes Were Made (But Not by Me)",
    "author": "Carol Tavris & Elliot Aronson",
    "url": "https://deepstash.com/book/311356/mistakes-were-made-but-not-by-me",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "books"
+   ],
+   "reads": 99470,
+   "saves": 16809,
+   "cover": "https://static.deepstash.com/book-covers/311356_mistakes_were_made_but_not_by_me.webp",
+   "subtitle": "Why we justify our foolish beliefs"
   },
   {
    "id": "327523",
    "title": "Modern Romance",
    "author": "Aziz Ansari and Eric Klinenberg",
    "url": "https://deepstash.com/book/327523/modern-romance",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "technologyandthefuture",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 44611,
+   "saves": 3074,
+   "cover": "https://static.deepstash.com/book-covers/327523_cover_1796849187579.png",
+   "subtitle": "Dating smarter in the age of the phone"
   },
   {
    "id": "317316",
    "title": "Moneyball",
    "author": "Michael Lewis",
    "url": "https://deepstash.com/book/317316/moneyball",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "books"
+   ],
+   "reads": 61353,
+   "saves": 7867,
+   "cover": "https://static.deepstash.com/book-covers/317316_moneyball.webp",
+   "subtitle": "Winning an unfair game"
   },
   {
    "id": "311349",
    "title": "Moonwalking with Einstein",
    "author": "Joshua Foer",
    "url": "https://deepstash.com/book/311349/moonwalking-with-einstein",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "education",
+    "books"
+   ],
+   "reads": 113837,
+   "saves": 22670,
+   "cover": "https://static.deepstash.com/book-covers/311349_moonwalking_with_einstein.webp",
+   "subtitle": "Unlock the genius of your memory"
   },
   {
    "id": "4643",
@@ -3413,28 +4892,65 @@
    "title": "Mothering Our Boys",
    "author": "Maggie Dent",
    "url": "https://deepstash.com/book/326938/mothering-our-boys",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "parenting",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 29349,
+   "saves": 2467,
+   "cover": "https://static.deepstash.com/book-covers/326938_cover_1794775758611.jpg",
+   "subtitle": "Warm, firm ways to raise resilient sons"
   },
   {
    "id": "291619",
    "title": "Naked Economics",
    "author": "Charles Wheelan",
    "url": "https://deepstash.com/book/291619/naked-economics",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "books"
+   ],
+   "reads": 398266,
+   "saves": 49640,
+   "cover": "https://static.deepstash.com/book-covers/291619_naked_economics.webp",
+   "subtitle": "How money and markets really work"
   },
   {
    "id": "317315",
    "title": "Napoleon: A Life",
    "author": "Andrew Roberts",
    "url": "https://deepstash.com/book/317315/napoleon-a-life",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 95936,
+   "saves": 12495,
+   "cover": "https://static.deepstash.com/book-covers/317315_napoleon_a_life.webp",
+   "subtitle": "The Man Who Rewrote the World"
   },
   {
    "id": "326890",
    "title": "Narconomics",
    "author": "Tom Wainwright",
    "url": "https://deepstash.com/book/326890/narconomics",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "strategy",
+    "business",
+    "politics",
+    "books"
+   ],
+   "reads": 47427,
+   "saves": 6410,
+   "cover": "https://static.deepstash.com/book-covers/326890_cover_1794559977879.png",
+   "subtitle": "How to run a drug cartel like a business"
   },
   {
    "id": "286",
@@ -3450,49 +4966,119 @@
    "title": "Neuro-Habits",
    "author": "Peter Hollins",
    "url": "https://deepstash.com/book/327084/neuro-habits",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "habits",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 60717,
+   "saves": 8268,
+   "cover": "https://static.deepstash.com/book-covers/327084_cover_1795093634329.png",
+   "subtitle": "Rewire Your Brain to Stop Self-Defeating Behaviors and Make the Right Choice Every Time"
   },
   {
    "id": "311355",
    "title": "Never Eat Alone",
    "author": "Tahl Raz & Keith Ferrazzi",
    "url": "https://deepstash.com/book/311355/never-eat-alone",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "communication",
+    "books"
+   ],
+   "reads": 102376,
+   "saves": 21085,
+   "cover": "https://static.deepstash.com/book-covers/311355_never_eat_alone.webp",
+   "subtitle": "Build relationships that build success"
   },
   {
    "id": "327110",
    "title": "Never Split the Difference",
    "author": "Chris Voss with Tahl Raz",
    "url": "https://deepstash.com/book/327110/never-split-the-difference",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "books"
+   ],
+   "reads": 100715,
+   "saves": 20011,
+   "cover": "https://static.deepstash.com/book-covers/327110_cover_1795198575965.png",
+   "subtitle": "Use empathy to get better deals"
   },
   {
    "id": "317300",
    "title": "No Excuses!",
    "author": "Brian Tracy",
    "url": "https://deepstash.com/book/317300/no-excuses",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 145896,
+   "saves": 33091,
+   "cover": "https://static.deepstash.com/book-covers/317300_no_excuses.webp",
+   "subtitle": "Stop Waiting and Start Winning"
   },
   {
    "id": "326282",
    "title": "No Rules Rules",
    "author": "Reed Hastings, Erin Meyer",
    "url": "https://deepstash.com/book/326282/no-rules-rules",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "corporateculture",
+    "communication",
+    "business",
+    "humanresources",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 64370,
+   "saves": 7468,
+   "cover": "https://static.deepstash.com/book-covers/326282_cover_1791285198294.png",
+   "subtitle": "How Netflix Built a Culture of Freedom"
   },
   {
    "id": "326952",
    "title": "Notes on Being a Man",
    "author": "Scott Galloway",
    "url": "https://deepstash.com/book/326952/notes-on-being-a-man",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 178632,
+   "saves": 25583,
+   "cover": "https://static.deepstash.com/book-covers/326952_cover_1794816066186.png",
+   "subtitle": "Friendship, strength and knowing enough"
   },
   {
    "id": "317319",
    "title": "Nudge",
    "author": "Richard Thaler",
    "url": "https://deepstash.com/book/317319/nudge",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "economics",
+    "books"
+   ],
+   "reads": 97415,
+   "saves": 12416,
+   "cover": "https://static.deepstash.com/book-covers/317319_nudge.webp",
+   "subtitle": "Making Better Decisions Automatic"
   },
   {
    "id": "3600",
@@ -3517,14 +5103,34 @@
    "title": "On Writing",
    "author": "Stephen King",
    "url": "https://deepstash.com/book/327108/on-writing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "habits",
+    "writing",
+    "creativity",
+    "books"
+   ],
+   "reads": 45303,
+   "saves": 4753,
+   "cover": "https://static.deepstash.com/book-covers/327108_cover_1795184843937.jpg",
+   "subtitle": "A storyteller's toolbox for any work"
   },
   {
    "id": "327193",
    "title": "On Writing Well",
    "author": "William Zinsser",
    "url": "https://deepstash.com/book/327193/on-writing-well",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "writing",
+    "communication",
+    "books"
+   ],
+   "reads": 38195,
+   "saves": 2609,
+   "cover": "https://static.deepstash.com/book-covers/327193_cover_1795605913716.png",
+   "subtitle": "Cut clutter and find your voice"
   },
   {
    "id": "4730",
@@ -3558,21 +5164,50 @@
    "title": "Originals",
    "author": "Adam Grant",
    "url": "https://deepstash.com/book/317321/originals",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "entrepreneurship",
+    "books"
+   ],
+   "reads": 68319,
+   "saves": 9704,
+   "cover": "https://static.deepstash.com/book-covers/317321_originals.webp",
+   "subtitle": "How Non-Conformists Win"
   },
   {
    "id": "326518",
    "title": "Our Vampires, Ourselves",
    "author": "Nina Auerbach",
    "url": "https://deepstash.com/book/326518/our-vampires-ourselves",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "history",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 29111,
+   "saves": 4561,
+   "cover": "https://static.deepstash.com/book-covers/326518_cover_1792421359712.jpg",
+   "subtitle": "What Vampires Reveal About Us"
   },
   {
    "id": "317317",
    "title": "Outliers",
    "author": "Malcolm Gladwell",
    "url": "https://deepstash.com/book/317317/outliers",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 118389,
+   "saves": 19942,
+   "cover": "https://static.deepstash.com/book-covers/317317_outliers.webp",
+   "subtitle": "The hidden logic of success"
   },
   {
    "id": "1749",
@@ -3589,21 +5224,49 @@
    "title": "Outlive",
    "author": "Peter Attia",
    "url": "https://deepstash.com/book/317241/outlive",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "longevity",
+    "books"
+   ],
+   "reads": 126609,
+   "saves": 21278,
+   "cover": "https://static.deepstash.com/book-covers/317241_outlive.webp",
+   "subtitle": "Build a Body That Lasts"
   },
   {
    "id": "326957",
    "title": "Pale Blue Dot",
    "author": "Carl Sagan",
    "url": "https://deepstash.com/book/326957/pale-blue-dot",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "scienceandnature",
+    "space",
+    "books"
+   ],
+   "reads": 45599,
+   "saves": 4034,
+   "cover": "https://static.deepstash.com/book-covers/326957_cover_1794827450737.jpg",
+   "subtitle": "See your life from far away"
   },
   {
    "id": "291589",
    "title": "Parenting with Love and Logic",
    "author": "Foster Cline & Jim Fay",
    "url": "https://deepstash.com/book/291589/parenting-with-love-and-logic",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "parenting",
+    "books"
+   ],
+   "reads": 167065,
+   "saves": 34506,
+   "cover": "https://static.deepstash.com/book-covers/291589_parenting_with_love_and_logic.webp",
+   "subtitle": "Raise Responsible Kids Without Anger"
   },
   {
    "id": "12641",
@@ -3619,21 +5282,50 @@
    "title": "Poor",
    "author": "Katriona O'Sullivan",
    "url": "https://deepstash.com/book/327085/poor",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "education",
+    "politics",
+    "books"
+   ],
+   "reads": 41803,
+   "saves": 2367,
+   "cover": "https://static.deepstash.com/book-covers/327085_cover_1795093910603.png",
+   "subtitle": "See who we miss, and lend a hand"
   },
   {
    "id": "311370",
    "title": "Poor Charlie's Almanack",
    "author": "Charles T. Munger",
    "url": "https://deepstash.com/book/311370/poor-charlies-almanack",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "strategy",
+    "books"
+   ],
+   "reads": 184996,
+   "saves": 36814,
+   "cover": "https://static.deepstash.com/book-covers/311370_poor_charlies_almanack.webp",
+   "subtitle": "A master toolkit for clear thinking"
   },
   {
    "id": "326789",
    "title": "Predictably Irrational",
    "author": "Dan Ariely",
    "url": "https://deepstash.com/book/326789/predictably-irrational",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "economics",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 54240,
+   "saves": 6406,
+   "cover": "https://static.deepstash.com/book-covers/326789_cover_1793976482647.png",
+   "subtitle": "Spot the traps your mind sets for you"
   },
   {
    "id": "1230",
@@ -3660,14 +5352,31 @@
    "title": "Principles: Life and Work",
    "author": "Ray Dalio",
    "url": "https://deepstash.com/book/291580/principles-life-and-work",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "strategy",
+    "books"
+   ],
+   "reads": 123113,
+   "saves": 26418,
+   "cover": "https://static.deepstash.com/book-covers/291580_principles_ray_dalio.webp",
+   "subtitle": "Rules for life and work success"
   },
   {
    "id": "317286",
    "title": "Prisoners of Geography",
    "author": "Tim Marshall",
    "url": "https://deepstash.com/book/317286/prisoners-of-geography",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "economics",
+    "books"
+   ],
+   "reads": 136879,
+   "saves": 25032,
+   "cover": "https://static.deepstash.com/book-covers/317286_prisoners_of_geography.webp",
+   "subtitle": "Ten Maps That Explain Everything"
   },
   {
    "id": "3996",
@@ -3686,42 +5395,100 @@
    "title": "Propaganda",
    "author": "Edward L. Bernays",
    "url": "https://deepstash.com/book/326786/propaganda",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "marketingandsales",
+    "politics",
+    "books"
+   ],
+   "reads": 47376,
+   "saves": 7612,
+   "cover": "https://static.deepstash.com/book-covers/326786_cover_1793958379974.jpg",
+   "subtitle": "The hidden hands behind your choices"
   },
   {
    "id": "326550",
    "title": "Prophet of Innovation",
    "author": "Thomas K. McCraw",
    "url": "https://deepstash.com/book/326550/prophet-of-innovation",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "strategy",
+    "entrepreneurship",
+    "business",
+    "books"
+   ],
+   "reads": 31870,
+   "saves": 3121,
+   "cover": "https://static.deepstash.com/book-covers/326550_cover_1792583888613.png",
+   "subtitle": "Why every success self-destructs"
   },
   {
    "id": "311345",
    "title": "Quiet",
    "author": "Susan Cain",
    "url": "https://deepstash.com/book/311345/quiet",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 407925,
+   "saves": 89596,
+   "cover": "https://static.deepstash.com/book-covers/311345_quiet.webp",
+   "subtitle": "The hidden power of introverts"
   },
   {
    "id": "327079",
    "title": "Quit",
    "author": "Annie Duke",
    "url": "https://deepstash.com/book/327079/quit",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 25988,
+   "saves": 1922,
+   "cover": "https://static.deepstash.com/book-covers/327079_cover_1795085283002.png",
+   "subtitle": "Know when to walk away"
   },
   {
    "id": "291612",
    "title": "Raising Good Humans",
    "author": "Hunter Clarke-Fields",
    "url": "https://deepstash.com/book/291612/raising-good-humans",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "parenting",
+    "books"
+   ],
+   "reads": 108727,
+   "saves": 24081,
+   "cover": "https://static.deepstash.com/book-covers/291612_raising_good_humans.webp",
+   "subtitle": "Stop yelling and start connecting"
   },
   {
    "id": "311338",
    "title": "Range",
    "author": "David Epstein",
    "url": "https://deepstash.com/book/311338/range",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "education",
+    "books"
+   ],
+   "reads": 116479,
+   "saves": 20559,
+   "cover": "https://static.deepstash.com/book-covers/311338_range.webp",
+   "subtitle": "Why generalists win in a complex world"
   },
   {
    "id": "141",
@@ -3746,49 +5513,116 @@
    "title": "Red Dead's History",
    "author": "Tore C. Olsson",
    "url": "https://deepstash.com/book/326847/red-deads-history",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 54385,
+   "saves": 3449,
+   "cover": "https://static.deepstash.com/book-covers/326847_cover_1794604954685.jpg",
+   "subtitle": "The real America behind a hit western"
   },
   {
    "id": "327194",
    "title": "Reminiscences of a Stock Operator",
    "author": "Edwin Lefèvre",
    "url": "https://deepstash.com/book/327194/reminiscences-of-a-stock-operator",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 39868,
+   "saves": 2268,
+   "cover": "https://static.deepstash.com/book-covers/327194_cover_1795607416853.png",
+   "subtitle": "Market psychology for everyday decisions"
   },
   {
    "id": "327247",
    "title": "Revenge of the Tipping Point",
    "author": "Malcolm Gladwell",
    "url": "https://deepstash.com/book/327247/revenge-of-the-tipping-point",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "personaldevelopment",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 66944,
+   "saves": 5195,
+   "cover": "https://static.deepstash.com/book-covers/327247_cover_1795783290047.png",
+   "subtitle": "Why ideas, trends and silences spread"
   },
   {
    "id": "317259",
    "title": "Rework",
    "author": "Jason Fried",
    "url": "https://deepstash.com/book/317259/rework",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 102498,
+   "saves": 16853,
+   "cover": "https://static.deepstash.com/book-covers/317259_rework.webp",
+   "subtitle": "Stop planning and start doing"
   },
   {
    "id": "326735",
    "title": "Rich Dad Poor Dad",
    "author": "Robert T. Kiyosaki",
    "url": "https://deepstash.com/book/326735/rich-dad-poor-dad",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "personaldevelopment",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 116166,
+   "saves": 26665,
+   "cover": "https://static.deepstash.com/book-covers/326735_cover_1793740074841.jpg",
+   "subtitle": "Eight ideas on making money work for you"
   },
   {
    "id": "311362",
    "title": "Rubicon",
    "author": "Tom Holland",
    "url": "https://deepstash.com/book/311362/rubicon",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 120340,
+   "saves": 19262,
+   "cover": "https://static.deepstash.com/book-covers/311362_rubicon.webp",
+   "subtitle": "The tragic fall of the Roman Republic"
   },
   {
    "id": "327190",
    "title": "Salt, Fat, Acid, Heat",
    "author": "Samin Nosrat",
    "url": "https://deepstash.com/book/327190/salt-fat-acid-heat",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "food",
+    "personaldevelopment",
+    "education",
+    "books"
+   ],
+   "reads": 19691,
+   "saves": 1460,
+   "cover": "https://static.deepstash.com/book-covers/327190_cover_1795603435418.png",
+   "subtitle": "Mastering the Elements of Good Cooking"
   },
   {
    "id": "60",
@@ -3806,42 +5640,95 @@
    "title": "Sapiens: A Brief History of Humankind",
    "author": "Yuval Noah Harari",
    "url": "https://deepstash.com/book/326800/sapiens-a-brief-history-of-humankind",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 65453,
+   "saves": 12356,
+   "cover": "https://static.deepstash.com/book-covers/326800_cover_1794049276579.jpg",
+   "subtitle": "How shared stories built our world"
   },
   {
    "id": "326953",
    "title": "Savage Appetites: Four True Stories of Women, Crime, and Obsession",
    "author": "Rachel Monroe",
    "url": "https://deepstash.com/book/326953/savage-appetites-four-true-stories-of-women-crime-and-obsession",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 30210,
+   "saves": 986,
+   "cover": "https://static.deepstash.com/book-covers/326953_cover_1794820218602.png",
+   "subtitle": "Why women are drawn to true crime"
   },
   {
    "id": "317287",
    "title": "Say Nothing",
    "author": "Patrick Radden Keefe",
    "url": "https://deepstash.com/book/317287/say-nothing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 95524,
+   "saves": 6445,
+   "cover": "https://static.deepstash.com/book-covers/317287_say_nothing.webp",
+   "subtitle": "A True Story of Murder and Memory"
   },
   {
    "id": "311359",
    "title": "Seeing Like a State",
    "author": "James C. Scott",
    "url": "https://deepstash.com/book/311359/seeing-like-a-state",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "economics",
+    "books"
+   ],
+   "reads": 79383,
+   "saves": 8138,
+   "cover": "https://static.deepstash.com/book-covers/311359_seeing_like_a_state.webp",
+   "subtitle": "How top-down planning destroys society"
   },
   {
    "id": "311325",
    "title": "Seven Brief Lessons on Physics",
    "author": "Carlo Rovelli",
    "url": "https://deepstash.com/book/311325/seven-brief-lessons-on-physics",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 99070,
+   "saves": 19496,
+   "cover": "https://static.deepstash.com/book-covers/311325_seven_brief_lessons_on_physics.webp",
+   "subtitle": "The Beauty of the Universe Explained"
   },
   {
    "id": "317327",
    "title": "Shoe Dog",
    "author": "Phil Knight",
    "url": "https://deepstash.com/book/317327/shoe-dog",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 78477,
+   "saves": 10210,
+   "cover": "https://static.deepstash.com/book-covers/317327_shoe_dog.webp",
+   "subtitle": "How Grit Built the Nike Empire"
   },
   {
    "id": "1836",
@@ -3857,14 +5744,33 @@
    "title": "Shop Class as Soulcraft",
    "author": "Matthew B. Crawford",
    "url": "https://deepstash.com/book/311366/shop-class-as-soulcraft",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 65948,
+   "saves": 6322,
+   "cover": "https://static.deepstash.com/book-covers/311366_shop_class_as_soulcraft.webp",
+   "subtitle": "Reclaim your competence in a digital age"
   },
   {
    "id": "326290",
    "title": "Show Your Work!",
    "author": "Austin Kleon",
    "url": "https://deepstash.com/book/326290/show-your-work",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "career",
+    "personaldevelopment",
+    "creativity",
+    "books"
+   ],
+   "reads": 54470,
+   "saves": 12458,
+   "cover": "https://static.deepstash.com/book-covers/326290_cover_1791372996533.jpg",
+   "subtitle": "Build an Audience by Sharing Your Work"
   },
   {
    "id": "271",
@@ -3883,28 +5789,65 @@
    "title": "Skin in the Game",
    "author": "Nassim Nicholas Taleb",
    "url": "https://deepstash.com/book/312396/skin-in-the-game",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "economics",
+    "books"
+   ],
+   "reads": 137268,
+   "saves": 25277,
+   "cover": "https://static.deepstash.com/book-covers/312396_skin_in_the_game.webp",
+   "subtitle": "Never trust a leader who hides from risk"
   },
   {
    "id": "327189",
    "title": "Slaughterhouse-Five",
    "author": "Kurt Vonnegut",
    "url": "https://deepstash.com/book/327189/slaughterhouse-five",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "history",
+    "mentalhealth",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 51287,
+   "saves": 2249,
+   "cover": "https://static.deepstash.com/book-covers/327189_cover_1795602906894.png",
+   "subtitle": "Dark humor, time and free will"
   },
   {
    "id": "317298",
    "title": "Sleep Smarter",
    "author": "Shawn Stevenson",
    "url": "https://deepstash.com/book/317298/sleep-smarter",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "books"
+   ],
+   "reads": 148777,
+   "saves": 36486,
+   "cover": "https://static.deepstash.com/book-covers/317298_sleep_smarter.webp",
+   "subtitle": "21 Essential Strategies to Sleep Better"
   },
   {
    "id": "317257",
    "title": "Smarter Faster Better",
    "author": "Charles Duhigg",
    "url": "https://deepstash.com/book/317257/smarter-faster-better",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 123929,
+   "saves": 21778,
+   "cover": "https://static.deepstash.com/book-covers/317257_smarter_faster_better.webp",
+   "subtitle": "The Science of Being Productive"
   },
   {
    "id": "1702",
@@ -3929,7 +5872,19 @@
    "title": "Spark",
    "author": "John J. Ratey",
    "url": "https://deepstash.com/book/326128/spark",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "health",
+    "exerciseandfitness",
+    "mentalhealth",
+    "sports",
+    "books"
+   ],
+   "reads": 200114,
+   "saves": 37353,
+   "cover": "https://static.deepstash.com/book-covers/326128_cover_1790079736526.jpg",
+   "subtitle": "Move your body to build your brain"
   },
   {
    "id": "2617",
@@ -3945,7 +5900,17 @@
    "title": "Start With Why",
    "author": "Simon Sinek",
    "url": "https://deepstash.com/book/327230/start-with-why",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "marketingandsales",
+    "business",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 59184,
+   "saves": 12429,
+   "cover": "https://static.deepstash.com/book-covers/327230_cover_1795703829690.png",
+   "subtitle": "How Great Leaders Inspire Everyone to Take Action"
   },
   {
    "id": "202",
@@ -3961,14 +5926,33 @@
    "title": "Status and Culture",
    "author": "W. David Marx",
    "url": "https://deepstash.com/book/326793/status-and-culture",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "fashion",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 49607,
+   "saves": 2700,
+   "cover": "https://static.deepstash.com/book-covers/326793_cover_1794000965673.jpg",
+   "subtitle": "Why we chase, copy and drop what's cool"
   },
   {
    "id": "325855",
    "title": "Steal Like an Artist",
    "author": "Austin Kleon",
    "url": "https://deepstash.com/book/325855/steal-like-an-artist",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 60322,
+   "saves": 11392,
+   "cover": "https://static.deepstash.com/book-covers/325855_cover_1788866027.jpg",
+   "subtitle": "Create by remixing what you already love"
   },
   {
    "id": "1080",
@@ -3984,14 +5968,34 @@
    "title": "Steve Jobs",
    "author": "Walter Isaacson",
    "url": "https://deepstash.com/book/327341/steve-jobs",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "startup",
+    "product",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 46242,
+   "saves": 4782,
+   "cover": "https://static.deepstash.com/book-covers/327341_cover_1796228816508.png",
+   "subtitle": "Think different, at any cost."
   },
   {
    "id": "291610",
    "title": "Stolen Focus",
    "author": "Johann Hari",
    "url": "https://deepstash.com/book/291610/stolen-focus",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 571715,
+   "saves": 110859,
+   "cover": "https://static.deepstash.com/book-covers/291610_stolen_focus.webp",
+   "subtitle": "Why You Can't Pay Attention"
   },
   {
    "id": "1771",
@@ -4016,21 +6020,47 @@
    "title": "Super Human",
    "author": "Dave Asprey",
    "url": "https://deepstash.com/book/317277/super-human",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "longevity",
+    "books"
+   ],
+   "reads": 165707,
+   "saves": 27263,
+   "cover": "https://static.deepstash.com/book-covers/317277_super_human.webp",
+   "subtitle": "The bulletproof plan to age backward"
   },
   {
    "id": "317265",
    "title": "Superforecasting",
    "author": "Philip Tetlock",
    "url": "https://deepstash.com/book/317265/superforecasting",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "strategy",
+    "books"
+   ],
+   "reads": 138608,
+   "saves": 27692,
+   "cover": "https://static.deepstash.com/book-covers/317265_superforecasting.webp",
+   "subtitle": "The Science of Seeing the Future"
   },
   {
    "id": "317293",
    "title": "Superfreakonomics",
    "author": "Levitt & Dubner",
    "url": "https://deepstash.com/book/317293/superfreakonomics",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "books"
+   ],
+   "reads": 107741,
+   "saves": 8149,
+   "cover": "https://static.deepstash.com/book-covers/317293_superfreakonomics.webp",
+   "subtitle": "Why Suicide Bombers Buy Insurance"
   },
   {
    "id": "4858",
@@ -4055,7 +6085,17 @@
    "title": "Tell Me the Truth About Love",
    "author": "Susanna Abse",
    "url": "https://deepstash.com/book/327082/tell-me-the-truth-about-love",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 28886,
+   "saves": 3035,
+   "cover": "https://static.deepstash.com/book-covers/327082_cover_1795087520449.png",
+   "subtitle": "Why we love, fight and change"
   },
   {
    "id": "2785",
@@ -4080,14 +6120,32 @@
    "title": "The 10X Rule",
    "author": "Grant Cardone",
    "url": "https://deepstash.com/book/291590/the-10x-rule",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 132651,
+   "saves": 33542,
+   "cover": "https://static.deepstash.com/book-covers/291590_the_10x_rule.webp",
+   "subtitle": "Achieve Ten Times Your Goals"
   },
   {
    "id": "326747",
    "title": "The 12 Week Year",
    "author": "Brian P. Moran and Michael Lennington",
    "url": "https://deepstash.com/book/326747/the-12-week-year",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "habits",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 35072,
+   "saves": 4831,
+   "cover": "https://static.deepstash.com/book-covers/326747_cover_1793886917312.jpg",
+   "subtitle": "Set a finish line 12 weeks away"
   },
   {
    "id": "12932",
@@ -4103,7 +6161,17 @@
    "title": "The 4-Hour Workweek",
    "author": "Timothy Ferriss",
    "url": "https://deepstash.com/book/327154/the-4-hour-workweek",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "career",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 58546,
+   "saves": 8749,
+   "cover": "https://static.deepstash.com/book-covers/327154_cover_1795424122449.jpg",
+   "subtitle": "Escape 9-5, Live Anywhere"
   },
   {
    "id": "311346",
@@ -4256,21 +6324,52 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "strategy",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 815702,
+   "saves": 221123,
+   "cover": "https://static.deepstash.com/site/hardcoded-books/the_48_laws_of_power.webp",
+   "subtitle": "Master the ultimate game of control"
   },
   {
    "id": "327041",
    "title": "The 5 AM Club",
    "author": "Robin Sharma",
    "url": "https://deepstash.com/book/327041/the-5-am-club",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "habits",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 107146,
+   "saves": 19036,
+   "cover": "https://static.deepstash.com/book-covers/327041_cover_1794950903741.png",
+   "subtitle": "Own your morning and protect your focus"
   },
   {
    "id": "327155",
    "title": "The 7 Habits of Highly Effective People",
    "author": "Stephen R. Covey",
    "url": "https://deepstash.com/book/327155/the-7-habits-of-highly-effective-people",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "psychology",
+    "personaldevelopment",
+    "habits",
+    "books"
+   ],
+   "reads": 141795,
+   "saves": 27639,
+   "cover": "https://static.deepstash.com/book-covers/327155_cover_1795424260201.png",
+   "subtitle": "Build habits that change how you live"
   },
   {
    "id": "438",
@@ -4287,35 +6386,89 @@
    "title": "the Abilene Paradox and Other Meditations on Management",
    "author": "Jerry B. Harvey",
    "url": "https://deepstash.com/book/326284/the-abilene-paradox-and-other-meditations-on-management",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "corporateculture",
+    "communication",
+    "teamwork",
+    "business",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 61455,
+   "saves": 8074,
+   "cover": "https://static.deepstash.com/book-covers/326284_cover_1791484601832.jpg",
+   "subtitle": "Why good teams make bad decisions"
   },
   {
    "id": "317260",
    "title": "The Alchemist",
    "author": "Paulo Coelho",
    "url": "https://deepstash.com/book/317260/the-alchemist",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 120418,
+   "saves": 24454,
+   "cover": "https://static.deepstash.com/book-covers/317260_the_alchemist.webp",
+   "subtitle": "Pursue your dream at all costs"
   },
   {
    "id": "326623",
    "title": "The Almanack of Naval Ravikant",
    "author": "Eric Jorgenson",
    "url": "https://deepstash.com/book/326623/the-almanack-of-naval-ravikant",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "religionandspirituality",
+    "personaldevelopment",
+    "moneyandinvestments",
+    "entrepreneurship",
+    "books"
+   ],
+   "reads": 74612,
+   "saves": 13055,
+   "cover": "https://static.deepstash.com/book-covers/326623_cover_1793099367000.png",
+   "subtitle": "Wealth and happiness, without the hustle"
   },
   {
    "id": "326812",
    "title": "The Anatomy of Violence",
    "author": "Adrian Raine",
    "url": "https://deepstash.com/book/326812/the-anatomy-of-violence",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 53046,
+   "saves": 9409,
+   "cover": "https://static.deepstash.com/book-covers/326812_cover_1794084371453.png",
+   "subtitle": "How your brain and body shape behavior"
   },
   {
    "id": "326768",
    "title": "The Art of Impossible",
    "author": "Steven Kotler",
    "url": "https://deepstash.com/book/326768/the-art-of-impossible",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "psychology",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 237838,
+   "saves": 46239,
+   "cover": "https://static.deepstash.com/book-covers/326768_cover_1793881456878.png",
+   "subtitle": "Build motivation, skill & flow"
   },
   {
    "id": "2018",
@@ -4331,7 +6484,16 @@
    "title": "The Art of Seduction",
    "author": "Robert Greene",
    "url": "https://deepstash.com/book/326054/the-art-of-seduction",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 285010,
+   "saves": 79528,
+   "cover": "https://static.deepstash.com/book-covers/326054_cover_1789721963172.jpg",
+   "subtitle": "How desire and attraction really work"
   },
   {
    "id": "1764",
@@ -4347,42 +6509,94 @@
    "title": "The Art of Thinking Clearly",
    "author": "Rolf Dobelli",
    "url": "https://deepstash.com/book/327021/the-art-of-thinking-clearly",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 142703,
+   "saves": 28862,
+   "cover": "https://static.deepstash.com/book-covers/327021_cover_1794909776528.png",
+   "subtitle": "Spot the errors that cloud your thinking"
   },
   {
    "id": "325916",
    "title": "The Art of War",
    "author": "Sun Tzu",
    "url": "https://deepstash.com/book/325916/the-art-of-war",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "strategy",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 230941,
+   "saves": 88964,
+   "cover": "https://static.deepstash.com/book-covers/325916_cover_1789032502997.jpg",
+   "subtitle": "Ancient strategy for everyday life"
   },
   {
    "id": "291625",
    "title": "The Barefoot Investor",
    "author": "Scott Pape",
    "url": "https://deepstash.com/book/291625/the-barefoot-investor",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 554556,
+   "saves": 91277,
+   "cover": "https://static.deepstash.com/book-covers/291625_the_barefoot_investor.webp",
+   "subtitle": "The only money guide you need"
   },
   {
    "id": "324693",
    "title": "The Beauty Myth",
    "author": "Naomi Wolf, Suzy Jackson",
    "url": "https://deepstash.com/book/324693/the-beauty-myth",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 28077,
+   "saves": 2610,
+   "cover": "https://static.deepstash.com/book-covers/324693_cover_1784305420.jpg",
+   "subtitle": "How beauty became a form of control"
   },
   {
    "id": "312395",
    "title": "The Beginning of Infinity",
    "author": "David Deutsch",
    "url": "https://deepstash.com/book/312395/the-beginning-of-infinity",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 96641,
+   "saves": 13366,
+   "cover": "https://static.deepstash.com/book-covers/312395_the_beginning_of_infinity.webp",
+   "subtitle": "Why human knowledge has no limits"
   },
   {
    "id": "317289",
    "title": "The Big Short",
    "author": "Michael Lewis",
    "url": "https://deepstash.com/book/317289/the-big-short",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "economics",
+    "books"
+   ],
+   "reads": 85257,
+   "saves": 13782,
+   "cover": "https://static.deepstash.com/book-covers/317289_the_big_short.webp",
+   "subtitle": "How Outsiders Bet Against America"
   },
   {
    "id": "2765",
@@ -4398,7 +6612,15 @@
    "title": "The Bitcoin Standard",
    "author": "Saifedean Ammous",
    "url": "https://deepstash.com/book/291606/the-bitcoin-standard",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "books"
+   ],
+   "reads": 131024,
+   "saves": 19264,
+   "cover": "https://static.deepstash.com/book-covers/291606_the_bitcoin_standard.webp",
+   "subtitle": "Why Fiat Fails and Bitcoin Wins"
   },
   {
    "id": "610",
@@ -4414,21 +6636,50 @@
    "title": "The Black Swan",
    "author": "Nassim Nicholas Taleb",
    "url": "https://deepstash.com/book/327364/the-black-swan",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "economics",
+    "moneyandinvestments",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 43740,
+   "saves": 4082,
+   "cover": "https://static.deepstash.com/book-covers/327364_cover_1796300312099.png",
+   "subtitle": "The Impact of the Highly Improbable"
   },
   {
    "id": "291594",
    "title": "The Blue Zones Solution",
    "author": "Dan Buettner",
    "url": "https://deepstash.com/book/291594/the-blue-zones-solution",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "books"
+   ],
+   "reads": 142128,
+   "saves": 19550,
+   "cover": "https://static.deepstash.com/book-covers/291594_the_blue_zones.webp",
+   "subtitle": "Eat Like the World's Oldest People"
   },
   {
    "id": "317325",
    "title": "The Body Keeps the Score",
    "author": "Bessel van der Kolk",
    "url": "https://deepstash.com/book/317325/the-body-keeps-the-score",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 314389,
+   "saves": 72722,
+   "cover": "https://static.deepstash.com/book-covers/317325_the_body_keeps_the_score.webp",
+   "subtitle": "How Trauma Rewires the Brain and Body"
   },
   {
    "id": "2426",
@@ -4444,35 +6695,86 @@
    "title": "The Charisma Myth",
    "author": "Olivia Fox Cabane",
    "url": "https://deepstash.com/book/327191/the-charisma-myth",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "books"
+   ],
+   "reads": 48893,
+   "saves": 2956,
+   "cover": "https://static.deepstash.com/book-covers/327191_cover_1795603657297.png",
+   "subtitle": "How anyone can master personal magnetism"
   },
   {
    "id": "317276",
    "title": "The Comfort Crisis",
    "author": "Michael Easter",
    "url": "https://deepstash.com/book/317276/the-comfort-crisis",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "health",
+    "books"
+   ],
+   "reads": 142704,
+   "saves": 29217,
+   "cover": "https://static.deepstash.com/book-covers/317276_the_comfort_crisis.webp",
+   "subtitle": "Get strong by doing hard things"
   },
   {
    "id": "317339",
    "title": "The Compound Effect",
    "author": "Darren Hardy",
    "url": "https://deepstash.com/book/317339/the-compound-effect",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 80768,
+   "saves": 16692,
+   "cover": "https://static.deepstash.com/book-covers/317339_the_compound_effect.webp",
+   "subtitle": "Small actions create huge success"
   },
   {
    "id": "326308",
    "title": "The Courage to Be Disliked",
    "author": "Ichiro Kishimi & Fumitake Koga",
    "url": "https://deepstash.com/book/326308/the-courage-to-be-disliked",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "mentalhealth",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 399333,
+   "saves": 98864,
+   "cover": "https://static.deepstash.com/book-covers/326308_cover_1791491346128.png",
+   "subtitle": "Free yourself from the need to be liked"
   },
   {
    "id": "326277",
    "title": "The Culture Code",
    "author": "Daniel Coyle",
    "url": "https://deepstash.com/book/326277/the-culture-code",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "corporateculture",
+    "problemsolving",
+    "communication",
+    "teamwork",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 76699,
+   "saves": 16445,
+   "cover": "https://static.deepstash.com/book-covers/326277_cover_1791548956501.jpg",
+   "subtitle": "The Secrets of Highly Successful Groups"
   },
   {
    "id": "317305",
@@ -4625,21 +6927,46 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "books"
+   ],
+   "reads": 194828,
+   "saves": 45878,
+   "cover": "https://static.deepstash.com/site/hardcoded-books/daily_stoic_ryan_holiday_cover_v1_s0_f2.webp",
+   "subtitle": "366 Days of Clarity and Calm"
   },
   {
    "id": "311336",
    "title": "The Design of Everyday Things",
    "author": "Don Norman",
    "url": "https://deepstash.com/book/311336/the-design-of-everyday-things",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "technologyandthefuture",
+    "books"
+   ],
+   "reads": 102660,
+   "saves": 16544,
+   "cover": "https://static.deepstash.com/book-covers/311336_the_design_of_everyday_things.webp",
+   "subtitle": "Why smart people struggle with bad doors"
   },
   {
    "id": "317282",
    "title": "The Devil in the White City",
    "author": "Erik Larson",
    "url": "https://deepstash.com/book/317282/the-devil-in-the-white-city",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 90488,
+   "saves": 5294,
+   "cover": "https://static.deepstash.com/book-covers/317282_the_devil_in_the_white_city.webp",
+   "subtitle": "Murder, magic, and madness at the Fair"
   },
   {
    "id": "3588",
@@ -4673,7 +7000,16 @@
    "title": "The Emperor of All Maladies",
    "author": "Siddhartha Mukherjee",
    "url": "https://deepstash.com/book/317335/the-emperor-of-all-maladies",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "health",
+    "books"
+   ],
+   "reads": 85557,
+   "saves": 6215,
+   "cover": "https://static.deepstash.com/book-covers/317335_the_emperor_of_all_maladies.webp",
+   "subtitle": "The True Story of the Cancer War"
   },
   {
    "id": "120",
@@ -4689,14 +7025,34 @@
    "title": "The Everything Store",
    "author": "Brad Stone",
    "url": "https://deepstash.com/book/317268/the-everything-store",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 59821,
+   "saves": 5599,
+   "cover": "https://static.deepstash.com/book-covers/317268_the_everything_store.webp",
+   "subtitle": "How Bezos Conquered Retail"
   },
   {
    "id": "327203",
    "title": "The Expectation Effect",
    "author": "David Robson",
    "url": "https://deepstash.com/book/327203/the-expectation-effect",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 93355,
+   "saves": 10472,
+   "cover": "https://static.deepstash.com/book-covers/327203_cover_1795615325762.png",
+   "subtitle": "How what you expect shapes your body"
   },
   {
    "id": "4395",
@@ -4721,14 +7077,35 @@
    "title": "the Five Love Languages",
    "author": "Gary Chapman",
    "url": "https://deepstash.com/book/325852/the-five-love-languages",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "habits",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 140482,
+   "saves": 37218,
+   "cover": "https://static.learnpaladin.com/maecenas/832c918f-86b9-4236-a020-62673cec3561/cover_custom_ceb8b7e55e0b.jpg",
+   "subtitle": "The secret to love that lasts"
   },
   {
    "id": "326855",
    "title": "The Four Agreements",
    "author": "Don Miguel Ruiz",
    "url": "https://deepstash.com/book/326855/the-four-agreements",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "religionandspirituality",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 68671,
+   "saves": 11899,
+   "cover": "https://static.deepstash.com/book-covers/326855_cover_1794324324319.jpg",
+   "subtitle": "A Practical Guide to Personal Freedom"
   },
   {
    "id": "781",
@@ -4753,14 +7130,34 @@
    "title": "The Gift of Fear",
    "author": "Gavin de Becker",
    "url": "https://deepstash.com/book/327197/the-gift-of-fear",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 40903,
+   "saves": 3859,
+   "cover": "https://static.deepstash.com/book-covers/327197_cover_1795609171363.png",
+   "subtitle": "Trust your instincts about danger"
   },
   {
    "id": "327504",
    "title": "The Glass Castle",
    "author": "Jeannette Walls",
    "url": "https://deepstash.com/book/327504/the-glass-castle",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "parenting",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 35783,
+   "saves": 1363,
+   "cover": "https://static.deepstash.com/book-covers/327504_cover_1796815849703.png",
+   "subtitle": "Big dreams, empty plates, a way out"
   },
   {
    "id": "1818",
@@ -4776,14 +7173,34 @@
    "title": "The Great CEO Within",
    "author": "Matt Mochary",
    "url": "https://deepstash.com/book/327002/the-great-ceo-within",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "entrepreneurship",
+    "business",
+    "startup",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 64820,
+   "saves": 12937,
+   "cover": "https://static.deepstash.com/book-covers/327002_cover_1794854331950.png",
+   "subtitle": "The Tactical Guide to Company Building"
   },
   {
    "id": "317278",
    "title": "The Happiness Advantage",
    "author": "Shawn Achor",
    "url": "https://deepstash.com/book/317278/the-happiness-advantage",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 93044,
+   "saves": 16658,
+   "cover": "https://static.deepstash.com/book-covers/317278_the_happiness_advantage.webp",
+   "subtitle": "Success Follows Happiness"
   },
   {
    "id": "569",
@@ -4813,7 +7230,16 @@
    "title": "The Hard Thing About Hard Things",
    "author": "Ben Horowitz",
    "url": "https://deepstash.com/book/317312/the-hard-thing-about-hard-things",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "startup",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 106867,
+   "saves": 21540,
+   "cover": "https://static.deepstash.com/book-covers/317312_the_hard_thing_about_hard_things.webp",
+   "subtitle": "Leading when things fall apart"
   },
   {
    "id": "2663",
@@ -4838,14 +7264,31 @@
    "title": "The Iliad",
    "author": "Homer",
    "url": "https://deepstash.com/book/323369/the-iliad",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 118886,
+   "saves": 20054,
+   "cover": "https://static.deepstash.com/book-covers/323369_cover_1781556104.jpg",
+   "subtitle": "An ancient war, dilemmas you still face"
   },
   {
    "id": "327206",
    "title": "The Immortal Life of Henrietta Lacks",
    "author": "Rebecca Skloot",
    "url": "https://deepstash.com/book/327206/the-immortal-life-of-henrietta-lacks",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 43390,
+   "saves": 1327,
+   "cover": "https://static.deepstash.com/book-covers/327206_cover_1795626061228.png",
+   "subtitle": "What science owes the people behind it"
   },
   {
    "id": "888",
@@ -4861,7 +7304,16 @@
    "title": "The Imposter Cure",
    "author": "Dr. Jessamy Hibberd",
    "url": "https://deepstash.com/book/317258/the-imposter-cure",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 129841,
+   "saves": 25704,
+   "cover": "https://static.deepstash.com/book-covers/317258_the_imposter_cure.webp",
+   "subtitle": "How to stop feeling like a fake"
   },
   {
    "id": "89",
@@ -5023,7 +7475,16 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 222711,
+   "saves": 48340,
+   "cover": "https://static.deepstash.com/site/hardcoded-books/the_influential_mindtali_sharot_cover_v1_s0_f0.webp",
+   "subtitle": "Why facts fail and emotions win"
   },
   {
    "id": "34201",
@@ -5039,7 +7500,19 @@
    "title": "The Intelligent Investor",
    "author": "Benjamin Graham",
    "url": "https://deepstash.com/book/327109/the-intelligent-investor",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "moneyandinvestments",
+    "education",
+    "entrepreneurship",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 57157,
+   "saves": 8941,
+   "cover": "https://static.deepstash.com/book-covers/327109_cover_1795197313546.jpg",
+   "subtitle": "The Definitive Book on Value Investing"
   },
   {
    "id": "373",
@@ -5055,21 +7528,48 @@
    "title": "The Laws of Human Nature",
    "author": "Robert Greene",
    "url": "https://deepstash.com/book/317243/the-laws-of-human-nature",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "books"
+   ],
+   "reads": 349406,
+   "saves": 111527,
+   "cover": "https://static.deepstash.com/book-covers/317243_the_laws_of_human_nature.webp",
+   "subtitle": "Decode People and Control Yourself"
   },
   {
    "id": "327168",
    "title": "The Lean Startup",
    "author": "Eric Ries",
    "url": "https://deepstash.com/book/327168/the-lean-startup",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "strategy",
+    "entrepreneurship",
+    "business",
+    "startup",
+    "books"
+   ],
+   "reads": 46099,
+   "saves": 3401,
+   "cover": "https://static.deepstash.com/book-covers/327168_cover_1795526943942.jpg",
+   "subtitle": "Test your plan before it costs you"
   },
   {
    "id": "311360",
    "title": "the Lessons of History",
    "author": "Will Durant & Ariel Durant",
    "url": "https://deepstash.com/book/311360/the-lessons-of-history",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 112980,
+   "saves": 21089,
+   "cover": "https://static.deepstash.com/book-covers/311360_the_lessons_of_history.webp",
+   "subtitle": "What the past reveals about your future"
   },
   {
    "id": "1379",
@@ -5085,98 +7585,235 @@
    "title": "The Let Them Theory",
    "author": "Mel Robbins",
    "url": "https://deepstash.com/book/326541/the-let-them-theory",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 136103,
+   "saves": 33479,
+   "cover": "https://static.deepstash.com/book-covers/326541_cover_1792567001569.png",
+   "subtitle": "Protect your peace, own your next move"
   },
   {
    "id": "327233",
    "title": "The Life-Changing Magic of Tidying Up",
    "author": "Marie Kondo",
    "url": "https://deepstash.com/book/327233/the-life-changing-magic-of-tidying-up",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "mindfulness",
+    "habits",
+    "books"
+   ],
+   "reads": 47769,
+   "saves": 5220,
+   "cover": "https://static.deepstash.com/book-covers/327233_cover_1795725831657.png",
+   "subtitle": "The Japanese Art of Decluttering and Organizing"
   },
   {
    "id": "327245",
    "title": "The Little Book of Hygge",
    "author": "Meik Wiking",
    "url": "https://deepstash.com/book/327245/the-little-book-of-hygge",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 29226,
+   "saves": 3432,
+   "cover": "https://static.deepstash.com/book-covers/327245_cover_1795780447451.png",
+   "subtitle": "The Danish way to everyday happiness"
   },
   {
    "id": "326273",
    "title": "The Lord of the Rings",
    "author": "J. R. R. Tolkien",
    "url": "https://deepstash.com/book/326273/the-lord-of-the-rings",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 69270,
+   "saves": 14697,
+   "cover": "https://static.deepstash.com/book-covers/326273_cover_1791267375632.png",
+   "subtitle": "What power does to the soul"
   },
   {
    "id": "327473",
    "title": "The Magic of Thinking Big",
    "author": "David J. Schwartz",
    "url": "https://deepstash.com/book/327473/the-magic-of-thinking-big",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 58911,
+   "saves": 6065,
+   "cover": "https://static.deepstash.com/book-covers/327473_cover_1796742844304.png",
+   "subtitle": "Ideas to help you aim higher"
   },
   {
    "id": "317334",
    "title": "The Magic Pill",
    "author": "Johann Hari",
    "url": "https://deepstash.com/book/317334/the-magic-pill",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 68213,
+   "saves": 5813,
+   "cover": "https://static.deepstash.com/book-covers/317334_the_magic_pill.webp",
+   "subtitle": "The risks and rewards of Ozempic"
   },
   {
    "id": "317299",
    "title": "The Millionaire Fastlane",
    "author": "MJ DeMarco",
    "url": "https://deepstash.com/book/317299/the-millionaire-fastlane",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 86347,
+   "saves": 15264,
+   "cover": "https://static.deepstash.com/book-covers/317299_the_millionaire_fastlane.webp",
+   "subtitle": "Get Rich While You Are Young"
   },
   {
    "id": "319242",
    "title": "The Millionaire Next Door",
    "author": "Thomas Stanley & William Danko",
    "url": "https://deepstash.com/book/319242/the-millionaire-next-door",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 104805,
+   "saves": 15439,
+   "cover": "https://static.deepstash.com/book-covers/319242_the_millionaire_next_door.webp",
+   "subtitle": "How Regular People Build Wealth"
   },
   {
    "id": "326207",
    "title": "The Mind of Napoleon",
    "author": "Napoléon Bonaparte",
    "url": "https://deepstash.com/book/326207/the-mind-of-napoleon",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "history",
+    "motivationandinspiration",
+    "politics",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 164564,
+   "saves": 41803,
+   "cover": "https://static.deepstash.com/book-covers/326207_cover_1790628616268.jpg",
+   "subtitle": "Inside the Mind of Historyâs Greatest Strategist"
   },
   {
    "id": "291616",
    "title": "The Miracle of Mindfulness",
    "author": "Thich Nhat Hanh",
    "url": "https://deepstash.com/book/291616/the-miracle-of-mindfulness",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "mindfulness",
+    "books"
+   ],
+   "reads": 241371,
+   "saves": 45081,
+   "cover": "https://static.deepstash.com/book-covers/291616_the_miracle_ofmindfulness.webp",
+   "subtitle": "Find peace in every breath you take"
   },
   {
    "id": "317333",
    "title": "The Molecule of More",
    "author": "Daniel Z. Lieberman",
    "url": "https://deepstash.com/book/317333/the-molecule-of-more",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 86344,
+   "saves": 15605,
+   "cover": "https://static.deepstash.com/book-covers/317333_the_molecule_of_more.webp",
+   "subtitle": "How a Single Chemical Controls You"
   },
   {
    "id": "317262",
    "title": "the Monk Who Sold His Ferrari",
    "author": "Robin Sharma",
    "url": "https://deepstash.com/book/317262/the-monk-who-sold-his-ferrari",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 99769,
+   "saves": 15422,
+   "cover": "https://static.deepstash.com/book-covers/317262_the_monk_who_sold_his_ferrari.webp",
+   "subtitle": "Build a Life You Actually Love"
   },
   {
    "id": "327069",
    "title": "The Motivation Manifesto",
    "author": "Brendon Burchard",
    "url": "https://deepstash.com/book/327069/the-motivation-manifesto",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mindfulness",
+    "motivationandinspiration",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 216024,
+   "saves": 44168,
+   "cover": "https://static.deepstash.com/book-covers/327069_cover_1795034263830.png",
+   "subtitle": "Nine declarations for personal freedom"
   },
   {
    "id": "326493",
    "title": "The Mountain Is You",
    "author": "Brianna Wiest",
    "url": "https://deepstash.com/book/326493/the-mountain-is-you",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "habits",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 410839,
+   "saves": 82143,
+   "cover": "https://static.deepstash.com/book-covers/326493_cover_1792423320280.jpg",
+   "subtitle": "Turn self-sabotage into self-mastery"
   },
   {
    "id": "68",
@@ -5357,7 +7994,16 @@
     "1157",
     "1158",
     "1159"
-   ]
+   ],
+   "topics": [
+    "philosophy",
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 86049,
+   "saves": 19200,
+   "cover": "https://static.deepstash.com/book-covers/317294_the_obstacle_is_the_way.webp",
+   "subtitle": "Turning big problems into fuel"
   },
   {
    "id": "1191",
@@ -5373,21 +8019,48 @@
    "title": "The Odyssey",
    "author": "Homer",
    "url": "https://deepstash.com/book/323401/the-odyssey",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 156673,
+   "saves": 41409,
+   "cover": "https://static.deepstash.com/book-covers/323401_cover_1782400037.jpg",
+   "subtitle": "The long way home"
   },
   {
    "id": "291587",
    "title": "The One Thing",
    "author": "Gary Keller",
    "url": "https://deepstash.com/book/291587/the-one-thing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "books"
+   ],
+   "reads": 159197,
+   "saves": 37538,
+   "cover": "https://static.deepstash.com/book-covers/291587_the_one_thing.webp",
+   "subtitle": "Focus small to win big"
   },
   {
    "id": "327373",
    "title": "The Power of Habit",
    "author": "Charles Duhigg",
    "url": "https://deepstash.com/book/327373/the-power-of-habit",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "psychology",
+    "personaldevelopment",
+    "habits",
+    "books"
+   ],
+   "reads": 121359,
+   "saves": 19475,
+   "cover": "https://static.deepstash.com/book-covers/327373_cover_1796315739122.jpg",
+   "subtitle": "Understand your habits and change them"
   },
   {
    "id": "82",
@@ -5414,14 +8087,32 @@
    "title": "The Power of Moments",
    "author": "Chip Heath and Dan Heath",
    "url": "https://deepstash.com/book/327360/the-power-of-moments",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 46049,
+   "saves": 3170,
+   "cover": "https://static.deepstash.com/book-covers/327360_cover_1796294052230.png",
+   "subtitle": "How to make occasions memorable"
   },
   {
    "id": "291598",
    "title": "The Power of Now",
    "author": "Eckhart Tolle",
    "url": "https://deepstash.com/book/291598/the-power-of-now",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "religionandspirituality",
+    "books"
+   ],
+   "reads": 862863,
+   "saves": 140340,
+   "cover": "https://static.deepstash.com/book-covers/291598_the_power_of_now.webp",
+   "subtitle": "Step out of your mental trap"
   },
   {
    "id": "38",
@@ -5439,28 +8130,67 @@
    "title": "the Prince",
    "author": "Niccolo Machiavelli",
    "url": "https://deepstash.com/book/326283/the-prince",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "history",
+    "politics",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 184599,
+   "saves": 62810,
+   "cover": "https://static.deepstash.com/book-covers/326283_cover_1791371129092.jpg",
+   "subtitle": "Timeless rules for power and survival"
   },
   {
    "id": "327390",
    "title": "The Princess Diarist",
    "author": "Carrie Fisher",
    "url": "https://deepstash.com/book/327390/the-princess-diarist",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "movies",
+    "books"
+   ],
+   "reads": 27087,
+   "saves": 790,
+   "cover": "https://static.deepstash.com/book-covers/327390_cover_1796391714056.png",
+   "subtitle": "Who a person is when a role takes over"
   },
   {
    "id": "291624",
    "title": "The Productivity Project",
    "author": "Chris Bailey",
    "url": "https://deepstash.com/book/291624/the-productivity-project",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "books"
+   ],
+   "reads": 140691,
+   "saves": 32909,
+   "cover": "https://static.deepstash.com/book-covers/291624_the_productivity_project.webp",
+   "subtitle": "How to Do More by Working Less"
   },
   {
    "id": "326649",
    "title": "The Psychology of Money",
    "author": "Morgan Housel",
    "url": "https://deepstash.com/book/326649/the-psychology-of-money",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 168156,
+   "saves": 50030,
+   "cover": "https://static.deepstash.com/book-covers/326649_cover_1793274507321.jpg",
+   "subtitle": "Why how you act beats what you know"
   },
   {
    "id": "291623",
@@ -5638,28 +8368,66 @@
    "title": "The Reality Slap",
    "author": "Russ Harris",
    "url": "https://deepstash.com/book/327086/the-reality-slap",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "mindfulness",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 48815,
+   "saves": 3799,
+   "cover": "https://static.deepstash.com/book-covers/327086_cover_1795094127827.png",
+   "subtitle": "Coping with loss and hard times via ACT"
   },
   {
    "id": "326638",
    "title": "The Republic",
    "author": "Plato",
    "url": "https://deepstash.com/book/326638/the-republic",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "personaldevelopment",
+    "politics",
+    "books"
+   ],
+   "reads": 96801,
+   "saves": 21761,
+   "cover": "https://static.deepstash.com/book-covers/326638_cover_1793191711983.jpg",
+   "subtitle": "Ancient answers to how to live well"
   },
   {
    "id": "291597",
    "title": "The Richest Man in Babylon",
    "author": "George S. Clason",
    "url": "https://deepstash.com/book/291597/the-richest-man-in-babylon",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 376892,
+   "saves": 60734,
+   "cover": "https://static.deepstash.com/book-covers/291597_the_richest_man_inbabylon.webp",
+   "subtitle": "Ancient rules for building wealth"
   },
   {
    "id": "311363",
    "title": "The Righteous Mind",
    "author": "Jonathan Haidt",
    "url": "https://deepstash.com/book/311363/the-righteous-mind",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "books"
+   ],
+   "reads": 118860,
+   "saves": 23025,
+   "cover": "https://static.deepstash.com/book-covers/311363_the_righteous_mind.webp",
+   "subtitle": "Why good people divide over politics"
   },
   {
    "id": "1347",
@@ -5677,42 +8445,96 @@
    "title": "the Science of Getting Rich",
    "author": "Wallace D. Wattles",
    "url": "https://deepstash.com/book/317290/the-science-of-getting-rich",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 207624,
+   "saves": 44999,
+   "cover": "https://static.deepstash.com/book-covers/317290_the_science_of_getting_rich.webp",
+   "subtitle": "The exact method for building wealth"
   },
   {
    "id": "326895",
    "title": "the Science of Trust",
    "author": "John Gottman",
    "url": "https://deepstash.com/book/326895/the-science-of-trust",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 68521,
+   "saves": 12398,
+   "cover": "https://static.deepstash.com/book-covers/326895_cover_1794578314476.png",
+   "subtitle": "Emotional Attunement for Couples"
   },
   {
    "id": "317266",
    "title": "The Signal and the Noise",
    "author": "Nate Silver",
    "url": "https://deepstash.com/book/317266/the-signal-and-the-noise",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "technologyandthefuture",
+    "books"
+   ],
+   "reads": 118518,
+   "saves": 21570,
+   "cover": "https://static.deepstash.com/book-covers/317266_the_signal_and_the_noise.webp",
+   "subtitle": "Why Most Predictions Fail"
   },
   {
    "id": "326804",
    "title": "The Silence of the Lambs",
    "author": "Thomas Harris",
    "url": "https://deepstash.com/book/326804/the-silence-of-the-lambs",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 48887,
+   "saves": 4405,
+   "cover": "https://static.deepstash.com/book-covers/326804_cover_1794319368326.png",
+   "subtitle": "Face your fear and keep your nerve"
   },
   {
    "id": "311358",
    "title": "The Silk Roads",
    "author": "Peter Frankopan",
    "url": "https://deepstash.com/book/311358/the-silk-roads",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 100904,
+   "saves": 15803,
+   "cover": "https://static.deepstash.com/book-covers/311358_the_silk_roads.webp",
+   "subtitle": "Discover the true center of the world"
   },
   {
    "id": "311326",
    "title": "The Simple Path to Wealth",
    "author": "JL Collins",
    "url": "https://deepstash.com/book/311326/the-simple-path-to-wealth",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 178548,
+   "saves": 37968,
+   "cover": "https://static.deepstash.com/book-covers/311326_the_simple_path_to_wealth.webp",
+   "subtitle": "Build wealth without the stress"
   },
   {
    "id": "12309",
@@ -5728,7 +8550,17 @@
    "title": "The Social Contract",
    "author": "Jean-Jacques Rousseau",
    "url": "https://deepstash.com/book/327508/the-social-contract",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "personaldevelopment",
+    "politics",
+    "books"
+   ],
+   "reads": 50894,
+   "saves": 7058,
+   "cover": "https://static.deepstash.com/book-covers/327508_cover_1796825778662.png",
+   "subtitle": "Power, freedom and fairness in real life"
   },
   {
    "id": "239",
@@ -5746,21 +8578,52 @@
    "title": "The Status Game",
    "author": "Will Storr",
    "url": "https://deepstash.com/book/326173/the-status-game",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "mentalhealth",
+    "teamwork",
+    "artsandculture",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 94621,
+   "saves": 20220,
+   "cover": "https://static.deepstash.com/book-covers/326173_cover_1790417321882.jpg",
+   "subtitle": "Recognition, Prestige & Your Rank in Society"
   },
   {
    "id": "327077",
    "title": "The Storytelling Animal",
    "author": "Jonathan Gottschall",
    "url": "https://deepstash.com/book/327077/the-storytelling-animal",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "artsandculture",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 40889,
+   "saves": 1093,
+   "cover": "https://static.deepstash.com/book-covers/327077_cover_1795084351697.png",
+   "subtitle": "How Stories Make Us Human"
   },
   {
    "id": "325726",
    "title": "The Subtle Art of Not Giving a F*ck",
    "author": "Mark Manson",
    "url": "https://deepstash.com/book/325726/the-subtle-art-of-not-giving-a-fck",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 367318,
+   "saves": 101780,
+   "cover": "https://static.deepstash.com/book-covers/325726_cover_1788799822.jpg",
+   "subtitle": "Care less, live more"
   },
   {
    "id": "26",
@@ -5785,28 +8648,66 @@
    "title": "The Symposium",
    "author": "Plato",
    "url": "https://deepstash.com/book/327198/the-symposium",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "personaldevelopment",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 64368,
+   "saves": 6284,
+   "cover": "https://static.deepstash.com/book-covers/327198_cover_1795610172209.png",
+   "subtitle": "Seven speeches on what love asks of us"
   },
   {
    "id": "317337",
    "title": "The Tipping Point",
    "author": "Malcolm Gladwell",
    "url": "https://deepstash.com/book/317337/the-tipping-point",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "books"
+   ],
+   "reads": 104754,
+   "saves": 16752,
+   "cover": "https://static.deepstash.com/book-covers/317337_the_tipping_point.webp",
+   "subtitle": "How Small Actions Cause Big Changes"
   },
   {
    "id": "325297",
    "title": "The Toyota Way",
    "author": "Jeffrey K. Liker",
    "url": "https://deepstash.com/book/325297/the-toyota-way",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "corporateculture",
+    "strategy",
+    "leadershipandmanagement",
+    "books"
+   ],
+   "reads": 234419,
+   "saves": 49142,
+   "cover": "https://static.deepstash.com/book-covers/325297_cover_1786116180.jpg",
+   "subtitle": "Make problems impossible to hide"
   },
   {
    "id": "311328",
    "title": "The Trading Game",
    "author": "Gary Stevenson",
    "url": "https://deepstash.com/book/311328/the-trading-game",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "economics",
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 105321,
+   "saves": 18079,
+   "cover": "https://static.deepstash.com/book-covers/311328_the_trading_game.webp",
+   "subtitle": "Survive the ruthless world of finance"
   },
   {
    "id": "1319",
@@ -5822,14 +8723,32 @@
    "title": "The Wager",
    "author": "David Grann",
    "url": "https://deepstash.com/book/317280/the-wager",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "history",
+    "books"
+   ],
+   "reads": 63920,
+   "saves": 4335,
+   "cover": "https://static.deepstash.com/book-covers/317280_the_wager.webp",
+   "subtitle": "Shipwreck, Mutiny, and Murder"
   },
   {
    "id": "327250",
    "title": "The War of Art",
    "author": "Steven Pressfield",
    "url": "https://deepstash.com/book/327250/the-war-of-art",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "creativity",
+    "books"
+   ],
+   "reads": 43252,
+   "saves": 5357,
+   "cover": "https://static.deepstash.com/book-covers/327250_cover_1795797529429.png",
+   "subtitle": "Why you stall on goals, and how to start"
   },
   {
    "id": "2822",
@@ -5854,21 +8773,50 @@
    "title": "The Year of Magical Thinking",
    "author": "Joan Didion",
    "url": "https://deepstash.com/book/327192/the-year-of-magical-thinking",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "mentalhealth",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 28023,
+   "saves": 2325,
+   "cover": "https://static.deepstash.com/book-covers/327192_cover_1795605526955.png",
+   "subtitle": "How the mind moves through loss"
   },
   {
    "id": "327251",
    "title": "Think and Grow Rich",
    "author": "Napoleon Hill",
    "url": "https://deepstash.com/book/327251/think-and-grow-rich",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "moneyandinvestments",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 90962,
+   "saves": 15359,
+   "cover": "https://static.deepstash.com/book-covers/327251_cover_1795801139543.png",
+   "subtitle": "Turn a wish into a plan you follow"
   },
   {
    "id": "317261",
    "title": "Think Like a Monk",
    "author": "Jay Shetty",
    "url": "https://deepstash.com/book/317261/think-like-a-monk",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "books"
+   ],
+   "reads": 145023,
+   "saves": 30136,
+   "cover": "https://static.deepstash.com/book-covers/317261_think_like_a_monk.webp",
+   "subtitle": "Train your mind for peace"
   },
   {
    "id": "291626",
@@ -6052,14 +9000,31 @@
    "title": "Thinking in Systems",
    "author": "Donella H. Meadows",
    "url": "https://deepstash.com/book/311337/thinking-in-systems",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "problemsolving",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 213941,
+   "saves": 48471,
+   "cover": "https://static.deepstash.com/book-covers/311337_thinking_in_systems.webp",
+   "subtitle": "Fix problems at their root cause"
   },
   {
    "id": "325754",
    "title": "Thinking, Fast and Slow",
    "author": "Daniel Kahneman",
    "url": "https://deepstash.com/book/325754/thinking-fast-and-slow",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "books"
+   ],
+   "reads": 146666,
+   "saves": 48625,
+   "cover": "https://static.deepstash.com/book-covers/325754_cover_1788262806750.jpg",
+   "subtitle": "Catch your mind's costly mistakes"
   },
   {
    "id": "1296",
@@ -6093,21 +9058,53 @@
    "title": "Thus Spoke Zarathustra",
    "author": "Friedrich Nietzsche",
    "url": "https://deepstash.com/book/327019/thus-spoke-zarathustra",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "books"
+   ],
+   "reads": 45055,
+   "saves": 4380,
+   "cover": "https://static.deepstash.com/book-covers/327019_cover_1794904030681.jpg",
+   "subtitle": "A Book for All and None"
   },
   {
    "id": "327369",
    "title": "Tiny Beautiful Things",
    "author": "Cheryl Strayed",
    "url": "https://deepstash.com/book/327369/tiny-beautiful-things",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mentalhealth",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 62114,
+   "saves": 5015,
+   "cover": "https://static.deepstash.com/book-covers/327369_cover_1796310667974.png",
+   "subtitle": "Advice on love and life from Dear Sugar"
   },
   {
    "id": "326712",
    "title": "To Sell Is Human",
    "author": "Daniel H. Pink",
    "url": "https://deepstash.com/book/326712/to-sell-is-human",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "career",
+    "marketingandsales",
+    "communication",
+    "books"
+   ],
+   "reads": 55663,
+   "saves": 10434,
+   "cover": "https://static.deepstash.com/book-covers/326712_cover_1793619832691.jpg",
+   "subtitle": "How to move others in everyday work"
   },
   {
    "id": "12112",
@@ -6123,14 +9120,30 @@
    "title": "Trick Mirror",
    "author": "Jia Tolentino",
    "url": "https://deepstash.com/book/312398/trick-mirror",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 66321,
+   "saves": 6094,
+   "cover": "https://static.deepstash.com/book-covers/312398_trick_mirror.webp",
+   "subtitle": "Survive the modern internet"
   },
   {
    "id": "323403",
    "title": "Troy",
    "author": "Stephen Fry",
    "url": "https://deepstash.com/book/323403/troy",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "books"
+   ],
+   "reads": 72689,
+   "saves": 9313,
+   "cover": "https://static.deepstash.com/book-covers/323403_cover_1784107814.jpg",
+   "subtitle": "The choice that burned a city"
   },
   {
    "id": "156",
@@ -6147,7 +9160,16 @@
    "title": "Ultralearning",
    "author": "Scott Young",
    "url": "https://deepstash.com/book/317253/ultralearning",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "education",
+    "books"
+   ],
+   "reads": 140928,
+   "saves": 32428,
+   "cover": "https://static.deepstash.com/book-covers/317253_ultralearning.webp",
+   "subtitle": "Master Hard Skills in Record Time"
   },
   {
    "id": "1151",
@@ -6165,14 +9187,31 @@
    "title": "Unfu*k Yourself",
    "author": "Gary John Bishop",
    "url": "https://deepstash.com/book/317303/unfuk-yourself",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 206641,
+   "saves": 41702,
+   "cover": "https://static.deepstash.com/book-covers/317303_cover_1784886931.jpg",
+   "subtitle": "Get out of your head and into your life"
   },
   {
    "id": "291596",
    "title": "Unshakeable",
    "author": "Tony Robbins",
    "url": "https://deepstash.com/book/291596/unshakeable",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "moneyandinvestments",
+    "books"
+   ],
+   "reads": 213011,
+   "saves": 37000,
+   "cover": "https://static.deepstash.com/book-covers/291596_unshakeable.webp",
+   "subtitle": "Your Financial Freedom Playbook"
   },
   {
    "id": "189",
@@ -6188,7 +9227,19 @@
    "title": "Valuable Humans in Transit and Other Stories",
    "author": "qntm",
    "url": "https://deepstash.com/book/326276/valuable-humans-in-transit-and-other-stories",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "sciencefiction",
+    "technologyandthefuture",
+    "artificialintelligence",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 91849,
+   "saves": 14269,
+   "cover": "https://static.deepstash.com/book-covers/326276_cover_1791272392215.png",
+   "subtitle": "Minds, machines, and what we owe them"
   },
   {
    "id": "12349",
@@ -6204,14 +9255,34 @@
    "title": "Wanting",
    "author": "Luke Burgis",
    "url": "https://deepstash.com/book/311332/wanting",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "books"
+   ],
+   "reads": 99610,
+   "saves": 8105,
+   "cover": "https://static.deepstash.com/book-covers/311332_wanting.webp",
+   "subtitle": "Why we chase what we do not need"
   },
   {
    "id": "326903",
    "title": "Ways of Seeing",
    "author": "John Berger",
    "url": "https://deepstash.com/book/326903/ways-of-seeing",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "education",
+    "entertainment",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 45088,
+   "saves": 4748,
+   "cover": "https://static.deepstash.com/book-covers/326903_cover_1794586301540.png",
+   "subtitle": "Learn to read the images around you"
   },
   {
    "id": "460",
@@ -6227,7 +9298,19 @@
    "title": "What Do We Do with All These Fools?",
    "author": "Theodor Paleologu",
    "url": "https://deepstash.com/book/325700/what-do-we-do-with-all-these-fools",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "philosophy",
+    "history",
+    "education",
+    "artsandculture",
+    "books"
+   ],
+   "reads": 281997,
+   "saves": 54533,
+   "cover": "https://static.deepstash.com/book-covers/325700_cover_1788009134.jpg",
+   "subtitle": "2,500 Years of Answers to Stupidity"
   },
   {
    "id": "251",
@@ -6261,7 +9344,19 @@
    "title": "What Happened to You?",
    "author": "Oprah Winfrey and Bruce D. Perry",
    "url": "https://deepstash.com/book/327631/what-happened-to-you",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "mindfulness",
+    "habits",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 52357,
+   "saves": 887,
+   "cover": "https://static.deepstash.com/book-covers/327631_cover_1797266936068.jpg",
+   "subtitle": "Conversations on Trauma, Resilience, and Healing"
   },
   {
    "id": "1376",
@@ -6277,7 +9372,17 @@
    "title": "What to Expect When You're Expecting",
    "author": "Heidi Murkoff",
    "url": "https://deepstash.com/book/327248/what-to-expect-when-youre-expecting",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "health",
+    "parenting",
+    "books"
+   ],
+   "reads": 25190,
+   "saves": 651,
+   "cover": "https://static.deepstash.com/book-covers/327248_cover_1795783451556.png",
+   "subtitle": "Calm answers to real pregnancy worries"
   },
   {
    "id": "1115",
@@ -6314,14 +9419,34 @@
    "title": "Who Moved My Cheese?",
    "author": "Spencer Johnson",
    "url": "https://deepstash.com/book/327419/who-moved-my-cheese",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "productivity",
+    "personaldevelopment",
+    "motivationandinspiration",
+    "habits",
+    "timemanagement",
+    "books"
+   ],
+   "reads": 49314,
+   "saves": 6062,
+   "cover": "https://static.deepstash.com/book-covers/327419_cover_1796559955908.png",
+   "subtitle": "An A-Mazing Way to Deal with Change"
   },
   {
    "id": "322546",
    "title": "Why Buddhism is True",
    "author": "Robert Wright",
    "url": "https://deepstash.com/book/322546/why-buddhism-is-true",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "philosophy",
+    "books"
+   ],
+   "reads": 102110,
+   "saves": 19318,
+   "cover": "https://static.deepstash.com/book-covers/322546_cover_1780675108.jpg",
+   "subtitle": "What the Buddha knew, science is only beginning to prove"
   },
   {
    "id": "1483",
@@ -6337,35 +9462,84 @@
    "title": "Why Fish Dont Exist",
    "author": "Lulu Miller",
    "url": "https://deepstash.com/book/326305/why-fish-dont-exist",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "history",
+    "personaldevelopment",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 55618,
+   "saves": 6936,
+   "cover": "https://static.deepstash.com/book-covers/326305_cover_1791470220297.png",
+   "subtitle": "Question every category you inherited"
   },
   {
    "id": "311341",
    "title": "Why We Die",
    "author": "Venki Ramakrishnan",
    "url": "https://deepstash.com/book/311341/why-we-die",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "scienceandnature",
+    "books"
+   ],
+   "reads": 111926,
+   "saves": 16549,
+   "cover": "https://static.deepstash.com/book-covers/311341_why_we_die.webp",
+   "subtitle": "The hidden biology of aging"
   },
   {
    "id": "327078",
    "title": "Why Won't You Apologize?",
    "author": "Harriet Lerner",
    "url": "https://deepstash.com/book/327078/why-wont-you-apologize",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 36444,
+   "saves": 2523,
+   "cover": "https://static.deepstash.com/book-covers/327078_cover_1795084541922.png",
+   "subtitle": "Learn to apologize, repair, and let go"
   },
   {
    "id": "317252",
    "title": "Why Zebras Don’t Get Ulcers",
    "author": "Robert Sapolsky",
    "url": "https://deepstash.com/book/317252/why-zebras-dont-get-ulcers",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "health",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 153965,
+   "saves": 23567,
+   "cover": "https://static.deepstash.com/book-covers/317252_why_zebras_don_t_get_ulcers.webp",
+   "subtitle": "Stop Stress Before It Kills You"
   },
   {
    "id": "327232",
    "title": "You Are a Badass",
    "author": "Jen Sincero",
    "url": "https://deepstash.com/book/327232/you-are-a-badass",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "personaldevelopment",
+    "motivationandinspiration",
+    "mentalhealth",
+    "books"
+   ],
+   "reads": 94148,
+   "saves": 11850,
+   "cover": "https://static.deepstash.com/book-covers/327232_cover_1795723035184.png",
+   "subtitle": "How to Stop Doubting Your Greatness and Start Living an Awesome Life"
   },
   {
    "id": "4687",
@@ -6382,7 +9556,17 @@
    "title": "You Are Not So Smart",
    "author": "David McRaney",
    "url": "https://deepstash.com/book/326750/you-are-not-so-smart",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "problemsolving",
+    "books"
+   ],
+   "reads": 58930,
+   "saves": 11297,
+   "cover": "https://static.deepstash.com/book-covers/326750_cover_1793880641741.jpg",
+   "subtitle": "Why Your Memory Is Mostly Fiction and Other Ways You Fool Yourself"
   },
   {
    "id": "12",
@@ -6408,14 +9592,296 @@
    "title": "You’re Not Listening",
    "author": "Kate Murphy",
    "url": "https://deepstash.com/book/326809/youre-not-listening",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "psychology",
+    "personaldevelopment",
+    "communication",
+    "loveandrelationships",
+    "books"
+   ],
+   "reads": 156696,
+   "saves": 28860,
+   "cover": "https://static.deepstash.com/book-covers/326809_cover_1794072622218.jpg",
+   "subtitle": "Listen better, feel less alone"
   },
   {
    "id": "311339",
    "title": "Zero to One",
    "author": "Peter Thiel & Blake Masters",
    "url": "https://deepstash.com/book/311339/zero-to-one",
-   "collections": []
+   "collections": [],
+   "topics": [
+    "entrepreneurship",
+    "startup",
+    "books"
+   ],
+   "reads": 96941,
+   "saves": 21891,
+   "cover": "https://static.deepstash.com/book-covers/311339_zero_to_one.webp",
+   "subtitle": "Build a monopoly, not a copy"
+  }
+ ],
+ "topics": [
+  {
+   "slug": "books",
+   "name": "Books",
+   "count": 333
+  },
+  {
+   "slug": "psychology",
+   "name": "Psychology",
+   "count": 129
+  },
+  {
+   "slug": "personaldevelopment",
+   "name": "Personal Development",
+   "count": 125
+  },
+  {
+   "slug": "philosophy",
+   "name": "Philosophy",
+   "count": 52
+  },
+  {
+   "slug": "history",
+   "name": "History",
+   "count": 47
+  },
+  {
+   "slug": "mentalhealth",
+   "name": "Mental Health",
+   "count": 34
+  },
+  {
+   "slug": "artsandculture",
+   "name": "Arts & Culture",
+   "count": 30
+  },
+  {
+   "slug": "productivity",
+   "name": "Productivity",
+   "count": 29
+  },
+  {
+   "slug": "motivationandinspiration",
+   "name": "Motivation & Inspiration",
+   "count": 29
+  },
+  {
+   "slug": "scienceandnature",
+   "name": "Science & Nature",
+   "count": 28
+  },
+  {
+   "slug": "economics",
+   "name": "Economics",
+   "count": 25
+  },
+  {
+   "slug": "loveandrelationships",
+   "name": "Love & Relationships",
+   "count": 25
+  },
+  {
+   "slug": "communication",
+   "name": "Communication",
+   "count": 25
+  },
+  {
+   "slug": "health",
+   "name": "Health",
+   "count": 25
+  },
+  {
+   "slug": "leadershipandmanagement",
+   "name": "Leadershipandmanagement",
+   "count": 22
+  },
+  {
+   "slug": "moneyandinvestments",
+   "name": "Moneyandinvestments",
+   "count": 20
+  },
+  {
+   "slug": "entrepreneurship",
+   "name": "Entrepreneurship",
+   "count": 18
+  },
+  {
+   "slug": "startup",
+   "name": "Startup",
+   "count": 18
+  },
+  {
+   "slug": "habits",
+   "name": "Habits",
+   "count": 17
+  },
+  {
+   "slug": "education",
+   "name": "Education",
+   "count": 14
+  },
+  {
+   "slug": "business",
+   "name": "Business",
+   "count": 13
+  },
+  {
+   "slug": "politics",
+   "name": "Politics",
+   "count": 12
+  },
+  {
+   "slug": "problemsolving",
+   "name": "Problemsolving",
+   "count": 12
+  },
+  {
+   "slug": "technologyandthefuture",
+   "name": "Technologyandthefuture",
+   "count": 12
+  },
+  {
+   "slug": "strategy",
+   "name": "Strategy",
+   "count": 12
+  },
+  {
+   "slug": "mindfulness",
+   "name": "Mindfulness",
+   "count": 9
+  },
+  {
+   "slug": "entertainment",
+   "name": "Entertainment",
+   "count": 9
+  },
+  {
+   "slug": "parenting",
+   "name": "Parenting",
+   "count": 9
+  },
+  {
+   "slug": "marketingandsales",
+   "name": "Marketingandsales",
+   "count": 8
+  },
+  {
+   "slug": "career",
+   "name": "Career",
+   "count": 8
+  },
+  {
+   "slug": "creativity",
+   "name": "Creativity",
+   "count": 6
+  },
+  {
+   "slug": "religionandspirituality",
+   "name": "Religionandspirituality",
+   "count": 6
+  },
+  {
+   "slug": "timemanagement",
+   "name": "Time Management",
+   "count": 6
+  },
+  {
+   "slug": "corporateculture",
+   "name": "Corporateculture",
+   "count": 5
+  },
+  {
+   "slug": "teamwork",
+   "name": "Teamwork",
+   "count": 5
+  },
+  {
+   "slug": "space",
+   "name": "Space",
+   "count": 4
+  },
+  {
+   "slug": "longevity",
+   "name": "Longevity",
+   "count": 4
+  },
+  {
+   "slug": "writing",
+   "name": "Writing",
+   "count": 3
+  },
+  {
+   "slug": "food",
+   "name": "Food",
+   "count": 3
+  },
+  {
+   "slug": "movies",
+   "name": "Movies",
+   "count": 2
+  },
+  {
+   "slug": "product",
+   "name": "Product",
+   "count": 2
+  },
+  {
+   "slug": "meditation",
+   "name": "Meditation",
+   "count": 1
+  },
+  {
+   "slug": "computerscience",
+   "name": "Computerscience",
+   "count": 1
+  },
+  {
+   "slug": "travel",
+   "name": "Travel",
+   "count": 1
+  },
+  {
+   "slug": "music",
+   "name": "Music",
+   "count": 1
+  },
+  {
+   "slug": "softwareengineering",
+   "name": "Softwareengineering",
+   "count": 1
+  },
+  {
+   "slug": "humanresources",
+   "name": "Humanresources",
+   "count": 1
+  },
+  {
+   "slug": "exerciseandfitness",
+   "name": "Exerciseandfitness",
+   "count": 1
+  },
+  {
+   "slug": "sports",
+   "name": "Sports",
+   "count": 1
+  },
+  {
+   "slug": "fashion",
+   "name": "Fashion",
+   "count": 1
+  },
+  {
+   "slug": "sciencefiction",
+   "name": "Sciencefiction",
+   "count": 1
+  },
+  {
+   "slug": "artificialintelligence",
+   "name": "Artificial Intelligence",
+   "count": 1
   }
  ]
 }
