@@ -16596,5 +16596,19 @@
    "name": "Artificial Intelligence",
    "count": 1
   }
+ ],
+ "paladinCharacters": [
+  {
+   "name": "Thomas Edison",
+   "img": "https://static.learnpaladin.com/characters/cards/thomas_edison-1748954991.png"
+  },
+  {
+   "name": "Tiberius",
+   "img": "https://static.learnpaladin.com/characters/cards/tiberius-1750793885.png"
+  },
+  {
+   "name": "Alan Turing",
+   "img": "https://static.learnpaladin.com/characters/cards/alan_turing-1749225118.png"
+  }
  ]
 }

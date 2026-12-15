@@ -199,12 +199,27 @@ const topicsOut = [...topicCounts.entries()]
   .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
 console.log(`lessons: ${metas.length} (with author: ${metas.filter((l) => l.author).length}, tagged: ${metas.filter((l) => l.collections.length).length}, with reads: ${metas.filter((l) => l.reads).length})`);
+let paladinCharacters = [];
+try {
+  const palHtml = await fetchText('https://learnpaladin.com/stories');
+  const seenImgs = new Set();
+  for (const match of palHtml.matchAll(/https:\/\/static\.learnpaladin\.com\/characters\/cards\/([a-z0-9_]+)-\d+\.png/g)) {
+    if (seenImgs.has(match[0])) continue;
+    seenImgs.add(match[0]);
+    paladinCharacters.push({
+      name: match[1].split('_').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
+      img: match[0],
+    });
+  }
+} catch { /* Paladin showcase is optional garnish */ }
+
 const out = {
   updatedAt: new Date().toISOString().slice(0, 10),
   source: 'Deepstash (deepstash.com)',
   note: 'Catalogue metadata from Deepstash public sitemaps (books + collections) and embedded book objects. Lesson text opens live from Deepstash.',
   collections: collectionsOut,
   topics: topicsOut,
+  paladinCharacters,
   lessons: metas,
 };
 await writeFile(join(here, '..', 'data', 'lessons.json'), `${JSON.stringify(out, null, 1)}\n`);

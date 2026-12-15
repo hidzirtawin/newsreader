@@ -283,6 +283,9 @@ async function browserChecks() {
       assert.ok(videoCards >= 4, `only ${videoCards} Deepstash video cards`);
       const sisterCards = await page.locator('.sister-card').count();
       assert.ok(sisterCards >= 4, `only ${sisterCards} sister app cards`);
+      await page.waitForSelector('.sister-video', { timeout: 45_000 });
+      const sisterVideos = await page.locator('.sister-video').count();
+      assert.ok(sisterVideos >= 4, `only ${sisterVideos} sister video thumbs`);
       await page.evaluate(() => {
         const card = [...document.querySelectorAll('.lesson-card')].find((e) => (e.dataset.lessonTitle || '').includes('search for meaning'));
         card?.click();

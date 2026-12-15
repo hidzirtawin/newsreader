@@ -841,6 +841,7 @@ async function syncLessonsCatalogue() {
     try { existing = JSON.parse(await readFile(lessonsPath, 'utf8')); } catch { /* first run */ }
     let catalogue = Array.isArray(existing.lessons) ? existing.lessons : [];
     let collections = Array.isArray(existing.collections) ? existing.collections : [];
+    let paladinCharacters = Array.isArray(existing.paladinCharacters) ? existing.paladinCharacters : [];
     const idOf = (value) => String(value || '').match(/\/book\/(\d+)\//)?.[1] || '';
     const known = new Set(catalogue.map((item) => String(item.id)));
     const fresh = bookUrls.filter((url) => { const id = idOf(url); return id && !known.has(id); });
@@ -908,6 +909,30 @@ async function syncLessonsCatalogue() {
       changed = true;
     }
 
+    // Paladin featured characters (public /stories showcase) — cheap
+    // one-fetch refresh so the strip stays current.
+    try {
+      const palRes = await fetch('https://learnpaladin.com/stories', {
+        headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(20000),
+      });
+      if (palRes.ok) {
+        const palHtml = await palRes.text();
+        const seenImgs = new Set();
+        const chars = [];
+        for (const match of palHtml.matchAll(/https:\/\/static\.learnpaladin\.com\/characters\/cards\/([a-z0-9_]+)-\d+\.png/g)) {
+          const img = match[0];
+          if (seenImgs.has(img)) continue;
+          seenImgs.add(img);
+          const name = match[1].split('_').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+          chars.push({ name, img });
+        }
+        if (chars.length && JSON.stringify(chars.map((c) => c.img)) !== JSON.stringify(paladinCharacters.map((c) => c.img))) {
+          paladinCharacters = chars;
+          changed = true;
+        }
+      }
+    } catch { /* characters refresh is best-effort */ }
+
     if (!changed) return null;
     const seen = new Set();
     catalogue = catalogue.filter((item) => (seen.has(String(item.id)) ? false : (seen.add(String(item.id)), true)));
@@ -922,6 +947,7 @@ async function syncLessonsCatalogue() {
       note: 'Catalogue metadata from Deepstash public sitemaps (books + collections) and embedded book objects. Lesson text opens live from Deepstash.',
       collections,
       topics,
+      paladinCharacters,
       lessons: catalogue,
     });
     console.log(`Lessons catalogue: ${catalogue.length} books, ${collections.length} collections.`);

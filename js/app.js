@@ -431,6 +431,8 @@ const state = {
   lessonTopic: '',
   deepstashVideos: [],
   deepstashVideosLoading: false,
+  sisterVideos: {},
+  paladinCharacters: [],
   lessonSort: 'newest',
   lessonQuery: '',
   audiobookBookId: '',
@@ -9701,6 +9703,7 @@ async function loadLessonsData(force = false) {
     let best = null;
     let bestCollections = [];
     let bestTopics = [];
+    let bestPaladinCharacters = [];
     const enrichById = new Map();
     for (const url of dataSources('lessons.json', Date.now())) {
       try {
@@ -9714,6 +9717,9 @@ async function loadLessonsData(force = false) {
         }
         if (Array.isArray(data?.topics) && data.topics.length > bestTopics.length) {
           bestTopics = data.topics;
+        }
+        if (Array.isArray(data?.paladinCharacters) && data.paladinCharacters.length > bestPaladinCharacters.length) {
+          bestPaladinCharacters = data.paladinCharacters;
         }
         for (const item of arr) {
           const rich = {};
@@ -9737,6 +9743,7 @@ async function loadLessonsData(force = false) {
     state.lessons = best;
     state.lessonCollections = bestCollections;
     state.lessonTopics = bestTopics;
+    state.paladinCharacters = bestPaladinCharacters;
     if (token) state.lessonsVersion = token;
   } catch (error) {
     if (!state.lessons.length) state.lessonsError = error?.message || 'Lessons could not be loaded.';
@@ -9842,6 +9849,7 @@ const SISTER_APPS = [
     id: 'empirio', name: 'Empirio', icon: '💼',
     tagline: 'Business lessons in 5 minutes a day — finance, strategy & growth.',
     youtubeShowId: 'empirio-youtube',
+    youtubeChannelId: 'UC9Xkme7i21E9LrIr3goO0XQ',
     ios: 'https://apps.apple.com/us/app/empirio-learn-business/id6759285666?uo=4',
     android: '',
     site: 'https://empirioapp.com',
@@ -9850,6 +9858,7 @@ const SISTER_APPS = [
     id: 'dilemmo', name: 'Dilemmo', icon: '⚖️',
     tagline: 'Make better decisions — daily dilemmas, Stoic quotes & shortcasts.',
     youtubeShowId: 'dilemmo-youtube',
+    youtubeChannelId: 'UC4cGU5msbJpXbW59npHyjfw',
     ios: 'https://apps.apple.com/us/app/dilemmo-make-better-decisions/id6758148536?uo=4',
     android: 'https://play.google.com/store/apps/details?id=app.dilemmo',
     site: 'https://dilemmo.app',
@@ -9858,6 +9867,7 @@ const SISTER_APPS = [
     id: 'paladin', name: 'Paladin', icon: '🏛️',
     tagline: 'Learn history in 5 minutes a day — legendary figures & epic stories.',
     youtubeShowId: 'paladin-youtube',
+    youtubeChannelId: 'UCYCyyfNWSMoxbuQg8igEcFw',
     ios: 'https://apps.apple.com/us/app/paladin-learn-history/id6511242367?uo=4',
     android: 'https://play.google.com/store/apps/details?id=com.learnpaladin',
     site: 'https://learnpaladin.com',
@@ -9872,6 +9882,33 @@ const SISTER_APPS = [
   },
 ];
 
+function sisterVideosMarkup(app) {
+  const videos = state.sisterVideos?.[app.id] || [];
+  if (!videos.length) return '';
+  return `<span class="sister-videos">${videos.slice(0, 3).map((v) => `
+    <button type="button" class="sister-video" data-sister-watch="${app.youtubeShowId}" aria-label="Watch ${esc(v.title || app.name)}">
+      <img src="${esc(v.imageUrl || '')}" alt="" loading="lazy" decoding="async">
+      ${v.length ? `<span class="ds-video-len">${esc(v.length)}</span>` : ''}
+      <span class="sister-video-title">${esc(v.title || '')}</span>
+    </button>`).join('')}</span>`;
+}
+
+async function ensureSisterVideos(app) {
+  if (!app.youtubeChannelId || state.sisterVideos?.[app.id]?.length || !REMOTE_DATA_BASE) return;
+  try {
+    const response = await fetch(
+      `${REMOTE_DATA_BASE}/youtube-recent?channelId=${encodeURIComponent(app.youtubeChannelId)}&limit=6`,
+      { cache: 'no-cache' },
+    );
+    if (!response.ok) return;
+    const data = await response.json();
+    if (!Array.isArray(data?.videos) || !data.videos.length) return;
+    state.sisterVideos[app.id] = data.videos;
+    const host = document.querySelector(`[data-sister-videos="${app.id}"]`);
+    if (host && state.listenMode === 'lessons') host.innerHTML = sisterVideosMarkup(app);
+  } catch { /* sister strips are garnish — never disturb the desk */ }
+}
+
 function sisterAppsMarkup() {
   const cards = SISTER_APPS.map((app) => `
     <article class="sister-card">
@@ -9879,12 +9916,18 @@ function sisterAppsMarkup() {
       <span class="lesson-card-main">
         <span class="lesson-title">${esc(app.name)}</span>
         <span class="lesson-author">${esc(app.tagline)}</span>
+        ${app.id === 'paladin' && state.paladinCharacters?.length ? `<span class="paladin-chars">${state.paladinCharacters.map((c) => `
+          <button type="button" class="paladin-char" data-external-url="https://learnpaladin.com/stories" aria-label="Meet ${esc(c.name)} on Paladin">
+            <img src="${esc(c.img)}" alt="" loading="lazy" decoding="async">
+            <span>${esc(c.name)}</span>
+          </button>`).join('')}</span>` : ''}
         <span class="sister-actions">
           ${app.youtubeShowId ? `<button type="button" class="form-btn" data-sister-watch="${app.youtubeShowId}">▶ Watch lessons</button>` : ''}
           ${app.ios ? `<button type="button" class="form-btn" data-external-url="${esc(app.ios)}">iOS ↗</button>` : ''}
           ${app.android ? `<button type="button" class="form-btn" data-external-url="${esc(app.android)}">Android ↗</button>` : ''}
           ${app.site ? `<button type="button" class="form-btn" data-external-url="${esc(app.site)}">Website ↗</button>` : ''}
         </span>
+        <span data-sister-videos="${app.id}">${sisterVideosMarkup(app)}</span>
       </span>
     </article>`).join('');
   return `<div class="listen-section-head">
@@ -10029,6 +10072,7 @@ function renderLessonsView() {
     if (state.listenMode === 'lessons' && state.lessons.length !== renderedCount) renderLessonsView();
   });
   ensureDeepstashVideos();
+  SISTER_APPS.forEach((app) => ensureSisterVideos(app));
 }
 
 function applyLessonFilter() {
