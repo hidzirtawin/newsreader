@@ -10901,6 +10901,9 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
     // AbortError — that is not a real failure, so recovery must continue.
     if (error?.name === 'AbortError') return;
     if (state.player.type !== type || state.player.id !== id) return; // a newer playback owns the state
+    // Radio blocked in your country (e.g. Singapore feeds geo-fenced by
+    // region): retry once through the Worker audio proxy server-side.
+    if (type === 'radio' && error?.name !== 'NotAllowedError' && tryRadioProxyOnce()) return;
     if (type === 'podcast' && podcastWantPlaying && error?.name !== 'NotAllowedError') {
       // Keep the stall ladder alive (play → reload → Worker proxy) instead of
       // giving up on the first failure; it reports the final verdict.
@@ -11231,6 +11234,29 @@ function clearRadioStallTimer() {
     radioStallTimer = null;
   }
 }
+/* One-shot Worker-proxy retry for radio: some feeds (e.g. Singapore
+ * Mediacorp streams) are geo-fenced by country — the direct connection is
+ * refused with a "not available in your country" page. Routing the same
+ * stream through our Worker audio proxy (server-side fetch, normal
+ * playback for the listener) gets it playing. */
+function radioProxyUrl(original) {
+  return `${REMOTE_DATA_BASE}/audio?url=${encodeURIComponent(original)}`;
+}
+function tryRadioProxyOnce() {
+  if (state.player.type !== 'radio' || state.player.proxied || !REMOTE_DATA_BASE) return false;
+  const original = state.player.stream || '';
+  if (!/^https?:\/\//i.test(original) || original.includes('/audio?url=')) return false;
+  state.player.proxied = true;
+  const audio = els.audioPlayer;
+  suppressAudioError = true;
+  setAudioSource(radioProxyUrl(original));
+  radioSrcSetAt = Date.now();
+  suppressAudioError = false;
+  audio.play().catch(() => scheduleRadioReconnect(2500));
+  scheduleRadioReconnect(5000);
+  return true;
+}
+
 function onRadioStall() {
   if (state.player.type !== 'radio' || !state.player.playing) return;
   scheduleRadioReconnect(4000);
@@ -11267,7 +11293,10 @@ function resumeRadioStall(forId) {
     return;
   }
   radioReconnectAttempts += 1;
-  const src = state.player.stream || audio.currentSrc || audio.src || '';
+  const original = state.player.stream || audio.currentSrc || audio.src || '';
+  const src = state.player.proxied && original && !original.includes('/audio?url=')
+    ? radioProxyUrl(original)
+    : original;
   if (!src) {
     scheduleRadioReconnect(3000);
     return;
@@ -11487,7 +11516,9 @@ els.audioPlayer.addEventListener('error', () => {
     return;
   }
   if (state.player.type === 'radio' && state.player.playing) {
-    // Transient stream drop: reconnect a few times before giving up.
+    // Geo-blocked or dropped stream: first retry via the Worker proxy,
+    // then the reconnect ladder on whichever source is active.
+    if (tryRadioProxyOnce()) return;
     scheduleRadioReconnect(1200);
     return;
   }

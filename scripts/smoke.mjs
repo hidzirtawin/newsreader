@@ -211,6 +211,10 @@ async function browserChecks() {
       const bts = await page.locator('[data-station-id="er-bts"]').count();
       assert.ok(punk === 1 && irie === 1 && bts === 1, 'new genre stations missing');
       assert.ok(cards >= 320, `only ${cards} stations after genre packs`);
+      const class95 = await page.locator('[data-station-id="class95"]').count();
+      const blasts = await page.locator('[data-station-id="fm973-blasts"]').count();
+      assert.ok(class95 === 1 && blasts === 1, 'meWATCH / SG online stations missing');
+      assert.ok(cards >= 350, `only ${cards} stations after meWATCH pack`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
