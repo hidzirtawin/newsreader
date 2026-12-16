@@ -10514,6 +10514,7 @@ const RADIO_LOGO_DOMAINS = {
   // US pop / news / AU majors
   'z100': 'z100.iheart.com', 'kiis-la': 'kiisfm.iheart.com', 'hot-97': 'hot97.com', 'power-105': 'power1051.iheart.com',
   'npr': 'npr.org', 'abc-news-radio': 'abc.net.au', 'au-nova969': 'novafm.com.au',
+  'fip-reggae': 'radiofrance.fr',
   'au-kiis1065': 'kiis1065.com.au', 'au-triplem-sydney': 'triplem.com.au',
 };
 
