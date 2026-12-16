@@ -9930,12 +9930,10 @@ function sisterAppsMarkup() {
         <span data-sister-videos="${app.id}">${sisterVideosMarkup(app)}</span>
       </span>
     </article>`).join('');
-  return `<div class="listen-section-head">
-      <h3 class="listen-section-title">More from Brainstash · Sister apps</h3>
-      <span class="listen-section-line" aria-hidden="true"></span>
-      <span class="count-badge">Deepstash family</span>
-    </div>
-    <div class="sister-grid">${cards}</div>`;
+  return `<details class="sister-dropdown">
+    <summary class="sister-dropdown-summary">More from Brainstash — Empirio · Dilemmo · Paladin · Protocol <span class="sister-dropdown-count">${SISTER_APPS.length} apps</span></summary>
+    <div class="sister-grid">${cards}</div>
+  </details>`;
 }
 
 function renderLessonsView() {
@@ -10059,9 +10057,9 @@ function renderLessonsView() {
     </div>
     ${stashMarkup}
     <div data-deepstash-videos>${deepstashVideosMarkup()}</div>
-    ${sisterAppsMarkup()}
     <div class="lesson-grid">${cards}</div>
     <p class="listen-empty" data-lesson-empty hidden>No lessons match your search.</p>
+    ${sisterAppsMarkup()}
   </div>`;
   setStatus(`Lessons · ${state.lessons.length} bite-size book summaries from Deepstash`);
   applyLessonFilter();

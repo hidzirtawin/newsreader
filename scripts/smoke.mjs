@@ -283,6 +283,10 @@ async function browserChecks() {
       assert.ok(videoCards >= 4, `only ${videoCards} Deepstash video cards`);
       const sisterCards = await page.locator('.sister-card').count();
       assert.ok(sisterCards >= 4, `only ${sisterCards} sister app cards`);
+      const dropdownOpen = await page.evaluate(() => document.querySelector('.sister-dropdown')?.hasAttribute('open'));
+      assert.ok(dropdownOpen === false, 'sister apps dropdown should start collapsed (Deepstash is the highlight)');
+      await page.click('.sister-dropdown-summary');
+      await page.waitForTimeout(400);
       await page.waitForSelector('.sister-video', { timeout: 45_000 });
       const sisterVideos = await page.locator('.sister-video').count();
       assert.ok(sisterVideos >= 4, `only ${sisterVideos} sister video thumbs`);
