@@ -5019,11 +5019,46 @@ body.drive-active .dock-drive {
 
 @media (max-width: 720px) {
   .station-grid {
-    grid-template-columns: 1fr;
+    /* minmax(0,1fr), NOT bare 1fr: a bare 1fr track's minimum is its
+     * min-content, so the longest station card stretched the whole grid
+     * to 519px on a 390px iPhone (horizontal pan). */
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  .listen-region {
+    min-width: 0;
+  }
+
+  .listen-hero {
+    padding: 14px 12px 12px;
   }
 
   .listen-hero h2 {
     font-size: 1.3rem;
+  }
+
+  .listen-hero p {
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+
+  .station-card {
+    gap: 10px;
+    padding: 10px 11px;
+  }
+
+  .station-play {
+    width: 38px;
+    height: 38px;
+  }
+
+  .station-name {
+    font-size: 0.88rem;
+  }
+
+  .station-meta {
+    font-size: 0.68rem;
   }
 
   .audio-dock {

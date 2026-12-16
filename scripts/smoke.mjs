@@ -214,6 +214,15 @@ async function browserChecks() {
       await page.fill('[data-radio-search]', '');
       await page.waitForTimeout(300);
       assert.ok(await page.locator('[data-station-id="kroq"]').isVisible(), 'clearing radio search did not restore stations');
+      await page.setViewportSize({ width: 390, height: 844 });
+      await page.waitForTimeout(600);
+      const iphoneFit = await page.evaluate(() => ({
+        scrollW: document.documentElement.scrollWidth,
+        vw: document.documentElement.clientWidth,
+      }));
+      assert.ok(iphoneFit.scrollW <= iphoneFit.vw + 1, `radio page overflows iPhone: ${iphoneFit.scrollW}px > ${iphoneFit.vw}px`);
+      await page.setViewportSize({ width: 1280, height: 720 });
+      await page.waitForTimeout(300);
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
       return `${cards} stations`;
