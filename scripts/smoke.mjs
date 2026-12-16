@@ -219,6 +219,10 @@ async function browserChecks() {
       const arctic = await page.locator('[data-station-id="er-arctic-monkeys"]').count();
       assert.ok(oasis === 1 && arctic === 1, '90s/00s artist radio missing');
       assert.ok(cards >= 370, `only ${cards} stations after artist packs`);
+      const ikim = await page.locator('[data-station-id="ikimfm"]').count();
+      const tembang = await page.locator('[data-station-id="sbfm-tembang"]').count();
+      assert.ok(ikim === 1 && tembang === 1, 'Malaysian/Indonesian packs missing');
+      assert.ok(cards >= 395, `only ${cards} stations after MY/ID packs`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
