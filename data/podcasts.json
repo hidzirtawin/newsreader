@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:12:34.199Z",
+  "updatedAt": "2026-12-17T09:33:05.613Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -4908,6 +4908,90 @@
       "description": "Singapore and world headlines from The Straits Times newsroom.",
       "episodes": [
         {
+          "id": "art-655892e20130",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 5:01pm NEWS HEADLINES",
+          "description": "2026-12-17 17:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T09:24:33.000Z",
+          "duration": 212,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/c078da60-9abe-4b3b-8c73-b523009aec1e/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-5-01pm-news-headlines-1"
+        },
+        {
+          "id": "art-81fab6cd2c33",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 4:32pm NEWS HEADLINES",
+          "description": "2026-12-17 16:32 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T08:54:26.000Z",
+          "duration": 224,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/d9ea9a05-118f-4ed8-a082-b5230092ac9a/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-4-32pm-news-headlines-2"
+        },
+        {
+          "id": "art-9b4da270c1bd",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 4:01pm NEWS HEADLINES",
+          "description": "2026-12-17 16:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T08:24:34.000Z",
+          "duration": 224,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/27bf3d5a-de5e-491e-a1e8-b523008a708e/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-4-01pm-news-headlines"
+        },
+        {
+          "id": "art-6a406b5252c8",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 3:31pm NEWS HEADLINES",
+          "description": "2026-12-17 15:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T07:54:27.000Z",
+          "duration": 222,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/c31ef05e-867f-45f6-93ed-b52300822e92/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-3-31pm-news-headlines-3"
+        },
+        {
+          "id": "art-f86f474efdb8",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 3:01pm NEWS HEADLINES",
+          "description": "2026-12-17 15:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T07:24:26.000Z",
+          "duration": 222,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/1a235d63-a20a-41cc-aafe-b5230079f1c9/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-3-01pm-news-headlines-5"
+        },
+        {
+          "id": "art-516be645adc7",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 2:31pm NEWS HEADLINES",
+          "description": "2026-12-17 14:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T06:54:20.000Z",
+          "duration": 205,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/4e30d194-d59c-40a5-96fd-b5230071b242/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-2-31pm-news-headlines"
+        },
+        {
+          "id": "art-b065e38ea401",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 2:01pm NEWS HEADLINES",
+          "description": "2026-12-17 14:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T06:24:24.000Z",
+          "duration": 205,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/65b24556-25db-4cd9-8840-b523006973e5/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-2-01pm-news-headlines-4"
+        },
+        {
           "id": "art-91b36a7f8e58",
           "showId": "straits-times-headlines",
           "showName": "ST News Headlines",
@@ -5254,90 +5338,6 @@
           "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/d25bd597-b2c4-4285-966b-b522001f017b/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
           "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
           "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-9-31am-news-headlines-1"
-        },
-        {
-          "id": "art-c928fe498aa5",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 9:01am NEWS HEADLINES",
-          "description": "2026-12-16 09:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-16T01:23:05.000Z",
-          "duration": 212,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/fe0f8e2d-7044-4af4-ba48-b5220016b86f/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-9-01am-news-headlines-2"
-        },
-        {
-          "id": "art-c1c2a000bea9",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 8:31am NEWS HEADLINES",
-          "description": "2026-12-16 08:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-16T00:53:05.000Z",
-          "duration": 213,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/088d9689-4e0a-45b2-aee1-b522000e7cec/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-8-31am-news-headlines-1"
-        },
-        {
-          "id": "art-9bae9b144ba8",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 8:01am NEWS HEADLINES",
-          "description": "2026-12-16 08:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-16T00:22:55.000Z",
-          "duration": 213,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/09523751-cc32-4ebf-9cae-b522000636cc/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-8-01am-news-headlines-5"
-        },
-        {
-          "id": "art-8c5c9a33a6d2",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 7:32am NEWS HEADLINES",
-          "description": "2026-12-16 07:32 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-15T23:53:01.000Z",
-          "duration": 230,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/ed0f72f6-4ea2-41f1-93db-b52101897dcc/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-7-32am-news-headlines-1"
-        },
-        {
-          "id": "art-7767e7b28e9b",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 7:01am NEWS HEADLINES",
-          "description": "2026-12-16 07:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-15T23:23:07.000Z",
-          "duration": 229,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/9c51d0e7-623d-437a-90c7-b521018141ff/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-7-01am-news-headlines-4"
-        },
-        {
-          "id": "art-c4093e328bf7",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 6:31am NEWS HEADLINES",
-          "description": "2026-12-16 06:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-15T22:53:01.000Z",
-          "duration": 210,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/332052d9-fb5a-4275-bc3b-b5210178fb1d/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-6-31am-news-headlines-5"
-        },
-        {
-          "id": "art-64f2a4c8ecaa",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 6:02am NEWS HEADLINES",
-          "description": "2026-12-16 06:02 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-15T22:23:22.000Z",
-          "duration": 209,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/eaa165db-4db8-44ed-ab3b-b5210170c1a9/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-6-02am-news-headlines-1"
         }
       ]
     },
@@ -10251,12 +10251,12 @@
           "id": "art-1e263e807cb1",
           "showId": "sbs-indonesian",
           "showName": "SBS Indonesian",
-          "title": "Berita Terkini SBS Audio Program Bahasa Indonesia – Kamis 17 Desember 2026",
-          "description": "Berita Terkini SBS Audio Program Bahasa Indonesia – Kamis 17 Desember 2026 #sbsaudiopodcast",
+          "title": "Latest news SBS Audio Indonesian Program – Thursday 17 December 2026 - Berita Terkini SBS Audio Program Bahasa Indonesia – Kamis 17 Desember 2026",
+          "description": "Latest news SBS Audio Indonesian Program – Thursday 17 December 2026 - Berita Terkini SBS Audio Program Bahasa Indonesia – Kamis 17 Desember 2026 #sbsaudiopodcast - #sbsaudiopodcast",
           "pubDate": "2026-12-17T06:00:00.000Z",
           "duration": 319,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-indonesian/20261217170319_978349-indonesian-fcc1595a-168d-4bf7-9c94-4c262d6c2d01.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-827e-d839-abff-9afec5f40000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-indonesian/20261217170546_924000-sbs-podcasts-sbsindonesian-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-indonesian/20261217172359_324217-sbs-podcasts-sbsindonesian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/berita-terkini-sbs-audio-program-bahasa-indonesia-kamis-17-desember-2026/7pxt3enhs"
         },
         {
@@ -11158,7 +11158,7 @@
           "pubDate": "2026-12-17T05:52:00.000Z",
           "duration": 514,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261217165312_179792-arabic-b90c3a91-0d90-4502-beee-01417968b0d7.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-8283-d73b-abea-83cfa0fc0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261217165315_023175-sbs-arabic-arabic-3000px-2026-update.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261217171003_135582-sbs-arabic-arabic-3000px-2026-update.jpg",
           "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/government-reduces-subsidies-for-home-batteries-what-lies-ahead-for-australian-households-amid-the-rising-cost-of-living/f8xe44msn"
         },
         {
@@ -14253,6 +14253,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the cantonese-speaking community.",
       "episodes": [
         {
+          "id": "art-1b134c2dde4a",
+          "showId": "sbs-cantonese",
+          "showName": "SBS Cantonese",
+          "title": "SBS 晚間新聞 (2026 年 12 月 17 日)",
+          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "pubDate": "2026-12-17T07:30:00.000Z",
+          "duration": 396,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261217183015_823052-cantonese-1712-newsupdate.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-82c6-d339-adf3-aaf627ef0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217183019_529095-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261217-sbscantonese-nightly-news/332e72du7"
+        },
+        {
           "id": "art-f827eebb3e3f",
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
@@ -14268,12 +14280,12 @@
           "id": "art-3030cd5925c4",
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
-          "title": "【港人工程師轉工 18 次】回望崎嶇職場路 深信上天有安排",
-          "description": "從香港移民到墨爾本的退休工程師梁國才 (Danny) ，涉獵八個不同行業、從事過超過 19 份工作，雖然多次無奈要轉工，但他卻深信「上天自有安排」，令他每次待業之際總有出路。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "title": "【轉工18次】回顧崎嶇職場路 港人工程師Danny：一切自有安排",
+          "description": "香港移民墨爾本的退休工程師梁國才 (Danny)，涉獵八個不同行業，先後從事 19 份工作。曾多次無奈轉工，但始終深信「天自有安排」，每當面對失業或待業的困境，總能找到新的出路。 #sbsaudiopodcast #sbscantonese #cantonese",
           "pubDate": "2026-12-17T04:09:00.000Z",
           "duration": 1359,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261217151009_306583-cantonese-3e73594b-3f8f-4906-a718-351aecfd72cb.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-81e9-d18e-a9e2-adfb3b550000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217151142_892842-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217193450_717138-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fate-has-its-own-plan-how-18-career-changes-shaped-a-hong-kong-engineers-life-in-australia/ubulbmgym"
         },
         {
@@ -14297,7 +14309,7 @@
           "pubDate": "2026-12-17T03:06:00.000Z",
           "duration": 148,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261217140711_264574-cantonese-895018d1-e53c-42ee-b833-98f95daa3285.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-81dd-d5ed-a3bf-c1ff535c0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217140714_471605-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217173818_610695-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/unemployment-rate-declines-slightly-to-4-8pc/bqq6ooxip"
         },
         {
@@ -14305,11 +14317,11 @@
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
           "title": "2026年維州VCE學校排名 私校及女校稱霸",
-          "description": "維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese",
+          "description": "維州 VCE 考試成績已放榜，今年哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese",
           "pubDate": "2026-12-17T02:16:00.000Z",
           "duration": 125,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261217131618_598731-cantonese-c52dd3ff-02a7-464d-aa1f-9895cea087c7.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-7862-dd71-a1ae-7bfef8b20000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217131622_685113-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261217174255_276859-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/vce-schools-ranking-2026/cxwu83kxy"
         },
         {
@@ -14365,11 +14377,11 @@
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
           "title": "【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？",
-          "description": "近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半持金，套現約 72 億澳元。RBA 為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese",
+          "description": "近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半，套現約 72 億元。為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese",
           "pubDate": "2026-12-16T11:12:00.000Z",
           "duration": 606,
           "audioUrl": "https://sbs-podcast.streamguys1.com/global-finance/20261216221251_656954-cantonese-b645c3fd-3ad8-4117-9d51-61ab4afcaf29.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-7cbf-da18-abf7-7eff1bd20000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261217112250_356685-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261217175036_619150-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-17122026/0onzy10nh"
         },
         {
@@ -14671,18 +14683,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261214183358_167514-cantonese-1412-newsupdate.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-7377-d137-adee-ff77c27f0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261214184134_066127-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261214-sbscantonese-nightly-news/oyc08gqvx"
-        },
-        {
-          "id": "art-c5cad70f8701",
-          "showId": "sbs-cantonese",
-          "showName": "SBS Cantonese",
-          "title": "【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元",
-          "description": "雪梨一名 80 多歲華裔長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。警方懷疑，近期發生多宗禮品卡騙案，是以華人社區為目標。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "pubDate": "2026-12-14T07:22:00.000Z",
-          "duration": 704,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261214182228_967563-cantonese-23d0ca9b-c28e-4fea-a39b-5110b5635137.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-735d-ddca-a5ae-fb5ff99e0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261215074643_118988-sbs-podcasts-sbscantonese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/gift-card-scams-targeting-multicultural-communities/a9vz1jeqw"
         }
       ]
     },
@@ -16033,6 +16033,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the filipino-speaking community.",
       "episodes": [
         {
+          "id": "art-90c1f5ebd3f7",
+          "showId": "sbs-filipino",
+          "showName": "SBS Filipino",
+          "title": "Nagsasalita ka ba ng Bisaya? Iisang salita ngunit magkaiba ang kahulugan sa Filipino at Bisaya",
+          "description": "Isang salita ngunit magkaibang kahulugan sa Filipino and Bisaya. Nalilito ka ba? #sbsaudiopodcast 📢 Where to Catch SBS Filipino 🔊 On Air – Tune in to SBS Filipino on radio stations across Australia and website live stream, and TV Channel 302 from 10 AM to 11 AM AEST daily. 📲 Catch up episodes and stories – Visit sbs.com.au/filipino or stream on Spotify , Apple Podcasts , Youtube Podcasts , and SBS Audio app. 📣 Fo",
+          "pubDate": "2026-12-17T06:01:00.000Z",
+          "duration": 709,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-filipino/20261217170345_714762-filipino-05055a4a-e7df-4c26-9576-d4c932702bad.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-827b-d0ea-aba3-e2ff6d200000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-filipino/20261217171945_088463-sbs-podcasts-sbsfilipino-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/nagsasalita-ka-ba-ng-bisaya-iisang-salita-ngunit-magkaiba-ang-kahulugan-sa-filipino-at-bisaya/u1q48jjju"
+        },
+        {
           "id": "art-e5c820986a99",
           "showId": "sbs-filipino",
           "showName": "SBS Filipino",
@@ -16451,18 +16463,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-filipino/20261208110230_554830-filipino-410a40eb-dac6-4304-b72e-5bca7535677c.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-52ed-d5e7-a5eb-dbeffc430000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-filipino/20261208111453_804430-sbs-podcasts-sbsfilipino-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/mga-balita-ngayong-ika-8-ng-disyembre-2026/i5r6cspeg"
-        },
-        {
-          "id": "art-80b70997c5cc",
-          "showId": "sbs-filipino",
-          "showName": "SBS Filipino",
-          "title": "Navigating Australian nursing registration: What Filipino nurses need to prepare for - Mula Pilipinas patungong Australia: Ano ang mga opsyon para sa Filipino nurses?",
-          "description": "What does it take to become a registered nurse in Australia with a nursing degree from the Philippines? In the first of a three-part interview series, registered nurse, university lecturer, training and academic educator, Michelle Yawan Tolentino explains the different registration pathways, Ahpra and NMBA requirements, associated costs, examination preparation and career opportunities for Filipino-trained nurses see",
-          "pubDate": "2026-12-07T04:22:00.000Z",
-          "duration": 672,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-filipino/20261207152311_324711-filipino-fdc45140-233d-4a12-b08e-658a39a19201.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-4e90-dc9d-abfa-5ff19e8d0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-filipino/20261207154517_384947-sbs-podcasts-sbsfilipino-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/mula-pilipinas-patungong-australia-ano-ang-mga-opsyon-para-sa-filipino-nurses/984arpkep"
         }
       ]
     },
@@ -16923,6 +16923,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the german-speaking community.",
       "episodes": [
         {
+          "id": "art-ded044df3c7a",
+          "showId": "sbs-german",
+          "showName": "SBS German",
+          "title": "Bringing History to Life with AI - Wenn KI-Geschichte zum Leben erweckt",
+          "description": "Artificial intelligence is making it possible to recreate historical places and bygone eras in fascinating ways. But how realistic are these images, and who is responsible for the version of history they portray? Hamburg-based 3D animator Oliver Ende uses AI to create historical animations, including for productions by public broadcasters. The visual artist talks about the creative possibilities, the limitations of t",
+          "pubDate": "2026-12-17T07:38:00.000Z",
+          "duration": 1656,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-german/20261217183854_730151-german-6facb965-d6cf-47c0-beec-a47dd84eaa61.mp3?awCollectionId=sbs-german&awGenre=News&awEpisodeId=000001a2-82d3-dce6-a9a7-eadf651a0000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-german/20261217184244_962128-sbs-podcasts-sbsgerman-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/german/podcast-episode/wenn-ki-geschichte-zum-leben-erweckt/yepgs3bfv"
+        },
+        {
           "id": "art-e8399415228c",
           "showId": "sbs-german",
           "showName": "SBS German",
@@ -17341,18 +17353,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-in-german/20261202140001_115319-german-feb47b90-8f85-4ac7-9821-e0abc4a1e287.mp3?awCollectionId=sbs-german&awGenre=News&awEpisodeId=000001a2-3436-d208-abfa-b776361c0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-in-german/20261202140005_091576-sbs-examines-language-3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/german/de/podcast-episode/sbs-examines-auf-dem-gipfel-der-welt/ucsnbv3a3"
-        },
-        {
-          "id": "art-79be5c271080",
-          "showId": "sbs-german",
-          "showName": "SBS German",
-          "title": "Meldungen des Tages, Mittwoch 02.12.26",
-          "description": "Australische Wirtschaft wächst im dritten Quartal nur noch um 0,3 Prozent / Victorias Premierministerin Jess Wilson lässt indigene Flaggen aus Presseraum entfernen / Grüne könnten nach Labors Wahlniederlage in Victoria zur offiziellen Opposition werden / US-Investorenlegende Warren Buffett stirbt im Alter von 96 Jahren / US-Senator Chuck Schumer kündigt wirtschaftspolitische Offensive an und setzt sich parteiintern d",
-          "pubDate": "2026-12-02T01:23:00.000Z",
-          "duration": 199,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/meldungen-des-tages/20261203122333_320741-german-b8f1dbe7-ca20-4eca-8403-8377111abb5a.mp3?awCollectionId=sbs-german&awGenre=News&awEpisodeId=000001a2-3939-dc19-a1ff-3979d2d00000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/meldungen-des-tages/20261203122435_262168-sbs-podcasts-german-newsflash-3000x3000px-ltr.jpg",
-          "link": "https://www.sbs.com.au/language/german/de/podcast-episode/meldungen-des-tages-mittwoch-02-12-26/o6qokdzj9"
         }
       ]
     },
@@ -17367,6 +17367,18 @@
       "site": "https://www.sbs.com.au/language/greek/el/podcast/sbs-greek",
       "description": "Independent SBS Audio news and stories from Australia and the greek-speaking community.",
       "episodes": [
+        {
+          "id": "art-f150d458b588",
+          "showId": "sbs-greek",
+          "showName": "SBS Greek",
+          "title": "Αναπάντεχη πτώση της ανεργίας",
+          "description": "Πτώση σημείωσε η ανεργία στην Αυστραλία τον Νοέμβριο και διαμορφώθηκε στο 4,8%, σύμφωνα με στοιχεία που έδωσε σήμερα (17/12) η Στατιστική Υπηρεσία. #sbsaudiopodcast",
+          "pubDate": "2026-12-17T07:37:00.000Z",
+          "duration": 313,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261217183717_871441-greek-b3bf8a18-5c9c-4b8a-9b6d-212f1e973026.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-82e8-d0ea-aba3-e2fcce410000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261217183719_990557-sbs-podcasts-sbsgreek-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/unexpected-fall-in-unemployment/oyoun1vah"
+        },
         {
           "id": "art-9aa2140a8dd2",
           "showId": "sbs-greek",
@@ -17786,18 +17798,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261210174420_992763-greek-ea5e605a-9c46-4e2f-8015-5cbdbb4228f0.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-5ea4-dc1a-a9ba-dfadd7fc0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261210175941_192549-sbs-podcasts-sbsgreek-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/cuts-to-public-spending-in-the-mid-year-budget/yclivew26"
-        },
-        {
-          "id": "art-47b2afba4331",
-          "showId": "sbs-greek",
-          "showName": "SBS Greek",
-          "title": "Πολιτειακό δάνειο στηρίζει την παραγωγή ζάχαρης στο Κουήνσλαντ",
-          "description": "Το εργοστάσιο στηρίζει περίπου 200 καλλιεργητές και πάνω από 200 θέσεις εργασίας στην περιοχή. #sbsaudiopodcast",
-          "pubDate": "2026-12-10T05:59:00.000Z",
-          "duration": 373,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261210170005_605939-greek-a28a3ef4-a360-4ca1-a1d1-4aff4449d4b9.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-5e87-dc1a-a9ba-df8fb72b0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261210170008_071783-sbs-podcasts-sbsgreek-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/state-loan-supports-sugar-production-in-queensland/z7w3mqpc1"
         }
       ]
     },
@@ -17816,12 +17816,12 @@
           "id": "art-c662e2f6ae0c",
           "showId": "sbs-gujarati",
           "showName": "SBS Gujarati",
-          "title": "૧૭ ડિસેમ્બર ૨૦૨૬: ઓસ્ટ્રેલિયાની મુખ્ય અપડેટ",
-          "description": "SBS Gujarati પર ઓસ્ટ્રેલિયાના તાજા અને મહત્વના સમાચાર મેળવવા ઉપર ઓડિયો પ્લે બટન પર ક્લિક કરો #sbsaudiopodcast",
+          "title": "SBS Gujarati Australian update: 17 December 2026 - ૧૭ ડિસેમ્બર ૨૦૨૬: ઓસ્ટ્રેલિયાની મુખ્ય અપડેટ",
+          "description": "Listen to the latest Australian news from SBS Gujarati. - SBS Gujarati પર ઓસ્ટ્રેલિયાના તાજા અને મહત્વના સમાચાર મેળવવા ઉપર ઓડિયો પ્લે બટન પર ક્લિક કરો #sbsaudiopodcast - #sbsaudiopodcast",
           "pubDate": "2026-12-17T05:54:00.000Z",
           "duration": 202,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-gujarati/20261217165444_535770-gujarati-news-flash-1712.mp3?awCollectionId=sbs-gujarati&awGenre=News&awEpisodeId=000001a2-822d-d339-adf3-aa3f919b0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-gujarati/20261217165448_527590-sbs-podcasts-sbsgujarati-3000x3000px-2023-final.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-gujarati/20261217170738_446898-sbs-podcasts-sbsgujarati-3000x3000px-2023-final.jpg",
           "link": "https://www.sbs.com.au/language/gujarati/gu/podcast-episode/sbs-gujarati-australian-update-17-december-2026/xghse4cc3"
         },
         {
@@ -18703,6 +18703,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the hebrew-speaking community.",
       "episodes": [
         {
+          "id": "art-63aaf523cf6b",
+          "showId": "sbs-hebrew",
+          "showName": "SBS Hebrew",
+          "title": "Maddie Brygel on Bondi: “Whatever the circumstances, you can still choose your response.”",
+          "description": "As part of documenting the many strands of resilience and support around the Bondi anniversary, SBS Hebrew spoke to Maddie Brygel, a psychologist, who is the originator and host of 'After Bondi: Survivor Stories', a podcast examining the trauma of the Bondi terror attack from the perspectives of survivors and emergency workers. She started working on the podcast after offering her psychological services to families i",
+          "pubDate": "2026-12-17T08:12:00.000Z",
+          "duration": 695,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hebrew/20261217191308_775486-hebrew-8a4c6174-2854-4e24-bc61-babbab569a33.mp3?awCollectionId=sbs-hebrew&awGenre=News&awEpisodeId=000001a2-82f3-dd71-a1ae-ebff54850000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hebrew/20261217192242_015752-sbs-podcasts-sbshebrew-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/hebrew/en/podcast-episode/maddie-brygel-on-bondi-whatever-the-circumstances-you-can-still-choose-your-response/zj2jkiqe9"
+        },
+        {
+          "id": "art-36b054375af1",
+          "showId": "sbs-hebrew",
+          "showName": "SBS Hebrew",
+          "title": "“Restore the kind of nation we once were” - Vic Alhadeff, OAM, on Bondi and social cohesion",
+          "description": "A year after the Bondi attack, as part of the week's commemoration efforts and events, we spoke to community leader VIC Alhadeff. #sbsaudiopodcast A year after the Bondi attack, as part of the week's commemoration efforts and events, we spoke to community leader VIC Alhadeff. As the community celebrated Hanukkah, commemorated Bondi, and anticipated the release of the final report by the Royal Commission on Antisemiti",
+          "pubDate": "2026-12-17T06:42:00.000Z",
+          "duration": 1144,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hebrew/20261217174243_467433-hebrew-d60b0893-c6ba-4e6a-9c60-61c46c8132ad.mp3?awCollectionId=sbs-hebrew&awGenre=News&awEpisodeId=000001a2-8150-dfcf-a9e7-dd5475e90000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hebrew/20261217183332_705914-sbs-podcasts-sbshebrew-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/hebrew/en/podcast-episode/we-need-to-restore-the-kind-nation-vic-alhadeff-oam-on-bondi-and-more/te4dt0wy4"
+        },
+        {
           "id": "art-7a484b2a79ea",
           "showId": "sbs-hebrew",
           "showName": "SBS Hebrew",
@@ -19109,30 +19133,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hebrew/20261002164103_488382-hebrew-260ca03d-2573-438f-8eb0-0f07aae0f448.mp3?awCollectionId=sbs-hebrew&awGenre=News&awEpisodeId=000001a0-fb4a-d464-abf1-ff4b73720000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hebrew/20261002164107_126331-sbs-podcasts-sbshebrew-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/hebrew/en/podcast-episode/a-place-to-call-home-orly-house-opens-for-young-jewish-people/3ft28vouc"
-        },
-        {
-          "id": "art-4279bcaccf53",
-          "showId": "sbs-hebrew",
-          "showName": "SBS Hebrew",
-          "title": "Embracing Motherhood - The Covenant (part 3 of 3)",
-          "description": "When ancient Jewish law meets modern fertility medicine, who decides what is possible? In this final episode of Embracing Motherhood, SBS explores IVF, donor conception, genetic testing and surrogacy through a Jewish lens. Australian Jewish Fertility Network CEO Justine Saidman reveals how one woman’s grassroots effort to help a couple afford IVF grew into a national support network which challenged the stigma and he",
-          "pubDate": "2026-09-25T06:04:00.000Z",
-          "duration": 946,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hebrew/20260925160534_566598-hebrew-a92cbf0d-de66-452f-84ae-2367e3e29783.mp3?awCollectionId=sbs-hebrew&awGenre=News&awEpisodeId=000001a0-d71f-d33d-a5f2-f7ff819c0003&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hebrew/20260930162119_923964-sbs-podcasts-sbshebrew-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/hebrew/en/podcast-episode/embracing-motherhood-the-covenant-part-3-of-3/a1n9h2e7t"
-        },
-        {
-          "id": "art-cd9251cd0bcb",
-          "showId": "sbs-hebrew",
-          "showName": "SBS Hebrew",
-          "title": "Karen's story; from pregnancy to Lymphoma",
-          "description": "Blood cancer symptoms can be easy to dismiss as everyday illnesses, or in Karen Frenkiel’s case, even pregnancy symptoms. Karen was diagnosed with lymphoma just a few days after giving birth, after months of breathlessness and a persistent cough. Professor Miles Prince explains why blood cancers can be difficult to detect early, and what warning signs people should look out for. #sbsaudiopodcast Blood cancer symptoms",
-          "pubDate": "2026-09-25T02:08:00.000Z",
-          "duration": 514,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hebrew/20260925120817_149945-hebrew-751bc20f-86cc-49dd-8a4e-a02158e4e73c.mp3?awCollectionId=sbs-hebrew&awGenre=News&awEpisodeId=000001a0-d64c-d35f-a5fe-fefe2cec0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hebrew/20261009114402_300269-sbs-podcasts-sbshebrew-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/hebrew/en/podcast-episode/karens-story-from-pregnancy-to-lymphoma/bno7pfw87"
         }
       ]
     },
@@ -19147,6 +19147,18 @@
       "site": "https://www.sbs.com.au/language/hindi/hi/podcast/sbs-hindi",
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
+        {
+          "id": "art-50c7b61fe08b",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Who will lead the United Nations after Antonio Guterres? Global divisions complicate the race",
+          "description": "As Antonio Guterres' term nears its end, geopolitical tensions are shaping the race to lead the United Nations. We examine the leading candidates, diplomatic deadlock and questions about the organisation's future. #sbsaudiopodcast",
+          "pubDate": "2026-12-17T06:31:00.000Z",
+          "duration": 520,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261217173122_255812-hindi-43bd33a4-05a2-4442-a3f8-05729052f35d.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-8294-d8c8-adb3-beb5c9e00000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261217173124_534372-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/who-will-lead-the-united-nations-after-antonio-guterres-global-divisions-complicate-the-race/tdnzvceht"
+        },
         {
           "id": "art-b1571eb1e942",
           "showId": "sbs-hindi",
@@ -19566,18 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261207180235_980524-hindi-69bb5e11-073d-4b25-86dd-29a289d7e4e0.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-4f41-d565-a1be-ff6f89370000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261207180238_033468-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/india-report-supreme-court-forms-constitution-bench-to-hear-case-of-election-commissioners-appointment/iqt3fg96p"
-        },
-        {
-          "id": "art-1a0e8cabe2d8",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "Top News: Workers appeal to the Reserve Bank to not raise interest rates as the board meets",
-          "description": "Listen to the Top News of 07/12/2026 in Hindi. #sbsaudiopodcast",
-          "pubDate": "2026-12-07T05:52:00.000Z",
-          "duration": 296,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261207165241_614388-news7-dec.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-4ecc-dd67-a1fb-dfec6a730000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261207165245_527290-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-workers-appeal-to-the-reserve-bank-to-not-raise-interest-rates-as-the-board-meets/vq21sugns"
         }
       ]
     },
@@ -20483,6 +20483,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the japanese-speaking community.",
       "episodes": [
         {
+          "id": "art-350a749fc26c",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "From JET to regional revitalisation: An Australian’s mission to give back to Hasami, Nagasaki - 大好きな町のために。オーストラリア人が長崎・波佐見で挑む地域おこし",
+          "description": "Originally from Queensland, Australia, Kathryn Nolan joined the Regional Revitalization Corps in Hasami, Nagasaki, in 2024 after working as an Assistant Language Teacher (ALT) through the JET Programme. She shares how the passion of local craftspeople and her connections with the community inspired her to promote the town’s pottery heritage overseas and give back to the town she has come to love. - 400年以上の焼き物の歴史を持つ、長",
+          "pubDate": "2026-12-17T08:00:00.000Z",
+          "duration": 835,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261217190118_267472-japanese-adbbeb1a-4a7f-42c9-b716-279a4d79d279.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-539e-dec4-adee-5f9e720d0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261217190120_445360-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/hasami-regional-revitalisation-kathryn-nolan/6eaekk1p3"
+        },
+        {
+          "id": "art-9e54600b4a4f",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "#125 Returning or exchanging an item (Med) - SBS Learn English「商品の返品・交換で使う英語を学ぼう」",
+          "description": "Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 購入した商品を返品・交換する際に役立つ日常英語を学びましょう。返品の理由を具体的に説明したり、丁寧な表現を使って返金や交換を依頼する方法を練習します。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 英語を理解し話すことは、オーストラリアでの生活を向上させるのにとても役立ちます。ポッドキャスト、SBS Lear",
+          "pubDate": "2026-12-17T07:00:00.000Z",
+          "duration": 587,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/learn-english-japanese/20261217180115_272386-japanese-a2da58b3-bdf8-427c-9a1a-8c00b61aa7a8.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-66de-d4cc-adb2-e7dfc66b0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/learn-english-japanese/20261217180117_903087-learn-english-in-japanese-3000-x-3000-v2.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/125-returning-or-exchanging-an-item-med/lgqycvqwi"
+        },
+        {
           "id": "art-4144aed0fe29",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
@@ -20647,7 +20671,7 @@
           "pubDate": "2026-12-13T07:00:00.000Z",
           "duration": 750,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261213180151_418259-japanese-08eddd32-1206-401e-95bf-0a5853f0276c.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-62b3-df6a-a9fe-7fff16be0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261213180153_341922-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261217181648_912075-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/redfern-aboriginal-activism-community-and-self-determination/7t3lm54jc"
         },
         {
@@ -20889,30 +20913,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261207134233_423790-japanese-219c13b5-058b-4781-b826-e4114f917cb0.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-4e48-d565-a1be-ff6e98bc0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261207134838_528180-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/matsuri-japan-festival-sydney-2026/excugte9t"
-        },
-        {
-          "id": "art-7f2029c36ebc",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "What does a Total Fire Ban mean? - トータル・ファイア・バンとは？",
-          "description": "It takes only a tiny spark to start a bushfire. On hot, dry and windy days that spark could come from your BBQ or power tool. During periods of extreme fire danger, some everyday activities that could trigger an uncontrollable blaze are off limits. These restrictions are known as a Total Fire Ban. In this episode we unpack why Total Fire Bans matter and what rules we must follow to reduce the risk of fires starting o",
-          "pubDate": "2026-12-06T07:00:00.000Z",
-          "duration": 698,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/australia-explained-japanese-new/20261206180019_099128-japanese-ec6b9710-5c0f-4b56-b5c1-fa7c8f91a6c0.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-3003-de3e-a7eb-f5037b7d0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/australia-explained-japanese-new/20261206180021_646101-ausexpl-podcasttile-japanese-3000x3000.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/what-does-a-total-fire-ban-mean/tnnh1kgfg"
-        },
-        {
-          "id": "art-2f1b991c2ead",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "Talking Christmas with Adam Liaw - アダム・リアウさんと語るクリスマス、おすすめ料理とは？",
-          "description": "In this interview from 2014, Adam Liaw shares his favourite festive recipes, Christmas traditions, and memories of holidays past. - 料理研究家アダム・リアウさんはクリスマス、どういったお料理を作るのでしょうか？そしてクリスマスといったらどんな思い出があるのでしょうか？2014年放送。 Listen to SBS Japanese Audio on Tue, Thu and Fri from 1pm on SBS 3. Replays from 10pm on Tue, Thu and Sat on SBS1. Listen to past stories from our podcast. Download the free SBS Audio App and don't forget to vis",
-          "pubDate": "2026-12-06T06:00:00.000Z",
-          "duration": 759,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261206170122_369868-japanese-8dc53d47-e0f2-4ee2-9cdf-3707412f9c1b.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-3fb6-d1fc-adb6-3fbe0f5d0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261206170124_874557-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/talking-christmas-with-adam-liaw/becmv0gfa"
         }
       ]
     },
@@ -22263,6 +22263,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the korean-speaking community.",
       "episodes": [
         {
+          "id": "art-e4ecf432c997",
+          "showId": "sbs-korean",
+          "showName": "SBS Korean",
+          "title": "2026년 12월 17일 목요일 SBS 한국어 프로그램",
+          "description": "2026년 12월 17일 목요일에 방송된 SBS 한국어 프로그램 전체를 들으실 수 있습니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
+          "pubDate": "2026-12-17T06:49:00.000Z",
+          "duration": 3252,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261217174936_791164-korean-8334f87f-ee31-426c-997a-a0774eac456c.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-8153-da18-abf7-db5f6a400000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261217181623_648952-sbs-podcasts-sbskorean-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-program-full-171226/kci5aqfc6"
+        },
+        {
           "id": "art-2cfc25345ad9",
           "showId": "sbs-korean",
           "showName": "SBS Korean",
@@ -22681,18 +22693,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261211103918_987524-korean-5b70af71-48e7-4570-9ef4-f6fef7e68f2f.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-624a-d66b-a7fe-7bfa070d0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261211103957_146323-sbs-podcasts-sbskorean-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/bunning-cyber-attack/grt75o610"
-        },
-        {
-          "id": "art-943826e7e0cc",
-          "showId": "sbs-korean",
-          "showName": "SBS Korean",
-          "title": "2026년 12월 10일 목요일 SBS 한국어 프로그램",
-          "description": "2026년12월 10일 목요일에 방송된 SBS 한국어 프로그램 전체를 들으실 수 있습니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
-          "pubDate": "2026-12-10T06:38:00.000Z",
-          "duration": 2984,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261210173829_630037-korean-54d6de5f-28b0-4dae-b9fe-4d4a90bcbe6a.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-5e66-d743-a7aa-ffeed5e40000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261210173832_382711-sbs-podcasts-sbskorean-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-program-full-101226/q2e0sdvdw"
         }
       ]
     },
@@ -23598,6 +23598,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the macedonian-speaking community.",
       "episodes": [
         {
+          "id": "art-424cb0ab8f4f",
+          "showId": "sbs-macedonian",
+          "showName": "SBS Macedonian",
+          "title": "Македонскот јазик се изучува во Викторија повеќе од половина век",
+          "description": "Иако со текот на годините се менуваат генерациите, условите и начините на предавање, љубовта кон мајчиниот јазик и посветеноста на неговото зачувување остануваат непроменети, вели во разговор за СБС на македонски Марија Андоновска, секретарка на Македонското учителско друштво во Викторија. #sbsaudiopodcast",
+          "pubDate": "2026-12-17T06:59:00.000Z",
+          "duration": 767,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-macedonian/20261217175935_092058-macedonian-1fcf61cc-33eb-402a-b55e-7227b621cc8f.mp3?awCollectionId=sbs-macedonian&awGenre=News&awEpisodeId=000001a2-82c6-dce6-a9a7-eadf24630000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-macedonian/20261217175938_212007-sbs-podcasts-sbsmacedonian-3000x3000px-version-2.jpg",
+          "link": "https://www.sbs.com.au/language/macedonian/mk/podcast-episode/the-macedonian-language-has-been-formally-taught-in-victoria-for-more-than-half-a-century/1uihs2s9d"
+        },
+        {
+          "id": "art-6304c50e0682",
+          "showId": "sbs-macedonian",
+          "showName": "SBS Macedonian",
+          "title": "Програмата на СБС на македонски емитувана на 17 декември 2026",
+          "description": "Програмата на СБС на македонски емитувана на 17 декември 2026 #sbsaudiopodcast",
+          "pubDate": "2026-12-17T06:51:00.000Z",
+          "duration": 3108,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-macedonian/20261217175136_630824-macedonian-65a7b55f-8352-4492-b205-b49b2bbf0886.mp3?awCollectionId=sbs-macedonian&awGenre=News&awEpisodeId=000001a2-82c0-dce6-a9a7-eadf342a0000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-macedonian/20261217175140_163516-sbs-podcasts-sbsmacedonian-3000x3000px-version-2.jpg",
+          "link": "https://www.sbs.com.au/language/macedonian/mk/podcast-episode/sbs-macedonian-program-17-december-2026/qs88thd92"
+        },
+        {
           "id": "art-8ddd3bbe97d7",
           "showId": "sbs-macedonian",
           "showName": "SBS Macedonian",
@@ -24004,30 +24028,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-macedonian/20261210161008_489712-macedonian-2d33e31f-d42d-467e-b066-1d9adec1322d.mp3?awCollectionId=sbs-macedonian&awGenre=News&awEpisodeId=000001a2-5e55-d074-adb2-defd57f60000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-macedonian/20261210161101_736170-sbs-podcasts-sbsmacedonian-3000x3000px-version-2.jpg",
           "link": "https://www.sbs.com.au/language/macedonian/mk/podcast-episode/sbs-news-in-macedonian-10-december-2026/rcm3xbs35"
-        },
-        {
-          "id": "art-da35c7777b89",
-          "showId": "sbs-macedonian",
-          "showName": "SBS Macedonian",
-          "title": "After Bondi: How the tragedy brought out the best of Australia - По Бондај: Како трагедијата го извади најдоброто од Австралија",
-          "description": "From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - Од помош во храна до поддршка за деца, заснована на разбирање на траумата — заедниците во Австралија се обединија во текот на годината по терористичкиот напад во Бондај. #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbsexamines",
-          "pubDate": "2026-12-10T03:35:00.000Z",
-          "duration": 505,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-macedonian/20261210143547_402314-english-ceb357fb-500c-4aea-a12e-417b9df168b4.mp3?awCollectionId=sbs-macedonian&awGenre=News&awEpisodeId=000001a2-5dfe-dc1a-a9ba-dfff2dfe0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-macedonian/20261211172637_076901-sbs-podcasts-sbsmacedonian-3000x3000px-version-2.jpg",
-          "link": "https://www.sbs.com.au/language/macedonian/mk/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/aiyi18xqc"
-        },
-        {
-          "id": "art-d6af863909f6",
-          "showId": "sbs-macedonian",
-          "showName": "SBS Macedonian",
-          "title": "Извештај од Македонија 10 декември 2026",
-          "description": "Извештај од Македонија 10 декември 2026",
-          "pubDate": "2026-12-10T02:51:00.000Z",
-          "duration": 449,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-macedonian/20261210135116_822628-macedonian-3c993aa8-29a1-4c19-b9ce-b562808ce87a.mp3?awCollectionId=sbs-macedonian&awGenre=News&awEpisodeId=000001a2-5dd3-dc1a-a9ba-dfdf28a50000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-macedonian/20261210135156_995688-sbs-podcasts-sbsmacedonian-3000x3000px-version-2.jpg",
-          "link": "https://www.sbs.com.au/language/macedonian/mk/podcast-episode/homeland-report-in-macedonian-10-december-2026/aornre32y"
         }
       ]
     },
@@ -24488,6 +24488,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the malayalam-speaking community.",
       "episodes": [
         {
+          "id": "art-8b169b04dbba",
+          "showId": "sbs-malayalam",
+          "showName": "SBS Malayalam",
+          "title": "ഓസ്ട്രേലിയൻ മൈഗ്രേഷൻ പോയിന്റ് സിസ്റ്റത്തിൽ വൻ മാറ്റങ്ങൾ; പ്രായത്തിനും ഇംഗ്ലീഷ് സ്കോറിനും മുൻഗണന",
+          "description": "ഓസ്‌ട്രേലിയൻ സ്കിൽഡ് മൈഗ്രേഷൻ പോയിന്റ് സിസ്റ്റത്തിൽ ഫെഡറൽ സർക്കാർ കഴിഞ്ഞ ദിവസം മാറ്റങ്ങൾ പ്രഖ്യാപിച്ചു. പ്രായം, ഇംഗ്ലീഷ് ഭാഷാ പരിജ്ഞാനം, വിദ്യാഭ്യാസ യോഗ്യത, തൊഴിൽ പരിചയം എന്നിവയ്ക്ക് ലഭിക്കുന്ന പോയിന്റുകളിൽ കാര്യമായ മാറ്റങ്ങളാണ് വരുന്നത്. പുതിയ പോയിന്റ് സിസ്റ്റം ആർക്കൊക്കെയാണ് ഗുണകരമാകുന്നത്? ആർക്കൊക്കെയാണ് തിരിച്ചടിയാകുന്നത്? ഏതൊക്കെ തൊഴിൽ മേഖലകൾക്കാണ് ഇനി കൂടുതൽ പ്രാധാന്യം ലഭിക്കുക? ഓസ്‌ട്രേലിയൻ PR പോയിന്റ് സിസ്റ്റ",
+          "pubDate": "2026-12-17T07:33:00.000Z",
+          "duration": 762,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261217183318_629396-malayalam-f1728b05-5de6-4dac-be09-9d886ff8856b.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-82d3-dfcf-a9e7-dfd780780000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261217183535_428525-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/australia-announced-an-overhaul-of-its-skilled-migration-point-system/e813eh4y6"
+        },
+        {
+          "id": "art-a76640d8bacf",
+          "showId": "sbs-malayalam",
+          "showName": "SBS Malayalam",
+          "title": "ഇന്നത്തെ വാർത്ത: തൊഴിലില്ലായ്മ നിരക്കിൽ നേരിയ മാറ്റം; പലിശ കുറഞ്ഞേക്കില്ലെന്ന് വിദഗ്ദർ",
+          "description": "2026 ഡിസംബർ 17ലെ ഓസ്ട്രേലിയയിലെ ഏറ്റവും പ്രധാന വാർത്തകൾ കേൾക്കാം... #sbsaudiopodcast",
+          "pubDate": "2026-12-17T06:04:00.000Z",
+          "duration": 292,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261217170439_130148-malayalam-fc19e80a-b06a-4e09-8002-64768ee6ba4d.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-8287-d8c8-adb3-beb76fa10000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261217170502_479908-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/sbs-malayalam-todays-news-17-december-2026/n0nnuqin6"
+        },
+        {
           "id": "art-c64b74052860",
           "showId": "sbs-malayalam",
           "showName": "SBS Malayalam",
@@ -24894,30 +24918,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261128100033_062180-malayalam-f0b51447-2280-4504-bb6a-7c89997491a0.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-1b41-de32-aba2-5b5337620000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261128135808_160057-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/sbs-malayalam-weekly-wrap-nov-27-2026/15f4z79jb"
-        },
-        {
-          "id": "art-3ca64b18223b",
-          "showId": "sbs-malayalam",
-          "showName": "SBS Malayalam",
-          "title": "ഇന്നത്തെ വാർത്ത: വിക്ടോറിയൻ ഇലക്ഷൻ നാളെ; പ്രതീക്ഷയോടെ മുന്നണികൾ",
-          "description": "2026 നവംബർ 27ലെ ഓസ്ട്രേലിയയിലെ ഏറ്റവും പ്രധാന വാർത്തകൾ കേൾക്കാം... #sbsaudiopodcast",
-          "pubDate": "2026-11-27T06:06:00.000Z",
-          "duration": 299,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261127170654_018214-malayalam-0df35f37-0454-42d1-9f8e-190abc77386f.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-1b7c-de32-aba2-5b7e020f0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261127170657_020144-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/podcast-episode-sbs-malayalam-todays-news-27-november-2026/qwb88ty6n"
-        },
-        {
-          "id": "art-0cda42326f88",
-          "showId": "sbs-malayalam",
-          "showName": "SBS Malayalam",
-          "title": "NSWൽ ഉറുമ്പുകൾക്കായി വ്യാപക തെരച്ചിൽ; 'ഫയർ ആൻറുകളെ' എന്തിന് പേടിക്കണം",
-          "description": "സിഡ്നിയിൽ ഫയർ ആന്റിന്റെ സാന്നിധ്യം കണ്ടെത്തിയതോടെ ഇവയെ തുരത്താനുള്ള നടപടികൾ ശക്തമാക്കിയിരിക്കുകയാണ് അധികൃതർ. ആദ്യം കണ്ടെത്തിയതിലും കൂടുതൽ വ്യാപകമാണ് ഇവയുടെ സാന്നിധ്യമെന്നാണ് പുതിയ പരിശോധനകൾ വ്യക്തമാക്കുന്നത്.ഏതാനും മില്ലിമീറ്റർ മാത്രം നീളമുള്ള ഒരു കുഞ്ഞൻ ഉറുമ്പിനെ പേടിക്കേണ്ടതുണ്ടോ?കേൾക്കാം മുകളിലെ പ്ലേയറിൽ നിന്നും #sbsaudiopodcast",
-          "pubDate": "2026-11-27T05:13:00.000Z",
-          "duration": 362,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261127161316_187402-malayalam-d175a749-699c-40a6-bc65-14c2fd9bc817.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-1b57-d76c-abe2-7f7fe4430000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261127162220_762640-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/what-is-fire-ant-why-they-are-in-headlines/5112l68tn"
         }
       ]
     },
@@ -25378,6 +25378,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-38991a36cad8",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "澳大利亚各地高考成绩陆续揭晓 ATAR与升学途径受关注",
+          "description": "从上周开始，澳大利亚各州和领地陆续公布高考成绩，澳大利亚高等教育入学排名（ATAR）成为许多学生和家庭的关注事项。大学招生中心向获得高中毕业成绩和ATAR的学生表示祝贺，同时也提醒学生规划未来时，应了解到通往大学的途径多样，实现目标的道路不止一条。一位高中校长则指出，考试成绩并不是衡量成功的唯一标准，重要的是年轻人毕业时有所成长，并为人生下一阶段做好准备（点击播客，收听详情）。 #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
+          "pubDate": "2026-12-17T07:35:00.000Z",
+          "duration": 456,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/education-weekly/20261217183513_947377-mandarin-33113820-50c1-4ad6-a13c-13ef7cf5a4f0.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-8213-d839-abff-9a930ff30000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/education-weekly/20261217183646_696304-education-tile-v5-1-xinyu-li.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/weekly-education-atar-results-are-coming-out-for-year-12s/ofi3cimvb"
+        },
+        {
+          "id": "art-585e9c94a5e8",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "裁员潮下的中年求职者：从降薪求职到重新规划职业生涯",
+          "description": "澳大利亚多个大型企业今年陆续宣布裁员或重组计划，两名IT从业者向SBS普通话讲述了他们被裁员后的经历。中年失业后，如何重新出发？工作经验丰富的求职者在重入职场时又会面临哪些额外挑战？（收听播客，了解详情）。 #sbsaudiopodcast #sbsmandarin #mandarin",
+          "pubDate": "2026-12-17T06:13:00.000Z",
+          "duration": 815,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261217171413_352592-mandarin-fd31ab25-bb96-4188-8ceb-60612bec795f.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-81c0-d035-a5e3-85f3db280000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261217171416_035473-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/middle-aged-jobseekers-amid-australias-wave-of-redundancies/x8jg26ll2"
+        },
+        {
           "id": "art-1526fefa3108",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25784,30 +25808,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261214130436_131613-mandarin-0c24ecf6-21f5-46d8-9fa7-ef6f392ca453.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-71de-d4cc-adb2-f7dfc4d20000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261214140229_334104-mandarin-podcast-tile.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/what-does-the-use-of-ai-in-proving-the-riemann-hypothesis-mean-scholars-worry-it-will-further-exacerbate-inequality-in-scientific-research/oa5rol29i"
-        },
-        {
-          "id": "art-a8eb3b4c7f15",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "邦迪恐袭一周年：澳大利亚是否变得更安全？",
-          "description": "2025年12月14日，悉尼邦迪海滩发生针对犹太光明节庆祝活动的恐怖袭击，造成15人死亡。 这起袭击促使澳大利亚政府采取一系列措施，包括收紧仇恨言论和枪支管制法律、加强反恐能力等。 一年过去了，一个重要的问题仍然存在：澳大利亚是否已经变得更加安全，也更有能力防止类似悲剧再次发生？ （点击音频，收听采访） #sbsaudiopodcast",
-          "pubDate": "2026-12-14T01:28:00.000Z",
-          "duration": 380,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261214122826_780983-ca-E982A6E8BFAAE68190E8A2ADE5908EE79A84E5AE89E585A8E997AEE9A298-compressed.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-721e-dede-a9e3-f23fd2db0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261214122830_129577-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sbs-chinese-mandarin-what-australia-has-learned-from-bondi-and-what-remains-unresolved/25vurvjad"
-        },
-        {
-          "id": "art-a8d8d0813dc1",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "【生活相对论】澳大利亚更新膳食指南 你的饮食符合要求吗？",
-          "description": "澳大利亚膳食指南迎来13年来的首次重大更新，草案建议民众减少超加工食品和营养价值较低的食品摄入，同时增加水果和蔬菜的摄入。 在您看来，我们的饮食习惯有哪些值得调整的地方？您有没有为了健康，越来越不敢吃东西？您有没有摸索出一套适合自己的健康饮食方式？（点击上方收听音频） #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
-          "pubDate": "2026-12-13T22:46:00.000Z",
-          "duration": 1013,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/reality-of-life/20261214094732_371258-mandarin-8bf6bc77-5810-45a6-8413-bdb40d9da728.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-717f-d096-a3f7-fd7f88df0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/reality-of-life/20261214094818_669517-microsoftteams-image.png",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/live-perspectives-australian-dietary-guidelines/axwf168g5"
         }
       ]
     },
@@ -26268,6 +26268,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the nepali-speaking community.",
       "episodes": [
         {
+          "id": "art-c5045913a18c",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "Melbourne stays cool at 20°C as rain and storms hit Darwin: Friday, 18 December weather update - मेलबर्नमा २० डिग्रीको शीतल दिन, डार्विनमा वर्षा र आँधी: शुक्रवार, १८ डिसेम्बरको मौसम",
+          "description": "Weather update for major cities across Australia in Nepali. This update features tomorrow’s forecast for the following cities: Broome, Perth, Adelaide, Melbourne, Hobart, Albury-Wodonga, Canberra, Wollongong, Sydney, Newcastle, Brisbane, Townsville, Cairns, Darwin and Alice Springs. - अस्ट्रेलियाका १५ मुख्य शहरहरूमा भोलि मौसम कस्तो होला? यस अपडेटमा निम्न स्थानको मौसमी पूर्वानुमान समावेश छ: ब्रूम, पर्थ, एडिलेड, मेलबर्",
+          "pubDate": "2026-12-17T06:44:00.000Z",
+          "duration": 126,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261217174507_591682-nepali-0048eea6-24e0-4dfb-b5f8-214343e97915.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-82a3-dd71-a1ae-ebbf673c0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261217174509_959516-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-181226/echnblczt"
+        },
+        {
           "id": "art-23efa197ccd0",
           "showId": "sbs-nepali",
           "showName": "SBS Nepali",
@@ -26686,18 +26698,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261208185413_897511-nepali-081226-weather-091226-sbs-id-34509144.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-5481-dd67-a1fb-d7ad5c540000&dur_cat=1",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261208185443_946221-sbs-podcasts-sbsnepali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-091226/rkrn6cr8k"
-        },
-        {
-          "id": "art-48ce4e979fa9",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "Nepal Weekly Wrap: अब आफू सभापतिको पदमा नरहने शेरबहादुर देउवाको घोषणा र गृहमन्त्री सुधन गुरुङको विवाह चर्चा",
-          "description": "गत सात दिनका नेपालका मुख्य समाचारहरू समेटिएको एसबीएस नेपालीको साप्ताहिक पोडकास्ट प्रस्तुति नेपाल अपडेट सुन्नुहोस्। 📆 यस अपडेटमा समावेश भएका प्रमुख विषयहरू:🏞️भोटेकोसी बाढीमा ज्यान गुमाउनेमध्ये पहिचान खुलेकाको शव परिवारको जिम्मा लगाइयो विपक्षीको सरकार समक्ष संसद् अधिवेशन आह्वान गर आग्रह 🌳देउवाद्वारा अब आफू नेपाली काँग्रेसको सभापति नरहने घोषणा 🕊️नेपाल ललितकला प्रज्ञा प्रतिष्ठानकी पूर्व कुलपति रागिनी उपाध्यायको निधन ",
-          "pubDate": "2026-12-08T06:07:00.000Z",
-          "duration": 422,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261208170753_951323-nepali-011226-nepalwrap-sbs-id-34455116.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-53c1-d49a-a3f7-77eddbae0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261208170851_981100-sbs-podcasts-sbsnepali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-nepal-wrap-081226/xbzaxzpzs"
         }
       ]
     },
@@ -28048,6 +28048,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the polish-speaking community.",
       "episodes": [
         {
+          "id": "art-df0888d2235f",
+          "showId": "sbs-polish",
+          "showName": "SBS Polish",
+          "title": "Polka pierwszą kobietą trenerem głównej kadry narodowej szermierki w historii Australii",
+          "description": "Na czele Austraijskiej kadry szermierczej stoi Polka. Jest nią utytułowana szablistka, czterokrotna olimpijka Ola Shelton – z domu Socha. Jest ona pierwszą kobietą w historii australijskiej szermierki na stanowisku trenera głównej kadry narodowej Australii w szabli. Jest również pierwszą kobietą na świecie pełniącą taką funkcję w tej dyscyplinie. Dzisiaj w rozmowie o tym jak to się stało, że wielokrotna medalistka mi",
+          "pubDate": "2026-12-17T07:18:00.000Z",
+          "duration": 1900,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261217181853_056460-polish-eaf357bd-72eb-45ee-b8a6-ae89428b15ad.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-82d4-d0ea-aba3-e2f4cfd90000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261217181917_202235-sbs-podcasts-sbspolish-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/polka-pierwsza-kobieta-trenerem-g%C5%82ownej-kadry-narodowej-szermierki-w-historii-australii/8e1gxf235"
+        },
+        {
+          "id": "art-0d867ecb9653",
+          "showId": "sbs-polish",
+          "showName": "SBS Polish",
+          "title": "Święta Bożego Narodzenia po australijsku",
+          "description": "Jeśli obchodzisz Swięta Bożego Narodzenia i mieszkasz od lat w Australii, z pewnością nie zdziwi Cię widok kogoś przebranego za Świętego Mikołaja jeżdżącego na desce surfingowej w grudniu... Australijczycy przyjęli niektóre europejskie tradycje bożonarodzeniowe, jednak stworzyli jednocześnie swoje unikalne zwyczaje. W Australii istnieje wiele sposobów świętowania Bożego Narodzenia. Posłuchaj całej godzinnej audycji r",
+          "pubDate": "2026-12-17T07:06:00.000Z",
+          "duration": 354,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261217180618_892423-polish-4a8fb9a3-5717-40cd-a9e7-be258fe3af38.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-82cd-d339-adf3-aaffc9ac0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261217180718_143389-sbs-podcasts-sbspolish-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/jak-mozna-obchodzic-boze-narodzenie-w-australii/bx59m47jx"
+        },
+        {
           "id": "art-c3dc7b98d789",
           "showId": "sbs-polish",
           "showName": "SBS Polish",
@@ -28454,30 +28478,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261203185545_486135-polish-ae9eb709-e98f-4841-a227-6356fae35749.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-3ad7-d80b-a7b2-3fdf8f4f0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261204181808_772533-sbs-podcasts-sbspolish-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/globalna-dezinformacja-i-praca-fact-checkera-rozmowa-z-dziennikarzem-tvpinfo-witoldem-tabaka/5lh4z1i3p"
-        },
-        {
-          "id": "art-0b7e53ebdb9f",
-          "showId": "sbs-polish",
-          "showName": "SBS Polish",
-          "title": "Polska kuchnia w Australii - gdzie i co kupić, aby smakowało po polsku?",
-          "description": "Posłuchajmy siódmej części naszej rozmowy z Bellą Jakubiak — dziś mówi o zakupach, gdzie kupić Down Under polską kiełbasę, boczek, ogórki kiszone, kapustę kiszoną, czy ćwikłę, albo polski majonez, tak aby smak naszych potraw przygotowanych w Australii był taki jak w Polsce? Posłuchaj godzinnej audycji Radia SBS Polish po polsku na żywo lub w dowolnym czasie , naciśnij tutaj... Aby słuchać na żywo lub w dowolnym czasi",
-          "pubDate": "2026-12-03T07:36:00.000Z",
-          "duration": 350,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261203183705_817165-polish-68cc292c-0102-4bfb-868e-508bee51b22d.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a0-8f75-de3c-a3f8-cf7f77d30000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261203183707_770228-sbs-podcasts-sbspolish-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/nasze-smaki-w-australii-czyli-jak-gotowac-po-polsku-down-under-czesc-7-ostatnia/ikih8tc0t"
-        },
-        {
-          "id": "art-80d6612451d8",
-          "showId": "sbs-polish",
-          "showName": "SBS Polish",
-          "title": "Wiadomości 3 grudnia SBS Weekly Wrap",
-          "description": "Przegląd doniesień tygodnia z Australii i ze świata, w opracowaniu polskiej redakcji SBS. Posłuchaj godzinnej audycji Radia SBS Polish po polsku na żywo lub w dowolnym czasie , naciśnij tutaj... Aby słuchać na żywo lub w dowolnym czasie w Twoim telefonie przez aplikację - zainstaluj bezpłatną aplikację SBS Audio app Audycje na żywo - w poniedziałki, środy, czwartki, piątki i niedziele o godz. 14.00 (czasu wschodnioau",
-          "pubDate": "2026-12-03T01:44:00.000Z",
-          "duration": 549,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261203124421_664396-polish-12750cc2-fd46-4702-a001-533b8be1d525.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-398e-de32-aba2-79deeff90000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261203124425_341063-sbs-podcasts-sbspolish-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/wiadomosci-3-grudnia-sbs-weekly-wrap/mp3ntr3ne"
         }
       ]
     },
@@ -28938,6 +28938,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the punjabi-speaking community.",
       "episodes": [
         {
+          "id": "art-9496628d91d9",
+          "showId": "sbs-punjabi",
+          "showName": "SBS Punjabi",
+          "title": "'It's our responsibility to learn Punjabi': VCE 2026 Punjabi top scorer Jasmine Minhas - VCE ATAR 2026: ਜੈਸਮੀਨ ਮਿਨਹਾਸ ਨੇ ਪੰਜਾਬੀ ਵਿਸ਼ੇ ਵਿੱਚ ਹਾਸਲ ਕੀਤਾ ਸੂਬੇ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਸਟੱਡੀ ਸਕੋਰ",
+          "description": "While still in Year 11, second-generation Australian-Punjabi student Jasmine Minhas has achieved Victoria’s highest study score in Year 12 Punjabi, scoring an impressive 48 out of 50. She believes the next generation of migrants has a \"responsibility\" to learn their mother tongue. - ਵਿਕਟੋਰੀਆ ਵਿੱਚ 12ਵੀਂ ਜਮਾਤ ਦੇ ATAR ਨਤੀਜੇ ਐਲਾਨੇ ਜਾ ਚੁੱਕੇ ਹਨ ਜ੍ਹਿਨਾਂ ਵਿੱਚ ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਮਾਣ ਵਧਾਉਂਦਿਆਂ ਸੂਬੇ ਦੇ ਪੰਜ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਪੰਜਾਬੀ ਵਿਸ",
+          "pubDate": "2026-12-17T06:00:00.000Z",
+          "duration": 614,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261217170300_223665-punjabi-1b63a5a6-a2de-4730-8d7f-18089e196ab2.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-8236-d5ed-a3bf-c27607bf0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261217175626_305812-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/vce-2026-jasmine-minhas-achieves-victorias-highest-study-score-in-punjabi/lscjcobau"
+        },
+        {
           "id": "art-a91a0aefd3f3",
           "showId": "sbs-punjabi",
           "showName": "SBS Punjabi",
@@ -29356,18 +29368,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/saittlmaintt-gaaiidd/20261208100015_015902-punjabi-03122026-australiaexplained-total-fire-ban-7-30-mins.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-2eec-d7a9-a9ea-eeff867d0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/saittlmaintt-gaaiidd/20261208100017_638135-sbs-ausexpl-podcasttile-punjabi-3000x3000.jpg",
           "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/what-does-a-total-fire-ban-mean/l4rsrkwj4"
-        },
-        {
-          "id": "art-dbc6065b8fdc",
-          "showId": "sbs-punjabi",
-          "showName": "SBS Punjabi",
-          "title": "ਧੀ ਨੂੰ ਪੰਜਾਬੀ ਸਿਖਾਉਣ ਦੇ ਸੁਪਨੇ ਤੋਂ ਜਨਮਿਆ ਦੋ-ਭਾਸ਼ਾਈ ਪ੍ਰਕਾਸ਼ਨ ‘ਟਿੱਡੂ ਬੁੱਕਸ’",
-          "description": "ਆਸਟ੍ਰੇਲੀਆ ਵਰਗੇ ਬਹੁ-ਸੱਭਿਆਚਾਰਕ ਸਮਾਜ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਸੱਭਿਆਚਾਰਾਂ ਦੇ ਸੁਮੇਲ ਵਿਚਕਾਰ ਆਪਣੀ ਮਾਂ-ਬੋਲੀ ਅਤੇ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਨੂੰ ਸੰਭਾਲ ਕੇ ਰੱਖਣਾ ਕਈ ਪਰਿਵਾਰਾਂ ਲਈ ਇੱਕ ਚੁਣੌਤੀ ਹੈ। ਖ਼ਾਸ ਕਰਕੇ ਉਨ੍ਹਾਂ ਪਰਿਵਾਰਾਂ ਲਈ ਜਿੱਥੇ ਜੀਵਨ ਸਾਥੀ ਵੱਖ-ਵੱਖ ਸੱਭਿਆਚਾਰਕ ਪਿਛੋਕੜਾਂ ਨਾਲ ਸਬੰਧਤ ਹੋਣ। ਇਸੇ ਚੁਣੌਤੀ ਨੂੰ ਸਮਝਦਿਆਂ ਗਗਨਦੀਪ ਬੈਂਸ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਪਤਨੀ ਬੈਥਨੀ ਆਪਣੀ ਧੀ ਅਨਾਇਆ ਨੂੰ ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਨਾਲ ਜੋੜਨ ਅਤੇ ਉਸ ਨੂੰ ਪੰਜਾਬੀ ਸੱਭਿਆਚਾਰ ਤੇ ਵਿਰਸੇ ਨਾਲ ਜਾਣੂ ਕਰਵਾਉਣ ਲਈ ਯਤਨਸ਼ੀਲ",
-          "pubDate": "2026-12-07T06:00:00.000Z",
-          "duration": 642,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261207170111_820975-punjabi-f66e638c-e228-45ae-99bb-8f05aa990704.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a1-d23f-d0de-a9ff-f6bf15f60000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261207170113_854641-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/teaching-children-a-second-language-prior-to-school-age-brings-many-benefits-according-to-research/qxq1urybb"
         }
       ]
     },
@@ -30273,6 +30273,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the serbian-speaking community.",
       "episodes": [
         {
+          "id": "art-b797decb48fd",
+          "showId": "sbs-serbian",
+          "showName": "SBS Serbian",
+          "title": "Саша Савић (ASCC): Година великих јубилеја и јачања веза између Аустралије и Србије",
+          "description": "У овом подкасту можете слушати разговор са господином Сашом Савићем, председником Аустралијско-српске привредне коморе (ASCC). Овај интервју је био прилика да се сумира све оно чиме се Комора бавила током 2026. године, која је била изузетно значајна по јубилејима у Мелбурну, Сиднеју и Београду. Поред обележавања 60 година дипломатских односа између Аустралије и Србије, као и десетогодишњице постојања саме Коморе, 202",
+          "pubDate": "2026-12-17T06:47:00.000Z",
+          "duration": 3209,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-serbian/20261217174812_651447-serbian-9c4ee67d-4c34-4d39-ba21-c8b8d40f2014.mp3?awCollectionId=sbs-serbian&awGenre=News&awEpisodeId=000001a2-81d0-d339-adf3-a9f257ec0000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-serbian/20261217180047_918433-sbs-podcasts-sbsserbian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/serbian/sr/podcast-episode/sasha-savic-ascc-2026-year-in-review-and-milestone-anniversaries/jia0muws0"
+        },
+        {
           "id": "art-fb0c9df6739c",
           "showId": "sbs-serbian",
           "showName": "SBS Serbian",
@@ -30691,18 +30703,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-serbian/20261208125727_929018-serbian-b01c3968-b92d-4150-883c-9f2608672931.mp3?awCollectionId=sbs-serbian&awGenre=News&awEpisodeId=000001a2-52ab-d7bd-a9e3-feafe7820000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-serbian/20261208153105_272841-sbs-podcasts-sbsserbian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/serbian/sr/podcast-episode/serbian-programming-on-sbs-on-demand-what-can-you-watch-for-free/djbur7a88"
-        },
-        {
-          "id": "art-ee502bee838f",
-          "showId": "sbs-serbian",
-          "showName": "SBS Serbian",
-          "title": "Амбасадор Србије у Канбери о председничким изборима: Познате локације и термини гласања",
-          "description": "Предстојећи председнички избори у Србији главна су тема и међу српским држављанима који живе у Аустралији и на Новом Зеланду. Како бисте на време знали где, када и под којим условима можете да остварите своје бирачко право, разговарали смо са амбасадором Републике Србије у Канбери, господином Радетом Стефановићем. Сазнајте колико се бирача пријавило, на којим све локацијама се отварају бирачка места и у којим термини",
-          "pubDate": "2026-12-07T05:07:00.000Z",
-          "duration": 947,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-serbian/20261207160811_839173-serbian-390196ad-7819-4b35-8afd-1214d4e09338.mp3?awCollectionId=sbs-serbian&awGenre=News&awEpisodeId=000001a2-4ea3-dc1a-a9ba-cfaf31a30000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-serbian/20261207160813_939038-sbs-podcasts-sbsserbian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/serbian/sr/podcast-episode/interview-serbian-ambassador-in-canberra-mr-rade-stefanovic/s0awwsl64"
         }
       ]
     },
@@ -31608,6 +31608,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the spanish-speaking community.",
       "episodes": [
         {
+          "id": "art-7336dd2d0a04",
+          "showId": "sbs-spanish",
+          "showName": "SBS Spanish",
+          "title": "Ciencia | El Niño podría alcanzar una intensidad histórica: Efectos en Australia y América Latina",
+          "description": "El meteorólogo Max Henríquez advierte que el actual fenómeno de El Niño podría alcanzar una intensidad histórica, con consecuencias muy diferentes para Australia y América Latina. ¿Qué está ocurriendo en el océano Pacífico y qué condiciones climáticas podrían presentarse durante los próximos meses? #sbsaudiopodcast Escucha SBS Spanish | Australia en español: Por radio o internet todos los días a la 1:00 pm (AEST) en ",
+          "pubDate": "2026-12-17T08:37:00.000Z",
+          "duration": 727,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-spanish/20261217193806_004215-spanish-2714acc6-f43a-4674-8fee-af4629b733ac.mp3?awCollectionId=sbs-spanish&awGenre=NEWS&awEpisodeId=000001a2-82fe-df79-a7bb-9ffe08270000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-spanish/20261217201017_832187-sbs-podcasts-sbsspanish-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/spanish/es/podcast-episode/ciencia-el-nino-podria-alcanzar-una-intensidad-historica-efectos-para-para-australia-y-america-latina/vhci0i4o6"
+        },
+        {
           "id": "art-495652045ec9",
           "showId": "sbs-spanish",
           "showName": "SBS Spanish",
@@ -32026,18 +32038,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/slow-spanish/20261211121206_129797-spanish-932c7012-2f8d-4196-939e-f458956f6aa3.mp3?awCollectionId=sbs-spanish&awGenre=NEWS&awEpisodeId=000001a2-629b-d5d4-a1fa-7f9fd0e30000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/slow-spanish/20261211121208_671514-sbs-podcasts-slowspanish-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/spanish/es/podcast-episode/slow-spanish-ataques-ciberneticos-sacuden-a-las-empresas-mas-reconocidas-de-australia/5rmnk5rhm"
-        },
-        {
-          "id": "art-98a80a9e0a48",
-          "showId": "sbs-spanish",
-          "showName": "SBS Spanish",
-          "title": "Latinoamérica | El crimen organizado convierte la región en la más letal para periodistas",
-          "description": "La violencia contra la prensa deja 18 periodistas asesinados en América Latina y el Caribe en 2026. México encabeza la lista con nueve víctimas. Escucha SBS Spanish| Australia en español por radio o Internet 7 días a la semana de 1:00 a 2:pm (AEST). Escucha también por Apple Podcasts , Spotify y YouTube. Explora nuestra extensa colección de podcasts: https://www.sbs.com.au/audio/spanish Suscríbete a YouTube y sígueno",
-          "pubDate": "2026-12-10T23:04:00.000Z",
-          "duration": 361,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-spanish/20261211100426_919852-spanish-1421c90f-1266-4948-9188-a45230702001.mp3?awCollectionId=sbs-spanish&awGenre=NEWS&awEpisodeId=000001a2-621b-d009-a7fa-6a1be25d0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-spanish/20261211100428_960450-sbs-podcasts-sbsspanish-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/spanish/es/podcast-episode/latinoamerica-el-crimen-organizado-convierte-la-region-en-la-mas-letal-para-periodistas/eb09v1u7m"
         }
       ]
     },
@@ -36503,6 +36503,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-92cf4006897b",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bản tin tối 17-12-2026",
+          "description": "Các tin chính: Chính phủ Úc kêu gọi người dân không mua tích trữ khi Woolworths tiếp tục gặp khó khăn sau vụ tấn công mạng... Việt Nam thí điểm mô hình trường học xã hội chủ nghĩa từ năm 2027... và thể thao, Auckland sa thải huấn luyện viên Pedro Moreira chỉ sau bảy trận tại A-League... #sbsaudiopodcast",
+          "pubDate": "2026-12-17T09:00:00.000Z",
+          "duration": 671,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261217200114_850741-vietnamese-1bd374e5-5953-45c1-8dce-1e44e435e8b3.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-82e6-d73b-abea-83ee28410000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261217200116_996679-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-17-12-2026/5ad2q7u7v"
+        },
+        {
           "id": "art-2b52a3d60269",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36511,8 +36523,8 @@
           "pubDate": "2026-12-17T05:13:00.000Z",
           "duration": 904,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261217161314_841296-vietnamese-249296dd-1c19-4101-8097-2cab5f234c49.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-8263-d339-adf3-aa7330710000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261217161623_631727-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/chuyen-viet-nam-ha-noi-%C4%91uoc-gi-khi-ky-thua-thuan-thuong-mai-at-voi-washington/zvn5zbz21"
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261217171029_508612-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/chuyen-viet-nam-ha-noi-duoc-gi-khi-ky-thua-thuan-thuong-mai-at-voi-washington/zvn5zbz21"
         },
         {
           "id": "art-af1c3e320523",
@@ -36921,18 +36933,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/tap-chi-the-thao/20261214170150_027179-sport-weekly-141226-podam.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-7241-d4cc-adb2-f7cd39840000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/tap-chi-the-thao/20261214170152_595307-sbs-podcasts-tap-chi-the-thao-3000x3000px-ltr-v2.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/khung-hoang-manchester-ca-man-xanh-va-man-%C4%91o-co-the-xuong-hang-mua-epl-2027/99zz30xcw"
-        },
-        {
-          "id": "art-861f222aa6ca",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Bản tin nhanh 14-12-2026",
-          "description": "Các tin chính: Úc tưởng niệm một năm vụ tấn công khủng bố tại Bondi khiến 15 người thiệt mạng… Thủ tướng Albanese gặp lãnh đạo các tập đoàn công nghệ trước hội nghị G20, giữa lúc các cuộc tấn công mạng gia tăng… và Việt Nam: ngân sách phân bổ trực tiếp cho Bộ Công an cao gấp 22 lần cho Giáo dục, gần 32 lần so với Y tế... #sbsaudiopodcast",
-          "pubDate": "2026-12-14T03:22:00.000Z",
-          "duration": 448,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261214142231_734230-vietnamese-c5bf6818-fc25-48e6-bc15-29f1cd39ca4d.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-7282-dd35-a5ab-76d2e3ab0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261214142234_174429-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-nhanh-14-12-2026/qphhp63ta"
         }
       ]
     },
@@ -40953,18 +40953,6 @@
       "description": "Indonesian markets, investing and money conversations from CNBC Indonesia.",
       "episodes": [
         {
-          "id": "art-d0f31b325c1a",
-          "showId": "cnbc-indonesia-cuan",
-          "showName": "Cuap Cuap Cuan",
-          "title": "Investor Global Mulai Incar Indonesia! Ada Apa?",
-          "description": "Hai, Sobat Cuan!Investor global mulai melirik Indonesia. Di tengah ketidakpastian ekonomi dunia, Indonesia justru dinilai punya daya tarik besar, mulai dari pertumbuhan ekonomi, potensi industri, hingga peluang investasi di pasar keuangan.Lantas, apa yang membuat investor asing tertarik masuk ke Indonesia? Sektor apa yang berpotensi kebanjiran investasi? Dan apakah peluang ini benar-benar bisa menjadi angin segar bag",
-          "pubDate": "2026-12-17T05:50:52.000Z",
-          "duration": 2425,
-          "audioUrl": "https://anchor.fm/s/16eb4edc/podcast/play/131591070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669614-44100-2-5d842d7458c7c.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3745199/3745199-1594808625515-596418387827a.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/cuap-cuap-cuan/episodes/Investor-Global-Mulai-Incar-Indonesia--Ada-Apa-e3uebeu"
-        },
-        {
           "id": "art-ec44ca7b4608",
           "showId": "cnbc-indonesia-cuan",
           "showName": "Cuap Cuap Cuan",
@@ -41383,6 +41371,18 @@
           "audioUrl": "https://anchor.fm/s/16eb4edc/podcast/play/121042589/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-5%2F15f0012f-68b9-8ee6-2d23-270a369c8e52.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3745199/3745199-1780652078320-c9cba23bda6be.jpg",
           "link": "https://podcasters.spotify.com/pod/show/cuap-cuap-cuan/episodes/IHSG-berdarah-darah--Dirut-BEI-bilang-ini-peluang--ft-Jeffrey-Hendrik-e3kce6t"
+        },
+        {
+          "id": "art-ddb954a26597",
+          "showId": "cnbc-indonesia-cuan",
+          "showName": "Cuap Cuap Cuan",
+          "title": "KONEKSI #246 Indonesia Kaya SDA, Rupiah tetap Melemah? Eks Menkeu 1998 Bongkar Ini Peyebabnya",
+          "description": "Hai Sobat Cuan... Di episode podcast Cuap Cuap Cuan kali ini, Maikel Jefriando selaku Managing Editor CNBC Indonesia dan Maesaroh selaku Head Of Research CNBC Indonesia ngobrol bareng Ekonom Senior yang juga Eks Menteri Keuangan 1998, Fuad Bawazier. Mulai dari tata kelola SDA, devisa hasil ekspor (DHE), kondisi APBN, hingga alasan mengapa kekuatan ekonomi Indonesia dinilai belum sepenuhnya tercermin pada rupiah. Sepe",
+          "pubDate": "2026-06-04T11:08:14.000Z",
+          "duration": 2256,
+          "audioUrl": "https://anchor.fm/s/16eb4edc/podcast/play/120997570/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-4%2F51ae33bc-8e64-fdfd-e585-601a6b27d10e.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3745199/3745199-1780571278430-39bd1d19e5344.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/cuap-cuap-cuan/episodes/KONEKSI-246-Indonesia-Kaya-SDA--Rupiah-tetap-Melemah--Eks-Menkeu-1998-Bongkar-Ini-Peyebabnya-e3kb282"
         }
       ]
     },
@@ -49159,7 +49159,7 @@
           "id": "art-cfc4dd303e49",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+          "title": "How to Make Your Own Luck: Stanford's Tina Seelig on Love, Work and Life",
           "description": "Is luck just random chance, or is there a science that allows you to engineer life changing opportunities on demand? Stanford neuroscientist Dr. Tina Seelig reveals how to make your own luck by taking small, calculated risks, opening your eyes to hidden opportunities, and breaking free when you feel stuck. Dr. Tina Seelig holds a PhD in neuroscience from Stanford Medical School and has spent 26 years teaching creativ",
           "pubDate": "2026-12-07T06:00:00.000Z",
           "duration": 6561,
@@ -50443,6 +50443,18 @@
       "description": "Leadership, discipline and military lessons from Jocko Willink.",
       "episodes": [
         {
+          "id": "art-63c59704f8b5",
+          "showId": "jocko-podcast",
+          "showName": "Jocko Podcast",
+          "title": "Jocko Debrief 33: You Are The Biggest Obstacle to Yor Own Success. Matt Malone and Flynn Cochran",
+          "description": ">Join Jocko Underground Full Episodes Jocko sits down with Groundworks founder Matt Malone and Chief Sales Officer Flynn Cochran to discuss the leadership lessons behind growing a $500 million company into a $2 billion enterprise. They explore decentralized command, controlling your ego, developing leaders, maintaining standards through rapid growth, and empowering employees through ownership. Why the greatest measur",
+          "pubDate": "2026-12-17T08:00:40.000Z",
+          "duration": 4957,
+          "audioUrl": "https://audio3.redcircle.com/episodes/d9b92d68-1251-41b4-913f-4c82a4d6a347/stream.mp3",
+          "imageUrl": "https://media.redcircle.com/images/2026/12/14/21/a47181b4-46e9-4574-b1fe-573ea19e73cb_1400_debrief.jpg",
+          "link": "http://jockopodcast.com/"
+        },
+        {
           "id": "art-64b0dc13a915",
           "showId": "jocko-podcast",
           "showName": "Jocko Podcast",
@@ -50860,18 +50872,6 @@
           "duration": 8297,
           "audioUrl": "https://audio3.redcircle.com/episodes/0f8fffdd-8ca2-4eca-8b9c-5e741582d46a/stream.mp3",
           "imageUrl": "https://media.redcircle.com/images/2026/8/5/4/916224f2-6457-4fec-99cc-67c4d00babbc_jkopod_1400_552.jpg",
-          "link": "http://jockopodcast.com/"
-        },
-        {
-          "id": "art-0617d44a3a00",
-          "showId": "jocko-podcast",
-          "showName": "Jocko Podcast",
-          "title": "Jocko Underground: If Someone Is From Iran and Wants to Move to The USA?",
-          "description": ">Join Jocko Underground Full Episodes If Someone Is From Iran and Wants to Move to The USA? How to earn respect from people with more experience in life. How to be excellent while balancing family, health, and life. How to be more of an action-taker. How to make things happen when you don't think you have the power or authority. Support this podcast at — https://redcircle.com/jocko-podcast/exclusive-content",
-          "pubDate": "2026-08-03T07:05:02.000Z",
-          "duration": 548,
-          "audioUrl": "https://audio3.redcircle.com/episodes/4c77af17-defe-489d-9cb3-43681b62278a/stream.mp3",
-          "imageUrl": "https://media.redcircle.com/images/2026/8/3/5/60ed9e8e-892a-442e-9132-3a432085bdcb_cover_art_underground_bw.jpg",
           "link": "http://jockopodcast.com/"
         }
       ]
@@ -55783,6 +55783,18 @@
       "description": "Neuroscience and practical protocols for sleep, focus, fitness and health.",
       "episodes": [
         {
+          "id": "art-46359dcb5b2c",
+          "showId": "huberman-lab",
+          "showName": "Huberman Lab",
+          "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+          "description": "In this episode of Huberman Lab Essentials, my guest is Dr. Robert Malenka, MD, PhD, a Professor of Psychiatry and Behavioral Sciences at Stanford School of Medicine, and an expert in neuroplasticity and reward circuitry. We discuss how dopamine and serotonin influence motivation and behavior, how reward circuits are shaped by context and memory, and can be hijacked in addiction. We also explore how these reward syst",
+          "pubDate": "2026-12-17T09:00:00.000Z",
+          "duration": 2241,
+          "audioUrl": "https://traffic.megaphone.fm/SCIM7141271032.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/094d89b2-f9b7-11f1-b0c8-0f0d32ee747f/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka"
+        },
+        {
           "id": "art-f44770bd2c9a",
           "showId": "huberman-lab",
           "showName": "Huberman Lab",
@@ -56201,18 +56213,6 @@
           "audioUrl": "https://traffic.megaphone.fm/SCIM1222961716.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://www.hubermanlab.com/episode/neuroscience-of-emotions-and-tools-for-improving-emotion-regulation-ralph-adolphs"
-        },
-        {
-          "id": "art-bd197b5f8789",
-          "showId": "huberman-lab",
-          "showName": "Huberman Lab",
-          "title": "Essentials: How to Optimize Female Hormone Health for Vitality & Longevity | Dr. Sara Gottfried",
-          "description": "In this Huberman Lab Essentials episode, my guest is Dr. Sara Gottfried, M.D., a Harvard-trained, board-certified gynecologist and expert in female hormone health. We discuss the key biomarkers women should track at each stage of life and how cortisol, thyroid hormone, estrogen, progesterone, and testosterone shape energy, mood, metabolism, and long-term disease risk. We also discuss PCOS, the risks and benefits of o",
-          "pubDate": "2026-08-13T08:00:00.000Z",
-          "duration": 2299,
-          "audioUrl": "https://traffic.megaphone.fm/SCIM5131677929.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/d5bc4646-96ca-11f1-aaf8-2bcc5308b57c/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://www.hubermanlab.com/episode/essentials-how-to-optimize-female-hormone-health-for-vitality-and-longevity-sara-gottfried"
         }
       ]
     },
@@ -61123,6 +61123,18 @@
       "description": "Jason Bateman, Sean Hayes and Will Arnett interview surprise guests.",
       "episodes": [
         {
+          "id": "art-e79cef6e94d1",
+          "showId": "smartless",
+          "showName": "SmartLess",
+          "title": "\"RE-RELEASE: Robert Downey Jr.”",
+          "description": "Robert Downey Jr. graces us en-studio... with a handful of custom-colored M&M's. A rich taste of friendship, a voyage through RDJ's various chapters, our hosts' shenanigans, and a little pee-pee in the potpourri as-needed. This episode was originally released on 8/31/2020. Subscribe to SiriusXM Podcasts+ to listen to new episodes of SmartLess ad-free and a whole week early. Start a free trial now on Apple Podcasts or",
+          "pubDate": "2026-12-17T08:00:00.000Z",
+          "duration": 3085,
+          "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6528ee3c-e4ee-46f4-a535-7f4773e11ede/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6528ee3c-e4ee-46f4-a535-7f4773e11ede&feed=hNaFxXpO",
+          "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/0156216b-cc03-4f2c-9fcc-03fd38a2f4e0/3000x3000/sxm-cover-smartless-r2025-3000x3000-final.jpg?aid=rss_feed",
+          "link": "https://www.smartless.com/"
+        },
+        {
           "id": "art-d5532e203c45",
           "showId": "smartless",
           "showName": "SmartLess",
@@ -61541,18 +61553,6 @@
           "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/2b557d23-377d-45c0-9334-35944635b36a/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=2b557d23-377d-45c0-9334-35944635b36a&feed=hNaFxXpO",
           "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/0156216b-cc03-4f2c-9fcc-03fd38a2f4e0/3000x3000/sxm-cover-smartless-r2025-3000x3000-final.jpg?aid=rss_feed",
           "link": "https://www.smartless.com/"
-        },
-        {
-          "id": "art-d76f11563f53",
-          "showId": "smartless",
-          "showName": "SmartLess",
-          "title": "\"Amy Adams\"",
-          "description": "Harmonize to a deep cut from the Indigo Girls: it’s Amy Adams. Telepathy, Army Dads, emergency medical responses, and cracking the code of neutrality. Call us from the White House bathroom… it’s a sparkly-fresh brand spankin’ new SmartLess. Subscribe to SiriusXM Podcasts+ to listen to new episodes of SmartLess ad-free and a whole week early. Start a free trial now on Apple Podcasts or by visiting siriusxm.com/podcast",
-          "pubDate": "2026-06-22T07:01:00.000Z",
-          "duration": 3443,
-          "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/a5052bc6-df38-4856-aa3e-4c170c0a67e6/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=a5052bc6-df38-4856-aa3e-4c170c0a67e6&feed=hNaFxXpO",
-          "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/0156216b-cc03-4f2c-9fcc-03fd38a2f4e0/3000x3000/sxm-cover-smartless-r2025-3000x3000-final.jpg?aid=rss_feed",
-          "link": "https://www.smartless.com/"
         }
       ]
     },
@@ -61567,6 +61567,18 @@
       "site": "https://www.earwolf.com/show/comedy-bang-bang/",
       "description": "Scott Aukerman’s absurd character-driven comedy podcast.",
       "episodes": [
+        {
+          "id": "art-3d6af3559849",
+          "showId": "comedy-bang-bang",
+          "showName": "Comedy Bang! Bang!",
+          "title": "Bonus Bang: It's A.I. All Good (Matt Braunger, Dan Lippert, Carl Tart)",
+          "description": "On this Bonus Bang, comedian extraordinaire Matt Braunger joins Scott to talk about the time they shared a hotel room at SXSW, becoming a father, and tips on how to get started in stand-up. Then, publicist Seth Berkowitz returns to talk about his new AI business venture. Plus, The Pine-Sol Lady returns to talk about the new flavors of Pine-Sol. Originally released on September 15th, 2024 as episode 882. Don’t forget ",
+          "pubDate": "2026-12-17T07:05:00.000Z",
+          "duration": 4693,
+          "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/da3ab509-b112-4af1-a54b-45ff0ddecf42/episodes/875abe24-1f38-4a2f-8938-646852fa6aa6/audio/128/default.mp3?aid=rss_feed&awCollectionId=da3ab509-b112-4af1-a54b-45ff0ddecf42&awEpisodeId=875abe24-1f38-4a2f-8938-646852fa6aa6&feed=byb4nhvN",
+          "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/76728ea7-9dc6-47aa-b194-0d68dcf891aa/3000x3000/sxm-cover-comedy-bang-bang-3000x3000-final.jpg?aid=rss_feed",
+          "link": "https://www.siriusxm.com/"
+        },
         {
           "id": "art-f48f4ade05dd",
           "showId": "comedy-bang-bang",
@@ -61984,18 +61996,6 @@
           "pubDate": "2026-08-17T06:05:00.000Z",
           "duration": 4321,
           "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/da3ab509-b112-4af1-a54b-45ff0ddecf42/episodes/ad6d6e1a-888c-4d22-ada8-424aed03af8d/audio/128/default.mp3?aid=rss_feed&awCollectionId=da3ab509-b112-4af1-a54b-45ff0ddecf42&awEpisodeId=ad6d6e1a-888c-4d22-ada8-424aed03af8d&feed=byb4nhvN",
-          "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/76728ea7-9dc6-47aa-b194-0d68dcf891aa/3000x3000/sxm-cover-comedy-bang-bang-3000x3000-final.jpg?aid=rss_feed",
-          "link": "https://www.siriusxm.com/"
-        },
-        {
-          "id": "art-d9163c1376d5",
-          "showId": "comedy-bang-bang",
-          "showName": "Comedy Bang! Bang!",
-          "title": "Bonus Bang: 2026 Tour, Columbus (Paul F. Tompkins, Dan Lippert, Hannah Pilkes, Ryan Gaul)",
-          "description": "This Bonus Bang is live from Columbus, Ohio! Scott welcomes to the stage our old friend Shimmy (Paul F. Tompkins), sports broadcaster Bill Walton (Dan Lippert), Pamela the goose (Hannah Pilkes) and dental assistant Carolyn Parker (Ryan Gaul)! Special thanks to KEMBA Live! Originally released in the CBB Groundbeefing Tour feed on June 1st, 2026. Don’t forget to check out the Comedy Bang! Bang! Action Figures at shop.f",
-          "pubDate": "2026-08-13T06:05:00.000Z",
-          "duration": 6921,
-          "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/da3ab509-b112-4af1-a54b-45ff0ddecf42/episodes/b3040c1b-3c88-4495-9413-eb9d1c8cc90b/audio/128/default.mp3?aid=rss_feed&awCollectionId=da3ab509-b112-4af1-a54b-45ff0ddecf42&awEpisodeId=b3040c1b-3c88-4495-9413-eb9d1c8cc90b&feed=byb4nhvN",
           "imageUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/76728ea7-9dc6-47aa-b194-0d68dcf891aa/3000x3000/sxm-cover-comedy-bang-bang-3000x3000-final.jpg?aid=rss_feed",
           "link": "https://www.siriusxm.com/"
         }
@@ -69603,6 +69603,18 @@
       "description": "A true-crime and mystery show hosted by an autopsy technician and a hairstylist.",
       "episodes": [
         {
+          "id": "art-ceb6dea7b80e",
+          "showId": "morbid",
+          "showName": "Morbid",
+          "title": "The Yuba County Five",
+          "description": "On February 24, 1978, five friends left Marysville, California, and drove an hour north to Chico to see a basketball game. They were expected back that same night and were scheduled to play in their own basketball game the following day. When the men still hadn’t returned the next morning, their families reported them missing. Days later, their car was found abandoned in a remote forest seventy miles in the opposite ",
+          "pubDate": "2026-12-17T08:00:00.000Z",
+          "duration": 3009,
+          "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/e2a3e4b4-2c2c-41e1-9565-2002c1a93197/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=e2a3e4b4-2c2c-41e1-9565-2002c1a93197&feed=ohmVlJZQ",
+          "imageUrl": "https://image.simplecastcdn.com/images/57083e1d-ee93-428d-9808-23e6996802e4/a86b2cff-389d-44b0-9456-3299bd523e18/3000x3000/sxmcovermorbid3000x3000r2026final.jpg?aid=rss_feed",
+          "link": "https://morbid-53aa329e.simplecast.com/episodes/the-yuba-county-five-J1DSehHK"
+        },
+        {
           "id": "art-ff33c6edc090",
           "showId": "morbid",
           "showName": "Morbid",
@@ -70021,18 +70033,6 @@
           "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/2405e8cc-fe24-46de-9a4a-5cbb6041abc1/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=2405e8cc-fe24-46de-9a4a-5cbb6041abc1&feed=ohmVlJZQ",
           "imageUrl": "https://image.simplecastcdn.com/images/57083e1d-ee93-428d-9808-23e6996802e4/a86b2cff-389d-44b0-9456-3299bd523e18/3000x3000/sxmcovermorbid3000x3000r2026final.jpg?aid=rss_feed",
           "link": "https://morbid-53aa329e.simplecast.com/episodes/lets-boogey-vol-1-the-boogeyman-around-the-world-o7XHhpBt"
-        },
-        {
-          "id": "art-686a14c6dc0f",
-          "showId": "morbid",
-          "showName": "Morbid",
-          "title": "Listener Tales 113: 90's Sleepover Edition!",
-          "description": "Weirdos! Grab your PJ's, some Aqua Net, and your favorite blue eye shadow and get ready to burn the midnight oil with us! This time, Deb has found 90's tales that will ensure that you're not the first to fall asleep at the slumber party... OH! And these tales are BY you FOR you and ALL ABOUT YOU juuuuust in case you were wondering! Don't forget to check out the YOUTUBE version is packed with extra Nicholas footage! I",
-          "pubDate": "2026-08-27T07:00:00.000Z",
-          "duration": 3897,
-          "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/032b6d5e-fe77-48a8-92b9-8488f40481ab/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=032b6d5e-fe77-48a8-92b9-8488f40481ab&feed=ohmVlJZQ",
-          "imageUrl": "https://image.simplecastcdn.com/images/57083e1d-ee93-428d-9808-23e6996802e4/a86b2cff-389d-44b0-9456-3299bd523e18/3000x3000/sxmcovermorbid3000x3000r2026final.jpg?aid=rss_feed",
-          "link": "https://morbid-53aa329e.simplecast.com/episodes/listener-tales-113-90s-sleepover-edition-nHvIMTUo"
         }
       ]
     },
@@ -72281,7 +72281,7 @@
           "pubDate": "2021-04-26T10:53:56.000Z",
           "duration": 1321,
           "audioUrl": "https://traffic.megaphone.fm/LIME6850115756.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://podcasts.apple.com/us/podcast/shipworm/id1561888136"
         },
         {
@@ -72293,7 +72293,7 @@
           "pubDate": "2018-12-17T11:30:00.000Z",
           "duration": 3080,
           "audioUrl": "https://traffic.megaphone.fm/END8175933345.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d805ce-ec7b-11e8-a994-cbb643b213d3"
         },
         {
@@ -72305,7 +72305,7 @@
           "pubDate": "2018-12-10T11:30:00.000Z",
           "duration": 2731,
           "audioUrl": "https://traffic.megaphone.fm/END4896628514.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1af04392-cd85-11e8-9b84-b3b4324a4240"
         },
         {
@@ -72317,7 +72317,7 @@
           "pubDate": "2018-12-03T14:30:00.000Z",
           "duration": 146,
           "audioUrl": "https://traffic.megaphone.fm/END6693763128.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5819690a-f6c6-11e8-85eb-e7bbc5b6d496"
         },
         {
@@ -72329,7 +72329,7 @@
           "pubDate": "2018-11-26T11:30:00.000Z",
           "duration": 2883,
           "audioUrl": "https://traffic.megaphone.fm/END8519555629.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d3b974-ec7b-11e8-a994-ef0073021ae5"
         },
         {
@@ -72341,7 +72341,7 @@
           "pubDate": "2018-11-19T11:30:00.000Z",
           "duration": 265,
           "audioUrl": "https://traffic.megaphone.fm/END3656833804.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/060f45ee-eba4-11e8-be31-df1057bac157"
         },
         {
@@ -72353,7 +72353,7 @@
           "pubDate": "2018-11-12T11:30:00.000Z",
           "duration": 2245,
           "audioUrl": "https://traffic.megaphone.fm/END2272325986.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae6b2e6-cd85-11e8-9b84-0b14cf13e4c0"
         },
         {
@@ -72365,7 +72365,7 @@
           "pubDate": "2018-11-05T11:30:00.000Z",
           "duration": 519,
           "audioUrl": "https://traffic.megaphone.fm/END4015289687.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5d38d4a2-e0b4-11e8-9218-33ed2bcc1f2c"
         },
         {
@@ -72377,7 +72377,7 @@
           "pubDate": "2018-10-30T10:30:00.000Z",
           "duration": 2416,
           "audioUrl": "https://traffic.megaphone.fm/END7807306578.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae2a62e-cd85-11e8-9b84-7b4e3bd70736"
         },
         {
@@ -72389,7 +72389,7 @@
           "pubDate": "2018-10-30T10:20:00.000Z",
           "duration": 305,
           "audioUrl": "https://traffic.megaphone.fm/END8325141324.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/ec7aa682-db3b-11e8-8ab4-f38e5bc0d818"
         },
         {
@@ -72401,7 +72401,7 @@
           "pubDate": "2018-10-17T10:00:00.000Z",
           "duration": 116,
           "audioUrl": "https://traffic.megaphone.fm/END4497080178.mp3?updated=1539752575",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/be798aa4-d1af-11e8-aac9-0f00f16d761d"
         },
         {
@@ -72413,7 +72413,7 @@
           "pubDate": "2015-12-15T16:16:00.000Z",
           "duration": 91,
           "audioUrl": "https://traffic.megaphone.fm/PPY5123317076.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72425,7 +72425,7 @@
           "pubDate": "2015-12-14T08:44:00.000Z",
           "duration": 1728,
           "audioUrl": "https://traffic.megaphone.fm/PPY9056298836.mp3?updated=1506980337",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72437,7 +72437,7 @@
           "pubDate": "2015-12-08T17:19:00.000Z",
           "duration": 159,
           "audioUrl": "https://traffic.megaphone.fm/PPY2333304536.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72449,7 +72449,7 @@
           "pubDate": "2015-11-23T07:56:00.000Z",
           "duration": 2363,
           "audioUrl": "https://traffic.megaphone.fm/PPY4904467682.mp3?updated=1506980264",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72461,7 +72461,7 @@
           "pubDate": "2015-11-17T16:45:00.000Z",
           "duration": 74,
           "audioUrl": "https://traffic.megaphone.fm/PPY4023729451.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72473,7 +72473,7 @@
           "pubDate": "2015-11-02T10:35:00.000Z",
           "duration": 1778,
           "audioUrl": "https://traffic.megaphone.fm/PPY3648025165.mp3?updated=1540852771",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72485,7 +72485,7 @@
           "pubDate": "2015-10-31T13:31:00.000Z",
           "duration": 149,
           "audioUrl": "https://traffic.megaphone.fm/PPY7609801761.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72497,7 +72497,7 @@
           "pubDate": "2015-10-12T07:04:00.000Z",
           "duration": 2164,
           "audioUrl": "https://traffic.megaphone.fm/PPY9238840702.mp3?updated=1540853119",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72509,7 +72509,7 @@
           "pubDate": "2015-09-26T00:00:00.000Z",
           "duration": 86,
           "audioUrl": "https://traffic.megaphone.fm/PPY2140674475.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72521,7 +72521,7 @@
           "pubDate": "2015-09-06T00:00:00.000Z",
           "duration": 1454,
           "audioUrl": "https://traffic.megaphone.fm/PPY6041397439.mp3?updated=1506978356",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72533,7 +72533,7 @@
           "pubDate": "2015-07-21T00:00:00.000Z",
           "duration": 1921,
           "audioUrl": "https://traffic.megaphone.fm/PPY1976106885.mp3?updated=1506978111",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         }
       ]
@@ -77890,6 +77890,18 @@
       "description": "Fr. Mike Schmitz reads through the Bible with daily context and commentary.",
       "episodes": [
         {
+          "id": "art-64d175d5abce",
+          "showId": "bible-in-a-year",
+          "showName": "The Bible in a Year",
+          "title": "Day 351: Draw Near to God (2026)",
+          "description": "Fr. Mike reflects on the effects of wealth on our souls and our relationship with God. He emphasizes the importance of resisting the devil and invites us to draw near to God because he is constantly pursuing us, especially as we share in his suffering. Today’s readings are James 3-5, Colossians 1-2, and Proverbs 30:7-9. For the complete reading plan, visit ascensionpress.com/bibleinayear. Please note: The Bible conta",
+          "pubDate": "2026-12-17T08:15:00.000Z",
+          "duration": 1575,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/d0db51a0-2399-45d7-bada-e1f27610fa21.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
+          "link": "https://bibleinayear.fireside.fm/day-351-2026"
+        },
+        {
           "id": "art-a1063e158710",
           "showId": "bible-in-a-year",
           "showName": "The Bible in a Year",
@@ -78308,18 +78320,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/093fdab6-1252-4d70-a670-4b7ce2df13c1.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
           "link": "https://bibleinayear.fireside.fm/day-317-2026"
-        },
-        {
-          "id": "art-9e13fc30bf89",
-          "showId": "bible-in-a-year",
-          "showName": "The Bible in a Year",
-          "title": "Day 316: Absolute Surrender (2026)",
-          "description": "Fr. Mike discusses our call to deny ourselves and take up our cross, specifically focusing on God’s call to renounce all that is ours and trust in him. He also highlights the story of Mary and Martha and encourages us not to allow the cares of life to choke the life of God out of our lives as Martha allowed her troubles and anxieties to do. Today’s readings are from Luke 9-10 and Proverbs 26:4-6. For the complete rea",
-          "pubDate": "2026-11-12T08:15:00.000Z",
-          "duration": 1415,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/f5fced60-255e-4ac9-bedc-65cef7480fd7.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
-          "link": "https://bibleinayear.fireside.fm/day-316-2026"
         }
       ]
     },
@@ -78334,6 +78334,18 @@
       "site": "https://ascensionpress.com",
       "description": "A daily walk through the Catholic Catechism with Fr. Mike Schmitz.",
       "episodes": [
+        {
+          "id": "art-e6e0467688f0",
+          "showId": "catechism-in-a-year",
+          "showName": "The Catechism in a Year",
+          "title": "Day 351: The Prayer of the Hour of Jesus (2026)",
+          "description": "Looking at the prayer of the Hour of Jesus, we learn from the Catechism that it “embraces the whole economy of creation and salvation, as well as his death and Resurrection.” This prayer summarizes everything: “God and the world; the Word and the flesh; eternal life and time; the love that hands itself over and the sin that betrays it; the disciples present and those who will believe in him by their word; humiliation",
+          "pubDate": "2026-12-17T08:15:00.000Z",
+          "duration": 920,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/cf76fbf8-9ee4-4b88-a01c-cf63af77ec21.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
+          "link": "https://catechisminayear.fireside.fm/day-351-2026"
+        },
         {
           "id": "art-d94dc7207a87",
           "showId": "catechism-in-a-year",
@@ -78753,18 +78765,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/af25f297-b98d-44d7-af65-6a4f385013a5.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
           "link": "https://catechisminayear.fireside.fm/day-316-2026"
-        },
-        {
-          "id": "art-b6f72d83df71",
-          "showId": "catechism-in-a-year",
-          "showName": "The Catechism in a Year",
-          "title": "Day 315: The Church’s Social Doctrine (2026)",
-          "description": "Together, with Fr. Mike, we examine both our respect for the integrity of creation as well as the Church’s broader social doctrine. Fr. Mike emphasizes that we owe animals kindness because they have been entrusted to our stewardship, but also that we must have a balanced relationship with them. He then goes on to examine the Church’s Social Doctrine in our postmodern world, focusing on capitalism, socialism, and comm",
-          "pubDate": "2026-11-11T08:15:00.000Z",
-          "duration": 1270,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/5436a272-beae-423c-b065-013454d457ae.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
-          "link": "https://catechisminayear.fireside.fm/day-315-2026"
         }
       ]
     },
@@ -167404,6 +167404,18 @@
       "description": "Study-friendly nursing lectures on pharmacology, med-surg, pathophysiology and exam preparation.",
       "episodes": [
         {
+          "id": "art-8d365c3be519",
+          "showId": "straight-a-nursing",
+          "showName": "Straight A Nursing",
+          "title": "#533: IV Fluids Decoded: What's Actually in That Bag?",
+          "description": "You walk into your patient's room, glance up at the IV pole, and see a bag of half-normal saline running. Your patient had a craniotomy this morning. Should that bother you? If you're not sure, this episode is for you. In this episode, we'll briefly review tonicity and then dive into the IV fluids you'll see hanging at the bedside, one bag at a time. You'll walk away knowing where each fluid goes in the body, who it ",
+          "pubDate": "2026-12-17T08:00:00.000Z",
+          "duration": 3026,
+          "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1293560547.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/db5384e8-532a-11ee-90c1-430082e36c24/image/c7c3c99406a7630b4635b1d69846e95a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://straightanursingstudent.com/iv-fluids-decoded-ep533/"
+        },
+        {
           "id": "art-cd02096e770e",
           "showId": "straight-a-nursing",
           "showName": "Straight A Nursing",
@@ -167822,18 +167834,6 @@
           "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6792591472.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/db5384e8-532a-11ee-90c1-430082e36c24/image/c7c3c99406a7630b4635b1d69846e95a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://straightanursingstudent.com/podcast?utm_source=podcast&utm_medium=show-notes&utm_campaign=mmm"
-        },
-        {
-          "id": "art-b831452a3623",
-          "showId": "straight-a-nursing",
-          "showName": "Straight A Nursing",
-          "title": "#506: Clinical Is Not a Test (Most of the Time)",
-          "description": "If you're just heading in to clinical or are still feeling a bit overwhelmed at the end of every shift, this episode is for you. In this episode, I'm sharing how you can reframe your clinical experience to go from just trying to survive, to walking out of every shift sharper than when you walked in. You'll learn: How to approach the moments that genuinely are evaluative Why your brain goes blank in clinical and how t",
-          "pubDate": "2026-08-13T07:00:00.000Z",
-          "duration": 2443,
-          "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1141730934.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/db5384e8-532a-11ee-90c1-430082e36c24/image/c7c3c99406a7630b4635b1d69846e95a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://straightanursingstudent.com/how-to-learn-in-clinical/"
         }
       ]
     },
@@ -171349,6 +171349,18 @@
       "description": "Surgical education, operative technique and career guidance for trainees and practising surgeons.",
       "episodes": [
         {
+          "id": "art-7b07a93b0359",
+          "showId": "behind-the-knife",
+          "showName": "Behind The Knife: The Surgery Podcast",
+          "title": "Behind the Knife + OpenEvidence: Building AI That Surgeons Can Trust",
+          "description": "Behind the Knife has a new official AI partner, and in this episode Dr. Patrick Georgoff sits down with two OpenEvidence leaders: Dr. Travis Zack, a UCSF medical oncologist and OE's Chief Medical Officer, and Dr. Ambar Mehta, a vascular surgery fellow at MGH and OE's Director of Surgery Initiatives. They explain how OE differs from frontier LLMs: it finds trusted sources before it answers, it licenses its content ins",
+          "pubDate": "2026-12-17T08:00:00.000Z",
+          "duration": 2422,
+          "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8992849.mp3?modified=1797263826&sid=5046960&source=rss",
+          "imageUrl": "https://audioboom.com/i/39463562.jpg",
+          "link": "https://audioboom.com/posts/8992849"
+        },
+        {
           "id": "art-07d4559385d2",
           "showId": "behind-the-knife",
           "showName": "Behind The Knife: The Surgery Podcast",
@@ -171767,18 +171779,6 @@
           "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8959020.mp3?modified=1790793032&sid=5046960&source=rss",
           "imageUrl": "https://audioboom.com/i/39463562.jpg",
           "link": "https://audioboom.com/posts/8959020"
-        },
-        {
-          "id": "art-39a25ae7d957",
-          "showId": "behind-the-knife",
-          "showName": "Behind The Knife: The Surgery Podcast",
-          "title": "Behind the Knife en español: repaso para la certificación en cirugía general - Cáncer de Cólon",
-          "description": "Enlace del curso: https://behindtheknife.org/premium/repaso-para-el-examen-de-certificaci-n-en-cirug-a-general Behind the Knife es el podcast quirúrgico líder en el mundo y una plataforma de educación quirúrgica. Nuestra misión es crear contenido innovador de educación quirúrgica que sea accesible para todos. Estamos muy emocionados de expandirnos al público hispanohablante y ofrecerles 4 episodios de muestra de nues",
-          "pubDate": "2026-10-01T07:00:00.000Z",
-          "duration": 1560,
-          "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8956670.mp3?modified=1790267898&sid=5046960&source=rss",
-          "imageUrl": "https://audioboom.com/i/39463562.jpg",
-          "link": "https://audioboom.com/posts/8956670"
         }
       ]
     },
@@ -196773,18 +196773,6 @@
           "audioUrl": "https://www.buzzsprout.com/2452145/episodes/19863111-in-the-war-room-yonah-jeremy-bob-s-book-on-netanyahu-and-gaza-war-team.mp3",
           "imageUrl": "https://storage.buzzsprout.com/n4i6rkl3f5vv5wt0o17d70pr10rt?.jpg",
           "link": "https://www.amazon.com/Spies-Against-Armageddon-Israels-Updated/dp/0985437898"
-        },
-        {
-          "id": "art-f7fcc55bbfce",
-          "showId": "mossad-files",
-          "showName": "The Mossad Files with Dan Raviv",
-          "title": "Trump's MidEast -- Lessons from Roy Cohn: Biographer Kai Bird, Plus Film on Gaza Killings by Israel",
-          "description": "A documentary film has sparked a sensation: Two Israelis made \"Naza\" [the Hebrew acronym for \"collateral damage\"], and their work was hailed by a record-long standing ovation at the Venice Film Festival. Critics of Israel especially enjoy it when Israelis are condemning their own country. The Mossad Files asked Michael Oren -- a former Israeli ambassador to the United States -- for his reaction. Oren, a best-selling ",
-          "pubDate": "2026-09-18T16:00:00.000Z",
-          "duration": 1798,
-          "audioUrl": "https://www.buzzsprout.com/2452145/episodes/19827542-trump-s-mideast-lessons-from-roy-cohn-biographer-kai-bird-plus-film-on-gaza-killings-by-israel.mp3",
-          "imageUrl": "https://storage.buzzsprout.com/n4i6rkl3f5vv5wt0o17d70pr10rt?.jpg",
-          "link": "https://www.amazon.com/Spies-Against-Armageddon-Israels-Updated/dp/0985437898"
         }
       ]
     },
@@ -200794,6 +200782,18 @@
       "description": "Nouman Ali Khan’s Bayyinah Q&A sessions and A Deeper Look series, collected by Muslim Central.",
       "episodes": [
         {
+          "id": "art-a3e3857e7e30",
+          "showId": "nouman-ali-khan-qanda",
+          "showName": "Nouman Ali Khan: Q&A & Deeper Look",
+          "title": "How Islam Defines True Leadership - Q&A",
+          "description": "",
+          "pubDate": "2026-12-16T04:45:00.000Z",
+          "duration": 743,
+          "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-how-islam-defines-true-leadership-q-a-2026-12-16.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
+          "link": "https://muslimcentral.com/nouman-ali-khan-how-islam-defines-true-leadership-qa"
+        },
+        {
           "id": "art-6c4e8e8fa882",
           "showId": "nouman-ali-khan-qanda",
           "showName": "Nouman Ali Khan: Q&A & Deeper Look",
@@ -201212,18 +201212,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-the-undefeatable-force-of-the-quran-deeper-look-surah-al-jinn-2026-09-15.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
           "link": "https://muslimcentral.com/nouman-ali-khan-the-undefeatable-force-of-the-quran-deeper-look-surah-al-jinn"
-        },
-        {
-          "id": "art-6cb11c99b352",
-          "showId": "nouman-ali-khan-qanda",
-          "showName": "Nouman Ali Khan: Q&A & Deeper Look",
-          "title": "Don’t Let Your Desires Replace Allah",
-          "description": "",
-          "pubDate": "2026-09-11T17:38:11.000Z",
-          "duration": 1848,
-          "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-don-t-let-your-desires-replace-allah-2026-09-11.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
-          "link": "https://muslimcentral.com/nouman-ali-khan-dont-let-your-desires-replace-allah"
         }
       ]
     },
@@ -219175,6 +219163,18 @@
       "description": "Dating, sex, relationships and dating-app disasters, hosted by Ashley and Rayna.",
       "episodes": [
         {
+          "id": "art-a673839eeb1a",
+          "showId": "girls-gotta-eat",
+          "showName": "Girls Gotta Eat",
+          "title": "The Snack: Biggest Scandals, Splits, and Stunts of 2026",
+          "description": "Welcome back to The Snack – a lighter serving of Girls Gotta Eat. This week, we’re recapping the year with: The 26 biggest pop culture moments Most surprising breakups and new couples Spiciest scandals (and the one that united us all) The Snack Awards, from heroes to antiheroes to quote of the year Our favorite movies, new TV shows, and books The legends we lost this year And headlines: Fyre Festival, Heated Rivalry ",
+          "pubDate": "2026-12-17T06:49:00.000Z",
+          "duration": 3635,
+          "audioUrl": "https://pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/369/pscrb.fm/rss/p/arttrk.com/p/DM22A/claritaspod.com/measure/traffic.megaphone.fm/DEARMEDIALLC7155074533.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ac181e02-f9a1-11f1-98eb-e3713503d0d0/image/820c6264eb422e9ed709db598ef5c69f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ac181e02-f9a1-11f1-98eb-e3713503d0d0"
+        },
+        {
           "id": "art-879ab7b94012",
           "showId": "girls-gotta-eat",
           "showName": "Girls Gotta Eat",
@@ -219593,18 +219593,6 @@
           "audioUrl": "https://pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/369/pscrb.fm/rss/p/arttrk.com/p/DM22A/claritaspod.com/measure/traffic.megaphone.fm/DEARMEDIALLC6847312487.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6d472260-8ef1-11f1-9747-33a678248747/image/820c6264eb422e9ed709db598ef5c69f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/6d472260-8ef1-11f1-9747-33a678248747"
-        },
-        {
-          "id": "art-bff3e83de71f",
-          "showId": "girls-gotta-eat",
-          "showName": "Girls Gotta Eat",
-          "title": "The Snack: Jimothy, Usher, LeBron, and No Influencers Allowed",
-          "description": "Welcome back to The Snack – a lighter serving of Girls Gotta Eat. This week, we’re talking about: JIMOTHY and Short Spine Summer The passing of @SimonSits LeBron going to the Philadelphia 76ers Lapdance gone wrong at Usher’s concert Allegedly it’s “No Mascara Summer” Nantucket vs. Influencers Headlines: West and Amanda update, new Mitch McConnell proof of life, Andrew Tate’s arrest outfit, Tr*mp vs. Kaitlan Collins, ",
-          "pubDate": "2026-07-30T04:34:00.000Z",
-          "duration": 3389,
-          "audioUrl": "https://pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/369/pscrb.fm/rss/p/arttrk.com/p/DM22A/claritaspod.com/measure/traffic.megaphone.fm/DEARMEDIALLC3259879298.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ffe2538a-8bcf-11f1-b1cd-1b5fabb90aa7/image/820c6264eb422e9ed709db598ef5c69f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/ffe2538a-8bcf-11f1-b1cd-1b5fabb90aa7"
         }
       ]
     },
@@ -221407,6 +221395,18 @@
       "description": "Karen and Georgia tell each other their favourite murder stories — funny, respectful and deeply researched.",
       "episodes": [
         {
+          "id": "art-6854f0449914",
+          "showId": "my-favorite-murder",
+          "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
+          "title": "563 - Get Coronated",
+          "description": "On today&rsquo;s episode, Karen covers the Christmas 1950 capture of the Stone of Destiny. For our sources, please visit https://www.myfavoritemurder.com/episodes . Head to social media to share your favorite moments from this episode. Instagram: instagram.com/myfavoritemurder Facebook: facebook.com/myfavoritemurder TikTok: tiktok.com/@my_favorite_murder Send your hometown stories to myfavoritemurder@gmail.com. Join ",
+          "pubDate": "2026-12-17T08:01:00.000Z",
+          "duration": 2152,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/50c31c7c-6722-4409-80a9-b5120142f6e4/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
+          "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/563-get-coronated"
+        },
+        {
           "id": "art-bf5bc8699b09",
           "showId": "my-favorite-murder",
           "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
@@ -221825,18 +221825,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/70d83f9e-3d65-41d7-a382-b4c70124f69f/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
           "imageUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
           "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/552-she-was-such-a-cat"
-        },
-        {
-          "id": "art-ca8eab92818d",
-          "showId": "my-favorite-murder",
-          "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
-          "title": "Rewind with Karen & Georgia - 117: Reality's Canceled",
-          "description": "It's time to Rewind with Karen & Georgia! This week, K & G recap Episode 117: Reality's Canceled. Karen covered the survival story of Teka Adams and Georgia discussed the West Mesa Bone Collector. Tune in for all-new commentary, case updates and more! Whether you've listened a thousand times or you're new to the show, join the conversation as we look back on our old episodes and discuss the life lessons we&rsquo;ve l",
-          "pubDate": "2026-09-30T07:01:00.000Z",
-          "duration": 6444,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/331777ba-9461-4a77-b625-b4c70124ae96/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
-          "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/331777ba-9461-4a77-b625-b4c70124ae96/image.jpg?t=1790360144&size=Large",
-          "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/rewind-with-karen-georgia-117-realitys-canceled"
         }
       ]
     },
