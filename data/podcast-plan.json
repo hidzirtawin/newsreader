@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:32:51.800Z",
+  "updatedAt": "2026-12-17T19:56:02.626Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2055,6 +2055,71 @@
       "id": "teachers-podcast-primary",
       "name": "The Teachers’ Podcast",
       "feedUrl": "https://www.omnycontent.com/d/playlist/5cf19235-8fcd-4670-8b80-aa840184523d/f7943dd6-3f7c-43ae-9b45-aa85005540ed/b08ea045-9432-436d-ba46-aa8500561782/podcast.rss"
+    },
+    {
+      "id": "ted-radio-hour",
+      "name": "TED Radio Hour",
+      "feedUrl": "https://feeds.npr.org/510298/podcast.xml"
+    },
+    {
+      "id": "ted-ed-lessons",
+      "name": "TED-Ed: Lessons Worth Sharing",
+      "feedUrl": "https://feeds.feedburner.com/Ted-edPodcast"
+    },
+    {
+      "id": "ted-talks-daily",
+      "name": "TED Talks Daily",
+      "feedUrl": "https://feeds.acast.com/public/shows/67587e77c705e441797aff96"
+    },
+    {
+      "id": "the-stoic-podcast",
+      "name": "The Stoic Podcast",
+      "feedUrl": "https://anchor.fm/s/f5c4fc70/podcast/rss"
+    },
+    {
+      "id": "philosophy-bites",
+      "name": "Philosophy Bites",
+      "feedUrl": "https://rss.libsyn.com/shows/18828/destinations/14010.xml"
+    },
+    {
+      "id": "deeper-thinking-podcast",
+      "name": "The Deeper Thinking Podcast",
+      "feedUrl": "https://feed.podbean.com/TheDeeperThinkingPodcast/feed.xml"
+    },
+    {
+      "id": "daily-motivation",
+      "name": "Daily Motivation",
+      "feedUrl": "https://feeds.megaphone.fm/ASAHO4003872124"
+    },
+    {
+      "id": "thinking-poker",
+      "name": "Thinking Poker",
+      "feedUrl": "http://feeds.feedburner.com/ThinkingPokerPodcastFeed"
+    },
+    {
+      "id": "poker-coaching-jonathan-little",
+      "name": "The Poker Coaching Podcast",
+      "feedUrl": "https://jonathanlittlepoker.com/feed/podcast/"
+    },
+    {
+      "id": "pokerstrategy-com",
+      "name": "PokerStrategy.com",
+      "feedUrl": "https://feeds.feedburner.com/soundcloud/PokerStrategy"
+    },
+    {
+      "id": "upswing-poker-levelup",
+      "name": "Upswing Poker Level-Up",
+      "feedUrl": "https://rss.libsyn.com/shows/539347/destinations/4646257.xml"
+    },
+    {
+      "id": "in-the-money-poker",
+      "name": "In The Money Podcast",
+      "feedUrl": "https://anchor.fm/s/d7378c28/podcast/rss"
+    },
+    {
+      "id": "badugi-all-stars",
+      "name": "Badugi All-Stars",
+      "feedUrl": "https://feeds.feedburner.com/badugiallstars"
     },
     {
       "id": "polymaths-unite",

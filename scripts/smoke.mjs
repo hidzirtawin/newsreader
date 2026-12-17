@@ -273,7 +273,10 @@ async function browserChecks() {
       const lebanon = await page.locator('[data-station-id="lb-liban-libre"]').count();
       const thai = await page.locator('[data-station-id="th-cool-fahrenheit"]').count();
       assert.ok(lebanon === 1 && thai === 1, 'Middle East / Thai pop stations missing');
-      assert.ok(cards >= 685, `only ${cards} stations after MENA/SEA packs`);
+      const offspring = await page.locator('[data-station-id="er-offspring"]').count();
+      const pokerRadio = await page.locator('[data-station-id="good-morning-poker"]').count();
+      assert.ok(offspring === 1 && pokerRadio === 1, 'punk/disney/poker radio missing');
+      assert.ok(cards >= 695, `only ${cards} stations after artist/poker packs`);
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
@@ -471,6 +474,14 @@ async function browserChecks() {
       await page.waitForTimeout(500);
       const liverpoolOptions = await page.locator('[data-podcast-show-select] option', { hasText: 'Liverpool FC' }).count();
       assert.ok(liverpoolOptions > 0, 'Liverpool FC club show not findable');
+      await page.fill('[data-podcast-search]', 'Thinking Poker');
+      await page.waitForTimeout(500);
+      const pokerPodcasts = await page.locator('[data-podcast-show-select] option', { hasText: 'Thinking Poker' }).count();
+      assert.ok(pokerPodcasts > 0, 'poker podcast not findable');
+      await page.fill('[data-podcast-search]', 'TED Radio Hour');
+      await page.waitForTimeout(500);
+      const tedPodcasts = await page.locator('[data-podcast-show-select] option', { hasText: 'TED Radio Hour' }).count();
+      assert.ok(tedPodcasts > 0, 'TED podcast not findable');
       await page.fill('[data-podcast-search]', 'armchair expert');
       await page.waitForTimeout(500);
       const armchairOptions = await page.locator('[data-podcast-show-select] option', { hasText: 'Armchair Expert' }).count();
