@@ -249,6 +249,10 @@ async function browserChecks() {
       const snowPatrol = await page.locator('[data-station-id="er-snow-patrol"]').count();
       assert.ok(keane === 1 && snowPatrol === 1, 'alt & art-rock artist radio missing');
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
+      const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
+      const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
+      assert.ok(bieber === 1 && badBunny === 1, 'pop/urban artist radio missing');
+      assert.ok(cards >= 575, `only ${cards} stations after pop-similar packs`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
