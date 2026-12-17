@@ -19010,5 +19010,89 @@
   "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html": {
     "imageUrl": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080",
     "at": 1797535505936
+  },
+  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
+    "at": 1797537095862
+  },
+  "https://www.cnn.com/2026/12/17/sport/texas-tech-forfeit-threat": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/2026-11-21t225756z-490868439-mt1usatoday30418175-rtrmadp-3-ncaa-football-texas-tech-at-baylor.JPG?c=16x9&q=w_800,c_fill",
+    "at": 1797537095926
+  },
+  "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108573483-1797527788418-gettyimages-2310383792-ah709262_acyxyaex.jpeg?v=1797527839&w=1920&h=1080",
+    "at": 1797537095977
+  },
+  "https://www.cbsnews.com/video/details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/5e2fe405-57a0-493b-834f-c2ea02f19224/thumbnail/1200x630/84c60ec7eed44df9d37786c228bacf53/cbsn-fusion-details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill-thumbnail.jpg",
+    "at": 1797537096049
+  },
+  "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b242969060d-1797532009.jpg?resize=1920%2C1440",
+    "at": 1797537096070
+  },
+  "https://www.cbsnews.com/moneywatch/insurance/pets/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/30/7268eadb-1bcd-4e51-9e87-e95cbbc1fa73/thumbnail/1200x630/745c4f5a6f950b50fba9fef86c5590e4/gettyimages-2047884288.jpg",
+    "at": 1797537096088
+  },
+  "https://www.cbsnews.com/video/warren-says-lutnick-spent-senate-hearing-deflecting-blame-for-nvidia-chip-scandal/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/af7020f3-a97c-4c78-88cd-300fe9472630/thumbnail/1200x630/68719da35a5bef044c2fe3e9ffde8745/34853826-70f5-464f-a550-837b997d9edc.png",
+    "at": 1797537096094
+  },
+  "https://www.cbsnews.com/news/fbi-10-million-reward-cartel-boss-timeshare-scam-americans/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/52c3d031-7dd5-4cd9-9f9e-4db55c237dc3/thumbnail/1200x630g8/8469757301deb9d1d725cb25bc2cf191/cartel-boss-most-wanted.jpg",
+    "at": 1797537096098
+  },
+  "https://www.cbsnews.com/video/what-to-know-after-lutnicks-testimony-in-fiery-senate-hearing-over-nvidia-chip-scandal/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/a4053b0f-91b9-41e7-9117-e8d941434e8e/thumbnail/1200x630/77003fd67704b8b6ed7131ffabfea595/cbsn-fusion-what-to-know-after-lutnicks-testimony-in-fiery-senate-hearing-over-nvidia-chip-scandal-thumbnail.jpg",
+    "at": 1797537096107
+  },
+  "https://www.cbsnews.com/moneywatch/insurance/travel/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/30/cf64104c-2b51-49dd-be2f-c64ead0168d5/thumbnail/1200x630/ac227e38a57d2260cfb1c202e78b5538/gettyimages-2285971069.jpg",
+    "at": 1797537096134
+  },
+  "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/713c68c4-b6ce-41ff-81aa-7c636203775e/thumbnail/1200x630/8e11f5592f9d40f5adb0564ccd11a3bb/gettyimages-2309667582.jpg",
+    "at": 1797537096141
+  },
+  "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+    "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2016/08/politicooffice.jpg",
+    "at": 1797537096298
+  },
+  "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik": {
+    "imageUrl": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
+    "at": 1797537096664
+  },
+  "https://www.svt.se/nyheter/lokalt/ost/brand-i-industribyggnad-i-linkoping": {
+    "imageUrl": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
+    "at": 1797537097050
+  },
+  "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf": {
+    "imageUrl": "https://static.dw.com/image/80245772_6.jpg",
+    "at": 1797537097428
+  },
+  "https://www.sherdog.com/news/news/Alistair-Overeem-to-box-Errol-Zimmerman-after-Jimi-Manuwa-withdraws-204046": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261217074147_overeem.JPG",
+    "at": 1797537098870
+  },
+  "https://www.sherdog.com/news/news/Police-report-Suspected-cocaine-found-on-UFC-fighter-Tommy-McMillen-204045": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261217072927_Untitled1.JPG",
+    "at": 1797537098898
+  },
+  "https://www.mmafighting.com/ufc/526750/dana-white-not-sold-conor-mcgregor-actually-comes-back-for-another-fight": {
+    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/08/gettyimages-1327725142.jpg?quality=90&strip=all&crop=0%2C3.8255649875692%2C100%2C75.049033115588&w=1200",
+    "at": 1797537098984
+  },
+  "https://runningmagazine.ca/the-scene/canadian-women-to-watch-in-ncaa-track/": {
+    "imageUrl": "https://runningmagazine.ca/wp-content/uploads/2026/12/Untitled-design.jpg",
+    "at": 1797537099382
+  },
+  "https://runningmagazine.ca/sections/training/heat-training-in-the-winter-may-look-a-little-different-than-you-think/": {
+    "imageUrl": "https://runningmagazine.ca/wp-content/uploads/2026/12/GettyImages-2257403509-e1797529000783.jpg",
+    "at": 1797537099388
+  },
+  "https://runningmagazine.ca/shakeout-podcast/treadmill-training-option-of-last-resort-or-secret-weapon/": {
+    "imageUrl": "https://runningmagazine.ca/wp-content/uploads/2026/12/SHAKEOUT-POD-TEMPLATE-1-1-1.jpg",
+    "at": 1797537099413
   }
 }
