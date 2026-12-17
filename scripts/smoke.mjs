@@ -276,7 +276,10 @@ async function browserChecks() {
       const offspring = await page.locator('[data-station-id="er-offspring"]').count();
       const pokerRadio = await page.locator('[data-station-id="good-morning-poker"]').count();
       assert.ok(offspring === 1 && pokerRadio === 1, 'punk/disney/poker radio missing');
-      assert.ok(cards >= 695, `only ${cards} stations after artist/poker packs`);
+      const dreamPop = await page.locator('[data-station-id="record-dream-pop"]').count();
+      const somafmIndie = await page.locator('[data-station-id="somafm-indie-pop"]').count();
+      assert.ok(dreamPop === 1 && somafmIndie === 1, 'psych & indie shelf missing');
+      assert.ok(cards >= 710, `only ${cards} stations after psych/indie packs`);
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
