@@ -225,6 +225,10 @@ async function browserChecks() {
       const tembang = await page.locator('[data-station-id="sbfm-tembang"]').count();
       assert.ok(ikim === 1 && tembang === 1, 'Malaysian/Indonesian packs missing');
       assert.ok(cards >= 395, `only ${cards} stations after MY/ID packs`);
+      const queen = await page.locator('[data-station-id="er-queen"]').count();
+      const carp = await page.locator('[data-station-id="er-carpenters"]').count();
+      assert.ok(queen === 1 && carp === 1, 'classic artist radio missing');
+      assert.ok(cards >= 450, `only ${cards} stations after classic artist packs`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
