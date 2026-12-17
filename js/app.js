@@ -431,6 +431,9 @@ const state = {
   lessonTopics: [],
   lessonTopic: '',
   magazineArticles: [],
+  artworks: [],
+  artError: '',
+  artSeed: 0,
   deepstashVideos: [],
   deepstashVideosLoading: false,
   sisterVideos: {},
@@ -5308,7 +5311,7 @@ const NAV_CATEGORIES = [
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-skateboarding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
-  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'art', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'audiobooks', 'lessons', 'radio'] },
 ];
@@ -6933,6 +6936,11 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
   if (topic.type === 'livetv') {
     state.listenMode = '';
     renderLiveTvView();
+    return;
+  }
+  if (topic.id === 'art') {
+    state.listenMode = 'art';
+    renderArtWall();
     return;
   }
   if (topic.id === 'magazine') {
@@ -9747,6 +9755,97 @@ async function ensureDeepstashVideos() {
   }
 }
 
+/* ---- Art wall: artwork only. A card is the image and the name of the
+ * artwork — nothing else. Tap for a full-screen look, shuffle for another
+ * set. Works run from old to new, every country, painting and sculpture. ---- */
+const ART_SHUFFLE_SEED = 20261217;
+
+function artShuffle(list, seed = ART_SHUFFLE_SEED) {
+  const out = [...list];
+  let x = seed >>> 0;
+  for (let i = out.length - 1; i > 0; i -= 1) {
+    x = (x * 1664525 + 1013904223) >>> 0;
+    const j = x % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+async function loadArtworks(force = false) {
+  if (state.artworks.length && !force) return;
+  try {
+    const response = await fetch(`./data/artworks.json?ts=${Date.now()}`, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    state.artworks = Array.isArray(data?.artworks) ? data.artworks : [];
+  } catch {
+    state.artworks = [];
+    state.artError = 'Artwork could not be loaded.';
+  }
+}
+
+function renderArtWall() {
+  if (els.marketPanel) els.marketPanel.hidden = true;
+  state.listenMode = 'art';
+  hideFeedStates();
+  setRefreshSpinning(false);
+  els.feedList.hidden = false;
+  els.feedSourcesDetails.hidden = true;
+  els.feedUpdateStatus.hidden = true;
+
+  if (!state.artworks.length) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Art</span><h2>ART</h2>
+      <div class="listen-empty">${esc(state.artError || 'Loading the wall…')}</div>
+    </div></div>`;
+    loadArtworks().then(() => { if (state.listenMode === 'art') renderArtWall(); });
+    return;
+  }
+
+  const works = artShuffle(state.artworks);
+  const cards = works.map((work, index) => `
+    <button type="button" class="art-card" data-art-index="${index}" aria-label="${esc(work.title || 'Artwork')}">
+      <img src="${esc(work.image)}" alt="${esc(work.title || '')}" loading="lazy" decoding="async">
+      <span class="art-card-title">${esc(work.title || '')}</span>
+    </button>`).join('');
+
+  els.feedList.innerHTML = `<div class="listen-view">
+    <div class="listen-hero podcast-hero art-hero">
+      <span class="listen-hero-kicker">Art</span>
+      <h2>ART</h2>
+      <div class="podcast-actions-row">
+        <button type="button" class="form-btn" data-art-shuffle>↻ Another wall</button>
+      </div>
+    </div>
+    <div class="art-grid">${cards}</div>
+  </div>`;
+  setStatus(`Art · ${works.length} works`);
+}
+
+function openArtLightbox(index) {
+  const works = artShuffle(state.artworks);
+  const work = works[index];
+  if (!work) return;
+  const existing = document.getElementById('artLightbox');
+  if (existing) existing.remove();
+  const box = document.createElement('div');
+  box.id = 'artLightbox';
+  box.className = 'art-lightbox';
+  box.innerHTML = `<div class="art-lightbox-inner">
+      <img src="${esc(work.imageLarge || work.image)}" alt="${esc(work.title || '')}">
+      <div class="art-lightbox-title">${esc(work.title || '')}</div>
+      <div class="art-lightbox-meta">${esc([work.artist, work.year].filter(Boolean).join(' · '))}</div>
+      <div class="art-lightbox-meta">${esc(work.medium || '')}</div>
+      <button type="button" class="art-lightbox-close" aria-label="Close">×</button>
+    </div>`;
+  document.body.appendChild(box);
+  const close = () => { box.remove(); document.removeEventListener('keydown', onKey); };
+  const onKey = (event) => { if (event.key === 'Escape') close(); };
+  box.addEventListener('click', (event) => { if (event.target === box || event.target.closest('.art-lightbox-close')) close(); });
+  document.addEventListener('keydown', onKey);
+  box.querySelector('.art-lightbox-close')?.focus();
+}
+
 async function loadLessonsData(force = false) {
   if (state.lessonsLoading) return;
   state.lessonsLoading = true;
@@ -11985,6 +12084,16 @@ els.feedList.addEventListener('click', (event) => {
   const dsVideoBtn = event.target.closest('[data-ds-video], [data-ds-video-all]');
   if (dsVideoBtn) {
     applyPodcastSelection('deepstash-youtube');
+    return;
+  }
+  const artCard = event.target.closest('[data-art-index]');
+  if (artCard) {
+    openArtLightbox(Number(artCard.dataset.artIndex));
+    return;
+  }
+  if (event.target.closest('[data-art-shuffle]')) {
+    state.artSeed = (state.artSeed || ART_SHUFFLE_SEED) + 7919;
+    renderArtWall();
     return;
   }
   const trendingOpenBtn = event.target.closest('[data-trending-open]');

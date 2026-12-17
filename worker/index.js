@@ -2206,6 +2206,56 @@ export default {
       }
     }
 
+    if (url.pathname === '/art-image') {
+      /* Public-domain museum images (Art Institute of Chicago IIIF) are
+       * hotlink-protected: they only serve when the Referer matches the
+       * museum. This route fetches them with that header and streams them
+       * back with CORS, cached at the edge. Only the museum's own hosts are
+       * allowed, so it can never be used as an open proxy. */
+      const target = url.searchParams.get('url') || '';
+      let parsed = null;
+      try { parsed = new URL(target); } catch { /* invalid target */ }
+      const allowed = ['www.artic.edu', 'artic.edu', 'api.artic.edu'];
+      if (!parsed || !allowed.includes(parsed.hostname.toLowerCase())) {
+        return json({ ok: false, error: 'blocked-host' }, { status: 403 });
+      }
+      const ip = request.headers.get('CF-Connecting-IP') || '';
+      if (radioRateLimited(ip)) return json({ ok: false, error: 'rate-limited' }, { status: 429, cache: 'no-store' });
+      const cacheKey = new Request(`${url.origin}/art-image?u=${encodeURIComponent(parsed.toString())}`);
+      try {
+        const hit = await caches.default.match(cacheKey);
+        if (hit) return hit;
+      } catch { /* cache unavailable */ }
+      try {
+        const response = await fetch(parsed.toString(), {
+          headers: {
+            'User-Agent': USER_AGENT,
+            Referer: 'https://www.artic.edu/',
+            Accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
+          },
+          redirect: 'follow',
+        });
+        if (!response.ok || !response.body) {
+          return json({ ok: false, error: `art-image-http-${response.status}` }, { status: 502 });
+        }
+        const type = String(response.headers.get('content-type') || 'image/jpeg');
+        if (!type.startsWith('image/')) {
+          return json({ ok: false, error: 'not-an-image' }, { status: 502 });
+        }
+        const out = new Response(response.body, {
+          headers: {
+            ...CORS,
+            'Content-Type': type,
+            'Cache-Control': 'public, max-age=31536000, immutable',
+          },
+        });
+        try { await caches.default.put(cacheKey, out.clone()); } catch { /* cache put is best effort */ }
+        return out;
+      } catch {
+        return json({ ok: false, error: 'art-image-failed' }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/podcast-charts') {
       /* Live chart pull (no API key): Deezer's Top Podcasts chart. This is
        * the "what's #1 right now" source behind the Listen trending row. */

@@ -364,6 +364,34 @@ async function browserChecks() {
       return 'big controls + voice ready';
     });
 
+    await check('art wall', async () => {
+      await page.click('[data-quick-topic="art"]');
+      await page.waitForSelector('.art-card', { timeout: 30_000 });
+      await page.waitForTimeout(1500);
+      const cards = await page.locator('.art-card').count();
+      assert.ok(cards >= 200, `only ${cards} artworks`);
+      const first = await page.evaluate(() => {
+        const card = document.querySelector('.art-card');
+        const img = card?.querySelector('img');
+        return {
+          title: card?.querySelector('.art-card-title')?.textContent?.trim() || '',
+          loaded: Boolean(img && img.complete && img.naturalWidth > 0),
+          words: (card?.innerText || '').trim().split('\n').filter(Boolean).length,
+        };
+      });
+      assert.ok(first.loaded, 'artwork image did not load');
+      assert.ok(first.title.length > 0, 'artwork has no name');
+      assert.ok(first.words <= 2, `artwork card shows extra words (${first.words})`);
+      await page.click('.art-card');
+      await page.waitForSelector('#artLightbox', { timeout: 5_000 });
+      await page.keyboard.press('Escape');
+      await page.waitForTimeout(300);
+      assert.ok(await page.evaluate(() => !document.getElementById('artLightbox')), 'art lightbox did not close');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return `${cards} works`;
+    });
+
     await check('magazine rack', async () => {
       await page.evaluate(() => document.querySelector('[data-nav-category="culture"]')?.click());
       await page.waitForTimeout(500);

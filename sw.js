@@ -328,7 +328,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (/\.(svg|png|ico|webmanifest)$/.test(url.pathname)) {
+  if (/\.(svg|png|ico|jpe?g|webmanifest)$/.test(url.pathname)) {
     event.respondWith(cacheFirst(request));
   }
 });
