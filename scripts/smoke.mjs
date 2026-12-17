@@ -250,6 +250,10 @@ async function browserChecks() {
       assert.ok(keane === 1 && snowPatrol === 1, 'alt & art-rock artist radio missing');
       const muayThai = await page.locator('[data-station-id="fm95-lukthung"]').count();
       assert.ok(muayThai === 1, 'Muay Thai music station missing');
+      const rodStewart = await page.locator('[data-station-id="er-rod-stewart"]').count();
+      const soundtracks = await page.locator('[data-station-id="movie-soundtracks-radio"]').count();
+      const poetry = await page.locator('[data-station-id="new-poetry-pops"]').count();
+      assert.ok(rodStewart === 1 && soundtracks === 1 && poetry === 1, 'legends/soundtrack/poetry stations missing');
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
