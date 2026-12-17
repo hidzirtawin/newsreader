@@ -6151,6 +6151,7 @@ function updateTopicHeader(topic) {
   renderMarketPanel(topic);
   renderResearchNav(topic);
   renderResearchFormatNav(topic);
+  renderSportsNav(topic);
   els.feedSortSelect.value = state.sort;
   const countryDesk = COUNTRY_DESKS.find((desk) => desk.topic === topic.id) || null;
   if (els.countrySelectWrapper) els.countrySelectWrapper.hidden = !topic.country;
@@ -11750,8 +11751,9 @@ function updateSleepTimerButton() {
     return;
   }
   const remain = Math.max(0, sleepTimer.endsAt - Date.now());
-  const mins = Math.floor(remain / 60000);
-  const secs = Math.ceil((remain % 60000) / 1000);
+  const totalSeconds = Math.ceil(remain / 1000);
+  const mins = Math.floor(totalSeconds / 60);
+  const secs = totalSeconds % 60;
   btn.textContent = `🌙 ${mins}:${String(secs).padStart(2, '0')}`;
   btn.classList.add('active');
   btn.setAttribute('aria-label', `Sleep timer on — ${mins} minutes ${secs} seconds left. Tap to change.`);

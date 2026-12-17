@@ -195,6 +195,9 @@ async function browserChecks() {
     await check('rock station pack', async () => {
       await page.click('[data-quick-topic="radio"]');
       await page.waitForSelector('.station-card', { timeout: 15_000 });
+      // The radio view can re-render while idle crawls run; wait until the
+      // artist cards are attached so the counts below are stable.
+      await page.waitForSelector('[data-station-id="er-eminem"]', { timeout: 15_000 }).catch(() => {});
       const cards = await page.locator('.station-card').count();
       assert.ok(cards >= 200, `only ${cards} stations`);
       const alt = await page.locator('[data-station-id="alt-987"]').count();
@@ -232,7 +235,8 @@ async function browserChecks() {
       const eminem = await page.locator('[data-station-id="er-eminem"]').count();
       const calvin = await page.locator('[data-station-id="er-calvin-harris"]').count();
       const snoopFake = await page.locator('[data-station-id="snoop-dogg"]').count();
-      assert.ok(eminem === 1 && calvin === 1 && snoopFake === 0, 'new pop/hip-hop artist radio missing or fake bigFM slug present');
+      assert.ok(eminem === 1 && calvin === 1, 'new pop/hip-hop artist radio missing');
+      assert.ok(snoopFake === 0, 'fake bigFM slug station present');
       assert.ok(cards >= 495, `only ${cards} stations after new pop packs`);
       const ramones = await page.locator('[data-station-id="er-ramones"]').count();
       const love = await page.locator('[data-station-id="heart181"]').count();
@@ -302,6 +306,16 @@ async function browserChecks() {
       assert.ok(iphoneFit.scrollW <= iphoneFit.vw + 1, `radio page overflows iPhone: ${iphoneFit.scrollW}px > ${iphoneFit.vw}px`);
       await page.setViewportSize({ width: 1280, height: 720 });
       await page.waitForTimeout(300);
+      // Sports sub-nav (NBA, AFL, NRL, football…) — checked last because it
+      // navigates away from the radio desk.
+      const nbaPill = await page.evaluate(() => {
+        document.querySelector('[data-nav-category="sports"]')?.click();
+        document.querySelector('[data-topic="sports"]')?.click();
+        return new Promise((resolve) => setTimeout(() => {
+          resolve([...document.querySelectorAll('[data-sport-topic]')].some((el) => el.dataset.sportTopic === 'sport-nba'));
+        }, 1500));
+      });
+      assert.ok(nbaPill, 'NBA missing from the Sports sub-nav');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
       return `${cards} stations`;
@@ -335,7 +349,7 @@ async function browserChecks() {
       await page.click('#dockSleepBtn');
       await page.waitForTimeout(300);
       const sleepLabel = (await page.textContent('#dockSleepBtn')).trim();
-      assert.ok(/15:00|14:5/.test(sleepLabel), `sleep timer did not start: ${sleepLabel}`);
+      assert.ok(/15:00|14:5\d/.test(sleepLabel), `sleep timer did not start: ${sleepLabel}`);
       await page.click('#dockSleepBtn');
       await page.click('#dockSleepBtn');
       await page.click('#dockSleepBtn');
@@ -485,6 +499,10 @@ async function browserChecks() {
       await page.waitForTimeout(500);
       const tedPodcasts = await page.locator('[data-podcast-show-select] option', { hasText: 'TED Radio Hour' }).count();
       assert.ok(tedPodcasts > 0, 'TED podcast not findable');
+      await page.fill('[data-podcast-search]', 'Soccer Sharps');
+      await page.waitForTimeout(500);
+      const bettingPodcasts = await page.locator('[data-podcast-show-select] option', { hasText: 'Soccer Sharps' }).count();
+      assert.ok(bettingPodcasts > 0, 'betting podcast not findable');
       await page.fill('[data-podcast-search]', 'armchair expert');
       await page.waitForTimeout(500);
       const armchairOptions = await page.locator('[data-podcast-show-select] option', { hasText: 'Armchair Expert' }).count();

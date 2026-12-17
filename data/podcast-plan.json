@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:56:02.626Z",
+  "updatedAt": "2026-12-17T20:52:01.223Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2090,6 +2090,111 @@
       "id": "daily-motivation",
       "name": "Daily Motivation",
       "feedUrl": "https://feeds.megaphone.fm/ASAHO4003872124"
+    },
+    {
+      "id": "bet-the-soccer-sharps",
+      "name": "The Soccer Sharps",
+      "feedUrl": "https://feeds.simplecast.com/0nCXiNjq"
+    },
+    {
+      "id": "bet-betting-weekly-epl",
+      "name": "Betting Weekly EPL",
+      "feedUrl": "https://feeds.megaphone.fm/RERRE4708370746"
+    },
+    {
+      "id": "bet-the-football-betting-club",
+      "name": "The Football Betting Club",
+      "feedUrl": "https://anchor.fm/s/115b73f98/podcast/rss"
+    },
+    {
+      "id": "bet-this-week-s-acca",
+      "name": "This Week's Acca",
+      "feedUrl": "https://anchor.fm/s/10a6f48d8/podcast/rss"
+    },
+    {
+      "id": "bet-premier-league-gambling",
+      "name": "Premier League Gambling",
+      "feedUrl": "https://feeds.simplecast.com/wyy5kNTL"
+    },
+    {
+      "id": "bet-betting-the-pitch",
+      "name": "Betting the Pitch",
+      "feedUrl": "https://anchor.fm/s/8ec002cc/podcast/rss"
+    },
+    {
+      "id": "bet-between-the-arcs-afl",
+      "name": "Between The Arcs AFL",
+      "feedUrl": "https://feeds.acast.com/public/shows/64e324bccc39920011a21791"
+    },
+    {
+      "id": "bet-the-barefoot-punter",
+      "name": "The Barefoot Punter",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:596232042/sounds.rss"
+    },
+    {
+      "id": "bet-the-budgy-smugglers",
+      "name": "The Budgy Smugglers",
+      "feedUrl": "https://rss.buzzsprout.com/2452237.rss"
+    },
+    {
+      "id": "bet-advantage-line-rugby",
+      "name": "Advantage Line Rugby",
+      "feedUrl": "https://feeds.megaphone.fm/ENZL4578581719"
+    },
+    {
+      "id": "bet-trypod-nrl-betting",
+      "name": "TryPod NRL Betting",
+      "feedUrl": "https://anchor.fm/s/f5e11f90/podcast/rss"
+    },
+    {
+      "id": "bet-the-oddsbreakers",
+      "name": "The OddsBreakers",
+      "feedUrl": "https://feeds.simplecast.com/bXKRxtqT"
+    },
+    {
+      "id": "bet-the-board",
+      "name": "The Board",
+      "feedUrl": "https://feeds.megaphone.fm/HAMMR9195361532"
+    },
+    {
+      "id": "bet-hardwood-handicappers",
+      "name": "Hardwood Handicappers",
+      "feedUrl": "https://feeds.simplecast.com/2GlVqHyg"
+    },
+    {
+      "id": "bet-nba-gambling-podcast",
+      "name": "NBA Gambling Podcast",
+      "feedUrl": "https://feeds.simplecast.com/uxdOBkrq"
+    },
+    {
+      "id": "bet-coast-to-coast-hoops",
+      "name": "Coast to Coast Hoops",
+      "feedUrl": "https://feeds.megaphone.fm/BRCM6177059580"
+    },
+    {
+      "id": "bet-vsin-best-bets",
+      "name": "VSiN Best Bets",
+      "feedUrl": "https://feeds.simplecast.com/iXBZFZCf"
+    },
+    {
+      "id": "bet-the-early-edge",
+      "name": "The Early Edge",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/earlyedge"
+    },
+    {
+      "id": "bet-locked-on-bets",
+      "name": "Locked On Bets",
+      "feedUrl": "https://feeds.simplecast.com/yAEOmnFv"
+    },
+    {
+      "id": "bet-punt-pals-afl",
+      "name": "Punt Pals AFL",
+      "feedUrl": "https://api.riverside.fm/hosting/urQrfoo4.rss"
+    },
+    {
+      "id": "bet-world-soccer-betting",
+      "name": "World Soccer Betting",
+      "feedUrl": "https://anchor.fm/s/c894ca3c/podcast/rss"
     },
     {
       "id": "thinking-poker",
