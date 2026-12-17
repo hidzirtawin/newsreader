@@ -322,6 +322,7 @@ const els = {
   dockBackBtn: $('#dockBackBtn'),
   dockForwardBtn: $('#dockForwardBtn'),
   dockRate: $('#dockRate'),
+  dockSleepBtn: $('#dockSleepBtn'),
   dockVolume: $('#dockVolume'),
   dockCloseBtn: $('#dockCloseBtn'),
   dockBookmarkBtn: $('#dockBookmarkBtn'),
@@ -4552,6 +4553,28 @@ async function renderGlobalSearch(rawQuery = '') {
       kind: 'audiobook', id: book.id, title: book.title, meta: book.author || 'LibriVox',
     }))]);
   }
+  const lessons = (state.lessons || [])
+    .filter((lesson) => globalSearchMatch(`${lesson.title} ${lesson.author || ''}`, query))
+    .slice(0, 5);
+  if (!(state.lessons || []).length) {
+    // Catalogue still loading: re-render once it lands (same query).
+    loadLessonsData().catch(() => {});
+    (async () => {
+      for (let i = 0; i < 100 && state.lessonsLoading; i += 1) {
+        await new Promise((resolve) => { setTimeout(resolve, 300); });
+      }
+      const input = els.globalSearchInput;
+      if ((state.lessons || []).length && input && els.globalSearchModal?.classList.contains('open')
+        && input.value.trim().toLowerCase() === String(rawQuery || '').trim().toLowerCase()) {
+        renderGlobalSearch(rawQuery);
+      }
+    })().catch(() => {});
+  }
+  if (lessons.length) {
+    sections.push(['Lessons', lessons.map((lesson) => ({
+      kind: 'lesson', id: lesson.id, title: lesson.title, meta: [lesson.author, 'Deepstash lesson'].filter(Boolean).join(' · '),
+    }))]);
+  }
   if (query.length >= 2) {
     try {
       const docs = await listDocuments();
@@ -4586,6 +4609,7 @@ function openGlobalSearch() {
   }
   renderGlobalSearch('');
   loadAudiobooksData().catch(() => {});
+  loadLessonsData().catch(() => {});
 }
 
 function closeGlobalSearch() {
@@ -4616,6 +4640,24 @@ function openGlobalSearchResult(kind, id) {
     state.audiobookBookId = id;
     safeSet('newsreader_audiobook_book', id);
     loadTopic('audiobooks');
+    return;
+  }
+  if (kind === 'lesson') {
+    const openLesson = (lessonId) => {
+      const lesson = (state.lessons || []).find((item) => String(item.id) === String(lessonId));
+      if (lesson?.url) {
+        openArticle({
+          id: `lesson-${lesson.id}`,
+          url: lesson.url,
+          title: lesson.title,
+          source: 'Deepstash',
+          domain: 'deepstash.com',
+          summary: lesson.author ? `Book lesson by ${lesson.author}` : 'Book lesson from Deepstash',
+        });
+      }
+    };
+    if ((state.lessons || []).length) openLesson(id);
+    else loadLessonsData().then(() => openLesson(id)).catch(() => {});
     return;
   }
   if (kind === 'library') openLibraryDocument(id);
@@ -10315,6 +10357,7 @@ function closeAudioDock() {
   setPodcastReconnecting(null);
   podcastResumeAttempts = 0;
   clearRadioStallTimer();
+  clearSleepTimer(true);
   stopRadioTrackPoll();
   clearRadioTrack();
   if (state.player.type === 'podcast') savePodcastPosition(true);
@@ -11554,6 +11597,118 @@ els.dockRate.addEventListener('change', () => {
 els.dockVolume.addEventListener('input', () => {
   els.audioPlayer.volume = Number(els.dockVolume.value);
   safeSet('newsreader_volume', els.dockVolume.value);
+  // During the fade-out window, a manual volume change re-bases the fade
+  // from the newly chosen level instead of fighting the slider.
+  if (sleepTimer.endsAt && sleepTimer.endsAt - Date.now() <= 30000) {
+    sleepTimer.savedVolume = Number(els.dockVolume.value);
+  }
+});
+
+/* ---- Sleep timer: fall asleep listening, playback fades out and pauses.
+ * Tap 🌙 to cycle 15 → 30 → 45 → 60 → off. The last 30 seconds fade the
+ * volume down; on expiry the player pauses and volume is restored. ---- */
+const SLEEP_TIMER_OPTIONS = [0, 15, 30, 45, 60];
+const sleepTimer = { minutes: 0, endsAt: 0, interval: null, savedVolume: null };
+
+function updateSleepTimerButton() {
+  const btn = els.dockSleepBtn;
+  if (!btn) return;
+  if (!sleepTimer.endsAt) {
+    btn.textContent = '🌙';
+    btn.classList.remove('active');
+    btn.setAttribute('aria-label', 'Sleep timer off');
+    btn.title = 'Sleep timer — tap to cycle 15 / 30 / 45 / 60 minutes';
+    return;
+  }
+  const remain = Math.max(0, sleepTimer.endsAt - Date.now());
+  const mins = Math.floor(remain / 60000);
+  const secs = Math.ceil((remain % 60000) / 1000);
+  btn.textContent = `🌙 ${mins}:${String(secs).padStart(2, '0')}`;
+  btn.classList.add('active');
+  btn.setAttribute('aria-label', `Sleep timer on — ${mins} minutes ${secs} seconds left. Tap to change.`);
+  btn.title = 'Sleep timer running — tap to change';
+}
+
+function clearSleepTimer(restoreVolume = true) {
+  if (sleepTimer.interval) {
+    clearInterval(sleepTimer.interval);
+    sleepTimer.interval = null;
+  }
+  sleepTimer.endsAt = 0;
+  sleepTimer.minutes = 0;
+  if (restoreVolume && sleepTimer.savedVolume != null) {
+    els.audioPlayer.volume = sleepTimer.savedVolume;
+  }
+  sleepTimer.savedVolume = null;
+  updateSleepTimerButton();
+}
+
+function tickSleepTimer() {
+  if (!sleepTimer.endsAt) return;
+  const remain = sleepTimer.endsAt - Date.now();
+  if (remain <= 0) {
+    const wasPlaying = !els.audioPlayer.paused;
+    clearSleepTimer(true);
+    if (wasPlaying) els.audioPlayer.pause();
+    showToast('Sleep timer ended — playback paused.');
+    return;
+  }
+  if (remain <= 30000 && sleepTimer.savedVolume != null) {
+    els.audioPlayer.volume = Math.max(0, sleepTimer.savedVolume * (remain / 30000));
+  }
+  updateSleepTimerButton();
+}
+
+function setSleepTimer(minutes) {
+  clearSleepTimer(true);
+  if (!minutes || minutes <= 0) return;
+  sleepTimer.minutes = minutes;
+  sleepTimer.endsAt = Date.now() + minutes * 60000;
+  sleepTimer.savedVolume = Number(els.dockVolume.value) || 0.8;
+  sleepTimer.interval = setInterval(tickSleepTimer, 1000);
+  updateSleepTimerButton();
+  showToast(`Sleep timer set — ${minutes} minute${minutes === 1 ? '' : 's'}`);
+}
+
+els.dockSleepBtn?.addEventListener('click', () => {
+  const current = SLEEP_TIMER_OPTIONS.indexOf(sleepTimer.minutes);
+  const next = SLEEP_TIMER_OPTIONS[(current + 1) % SLEEP_TIMER_OPTIONS.length] || 0;
+  setSleepTimer(next);
+});
+
+// Test/diagnostic hook (same pattern as tawinVoice).
+globalThis.tawinSleepTimer = {
+  set: (minutes) => setSleepTimer(Number(minutes) || 0),
+  remainingMs: () => Math.max(0, (sleepTimer.endsAt || 0) - Date.now()),
+};
+
+/* Desktop keyboard shortcuts for the dock player: Space/K play-pause,
+ * [ and ] previous/next, M mute, D drive mode. Ignored while typing or
+ * when focus is on a button (native Space activation still works there). */
+document.addEventListener('keydown', (event) => {
+  if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
+  const target = event.target;
+  if (target && (target.tagName === 'INPUT' || target.tagName === 'SELECT'
+    || target.tagName === 'TEXTAREA' || target.isContentEditable)) return;
+  const key = event.key;
+  // Space/Enter on a focused button/link keep their native activation;
+  // letter shortcuts still work while a control has focus.
+  if ((key === ' ' || key === 'Enter') && target?.closest?.('button, a')) return;
+  if (!els.audioDock || els.audioDock.hidden) return;
+  if (key === ' ' || key.toLowerCase() === 'k') {
+    event.preventDefault();
+    togglePlayback();
+  } else if (key === ']') {
+    stepPlayback(1);
+  } else if (key === '[') {
+    stepPlayback(-1);
+  } else if (key.toLowerCase() === 'm') {
+    els.audioPlayer.muted = !els.audioPlayer.muted;
+    showToast(els.audioPlayer.muted ? 'Muted.' : 'Sound on.');
+  } else if (key.toLowerCase() === 'd') {
+    if (els.driveOverlay.hidden) openDriveMode();
+    else closeDriveMode();
+  }
 });
 
 window.addEventListener('pagehide', () => {

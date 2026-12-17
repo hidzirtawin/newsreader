@@ -4990,6 +4990,19 @@ body.has-audio-dock {
 }
 
 .dock-drive,
+.dock-sleep {
+  flex-shrink: 0;
+  min-width: 52px;
+  padding: 0 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.dock-sleep.active {
+  border-color: var(--highlight-green, #22c55e);
+  color: var(--highlight-green, #22c55e);
+}
+
 .dock-voice {
   flex-shrink: 0;
 }

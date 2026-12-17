@@ -186,8 +186,10 @@ async function browserChecks() {
       await page.waitForTimeout(600);
       const count = await page.locator('.global-search-result').count();
       assert.ok(count > 0, 'no search results');
+      await page.fill('#globalSearchInput', 'Atomic');
+      await page.waitForSelector('[data-search-kind="lesson"]', { timeout: 45_000 });
       await page.click('#closeGlobalSearchBtn');
-      return `${count} results`;
+      return `${count} results + lessons`;
     });
 
     await check('rock station pack', async () => {
@@ -266,6 +268,17 @@ async function browserChecks() {
       assert.ok(logoSrc.includes('kroq.com') || logoSrc.includes('favicons'), `station logo missing in drive mode: ${logoSrc}`);
       await page.keyboard.press('Escape');
       assert.ok(await page.evaluate(() => document.getElementById('driveOverlay').hidden), 'overlay did not close');
+      await page.click('#dockSleepBtn');
+      await page.waitForTimeout(300);
+      const sleepLabel = (await page.textContent('#dockSleepBtn')).trim();
+      assert.ok(/15:00|14:5/.test(sleepLabel), `sleep timer did not start: ${sleepLabel}`);
+      await page.click('#dockSleepBtn');
+      await page.click('#dockSleepBtn');
+      await page.click('#dockSleepBtn');
+      await page.click('#dockSleepBtn');
+      await page.waitForTimeout(300);
+      const sleepOff = (await page.textContent('#dockSleepBtn')).trim();
+      assert.ok(sleepOff === '🌙', `sleep timer did not cycle off: ${sleepOff}`);
       await page.evaluate(() => document.getElementById('audioPlayer').pause());
       await page.click('#dockCloseBtn');
       await page.click('[data-quick-topic="top"]');
