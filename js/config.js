@@ -2399,6 +2399,9 @@ export const RADIO_STATIONS = [
   { id: 'us-kexp', name: 'KEXP 90.3', region: 'United States', frequency: '90.3 FM Seattle', language: 'English', description: 'Seattle indie, alternative and discovery radio', stream: 'https://kexp.streamguys1.com/kexp160.aac' },
   { id: 'us-wbez', name: 'WBEZ 91.5', region: 'United States', frequency: '91.5 FM Chicago', language: 'English', description: 'Chicago public radio and local news', stream: 'https://stream.wbez.org/wbez128.mp3' },
   { id: 'us-kqed', name: 'KQED 88.5', region: 'United States', frequency: '88.5 FM San Francisco', language: 'English', description: 'Bay Area public radio and news', stream: 'https://streams.kqed.org/kqedradio' },
+  // Thai music — FM 95 Luk Thung with Chit Chai rhythm is the classic Muay Thai ring-music channel.
+  { id: 'fm95-lukthung', name: 'FM 95 Luk Thung (มีเพลงมวย)', region: 'Thailand', frequency: '95.0 FM · Bangkok', language: 'Thai', description: 'Luk Thung with Chit Chai rhythm — the Muay Thai fight-music tradition from Bangkok', logo: 'https://www.google.com/s2/favicons?domain=mcot.net&sz=128', stream: 'https://play-fm95.mcot.net/fm95/fm95.m3u8' },
+
   { id: 'cn-cnr1', name: 'CNR-1 中国之声', region: 'China', frequency: 'National', language: 'Chinese', description: 'China National Radio news and current affairs', stream: 'https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8' },
   { id: 'cn-shanghai-947', name: '上海经典音乐 FM94.7', region: 'China', frequency: '94.7 FM Shanghai', language: 'Chinese', description: 'Shanghai classical music radio', stream: 'https://ls-hw.qtfm.cn/live/267/64k.m3u8?format=aac' },
   { id: 'cn-beijing-traffic', name: '北京交通广播', region: 'China', frequency: '103.9 FM Beijing', language: 'Chinese', description: 'Beijing traffic, news and city life', stream: 'https://brtv-radiolive.rbc.cn/alive/fm1039.m3u8' },

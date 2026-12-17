@@ -248,6 +248,8 @@ async function browserChecks() {
       const keane = await page.locator('[data-station-id="er-keane"]').count();
       const snowPatrol = await page.locator('[data-station-id="er-snow-patrol"]').count();
       assert.ok(keane === 1 && snowPatrol === 1, 'alt & art-rock artist radio missing');
+      const muayThai = await page.locator('[data-station-id="fm95-lukthung"]').count();
+      assert.ok(muayThai === 1, 'Muay Thai music station missing');
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
