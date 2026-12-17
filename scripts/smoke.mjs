@@ -245,6 +245,10 @@ async function browserChecks() {
       const thewho = await page.locator('[data-station-id="er-thewho"]').count();
       assert.ok(thewho === 1, 'Mods & 60s shelf missing');
       assert.ok(cards >= 545, `only ${cards} stations after Mods/EDM packs (fake bigFM slugs removed)`);
+      const keane = await page.locator('[data-station-id="er-keane"]').count();
+      const snowPatrol = await page.locator('[data-station-id="er-snow-patrol"]').count();
+      assert.ok(keane === 1 && snowPatrol === 1, 'alt & art-rock artist radio missing');
+      assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
