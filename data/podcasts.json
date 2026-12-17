@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:32:46.666Z",
+  "updatedAt": "2026-12-17T19:31:28.262Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-3fb6b3f0cbca",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "US Congress defies Trump veto on Epstein files",
+          "description": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move, saying it jeopardises the privacy of abuse survivors and opens officials to legal attack; however his veto can be overridden with the backing of two-thirds of the House - now secured - and of the Senate. Th",
+          "pubDate": "2026-12-17T16:55:00.000Z",
+          "duration": 1615,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttq85.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pttr86.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0pttr5p"
+        },
+        {
           "id": "art-b8ff6db4bcf7",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pqks2x.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0pqks2q"
-        },
-        {
-          "id": "art-4bfbe8d26d79",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "The Global Story: How to prove a genocide",
-          "description": "On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority. The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were killed and more 700,000 were forced to flee to neighbouring Bangladesh. The ICJ ruling marks the first time a state has ever been found guilty of genocide by an international court. As",
-          "pubDate": "2026-11-29T20:00:00.000Z",
-          "duration": 1722,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0ppf1d0.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pq7pk0"
         }
       ]
     },
@@ -3127,6 +3127,18 @@
       "site": "https://www.globalplayer.com/podcasts",
       "description": "British politics and world affairs, without the spin.",
       "episodes": [
+        {
+          "id": "art-c72bb617e283",
+          "showId": "the-news-agents",
+          "showName": "The News Agents",
+          "title": "What’s Trump got to hide in the Epstein files?",
+          "description": "Moments before midnight Donald Trump used his Presidential veto to attempt to stop the release of the last two million Epstein files. Lawmakers on both sides of the house revolted - promising to get them made public. But even if they do, few will forget how hard the President worked to stop Americans and the rest of the world finding out what was in there. So what is Trump running scared of? And why is he making it s",
+          "pubDate": "2026-12-17T16:19:00.000Z",
+          "duration": 2109,
+          "audioUrl": "https://episodes.captivate.fm/episode/9529cc36-aee5-428f-b52f-f8657870f906.mp3?aw_0_1st.showid=c49390b9-6909-4cd3-a974-e270cf686f27&aw_0_1st.episodeid=9529cc36-aee5-428f-b52f-f8657870f906",
+          "imageUrl": "https://artwork.captivate.fm/0c6209ec-9f45-432d-92f0-2e2488e2ee84/20263443-POD-TNA-TILE-1500x1500.jpg",
+          "link": "https://www.thenewsagents.co.uk/"
+        },
         {
           "id": "art-d3bad7d53f30",
           "showId": "the-news-agents",
@@ -3546,18 +3558,6 @@
           "audioUrl": "https://dax.captivate.fm/ca042d35-b8a1-434a-9d2c-c61e09529e2c/2026-11-05-SPORTS-AGENTS-VINAI-FULL-EPISODE-CAUDIO-1-encoded.mp3?aw_0_1st.showid=7772fc46-ea54-4d40-88c5-4fb111af73a8&aw_0_1st.episodeid=464a46b8-2f2b-4e5a-84f9-2ee47fd864ad&played_on=c49390b9-6909-4cd3-a974-e270cf686f27",
           "imageUrl": "https://artwork.captivate.fm/cc5a0dcf-2798-4735-bc9f-71d5cdf2b6c8/20263443-POD-TSA-TILE-3000x3000.jpg",
           "link": "https://thesportsagentsplus.com/"
-        },
-        {
-          "id": "art-927353bece18",
-          "showId": "the-news-agents",
-          "showName": "The News Agents",
-          "title": "Russell Brand the rapist",
-          "description": "Russell Brand was today convicted of one count of rape and three counts of sexual assault. Detective Superintendent Andy Furphy has said today that Brand is a \"danger to women\", the Met Police have said that two further rape allegations are being investigated, and the judge presiding over Brand's case has said his sentence - on Monday - will be \"significant\". The Met says the comedian turned MAGA Christian podcaster ",
-          "pubDate": "2026-11-05T16:50:00.000Z",
-          "duration": 2240,
-          "audioUrl": "https://episodes.captivate.fm/episode/8db1da86-abed-45b5-b2d2-ee4a2d4b331f.mp3?aw_0_1st.showid=c49390b9-6909-4cd3-a974-e270cf686f27&aw_0_1st.episodeid=8db1da86-abed-45b5-b2d2-ee4a2d4b331f",
-          "imageUrl": "https://artwork.captivate.fm/0c6209ec-9f45-432d-92f0-2e2488e2ee84/20263443-POD-TNA-TILE-1500x1500.jpg",
-          "link": "https://www.thenewsagents.co.uk/"
         }
       ]
     },
@@ -4018,6 +4018,18 @@
       "description": "One big Australian story each morning, with the reporters who know it best.",
       "episodes": [
         {
+          "id": "art-d71503ee841b",
+          "showId": "abc-news-daily",
+          "showName": "ABC News Daily",
+          "title": "The anatomy of a cyber attack",
+          "description": "Woolworths' online shopping won't be back until next year as the supermarket continues its painstaking recovery from the cyber attack that brought its online systems down two weeks ago. But what actually happens when hackers get inside a company's systems? And where does our stolen data end up? Today, the ABC's national tech reporter, Ange Lavoipierre on the anatomy of a hack and the digital black market where our pe",
+          "pubDate": "2026-12-17T15:00:00.000Z",
+          "duration": 917,
+          "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/rg/Z/42.mp3",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/6e24fe3bcbb87d5f7ee621e3563dc54f.png?src",
+          "link": "https://www.abc.net.au/listen/programs/abc-news-daily/the-anatomy-of-a-cyber-attack/107511912"
+        },
+        {
           "id": "art-7d06569cd020",
           "showId": "abc-news-daily",
           "showName": "ABC News Daily",
@@ -4436,18 +4448,6 @@
           "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/q1/Z/b3.mp3",
           "imageUrl": "https://live-production.wcms.abc-cdn.net.au/2d47abcc701a4a62282e37626d54ba0f.png?src",
           "link": "https://www.abc.net.au/listen/programs/abc-news-daily/how-the-peptide-craze-is-turning-deadly/107337632"
-        },
-        {
-          "id": "art-a934c409aeaf",
-          "showId": "abc-news-daily",
-          "showName": "ABC News Daily",
-          "title": "Can Trump defy the polls again?",
-          "description": "Opinion polls suggest Republicans are heading for significant losses in this week's US midterm elections. Democrats are heavily favoured to win back the House of Representatives, and the battle for the Senate is increasingly tighter. But could Donald Trump defy the polls and pull off another upset? Today, Matt Taglia, senior director at Emerson College Polling, on what the polls are telling us and whether they'll get",
-          "pubDate": "2026-11-01T15:00:00.000Z",
-          "duration": 861,
-          "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/pu/Z/p1.mp3",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/baa1bb0417eece9ea55913cf89aa0ea1.png?src",
-          "link": "https://www.abc.net.au/listen/programs/abc-news-daily/can-trump-defy-the-polls-again/107327712"
         }
       ]
     },
@@ -6688,6 +6688,18 @@
       "description": "Australian and global news, made for a younger generation.",
       "episodes": [
         {
+          "id": "art-6ba3ba2a3586",
+          "showId": "the-daily-aus",
+          "showName": "The Daily Aus",
+          "title": "How 2026 will be remembered",
+          "description": "Looking back on a year of news kind of feels the same - it’s incredibly hard to tell how we will feel about the year when we’re actually in it. On today’s podcast, Lucy and I are going to take you through the big moments of 2026, and try and capture the VIBE - how we’ll remember it in 2046. Hosts: Sam Koslowski and Lucy Tassell Producer: Orla Maher Video editor: Imogen Abbott Want to support The Daily Aus? That's so ",
+          "pubDate": "2026-12-17T18:00:00.000Z",
+          "duration": 1471,
+          "audioUrl": "https://traffic.megaphone.fm/DAH3207754500.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/32ce4dcc-f9de-11f1-9369-2fcbb953ffa1/image/a738d591b78c611d143f87cb8c4916ac.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/32ce4dcc-f9de-11f1-9369-2fcbb953ffa1"
+        },
+        {
           "id": "art-57f2ae561560",
           "showId": "the-daily-aus",
           "showName": "The Daily Aus",
@@ -7106,18 +7118,6 @@
           "audioUrl": "https://traffic.megaphone.fm/DAH9650001210.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0cec7ec8-c787-11f1-8cf4-6b78745bddc6/image/e1a9e6ed3f2b4544c5f44d8fbb6be54f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/57e1a5fe-e95e-11f1-8442-7b46c2c8acec"
-        },
-        {
-          "id": "art-ff4c0a9ae825",
-          "showId": "the-daily-aus",
-          "showName": "The Daily Aus",
-          "title": "Is Australia heading into a recession?",
-          "description": "New Australian Bureau of Statistics figures released yesterday show annual inflation was up 4.9% in October, that’s up 0.6% from September. On their own, those numbers can't tell us whether Australia is heading into a recession. But they matter, because the Reserve Bank is trying to bring inflation down without dragging jobs and spending down with it. For young Australians, there’s genuine concern around job security",
-          "pubDate": "2026-11-25T18:00:00.000Z",
-          "duration": 1471,
-          "audioUrl": "https://traffic.megaphone.fm/DAH3401659582.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/d23bb5dc-e892-11f1-aac6-eb7fc48ad75d/image/aeaebd046be5807028199be6c8a477b7.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/d23bb5dc-e892-11f1-aac6-eb7fc48ad75d"
         }
       ]
     },
@@ -46438,6 +46438,18 @@
       "description": "Long-form conversations on comedy, fitness, science, politics and culture.",
       "episodes": [
         {
+          "id": "art-2929a5f13b38",
+          "showId": "joe-rogan-experience",
+          "showName": "The Joe Rogan Experience",
+          "title": "#2598 - Dave Smith",
+          "description": "Dave Smith is a comedian, political commentator, and host of the \"Part of the Problem\" podcast. He is currently on tour.www.youtube.com/@PartOfTheProblemwww.partoftheproblem.comwww.comicdavesmith.com Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan. Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan Try Perplexity Computer now: https://pplx.ai/j",
+          "pubDate": "2026-12-17T18:00:00.000Z",
+          "duration": 9623,
+          "audioUrl": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/f8324736-f9ba-11f1-906c-774e437b400e/image/a36c41b94576277bcd892c24ce52927d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/f8324736-f9ba-11f1-906c-774e437b400e"
+        },
+        {
           "id": "art-1169d5ec3c98",
           "showId": "joe-rogan-experience",
           "showName": "The Joe Rogan Experience",
@@ -46856,18 +46868,6 @@
           "audioUrl": "https://traffic.megaphone.fm/GLT2143664668.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3c876c6c-c94c-11f1-b243-eb26db00851d/image/ebec094f37ff19b138a6b62b98c76582.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/3c876c6c-c94c-11f1-b243-eb26db00851d"
-        },
-        {
-          "id": "art-3e98bd393fff",
-          "showId": "joe-rogan-experience",
-          "showName": "The Joe Rogan Experience",
-          "title": "#2566 - Cody Tucker",
-          "description": "Cody Tucker is the host of \"The Cody Tucker Show\" and \"Rewind and Repeat with Cody Tucker\" podcasts and author of \"And Now You Know: Mind-Blowing Stories from History and Pop Culture.\" His new book, \"Where Did That Come From?: The Hidden History of Everyday Words and Phrases,\" is available now.https://a.co/d/0buvONu8https://www.youtube.com/@thecodytuckershowhttps://www.thecodytucker.com Perplexity: Download the app o",
-          "pubDate": "2026-10-15T17:00:00.000Z",
-          "duration": 10261,
-          "audioUrl": "https://traffic.megaphone.fm/GLT9650525080.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/fef1382e-c842-11f1-ac58-43ecb7ca04ed/image/619ee177a144f2f77fc0c09865dd51db.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/fef1382e-c842-11f1-ac58-43ecb7ca04ed"
         }
       ]
     },
@@ -49123,7 +49123,7 @@
           "id": "art-c8129957c667",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
+          "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
           "description": "Can you scientifically prove the existence of Jesus without ever opening the Bible? Dr Jeremiah Johnston breaks down the physical evidence for Jesus, the resurrection, and the Shroud of Turin to show why even the fiercest skeptics are rethinking the historical record. Dr Jeremiah Johnston is an Oxford-trained historical Jesus scholar, an elected member of the Society of New Testament Studies, and a former researcher ",
           "pubDate": "2026-12-14T06:00:00.000Z",
           "duration": 8235,
@@ -49159,7 +49159,7 @@
           "id": "art-cfc4dd303e49",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "How to Make Your Own Luck: Stanford's Tina Seelig on Love, Work and Life",
+          "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
           "description": "Is luck just random chance, or is there a science that allows you to engineer life changing opportunities on demand? Stanford neuroscientist Dr. Tina Seelig reveals how to make your own luck by taking small, calculated risks, opening your eyes to hidden opportunities, and breaking free when you feel stuck. Dr. Tina Seelig holds a PhD in neuroscience from Stanford Medical School and has spent 26 years teaching creativ",
           "pubDate": "2026-12-07T06:00:00.000Z",
           "duration": 6561,
@@ -53558,6 +53558,18 @@
       "description": "Men’s personal growth, emotional health, relationships, purpose and accountability.",
       "episodes": [
         {
+          "id": "art-c60ebdbb0f84",
+          "showId": "mantalks-podcast",
+          "showName": "ManTalks Podcast",
+          "title": "Why You Keep Chasing Someone Who Keeps Pulling Away",
+          "description": "Give her space without driving yourself crazy. Join the ManTalks Alliance: https://mantalks.com/alliance You’ve read your last text six times trying to figure out what you said wrong. Then her name pops up on your phone and suddenly you can breathe again. How much of what you call chemistry is actually relief? I used to be the guy who pulled away. I’ll explain why one of you needs to talk the second the other needs s",
+          "pubDate": "2026-12-17T14:35:00.000Z",
+          "duration": 1739,
+          "audioUrl": "https://episodes.captivate.fm/episode/3cc40a1b-1f06-438a-9d52-4ac772bae748.mp3",
+          "imageUrl": "https://artwork.captivate.fm/b971114e-1aa5-417b-87e2-de888e504812/image.jpg",
+          "link": "http://mantalks.com/podcast"
+        },
+        {
           "id": "art-1a95a0b8c8df",
           "showId": "mantalks-podcast",
           "showName": "ManTalks Podcast",
@@ -53974,18 +53986,6 @@
           "pubDate": "2026-08-13T14:30:00.000Z",
           "duration": 1303,
           "audioUrl": "https://episodes.captivate.fm/episode/bcd399a1-ec26-41e7-9c03-4a3894db06bd.mp3",
-          "imageUrl": "https://artwork.captivate.fm/b971114e-1aa5-417b-87e2-de888e504812/image.jpg",
-          "link": "http://mantalks.com/podcast"
-        },
-        {
-          "id": "art-ff1e938fabd7",
-          "showId": "mantalks-podcast",
-          "showName": "ManTalks Podcast",
-          "title": "How to Survive \"The Long Dark\", with Francis Weller",
-          "description": "I sit down once again with Francis Weller to explore the cultural collapse we are living through and what it means to navigate \"the long dark\". We delve into how modern individualism and market-driven growth strip us of primary soul satisfactions, leaving us increasingly abstracted from nature, community, and our own inner lives. Francis shares profound insights on reframing grief, defeat, and vulnerability, offering",
-          "pubDate": "2026-08-10T14:30:00.000Z",
-          "duration": 3860,
-          "audioUrl": "https://episodes.captivate.fm/episode/3b9b1e4c-3ee4-4995-9c06-552744578d2f.mp3",
           "imageUrl": "https://artwork.captivate.fm/b971114e-1aa5-417b-87e2-de888e504812/image.jpg",
           "link": "http://mantalks.com/podcast"
         }
@@ -65573,6 +65573,18 @@
       "description": "Australian satire and news parody from The Chaser team.",
       "episodes": [
         {
+          "id": "art-9e2ee932bd60",
+          "showId": "chaser-report",
+          "showName": "The Chaser Report",
+          "title": "Fyre Festival will be good this time, we promise!",
+          "description": "Fyre Festival is BACK for a third time, and we swear it'll actually be legit this time around... why would we lie to you? --- Follow us on Instagram: @chaserwar Spam Dom's socials: @dom_knight Send Charles voicemails: @charlesfirth Email us: podcast@chaser.com.au Chaser CEO&rsquo;s Super-yacht upgrade Fund: https://chaser.com.au/support/ Send complaints to: mediawatch@abc.net.au See omnystudio.com/listener for privac",
+          "pubDate": "2026-12-17T17:00:00.000Z",
+          "duration": 884,
+          "audioUrl": "https://pdst.fm/e/traffic.omny.fm/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/cc3478f9-cd08-4e4c-a1db-b52300132e63/audio.mp3?utm_source=Podcast&in_playlist=900b5fe9-3e34-4071-9384-b4ec0025ef6b",
+          "imageUrl": "https://www.omnycontent.com/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/cc3478f9-cd08-4e4c-a1db-b52300132e63/image.jpg?t=1797469839&size=Large",
+          "link": "https://omny.fm/shows/the-chaser-report/fyre-festival-will-be-good-this-time-we-promise"
+        },
+        {
           "id": "art-d3a4e87ea203",
           "showId": "chaser-report",
           "showName": "The Chaser Report",
@@ -65991,18 +66003,6 @@
           "audioUrl": "https://pdst.fm/e/traffic.omny.fm/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/52d8d3d3-3f0e-46a0-9ab5-b4f10043dcdb/audio.mp3?utm_source=Podcast&in_playlist=900b5fe9-3e34-4071-9384-b4ec0025ef6b",
           "imageUrl": "https://www.omnycontent.com/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/52d8d3d3-3f0e-46a0-9ab5-b4f10043dcdb/image.jpg?t=1793161134&size=Large",
           "link": "https://omny.fm/shows/the-chaser-report/bon-voyage-monsieur-firth"
-        },
-        {
-          "id": "art-a0b9efbb6a1f",
-          "showId": "chaser-report",
-          "showName": "The Chaser Report",
-          "title": "Would You Eat 3D-Printed Salmon?",
-          "description": "3D-printed salmon is apparently really a thing. and Charles would love to prove it to those watching on YouTube, if he can only figure out how to work our snazzy new screen. And what will come first, Vladimir Putin 3d-printing himself new organs and living forever, or Charles fixing all the Bluetooth devices in the new studio? --- Follow us on Instagram: @chaserwar Spam Dom's socials: @dom_knight Send Charles voicema",
-          "pubDate": "2026-10-27T17:00:00.000Z",
-          "duration": 767,
-          "audioUrl": "https://pdst.fm/e/traffic.omny.fm/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/d2c085bb-14f1-4822-879d-b4f0004d308e/audio.mp3?utm_source=Podcast&in_playlist=900b5fe9-3e34-4071-9384-b4ec0025ef6b",
-          "imageUrl": "https://www.omnycontent.com/d/clips/88b564ea-a9a6-4751-910a-a5d800019396/83b53872-d5bf-41de-a0c9-b4ec0025ef57/d2c085bb-14f1-4822-879d-b4f0004d308e/image.jpg?t=1793078432&size=Large",
-          "link": "https://omny.fm/shows/the-chaser-report/would-you-eat-3d-printed-salmon"
         }
       ]
     },
@@ -71828,6 +71828,18 @@
       "description": "A horror-mystery audio drama told through statements at the Magnus Institute.",
       "episodes": [
         {
+          "id": "art-71f78a6ace0e",
+          "showId": "magnus-archives",
+          "showName": "The Magnus Archives",
+          "title": "The Magnus Protocol - What If #2",
+          "description": "What if the Magnus Protocol had been completed, and all loose ends resolved? Incident Elements: · death · grief · SFX: Explosions Transcripts available at https://rustyquill.com/transcripts/the-magnus-protocol/ You can find a complete list of our Kickstarter backers https://rustyquill.com/the-magnus-protocol-supporter-wall/ Created by Jonathan Sims and Alexander J Newall Directed by Alexander J Newall Written by Alex",
+          "pubDate": "2026-12-17T15:45:00.000Z",
+          "duration": 990,
+          "audioUrl": "https://sphinx.acast.com/p/acast/s/themagnusarchives/e/6b09827102fe9422bf77b746/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/61ba0ccb1a8cbea8343cf12c/1795785280680-e98acc6d-d472-4585-8c6f-fb4348a99bf3.jpeg",
+          "link": "https://shows.acast.com/themagnusarchives/episodes/the-magnus-protocol-what-if-2"
+        },
+        {
           "id": "art-567418a9833e",
           "showId": "magnus-archives",
           "showName": "The Magnus Archives",
@@ -72246,18 +72258,6 @@
           "audioUrl": "https://sphinx.acast.com/p/acast/s/themagnusarchives/e/69c699f688f1e891326b2dc9/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/61ba0ccb1a8cbea8343cf12c/1774622789487-a2664f17-697a-4bfb-a9d4-0e50e7d06e4d.jpeg",
           "link": "https://shows.acast.com/themagnusarchives/episodes/rq-original-feed-drop-neon-inkwell-welcome-to-fosters-1-pets"
-        },
-        {
-          "id": "art-3e1461eadbf6",
-          "showId": "magnus-archives",
-          "showName": "The Magnus Archives",
-          "title": "The Listening Club TTRPG Special - Episode 4",
-          "description": "Margot, Elodie, Barry and Alphonse finally get to meet THE Arthur G Neville in the flesh. Content Warnings: · misophonia · murder · body horror · mentions of: blood, vomit, decomposition, impersonation Transcripts available at https://rustyquill.com/transcripts/the-magnus-protocol/ Directed by April Sumner Executive Producer Alexander J Newall Produced by April Sumner Featuring Jonathan Sims as GM Anusia Battersby as",
-          "pubDate": "2026-01-01T15:45:00.000Z",
-          "duration": 1669,
-          "audioUrl": "https://sphinx.acast.com/p/acast/s/themagnusarchives/e/6945442ae13e237fde99b2fa/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/61ba0ccb1a8cbea8343cf12c/1766146935274-5333da6c-1336-4838-83f4-353a98f98598.jpeg",
-          "link": "https://shows.acast.com/themagnusarchives/episodes/the-listening-club-ttrpg-special-episode-4"
         }
       ]
     },
@@ -72281,7 +72281,7 @@
           "pubDate": "2021-04-26T10:53:56.000Z",
           "duration": 1321,
           "audioUrl": "https://traffic.megaphone.fm/LIME6850115756.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://podcasts.apple.com/us/podcast/shipworm/id1561888136"
         },
         {
@@ -72293,7 +72293,7 @@
           "pubDate": "2018-12-17T11:30:00.000Z",
           "duration": 3080,
           "audioUrl": "https://traffic.megaphone.fm/END8175933345.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d805ce-ec7b-11e8-a994-cbb643b213d3"
         },
         {
@@ -72305,7 +72305,7 @@
           "pubDate": "2018-12-10T11:30:00.000Z",
           "duration": 2731,
           "audioUrl": "https://traffic.megaphone.fm/END4896628514.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1af04392-cd85-11e8-9b84-b3b4324a4240"
         },
         {
@@ -72317,7 +72317,7 @@
           "pubDate": "2018-12-03T14:30:00.000Z",
           "duration": 146,
           "audioUrl": "https://traffic.megaphone.fm/END6693763128.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5819690a-f6c6-11e8-85eb-e7bbc5b6d496"
         },
         {
@@ -72329,7 +72329,7 @@
           "pubDate": "2018-11-26T11:30:00.000Z",
           "duration": 2883,
           "audioUrl": "https://traffic.megaphone.fm/END8519555629.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d3b974-ec7b-11e8-a994-ef0073021ae5"
         },
         {
@@ -72341,7 +72341,7 @@
           "pubDate": "2018-11-19T11:30:00.000Z",
           "duration": 265,
           "audioUrl": "https://traffic.megaphone.fm/END3656833804.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/060f45ee-eba4-11e8-be31-df1057bac157"
         },
         {
@@ -72353,7 +72353,7 @@
           "pubDate": "2018-11-12T11:30:00.000Z",
           "duration": 2245,
           "audioUrl": "https://traffic.megaphone.fm/END2272325986.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae6b2e6-cd85-11e8-9b84-0b14cf13e4c0"
         },
         {
@@ -72365,7 +72365,7 @@
           "pubDate": "2018-11-05T11:30:00.000Z",
           "duration": 519,
           "audioUrl": "https://traffic.megaphone.fm/END4015289687.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5d38d4a2-e0b4-11e8-9218-33ed2bcc1f2c"
         },
         {
@@ -72377,7 +72377,7 @@
           "pubDate": "2018-10-30T10:30:00.000Z",
           "duration": 2416,
           "audioUrl": "https://traffic.megaphone.fm/END7807306578.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae2a62e-cd85-11e8-9b84-7b4e3bd70736"
         },
         {
@@ -72389,7 +72389,7 @@
           "pubDate": "2018-10-30T10:20:00.000Z",
           "duration": 305,
           "audioUrl": "https://traffic.megaphone.fm/END8325141324.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/ec7aa682-db3b-11e8-8ab4-f38e5bc0d818"
         },
         {
@@ -72401,7 +72401,7 @@
           "pubDate": "2018-10-17T10:00:00.000Z",
           "duration": 116,
           "audioUrl": "https://traffic.megaphone.fm/END4497080178.mp3?updated=1539752575",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/be798aa4-d1af-11e8-aac9-0f00f16d761d"
         },
         {
@@ -72413,7 +72413,7 @@
           "pubDate": "2015-12-15T16:16:00.000Z",
           "duration": 91,
           "audioUrl": "https://traffic.megaphone.fm/PPY5123317076.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72425,7 +72425,7 @@
           "pubDate": "2015-12-14T08:44:00.000Z",
           "duration": 1728,
           "audioUrl": "https://traffic.megaphone.fm/PPY9056298836.mp3?updated=1506980337",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72437,7 +72437,7 @@
           "pubDate": "2015-12-08T17:19:00.000Z",
           "duration": 159,
           "audioUrl": "https://traffic.megaphone.fm/PPY2333304536.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72449,7 +72449,7 @@
           "pubDate": "2015-11-23T07:56:00.000Z",
           "duration": 2363,
           "audioUrl": "https://traffic.megaphone.fm/PPY4904467682.mp3?updated=1506980264",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72461,7 +72461,7 @@
           "pubDate": "2015-11-17T16:45:00.000Z",
           "duration": 74,
           "audioUrl": "https://traffic.megaphone.fm/PPY4023729451.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72473,7 +72473,7 @@
           "pubDate": "2015-11-02T10:35:00.000Z",
           "duration": 1778,
           "audioUrl": "https://traffic.megaphone.fm/PPY3648025165.mp3?updated=1540852771",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72485,7 +72485,7 @@
           "pubDate": "2015-10-31T13:31:00.000Z",
           "duration": 149,
           "audioUrl": "https://traffic.megaphone.fm/PPY7609801761.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72497,7 +72497,7 @@
           "pubDate": "2015-10-12T07:04:00.000Z",
           "duration": 2164,
           "audioUrl": "https://traffic.megaphone.fm/PPY9238840702.mp3?updated=1540853119",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72509,7 +72509,7 @@
           "pubDate": "2015-09-26T00:00:00.000Z",
           "duration": 86,
           "audioUrl": "https://traffic.megaphone.fm/PPY2140674475.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72521,7 +72521,7 @@
           "pubDate": "2015-09-06T00:00:00.000Z",
           "duration": 1454,
           "audioUrl": "https://traffic.megaphone.fm/PPY6041397439.mp3?updated=1506978356",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72533,7 +72533,7 @@
           "pubDate": "2015-07-21T00:00:00.000Z",
           "duration": 1921,
           "audioUrl": "https://traffic.megaphone.fm/PPY1976106885.mp3?updated=1506978111",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         }
       ]
@@ -76555,6 +76555,18 @@
       "description": "Navy SEAL Mike Ritland with unfiltered conversations on service and sacrifice.",
       "episodes": [
         {
+          "id": "art-e1a6464be205",
+          "showId": "mike-drop",
+          "showName": "Mike Drop",
+          "title": "Bomb Sat 6 Days at the Base That Runs the Iran War | Mike Drop Newsroom",
+          "description": "A homemade bomb sat outside the visitor center at MacDill Air Force Base, home of CENTCOM and SOCOM, and the man accused of planting it made it all the way to China before the FBI arrested him. MIKE DROP NEWSROOM | 17 DECEMBER 2026 The Justice Department says 20-year-old Alen Zheng of Land O'Lakes, Florida, placed an improvised explosive device outside the MacDill visitor center on March 10, lit the fuse and drove aw",
+          "pubDate": "2026-12-17T17:09:34.000Z",
+          "duration": 1105,
+          "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/c2cddd77-d410-4cc9-b4bd-f5beb92c13df/stream.mp3",
+          "imageUrl": "https://media.redcircle.com/images/2026/12/17/17/aa1edfe3-536f-40ee-819f-27b951cd0159_12.17_audio_newsroom_thumbnails.jpg",
+          "link": "https://www.mike-drop.com/"
+        },
+        {
           "id": "art-07153fe6c7b5",
           "showId": "mike-drop",
           "showName": "Mike Drop",
@@ -76972,18 +76984,6 @@
           "duration": 1149,
           "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/173a5a51-7595-4375-8bb9-0cc6e754bd73/stream.mp3",
           "imageUrl": "https://media.redcircle.com/images/2026/10/28/15/ede3234e-cc01-46fb-a780-2ee09215a04a_audio_newsroom_thumbnails__9_.jpg",
-          "link": "https://www.mike-drop.com/"
-        },
-        {
-          "id": "art-f84264f0c27c",
-          "showId": "mike-drop",
-          "showName": "Mike Drop",
-          "title": "FBI Negotiator Reveals What REALLY Happened During the Boston Bomber's Capture | Ep. 315",
-          "description": "Airborne Ranger, FBI Hostage Rescue Team operator, sniper, breacher, and FBI Crisis Negotiation Unit veteran Kyle Vowinkel, author of the upcoming book Shaping Chaos , sits down with Mike Ritland to break down the night he was called in to talk to the most wanted man in America. With 400 officers on scene, a dozen flashbangs thrown into the boat, and nothing working, the call came down from the FBI director to try ta",
-          "pubDate": "2026-10-27T01:32:40.000Z",
-          "duration": 13904,
-          "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/e8efbc42-a264-4d41-89b3-037636e5af1b/stream.mp3",
-          "imageUrl": "https://media.redcircle.com/images/2026/10/27/1/5f404667-b4b2-4f44-af8e-3906ecc7fa88_315_square.jpg.jpg",
           "link": "https://www.mike-drop.com/"
         }
       ]
@@ -103413,6 +103413,18 @@
       "description": "A new idea every weekday from the world’s best TED talks.",
       "episodes": [
         {
+          "id": "art-8988f2fd06db",
+          "showId": "ted-talks-daily",
+          "showName": "TED Talks Daily",
+          "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+          "description": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers. She explores what it takes for young democracies to thrive, offering insights on where democracy bends, where it breaks and how to shape it. (Followed by a short Q&A with TED’s Kelly Stoetzel) Hosted on Acast. See ac",
+          "pubDate": "2026-12-17T16:00:00.000Z",
+          "duration": 918,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
+          "link": "http://go.ted.com/janelleanpersaud"
+        },
+        {
           "id": "art-ab78daa6e236",
           "showId": "ted-talks-daily",
           "showName": "TED Talks Daily",
@@ -103831,18 +103843,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af7358772c084b0516a29b5/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
           "link": "http://go.ted.com/JohnLloyd"
-        },
-        {
-          "id": "art-ac1e2cb00c1e",
-          "showId": "ted-talks-daily",
-          "showName": "TED Talks Daily",
-          "title": "Sunday Pick: How to challenge your self-limiting beliefs with Shawn Achor | from ReThinking with Adam Grant",
-          "description": "Your beliefs about yourself and the world have a big impact on your mental health, relationships, and success. As a positive psychology evangelist, Shawn Achor has spent his career studying how to challenge and change the core beliefs that might be holding you back, and shares his insights in his new book, The Power of Beliefs . In this episode, Shawn and Adam dive into the surprising connections between happiness an",
-          "pubDate": "2026-11-15T07:00:00.000Z",
-          "duration": 2447,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aee1ada1ad1a30ae5d0bb39/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/1793989506199-8178a55f-9111-4932-a899-34ff7ce90118.jpeg",
-          "link": "https://audiocollective.ted.com/"
         }
       ]
     },
@@ -103857,6 +103857,18 @@
       "site": "https://www.bbc.co.uk/programmes/p02nrsln",
       "description": "Daily football news, debate and reaction from the Premier League and beyond.",
       "episodes": [
+        {
+          "id": "art-2a7d24459fd2",
+          "showId": "bbc-football-daily",
+          "showName": "Football Daily",
+          "title": "What’s going to happen in January?",
+          "description": "Two weeks out from the January transfer window and it’s clear that so many clubs have unfinished business from the summer. So what can we expect? Chief football writer for The Independent Miguel Delaney & football writer for The Times Tom Allnutt join Rick & Lloyd to explain. On a packed agenda: can Man City convince anyone to join them? Who will Man United turn to for their defensive dilemmas? Which centre forwards ",
+          "pubDate": "2026-12-17T16:37:00.000Z",
+          "duration": 2688,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pttnf2.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pntn64.jpg",
+          "link": "http://www.bbc.co.uk/programmes/m00361tt"
+        },
         {
           "id": "art-c33b4d345c49",
           "showId": "bbc-football-daily",
@@ -104276,18 +104288,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plh3k2.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pgvdcq.jpg",
           "link": "http://www.bbc.co.uk/programmes/m003434x"
-        },
-        {
-          "id": "art-e304e2b44385",
-          "showId": "bbc-football-daily",
-          "showName": "Football Daily",
-          "title": "Are Liverpool too meek?",
-          "description": "Rick Edwards is joined by Luke Kempner, John Gibbons of The Anfield Wrap, and The Athletic’s Laurie Whitwell to discuss Arsenal’s 1-0 win at Anfield. Should Alexander Isak have shown more ‘passion’ to go down for a penalty when his shirt was tugged by Jurrien Timber? And on a weekend where Man City drop points again, did this show why gnarly Arsenal remain the clear favourites? Laurie explains what’s next for Lisandr",
-          "pubDate": "2026-11-02T00:59:00.000Z",
-          "duration": 2304,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pksd8z.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pgvdcq.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pks2xb"
         }
       ]
     },
@@ -104302,6 +104302,18 @@
       "site": "https://theathletic.com/podcasts/",
       "description": "Smart football analysis, tactics and reporting from The Athletic’s writers.",
       "episodes": [
+        {
+          "id": "art-b6bdcec87a88",
+          "showId": "the-athletic-fc",
+          "showName": "The Athletic FC Podcast",
+          "title": "Arsenal vs Man United + the secrets behind Hull’s success",
+          "description": "The Emirates provides the stage for an age-old rivalry this weekend, Arsenal take on Manchester United. But, with Arsenal six points clear at the top, and United joint on points at the bottom, is it even a contest anymore? Kate Mason is joined by Rob Green, The Athletic’s Art de Roché and Tifo’s JJ Bull to preview this weekend’s biggest talking points. Will United be bottom by Christmas? Can Arsenal pull even further",
+          "pubDate": "2026-12-17T15:37:16.000Z",
+          "duration": 2922,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6b23fc284be2a2a0e0dc56fa/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1797519239068-515baeb6-13c0-4752-aece-0215be9f2036.jpeg",
+          "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/arsenal-vs-man-united-the-secrets-behind-hulls-success"
+        },
         {
           "id": "art-b3e8eddeafa9",
           "showId": "the-athletic-fc",
@@ -104721,18 +104733,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6aeb4195348d7ccd6e55b2c9/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1786953726297-3fe5721a-6c1b-4fc0-87c6-ecf6182f5980.jpeg",
           "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/spanish-managers-are-taking-over-the-world-why"
-        },
-        {
-          "id": "art-65ef638dcd83",
-          "showId": "the-athletic-fc",
-          "showName": "The Athletic FC Podcast",
-          "title": "Ornstein latest: Who will survive 'sacking season'?",
-          "description": "The November international break is typically a moment in the Premier League season when clubs fire and hire managers. So, with pressure mounting on the likes of Michael Carrick, Pierre Sage and Regis Le Bris, how many managerial changes could we see over the next few weeks? Plus we hear how Ruben Amorim is getting on at AC Milan after a huge Milan derby win at the weekend, West Ham's move for Scott Parker and David ",
-          "pubDate": "2026-11-03T15:32:11.000Z",
-          "duration": 2936,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6ae9fe7bd6cfd0e908980b15/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1793719723337-81b3457f-c6fb-4695-9fc4-67bd51be1f7e.jpeg",
-          "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/ornstein-latest-who-will-survive-sacking-season"
         }
       ]
     },
@@ -104747,6 +104747,18 @@
       "site": "https://www.youtube.com/@TifoFootball",
       "description": "Tactics, data and the stories behind the way football is played.",
       "episodes": [
+        {
+          "id": "art-01ba8c00c8cd",
+          "showId": "tifo-football",
+          "showName": "Tifo Football Podcast",
+          "title": "Liverpool win, Ronaldo’s hunt for 1,000 goals & Prince William’s comments",
+          "description": "Liverpool’s progress to the League Cup semi-finals and the central role of Victor Munoz, League Cup progression for Manchester City too and questions around Rayan Cherki’s role, Cristiano Ronaldo’s hunt for 1,000 goals, a royal intervention from Aston Villa fan Prince William were all discussed in this episode of the Tifo Football podcast. This episode of the Tifo football podcast is hosted by Joe Devine, features Jo",
+          "pubDate": "2026-12-17T17:14:33.000Z",
+          "duration": 3973,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6b240abf8dd2f4a20c729f0b/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1797524182103-f9e5a0e3-ebf2-449c-95fc-5b8933901f3a.jpeg",
+          "link": "https://shows.acast.com/tifo-football-podcast/episodes/liverpool-win-ronaldos-hunt-for-1000-goals-prince-williams-c"
+        },
         {
           "id": "art-670db34b1c78",
           "showId": "tifo-football",
@@ -105166,18 +105178,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6ad0f5bfb1eba96fa1f15637/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1792079599722-4b5ef682-800e-4c56-bebd-ae04fb702d8a.jpeg",
           "link": "https://shows.acast.com/tifo-football-podcast/episodes/man-utd-martinez-fallout-real-madrid-comeback"
-        },
-        {
-          "id": "art-3e3cf1e9eaf0",
-          "showId": "tifo-football",
-          "showName": "Tifo Football Podcast",
-          "title": "Man Utd's midfield problem, did Arsenal convince? & Chelsea's Caicedo return",
-          "description": "Manchester United’s 1-1 draw with Tottenham Hotspur, Arsenal’s 2-1 comeback victory over Leeds United and Chelsea 5-1 dismantling of AFC Bournemouth were all discussed in this episode of the Tifo Football podcast. This episode of the Tifo football podcast is hosted by Joe Devine, features Reuben Pinder, Kaya Kaynak & Thom Harris and is produced by Steve Hankey. Join the Tifo Discord Server - https://discord.gg/6nMGtS",
-          "pubDate": "2026-10-13T02:00:00.000Z",
-          "duration": 4436,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6acd0809f8914222aaf5253a/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1791821879543-d31ffe3f-19d3-4de4-ab7f-7f032a0ca05a.jpeg",
-          "link": "https://shows.acast.com/tifo-football-podcast/episodes/man-utds-midfield-problem-did-arsenal-convince-chelseas-caic"
         }
       ]
     },
@@ -105192,6 +105192,18 @@
       "site": "https://www.meninblazers.com",
       "description": "American enthusiasm for the Premier League, Champions League and world football.",
       "episodes": [
+        {
+          "id": "art-5b3fa4f43769",
+          "showId": "men-in-blazers",
+          "showName": "Men In Blazers",
+          "title": "Manchester United’s Nightmare Before Christmas at the Emirates, Liverpool and Tottenham Battle for Momentum, Unai Emery’s Villa Take on Chelsea | Big Weekend Preview 12/17/26",
+          "description": "Rog, Rory Smith and Humphrey Ker preview another massive weekend of Premier League football, starting with league leaders Arsenal welcoming a struggling Manchester United to the Emirates. After four defeats in Mauricio Pochettino’s first five league games, could United find themselves bottom of the table at Christmas? Meanwhile, Liverpool and Tottenham search for consistency in their rollercoaster seasons. Is this a ",
+          "pubDate": "2026-12-17T17:08:00.000Z",
+          "duration": 2450,
+          "audioUrl": "https://rss.art19.com/episodes/ce771d28-0188-4b6a-b3b7-820541b54cea.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+          "imageUrl": "https://content.production.cdn.art19.com/images/eb/a8/ab/e9/eba8abe9-e0a3-4b15-bd39-bfb2dc635987/5821998a48876ad43dcd34db996fc550178599ff40c5e1c08dcf3848f5088f3337d1673aa6d2b72e22dba219165b7c43a314250220ee2ab3a9249f4050b64048.jpeg",
+          "link": ""
+        },
         {
           "id": "art-1c9aec353387",
           "showId": "men-in-blazers",
@@ -105610,18 +105622,6 @@
           "duration": 1746,
           "audioUrl": "https://rss.art19.com/episodes/1bf9abbb-eea4-4f1f-9e7d-ce9254af5437.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
           "imageUrl": "https://content.production.cdn.art19.com/images/2f/be/78/f1/2fbe78f1-6ab6-4200-9d43-61ebbcd9d4ed/7660619986aefe013dc9f8ddde30248c124d7dfea7ea8b93c1fb5dba7662bf702103bba30969d06dd0a88f9f2b7730efd05f2ec5e6138c2593c64947de939c01.jpeg",
-          "link": ""
-        },
-        {
-          "id": "art-e71309fabe73",
-          "showId": "men-in-blazers",
-          "showName": "Men In Blazers",
-          "title": "USMNT 1-0 Canada Reactions with Clint Dempsey: The Deuce Live 10/06/26",
-          "description": "Rog and Clint Dempsey go live with their instant reactions following the USMNT’s 1-0 win over Canada. They discuss Mauricio Pochettino’s four victories during the international break, Justin Ellis’ winning goal, the scrappiness of this CONCACAF rivalry, and Alex Freeman’s growing influence in the team. Plus, Rog and Clint talk about the culture change within the team, and they predict which youngsters will be called ",
-          "pubDate": "2026-10-07T04:16:00.000Z",
-          "duration": 2415,
-          "audioUrl": "https://rss.art19.com/episodes/984b89d4-77fb-4cb7-991b-9a95dc3bde9a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-          "imageUrl": "https://content.production.cdn.art19.com/images/38/cc/e2/f4/38cce2f4-a583-4f0c-b50a-439acdbbfa78/bd648270fab96fa95b3b211bc270e9a609e72e32e87c09681a9a0bbee64ce1f2f878972378e240b8b4baba4a6f531a0d5e8e455a1a79505265c4274c03c4dc33.jpeg",
           "link": ""
         }
       ]
@@ -106528,6 +106528,18 @@
       "description": "Fun, fast NBA talk, highlights and league-wide banter every weekday.",
       "episodes": [
         {
+          "id": "art-61733405c05f",
+          "showId": "no-dunks",
+          "showName": "No Dunks",
+          "title": "Nuggets-Clippers Trade Grades & NBA Expansion Questions",
+          "description": "On Thu.&rsquo;s show, the guys discuss the Nuggets-Clippers win-win trade involving Aaron Gordon, the Wizards coughing up a W in Boston, Cedric Coward destroying the Heat&rsquo;s zone defense, Luka&rsquo;s 31-point first quarter, and whether Austin Reaves is better than Deron Williams in his prime. That, plus Cooper Flagg&rsquo;s playmaking, Tyrese Haliburton&rsquo;s hamstring, and NBA expansion notes and questions a",
+          "pubDate": "2026-12-17T16:29:11.000Z",
+          "duration": 4232,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/49ded9cf-6557-4f23-8ada-b523010d7432/audio.mp3?utm_source=Podcast&in_playlist=64cb7714-6ad9-4029-887f-b36a00f64628",
+          "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/49ded9cf-6557-4f23-8ada-b523010d7432/image.jpg?t=1797524789&size=Large",
+          "link": "https://omny.fm/shows/no-dunks/nuggets-clippers-trade-grades-nba-expansion-questions"
+        },
+        {
           "id": "art-553242636ff8",
           "showId": "no-dunks",
           "showName": "No Dunks",
@@ -106946,18 +106958,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/8b5f55d6-4131-47aa-bb1a-b4f101027741/audio.mp3?utm_source=Podcast&in_playlist=64cb7714-6ad9-4029-887f-b36a00f64628",
           "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/8b5f55d6-4131-47aa-bb1a-b4f101027741/image.jpg?t=1793202571&size=Large",
           "link": "https://omny.fm/shows/no-dunks/reset-the-season-nba-stock-market-watch"
-        },
-        {
-          "id": "art-bbdeacd2a5c6",
-          "showId": "no-dunks",
-          "showName": "No Dunks",
-          "title": "Where Will The Thunder Finish In The West?",
-          "description": "On Tue.'s No Dunks, the guys discuss what's next for the Thunder after losing two starters in Jalen Williams and Cason Wallace to long-term injuries. Who needs to step up for OKC? What does this mean for the Western Conference pecking order? How much flexibility do the Thunder have to make a move? And who could they realistically target? That, plus an entertaining Wolves-Cavs OT game, Cooper Flagg's playmaking, the w",
-          "pubDate": "2026-10-27T15:35:52.000Z",
-          "duration": 3904,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/4de3c41e-111c-4d4d-852a-b4f000fe0d89/audio.mp3?utm_source=Podcast&in_playlist=64cb7714-6ad9-4029-887f-b36a00f64628",
-          "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/170a762b-6e4b-4cb5-a181-b36a00f64617/4de3c41e-111c-4d4d-852a-b4f000fe0d89/image.jpg?t=1793117222&size=Large",
-          "link": "https://omny.fm/shows/no-dunks/where-will-the-thunder-finish-in-the-west"
         }
       ]
     },
@@ -107418,6 +107418,18 @@
       "description": "NBA stories and unfiltered conversation from two former players.",
       "episodes": [
         {
+          "id": "art-8f8668614732",
+          "showId": "all-the-smoke",
+          "showName": "All The Smoke",
+          "title": "Matt & Stak Broke The Rock",
+          "description": "Matt & Stak worked their magic yet again: you've never seen Dwayne \"The Rock\" Johnson open up like this. The conversation goes from The Rock getting vulnerable about his relationship with his father all the way to a story you'll only understand once you hear \"take my legs\" in context. He also gets into having seven bucks to his name after getting cut from the CFL, the 60 seconds on the mic that changed his WWE career",
+          "pubDate": "2026-12-17T17:07:00.000Z",
+          "duration": 4955,
+          "audioUrl": "https://traffic.megaphone.fm/DFT8280154983.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6569692c-b688-11f1-9e4f-7bef381044dd/image/f16c99bccdaddf0da447ea07012529f9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/4b4abde6-fa3c-11f1-9c5d-4b402d05b9c8"
+        },
+        {
           "id": "art-308baf973e9f",
           "showId": "all-the-smoke",
           "showName": "All The Smoke",
@@ -107836,18 +107848,6 @@
           "audioUrl": "https://traffic.megaphone.fm/DFT8385914292.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/672e3602-b688-11f1-82bc-b3969568dfaa/image/5a76c22ed5883527a0166d4736658b79.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://omny.fm/shows/all-the-smoke/colin-kaepernick-on-being-blackballed-by-the-nfl"
-        },
-        {
-          "id": "art-1d38bd26ce34",
-          "showId": "all-the-smoke",
-          "showName": "All The Smoke",
-          "title": "Dave Stewart: From Lost Journeyman to World Series MVP",
-          "description": "Dave Stewart, the East Oakland kid known as \"Smoke\" who became a 4x 20-game winner, 3x World Series champion, and 1989 World Series MVP, joins All The Smoke Dugout for a full career sit-down. From sneaking into A's games as a kid to living through the '89 earthquake mid-World Series, this is one of the deepest baseball interviews we've ever done. See omnystudio.com/listener for privacy information. Learn more about y",
-          "pubDate": "2026-09-16T17:02:31.000Z",
-          "duration": 7210,
-          "audioUrl": "https://traffic.megaphone.fm/DFT7576300300.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6775370a-b688-11f1-82bc-a7fa57a18e6a/image/761a5d4faa97e7d2c94ac58b4ea40f9c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://omny.fm/shows/all-the-smoke/dave-stewart-from-lost-journeyman-to-world-series-mvp"
         }
       ]
     },
@@ -112758,6 +112758,18 @@
       "description": "Blind items, celebrity rumours and the stories behind the headlines.",
       "episodes": [
         {
+          "id": "art-bdc3e18d03f2",
+          "showId": "beyond-the-blinds",
+          "showName": "Beyond The Blinds",
+          "title": "[PATREON PREVIEW] Timberlake Recap",
+          "description": "Sign up for Patreon to hear the rest of the episode! Use code BTB20P for 20% off your first month of patreon- https://www.patreon.com/Beyondtheblinds *Please note you will be charged the $5 on January 1st!* Listen to the Lou episode - https://podcasts.apple.com/dk/podcast/410-btb-talk-lou-pearlman/id1577848888?i=1000764626781&l=da Learn more about your ad choices. Visit megaphone.fm/adchoices",
+          "pubDate": "2026-12-17T17:20:00.000Z",
+          "duration": 493,
+          "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL7872818103.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/3740d136-fa29-11f1-a156-ff234d6b895b"
+        },
+        {
           "id": "art-a8b9d352e8fc",
           "showId": "beyond-the-blinds",
           "showName": "Beyond The Blinds",
@@ -113176,18 +113188,6 @@
           "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL1364607526.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/f7b841e6-c744-11f1-8657-5732f773a4a8"
-        },
-        {
-          "id": "art-5668ea0ba1b0",
-          "showId": "beyond-the-blinds",
-          "showName": "Beyond The Blinds",
-          "title": "470. From Teen Mom to The Land: Jenelle Evans & David Eason's Legal History",
-          "description": "This week your hosts are diving into the long and complicated legal history of former Teen Mom couple Jenelle Evans and David Eason. From custody battles and restraining orders to arrests, CPS investigations, the infamous Nugget incident, and everything that happened with Jace, there is A LOT to unpack with these two. Kelli and Troy go through the timeline of their relationship, the allegations that surrounded them, ",
-          "pubDate": "2026-10-08T04:00:00.000Z",
-          "duration": 6435,
-          "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL4649310971.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/1ce2bc38-c247-11f1-887e-f7d2e38a33c8"
         }
       ]
     },
@@ -119878,6 +119878,18 @@
       "description": "Short, research-backed episodes on food, diet and disease prevention.",
       "episodes": [
         {
+          "id": "art-696247c1e3c6",
+          "showId": "nutrition-facts-greger",
+          "showName": "Nutrition Facts with Dr. Greger",
+          "title": "What’s in the Water We Drink?",
+          "description": "Check out my new book, How Not to Hurt : https://nutritionfacts.org/book/how-not-to-hurt/ Minerals? Contaminants? Fluoride? Lead? What can we do about it? This episode features audio from: Is It Best to Drink Tap, Filtered, or Bottled Water? Medicine’s Response to the Changing Science on Fluoride Safety Lead in Drinking Water Visit the video pages for all sources and doctor’s notes related to this podcast.",
+          "pubDate": "2026-12-17T08:00:12.000Z",
+          "duration": 959,
+          "audioUrl": "https://media.blubrry.com/nutritionfactswithdrgreger/assets.nutritionfacts.org/2026/12/NF-EP-523-Whats-in-the-water-we-drink.mp3",
+          "imageUrl": "https://nutritionfacts.org/app/uploads/powerpress/audio.jpg",
+          "link": "https://nutritionfacts.org/audio/whats-in-the-water-we-drink/"
+        },
+        {
           "id": "art-9f8d17d39046",
           "showId": "nutrition-facts-greger",
           "showName": "Nutrition Facts with Dr. Greger",
@@ -120296,18 +120308,6 @@
           "audioUrl": "https://media.blubrry.com/nutritionfactswithdrgreger/assets.nutritionfacts.org/2026/03/NF-EP-488-Losing-weight-with-Fiber-rich-Foods.mp3",
           "imageUrl": "https://nutritionfacts.org/app/uploads/powerpress/audio.jpg",
           "link": "https://nutritionfacts.org/audio/losing-weight-with-fiber-rich-foods/"
-        },
-        {
-          "id": "art-a449884b78fa",
-          "showId": "nutrition-facts-greger",
-          "showName": "Nutrition Facts with Dr. Greger",
-          "title": "Taking the Cold Plunge",
-          "description": "What are the benefits of cold-water immersion? This episode features audio from: Best Temperature, Timing, and Duration for Cold Plunges for Athletic Performance Recovery Are the Benefits of Cold Plunges and Cryotherapy Just a Placebo Effect? The Negative Effects of Cold Plunges for Building Muscle Visit the video pages for all sources and doctor’s notes related to this podcast.",
-          "pubDate": "2026-04-09T07:00:28.000Z",
-          "duration": 0,
-          "audioUrl": "https://media.blubrry.com/nutritionfactswithdrgreger/assets.nutritionfacts.org/2026/03/NF-EP-487-Taking-the-Cold-Plunge.mp3",
-          "imageUrl": "https://nutritionfacts.org/app/uploads/powerpress/audio.jpg",
-          "link": "https://nutritionfacts.org/audio/taking-the-cold-plunge/"
         }
       ]
     },
@@ -122993,6 +122993,18 @@
       "description": "Weekly macro market analysis and forecasts from professional investors and traders.",
       "episodes": [
         {
+          "id": "art-4e6e4e358c2d",
+          "showId": "macro-voices",
+          "showName": "Macro Voices",
+          "title": "MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
+          "description": "MacroVoices Erik Townsend & Patrick Ceresna welcome Lyn Alden. They discuss rising fiscal deficits and Social Security’s funding crunch, how long the AI investment boom can last, and how the US–China AI race, cybersecurity risks, and job displacement could reshape markets and the economy. https://bit.ly/4tZyEfW ✅Sign up for a FREE 14-day trial at Big Picture Trading: https://secure.bigpicturetrading.com/membership/si",
+          "pubDate": "2026-12-17T16:44:13.000Z",
+          "duration": 4195,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/57nzb54cdyy5gbur/Macrovoices-2026-12-17-Lyn-Alden.mp3",
+          "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/6042395/MacroVoicesiTunesLogo-01.png",
+          "link": "https://macrovoices.podbean.com/e/macrovoices-563-lyn-alden-the-ai-arms-race-its-implications/"
+        },
+        {
           "id": "art-b68b5ed26a53",
           "showId": "macro-voices",
           "showName": "Macro Voices",
@@ -123411,18 +123423,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/784rpmuv6exnkp7c/Macrovoices_04_23_2026_Ole_Hansen.mp3",
           "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/6042395/MacroVoicesiTunesLogo-01.png",
           "link": "https://macrovoices.podbean.com/e/macrovoices-529-ole-s-hansen-commodities-in-the-wake-of-the-iran-crisis/"
-        },
-        {
-          "id": "art-ec0c29d04eea",
-          "showId": "macro-voices",
-          "showName": "Macro Voices",
-          "title": "MacroVoices #528 Luke Gromen: Hormuz Could Lead To a 1956 US Suez Moment",
-          "description": "MacroVoices Erik Townsend & Patrick Ceresna welcome, Luke Gromen. They discuss the Iran crisis, its knock-on effects, and what it means for inflation looking ahead. https://bit.ly/4ctlZtj 🔻Download Big Picture Trading Chartbook 📈📉: https://bit.ly/4tbGVMB ✅Sign up for a FREE 14-day trial at Big Picture Trading: https://bit.ly/4d1fcag 🔴 Subscribe to Patrick’s Youtube Channel: https://www.youtube.com/@Patrick_Ceresn",
-          "pubDate": "2026-04-16T16:48:30.000Z",
-          "duration": 5667,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/dpr5z7t2gmrrvjcz/Macrovoices-2026-04-15-Luke-Gromen.mp3",
-          "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/6042395/MacroVoicesiTunesLogo-01.png",
-          "link": "https://macrovoices.podbean.com/e/macrovoices-528-luke-gromen-hormuz-could-lead-to-a-1956-us-suez-moment/"
         }
       ]
     },
@@ -127455,6 +127455,18 @@
       "description": "Australian and international Olympic sport discussion, previews and athlete stories.",
       "episodes": [
         {
+          "id": "art-1693ab7d94f9",
+          "showId": "off-the-podium",
+          "showName": "Off The Podium - An Olympics Podcast",
+          "title": "Episode 617 - Shannon Winchester Interview",
+          "description": "Shannon Winchester’s rise in para-athletics is nothing short of extraordinary. After suffering a horrific motorbike accident in Bali, Shannon underwent years of recovery before a chance viewing of the Paralympics in 2024 changed the course of his life even more. From there, he found himself on the pathway to para-sport and, barely six months after first pulling on a pair of running spikes, was representing Australia ",
+          "pubDate": "2026-12-17T19:00:00.000Z",
+          "duration": 6469,
+          "audioUrl": "https://media.transistor.fm/b8eea58c/85d225e8.mp3",
+          "imageUrl": "https://img.transistorcdn.com/ZsVUBwl2TtI0exNgdOZ1Fy5oKQIDrzEw-edB3Rrm2ag/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hNmVj/OWMyMWJlZDJjYjJm/NjkwYjZjNzBkNTYx/NTExMS5qcGc.jpg",
+          "link": "https://share.transistor.fm/s/b8eea58c"
+        },
+        {
           "id": "art-60bac10886ce",
           "showId": "off-the-podium",
           "showName": "Off The Podium - An Olympics Podcast",
@@ -127873,18 +127885,6 @@
           "audioUrl": "https://media.transistor.fm/0bd0ad64/f1bc776a.mp3",
           "imageUrl": "https://img.transistorcdn.com/xqBgbTbFx8mYrJiT32Gohm8I2j4E9_fKXk6fJTCsfQk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9zaG93/LzEyMDQ2LzE1OTM0/ODY0NzEtYXJ0d29y/ay5qcGc.jpg",
           "link": "https://share.transistor.fm/s/0bd0ad64"
-        },
-        {
-          "id": "art-7be9b5569037",
-          "showId": "off-the-podium",
-          "showName": "Off The Podium - An Olympics Podcast",
-          "title": "Episode 587 - Cameron Smith Post-Milano Cortina Interview",
-          "description": "In the lead-up to the Milano Cortina Olympics, we spoke with American ski mountaineer Cameron Smith about his rise in the sport and just how close he was to achieving his Olympic dream. That dream came down to one defining race, where he and teammate Anna Gibson had to beat their Canadian rivals to secure the North American quota spot for SkiMo’s Olympic debut in 2026. Not only did they beat Canada, they claimed gold",
-          "pubDate": "2026-07-02T20:00:00.000Z",
-          "duration": 4671,
-          "audioUrl": "https://media.transistor.fm/567ccdbf/3b2acab0.mp3",
-          "imageUrl": "https://img.transistorcdn.com/xqBgbTbFx8mYrJiT32Gohm8I2j4E9_fKXk6fJTCsfQk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9zaG93/LzEyMDQ2LzE1OTM0/ODY0NzEtYXJ0d29y/ay5qcGc.jpg",
-          "link": "https://share.transistor.fm/s/567ccdbf"
         }
       ]
     },
@@ -136140,10 +136140,46 @@
       "description": "The daily hip-hop and culture conversation from Charlamagne, DJ Envy and Jess.",
       "episodes": [
         {
+          "id": "art-fff697df4435",
+          "showId": "breakfast-club",
+          "showName": "The Breakfast Club",
+          "title": "FULL SHOW: Drake Reveals He Was $7M In Debt During Take Care Era & Reflects On 2026 + Ali Siddiq Interview",
+          "description": "Today on The Breakfast Club, Ali Siddiq Talks New Special 'The Dog', Knowing His Worth, Performing At Radio City. Plus, Charlamagne Tha God delivers Donkey of the Day to A Florida Man Who Was Arrested After Boasting About How &lsquo;Easy&rsquo; Robbing A Gas Station Was On Social Media. Tune in to hear more! YouTube: https://www.youtube.com/@BreakfastClubPower1051FM See omnystudio.com/listener for privacy information",
+          "pubDate": "2026-12-17T17:02:10.000Z",
+          "duration": 6030,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/11f24650-b1bc-42e8-b892-b52301146f26/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
+          "link": "https://omny.fm/shows/the-breakfast-club/full-show-drake-reveals-he-was-7m-in-debt-during-take-care-era-reflects-on-2026-ali-siddiq-interview"
+        },
+        {
+          "id": "art-ff89fbf102e1",
+          "showId": "breakfast-club",
+          "showName": "The Breakfast Club",
+          "title": "DONKEY: Florida Man Arrested After Boasting About How ‘Easy’ Robbing A Gas Station Was On Social Media",
+          "description": "Charlamagne Tha God delivers Donkey of the Day to A Florida Man Who Was Arrested After Boasting About How &lsquo;Easy&rsquo; Robbing A Gas Station Was On Social Media. Tune in to hear more! YouTube: https://www.youtube.com/@BreakfastClubPower1051FM See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T16:48:16.000Z",
+          "duration": 517,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/ea8a41be-05fd-4582-8eff-b523011469a6/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
+          "link": "https://omny.fm/shows/the-breakfast-club/donkey-florida-man-arrested-after-boasting-about-how-easy-robbing-a-gas-station-was-on-social-media"
+        },
+        {
+          "id": "art-ee787f83b9ea",
+          "showId": "breakfast-club",
+          "showName": "The Breakfast Club",
+          "title": "INTERVIEW: Ali Siddiq Talks New Special 'The Dog', Knowing His Worth, Performing At Radio City + More",
+          "description": "Today on The Breakfast Club, Ali Siddiq Talks New Special 'The Dog', Knowing His Worth, Performing At Radio City. Listen For More! YouTube: https://www.youtube.com/@BreakfastClubPower1051FM See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-17T16:18:30.000Z",
+          "duration": 3739,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/c3106cf4-6b2b-4714-af2d-b52301099a66/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
+          "link": "https://omny.fm/shows/the-breakfast-club/interview-ali-siddiq-talks-new-special-the-dog-knowing-his-worth-performing-at-radio-city-more"
+        },
+        {
           "id": "art-88a00ee3df84",
           "showId": "breakfast-club",
           "showName": "The Breakfast Club",
-          "title": "$10 Million Worth of Anxiety",
+          "title": "$10 Million Worth of Anxiety ( Doechi in a legal battle)",
           "description": "On this episode of The Latest with Loren LoRosa , Loren breaks down the $10 million lawsuit surrounding Doechii&rsquo;s hit song &ldquo;Anxiety,&rdquo; Gotye&rsquo;s allegations over sample clearance, and the responses from TDE and Capitol Records. Loren also gets candid about her own entrepreneurial journey, stepping away from her longtime management team, navigating growing pains, and learning the importance of hav",
           "pubDate": "2026-12-17T11:00:00.000Z",
           "duration": 1933,
@@ -136534,42 +136570,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/5381699a-d621-4208-bb2b-b447011a58d3/61f7d004-4ef7-4373-8ad1-b51b00560d26/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
           "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/5381699a-d621-4208-bb2b-b447011a58d3/image.jpg?t=1789062562&size=Large",
           "link": "https://omny.fm/shows/front-page/holiday-shutdown-deadline-toddler-punched-at-brooklyn-mall-super-bowls-star-studded-lineup"
-        },
-        {
-          "id": "art-18a193dacbb6",
-          "showId": "breakfast-club",
-          "showName": "The Breakfast Club",
-          "title": "Nearest: A Billion-Dollar Dream Under Fire",
-          "description": "On this episode of The Latest with Loren LoRosa , Loren breaks down the federal charges against Uncle Nearest founders Fawn and Keith Weaver, the allegations surrounding their billion-dollar whiskey empire, and what their legal team is saying in response. She explores the brand&rsquo;s historical significance, the importance of Black ownership, and why this story hits differently for the culture. Plus, Loren celebrat",
-          "pubDate": "2026-12-09T03:12:31.000Z",
-          "duration": 1092,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e21d9418-6185-40be-b14f-b29f01138837/c7594d68-5778-4e8d-9792-b51b001b67fa/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e21d9418-6185-40be-b14f-b29f01138837/image.jpg?t=1742792015&size=Large",
-          "link": "https://omny.fm/shows/the-latest-with-loren-lorosa/nearest-a-billion-dollar-dream-under-fire"
-        },
-        {
-          "id": "art-59cc4db60946",
-          "showId": "breakfast-club",
-          "showName": "The Breakfast Club",
-          "title": "FULL SHOW: Yung Miami Takes Over The Breakfast Club + John Sykes Interview",
-          "description": "Today The Breakfast Club, John Sykes Explains Why Hip-Hop Belongs In The Rock & Roll Hall Of Fame. Plus, Charlamagne Tha God Gives Donkey of The Day to A Man Arrested For Punching 1-Year-Old In The Face. Listen for more. YouTube: https://www.youtube.com/@BreakfastClubPower1051FM See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-08T17:43:07.000Z",
-          "duration": 5884,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/14fadc97-68e5-4173-a00f-b51a011c4be3/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
-          "link": "https://omny.fm/shows/the-breakfast-club/full-show-yung-miami-takes-over-the-breakfast-club-john-sykes-interview"
-        },
-        {
-          "id": "art-21b611343df6",
-          "showId": "breakfast-club",
-          "showName": "The Breakfast Club",
-          "title": "DONKEY: Man Arrested For Punching 1-Year-Old In The Face",
-          "description": "Charlamagne Tha God Gives Donkey of The Day to A Man Arrested For Punching 1-Year-Old In The Face. Listen for more. YouTube: https://www.youtube.com/@BreakfastClubPower1051FM See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-08T17:24:04.000Z",
-          "duration": 474,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/19b0dbde-175e-48c5-9e00-b51a011c372b/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
-          "link": "https://omny.fm/shows/the-breakfast-club/donkey-man-arrested-for-punching-1-year-old-in-the-face"
         }
       ]
     },
@@ -158850,6 +158850,18 @@
       "description": "Dune books, films and philosophy: power, ecology, religion and the desert.",
       "episodes": [
         {
+          "id": "art-0c30f4eb7164",
+          "showId": "gom-jabbar",
+          "showName": "Gom Jabbar: A Dune Podcast",
+          "title": "Leo's Dune Part 3 Spoiler-Free Review, FINALLY",
+          "description": "In this bonus episode, Leo and Abu hop on an unscripted call to catch Leo's immediate reactions following his first viewing of the Dune: Part 3! This episode is SPOILER-FREE for Dune: Part Three. SUPPORT THE SHOW Get ad-free episodes and more: ⁠patreon.com/gomjabbar⁠ Say thank you with a tip: ⁠buymeacoffee.com/gomjabbar⁠ Buy custom-designed Dune merch: ⁠gomjabbar.shop⁠ Watch video episodes and clips: ⁠youtube.com/@lo",
+          "pubDate": "2026-12-17T17:00:00.000Z",
+          "duration": 1015,
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/p.podderapp.com/8460032257/chrt.fm/track/4753BD/traffic.megaphone.fm/LOREP9625465565.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/2c1306fc-3445-11ed-bd68-cb558f0947b0/image/5210ba9b9670652add6bb84cb4cbd43b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/55f84894-fa37-11f1-84c3-8b8367ab8b1c"
+        },
+        {
           "id": "art-006c05338aa0",
           "showId": "gom-jabbar",
           "showName": "Gom Jabbar: A Dune Podcast",
@@ -159268,18 +159280,6 @@
           "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/p.podderapp.com/8460032257/chrt.fm/track/4753BD/traffic.megaphone.fm/LOREP2772668354.mp3?updated=1777631045",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6074660a-4546-11f1-8a97-971e6b92a4d7/image/ecfa1bd72c40d9d4908c62be337cf28c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/6074660a-4546-11f1-8a97-971e6b92a4d7"
-        },
-        {
-          "id": "art-a438c600d809",
-          "showId": "gom-jabbar",
-          "showName": "Gom Jabbar: A Dune Podcast",
-          "title": "Dune: Part Three Trailer Instant Reactions",
-          "description": "The second trailer for Dune: Part Three just dropped and it somehow raises even more questions about the film, despite giving us new glimpses of what to expect this December. Our full breakdown will be released on all podcast feeds this weekend, but for now, here are our messy immediate reactions. Read our instant reactions, for free: https://www.patreon.com/GomJabbar/posts/excited-and-our-163292425 SUPPORT THE SHOW ",
-          "pubDate": "2026-07-09T01:03:00.000Z",
-          "duration": 109,
-          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/p.podderapp.com/8460032257/chrt.fm/track/4753BD/traffic.megaphone.fm/LOREP9423268124.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/06a48c82-7b32-11f1-8202-cfd9a764873b/image/0474ac710b9c9f28db90497287ba9991.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/06a48c82-7b32-11f1-8202-cfd9a764873b"
         }
       ]
     },
@@ -164734,6 +164734,18 @@
       "description": "Gary Neville and guests on the Premier League, Champions League and football’s big stories.",
       "episodes": [
         {
+          "id": "art-1de9d47d1d53",
+          "showId": "overlap-daily",
+          "showName": "Overlap Daily",
+          "title": "Big Dunc Meets Scott Brown, Muñoz Up Top & Is the Carabao Cup Disrespected?",
+          "description": "Welcome to Overlap Daily brought to you by our title partner, Sky Bet. Join Scott Brown, Duncan Ferguson and Mark Crossley for today’s episode of Overlap Daily! The team reviews the Carabao Cup action, as Manchester City beat Bradford 5–0, Crystal Palace edged past Sunderland 1–0, and Liverpool overcame Bournemouth 4–2, with Trey Nyoni particularly impressive. Celtic legend Scott Brown joins the show, making 620 appe",
+          "pubDate": "2026-12-17T16:00:00.000Z",
+          "duration": 3892,
+          "audioUrl": "https://sphinx.acast.com/p/acast/s/the-overlap-with-gary-neville/e/6b23f64d91d0d1eb78ef7bd5/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/61b9f5db1a8cbe14893cee14/1791393483217-dbe9a8d3-0631-4099-89ac-1616aff38329.jpeg",
+          "link": "https://youtu.be/LWVZTLl4GPM"
+        },
+        {
           "id": "art-ce865958c3e1",
           "showId": "overlap-daily",
           "showName": "Overlap Daily",
@@ -165152,18 +165164,6 @@
           "audioUrl": "https://sphinx.acast.com/p/acast/s/the-overlap-with-gary-neville/e/6ae367c9fae00255abc1e6f3/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/61b9f5db1a8cbe14893cee14/1791393483217-dbe9a8d3-0631-4099-89ac-1616aff38329.jpeg",
           "link": "https://youtu.be/BjeQaV2Gjig"
-        },
-        {
-          "id": "art-ce95f9cc142b",
-          "showId": "overlap-daily",
-          "showName": "Overlap Daily",
-          "title": "Max Dowman's Red, Arteta's Mistake & Goldbridge & Harry Redknapp on United's Issues",
-          "description": "Welcome to Overlap Daily, brought to you by our title partners, Sky Vegas. Join Jamie Redknapp, Tim Sherwood, Harry Redknapp & Mark Goldbridge as they take a look at Arsenal’s shock defeat to Fleetwood Town last night, as well as discussing Max Dowman’s sending off. Also, Mark is interrupted as news about Michael Carrick breaks, so he and the lads give their immediate reactions. And of course, there’s brilliant stori",
-          "pubDate": "2026-10-28T16:00:00.000Z",
-          "duration": 3452,
-          "audioUrl": "https://sphinx.acast.com/p/acast/s/the-overlap-with-gary-neville/e/6ae213f85e2e890e70fbb4aa/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/61b9f5db1a8cbe14893cee14/1791393483217-dbe9a8d3-0631-4099-89ac-1616aff38329.jpeg",
-          "link": "https://youtu.be/8UD315k6T2c"
         }
       ]
     },
@@ -193711,6 +193711,18 @@
       "description": "A narrative history of Malaysia from early trade routes and colonial rule to independence and modern nationhood.",
       "episodes": [
         {
+          "id": "art-b8ba4a144a27",
+          "showId": "story-of-malaysia",
+          "showName": "The Story of Malaysia",
+          "title": "The Great Fire of Penang: A Colonial City Rebuilt",
+          "description": "On February 13, 1881, a single spark in George Town ignited a fire that consumed half the colonial capital of Penang. This episode explores how the disaster exposed the fragility of British rule and forced a radical shift in urban planning, architecture, and social hierarchy. We examine the role of Captain Charles Freer, whose emergency response saved lives but highlighted the inadequacies of local infrastructure, an",
+          "pubDate": "2026-12-17T15:01:17.000Z",
+          "duration": 536,
+          "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0326.mp3",
+          "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
+          "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0326"
+        },
+        {
           "id": "art-ea9dd044337c",
           "showId": "story-of-malaysia",
           "showName": "The Story of Malaysia",
@@ -194129,18 +194141,6 @@
           "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0291.mp3",
           "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
           "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0291"
-        },
-        {
-          "id": "art-2c3738c33abd",
-          "showId": "story-of-malaysia",
-          "showName": "The Story of Malaysia",
-          "title": "The Great Singapore Seizure: How Malaysia Lost a Port",
-          "description": "In this episode, we explore the geopolitical earthquake that occurred on February 15, 1942, when British forces surrendered to the Imperial Japanese Army in Singapore. For decades, the fall of Singapore was viewed as an inevitable collapse of colonial power, but recent historical analysis suggests it was a far more complex failure of military doctrine and leadership. We examine the decisions of Lieutenant-General Art",
-          "pubDate": "2026-11-11T15:59:42.000Z",
-          "duration": 540,
-          "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0290.mp3",
-          "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
-          "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0290"
         }
       ]
     },
@@ -206415,6 +206415,18 @@
       "description": "How metabolism, calories and cellular energy affect hunger, fatigue and body composition.",
       "episodes": [
         {
+          "id": "art-6bbb4f1ebf6d",
+          "showId": "energy-balance-podcast",
+          "showName": "The Energy Balance Podcast",
+          "title": "BV #39: The Problem With Your ‘Healthy’ Bread",
+          "description": "Free Energy Balance Food Guide: https://jayfeldmanwellness.com/guide The Nutrition Blueprint: https://mikefave.com/the-nutrition-blueprint/ Theresa's Instagram: https://www.instagram.com/theresapiela Timestamps: 0:00 – intro 2:15 – is freshly milled bread good for your microbiome and mitochondria? 7:03 – is the gluten in freshly milled bread harmful? 11:33 – Sue Beckers claims that freshly milled bread will change yo",
+          "pubDate": "2026-12-17T14:05:50.000Z",
+          "duration": 4514,
+          "audioUrl": "https://mcdn.podbean.com/mf/web/etwfr6runj78qmcb/BV39_Audio9vhjr.mp3",
+          "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3934450/BV_Thumbnail_YouTube_3_6w7so.png",
+          "link": "https://energybalance.podbean.com/e/bv-39-the-problem-with-your-healthy-bread/"
+        },
+        {
           "id": "art-5323d32c96e0",
           "showId": "energy-balance-podcast",
           "showName": "The Energy Balance Podcast",
@@ -206833,18 +206845,6 @@
           "audioUrl": "https://mcdn.podbean.com/mf/web/h69g35frur38xj9p/BV20_Audio9tedm.mp3",
           "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3934450/BV_Thumbnail_YouTube_3_6w7so.png",
           "link": "https://energybalance.podbean.com/e/bv-20-hubermans-sleep-fix-fail-resolving-nighttime-wake-ups-meeting-nutrient-needs/"
-        },
-        {
-          "id": "art-abfa6704294d",
-          "showId": "energy-balance-podcast",
-          "showName": "The Energy Balance Podcast",
-          "title": "BV #19: Ray Peat Was Wrong About Biochemistry, Redox, and Structured Water?",
-          "description": "In this episode we discuss: Whether Dr Ray Peat had it all wrong Potential reasons why someone may be bloating from carbs How to add carbs back in following restrictive diet Free Energy Balance Food Guide: https://jayfeldmanwellness.com/guide The Nutrition Blueprint: https://mikefave.com/the-nutrition-blueprint/ Theresa's Instagram: https://www.instagram.com/livingrootswellness/ Timestamps: 0:00 – intro 0:32 – Justin",
-          "pubDate": "2025-09-24T11:51:54.000Z",
-          "duration": 3705,
-          "audioUrl": "https://mcdn.podbean.com/mf/web/vdrdnku7bescxvh9/BV19_Audioad5sb.mp3",
-          "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3934450/BV_Thumbnail_YouTube_3_6w7so.png",
-          "link": "https://energybalance.podbean.com/e/bv-19-ray-peat-was-wrong-about-biochemistry-redox-and-structured-water/"
         }
       ]
     },
@@ -214515,7 +214515,7 @@
           "pubDate": "2026-12-15T20:00:00.000Z",
           "duration": 2458,
           "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/2de97928-5970-4b74-8813-c6d07baf7385/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=2de97928-5970-4b74-8813-c6d07baf7385&feed=EmVW7VGp",
-          "imageUrl": "https://image.simplecastcdn.com/images/9178a653-4485-47c1-b772-654e4de92766/b887b67b-132f-44a8-bf17-446e6de5a1a2/3000x3000/terrestrialsthedarknessnotext.png?aid=rss_feed",
+          "imageUrl": "https://image.simplecastcdn.com/images/9178a653-4485-47c1-b772-654e4de92766/b75f15fe-c69d-4382-939a-29856ecad0ba/3000x3000/terrestrialsthedarknessnotext.png?aid=rss_feed",
           "link": "https://www.radiolab.org/"
         },
         {
