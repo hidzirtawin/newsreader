@@ -10540,11 +10540,28 @@ function setAudioSource(src) {
 }
 
 function saveLastStation(station) {
-  try { safeSet(LAST_STATION_KEY, JSON.stringify(station)); } catch { /* optional */ }
+  try { safeSet(LAST_STATION_KEY, JSON.stringify({ ...station, at: Date.now() })); } catch { /* optional */ }
+}
+
+function readSavedStation() {
+  try { return JSON.parse(safeGet(LAST_STATION_KEY) || 'null'); } catch { return null; }
+}
+
+/* Last-played wins: whichever of podcast/radio was played most recently is
+ * what the dock restores on open. Podcast progress carries updatedAt;
+ * the saved station now carries `at` (legacy saves without it lose ties). */
+function lastPlaybackChoice() {
+  const latest = latestPodcastProgress();
+  const podcastAt = latest ? Number(latest[1]?.updatedAt) || 0 : 0;
+  const saved = readSavedStation();
+  const stationAt = saved?.stream && saved?.id ? Number(saved.at) || 0 : 0;
+  if (stationAt > podcastAt) return 'radio';
+  if (podcastAt > 0) return 'podcast';
+  return stationAt > 0 || saved?.stream ? 'radio' : null;
 }
 
 function restoreLastStation() {
-  if (state.player.type) return; // a saved podcast session owns playback
+  if (state.player.type) return; // the other restore already claimed playback
   let saved = null;
   try { saved = JSON.parse(safeGet(LAST_STATION_KEY) || 'null'); } catch { /* corrupt */ }
   if (!saved?.stream || !saved?.id) return;
@@ -10931,6 +10948,7 @@ function latestPodcastProgress() {
 }
 
 function restorePodcastSession() {
+  if (state.player.type) return; // the other restore already claimed playback
   const latest = latestPodcastProgress();
   if (!latest) return;
   const [episodeId, entry] = latest;
@@ -14143,8 +14161,9 @@ function boot() {
   els.dockVolume.value = String(Number.isFinite(savedVolume) && savedVolume > 0 ? savedVolume : 0.8);
   els.audioPlayer.volume = Number(els.dockVolume.value);
 
-  restorePodcastSession();
-  restoreLastStation();
+  const lastChoice = lastPlaybackChoice();
+  if (lastChoice === 'radio') restoreLastStation();
+  else if (lastChoice === 'podcast') restorePodcastSession();
   wireFaviconFallback();
 
   loadCustomPodcasts();

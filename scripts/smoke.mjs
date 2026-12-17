@@ -266,6 +266,10 @@ async function browserChecks() {
         return img ? img.getAttribute('src') || '' : '';
       });
       assert.ok(logoSrc.includes('kroq.com') || logoSrc.includes('favicons'), `station logo missing in drive mode: ${logoSrc}`);
+      const stationStamp = await page.evaluate(() => {
+        try { return Number(JSON.parse(localStorage.getItem('newsreader_last_station_v1') || 'null')?.at) || 0; } catch { return 0; }
+      });
+      assert.ok(stationStamp > 0, 'last station has no timestamp (last-played restore would lose to podcasts)');
       await page.keyboard.press('Escape');
       assert.ok(await page.evaluate(() => document.getElementById('driveOverlay').hidden), 'overlay did not close');
       await page.click('#dockSleepBtn');
