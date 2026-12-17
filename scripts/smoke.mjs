@@ -286,6 +286,27 @@ async function browserChecks() {
       return 'big controls + voice ready';
     });
 
+    await check('magazine rack', async () => {
+      await page.evaluate(() => document.querySelector('[data-nav-category="culture"]')?.click());
+      await page.waitForTimeout(500);
+      await page.evaluate(() => document.querySelector('[data-topic="magazine"]')?.click());
+      await page.waitForSelector('.mag-card', { timeout: 30_000 });
+      const groups = await page.locator('.mag-card').count();
+      assert.ok(groups >= 8, `only ${groups} magazine titles`);
+      await page.click('[data-mag-open]');
+      await page.waitForSelector('#readerBody', { timeout: 20_000 });
+      let len = 0;
+      for (let i = 0; i < 20 && len <= 150; i++) {
+        await page.waitForTimeout(1000);
+        len = await page.evaluate(() => document.getElementById('readerBody')?.innerText.trim().length || 0);
+      }
+      assert.ok(len > 150, `magazine reader too thin: ${len} chars`);
+      await page.click('#readerCloseBtn');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return `${groups} titles`;
+    });
+
     await check('lessons desk', async () => {
       await page.click('[data-quick-topic="lessons"]');
       await page.waitForSelector('.lesson-card', { timeout: 20_000 });

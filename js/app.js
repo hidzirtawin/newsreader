@@ -430,6 +430,7 @@ const state = {
   lessonCollection: '',
   lessonTopics: [],
   lessonTopic: '',
+  magazineArticles: [],
   deepstashVideos: [],
   deepstashVideosLoading: false,
   sisterVideos: {},
@@ -6933,6 +6934,11 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
     renderLiveTvView();
     return;
   }
+  if (topic.id === 'magazine') {
+    state.listenMode = '';
+    renderMagazineRack(topic, { token, forceLive });
+    return;
+  }
   if (topic.type === 'radio') {
     state.listenMode = 'radio';
     renderRadioView();
@@ -9978,6 +9984,80 @@ function sisterAppsMarkup() {
   </details>`;
 }
 
+/* Magazine rack: the Magazines desk groups the latest stories by title —
+ * one card per publication with its newest headlines, tap to read.
+ * (Paywalled titles stay briefs-only per their reading rules.) */
+async function renderMagazineRack(topic, { token = state.fetchToken, forceLive = false } = {}) {
+  if (els.marketPanel) els.marketPanel.hidden = true;
+  state.listenMode = '';
+  hideFeedStates();
+  setRefreshSpinning(false);
+  els.feedList.hidden = false;
+  els.feedSourcesDetails.hidden = true;
+  els.feedUpdateStatus.hidden = true;
+  els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+    <span class="listen-hero-kicker">Magazines</span>
+    <h2>MAGAZINES</h2>
+    <div class="listen-empty">Loading the magazine rack…</div>
+  </div></div>`;
+
+  let articles = [];
+  let updatedAt = '';
+  if (!forceLive) {
+    const snapshot = await getSnapshotForTopic(topic).catch(() => null);
+    if (token !== state.fetchToken) return;
+    articles = snapshot?.articles || [];
+    updatedAt = snapshot?.updatedAt || '';
+  }
+  if (!articles.length) {
+    await refreshTopic(topic, { token, background: false });
+    if (token !== state.fetchToken) return;
+    articles = state.articles || [];
+  }
+  state.magazineArticles = articles;
+  if (!articles.length) {
+    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Magazines</span><h2>MAGAZINES</h2>
+      <div class="listen-empty">No magazine stories right now.<br><button type="button" class="form-btn" data-mag-refresh style="margin-top:10px;">Try again</button></div>
+    </div></div>`;
+    return;
+  }
+  const groups = new Map();
+  for (const article of articles) {
+    const key = article.source || article.domain || 'Magazines';
+    if (!groups.has(key)) groups.set(key, { name: key, domain: article.domain || '', articles: [] });
+    groups.get(key).articles.push(article);
+  }
+  const sorted = [...groups.values()].sort(
+    (a, b) => b.articles.length - a.articles.length || a.name.localeCompare(b.name),
+  );
+  const cards = sorted.map((group) => `
+    <section class="mag-card">
+      <header class="mag-card-head">
+        ${faviconMarkup({ domain: group.domain, source: group.name })}
+        <h3>${esc(group.name)}</h3>
+        <span class="count-badge">${group.articles.length}</span>
+      </header>
+      <div class="mag-headlines">
+        ${group.articles.slice(0, 5).map((article) => `
+        <button type="button" class="mag-headline" data-mag-open="${esc(article.id)}">
+          <span class="mag-headline-title">${esc(article.title)}</span>
+          <span class="mag-headline-meta">${esc([article.section, formatRelativeTime(article.pubDate)].filter(Boolean).join(' · '))}</span>
+        </button>`).join('')}
+      </div>
+    </section>`).join('');
+  els.feedList.innerHTML = `<div class="listen-view">
+    <div class="listen-hero podcast-hero">
+      <span class="listen-hero-kicker">Magazines · Latest issues</span>
+      <h2>MAGAZINES</h2>
+      <p>The rack — latest stories grouped by title. Tap any headline to read it${updatedAt ? ` · updated ${formatRelativeTime(updatedAt)}` : ''}.</p>
+      <div class="podcast-actions-row"><button type="button" class="form-btn" data-mag-refresh>↻ Refresh rack</button></div>
+    </div>
+    <div class="mag-grid">${cards}</div>
+  </div>`;
+  setStatus(`Magazines · ${sorted.length} titles · ${articles.length} stories`);
+}
+
 function renderLessonsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'lessons';
@@ -11987,6 +12067,16 @@ els.feedList.addEventListener('click', (event) => {
       chip.setAttribute('aria-pressed', String(active));
     });
     applyLessonFilter();
+    return;
+  }
+  if (event.target.closest('[data-mag-refresh]')) {
+    loadTopic('magazine', { forceLive: true });
+    return;
+  }
+  const magOpen = event.target.closest('[data-mag-open]');
+  if (magOpen) {
+    const article = (state.magazineArticles || []).find((item) => item.id === magOpen.dataset.magOpen);
+    if (article) openArticle(article);
     return;
   }
   const lessonEl = event.target.closest('[data-lesson-open]');
