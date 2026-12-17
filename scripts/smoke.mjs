@@ -261,7 +261,19 @@ async function browserChecks() {
       const moby = await page.locator('[data-station-id="er-moby"]').count();
       const daftPunk = await page.locator('[data-station-id="er-daftpunk"]').count();
       assert.ok(moby === 1 && daftPunk === 1, 'electronic/80s artist radio missing');
-      assert.ok(cards >= 630, `only ${cards} stations after electronic/80s packs`);
+      const hot100 = await page.locator('[data-station-id="radio-hot-100"]').count();
+      const nrjHits = await page.locator('[data-station-id="nrj-hits"]').count();
+      assert.ok(hot100 === 1 && nrjHits === 1, 'top hits stations missing');
+      const artistSection = await page.evaluate(() => {
+        const section = [...document.querySelectorAll('.listen-region')]
+          .find((el) => el.querySelector('.listen-section-title')?.textContent?.trim() === 'Artist Radio');
+        return section ? section.querySelectorAll('.station-card').length : 0;
+      });
+      assert.ok(artistSection >= 200, `artist radio not grouped (${artistSection} in one section)`);
+      const lebanon = await page.locator('[data-station-id="lb-liban-libre"]').count();
+      const thai = await page.locator('[data-station-id="th-cool-fahrenheit"]').count();
+      assert.ok(lebanon === 1 && thai === 1, 'Middle East / Thai pop stations missing');
+      assert.ok(cards >= 685, `only ${cards} stations after MENA/SEA packs`);
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();

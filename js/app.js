@@ -7609,7 +7609,27 @@ function renderRadioView() {
   els.feedSourcesDetails.hidden = true;
   els.feedUpdateStatus.hidden = true;
 
-  const regions = [...new Set(RADIO_STATIONS.map((station) => station.region))];
+  // Region order: countries and news desks first, themes next, and the big
+  // artist-radio block last so it reads as one section.
+  const REGION_ORDER = [
+    'Malaysia', 'Singapore', 'Indonesia', 'Indonesia · Bali', 'Thailand', 'China', 'Vietnam', 'Philippines',
+    'Taiwan', 'Hong Kong', 'Myanmar', 'Cambodia', 'Laos', 'Brunei', 'Japan · Korea',
+    'United Kingdom', 'United States', 'Canada', 'Australia', 'France', 'Brazil', 'Spain', 'Greece', 'Bulgaria',
+    'Romania', 'Lithuania', 'Middle East', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Israel',
+    'Saudi Arabia', 'Qatar', 'United Arab Emirates', 'Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Jamaica',
+    'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'J-Pop & K-Pop',
+    'Dance & Trance', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
+  ];
+  const ARTIST_REGION = 'Artist Radio';
+  const artistRank = REGION_ORDER.length;
+  const regionRank = (name) => {
+    if (name === ARTIST_REGION) return artistRank;
+    const index = REGION_ORDER.indexOf(name);
+    // Unlisted regions slot in just before the artist block.
+    return index === -1 ? artistRank - 0.5 : index;
+  };
+  const regions = [...new Set(RADIO_STATIONS.map((station) => station.region))]
+    .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
   const favoriteIds = readFavoriteStationIds();
   const favoriteStations = RADIO_STATIONS.filter((station) => favoriteIds.has(station.id));
   const stationCard = (station) => {
@@ -7633,6 +7653,7 @@ function renderRadioView() {
       <div class="listen-section-head">
         <h3 class="listen-section-title">${esc(title)}</h3>
         <span class="listen-section-line" aria-hidden="true"></span>
+        <span class="count-badge">${stations.length}</span>
       </div>
       <div class="station-grid">${stations.map(stationCard).join('')}</div>
     </section>`;
