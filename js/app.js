@@ -10015,6 +10015,16 @@ async function renderMagazineRack(topic, { token = state.fetchToken, forceLive =
     articles = state.articles || [];
   }
   state.magazineArticles = articles;
+  // Readable titles first: brief-only (paywalled/blocked) publishers stay in
+  // the rack but at the back, so a tap always lands on a real article.
+  const hostOf = (item) => {
+    try { return new URL(item.url || '').hostname.replace(/^www\./, ''); } catch { return ''; }
+  };
+  const isBrief = (item) => {
+    const host = hostOf(item);
+    return BRIEF_ONLY_DOMAINS.some((entry) => host === entry || host.endsWith(`.${entry}`));
+  };
+  articles = [...articles].sort((a, b) => Number(isBrief(a)) - Number(isBrief(b)));
   if (!articles.length) {
     els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
       <span class="listen-hero-kicker">Magazines</span><h2>MAGAZINES</h2>

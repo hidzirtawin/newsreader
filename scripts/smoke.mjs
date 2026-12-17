@@ -258,6 +258,10 @@ async function browserChecks() {
       const cream = await page.locator('[data-station-id="er-cream"]').count();
       assert.ok(neilYoung === 1 && cream === 1, 'classic rock generation stations missing');
       assert.ok(cards >= 615, `only ${cards} stations after classic-rock generation`);
+      const moby = await page.locator('[data-station-id="er-moby"]').count();
+      const daftPunk = await page.locator('[data-station-id="er-daftpunk"]').count();
+      assert.ok(moby === 1 && daftPunk === 1, 'electronic/80s artist radio missing');
+      assert.ok(cards >= 630, `only ${cards} stations after electronic/80s packs`);
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
@@ -335,15 +339,29 @@ async function browserChecks() {
       await page.waitForSelector('.mag-card', { timeout: 30_000 });
       const groups = await page.locator('.mag-card').count();
       assert.ok(groups >= 8, `only ${groups} magazine titles`);
-      await page.click('[data-mag-open]');
-      await page.waitForSelector('#readerBody', { timeout: 20_000 });
+      // Try a few headlines: a single blocked/short article must not fail the
+      // whole suite (and must always leave the reader closed).
       let len = 0;
-      for (let i = 0; i < 20 && len <= 150; i++) {
-        await page.waitForTimeout(1000);
-        len = await page.evaluate(() => document.getElementById('readerBody')?.innerText.trim().length || 0);
+      for (let attempt = 0; attempt < 3 && len <= 150; attempt += 1) {
+        const opened = await page.evaluate((index) => {
+          const heads = [...document.querySelectorAll('[data-mag-open]')].filter((el) => el.offsetParent !== null);
+          const target = heads[index] || heads[0];
+          if (!target) return false;
+          target.scrollIntoView({ block: 'center' });
+          target.click();
+          return true;
+        }, attempt);
+        if (!opened) break;
+        await page.waitForSelector('#readerBody', { timeout: 20_000 }).catch(() => {});
+        for (let i = 0; i < 20 && len <= 150; i++) {
+          await page.waitForTimeout(1000);
+          len = await page.evaluate(() => document.getElementById('readerBody')?.innerText.trim().length || 0);
+        }
+        await page.click('#readerCloseBtn').catch(() => {});
+        await page.waitForTimeout(600);
       }
       assert.ok(len > 150, `magazine reader too thin: ${len} chars`);
-      await page.click('#readerCloseBtn');
+      await page.click('#readerCloseBtn').catch(() => {});
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
       return `${groups} titles`;
