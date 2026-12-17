@@ -229,6 +229,14 @@ async function browserChecks() {
       const carp = await page.locator('[data-station-id="er-carpenters"]').count();
       assert.ok(queen === 1 && carp === 1, 'classic artist radio missing');
       assert.ok(cards >= 450, `only ${cards} stations after classic artist packs`);
+      const eminem = await page.locator('[data-station-id="er-eminem"]').count();
+      const snoop = await page.locator('[data-station-id="snoop-dogg"]').count();
+      assert.ok(eminem === 1 && snoop === 1, 'new pop/hip-hop artist radio missing');
+      assert.ok(cards >= 495, `only ${cards} stations after new pop packs`);
+      const ramones = await page.locator('[data-station-id="er-ramones"]').count();
+      const love = await page.locator('[data-station-id="heart181"]').count();
+      assert.ok(ramones === 1 && love === 1, 'Ramones/love songs radio missing');
+      assert.ok(cards >= 500, `only ${cards} stations after Ramones/love packs`);
       await page.fill('[data-radio-search]', 'bbc london');
       await page.waitForTimeout(500);
       const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
