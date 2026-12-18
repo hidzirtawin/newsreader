@@ -6855,6 +6855,43 @@ body.has-audio-dock .reader-service-frame {
 
 .add-shows-content { max-width: 620px; }
 
+/* After Dark lock */
+.after-dark-content {
+  max-width: 420px;
+}
+
+.after-dark-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.after-dark-status {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+.after-dark-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.after-dark-actions .form-btn-ghost {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.podcast-lock-btn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
 .add-shows-header-actions {
   display: flex;
   align-items: center;

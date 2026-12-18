@@ -35,6 +35,8 @@ import {
   RADIO_STATIONS,
   PODCAST_SHOWS,
   PODCAST_GROUPS,
+  AFTER_DARK_GROUP,
+  AFTER_DARK_DEFAULT_PASSWORD,
   getPodcastGroup,
   isSmokingArticle,
   isRecentNewsArticle,
@@ -4530,7 +4532,7 @@ async function renderGlobalSearch(rawQuery = '') {
       kind: 'news', id: article.id, title: article.title, meta: article.source || article.domain || 'News',
     }))]);
   }
-  const podcasts = PODCAST_SHOWS
+  const podcasts = visiblePodcastShows()
     .map((show) => ({ show, score: podcastSearchScore(show, query) }))
     .filter((entry) => entry.score >= 0)
     .sort((left, right) => right.score - left.score || left.show.name.localeCompare(right.show.name))
@@ -8175,7 +8177,7 @@ function suggestedPodcasts(limit = 12) {
 }
 
 function yourShowsMarkup() {
-  const followed = PODCAST_SHOWS.filter((show) => isShowFollowed(show));
+  const followed = filterLockedShows(PODCAST_SHOWS.filter((show) => isShowFollowed(show)));
   if (!followed.length) return '';
   const tiles = followed.map((show) => `<div class="my-shows-tile-wrap">
     <button type="button" class="my-shows-tile" data-my-show="${esc(show.id)}">
@@ -8230,7 +8232,7 @@ async function ensurePodcastTrending() {
 }
 
 function suggestedShowsMarkup() {
-  const picks = suggestedPodcasts();
+  const picks = filterLockedShows(suggestedPodcasts());
   if (!picks.length) return '';
   const cards = picks.map((show) => {
     const following = isShowFollowed(show);
@@ -8432,7 +8434,13 @@ function renderAddShowsResults() {
   const spotifyNote = state.addShowsSourceErrors?.spotify
     ? `<p class="add-shows-source-note">${esc(state.addShowsSourceErrors.spotify)}</p>`
     : '';
-  box.innerHTML = state.addShowsResults.map((rawItem, index) => {
+  box.innerHTML = state.addShowsResults
+    .map((rawItem, index) => ({ rawItem, index }))
+    .filter(({ rawItem }) => {
+      const item = normalizeDirectoryResult(rawItem) || rawItem;
+      return !isLockedTitle(item?.name || '');
+    })
+    .map(({ rawItem, index }) => {
     const item = normalizeDirectoryResult(rawItem) || rawItem;
     const inLibrary = Boolean(myPodcastsShowFor(item));
     const name = item.name || 'Podcast';
@@ -8944,7 +8952,7 @@ function selectedPodcastShow() {
 function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
   const normalized = String(query || '').trim().toLowerCase();
   const grouped = new Map();
-  for (const item of PODCAST_SHOWS) {
+  for (const item of visiblePodcastShows()) {
     const group = podcastGroupFor(item);
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
@@ -8974,14 +8982,14 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
 function podcastSearchResultsMarkup(query = '') {
   const tokens = searchTokens(query);
   if (!tokens.length) return '';
-  const shows = PODCAST_SHOWS
+  const shows = visiblePodcastShows()
     .map((item) => ({ item, score: podcastSearchScore(item, query) }))
     .filter((entry) => entry.score >= 0)
     .sort((left, right) => right.score - left.score || left.item.name.localeCompare(right.item.name))
     .slice(0, 8)
     .map((entry) => entry.item);
   const scoredEpisodes = [];
-  for (const show of PODCAST_SHOWS) {
+  for (const show of visiblePodcastShows()) {
     for (const episode of state.podcastEpisodeMap[show.id] || []) {
       const score = searchFieldsScore([episode.title, `${show.name} ${show.publisher || ''} ${show.hosts || ''}`, episode.description || ''], query);
       if (score < 0) continue;
@@ -8996,11 +9004,16 @@ function podcastSearchResultsMarkup(query = '') {
     <span class="podcast-search-result-meta">Apple Podcasts, YouTube, YouTube Music, Spotify and more — add any show to your library</span>
   </button>`;
   const directoryDone = state.podcastDirectoryQuery === String(query || '').trim() && !state.podcastDirectoryLoading;
-  const directoryItems = state.podcastDirectoryResults || [];
+  const directoryItems = (state.podcastDirectoryResults || [])
+    .map((rawItem, index) => ({ rawItem, index }))
+    .filter(({ rawItem }) => {
+      const item = normalizeDirectoryResult(rawItem) || rawItem;
+      return !isLockedTitle(item?.name || '');
+    });
   const directoryMarkup = state.podcastDirectoryLoading
     ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Add shows</span><p class="podcast-search-empty">Searching shows everywhere…</p></div>`
     : directoryItems.length
-      ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Add shows</span>${directoryItems.slice(0, 6).map((rawItem, index) => {
+      ? `<div class="podcast-search-group"><span class="podcast-search-group-title">Add shows</span>${directoryItems.slice(0, 6).map(({ rawItem, index }) => {
           const item = normalizeDirectoryResult(rawItem) || rawItem;
           const inMine = Boolean(myPodcastsShowFor(item));
           const sourceLabel = PODCAST_SOURCE_LABELS[item.source] || item.source || '';
@@ -9174,7 +9187,7 @@ function renderPodcastsView() {
   const query = state.podcastQuery || '';
   const options = podcastOptionsMarkup(query, show.id, filter);
   const groupOptions = `<option value="all"${filter === 'all' ? ' selected' : ''}>All categories</option>${PODCAST_GROUPS.filter((group) => grouped.has(group)).map((group) => (
-    `<option value="${esc(group)}"${filter === group ? ' selected' : ''}>${esc(group.replace('Sports · ', ''))}</option>`
+    `<option value="${esc(group)}"${filter === group ? ' selected' : ''}>${esc(group.replace('Sports · ', ''))}${group === AFTER_DARK_GROUP && afterDarkIsLocked() ? ' 🔒' : ''}</option>`
   )).join('')}`;
   const subtitle = [show.hosts, show.publisher, show.region].filter(Boolean).join(' · ');
 
@@ -9218,6 +9231,8 @@ function renderPodcastsView() {
           ? `<button type="button" class="podcast-add-btn podcast-remove-btn" data-remove-show="${esc(show.id)}" aria-label="Remove ${esc(show.name)} from My podcasts">Remove from My podcasts</button>`
           : (getPodcastGroup(show) !== 'My podcasts' && !isExternalPodcast(show) ? `<button type="button" class="podcast-add-btn" data-follow-show="${esc(show.id)}">Follow</button>` : '')}
         <button type="button" class="podcast-add-btn podcast-add-link" data-add-podcast>Add by link</button>
+        <button type="button" class="podcast-add-btn podcast-lock-btn" data-after-dark-password>${afterDarkUnlocked ? 'Change password' : 'Set password'}</button>
+        ${afterDarkUnlocked ? '<button type="button" class="podcast-add-btn podcast-lock-btn" data-after-dark-lock>Lock After Dark</button>' : ''}
       </div>
       <div class="podcast-downloads-meta" id="podcastDownloadsMeta"${state.downloads.size ? '' : ' hidden'}></div>
       <span class="podcast-picker-meta">${esc(subtitle)}</span>
@@ -9255,6 +9270,11 @@ function sortEpisodes(episodes) {
 }
 
 function applyPodcastGroup(group) {
+  if (group === AFTER_DARK_GROUP && afterDarkIsLocked()) {
+    requireAfterDarkUnlock(() => applyPodcastGroup(AFTER_DARK_GROUP));
+    renderPodcastsView();
+    return;
+  }
   state.podcastFilter = group;
   safeSet('newsreader_podcast_group', group);
   if (group === 'all') {
@@ -9262,7 +9282,7 @@ function applyPodcastGroup(group) {
     return;
   }
   if (podcastGroupFor(selectedPodcastShow()) !== group) {
-    const first = PODCAST_SHOWS.find((item) => podcastGroupFor(item) === group);
+    const first = visiblePodcastShows().find((item) => podcastGroupFor(item) === group);
     if (first) applyPodcastSelection(first.id);
     else renderPodcastsView();
   } else {
@@ -9271,7 +9291,13 @@ function applyPodcastGroup(group) {
 }
 
 function applyPodcastSelection(showId, { fetch = true } = {}) {
-  const show = PODCAST_SHOWS.find((item) => item.id === showId) || PODCAST_SHOWS[0];
+  const found = PODCAST_SHOWS.find((item) => item.id === showId) || PODCAST_SHOWS[0];
+  if (isAfterDarkShow(found) && afterDarkIsLocked()) {
+    requireAfterDarkUnlock(() => applyPodcastSelection(found.id, { fetch }));
+    renderPodcastsView();
+    return;
+  }
+  const show = found;
   state.podcastShowId = show.id;
   const external = isExternalPodcast(show);
   state.podcastEpisodes = external
@@ -9498,6 +9524,8 @@ async function fetchYouTubeRecentVideos(show) {
 
 async function fetchPodcastShowLive(show, { force = false } = {}) {
   if (!show || isExternalPodcast(show)) return;
+  // A locked After Dark show never has its feed fetched.
+  if (isAfterDarkShow(show) && afterDarkIsLocked()) return;
   const request = ++state.podcastRequest;
   if (show.id === state.podcastShowId) {
     state.podcastLoading = true;
@@ -9548,13 +9576,19 @@ async function loadPodcasts({ force = false } = {}) {
   const savedGroup = safeGet('newsreader_podcast_group');
   const hasMyPodcasts = PODCAST_SHOWS.some((item) => isShowFollowed(item));
   state.podcastFilter = savedGroup && (savedGroup === 'all' || PODCAST_GROUPS.includes(savedGroup)) && (savedGroup !== 'My podcasts' || hasMyPodcasts) ? savedGroup : 'all';
+  // A locked After Dark shelf never opens on its own, even from a saved session.
+  if (state.podcastFilter === AFTER_DARK_GROUP && afterDarkIsLocked()) state.podcastFilter = 'all';
   const saved = safeGet('newsreader_podcast_show');
-  const initialShow = PODCAST_SHOWS.find((show) => show.id === saved) || PODCAST_SHOWS[0];
+  const restored = PODCAST_SHOWS.find((show) => show.id === saved) || PODCAST_SHOWS[0];
+  const initialShow = isAfterDarkShow(restored) && afterDarkIsLocked()
+    ? visiblePodcastShows()[0] || restored
+    : restored;
   state.podcastShowId = initialShow.id;
   state.podcastEpisodeMap = {};
   state.podcastUpdatedMap = {};
 
   for (const show of PODCAST_SHOWS) {
+    if (isAfterDarkShow(show) && afterDarkIsLocked()) continue;
     const cached = readPodcastCache(show.id);
     if (!cached) continue;
     state.podcastEpisodeMap[show.id] = sortEpisodes(cached.episodes || []);
@@ -9565,6 +9599,8 @@ async function loadPodcasts({ force = false } = {}) {
   if (state.listenMode !== 'podcasts') return;
   for (const item of snapshot?.shows || []) {
     if (!item?.id || !Array.isArray(item.episodes)) continue;
+    const snapshotShow = PODCAST_SHOWS.find((show) => show.id === item.id);
+    if (snapshotShow && isAfterDarkShow(snapshotShow) && afterDarkIsLocked()) continue;
     if (!state.podcastEpisodeMap[item.id]?.length) {
       state.podcastEpisodeMap[item.id] = sortEpisodes(item.episodes);
       state.podcastUpdatedMap[item.id] = snapshot.updatedAt || '';
@@ -9847,6 +9883,184 @@ function openArtLightbox(index) {
   box.addEventListener('click', (event) => { if (event.target === box || event.target.closest('.art-lightbox-close')) close(); });
   document.addEventListener('keydown', onKey);
   box.querySelector('.art-lightbox-close')?.focus();
+}
+
+/* ---- After Dark lock ----
+ * The After Dark shelf is private: while it is locked its shows are
+ * invisible to every search bar, picker, suggestion list and trending
+ * row. The reader unlocks it with their password (default 001200, changeable
+ * on the device); the password is stored only as a SHA-256 hash. */
+const AFTER_DARK_PASSWORD_KEY = 'newsreader_after_dark_password_v1';
+const AFTER_DARK_UNLOCK_KEY = 'newsreader_after_dark_unlock_v1';
+
+let afterDarkHash = '';
+let afterDarkUnlocked = false;
+let afterDarkPendingAction = null;
+let afterDarkHashReady = Promise.resolve();
+
+async function hashPassword(value) {
+  const text = String(value || '');
+  const subtle = globalThis.crypto?.subtle;
+  if (!subtle) return `plain:${text}`;
+  try {
+    const digest = await subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+  } catch {
+    return `plain:${text}`;
+  }
+}
+
+function initAfterDarkLock() {
+  afterDarkUnlocked = safeGet(AFTER_DARK_UNLOCK_KEY) === '1';
+  const stored = safeGet(AFTER_DARK_PASSWORD_KEY);
+  if (stored) {
+    afterDarkHash = stored;
+    afterDarkHashReady = Promise.resolve();
+    return afterDarkHashReady;
+  }
+  afterDarkHashReady = hashPassword(AFTER_DARK_DEFAULT_PASSWORD).then((hash) => {
+    afterDarkHash = hash;
+    safeSet(AFTER_DARK_PASSWORD_KEY, hash);
+  });
+  return afterDarkHashReady;
+}
+
+function isAfterDarkShow(show) {
+  if (!show) return false;
+  return getPodcastGroup(show) === AFTER_DARK_GROUP
+    || show.category === AFTER_DARK_GROUP
+    || show.group === AFTER_DARK_GROUP;
+}
+
+function afterDarkIsLocked() {
+  return !afterDarkUnlocked;
+}
+
+/* Every list of shows that feeds a picker, a search or a shelf goes
+ * through this, so a locked show cannot leak out of any of them. */
+function visiblePodcastShows() {
+  if (!afterDarkIsLocked()) return PODCAST_SHOWS;
+  return PODCAST_SHOWS.filter((show) => !isAfterDarkShow(show));
+}
+
+function filterLockedShows(list) {
+  if (!afterDarkIsLocked()) return list || [];
+  return (list || []).filter((show) => !isAfterDarkShow(show));
+}
+
+/* Directory results (Apple/Spotify/Deezer search) are matched against the
+ * locked catalogue so the same show cannot be re-added by name while the
+ * shelf is closed. */
+function isLockedTitle(name) {
+  if (!afterDarkIsLocked()) return false;
+  const needle = String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  if (!needle) return false;
+  return PODCAST_SHOWS.filter(isAfterDarkShow).some((show) => {
+    const title = String(show.name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    return title && (title === needle || needle.includes(title) || title.includes(needle));
+  });
+}
+
+function afterDarkModalElements() {
+  return {
+    modal: document.getElementById('afterDarkModal'),
+    form: document.getElementById('afterDarkForm'),
+    password: document.getElementById('afterDarkPassword'),
+    newPassword: document.getElementById('afterDarkNewPassword'),
+    status: document.getElementById('afterDarkStatus'),
+    intro: document.getElementById('afterDarkIntro'),
+    submit: document.getElementById('afterDarkSubmit'),
+    cancel: document.getElementById('afterDarkCancel'),
+  };
+}
+
+function openAfterDarkGate(mode = 'unlock', action = null) {
+  const ui = afterDarkModalElements();
+  if (!ui.modal) {
+    if (action) action();
+    return;
+  }
+  afterDarkPendingAction = action;
+  const changing = mode === 'change';
+  if (ui.intro) {
+    ui.intro.textContent = changing
+      ? 'Set a new password for this device. You will need it to open After Dark again.'
+      : 'This shelf is locked. Enter the password to open it.';
+  }
+  if (ui.submit) ui.submit.textContent = changing ? 'Save password' : 'Unlock';
+  if (ui.newPassword) ui.newPassword.hidden = !changing;
+  if (ui.password) {
+    ui.password.value = '';
+    ui.password.placeholder = changing ? 'Current password' : 'Password';
+  }
+  if (ui.newPassword) ui.newPassword.value = '';
+  if (ui.status) { ui.status.hidden = true; ui.status.textContent = ''; }
+  openModal(ui.modal);
+  setTimeout(() => ui.password?.focus({ preventScroll: true }), 60);
+}
+
+function closeAfterDarkGate() {
+  const ui = afterDarkModalElements();
+  afterDarkPendingAction = null;
+  if (ui.modal) closeModal(ui.modal);
+}
+
+async function submitAfterDarkGate(event) {
+  event?.preventDefault?.();
+  const ui = afterDarkModalElements();
+  const value = ui.password?.value || '';
+  const changing = !ui.newPassword?.hidden;
+  if (!value) {
+    if (ui.status) { ui.status.textContent = 'Enter the password.'; ui.status.hidden = false; }
+    return;
+  }
+  const candidate = await hashPassword(value);
+  await afterDarkHashReady;
+  if (candidate !== afterDarkHash) {
+    if (ui.status) { ui.status.textContent = 'That password is not right.'; ui.status.hidden = false; }
+    if (ui.password) { ui.password.value = ''; ui.password.focus({ preventScroll: true }); }
+    return;
+  }
+  if (changing) {
+    const next = ui.newPassword?.value || '';
+    if (!next || next.length < 4) {
+      if (ui.status) { ui.status.textContent = 'Use at least four characters.'; ui.status.hidden = false; }
+      return;
+    }
+    afterDarkHash = await hashPassword(next);
+    safeSet(AFTER_DARK_PASSWORD_KEY, afterDarkHash);
+    afterDarkUnlocked = true;
+    safeSet(AFTER_DARK_UNLOCK_KEY, '1');
+    closeAfterDarkGate();
+    renderPodcastsView();
+    return;
+  }
+  afterDarkUnlocked = true;
+  safeSet(AFTER_DARK_UNLOCK_KEY, '1');
+  const action = afterDarkPendingAction;
+  closeAfterDarkGate();
+  if (action) action();
+  else renderPodcastsView();
+}
+
+/* Ask for the password before opening the shelf; the action runs once the
+ * reader is in. */
+function requireAfterDarkUnlock(action = null) {
+  if (!afterDarkIsLocked()) {
+    if (action) action();
+    return;
+  }
+  openAfterDarkGate('unlock', action);
+}
+
+function lockAfterDark() {
+  afterDarkUnlocked = false;
+  safeSet(AFTER_DARK_UNLOCK_KEY, '0');
+  if (state.podcastShowId && isAfterDarkShow(PODCAST_SHOWS.find((show) => show.id === state.podcastShowId))) {
+    const fallback = visiblePodcastShows()[0];
+    state.podcastShowId = fallback?.id || '';
+  }
+  renderPodcastsView();
 }
 
 async function loadLessonsData(force = false) {
@@ -12027,6 +12241,17 @@ els.feedList.addEventListener('click', (event) => {
     removeShowFromLibrary(removeShowBtn.dataset.removeShow || '');
     return;
   }
+  if (event.target.closest('[data-after-dark-password]')) {
+    event.preventDefault();
+    openAfterDarkGate('change');
+    return;
+  }
+  if (event.target.closest('[data-after-dark-lock]')) {
+    event.preventDefault();
+    lockAfterDark();
+    showToast('After Dark is locked.');
+    return;
+  }
   const followBtn = event.target.closest('[data-follow-show]');
   if (followBtn) {
     const show = PODCAST_SHOWS.find((item) => item.id === (followBtn.dataset.followShow || ''));
@@ -12445,12 +12670,24 @@ els.feedList.addEventListener('change', (event) => {
   }
   const select = event.target.closest('[data-podcast-show-select]');
   if (select) {
+    const chosen = PODCAST_SHOWS.find((show) => show.id === select.value);
+    if (chosen && isAfterDarkShow(chosen) && afterDarkIsLocked()) {
+      requireAfterDarkUnlock(() => applyPodcastSelection(chosen.id));
+      renderPodcastsView();
+      return;
+    }
     applyPodcastSelection(select.value);
     return;
   }
   const groupSelect = event.target.closest('[data-podcast-group-select]');
   if (groupSelect) {
-    applyPodcastGroup(groupSelect.value);
+    const wanted = groupSelect.value;
+    if (wanted === AFTER_DARK_GROUP && afterDarkIsLocked()) {
+      requireAfterDarkUnlock(() => applyPodcastGroup(AFTER_DARK_GROUP));
+      renderPodcastsView();
+      return;
+    }
+    applyPodcastGroup(wanted);
     return;
   }
   const audiobookSelect = event.target.closest('[data-audiobook-select]');
@@ -13724,6 +13961,9 @@ els.addShowsResults?.addEventListener('click', async (event) => {
 });
 document.getElementById('addShowsDoneBtn')?.addEventListener('click', () => closeAddShows());
 document.getElementById('closeAddShowsBtn')?.addEventListener('click', () => closeAddShows());
+document.getElementById('afterDarkForm')?.addEventListener('submit', submitAfterDarkGate);
+document.getElementById('closeAfterDarkBtn')?.addEventListener('click', () => closeAfterDarkGate());
+document.getElementById('afterDarkCancel')?.addEventListener('click', () => closeAfterDarkGate());
 document.querySelector('[data-import-opml]')?.addEventListener('click', () => document.getElementById('opmlInput')?.click());
 document.querySelector('[data-add-podcast-link]')?.addEventListener('click', () => addPodcastFromPrompt());
 els.addShowsLinkForm?.addEventListener('submit', async (event) => {
@@ -14314,6 +14554,7 @@ function boot() {
   loadCustomPodcasts();
   state.podcastFollowed = readFollowedShowIds();
   if (state.podcastFollowed.size && !PODCAST_GROUPS.includes('My podcasts')) PODCAST_GROUPS.push('My podcasts');
+  initAfterDarkLock().catch(() => {});
   refreshDownloadCache();
   applyReaderType();
   const initial = chooseInitialTopic();

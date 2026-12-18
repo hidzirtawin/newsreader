@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=328">
+  <link rel="stylesheet" href="./css/styles.css?v=329">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -542,6 +542,30 @@
           <button type="button" class="add-shows-link" data-add-podcast-link>Add by link (advanced prompt)</button>
         </div>
         <input id="opmlInput" type="file" accept=".opml,.xml,text/x-opml,text/xml,application/xml" hidden>
+      </div>
+    </div>
+  </div>
+
+  <!-- After Dark lock -->
+  <div id="afterDarkModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="afterDarkTitle" aria-hidden="true" inert>
+    <div class="modal-content after-dark-content">
+      <div class="modal-header">
+        <h2 id="afterDarkTitle" class="modal-title">After Dark</h2>
+        <button id="closeAfterDarkBtn" class="modal-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="afterDarkIntro" class="modal-intro">This shelf is locked. Enter the password to open it.</p>
+        <form id="afterDarkForm" class="after-dark-form">
+          <label class="visually-hidden" for="afterDarkPassword">Password</label>
+          <input id="afterDarkPassword" class="form-input" type="password" inputmode="numeric" placeholder="Password" autocomplete="off" spellcheck="false">
+          <label class="visually-hidden" for="afterDarkNewPassword">New password</label>
+          <input id="afterDarkNewPassword" class="form-input" type="password" inputmode="numeric" placeholder="New password" autocomplete="off" spellcheck="false" hidden>
+          <p id="afterDarkStatus" class="after-dark-status" role="status" aria-live="polite" hidden></p>
+          <div class="after-dark-actions">
+            <button type="submit" id="afterDarkSubmit" class="form-btn">Unlock</button>
+            <button type="button" id="afterDarkCancel" class="form-btn form-btn-ghost">Cancel</button>
+          </div>
+        </form>
       </div>
     </div>
   </div>

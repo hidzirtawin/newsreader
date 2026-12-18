@@ -9731,6 +9731,12 @@ export const PODCAST_SHOWS = [
   },
 ];
 
+/* After Dark is a private shelf: it is hidden from every search bar and
+ * every picker until the reader unlocks it with their password. The
+ * password starts as the default below and can be changed on the device. */
+export const AFTER_DARK_GROUP = 'After Dark';
+export const AFTER_DARK_DEFAULT_PASSWORD = '001200';
+
 export const PODCAST_GROUPS = [
   'Sports Betting',
   'Poker & Strategy',

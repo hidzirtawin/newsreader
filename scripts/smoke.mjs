@@ -584,6 +584,57 @@ async function browserChecks() {
       return `${count} options`;
     });
 
+    await check('after dark lock', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForTimeout(1200);
+      // The category is listed but marked locked.
+      const lockedOption = await page.locator('[data-podcast-group-select] option', { hasText: 'After Dark' }).first().textContent();
+      assert.ok(/🔒/.test(lockedOption || ''), `After Dark is not marked locked: ${lockedOption}`);
+      // No After Dark show may appear in the picker while it is locked.
+      const lockedShows = await page.$$eval('[data-podcast-show-select] option', (els) => els.map((e) => e.textContent).filter((t) => /Call Her Daddy|No Jumper|Pillow Talk|Savage Lovecast|Sex With Emily|Girls Gotta Eat|The Hook Up/i.test(t)));
+      assert.ok(lockedShows.length === 0, `locked shows visible in the picker: ${lockedShows.join(', ')}`);
+      // Nor in the podcast search box.
+      await page.fill('[data-podcast-search]', 'Call Her Daddy');
+      await page.waitForTimeout(800);
+      const searchHits = await page.$$eval('[data-podcast-search-results] [data-podcast-result], [data-podcast-search-results] [data-podcast-episode-result]', (els) => els.map((e) => e.getAttribute('data-podcast-result') || (e.getAttribute('data-podcast-episode-result') || '').split('|')[0]));
+      const lockedIds = ['no-jumper', 'plug-talk', 'call-her-daddy', 'rialto-report', 'pillow-talk-ryan-pownall', 'pillow-talks', 'sex-with-emily', 'savage-lovecast', 'girls-gotta-eat', 'my-dad-wrote-a-porno', 'the-hook-up', 'guys-we-fucked'];
+      const leaked = searchHits.filter((id) => lockedIds.includes(id));
+      assert.ok(leaked.length === 0, `locked shows searchable: ${leaked.join(', ')}`);
+      await page.fill('[data-podcast-search]', '');
+      await page.waitForTimeout(400);
+      // Nor in the global search bar.
+      await page.click('#globalSearchBtn');
+      await page.fill('#globalSearchInput', 'Call Her Daddy');
+      await page.waitForTimeout(900);
+      const globalHits = await page.$$eval('#globalSearchResults [data-search-kind="podcast"]', (els) => els.map((e) => e.getAttribute('data-search-id')));
+      assert.ok(!globalHits.some((id) => lockedIds.includes(id)), `locked shows in global search: ${globalHits.join(', ')}`);
+      await page.click('#closeGlobalSearchBtn');
+      await page.waitForTimeout(300);
+      // Picking the category asks for the password; the wrong one is refused.
+      await page.selectOption('[data-podcast-group-select]', 'After Dark');
+      await page.waitForSelector('#afterDarkModal.open', { timeout: 8000 });
+      await page.fill('#afterDarkPassword', '111111');
+      await page.click('#afterDarkSubmit');
+      await page.waitForTimeout(600);
+      const status = (await page.textContent('#afterDarkStatus')).trim();
+      assert.ok(/not right/i.test(status), `wrong password was accepted: ${status}`);
+      assert.ok(await page.evaluate(() => document.getElementById('afterDarkModal').classList.contains('open')), 'gate closed on a wrong password');
+      // The set password opens the shelf.
+      await page.fill('#afterDarkPassword', '001200');
+      await page.click('#afterDarkSubmit');
+      await page.waitForTimeout(1200);
+      const unlocked = await page.locator('[data-podcast-show-select] option', { hasText: 'Call Her Daddy' }).count();
+      assert.ok(unlocked > 0, 'password did not open the After Dark shelf');
+      // And it can be locked again.
+      await page.click('[data-after-dark-lock]');
+      await page.waitForTimeout(900);
+      const relocked = await page.locator('[data-podcast-show-select] option', { hasText: 'Call Her Daddy' }).count();
+      assert.ok(relocked === 0, 'After Dark stayed open after locking');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForTimeout(800);
+      return 'locked, unlocked, relocked';
+    });
+
     await check('add shows directory', async () => {
       await page.click('[data-quick-topic="podcasts"]');
       await page.waitForTimeout(900);
