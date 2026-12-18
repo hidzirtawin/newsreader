@@ -285,6 +285,12 @@ async function browserChecks() {
       assert.ok(dreamPop === 1 && somafmIndie === 1, 'psych & indie shelf missing');
       assert.ok(cards >= 710, `only ${cards} stations after psych/indie packs`);
       assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
+      const nouvelle = await page.evaluate(() => {
+        const section = [...document.querySelectorAll('.listen-region')].find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'Nouvelle Vague & Synth');
+        if (!section) return 0;
+        return section.querySelectorAll('.station-card').length;
+      });
+      assert.ok(nouvelle >= 40, `nouvelle vague pack has only ${nouvelle} stations`);
       const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
       const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
       assert.ok(bieber === 1 && badBunny === 1, 'pop/urban artist radio missing');
@@ -369,27 +375,51 @@ async function browserChecks() {
       await page.waitForSelector('.art-card', { timeout: 30_000 });
       await page.waitForTimeout(1500);
       const cards = await page.locator('.art-card').count();
-      assert.ok(cards >= 200, `only ${cards} artworks`);
+      assert.ok(cards >= 400, `only ${cards} paintings`);
       const first = await page.evaluate(() => {
         const card = document.querySelector('.art-card');
         const img = card?.querySelector('img');
         return {
           title: card?.querySelector('.art-card-title')?.textContent?.trim() || '',
+          artist: card?.querySelector('.art-card-artist')?.textContent?.trim() || '',
+          story: card?.querySelector('.art-card-story')?.textContent?.trim() || '',
           loaded: Boolean(img && img.complete && img.naturalWidth > 0),
-          words: (card?.innerText || '').trim().split('\n').filter(Boolean).length,
         };
       });
       assert.ok(first.loaded, 'artwork image did not load');
       assert.ok(first.title.length > 0, 'artwork has no name');
-      assert.ok(first.words <= 2, `artwork card shows extra words (${first.words})`);
+      assert.ok(first.artist.length > 0, 'artwork has no artist');
+      assert.ok(first.story.length > 12, 'artwork has no story');
+      // paintings only — no sculpture, ceramics or other objects
+      const catalogue = await page.evaluate(async () => {
+        const response = await fetch('./data/artworks.json');
+        const data = await response.json();
+        const types = [...new Set((data.artworks || []).map((a) => a.type))];
+        const bad = (data.artworks || []).filter((a) => /sculpt|bronze|marble|ceramic|porcelain|coin|furniture|textile|armou?r|architect|vessel|statue|relief|carving|metalwork/i.test(`${a.type} ${a.medium}`));
+        return { total: (data.artworks || []).length, types, bad: bad.length };
+      });
+      assert.ok(catalogue.types.every((t) => /painting/i.test(t)), `non-painting types in the wall: ${catalogue.types.join(', ')}`);
+      assert.ok(catalogue.bad === 0, `${catalogue.bad} sculptures/objects left in the wall`);
       await page.click('.art-card');
       await page.waitForSelector('#artLightbox', { timeout: 5_000 });
+      const lightbox = await page.evaluate(() => ({
+        title: document.querySelector('.art-lightbox-title')?.textContent?.trim() || '',
+        artist: document.querySelector('.art-lightbox-artist')?.textContent?.trim() || '',
+        story: document.querySelector('.art-lightbox-story')?.textContent?.trim() || '',
+      }));
+      assert.ok(lightbox.artist.length > 0 && lightbox.story.length > 12, 'lightbox missing artist or story');
       await page.keyboard.press('Escape');
       await page.waitForTimeout(300);
       assert.ok(await page.evaluate(() => !document.getElementById('artLightbox')), 'art lightbox did not close');
+      // the wall must reshuffle when asked
+      const before = await page.evaluate(() => document.querySelector('.art-card-title')?.textContent?.trim());
+      await page.click('[data-art-shuffle]');
+      await page.waitForTimeout(800);
+      const after = await page.evaluate(() => document.querySelector('.art-card-title')?.textContent?.trim());
+      assert.ok(before !== after, 'the wall did not reshuffle');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
-      return `${cards} works`;
+      return `${cards} paintings`;
     });
 
     await check('magazine rack', async () => {

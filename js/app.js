@@ -7626,8 +7626,8 @@ function renderRadioView() {
     'United Kingdom', 'United States', 'Canada', 'Australia', 'France', 'Brazil', 'Spain', 'Greece', 'Bulgaria',
     'Romania', 'Lithuania', 'Middle East', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Israel',
     'Saudi Arabia', 'Qatar', 'United Arab Emirates', 'Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Jamaica',
-    'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'J-Pop & K-Pop',
-    'Dance & Trance', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
+    'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'Nouvelle Vague & Synth',
+    'J-Pop & K-Pop', 'Dance & Trance', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
   ];
   const ARTIST_REGION = 'Artist Radio';
   const artistRank = REGION_ORDER.length;
@@ -9755,9 +9755,9 @@ async function ensureDeepstashVideos() {
   }
 }
 
-/* ---- Art wall: artwork only. A card is the image and the name of the
- * artwork — nothing else. Tap for a full-screen look, shuffle for another
- * set. Works run from old to new, every country, painting and sculpture. ---- */
+/* ---- Art wall: paintings only. A card shows the picture, the name of the
+ * artwork, the artist and a very brief story. Tap for a full-screen look,
+ * shuffle for another set. ---- */
 const ART_SHUFFLE_SEED = 20261217;
 
 function artShuffle(list, seed = ART_SHUFFLE_SEED) {
@@ -9802,11 +9802,13 @@ function renderArtWall() {
     return;
   }
 
-  const works = artShuffle(state.artworks);
+  const works = artShuffle(state.artworks, state.artSeed || ART_SHUFFLE_SEED);
   const cards = works.map((work, index) => `
     <button type="button" class="art-card" data-art-index="${index}" aria-label="${esc(work.title || 'Artwork')}">
       <img src="${esc(work.image)}" alt="${esc(work.title || '')}" loading="lazy" decoding="async">
       <span class="art-card-title">${esc(work.title || '')}</span>
+      <span class="art-card-artist">${esc(work.artist || 'Unknown artist')}</span>
+      <span class="art-card-story">${esc(work.story || '')}</span>
     </button>`).join('');
 
   els.feedList.innerHTML = `<div class="listen-view">
@@ -9819,11 +9821,11 @@ function renderArtWall() {
     </div>
     <div class="art-grid">${cards}</div>
   </div>`;
-  setStatus(`Art · ${works.length} works`);
+  setStatus(`Art · ${works.length} paintings`);
 }
 
 function openArtLightbox(index) {
-  const works = artShuffle(state.artworks);
+  const works = artShuffle(state.artworks, state.artSeed || ART_SHUFFLE_SEED);
   const work = works[index];
   if (!work) return;
   const existing = document.getElementById('artLightbox');
@@ -9834,8 +9836,9 @@ function openArtLightbox(index) {
   box.innerHTML = `<div class="art-lightbox-inner">
       <img src="${esc(work.imageLarge || work.image)}" alt="${esc(work.title || '')}">
       <div class="art-lightbox-title">${esc(work.title || '')}</div>
-      <div class="art-lightbox-meta">${esc([work.artist, work.year].filter(Boolean).join(' · '))}</div>
-      <div class="art-lightbox-meta">${esc(work.medium || '')}</div>
+      <div class="art-lightbox-artist">${esc(work.artist || 'Unknown artist')}</div>
+      <div class="art-lightbox-story">${esc(work.story || '')}</div>
+      <div class="art-lightbox-meta">${esc([work.year, work.medium].filter(Boolean).join(' · '))}</div>
       <button type="button" class="art-lightbox-close" aria-label="Close">×</button>
     </div>`;
   document.body.appendChild(box);

@@ -7337,6 +7337,28 @@ body.has-audio-dock .reader-service-frame {
   overflow: hidden;
 }
 
+.art-card-artist {
+  margin-top: -3px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.art-card-story {
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 .art-lightbox {
   position: fixed;
   inset: 0;
@@ -7369,6 +7391,22 @@ body.has-audio-dock .reader-service-frame {
   font-size: 1.15rem;
   font-weight: 700;
   color: #fff;
+}
+
+.art-lightbox-artist {
+  margin-top: 4px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.art-lightbox-story {
+  margin-top: 8px;
+  max-width: 62ch;
+  margin-inline: auto;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #cbd5e1;
 }
 
 .art-lightbox-meta {
