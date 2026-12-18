@@ -1217,6 +1217,9 @@ async function main() {
     await writeJson(path.join(DATA, 'version.json'), {
       news: new Date().toISOString(),
       podcasts: previousVersion.podcasts || new Date().toISOString(),
+      lessons: previousVersion.lessons || null,
+      // The art wall rotates on its own schedule; keep its stamp.
+      art: previousVersion.art || null,
     });
     console.log('Open-access pass complete.');
     return;
@@ -1344,6 +1347,8 @@ async function main() {
     news: newsVersion,
     podcasts: skipPodcasts ? (previousVersion.podcasts || newsVersion) : newsVersion,
     lessons: lessonsVersion || previousVersion.lessons || null,
+    // The art wall rotates on its own schedule; keep its stamp.
+    art: previousVersion.art || null,
   });
   await writeFeedIndex();
   await writeCrawlPlan();

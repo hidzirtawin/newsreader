@@ -4733,6 +4733,22 @@ body.has-audio-dock {
   flex-shrink: 0;
 }
 
+/* Compact speed button — used on phones, where the dock has no room for
+ * the dropdown. */
+.dock-rate-btn {
+  display: none;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 6px 9px;
+  border-radius: 7px;
+  cursor: pointer;
+  flex-shrink: 0;
+  min-width: 42px;
+}
+
 .dock-volume {
   width: 70px;
   accent-color: var(--highlight-green);
@@ -4951,6 +4967,10 @@ body.has-audio-dock {
   font-weight: 700;
 }
 
+.drive-rate {
+  color: #fbbf24;
+}
+
 .drive-status {
   min-height: 1.3em;
   font-size: clamp(0.95rem, 2.4vh, 1.2rem);
@@ -5093,6 +5113,12 @@ body.drive-active .dock-drive {
   .dock-volume,
   .dock-rate {
     display: none;
+  }
+
+  .dock-rate-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   body.has-audio-dock {
@@ -7355,6 +7381,28 @@ body.has-audio-dock .reader-service-frame {
   border-radius: 10px;
   box-shadow: var(--shadow-sm);
   transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.art-card-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.art-card-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* A picture that could not be loaded leaves a quiet frame, not a broken icon. */
+.art-card-frame:has(img[data-art-missing]) {
+  background: repeating-linear-gradient(45deg, var(--bg-subtle), var(--bg-subtle) 8px, transparent 8px, transparent 16px);
 }
 
 .art-card:hover img {

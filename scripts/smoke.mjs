@@ -375,7 +375,7 @@ async function browserChecks() {
       await page.waitForSelector('.art-card', { timeout: 30_000 });
       await page.waitForTimeout(1500);
       const cards = await page.locator('.art-card').count();
-      assert.ok(cards >= 400, `only ${cards} paintings`);
+      assert.ok(cards >= 600, `only ${cards} paintings`);
       const first = await page.evaluate(() => {
         const card = document.querySelector('.art-card');
         const img = card?.querySelector('img');
@@ -395,11 +395,22 @@ async function browserChecks() {
         const response = await fetch('./data/artworks.json');
         const data = await response.json();
         const types = [...new Set((data.artworks || []).map((a) => a.type))];
-        const bad = (data.artworks || []).filter((a) => /sculpt|bronze|marble|ceramic|porcelain|coin|furniture|textile|armou?r|architect|vessel|statue|relief|carving|metalwork/i.test(`${a.type} ${a.medium}`));
+        const bad = (data.artworks || []).filter((a) => /sculpt|bronze|marble|ceramic|porcelain|coin|furniture|textile|armou?r|architect|vessel|statue|carving|metalwork/i.test(a.type || ''));
         return { total: (data.artworks || []).length, types, bad: bad.length };
       });
-      assert.ok(catalogue.types.every((t) => /painting/i.test(t)), `non-painting types in the wall: ${catalogue.types.join(', ')}`);
+      const pictorial = /painting|print|drawing|watercolor|photograph|manuscript/i;
+      assert.ok(catalogue.types.every((t) => pictorial.test(t)), `non-pictorial types in the wall: ${catalogue.types.join(', ')}`);
       assert.ok(catalogue.bad === 0, `${catalogue.bad} sculptures/objects left in the wall`);
+      // The wall rotates: the catalogue carries a cursor and a version stamp.
+      const rotation = await page.evaluate(async () => {
+        const data = await (await fetch('./data/artworks.json')).json();
+        const version = await (await fetch('./data/version.json')).json();
+        const origins = [...new Set((data.artworks || []).map((a) => a.origin))];
+        return { page: data.rotationPage || 0, stamp: version.art || '', origins: origins.length, updated: data.updatedAt || '' };
+      });
+      assert.ok(rotation.page > 0, 'art catalogue has no rotation cursor');
+      assert.ok(rotation.stamp.length > 0, 'version.json has no art stamp');
+      assert.ok(rotation.origins >= 20, `the wall covers only ${rotation.origins} places`);
       await page.click('.art-card');
       await page.waitForSelector('#artLightbox', { timeout: 5_000 });
       const lightbox = await page.evaluate(() => ({
@@ -582,6 +593,38 @@ async function browserChecks() {
       await page.click('[data-quick-topic="top"]');
       await page.waitForTimeout(900);
       return `${count} options`;
+    });
+
+    await check('playback speed', async () => {
+      await page.click('[data-quick-topic="podcasts"]');
+      await page.waitForSelector('.listen-view', { timeout: 20_000 });
+      await page.waitForTimeout(800);
+      const rates = await page.$$eval('#dockRate option', (els) => els.map((e) => e.value).map(Number));
+      assert.ok(rates.length >= 6, `only ${rates.length} playback speeds`);
+      assert.ok(rates.includes(0.5) && rates.includes(2), 'playback speeds missing the ends');
+      // The control is only visible while a podcast plays, so drive it the
+      // same way the app does.
+      await page.evaluate(() => {
+        const select = document.getElementById('dockRate');
+        select.value = '1.25';
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      await page.waitForTimeout(500);
+      const applied = await page.evaluate(() => ({
+        rate: document.getElementById('audioPlayer').playbackRate,
+        pitch: document.getElementById('audioPlayer').preservesPitch,
+        saved: localStorage.getItem('newsreader_playback_rate_v1'),
+        drive: document.getElementById('driveRateBtn')?.textContent?.trim(),
+      }));
+      assert.ok(Math.abs(applied.rate - 1.25) < 0.01, `speed not applied (${applied.rate})`);
+      assert.ok(applied.pitch === true, 'pitch is not preserved at higher speeds');
+      assert.ok(applied.saved === '1.25', `speed not remembered (${applied.saved})`);
+      assert.ok(applied.drive === '1.25×', `drive-mode speed label wrong (${applied.drive})`);
+      const mobileButton = await page.evaluate(() => Boolean(document.getElementById('dockRateBtn')));
+      assert.ok(mobileButton, 'no compact speed button for phones');
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      return `${rates.length} speeds`;
     });
 
     await check('after dark lock', async () => {

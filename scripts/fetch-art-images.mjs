@@ -17,13 +17,43 @@ import { dirname, join } from 'node:path';
 
 const run = promisify(execFile);
 const HERE = dirname(fileURLToPath(import.meta.url));
+
+/* macOS has sips; the Linux runners that refresh the wall have ImageMagick.
+ * Use whichever is installed so the same script works on a laptop and on
+ * the scheduled job. */
+let resizeTool = null;
+for (const candidate of [['sips', '/usr/bin/sips'], ['sips', 'sips'], ['convert', 'convert'], ['magick', 'magick']]) {
+  try {
+    await run(candidate[1], ['--version']);
+    resizeTool = candidate[0];
+    break;
+  } catch { /* try the next one */ }
+}
+if (!resizeTool) {
+  console.error('No image resizer found (need sips or ImageMagick).');
+  process.exit(1);
+}
+console.log(`resizing with ${resizeTool}`);
+
+async function shrink(rawPath, outPath, index) {
+  if (resizeTool === 'sips') {
+    const step = join(TMP_DIR, `art_${index}.jpg`);
+    await run('/usr/bin/sips', ['-Z', '420', rawPath, '--out', step]);
+    await run('/usr/bin/sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '58', step, '--out', outPath]);
+    await unlink(step).catch(() => {});
+    return;
+  }
+  await run(resizeTool, ['-auto-orient', '-resize', '420x420>', '-quality', '58', rawPath, outPath]);
+}
 const ROOT = join(HERE, '..');
 const ART_DIR = join(ROOT, 'data', 'art');
-const LIMIT = Number(process.argv[2]) || 560;
+const LIMIT = Number(process.argv[2]) || 0;  // 0 = every work in the catalogue
 
+const TMP_DIR = process.env.ART_TMP_DIR || join(ROOT, '.art-tmp');
 await mkdir(ART_DIR, { recursive: true });
+await mkdir(TMP_DIR, { recursive: true });
 const catalogue = JSON.parse(await readFile(join(ROOT, 'data', 'artworks.json'), 'utf8'));
-const works = catalogue.artworks.slice(0, LIMIT);
+const works = LIMIT > 0 ? catalogue.artworks.slice(0, LIMIT) : catalogue.artworks;
 
 let saved = 0;
 let skipped = 0;
@@ -46,11 +76,10 @@ for (const work of works) {
     });
     if (!response.ok) { console.log(`skip ${work.id} (${response.status})`); continue; }
     const buffer = Buffer.from(await response.arrayBuffer());
-    const raw = join('/tmp', `art_raw_${work.id}.jpg`);
-    const resized = join('/tmp', `art_${work.id}.jpg`);
+    const raw = join(TMP_DIR, `art_raw_${work.id}.jpg`);
     await writeFile(raw, buffer);
-    await run('/usr/bin/sips', ['-Z', '480', raw, '--out', resized]);
-    await run('/usr/bin/sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '60', resized, '--out', file]);
+    await shrink(raw, file, index);
+    await unlink(raw).catch(() => {});
     saved += 1;
   } catch (error) {
     console.log(`fail ${work.id}: ${String(error?.message || error).slice(0, 60)}`);
@@ -78,6 +107,7 @@ try {
   const files = await readdir(ART_DIR);
   let pruned = 0;
   for (const name of files) {
+    if (name.endsWith('.tmp')) { try { await unlink(join(ART_DIR, name)); pruned += 1; } catch { /* ignore */ } continue; }
     if (!name.endsWith('.jpg') || keep.has(name)) continue;
     try { await unlink(join(ART_DIR, name)); pruned += 1; } catch { /* ignore */ }
   }

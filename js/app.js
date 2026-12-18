@@ -324,6 +324,7 @@ const els = {
   dockBackBtn: $('#dockBackBtn'),
   dockForwardBtn: $('#dockForwardBtn'),
   dockRate: $('#dockRate'),
+  dockRateBtn: $('#dockRateBtn'),
   dockSleepBtn: $('#dockSleepBtn'),
   dockVolume: $('#dockVolume'),
   dockCloseBtn: $('#dockCloseBtn'),
@@ -337,6 +338,7 @@ const els = {
   driveNextBtn: $('#driveNextBtn'),
   driveBackBtn: $('#driveBackBtn'),
   driveFwdBtn: $('#driveFwdBtn'),
+  driveRateBtn: $('#driveRateBtn'),
   driveVoiceBtn: $('#driveVoiceBtn'),
   driveVoiceLabel: $('#driveVoiceLabel'),
   driveTitle: $('#driveTitle'),
@@ -436,6 +438,7 @@ const state = {
   artworks: [],
   artError: '',
   artSeed: 0,
+  playbackRate: 1,
   deepstashVideos: [],
   deepstashVideosLoading: false,
   sisterVideos: {},
@@ -9814,10 +9817,48 @@ async function loadArtworks(force = false) {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.artworks = Array.isArray(data?.artworks) ? data.artworks : [];
+    state.artUpdatedAt = data?.updatedAt || '';
+    artVersionStamp = state.artUpdatedAt;
   } catch {
     state.artworks = [];
     state.artError = 'Artwork could not be loaded.';
   }
+}
+
+/* The wall rotates: a background job publishes a new catalogue every three
+ * hours. We compare the small version stamp first, and only pull the whole
+ * catalogue when it really changed. */
+const ART_REFRESH_MS = 3 * 60 * 60 * 1000;
+let artVersionStamp = '';
+let artRefreshTimer = null;
+
+async function checkArtUpdates({ announce = false } = {}) {
+  try {
+    const response = await fetch(`./data/version.json?ts=${Date.now()}`, { cache: 'no-cache' });
+    if (!response.ok) return false;
+    const version = await response.json();
+    const stamp = String(version?.art || '');
+    if (!stamp || stamp === artVersionStamp) return false;
+    const before = state.artworks.length;
+    await loadArtworks(true);
+    // A new wall deserves a new shuffle, otherwise the same pictures stay.
+    state.artSeed = (state.artSeed || ART_SHUFFLE_SEED) + 7919;
+    if (state.listenMode === 'art') renderArtWall();
+    if (announce) {
+      showToast(`The art wall grew — ${state.artworks.length - before >= 0 ? state.artworks.length : before} works.`);
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function scheduleArtRefresh() {
+  clearInterval(artRefreshTimer);
+  artRefreshTimer = setInterval(() => { checkArtUpdates(); }, ART_REFRESH_MS);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) checkArtUpdates();
+  });
 }
 
 function renderArtWall() {
@@ -9841,7 +9882,7 @@ function renderArtWall() {
   const works = artShuffle(state.artworks, state.artSeed || ART_SHUFFLE_SEED);
   const cards = works.map((work, index) => `
     <button type="button" class="art-card" data-art-index="${index}" aria-label="${esc(work.title || 'Artwork')}">
-      <img src="${esc(work.image)}" alt="${esc(work.title || '')}" loading="lazy" decoding="async">
+      <span class="art-card-frame"><img src="${esc(work.image)}" alt="${esc(work.title || '')}" loading="lazy" decoding="async" data-art-img></span>
       <span class="art-card-title">${esc(work.title || '')}</span>
       <span class="art-card-artist">${esc(work.artist || 'Unknown artist')}</span>
       <span class="art-card-story">${esc(work.story || '')}</span>
@@ -10770,6 +10811,7 @@ function showDock() {
   els.dockBackBtn.hidden = radio;
   els.dockForwardBtn.hidden = radio;
   els.dockRate.hidden = radio;
+  if (els.dockRateBtn) els.dockRateBtn.hidden = radio;
   els.dockPrevBtn.hidden = false;
   els.dockNextBtn.hidden = false;
   const audiobook = state.player.type === 'audiobook';
@@ -10963,6 +11005,10 @@ function updateDriveOverlay() {
   els.drivePlayBtn.setAttribute('aria-label', state.player.playing ? 'Pause' : 'Play');
   els.driveBackBtn.hidden = radio;
   els.driveFwdBtn.hidden = radio;
+  if (els.driveRateBtn) {
+    els.driveRateBtn.hidden = radio;
+    els.driveRateBtn.textContent = formatPlaybackRate(state.playbackRate);
+  }
   const art = state.player.artwork;
   if (art && els.driveArtwork.dataset.src !== art) {
     els.driveArtwork.dataset.src = art;
@@ -11316,7 +11362,7 @@ function restorePodcastSession() {
   state.podcastSwitchUntil = Date.now() + 2000;
   state.pendingPodcastSeek = position;
   const usedHlsRestore = setAudioSource(entry.audioUrl);
-  els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
+  applyPlaybackRate(state.playbackRate || Number(els.dockRate.value) || 1);
   els.dockCurrentTime.textContent = clock(position);
   els.dockDuration.textContent = duration > 0 ? clock(duration) : '0:00';
   els.dockSeek.value = duration > 0 ? String(Math.min(100, (position / duration) * 100)) : '0';
@@ -11368,7 +11414,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   }
   podcastSrcSetAt = Date.now();
   podcastPlayFailedAt = 0;
-  els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
+  applyPlaybackRate(state.playbackRate || Number(els.dockRate.value) || 1);
   els.dockSeek.value = '0';
   els.dockCurrentTime.textContent = '0:00';
   els.dockDuration.textContent = '0:00';
@@ -12036,9 +12082,48 @@ els.dockForwardBtn.addEventListener('click', () => {
   els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + 15);
 });
 
+/* ---- Playback speed (podcasts, audiobooks, anything with a timeline) --- */
+const PLAYBACK_RATE_KEY = 'newsreader_playback_rate_v1';
+const PLAYBACK_RATES = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2];
+
+function formatPlaybackRate(value) {
+  const rate = Number(value) || 1;
+  return `${rate % 1 === 0 ? rate.toFixed(0) : rate.toFixed(2).replace(/0$/, '')}×`;
+}
+
+function applyPlaybackRate(value, { announce = false, save = true } = {}) {
+  const rate = Math.min(2, Math.max(0.5, Number(value) || 1));
+  state.playbackRate = rate;
+  if (els.dockRate && els.dockRate.value !== String(rate)) els.dockRate.value = String(rate);
+  if (els.dockRateBtn) {
+    els.dockRateBtn.textContent = formatPlaybackRate(rate);
+    els.dockRateBtn.setAttribute('aria-label', `Playback speed ${formatPlaybackRate(rate)}`);
+  }
+  if (els.audioPlayer) {
+    els.audioPlayer.playbackRate = rate;
+    // Keep voices natural at 1.5× and 2×.
+    els.audioPlayer.preservesPitch = true;
+  }
+  if (els.driveRateBtn) {
+    els.driveRateBtn.textContent = formatPlaybackRate(rate);
+    els.driveRateBtn.setAttribute('aria-label', `Playback speed ${formatPlaybackRate(rate)}`);
+  }
+  if (save) safeSet(PLAYBACK_RATE_KEY, String(rate));
+  if (announce) showToast(`Playback speed ${formatPlaybackRate(rate)}`);
+  return rate;
+}
+
+function stepPlaybackRate(direction = 1) {
+  const current = Number(state.playbackRate) || 1;
+  const index = PLAYBACK_RATES.findIndex((rate) => Math.abs(rate - current) < 0.01);
+  const next = PLAYBACK_RATES[(index + direction + PLAYBACK_RATES.length) % PLAYBACK_RATES.length];
+  applyPlaybackRate(next, { announce: true });
+}
+
 els.dockRate.addEventListener('change', () => {
-  els.audioPlayer.playbackRate = Number(els.dockRate.value) || 1;
+  applyPlaybackRate(Number(els.dockRate.value) || 1, { announce: true });
 });
+els.dockRateBtn?.addEventListener('click', () => stepPlaybackRate(1));
 
 els.dockVolume.addEventListener('input', () => {
   els.audioPlayer.volume = Number(els.dockVolume.value);
@@ -12130,8 +12215,9 @@ globalThis.tawinSleepTimer = {
 };
 
 /* Desktop keyboard shortcuts for the dock player: Space/K play-pause,
- * [ and ] previous/next, M mute, D drive mode. Ignored while typing or
- * when focus is on a button (native Space activation still works there). */
+ * [ and ] previous/next, M mute, D drive mode, S slower / Shift+S faster.
+ * Ignored while typing or when focus is on a button (native Space
+ * activation still works there). */
 document.addEventListener('keydown', (event) => {
   if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
   const target = event.target;
@@ -12152,6 +12238,9 @@ document.addEventListener('keydown', (event) => {
   } else if (key.toLowerCase() === 'm') {
     els.audioPlayer.muted = !els.audioPlayer.muted;
     showToast(els.audioPlayer.muted ? 'Muted.' : 'Sound on.');
+  } else if (key.toLowerCase() === 's') {
+    event.preventDefault();
+    stepPlaybackRate(event.shiftKey ? 1 : -1);
   } else if (key.toLowerCase() === 'd') {
     if (els.driveOverlay.hidden) openDriveMode();
     else closeDriveMode();
@@ -12188,6 +12277,7 @@ els.driveBackBtn.addEventListener('click', () => {
 els.driveFwdBtn.addEventListener('click', () => {
   els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + 15);
 });
+els.driveRateBtn.addEventListener('click', () => stepPlaybackRate(1));
 els.driveVoiceBtn.addEventListener('click', startVoiceCommand);
 if (!voiceSupported()) {
   els.dockVoiceBtn.hidden = true;
@@ -12914,6 +13004,12 @@ els.feedList.addEventListener('keydown', (event) => {
 els.feedList.addEventListener('error', (event) => {
   const image = event.target;
   if (image?.tagName === 'IMG') {
+    // A picture that will not load leaves an empty frame, never a broken icon.
+    if (image.hasAttribute('data-art-img')) {
+      image.setAttribute('data-art-missing', '');
+      image.style.display = 'none';
+      return;
+    }
     image.style.display = 'none';
     image.closest('.media')?.classList.add('image-failed');
   }
@@ -14545,6 +14641,13 @@ function boot() {
   const savedVolume = Number(safeGet('newsreader_volume'));
   els.dockVolume.value = String(Number.isFinite(savedVolume) && savedVolume > 0 ? savedVolume : 0.8);
   els.audioPlayer.volume = Number(els.dockVolume.value);
+
+  // Playback speed is remembered across sessions.
+  const savedRate = Number(safeGet(PLAYBACK_RATE_KEY));
+  applyPlaybackRate(Number.isFinite(savedRate) && savedRate >= 0.5 ? savedRate : 1);
+
+  // The art wall rotates every three hours; check for a new catalogue.
+  scheduleArtRefresh();
 
   const lastChoice = lastPlaybackChoice();
   if (lastChoice === 'radio') restoreLastStation();

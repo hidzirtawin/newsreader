@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=329">
+  <link rel="stylesheet" href="./css/styles.css?v=330">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -993,12 +993,16 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg>
     </button>
     <label class="visually-hidden" for="dockRate">Playback speed</label>
-    <select id="dockRate" class="dock-rate">
+    <select id="dockRate" class="dock-rate" aria-label="Playback speed">
+      <option value="0.5">0.5×</option>
+      <option value="0.75">0.75×</option>
       <option value="1">1×</option>
       <option value="1.25">1.25×</option>
       <option value="1.5">1.5×</option>
+      <option value="1.75">1.75×</option>
       <option value="2">2×</option>
     </select>
+    <button id="dockRateBtn" class="dock-rate-btn" type="button" aria-label="Playback speed 1×" title="Playback speed — tap to change">1×</button>
     <button id="dockSleepBtn" class="dock-skip dock-sleep" type="button" aria-label="Sleep timer off" title="Sleep timer — tap to cycle 15 / 30 / 45 / 60 minutes">🌙</button>
     <label class="visually-hidden" for="dockVolume">Volume</label>
     <input id="dockVolume" class="dock-volume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
@@ -1034,6 +1038,7 @@
     <div class="drive-seek-row">
       <button id="driveBackBtn" class="drive-btn drive-btn-small" type="button" aria-label="Back 15 seconds">−15</button>
       <button id="driveFwdBtn" class="drive-btn drive-btn-small" type="button" aria-label="Forward 15 seconds">+15</button>
+      <button id="driveRateBtn" class="drive-btn drive-btn-small drive-rate" type="button" aria-label="Playback speed">1×</button>
     </div>
     <div id="driveStatus" class="drive-status" role="status"></div>
     <button id="driveVoiceBtn" class="drive-voice" type="button">
