@@ -572,6 +572,23 @@ async function browserChecks() {
       await page.waitForTimeout(500);
       const bettingPodcasts = await page.locator('[data-podcast-show-select] option', { hasText: 'Soccer Sharps' }).count();
       assert.ok(bettingPodcasts > 0, 'betting podcast not findable');
+      // KGB, spy stories and spy technique
+      await page.fill('[data-podcast-search]', 'SPYCRAFT 101');
+      await page.waitForTimeout(500);
+      const spycraft = await page.locator('[data-podcast-show-select] option', { hasText: 'SPYCRAFT 101' }).count();
+      assert.ok(spycraft > 0, 'spycraft podcast not findable');
+      await page.fill('[data-podcast-search]', '');
+      await page.waitForTimeout(400);
+      const spyGroups = await page.$$eval('[data-podcast-group-select] option', (els) => els.map((e) => e.textContent.trim()));
+      for (const group of ['KGB & Soviet Spies', 'Spy Stories', 'Spy Technique & Tradecraft']) {
+        assert.ok(spyGroups.some((label) => label.includes(group)), `spy group missing: ${group}`);
+      }
+      await page.selectOption('[data-podcast-group-select]', 'KGB & Soviet Spies');
+      await page.waitForTimeout(1200);
+      const kgbShows = await page.locator('[data-podcast-show-select] option').count();
+      assert.ok(kgbShows >= 5, `KGB group has only ${kgbShows} shows`);
+      await page.selectOption('[data-podcast-group-select]', 'all');
+      await page.waitForTimeout(800);
       await page.fill('[data-podcast-search]', 'armchair expert');
       await page.waitForTimeout(500);
       const armchairOptions = await page.locator('[data-podcast-show-select] option', { hasText: 'Armchair Expert' }).count();
