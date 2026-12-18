@@ -2101,829 +2101,1645 @@ export const RESEARCH_SPECIALTIES = [
 ];
 
 export const RADIO_STATIONS = [
-  { id: 'bfm-my', name: 'BFM 89.9', region: 'Malaysia', frequency: '89.9 FM', language: 'English', description: 'Business and current affairs', stream: 'https://22253.live.streamtheworld.com/BFM_SC' },
-  { id: 'nasional-fm', name: 'Nasional FM', region: 'Malaysia', frequency: '88.5 FM', language: 'Malay', description: 'National news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3' },
 
-  { id: 'cna938', name: 'CNA 938', region: 'Singapore', frequency: '93.8 FM', language: 'English', description: 'News and current affairs · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/cna-938.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac' },
-  { id: 'money-fm', name: 'Money FM 89.3', region: 'Singapore', frequency: '89.3 FM', language: 'English', description: 'Business and markets', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac' },
 
   // Mediacorp meWATCH radio — Singapore's full lineup on the same feeds meWATCH/melisten uses.
-  { id: 'class95', name: 'CLASS 95', region: 'Singapore', frequency: '95.0 FM', language: 'English', description: 'Best mix of pop hits · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/class-95.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95AAC.aac' },
-  { id: 'gold905', name: 'GOLD 905', region: 'Singapore', frequency: '90.5 FM', language: 'English', description: 'Golden oldies and classics · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/gold-905.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905AAC.aac' },
-  { id: 'yes933', name: 'YES 933', region: 'Singapore', frequency: '93.3 FM', language: 'Chinese', description: 'Mandopop hits and Chinese favourites · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/yes-933.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac' },
-  { id: 'love972', name: 'LOVE 97.2', region: 'Singapore', frequency: '97.2 FM', language: 'Chinese', description: 'Chinese love songs and ballads · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/love-972.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aac' },
-  { id: 'capital958', name: 'CAPITAL 958', region: 'Singapore', frequency: '95.8 FM', language: 'Chinese', description: 'Chinese hits, news and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/capital-958.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FMAAC.aac' },
-  { id: 'kiss92', name: 'KISS92', region: 'Singapore', frequency: '92.0 FM', language: 'English', description: 'K-pop and Asian chart hits · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac' },
-  { id: 'fm987', name: '987FM', region: 'Singapore', frequency: '98.7 FM', language: 'English', description: 'Youth chart hits · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/987.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac' },
-  { id: 'warna942', name: 'Warna 94.2', region: 'Singapore', frequency: '94.2 FM', language: 'Malay', description: 'Malay hits and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/warna-942.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac' },
-  { id: 'ria897', name: 'Ria 89.7', region: 'Singapore', frequency: '89.7 FM', language: 'Malay', description: 'Malay music and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/ria-897.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC.aac' },
-  { id: 'oli968', name: 'Oli 96.8', region: 'Singapore', frequency: '96.8 FM', language: 'Tamil', description: 'Tamil hits and Indian favourites · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/oli-968.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac' },
-  { id: 'symphony924', name: 'Symphony 92.4', region: 'Singapore', frequency: '92.4 FM', language: 'English', description: 'Classical music · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/symphony-924.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924.mp3' },
-  { id: 'ufm1003', name: 'UFM100.3', region: 'Singapore', frequency: '100.3 FM', language: 'Chinese', description: 'Mandopop and easy listening · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac' },
-  { id: 'onefm913', name: 'ONE FM 91.3', region: 'Singapore', frequency: '91.3 FM', language: 'English', description: 'Pop hits and entertainment · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac' },
-  { id: 'hao963', name: '96.3好FM', region: 'Singapore', frequency: '96.3 FM', language: 'Chinese', description: 'Chinese hits and lifestyle · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac?dist=onlineradiobox' },
 
-  { id: 'abc-news-radio', name: 'ABC News Radio', region: 'Australia', frequency: 'National', language: 'English', description: 'Rolling news', stream: 'https://abc.streamguys1.com/live/newsradio/icecast.audio' },
-  { id: 'sky-news-au', name: 'Sky News Australia Radio', region: 'Australia', frequency: 'National', language: 'English', description: 'News and opinion', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWS.mp3' },
-  { id: '3aw', name: '3AW 693', region: 'Australia', frequency: '693 AM · Melbourne', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3AW.mp3' },
-  { id: '2gb', name: '2GB 873', region: 'Australia', frequency: '873 AM · Sydney', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/2GB.mp3' },
-  { id: '6pr', name: '6PR 882', region: 'Australia', frequency: '882 AM · Perth', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3' },
-  { id: '4bc', name: '4BC 882', region: 'Australia', frequency: '882 AM · Brisbane', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3' },
 
-  { id: 'bbc-ws', name: 'BBC World Service', region: 'United Kingdom', frequency: 'Global', language: 'English', description: 'World news', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service' },
-  { id: 'lbc-news', name: 'LBC News', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rolling UK news', stream: 'https://media-ssl.musicradio.com/LBCNewsUK' },
-  { id: 'times-radio', name: 'Times Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News, analysis and interviews', stream: 'https://times.live.stream.broadcasting.news/stream' },
-  { id: 'talksport', name: 'talkSPORT', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Sports news and talk', stream: 'https://radio.talksport.com/stream' },
-  { id: 'gb-news-radio', name: 'GB News Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News and opinion', stream: 'https://listen-gbnews.sharp-stream.com/gbnews.mp3' },
-  { id: 'talk-radio', name: 'TalkRadio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News and debate', stream: 'https://radio.talkradio.co.uk/stream' },
 
-  { id: 'npr', name: 'NPR', region: 'United States', frequency: 'National', language: 'English', description: 'News and culture', stream: 'https://npr-ice.streamguys1.com/live.mp3' },
-  { id: 'bloomberg-radio', name: 'Bloomberg Radio', region: 'United States', frequency: '1130 AM · New York', language: 'English', description: 'Business and markets', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRAMAAC48.aac' },
-  { id: 'fox-news-radio', name: 'Fox News Radio', region: 'United States', frequency: 'National', language: 'English', description: 'News and talk', stream: 'https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web' },
-  { id: 'msnbc', name: 'MSNBC', region: 'United States', frequency: 'National', language: 'English', description: 'News and analysis', stream: 'https://tunein.cdnstream1.com/3511_96.mp3' },
-  { id: 'rfi-english', name: 'RFI English', region: 'France', frequency: 'Global', language: 'English', description: 'World news from Paris', stream: 'https://rfienanglais64k.ice.infomaniak.ch/rfienanglais-64.mp3' },
-  { id: 'cfrb-1010', name: 'CFRB 1010', region: 'Canada', frequency: '1010 AM · Toronto', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CFRBAM.mp3' },
 
   // Singapore
 
 
   // Malaysia
-  { id: 'radio-klasik', name: 'Radio Klasik', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'Classic Malay music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3' },
-  { id: 'traxx-fm', name: 'Traxx FM', region: 'Malaysia', frequency: 'National', language: 'English', description: 'Music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FM.mp3' },
-  { id: 'ai-fm', name: 'Ai FM', region: 'Malaysia', frequency: 'National', language: 'Chinese', description: 'Chinese music, news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FM.mp3' },
-  { id: 'suria-fm', name: 'Suria FM', region: 'Malaysia', frequency: '105.3 FM', language: 'Malay', description: 'Malay music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3' },
-  { id: '988-my', name: '988', region: 'Malaysia', frequency: '98.8 FM', language: 'Chinese', description: 'Chinese music and entertainment', stream: 'https://28103.live.streamtheworld.com/988_FMAAC.aac' },
-  { id: 'fly-fm', name: 'Fly FM', region: 'Malaysia', frequency: '95.8 FM', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.rcs.revma.com/q17aka9mtd3vv' },
-  { id: 'sabah-vfm', name: 'Sabah VFM', region: 'Malaysia', frequency: '92.7 FM · Sabah', language: 'Malay', description: 'Sabah news, music and community', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac' },
-  { id: 'redfm', name: 'REDfm', region: 'Malaysia', frequency: '104.9 FM', language: 'English', description: 'Music, news and entertainment', stream: 'https://22273.live.streamtheworld.com/RED_FMAAC.aac' },
-  { id: 'hot-fm-my', name: 'Hot FM', region: 'Malaysia', frequency: '97.6 FM', language: 'Malay', description: 'Malay hit music, breakfast show and entertainment', stream: 'https://stream.rcs.revma.com/drakdf8mtd3vv' },
 
   // Indonesia
-  { id: 'rri-pro3', name: 'RRI Pro 3', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'National news and current affairs', stream: 'https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3' },
-  { id: 'elshinta', name: 'Elshinta', region: 'Indonesia', frequency: '90.0 FM · Jakarta', language: 'Indonesian', description: 'News, talk and information', stream: 'https://stream-ssl.arenastreaming.com:8000/jakarta' },
-  { id: 'sonora', name: 'Sonora 92.0', region: 'Indonesia', frequency: '92.0 FM · Jakarta', language: 'Indonesian', description: 'News and talk radio', stream: 'https://sonora-radio.arenastreaming.com/8130/stream' },
-  { id: 'rri-pro1', name: 'RRI Pro 1', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'News, culture and entertainment', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3' },
-  { id: 'rri-pro4', name: 'RRI Pro 4', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'Culture and regional music', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3' },
-  { id: 'gen-fm', name: 'Gen 98.7 FM', region: 'Indonesia', frequency: '98.7 FM · Jakarta', language: 'Indonesian', description: 'Pop music and entertainment', stream: 'https://ic2.mari.co.id:8443/genfm' },
-  { id: 'prambors', name: 'Prambors', region: 'Indonesia', frequency: '102.2 FM · Jakarta', language: 'Indonesian', description: 'Youth music and entertainment', stream: 'https://stream.rcs.revma.com/h77wwp48kxcwv' },
-  { id: 'delta-fm', name: 'Delta FM', region: 'Indonesia', frequency: '99.1 FM · Jakarta', language: 'Indonesian', description: 'Music and lifestyle', stream: 'https://stream.rcs.revma.com/k02rmq48kxcwv' },
-  { id: 'most-1058', name: 'Most 105.8', region: 'Indonesia', frequency: '105.8 FM · Jakarta', language: 'Indonesian', description: 'Music and entertainment', stream: 'https://ic2.mari.co.id:8443/mostfm' },
-  { id: 'jak-101', name: 'Jak 101 FM', region: 'Indonesia', frequency: '101.0 FM · Jakarta', language: 'Indonesian', description: 'Music, news and entertainment', stream: 'https://ic2.mari.co.id:8443/jakfm' },
 
   // Australia pop and entertainment
-  { id: 'nova-100', name: 'Nova 100', region: 'Australia', frequency: '100.3 FM · Melbourne', language: 'English', description: 'Pop music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac' },
-  { id: 'kiis-1011', name: 'KIIS 101.1', region: 'Australia', frequency: '101.1 FM · Melbourne', language: 'English', description: 'Hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1011.mp3' },
-  { id: '2day-fm', name: '2Day FM', region: 'Australia', frequency: '104.1 FM · Sydney', language: 'English', description: 'Pop music and entertainment', stream: 'https://legacy.scahw.com.au/2day_32' },
-  { id: 'triple-m', name: 'Triple M Adelaide', region: 'Australia', frequency: '104.7 FM · Adelaide', language: 'English', description: 'Rock, sport and entertainment', stream: 'https://legacy.scahw.com.au/5mmm_32' },
-  { id: 'smooth-80s', name: 'Smooth 80s', region: 'Australia', frequency: 'Digital', language: 'English', description: '80s music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac' },
-  { id: 'au-3zzz', name: '3ZZZ 92.3', region: 'Australia', frequency: '92.3 FM Melbourne', language: 'Multilingual', description: 'Melbourne ethnic community radio in many languages', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZ.mp3' },
-  { id: 'au-3rrr', name: 'Triple R 102.7', region: 'Australia', frequency: '102.7 FM Melbourne', language: 'English', description: 'Melbourne independent and community radio', stream: 'https://ondemand.rrr.org.au/getstream?id=wshq' },
-  { id: 'au-3mbs', name: '3MBS 103.5', region: 'Australia', frequency: '103.5 FM Melbourne', language: 'English', description: 'Melbourne classical music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3MBS.mp3' },
-  { id: 'au-3cr', name: '3CR 855AM', region: 'Australia', frequency: '855 AM Melbourne', language: 'English', description: 'Melbourne community and activist radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3CR.mp3' },
-  { id: 'au-gold104', name: 'Gold 104.3', region: 'Australia', frequency: '104.3 FM Melbourne', language: 'English', description: 'Classic hits for Melbourne', stream: 'https://ais-arn.streamguys1.com/au_004_icy' },
-  { id: 'au-fox1019', name: 'Fox 101.9', region: 'Australia', frequency: '101.9 FM Melbourne', language: 'English', description: 'Melbourne hit music and breakfast radio', stream: 'https://legacy.scahw.com.au/3fox_128' },
-  { id: 'au-joy949', name: 'JOY 94.9', region: 'Australia', frequency: '94.9 FM Melbourne', language: 'English', description: 'Melbourne LGBTIQA+ community radio', stream: 'https://stream.joy.org.au/proxy/joy949?mp=/live' },
-  { id: 'au-kiis1065', name: 'KIIS 106.5', region: 'Australia', frequency: '106.5 FM Sydney', language: 'English', description: 'Sydney hit music and breakfast radio', stream: 'https://ais-arn.streamguys1.com/au_007_icy' },
-  { id: 'au-wsfm1017', name: 'WSFM 101.7', region: 'Australia', frequency: '101.7 FM Sydney', language: 'English', description: 'Classic hits for Sydney', stream: 'https://ais-arn.streamguys1.com/au_002_icy' },
-  { id: 'au-2sm', name: '2SM 1269AM', region: 'Australia', frequency: '1269 AM Sydney', language: 'English', description: 'Sydney talk and classic hits', stream: 'https://cast4.asurahosting.com/proxy/2sm1269/stream' },
-  { id: 'au-2rph', name: '2RPH 1224AM', region: 'Australia', frequency: '1224 AM Sydney', language: 'English', description: 'Sydney radio reading service', stream: 'https://23203.live.streamtheworld.com/2RPH.mp3' },
-  { id: 'au-fbi', name: 'FBi Radio 94.5', region: 'Australia', frequency: '94.5 FM Sydney', language: 'English', description: 'Sydney independent music and culture', stream: 'https://streamer.fbiradio.com/stream' },
-  { id: 'au-2ser', name: '2SER 107.3', region: 'Australia', frequency: '107.3 FM Sydney', language: 'English', description: 'Sydney community radio and ideas', stream: 'https://livestream.2ser.com/streamrelay' },
-  { id: 'au-nova969', name: 'Nova 96.9', region: 'Australia', frequency: '96.9 FM Sydney', language: 'English', description: 'Sydney hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac' },
-  { id: 'au-triplem-sydney', name: 'Triple M Sydney 104.9', region: 'Australia', frequency: '104.9 FM Sydney', language: 'English', description: 'Sydney rock, sport and comedy', stream: 'https://legacy.scahw.com.au/2mmm_128' },
 
   // UK pop and entertainment
-  { id: 'capital-uk', name: 'Capital FM', region: 'United Kingdom', frequency: '95.8 FM · London', language: 'English', description: 'Hit music and entertainment', stream: 'https://media-ice.musicradio.com/CapitalMP3' },
-  { id: 'heart-london', name: 'Heart London', region: 'United Kingdom', frequency: '106.2 FM · London', language: 'English', description: 'Pop music and entertainment', stream: 'https://ice-the.musicradio.com/HeartLondonMP3' },
-  { id: 'virgin-uk', name: 'Virgin Radio UK', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock and entertainment', logo: 'https://cdn-profiles.tunein.com/s266113/images/logod.png', stream: 'https://radio.virginradio.co.uk/stream' },
-  { id: 'classic-fm', name: 'Classic FM', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Classical music', stream: 'https://media-ice.musicradio.com/ClassicFMMP3' },
-  { id: 'radio-x', name: 'Radio X', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock and alternative music', stream: 'https://icecast.thisisdax.com/RadioXUKMP3' },
 
   // BBC national, nations and local radio — every HLS stream probed live before shipping.
-  { id: 'bbc-radio-1', name: 'BBC Radio 1', region: 'United Kingdom', frequency: '89.7–99.4 FM · National', language: 'English', description: 'New music, chart hits and entertainment', stream: 'https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-1-dance', name: 'BBC Radio 1 Dance', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Dance music from the Radio 1 DJs', stream: 'https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-1xtra', name: 'BBC Radio 1Xtra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Black music, UK rap and grime', stream: 'https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-1-anthems', name: 'BBC Radio 1 Anthems', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'All-day anthems from Radio 1', stream: 'https://as-hls-ww.live.cf.md.bbci.co.uk/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-2', name: 'BBC Radio 2', region: 'United Kingdom', frequency: '88–91 FM · National', language: 'English', description: 'Music, entertainment and conversation', stream: 'https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-3', name: 'BBC Radio 3', region: 'United Kingdom', frequency: '90–93 FM · National', language: 'English', description: 'Classical music, jazz, drama and arts', stream: 'https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-3-unwind', name: 'BBC Radio 3 Unwind', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Relaxing classical music to unwind', stream: 'https://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-4', name: 'BBC Radio 4', region: 'United Kingdom', frequency: '92–96 FM · National', language: 'English', description: 'Speech, news, drama, comedy and thought', stream: 'https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-4-extra', name: 'BBC Radio 4 Extra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Comedy, drama and archive classics', stream: 'https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-5-live', name: 'BBC Radio 5 Live', region: 'United Kingdom', frequency: '693/909 AM · National', language: 'English', description: 'Live sport, news and phone-ins', stream: 'https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-5-sports-extra', name: 'BBC Radio 5 Live Sports Extra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Live sport commentaries and coverage', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8' },
-  { id: 'bbc-6-music', name: 'BBC Radio 6 Music', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Alternative music and documentaries', stream: 'https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-asian-network', name: 'BBC Asian Network', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'British Asian music, news and debate', stream: 'https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-scotland', name: 'BBC Radio Scotland', region: 'United Kingdom', frequency: 'FM · Scotland', language: 'English', description: 'Scottish music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-scotland-extra', name: 'BBC Radio Scotland Extra', region: 'United Kingdom', frequency: 'MW · Scotland', language: 'English', description: 'Extra coverage from BBC Scotland', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_scotland_mw.m3u8' },
-  { id: 'bbc-radio-nan-gaidheal', name: 'BBC Radio nan Gàidheal', region: 'United Kingdom', frequency: 'FM · Scotland', language: 'Scottish Gaelic', description: 'Gaelic music, news and culture', stream: 'https://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-wales', name: 'BBC Radio Wales', region: 'United Kingdom', frequency: 'FM · Wales', language: 'English', description: 'Welsh music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-cymru', name: 'BBC Radio Cymru', region: 'United Kingdom', frequency: 'FM · Wales', language: 'Welsh', description: 'Welsh-language music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-cymru-2', name: 'BBC Radio Cymru 2', region: 'United Kingdom', frequency: 'DAB · Wales', language: 'Welsh', description: 'Welsh alternative music and speech', stream: 'https://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-ulster', name: 'BBC Radio Ulster', region: 'United Kingdom', frequency: 'FM · Northern Ireland', language: 'English', description: 'Northern Ireland music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-foyle', name: 'BBC Radio Foyle', region: 'United Kingdom', frequency: 'FM · Northern Ireland', language: 'English', description: 'Local radio for the north west', stream: 'https://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-orkney', name: 'BBC Radio Orkney', region: 'United Kingdom', frequency: 'FM · Orkney', language: 'English', description: 'Local radio for Orkney', stream: 'https://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-shetland', name: 'BBC Radio Shetland', region: 'United Kingdom', frequency: 'FM · Shetland', language: 'English', description: 'Local radio for Shetland', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shetland.m3u8' },
-  { id: 'bbc-ws-europe', name: 'BBC World Service Europe', region: 'United Kingdom', frequency: 'Online · Europe', language: 'English', description: 'BBC World Service for Europe', stream: 'https://as-hls-ww-live.akamaized.net/pool_86406537/live/ww/bbc_world_service_europe/bbc_world_service_europe.isml/bbc_world_service_europe-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-ws-news', name: 'BBC World Service News', region: 'United Kingdom', frequency: 'Online · Worldwide', language: 'English', description: 'World news from the BBC', stream: 'https://as-hls-ww.live.cf.md.bbci.co.uk/pool_07364996/live/ww/bbc_world_service_news_internet/bbc_world_service_news_internet.isml/bbc_world_service_news_internet-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-ws-australasia', name: 'BBC World Service Australasia', region: 'United Kingdom', frequency: 'Online · Australasia', language: 'English', description: 'BBC World Service for Australasia', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_australasia' },
-  { id: 'bbc-ws-east-asia', name: 'BBC World Service East Asia', region: 'United Kingdom', frequency: 'Online · East Asia', language: 'English', description: 'BBC World Service for East Asia', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_east_asia' },
-  { id: 'bbc-radio-berkshire', name: 'BBC Radio Berkshire', region: 'United Kingdom', frequency: 'FM/DAB · Berkshire', language: 'English', description: 'BBC local radio for Berkshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/bbc_radio_berkshire-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-bristol', name: 'BBC Radio Bristol', region: 'United Kingdom', frequency: 'FM/DAB · Bristol', language: 'English', description: 'BBC local radio for Bristol', stream: 'https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-cambridgeshire', name: 'BBC Radio Cambridgeshire', region: 'United Kingdom', frequency: 'FM/DAB · Cambridgeshire', language: 'English', description: 'BBC local radio for Cambridgeshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-cornwall', name: 'BBC Radio Cornwall', region: 'United Kingdom', frequency: 'FM/DAB · Cornwall', language: 'English', description: 'BBC local radio for Cornwall', stream: 'https://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-coventry-warwickshire', name: 'BBC Coventry & Warwickshire', region: 'United Kingdom', frequency: 'FM/DAB · Coventry & Warwickshire', language: 'English', description: 'BBC local radio for Coventry & Warwickshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-cumbria', name: 'BBC Radio Cumbria', region: 'United Kingdom', frequency: 'FM/DAB · Cumbria', language: 'English', description: 'BBC local radio for Cumbria', stream: 'https://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-derby', name: 'BBC Radio Derby', region: 'United Kingdom', frequency: 'FM/DAB · Derby', language: 'English', description: 'BBC local radio for Derby', stream: 'https://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-devon', name: 'BBC Radio Devon', region: 'United Kingdom', frequency: 'FM/DAB · Devon', language: 'English', description: 'BBC local radio for Devon', stream: 'https://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-essex', name: 'BBC Radio Essex', region: 'United Kingdom', frequency: 'FM/DAB · Essex', language: 'English', description: 'BBC local radio for Essex', stream: 'https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-gloucestershire', name: 'BBC Radio Gloucestershire', region: 'United Kingdom', frequency: 'FM/DAB · Gloucestershire', language: 'English', description: 'BBC local radio for Gloucestershire', stream: 'https://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-guernsey', name: 'BBC Radio Guernsey', region: 'United Kingdom', frequency: 'FM/DAB · Guernsey', language: 'English', description: 'BBC local radio for Guernsey', stream: 'https://as-hls-ww-live.akamaized.net/pool_65313722/live/ww/bbc_radio_guernsey/bbc_radio_guernsey.isml/bbc_radio_guernsey-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-hereford-worcester', name: 'BBC Radio Hereford & Worcester', region: 'United Kingdom', frequency: 'FM/DAB · Hereford & Worcester', language: 'English', description: 'BBC local radio for Hereford & Worcester', stream: 'https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-humberside', name: 'BBC Radio Humberside', region: 'United Kingdom', frequency: 'FM/DAB · Humberside', language: 'English', description: 'BBC local radio for Humberside', stream: 'https://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-jersey', name: 'BBC Radio Jersey', region: 'United Kingdom', frequency: 'FM/DAB · Jersey', language: 'English', description: 'BBC local radio for Jersey', stream: 'https://as-hls-ww-live.akamaized.net/pool_14000630/live/ww/bbc_radio_jersey/bbc_radio_jersey.isml/bbc_radio_jersey-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-kent', name: 'BBC Radio Kent', region: 'United Kingdom', frequency: 'FM/DAB · Kent', language: 'English', description: 'BBC local radio for Kent', stream: 'https://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-lancashire', name: 'BBC Radio Lancashire', region: 'United Kingdom', frequency: 'FM/DAB · Lancashire', language: 'English', description: 'BBC local radio for Lancashire', stream: 'https://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-leeds', name: 'BBC Radio Leeds', region: 'United Kingdom', frequency: 'FM/DAB · Leeds', language: 'English', description: 'BBC local radio for Leeds', stream: 'https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-leicester', name: 'BBC Radio Leicester', region: 'United Kingdom', frequency: 'FM/DAB · Leicester', language: 'English', description: 'BBC local radio for Leicester', stream: 'https://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-lincolnshire', name: 'BBC Radio Lincolnshire', region: 'United Kingdom', frequency: 'FM/DAB · Lincolnshire', language: 'English', description: 'BBC local radio for Lincolnshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-london', name: 'BBC Radio London', region: 'United Kingdom', frequency: 'FM/DAB · London', language: 'English', description: 'BBC local radio for London', stream: 'https://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-manchester', name: 'BBC Radio Manchester', region: 'United Kingdom', frequency: 'FM/DAB · Manchester', language: 'English', description: 'BBC local radio for Manchester', stream: 'https://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-merseyside', name: 'BBC Radio Merseyside', region: 'United Kingdom', frequency: 'FM/DAB · Merseyside', language: 'English', description: 'BBC local radio for Merseyside', stream: 'https://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-newcastle', name: 'BBC Radio Newcastle', region: 'United Kingdom', frequency: 'FM/DAB · Newcastle', language: 'English', description: 'BBC local radio for Newcastle', stream: 'https://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-norfolk', name: 'BBC Radio Norfolk', region: 'United Kingdom', frequency: 'FM/DAB · Norfolk', language: 'English', description: 'BBC local radio for Norfolk', stream: 'https://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-northampton', name: 'BBC Radio Northampton', region: 'United Kingdom', frequency: 'FM/DAB · Northampton', language: 'English', description: 'BBC local radio for Northampton', stream: 'https://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-nottingham', name: 'BBC Radio Nottingham', region: 'United Kingdom', frequency: 'FM/DAB · Nottingham', language: 'English', description: 'BBC local radio for Nottingham', stream: 'https://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-oxford', name: 'BBC Radio Oxford', region: 'United Kingdom', frequency: 'FM/DAB · Oxford', language: 'English', description: 'BBC local radio for Oxford', stream: 'https://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-sheffield', name: 'BBC Radio Sheffield', region: 'United Kingdom', frequency: 'FM/DAB · Sheffield', language: 'English', description: 'BBC local radio for Sheffield', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_sheffield.m3u8' },
-  { id: 'bbc-radio-shropshire', name: 'BBC Radio Shropshire', region: 'United Kingdom', frequency: 'FM/DAB · Shropshire', language: 'English', description: 'BBC local radio for Shropshire', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shropshire.m3u8' },
-  { id: 'bbc-radio-solent', name: 'BBC Radio Solent', region: 'United Kingdom', frequency: 'FM/DAB · Solent', language: 'English', description: 'BBC local radio for Solent', stream: 'https://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-somerset', name: 'BBC Radio Somerset', region: 'United Kingdom', frequency: 'FM/DAB · Somerset', language: 'English', description: 'BBC local radio for Somerset', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_somerset_sound.m3u8' },
-  { id: 'bbc-radio-stoke', name: 'BBC Radio Stoke', region: 'United Kingdom', frequency: 'FM/DAB · Stoke', language: 'English', description: 'BBC local radio for Stoke', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_stoke.m3u8' },
-  { id: 'bbc-radio-suffolk', name: 'BBC Radio Suffolk', region: 'United Kingdom', frequency: 'FM/DAB · Suffolk', language: 'English', description: 'BBC local radio for Suffolk', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_suffolk.m3u8' },
-  { id: 'bbc-radio-surrey', name: 'BBC Radio Surrey', region: 'United Kingdom', frequency: 'FM/DAB · Surrey', language: 'English', description: 'BBC local radio for Surrey', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_surrey.m3u8' },
-  { id: 'bbc-radio-sussex', name: 'BBC Radio Sussex', region: 'United Kingdom', frequency: 'FM/DAB · Sussex', language: 'English', description: 'BBC local radio for Sussex', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_sussex.m3u8' },
-  { id: 'bbc-radio-tees', name: 'BBC Radio Tees', region: 'United Kingdom', frequency: 'FM/DAB · Tees', language: 'English', description: 'BBC local radio for Tees', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_tees.m3u8' },
-  { id: 'bbc-radio-three-counties', name: 'BBC Three Counties Radio', region: 'United Kingdom', frequency: 'FM/DAB · Beds, Herts & Bucks', language: 'English', description: 'BBC local radio for Bedfordshire, Hertfordshire and Buckinghamshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-west-midlands', name: 'BBC Radio West Midlands', region: 'United Kingdom', frequency: 'FM/DAB · West Midlands', language: 'English', description: 'BBC local radio for West Midlands', stream: 'https://as-hls-ww-live.akamaized.net/pool_05353924/live/ww/bbc_wm/bbc_wm.isml/bbc_wm-audio%3d128000.norewind.m3u8' },
-  { id: 'bbc-radio-wiltshire', name: 'BBC Radio Wiltshire', region: 'United Kingdom', frequency: 'FM/DAB · Wiltshire', language: 'English', description: 'BBC local radio for Wiltshire', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_wiltshire.m3u8' },
-  { id: 'bbc-radio-york', name: 'BBC Radio York', region: 'United Kingdom', frequency: 'FM/DAB · York', language: 'English', description: 'BBC local radio for York', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_york.m3u8' },
 
   // UK rock and alternative — British peers of KROQ. Every stream probed live before shipping.
-  { id: 'planet-rock', name: 'Planet Rock', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Where rock lives — classic and modern rock', logo: 'https://cdn-profiles.tunein.com/s2377/images/logod.png', stream: 'https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=100&aw_0_1st.skey=1602676850' },
-  { id: 'absolute-radio', name: 'Absolute Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock, indie and anthems', logo: 'https://www.radioportal.ecatolico.com/images/stations/absoluteradio.webp', stream: 'https://stream-ar.hellorayo.co.uk/absoluteradio.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'absolute-classic-rock', name: 'Absolute Classic Rock', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Greatest rock of all time', stream: 'https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'absolute-90s', name: 'Absolute 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and indie from the 1990s', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png', stream: 'https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'absolute-00s', name: 'Absolute 00s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and indie from the 2000s', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796903/brand_manager/stations/u9pb7pyvwufaywva8qfv.png', stream: 'https://stream-ar.hellorayo.co.uk/absolute00shigh.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'radio-x-classic', name: 'Radio X Classic Rock', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Classic rock favourites', logo: 'https://www.google.com/s2/favicons?domain=radiox.co.uk&sz=128', stream: 'https://media-ice.musicradio.com/RadioXClassicRockMP3' },
-  { id: 'radio-x-90s', name: 'Radio X 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Indie and rock from the 1990s', logo: 'https://www.google.com/s2/favicons?domain=radiox.co.uk&sz=128', stream: 'https://media-ice.musicradio.com/RadioX90sMP3' },
-  { id: 'nme1', name: 'NME 1', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Indie, alternative and new music from NME', logo: 'https://www.google.com/s2/favicons?domain=nme.com&sz=128', stream: 'https://listen-msmn.sharp-stream.com/nme1.mp3' },
-  { id: 'nme2', name: 'NME 2', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'The next wave of alternative music', logo: 'https://www.google.com/s2/favicons?domain=nme.com&sz=128', stream: 'https://listen-msmn.sharp-stream.com/nme2.mp3' },
-  { id: 'nts1', name: 'NTS Radio 1', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Leftfield, electronic and eclectic from London', logo: 'https://www.google.com/s2/favicons?domain=nts.live&sz=128', stream: 'https://stream-relay-geo.ntslive.net/stream' },
-  { id: 'nts2', name: 'NTS Radio 2', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Second channel of live shows from London', logo: 'https://www.google.com/s2/favicons?domain=nts.live&sz=128', stream: 'https://stream-relay-geo.ntslive.net/stream2' },
-  { id: 'soho-radio', name: 'Soho Radio', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Independent music and culture from Soho', logo: 'https://www.google.com/s2/favicons?domain=sohoradiolondon.com&sz=128', stream: 'https://sohoradiomusic.doughunt.co.uk:8010/128mp3' },
-  { id: 'total-rock', name: 'TotalRock', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Rock and metal from London', logo: 'https://www.google.com/s2/favicons?domain=totalrock.com&sz=128', stream: 'https://s3.citrus3.com:8056/stream' },
-  { id: 'radio-wigwam', name: 'Radio Wigwam', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Indie and unsigned bands', logo: 'https://www.google.com/s2/favicons?domain=radiowigwam.co.uk&sz=128', stream: 'https://streaming.broadcast.radio/radio-wigwam' },
-  { id: 'hearme-00s', name: 'HearMe 00s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and pop from the 2000s', logo: 'https://www.google.com/s2/favicons?domain=hearme.fm&sz=128', stream: 'https://radio.hearme.fm:8130/stream' },
-  { id: 'amazing-uk', name: 'Amazing Radio UK', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'New and unsigned British music', logo: 'https://www.google.com/s2/favicons?domain=amazingradio.com&sz=128', stream: 'https://amazingradio.stream.laut.fm/amazingradio' },
-  { id: 'caroline-uk', name: 'Radio Caroline', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'The legendary British rock and pop station', logo: 'https://www.google.com/s2/favicons?domain=radiocaroline.co.uk&sz=128', stream: 'https://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3' },
 
   // USA pop and entertainment
-  { id: 'z100', name: 'Z100', region: 'United States', frequency: '100.3 FM · New York', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.revma.ihrhls.com/zc1469' },
-  { id: 'kiis-la', name: 'KIIS FM', region: 'United States', frequency: '102.7 FM · Los Angeles', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.revma.ihrhls.com/zc185' },
-  { id: 'hot-97', name: 'Hot 97', region: 'United States', frequency: '97.1 FM · New York', language: 'English', description: 'Hip hop and R&B', stream: 'https://18313.live.streamtheworld.com/WQHTFMAAC.aac' },
-  { id: 'power-105', name: 'Power 105.1', region: 'United States', frequency: '105.1 FM · New York', language: 'English', description: 'Hip hop and R&B', stream: 'https://stream.revma.ihrhls.com/zc1481' },
-  { id: 'kroq', name: 'KROQ', region: 'United States', frequency: '106.7 FM · Los Angeles', language: 'English', description: 'Rock and alternative', stream: 'https://live.amperwave.net/direct/audacy-kroqfmaac-imc' },
 
   // US rock and alternative — KROQ peers. Every stream probed live before shipping.
-  { id: 'alt-987', name: 'ALT 98.7', region: 'United States', frequency: '98.7 FM · Los Angeles', language: 'English', description: 'LA alternative rock', stream: 'https://stream.revma.ihrhls.com/zc201' },
-  { id: 'dc101', name: 'DC101', region: 'United States', frequency: '101.1 FM · Washington DC', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc2525' },
-  { id: 'the-end-clt', name: '106.5 The End', region: 'United States', frequency: '106.5 FM · Charlotte', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc1597' },
-  { id: 'buzz-houston', name: 'The Buzz 94.5', region: 'United States', frequency: '94.5 FM · Houston', language: 'English', description: 'Houston rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc2281' },
-  { id: 'wjrr-orlando', name: 'WJRR 101.1', region: 'United States', frequency: '101.1 FM · Orlando', language: 'English', description: 'Orlando rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc593' },
-  { id: 'q1033', name: 'Q103.3', region: 'United States', frequency: '103.3 FM · Temecula', language: 'English', description: 'Alternative and hard rock', stream: 'https://stream.revma.ihrhls.com/zc5130' },
-  { id: 'kink-pdx', name: 'KINK 101.9', region: 'United States', frequency: '101.9 FM · Portland', language: 'English', description: 'Portland modern rock and indie', stream: 'https://live.amperwave.net/direct/alphacorporate-kinkfmmp3-ibc4' },
-  { id: 'wtts-indy', name: '92.3 WTTS', region: 'United States', frequency: '92.3 FM · Indianapolis', language: 'English', description: 'Alternative and new music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WTTSAAC.aac' },
-  { id: 'alt-x', name: '113.FM Alt-X', region: 'United States', frequency: 'Digital', language: 'English', description: '90s and 2000s alternative', stream: 'https://113fm-atunwadigital.streamguys1.com/1001' },
-  { id: 'bob-rocks', name: '92.1 Bob Rocks', region: 'United States', frequency: '92.1 FM · Alabama', language: 'English', description: 'Rock and alternative', stream: 'https://hjv.streamguys1.com/wbhb.mp3' },
-  { id: 'third-rock', name: 'Third Rock Radio', region: 'United States', frequency: 'Digital', language: 'English', description: 'Indie and alternative', stream: 'https://rfcm.streamguys1.com/thirdrock-mp3' },
-  { id: 'wmms', name: '100.7 WMMS', region: 'United States', frequency: '100.7 FM · Cleveland', language: 'English', description: 'The Buzzard — classic and modern rock', stream: 'https://stream.revma.ihrhls.com/zc1741' },
-  { id: 'wdve', name: '102.5 WDVE', region: 'United States', frequency: '102.5 FM · Pittsburgh', language: 'English', description: 'Pittsburgh rock', stream: 'https://stream.revma.ihrhls.com/zc2017' },
-  { id: 'q1043', name: 'Q104.3', region: 'United States', frequency: '104.3 FM · New York', language: 'English', description: 'New York classic rock', stream: 'https://stream.revma.ihrhls.com/zc1465' },
 
   // China pop and entertainment
-  { id: 'shanghai-101', name: 'Shanghai FM 101', region: 'China', frequency: '101.7 FM · Shanghai', language: 'Chinese', description: 'Pop music and entertainment', stream: 'https://lhttp.qingting.fm/live/274/64k.mp3' },
-  { id: 'sdba-947', name: 'SDBA Classics 94.7', region: 'China', frequency: '94.7 FM · Shanghai', language: 'Chinese', description: 'Classical and easy listening', stream: 'https://lhttp.qingting.fm/live/267/64k.mp3' },
 
   // Saudi Arabia and the Middle East
-  { id: 'saudi-quran', name: 'Saudi Quran Radio', region: 'Saudi Arabia', frequency: 'National', language: 'Arabic', description: 'Quran recitation', stream: 'https://stream.radiojar.com/0tpy1h0kxtzuv' },
-  { id: 'dubai-eye', name: 'Dubai Eye 103.8', region: 'United Arab Emirates', frequency: '103.8 FM · Dubai', language: 'English', description: 'News, talk and entertainment', stream: 'https://gbradio.cdn.tibus.net/U105' },
-  { id: 'bbc-arabic', name: 'BBC Arabic Radio', region: 'Middle East', frequency: 'Global', language: 'Arabic', description: 'World news in Arabic', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio' },
-  { id: 'mc-doualiya', name: 'Monte Carlo Doualiya', region: 'Middle East', frequency: 'Global', language: 'Arabic', description: 'News and culture in Arabic', stream: 'https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3' },
 
   // Bali
-  { id: 'kuta-radio', name: 'Kuta Radio 106', region: 'Indonesia · Bali', frequency: '106.0 FM · Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://a7.siar.us/listen/radiokutafm/stream' },
-  { id: 'galuh-fm', name: 'Galuh FM Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and culture', stream: 'https://a12.siar.us:8390/stream' },
-  { id: 'radio-ar-bali', name: 'Radio AR Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://live.radioarbali.com:8450/radioar' },
 
   // Community and genre radio
-  { id: 'top-radio538', name: 'Radio 538', region: 'Top Hits', frequency: '538', language: 'Dutch', description: 'Dutch top-40 pop and dance hits', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3' },
-  { id: 'top-qmusic', name: 'Qmusic', region: 'Top Hits', frequency: 'National', language: 'Dutch', description: 'Contemporary pop hits from the Netherlands', stream: 'https://stream.qmusic.nl/qmusic/mp3' },
-  { id: 'top-nrj', name: 'NRJ', region: 'Top Hits', frequency: '100.3 FM', language: 'French', description: 'French pop and chart hits', stream: 'https://streaming.nrjaudio.fm/ou7xugf3s5gi' },
-  { id: 'top-oe3', name: 'Hitradio Ö3', region: 'Top Hits', frequency: 'National', language: 'German', description: 'Austrian pop and current chart hits', stream: 'https://orf-live.ors-shoutcast.at/oe3-q2a' },
-  { id: 'top-1live', name: '1LIVE', region: 'Top Hits', frequency: 'National', language: 'German', description: 'German pop, rock and new music', stream: 'https://wdr-1live-live.icecast.wdr.de/wdr/1live/live/mp3/128/stream.mp3' },
-  { id: 'top-swr3', name: 'SWR3', region: 'Top Hits', frequency: 'National', language: 'German', description: 'Pop and rock hits for Germany’s southwest', stream: 'https://liveradio.swr.de/sw282p3/swr3/' },
-  { id: 'top-los40', name: 'LOS40', region: 'Top Hits', frequency: '100.0 FM', language: 'Spanish', description: 'Spain’s top-40 pop and dance hits', stream: 'https://25603.live.streamtheworld.com/LOS40_SC' },
-  { id: 'top-virgin-italy', name: 'Virgin Radio Italy', region: 'Top Hits', frequency: 'National', language: 'Italian', description: 'Italian and international rock hits', stream: 'https://icy.unitedradio.it/Virgin.mp3' },
-  { id: 'genre-top-hits', name: '1LIVE Top Hits', region: 'Community & genres', frequency: 'Top hits', language: 'English', description: 'Current chart hits around the clock', stream: 'https://wdr-1live-tophits.icecast.wdr.de/wdr/1live/tophits/mp3/128/stream.mp3' },
-  { id: 'genre-90s', name: '90s90s Dance Radio', region: 'Community & genres', frequency: '90s', language: 'English', description: 'Dance and pop from the 1990s', stream: 'https://regiocast.streamabc.net/regc-90s90sdanceradio-mp3-192-7820726' },
-  { id: 'genre-hiphop', name: 'TNT Hip Hop Radio', region: 'Community & genres', frequency: 'Hip hop', language: 'English', description: 'Hip hop, rap and R&B', stream: 'https://tntradio.hostingradio.ru:8027/hhr128.mp3' },
-  { id: 'britpop-bob', name: 'Radio Bob! Britpop', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop and Britrock around the clock', stream: 'https://regiocast.streamabc.net/regc-bobbritpop-mp3-192-5617717' },
-  { id: 'britpop-maximum', name: 'Radio Maximum — Britpop', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop, British indie and guitar anthems', stream: 'https://maximum-britpop.hostingradio.ru/maxbritpop96.aacp' },
-  { id: 'britpop-fuzzy', name: 'Fuzzy Radio', region: 'Britpop', frequency: 'Indie', language: 'English', description: 'British indie, Britpop and alternative guitar music', stream: 'https://vega.streamerr.co:8730/radio.mp3' },
-  { id: 'genre-britpop', name: 'Britpop Radio', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop, Madchester and 90s British guitar music', stream: 'https://stream.laut.fm/britpop' },
-  { id: 'decade-absolute-00s', name: 'Absolute Radio 00s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Pop, rock and indie hits from the 2000s', stream: 'https://stream-ar.hellorayo.co.uk/absolute00shigh.aac' },
-  { id: 'decade-heart-00s', name: 'Heart 00s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Big pop hits from the 2000s', stream: 'https://media-ssl.musicradio.com/Heart00sMP3' },
-  { id: 'decade-0n-2000s', name: '0N 2000s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Nonstop 2000s pop and chart music', stream: 'https://0n-2000s.radionetz.de/0n-2000s.mp3' },
-  { id: 'decade-sunshine-2000s', name: 'Sunshine Live 2000s', region: '2000s & 2010s', frequency: '2000s', language: 'German', description: '2000s dance, pop and club hits', stream: 'https://stream.sunshine-live.de/2000er/mp3-192/' },
-  { id: 'decade-hitfm-2000s', name: 'Hit FM 2000s Hits', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'The biggest hits of the 2000s', stream: 'https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac' },
-  { id: 'decade-absolute-10s', name: 'Absolute Radio 10s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Pop, rock and indie hits from the 2010s', stream: 'https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'decade-heart-10s', name: 'Heart 10s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Big pop hits from the 2010s', stream: 'https://media-ice.musicradio.com/Heart10sMP3' },
-  { id: 'decade-0n-2010s', name: '0N 2010s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Nonstop 2010s pop and chart music', stream: 'https://0n-2010s.radionetz.de/0n-2010s.mp3' },
-  { id: 'decade-noise-2010s', name: 'Radio Noise 2010s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: '2010s pop, dance and chart hits', stream: 'https://2010slive.radionoise.ro:9124/stream' },
-  { id: 'decade-hearme-2010s', name: 'HearMe 2010s Pop', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: '2010s pop favourites all day', stream: 'https://radio.hearme.fm:8030/stream' },
-  { id: 'genre-britrock', name: 'Britrock & Indie', region: 'Community & genres', frequency: 'Britrock', language: 'English', description: 'British rock and independent guitar bands', stream: 'https://stream.laut.fm/indie' },
-  { id: 'genre-techno', name: 'EILO Techno Radio', region: 'Community & genres', frequency: 'Techno', language: 'English', description: 'Techno, hard techno and club tracks', stream: 'https://eilo.org/streamer.php?ch=techno' },
-  { id: 'genre-house', name: 'House Radio', region: 'Community & genres', frequency: 'House', language: 'English', description: 'House, tech-house and club mixes', stream: 'https://stream.laut.fm/house' },
-  { id: 'genre-deep-house', name: 'Deep House Radio', region: 'Community & genres', frequency: 'Deep house', language: 'English', description: 'Deep house and melodic club grooves', stream: 'https://c4.radioboss.fm:18286/dnh' },
-  { id: 'genre-edm', name: 'EDM 247', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Electronic dance music, nonstop', stream: 'https://ec6.yesstreaming.net:1455/stream' },
-  { id: 'genre-dance', name: 'bigFM Dance', region: 'Community & genres', frequency: 'Dance', language: 'English', description: 'Dance anthems and electronic pop', stream: 'https://stream.bigfm.de/dance/mp3-128/radio-browser' },
-  { id: 'genre-rave', name: 'HappyRave Radio', region: 'Community & genres', frequency: 'Rave', language: 'English', description: 'Rave, hardcore and happy hardcore', stream: 'https://happyrave-rex.radioca.st/stream' },
-  { id: 'genre-rock', name: 'Megarock Radio', region: 'Community & genres', frequency: 'Rock', language: 'English', description: 'Classic and modern rock', stream: 'https://stream3.megarockradio.net/' },
-  { id: 'genre-blues', name: 'Blues 247', region: 'Community & genres', frequency: 'Blues', language: 'English', description: 'Electric and acoustic blues', stream: 'https://ec3.yesstreaming.net:3685/stream' },
-  { id: 'genre-punk', name: 'Punk Radio', region: 'Community & genres', frequency: 'Punk', language: 'English', description: 'Punk, hardcore and garage', stream: 'https://stream.laut.fm/punk' },
-  { id: 'genre-ska', name: 'Ska Radio', region: 'Community & genres', frequency: 'Ska', language: 'English', description: 'Ska, rocksteady and two-tone', stream: 'https://stream.laut.fm/ska' },
-  { id: 'genre-indie-pop', name: 'Hear Me Indie', region: 'Community & genres', frequency: 'Indie pop', language: 'English', description: 'Independent pop and emerging artists', stream: 'https://radio.hearme.fm:8056/stream' },
-  { id: 'genre-indie-rock', name: 'KM Radio', region: 'Community & genres', frequency: 'Indie rock', language: 'English', description: 'Global indie rock, pop and country', stream: 'https://a6.asurahosting.com/listen/km_radio/radio.mp3' },
-  { id: 'genre-community', name: 'Community Radio', region: 'Community & genres', frequency: 'Community', language: 'English', description: 'Community radio, local voices and eclectic music', stream: 'https://stream.laut.fm/communityradio' },
-  { id: 'genre-running', name: 'Run Club Radio', region: 'Community & genres', frequency: 'Running', language: 'English', description: 'Inspirational running talk and uplifting songs for your run', stream: 'https://streaming.positivity.radio/pr/running/icecast.audio' },
-  { id: 'genre-marathon', name: 'Marathon Hits', region: 'Community & genres', frequency: 'Marathon', language: 'English', description: 'High-energy hits to carry you through long runs and race day', stream: 'https://streaming.nrjaudio.fm/ou6pz5xp336f' },
-  { id: 'genre-workout', name: 'Workout Energy', region: 'Community & genres', frequency: 'Workout', language: 'English', description: 'Nonstop workout, gym and training music', stream: 'https://stream.laut.fm/workout' },
-  { id: 'homeclub-sg', name: 'Homeclub SG', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Nonstop Homeclub SG mix, played from the official YouTube playlist.', playlistId: 'PLHocT3DHH7san7PG-FZDAeFww3mol1IwV' },
-  { id: 'mtv-classics', name: 'MTV Classics', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Classic MTV 90s music videos, played from a YouTube playlist.', playlistId: 'PLCQCtoOJpI_Dg1iO9xS2u24_2FtbyxCo2' },
-  { id: 'britpop-tv', name: 'Britpop TV', region: 'Britpop', frequency: 'Playlist', language: 'English', description: 'Britpop and 90s British guitar anthems, played from a YouTube playlist.', playlistId: 'PLJIN4yerwBlFOjuxrHfLtSYe3Fzm1pl7x' },
-  { id: 'genre-malay-rock', name: 'Sinar FM', region: 'Malaysia', frequency: 'Malay rock & pop', language: 'Malay', description: 'Malay rock, pop and classics', stream: 'https://stream.rcs.revma.com/azatk0tbv4uvv' },
-  { id: 'genre-indo-rock', name: 'I-Radio Jakarta', region: 'Community & genres', frequency: 'Indo rock & pop', language: 'Indonesian', description: 'Indonesian rock, pop and alternative', stream: 'https://stream.radiojar.com/4ywdgup3bnzuv' },
-  { id: 'edm-capital-dance', name: 'Capital Dance', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'The UK’s official dance music station', stream: 'https://media-ssl.musicradio.com/CapitalDance' },
-  { id: 'edm-tomorrowland', name: 'Tomorrowland One World Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Festival anthems and big-room dance from Tomorrowland', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac' },
-  { id: 'edm-ibiza-x', name: 'Ibiza X Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Ibiza club sound, house and dance', stream: 'https://stream.radiojar.com/p1f2vpv37reuv' },
-  { id: 'edm-technobase', name: 'TechnoBase.FM', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Hard dance, techno and club anthems', stream: 'https://listener3.mp3.tb-group.fm/tb.mp3' },
-  { id: 'edm-dancewave', name: 'Dance Wave', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Nonstop dance and electronic hits', stream: 'https://dancewave.online/dance.mp3' },
-  { id: 'edm-intense', name: 'Intense Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'High-energy dance and club music', stream: 'https://secure.live-streams.nl/main' },
-  { id: 'edm-fg', name: 'FG 93.8', region: 'Community & genres', frequency: 'EDM', language: 'French', description: 'French electronic and dance music', stream: 'https://edge1.radyotvonline.net/shoutcast/play/fg' },
-  { id: 'my-era-fm', name: 'Era FM', region: 'Malaysia', frequency: '103.3 FM', language: 'Malay', description: 'Malay pop and current hits', stream: 'https://stream.rcs.revma.com/gs7xxfmbv4uvv' },
-  { id: 'my-hitz', name: 'HITZ', region: 'Malaysia', frequency: '92.9 FM', language: 'English', description: 'Malaysia’s hit music station', stream: 'https://stream.rcs.revma.com/488kt4sbv4uvv' },
-  { id: 'my-lite-fm', name: 'LITE FM', region: 'Malaysia', frequency: '105.7 FM', language: 'English', description: 'Easy pop and contemporary favourites', stream: 'https://stream.rcs.revma.com/bn4ex8sbv4uvv' },
-  { id: 'my-thr-gegar', name: 'THR Gegar', region: 'Malaysia', frequency: '88.5 FM', language: 'Malay', description: 'Malay pop, hits and entertainment', stream: 'https://stream.rcs.revma.com/5k0z5ssbv4uvv' },
-  { id: 'my-cats-fm', name: 'Cats FM', region: 'Malaysia', frequency: '99.3 FM', language: 'Malay', description: 'Malay and English pop for Sarawak', stream: 'https://stream.rcs.revma.com/51qe53rv0y3vv.m4a' },
-  { id: 'my-terengganu-fm', name: 'Terengganu FM', region: 'Malaysia', frequency: '88.7 FM', language: 'Malay', description: 'Malay pop and local programming', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FMAAC_SC' },
-  { id: 'my-kelantan-fm', name: 'Kelantan FM', region: 'Malaysia', frequency: '97.3 FM', language: 'Malay', description: 'Malay pop and Kelantan community radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac' },
-  { id: 'id-hard-rock-fm', name: 'Hard Rock FM', region: 'Indonesia', frequency: '87.6 FM', language: 'Indonesian', description: 'Indonesian pop, rock and lifestyle radio', stream: 'https://n06.radiojar.com/7csmg90fuqruv' },
-  { id: 'id-female-radio', name: 'FeMale Radio', region: 'Indonesia', frequency: '97.9 FM', language: 'Indonesian', description: 'Pop, lifestyle and talk for women', stream: 'https://stream.rcs.revma.com/9thenqqd2ncwv' },
-  { id: 'id-trax-fm', name: 'Trax FM', region: 'Indonesia', frequency: '101.4 FM', language: 'Indonesian', description: 'Indonesian pop and hits', stream: 'https://traxfm.radioca.st/live' },
-  { id: 'id-rri-pro2', name: 'RRI Pro 2', region: 'Indonesia', frequency: '105.0 FM', language: 'Indonesian', description: 'Pop, entertainment and youth programming', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3' },
-  { id: 'id-z999', name: 'Z 99.9 FM', region: 'Indonesia', frequency: '99.9 FM', language: 'Indonesian', description: 'Jakarta pop and current hits', stream: 'https://svara-stream.radioddns.net/jakarta_z999fm_aac' },
-  { id: 'id-prambors-bandung', name: 'Prambors Bandung', region: 'Indonesia', frequency: '98.4 FM', language: 'Indonesian', description: 'Indonesian pop and youth hits', stream: 'https://stream-pd-bdg.dimasalfaridzi.my.id/prambors' },
-  { id: 'id-golden-hits', name: 'Golden Hits FM', region: 'Indonesia', frequency: 'Jakarta', language: 'Indonesian', description: 'Indonesian pop and nostalgic hits', stream: 'https://i.klikhost.com:9134/stream' },
-  { id: 'id-tiktok-hits', name: 'TikTok Hits', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Viral pop and TikTok chart hits', stream: 'https://tiktokhits.funstream.net/listen/tiktokhits/radio.aac' },
-  { id: 'id-alternatif-jakarta', name: 'Alternatif Radio Jakarta', region: 'Indonesia', frequency: 'Jakarta', language: 'Indonesian', description: 'Indonesian rock and alternative music', stream: 'https://void.idserverhost.com/8016/stream' },
-  { id: 'uk-lbc', name: 'LBC', region: 'United Kingdom', frequency: '97.3 FM London', language: 'English', description: 'London talk radio and national phone-in debate', stream: 'https://media-ssl.musicradio.com/LBCUKMP3' },
-  { id: 'uk-smooth-london', name: 'Smooth London', region: 'United Kingdom', frequency: '102.2 FM London', language: 'English', description: 'Easy listening and soul for London', stream: 'https://media-ssl.musicradio.com/SmoothLondonMP3' },
-  { id: 'uk-gold', name: 'Gold Radio', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Classic hits from the 60s, 70s and 80s', stream: 'https://media-ssl.musicradio.com/GoldMP3' },
-  { id: 'uk-heart-80s', name: 'Heart 80s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Nonstop 80s pop hits', stream: 'https://media-ssl.musicradio.com/Heart80sMP3' },
-  { id: 'uk-heart-90s', name: 'Heart 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Nonstop 90s pop hits', stream: 'https://media-ssl.musicradio.com/Heart90sMP3' },
-  { id: 'uk-heart-dance', name: 'Heart Dance', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Dance and club classics', stream: 'https://media-ssl.musicradio.com/HeartDanceMP3' },
-  { id: 'uk-capital-xtra', name: 'Capital XTRA', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Hip-hop, R&B and UK rap', stream: 'https://media-the.musicradio.com/CapitalXTRALondonMP3' },
-  { id: 'uk-kiss', name: 'KISS UK', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Dance, pop and urban hits', stream: 'https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'uk-kerrang', name: 'Kerrang! Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock, alternative and metal', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1679564543/brand_manager/stations/dx4kf5ptwfycmb4fydxa.png', stream: 'https://stream-al.hellorayo.co.uk/kerrang.aac?direct=true&aw_0_1st.skey=1602676850' },
-  { id: 'uk-greatest-hits', name: 'Greatest Hits Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'The biggest songs of the 70s, 80s and 90s', stream: 'https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true' },
-  { id: 'us-wnyc', name: 'WNYC 93.9', region: 'United States', frequency: '93.9 FM New York', language: 'English', description: 'New York public radio, news and culture', stream: 'https://fm939.wnyc.org/wnycfm' },
-  { id: 'us-kexp', name: 'KEXP 90.3', region: 'United States', frequency: '90.3 FM Seattle', language: 'English', description: 'Seattle indie, alternative and discovery radio', stream: 'https://kexp.streamguys1.com/kexp160.aac' },
-  { id: 'us-wbez', name: 'WBEZ 91.5', region: 'United States', frequency: '91.5 FM Chicago', language: 'English', description: 'Chicago public radio and local news', stream: 'https://stream.wbez.org/wbez128.mp3' },
-  { id: 'us-kqed', name: 'KQED 88.5', region: 'United States', frequency: '88.5 FM San Francisco', language: 'English', description: 'Bay Area public radio and news', stream: 'https://streams.kqed.org/kqedradio' },
+  // EDM & DJ — festival radio, the big dance channels and the DJs' own rooms.
   // Thai music — FM 95 Luk Thung with Chit Chai rhythm is the classic Muay Thai ring-music channel.
-  { id: 'fm95-lukthung', name: 'FM 95 Luk Thung (มีเพลงมวย)', region: 'Thailand', frequency: '95.0 FM · Bangkok', language: 'Thai', description: 'Luk Thung with Chit Chai rhythm — the Muay Thai fight-music tradition from Bangkok', logo: 'https://www.google.com/s2/favicons?domain=mcot.net&sz=128', stream: 'https://play-fm95.mcot.net/fm95/fm95.m3u8' },
   // Middle East, Levant, North Africa, Thailand, Vietnam, Philippines, Taiwan, Hong Kong, Myanmar, Cambodia, Laos and Brunei —
   // every stream probed live (playable + CORS) before shipping.
-  { id: 'lb-liban-libre', name: 'Radio Liban Libre', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Arabic music and talk', stream: 'https://edge.mixlr.com/channel/qtqeb' },
-  { id: 'lb-sawt-el-lobnan', name: 'Sawt El Lobnan (صوت كل لبنان)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Lebanese talk, news and music', stream: 'https://audio.osina.cloud:9323/stream' },
-  { id: 'lb-voice-of-lebanon', name: 'Voice of Lebanon (Sawt El Lobnan)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Lebanese voice — talk and pop', stream: 'https://l3.itworkscdn.net/itwaudio/9054/stream' },
-  { id: 'lb-anghamy', name: 'Anghamy (أغامي)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Arabic folk and pop hits', stream: 'https://radio.avazfarsi.com:8010/radio.mp3' },
-  { id: 'eg-quran-cairo', name: 'Quran Radio Cairo', region: 'Egypt', frequency: 'Digital', language: 'Arabic', description: 'Quran radio from Cairo', stream: 'https://radio.xecod.com/station/quran-cairo' },
-  { id: 'jo-mazaj', name: 'Mazaj FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian hits and entertainment', stream: 'https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3' },
-  { id: 'jo-ain-fm', name: 'Ain FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian pop and talk', stream: 'https://radio.ainfm.site/ainfm' },
-  { id: 'jo-watar-fm', name: 'Watar FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian music and news', stream: 'https://securestreams2.autopo.st:1243/live' },
-  { id: 'sy-rayan', name: 'Rayan FM', region: 'Syria', frequency: 'Digital', language: 'Arabic', description: 'Syrian music and entertainment', stream: 'https://broadcast.shoutstream.co.uk:8078/stream' },
-  { id: 'sy-al-karma', name: 'Al Karma FM', region: 'Syria', frequency: 'Digital', language: 'Arabic', description: 'Syrian pop and religious music', stream: 'https://broadcast.shoutstream.co.uk/stream/8112' },
-  { id: 'il-glglz', name: 'GLGLZ 94.8', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli chart top 40', stream: 'https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE' },
-  { id: 'il-103fm', name: 'Radio 103FM', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli pop and news', stream: 'https://cdn.cybercdn.live/103FM/Live/icecast.audio' },
-  { id: 'il-kan-gimel', name: 'KAN Gimel (כאן גימל)', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli music and talk', stream: 'https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3' },
-  { id: 'il-ashams', name: 'A-Shams (إذاعة الشمس)', region: 'Israel', frequency: 'Digital', language: 'Arabic', description: 'Arabic radio for Israel', stream: 'https://cdna.streamgates.net/Ashams/Live/icecast.audio' },
-  { id: 'il-kol-chai', name: 'Kol Chai (קול חי)', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Hebrew pop and easy listening', stream: 'https://media2.93fm.co.il/live-new' },
-  { id: 'il-kol-chai-music', name: 'Kol Chai Music', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Hebrew music channel', stream: 'https://media2.93fm.co.il/livemusic' },
-  { id: 'sa-al-arabiya', name: 'Al Arabiya FM', region: 'Saudi Arabia', frequency: 'Digital', language: 'Arabic', description: 'Arabic news, talk and entertainment', stream: 'https://fm.alarabiya.net/fm/myStream/playlist.m3u8' },
-  { id: 'ae-big-fm', name: 'Big FM 106.2', region: 'United Arab Emirates', frequency: 'Digital', language: 'Hindi / English', description: 'Bollywood hits in the Emirates', stream: 'https://funasia.streamguys1.com/live4' },
-  { id: 'sa-alifalif', name: 'AlifAlif FM', region: 'Saudi Arabia', frequency: 'Digital', language: 'Arabic', description: 'Saudi talk and entertainment', stream: 'https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3' },
-  { id: 'qa-qatar-radio', name: 'Qatar Radio', region: 'Qatar', frequency: 'Digital', language: 'Arabic', description: 'Qatari culture, music and talk', stream: 'https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8' },
-  { id: 'qa-aljazeera-arabic', name: 'Al Jazeera Arabic', region: 'Qatar', frequency: 'Digital', language: 'Arabic', description: 'Al Jazeera in Arabic', stream: 'https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8' },
-  { id: 'iq-sumerfm', name: 'SumerFm Iraq', region: 'Iraq', frequency: 'Digital', language: 'Arabic', description: 'Iraqi music and poetry', stream: 'https://l3.itworkscdn.net/itwaudio/9012/stream' },
-  { id: 'iq-alrasheed', name: 'Al Rasheed FM', region: 'Iraq', frequency: 'Digital', language: 'Arabic', description: 'Iraqi news and talk', stream: 'https://streaming.shoutcast.com/alrasheed-fm?1719771692024' },
-  { id: 'ps-alhara', name: 'Radio alHara', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Palestinian community radio', stream: 'https://stream.radioalhara.net/ra' },
-  { id: 'ps-sawt-elghad', name: 'Sawt El Ghad — Tarab', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Palestinian tarab and oldies', stream: 'https://sawtelghad.org:7007/;' },
-  { id: 'ps-gaza-radio', name: 'Gaza Radio 106.3 FM', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Gaza news and talk', stream: 'https://c2.radioboss.fm:8961/stream' },
-  { id: 'dz-hits1', name: 'Hits 1 Algérie', region: 'Algeria', frequency: 'Digital', language: 'Arabic / French', description: 'Algerian pop and Top 40', stream: 'https://radio12.pro-fhi.net/listen/whmnrlow/stream' },
-  { id: 'dz-elbahdja', name: 'El Bahdja (الجزائر العاصمة)', region: 'Algeria', frequency: 'Digital', language: 'Arabic', description: 'Algerian music and talk', stream: 'https://webradio3.tda.dz:8001/ElBahdja_64K.mp3' },
-  { id: 'dz-jil-fm', name: 'Jil FM', region: 'Algeria', frequency: 'Digital', language: 'Arabic', description: 'Algerian youth radio', stream: 'https://webradio1.tda.dz:8001/Jeunesse_64K.mp3' },
-  { id: 'ma-radio-mars', name: 'Radio Mars', region: 'Morocco', frequency: 'Digital', language: 'Arabic', description: 'Moroccan music and talk', stream: 'https://radiomars.ice.infomaniak.ch/radiomars-128.mp3' },
-  { id: 'ma-mfm', name: 'MFM Radio', region: 'Morocco', frequency: 'Digital', language: 'Arabic', description: 'Moroccan hits', stream: 'https://a5.asurahosting.com:7980/radio.mp3' },
-  { id: 'ma-skyrock', name: 'Skyrock Casablanca', region: 'Morocco', frequency: 'Digital', language: 'French / Arabic', description: 'Casablanca hits and rap', stream: 'https://icecast.skyrock.net/s/casa_aac_64k' },
-  { id: 'tn-diwan', name: 'Diwan FM', region: 'Tunisia', frequency: 'Digital', language: 'Arabic', description: 'Tunisian music and talk', stream: 'https://streaming.diwanfm.net/stream' },
-  { id: 'tn-mosaique', name: 'Mosaique FM Tarab', region: 'Tunisia', frequency: 'Digital', language: 'Arabic', description: 'Tunisian tarab classics', stream: 'https://radio.mosaiquefm.net/mosatarab' },
-  { id: 'th-cool-fahrenheit', name: 'Cool Fahrenheit', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai pop and entertainment', stream: 'https://coolism-web3rd.cdn.byteark.com/stream/1/' },
-  { id: 'th-chili-radio', name: 'Chili Radio Thailand', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai 70s–90s hits', stream: 'https://stream.chiliradio.app/chiliclassics' },
-  { id: 'th-green-wave', name: 'Green Wave 106.5', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai easy listening and pop', stream: 'https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8' },
-  { id: 'th-top-radio', name: '93.5 Top Radio FM', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai oldies and hits', stream: 'https://a10.asurahosting.com:8250/radio.mp3' },
-  { id: 'th-flex-1045', name: 'Flex 104.5', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai pop and entertainment', stream: 'https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8' },
-  { id: 'th-family-106', name: '106 Family News Radio', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai news, talk and entertainment', stream: 'https://radio11.plathong.net/7138/;stream.mp3' },
-  { id: 'vn-vov-gthn', name: 'VOV Giao thông Hà Nội', region: 'Vietnam', frequency: 'Digital', language: 'Vietnamese', description: 'Hanoi music and traffic talk', stream: 'https://play.vovgiaothong.vn/live/gthn/playlist.m3u8' },
-  { id: 'ph-easy-rock', name: '96.3 Easy Rock Manila', region: 'Philippines', frequency: 'Digital', language: 'English / Filipino', description: 'Filipino rock and classics', stream: 'https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3' },
-  { id: 'ph-dzrh', name: 'DZRH Manila', region: 'Philippines', frequency: 'Digital', language: 'English / Filipino', description: 'Manila news, talk and music', stream: 'https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3' },
-  { id: 'tw-hit-fm', name: 'Hit FM Taiwan (中廣流行網)', region: 'Taiwan', frequency: 'Digital', language: 'Mandarin', description: 'Mandarin chart hits', stream: 'https://n03.rcs.revma.com/aw9uqyxy2tzuv' },
-  { id: 'tw-cbc-music', name: 'China Broadcasting Music (中廣音樂網)', region: 'Taiwan', frequency: 'Digital', language: 'Mandarin', description: 'Mandarin music and ballads', stream: 'https://n03.rcs.revma.com/ndk05tyy2tzuv' },
-  { id: 'hk-rthk-radio2', name: 'RTHK Radio 2', region: 'Hong Kong', frequency: 'Digital', language: 'Cantonese', description: 'Cantonese entertainment and music', stream: 'https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8' },
-  { id: 'mm-cherry-fm', name: 'Cherry FM', region: 'Myanmar', frequency: 'Digital', language: 'Burmese', description: 'Burmese pop and entertainment', stream: 'https://cherry.akiyaresearch.com:444/stream/89/' },
-  { id: 'mm-mandalay', name: 'MandalayFM', region: 'Myanmar', frequency: 'Digital', language: 'Burmese', description: 'Mandalay music and talk', stream: 'https://edge.mixlr.com/channel/nmtev' },
-  { id: 'kh-sweet-fm', name: 'Sweet FM 88', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer pop music', stream: 'https://n12.rcs.revma.com/whn9hqwstk3vv' },
-  { id: 'kh-pop-radio-21', name: 'Pop Radio 21', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer pop and entertainment', stream: 'https://listen.radioking.com/radio/318317/stream/365846' },
-  { id: 'kh-family-fm', name: 'Family FM 99.5', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer family music and talk', stream: 'https://s14.myradiostream.com/10064/;.mp3' },
-  { id: 'la-lnr', name: 'Lao National Radio 103.7', region: 'Laos', frequency: 'Digital', language: 'Lao', description: 'Lao music and news', stream: 'https://radio.lnr.org.la/fm103' },
-  { id: 'bn-kristal', name: 'Kristal FM', region: 'Brunei', frequency: 'Digital', language: 'Malay', description: 'Brunei music and talk', stream: 'https://play.thestreamtech.com:7038/' },
   // Chart & hit-music stations — the Top 100 / hot hits end of the dial.
-  { id: '1live-top-hits', name: '1LIVE Top Hits', region: 'Germany', frequency: 'Digital', language: 'German', description: 'The biggest hits of the day nonstop (WDR 1LIVE)', logo: 'https://www.google.com/s2/favicons?domain=1live.de&sz=128', stream: 'https://wdr-1live-tophits.icecast.wdr.de/wdr/1live/tophits/mp3/128/stream.mp3' },
-  { id: 'nrj-hits', name: 'NRJ Hits', region: 'France', frequency: 'Digital', language: 'French', description: 'The French hit machine — NRJ’s nonstop hits channel', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/ou7xugf3s5gi' },
-  { id: 'classic-american-top40', name: 'Classic American Top 40', region: 'United States', frequency: 'Digital', language: 'English', description: 'The American Top 40 countdown — chart classics all day', stream: 'https://stream.revma.ihrhls.com/zc6545' },
-  { id: 'radio-hot-100', name: 'Radio Hot 100', region: 'United States', frequency: 'Digital', language: 'English', description: 'Top 100 hits nonstop with the current chart records', logo: 'https://www.google.com/s2/favicons?domain=radiotime.com&sz=128', stream: 'https://radio-hot100.stream.laut.fm/radio-hot100' },
-  { id: 'hits-radio-maroc', name: 'Hit Radio Maroc', region: 'Morocco', frequency: 'Digital', language: 'Arabic / French', description: 'Moroccan hits and chart music nonstop', stream: 'https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3' },
-  { id: 'power-hit-radio-lt', name: 'Power Hit Radio', region: 'Lithuania', frequency: 'Digital', language: 'Lithuanian', description: 'Lithuanian chart hits and power pop', stream: 'https://n02a-eu.rcs.revma.com/f31w7e0fveuvv' },
 
-  { id: 'cn-cnr1', name: 'CNR-1 中国之声', region: 'China', frequency: 'National', language: 'Chinese', description: 'China National Radio news and current affairs', stream: 'https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8' },
-  { id: 'cn-shanghai-947', name: '上海经典音乐 FM94.7', region: 'China', frequency: '94.7 FM Shanghai', language: 'Chinese', description: 'Shanghai classical music radio', stream: 'https://ls-hw.qtfm.cn/live/267/64k.m3u8?format=aac' },
-  { id: 'cn-beijing-traffic', name: '北京交通广播', region: 'China', frequency: '103.9 FM Beijing', language: 'Chinese', description: 'Beijing traffic, news and city life', stream: 'https://brtv-radiolive.rbc.cn/alive/fm1039.m3u8' },
-  { id: 'cn-guangdong-music', name: '广东音乐之声', region: 'China', frequency: 'Guangdong', language: 'Chinese', description: 'Cantonese and Mandarin pop music', stream: 'https://ls-hw.qtfm.cn/live/1260/64k.m3u8?format=aac' },
-  { id: 'cn-jiangsu-pop', name: '江苏经典流行音乐', region: 'China', frequency: 'Jiangsu', language: 'Chinese', description: 'Classic Mandopop and Cantopop', stream: 'https://ls-hw.qtfm.cn/live/4938/64k.m3u8?format=aac' },
-  { id: 'cn-shanghai-finance', name: '上海第一财经 FM90.9', region: 'China', frequency: '90.9 FM Shanghai', language: 'Chinese', description: 'Shanghai business, markets and finance', stream: 'https://lhttp-hw.qtfm.cn/live/276/64k.mp3' },
-  { id: 'dance-esoterica-bigroom', name: 'Esoterica Big Room', region: 'Dance & Trance', frequency: 'Big room', language: 'English', description: 'Big-room and electro-house festival energy', stream: 'https://esoterica.servemp3.com:444/listen/bigroom_electrohouse/radio.mp3' },
-  { id: 'dance-mixadance', name: 'Mixadance FM', region: 'Dance & Trance', frequency: 'Dance', language: 'English', description: 'Nonstop dance, club and electronic hits', stream: 'https://stream.mixadance.fm/mixadance' },
-  { id: 'dance-playfm', name: 'PlayFm Dublin', region: 'Dance & Trance', frequency: 'Dance', language: 'English', description: 'Dublin dance and current pop remixes', stream: 'https://stream.playfmdublin.com/radio192.mp3' },
-  { id: 'dance-anonfm', name: 'Anon.FM', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Trance, progressive and underground EDM', stream: 'https://icecast.anon.fm/radio' },
-  { id: 'dance-joint-trance', name: 'Joint Radio Beat Trance', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Vocal trance and progressive euphoria', stream: 'https://jointil.com/stream-beat' },
-  { id: 'dance-sunshine-live', name: 'Sunshine Live', region: 'Dance & Trance', frequency: 'Dance', language: 'German', description: 'German dance, house and electronic music', stream: 'https://stream.sunshine-live.de/live/mp3-192/' },
-  { id: 'dance-fun-radio', name: 'Fun Radio Dance', region: 'Dance & Trance', frequency: 'Dance', language: 'Slovak', description: 'Dance-pop, club and electronic hits', stream: 'https://stream.funradio.sk:8000/fun192.mp3' },
-  { id: 'dance-fg-dj', name: 'FG DJ Radio', region: 'Dance & Trance', frequency: 'Electro house', language: 'French', description: 'French electro, house and club mixes', stream: 'https://stream.rcs.revma.com/ypqt40u0x1zuv' },
-  { id: 'dance-asot', name: 'A State of Trance Radio', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Armin van Buuren’s trance world around the clock', stream: 'https://radiorecord.hostingradio.ru/asot96.aacp' },
-  { id: 'dance-future-house', name: 'Radio Record Future House', region: 'Dance & Trance', frequency: 'Future house', language: 'English', description: 'Future house and big-room club tracks', stream: 'https://radiorecord.hostingradio.ru/fut96.aacp' },
-  { id: 'now-hits-uk', name: 'Hits Radio UK', region: '2010s to Now', frequency: 'National', language: 'English', description: 'Current pop hits and chart music', stream: 'https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true' },
-  { id: 'now-1fm-top40', name: '1.FM Top 40', region: '2010s to Now', frequency: 'Top 40', language: 'English', description: 'Current top-40 pop and chart hits', stream: 'https://strm112.1.fm/top40_mobile_mp3' },
-  { id: 'now-181-power', name: '181.FM Power', region: '2010s to Now', frequency: 'Pop hits', language: 'English', description: 'Today’s pop, dance and chart favourites', stream: 'https://listen.181fm.com/181-power_128k.mp3' },
-  { id: 'now-1000hits', name: '1000 HITS Radio', region: '2010s to Now', frequency: 'Pop hits', language: 'Russian', description: 'Modern pop and chart hits from the 2010s onward', stream: 'https://stream.1000hit.ru:8000/stream128' },
-  { id: 'jk-jpop-sakura', name: 'J-Pop Sakura', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'J-pop, city pop and Japanese chart hits', stream: 'https://quincy.torontocast.com:2070/stream.mp3' },
-  { id: 'jk-japan-hits', name: 'asia DREAM radio — Japan Hits', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Current Japanese pop and chart music', stream: 'https://quincy.torontocast.com:2020/stream.mp3' },
-  { id: 'jk-sbs-popasia', name: 'SBS PopAsia', region: 'J-Pop & K-Pop', frequency: 'J/K-pop', language: 'English', description: 'Asian pop, J-pop and K-pop from SBS', stream: 'https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web' },
-  { id: 'jk-japan-citypop', name: 'Japan City Pop', region: 'J-Pop & K-Pop', frequency: 'City pop', language: 'Japanese', description: 'Japanese city pop, funk and 80s grooves', stream: 'https://play.streamafrica.net/japancitypop' },
-  { id: 'jk-tokyo-groove', name: 'Tokyo Groove FM', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Tokyo pop, city pop and electronic grooves', stream: 'https://stm.sistemayuki.com:1155/stream' },
-  { id: 'jk-listenmoe-kpop', name: 'Listen.moe K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Round-the-clock Korean pop', stream: 'https://listen.moe/kpop/fallback' },
-  { id: 'jk-0n-kpop', name: '0N K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Nonstop K-pop and Korean chart hits', stream: 'https://0n-kpop.radionetz.de/0n-kpop.mp3' },
-  { id: 'jk-city-kpop', name: 'City K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Modern K-pop, idols and chart favourites', stream: 'https://play.global.audio/citykpophi.aac' },
-  { id: 'jk-4u-kpop', name: '4U Kpop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'K-pop hits and new Korean releases', stream: 'https://live.4uradios.com/4ukpop.mp3' },
-  { id: 'sg-indie', name: 'SG Indie', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Only Singaporean indie bands and singers', playlistId: 'PLxk8SKxKD7btg5DHOGkdxl9R1pENTXwt7' },
 
   // Punk, ska, reggae, dancehall, R&B and boy/girl band pop — every stream probed live before shipping.
-  { id: 'idobi-radio', name: 'idobi Radio', region: 'United States', frequency: 'Digital', language: 'English', description: 'Alternative, punk rock and new music', logo: 'https://www.google.com/s2/favicons?domain=idobi.com&sz=128', stream: 'https://idobi-live-a.cdnstream1.com/10723_128.mp3' },
-  { id: 'idobi-anthm', name: 'idobi Anthm', region: 'United States', frequency: 'Digital', language: 'English', description: 'Indie rock and new music discovery', logo: 'https://www.google.com/s2/favicons?domain=idobi.com&sz=128', stream: 'https://idobianthm.idobi.com/' },
-  { id: 'punkrockradio-ca', name: 'PunkRockRadio.ca', region: 'Canada', frequency: 'Digital', language: 'English', description: 'Punk and post-punk from Quebec', logo: 'https://www.google.com/s2/favicons?domain=punkrockradio.ca&sz=128', stream: 'https://stream.radio.co/s904013bb1/listen' },
-  { id: 'rock-antenne-punk', name: 'Rock Antenne Punk Rock', region: 'Germany', frequency: 'Digital', language: 'German', description: 'Punk rock nonstop', logo: 'https://www.google.com/s2/favicons?domain=rockantenne.de&sz=128', stream: 'https://mp3channels.webradio.rockantenne.de/punkrock.aac' },
-  { id: 'rtw-punk-rock', name: 'Rock The World Punk Rock', region: 'United Arab Emirates', frequency: 'Digital', language: 'English', description: 'Punk rock and rock classics', stream: 'https://drive.uber.radio/uber/rtwpunk/icecast.audio' },
-  { id: 'big-r-80s-punk', name: 'Big R 80s Punk Rock', region: 'United States', frequency: 'Digital', language: 'English', description: '80s punk rock hits', logo: 'https://www.google.com/s2/favicons?domain=bigrradio.com&sz=128', stream: 'https://bigrradio.cdnstream1.com/5218_128' },
-  { id: 'radio-bob-ska', name: 'Radio BOB! Ska', region: 'Germany', frequency: 'Digital', language: 'German', description: 'Ska, ska-punk and two-tone', logo: 'https://www.google.com/s2/favicons?domain=radiobob.de&sz=128', stream: 'https://regiocast.streamabc.net/regc-radiobobska6892150-mp3-192-1651077' },
-  { id: 'alpha-boys-radio', name: 'Alpha Boys School Radio', region: 'Jamaica', frequency: 'Digital · Kingston', language: 'English', description: 'Ska, reggae and jazz from Trench Town', stream: 'https://alphaboys-live.streamguys1.com/alphaboys.mp3' },
-  { id: 'reggae-chill-cafe', name: 'Reggae Chill Cafe', region: 'Canada', frequency: 'Digital', language: 'English', description: 'Laid-back reggae vibes all day', stream: 'https://maggie.torontocast.com:2020/stream/reggaechillcafe' },
-  { id: 'fip-reggae', name: 'FIP Reggae', region: 'France', frequency: 'Digital', language: 'French', description: 'Reggae selections from Radio France', stream: 'https://icecast.radiofrance.fr/fipreggae-hifi.aac' },
-  { id: 'planeta-reggae', name: 'Planeta Reggae', region: 'Brazil', frequency: 'Digital', language: 'Portuguese', description: 'Reggae from Brazil and the world', stream: 'https://stream3.svrdedicado.org:8302/stream' },
-  { id: 'king-dub-radio', name: 'King Dub Radio', region: 'France', frequency: 'Digital', language: 'French', description: 'Dub and reggae soundsystem style', stream: 'https://london-dedicated.myautodj.com:8862/stream' },
-  { id: 'somafm-heavyweight', name: 'SomaFM Heavyweight Reggae', region: 'United States', frequency: 'Digital', language: 'English', description: 'Reggae, rocksteady and ska', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice2.somafm.com/reggae-256-mp3' },
-  { id: 'lagrosse-reggae', name: 'La Grosse Radio Reggae', region: 'France', frequency: 'Digital', language: 'French', description: 'Reggae, dub and roots from France', logo: 'https://www.google.com/s2/favicons?domain=lagrosseradio.com&sz=128', stream: 'https://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3' },
-  { id: 'radioart-roots', name: 'Radio Art Roots Reggae', region: 'Greece', frequency: 'Digital', language: 'English', description: 'Roots reggae and ragga', stream: 'https://live.radioart.com/fRoots_reggae.mp3' },
-  { id: 'maestro-reggae', name: 'The Maestro Radio Reggae', region: 'Jamaica', frequency: 'Digital', language: 'English', description: 'Reggae, dancehall and lovers rock', stream: 'https://radio.themaestroradio.com/listen/maestro_reggae/radio.mp3' },
-  { id: 'irie-fm-jm', name: 'Irie FM', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaica reggae & dancehall with patois DJs', logo: 'https://www.google.com/s2/favicons?domain=iriefm.net&sz=128', stream: 'https://stream.iriefm.net:8008/stream' },
-  { id: 'zip-fm-jm', name: 'Zip 103 FM', region: 'Jamaica', frequency: '103.3 FM · Kingston', language: 'English / Jamaican Patois', description: 'Dancehall, hip hop and hits from Kingston', stream: 'https://stream.zeno.fm/c0ytcn43vxquv' },
-  { id: 'mello-fm-jm', name: 'Mello FM', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaican oldies, soca and dancehall classics', stream: 'https://stream.zeno.fm/vopem6jw8apuv' },
-  { id: 'generations-dancehall', name: 'Générations Dancehall', region: 'France', frequency: 'Digital', language: 'French', description: 'Dancehall and Afro-Caribbean hits', logo: 'https://www.google.com/s2/favicons?domain=generations.fr&sz=128', stream: 'https://generations-dancehall.ice.infomaniak.ch/generations-dancehall.aac' },
-  { id: 'dancehall-link', name: 'Dancehall Reggae Link', region: 'United States', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Dancehall reggae link-up nonstop', stream: 'https://streamer.radio.co/s30d82be5e/listen' },
-  { id: 'irie-storm-jm', name: 'IRIE Storm Radio', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaican dancehall and reggae storm', stream: 'https://auds1.intacs.com/iriestormradio' },
-  { id: 'misoul-radio', name: 'Mi-Soul Radio', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Soul, R&B and jazz funk from London', logo: 'https://www.google.com/s2/favicons?domain=misoul.com&sz=128', stream: 'https://listen-misoul.sharp-stream.com/462_mi_soul_128_mp3' },
-  { id: 'power106-kpwr', name: 'Power 106 KPWR', region: 'United States', frequency: '105.9 FM · Los Angeles', language: 'English', description: 'LA R&B and hip hop', logo: 'https://www.google.com/s2/favicons?domain=power106.com&sz=128', stream: 'https://14943.live.streamtheworld.com/KPWRAAC.aac' },
-  { id: 'city-hiphop-rnb', name: 'City Hip Hop & R&B', region: 'Bulgaria', frequency: 'Digital', language: 'English', description: 'Hip hop and R&B nonstop', stream: 'https://play.global.audio/cityrabhi.aac' },
-  { id: 'funk-the-planet', name: 'Funk the Planet', region: 'United States', frequency: 'Digital', language: 'English', description: 'Contemporary R&B, funk and soul', stream: 'https://streaming.live365.com/a01484' },
-  { id: 'jfsr-radio', name: 'JFSR Jazz Funk Soul Radio', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Jazz funk and soul grooves', stream: 'https://s2.radio.co/s22ae5a8a6/listen' },
-  { id: 'jazzradio-soul', name: 'Jazz Radio Soul', region: 'France', frequency: 'Digital', language: 'English', description: 'Soul and R&B ballads', logo: 'https://www.google.com/s2/favicons?domain=jazzradio.fr&sz=128', stream: 'https://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3' },
-  { id: 'quiet-storm-radio', name: 'The Quiet Storm', region: 'United States', frequency: 'Digital', language: 'English', description: 'Slow-jam R&B after dark', stream: 'https://listen.nobexradio.com/station_wolfiewildquietstorm' },
-  { id: 'er-bts', name: 'BTS Radio', region: 'Artist Radio', frequency: 'Digital', language: 'Korean / English', description: 'All-BTS pop, by BTS fans (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/bts/icecast.audio' },
-  { id: 'er-backstreet-boys', name: 'Backstreet Boys Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: '90s boy band pop nonstop', stream: 'https://streaming.exclusive.radio/er/backstreetboys/icecast.audio' },
-  { id: 'er-one-direction', name: 'One Direction Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'One Direction hits and pop', stream: 'https://streaming.exclusive.radio/er-app/onedirection/icecast.audio' },
-  { id: 'er-take-that', name: 'Take That Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Take That and teen pop', stream: 'https://streaming.exclusive.radio/er/takethat/icecast.audio' },
-  { id: 'er-spice-girls', name: 'Spice Girls Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Spice Girls girl-power pop', stream: 'https://streaming.exclusive.radio/er/spicegirls/icecast.audio' },
-  { id: 'er-little-mix', name: 'Little Mix Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Little Mix pop hits', stream: 'https://streaming.exclusive.radio/er/littlemix/icecast.audio' },
-  { id: 'er-jonas-brothers', name: 'Jonas Brothers Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Jonas Brothers pop rock hits', stream: 'https://streaming.exclusive.radio/er/jonasbrothers/icecast.audio' },
-  { id: 'er-westlife', name: 'Westlife Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Westlife ballads and pop', stream: 'https://streaming.exclusive.radio/er/westlife/icecast.audio' },
-  { id: 'er-pussycat-dolls', name: 'Pussycat Dolls Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Pussycat Dolls dance-pop hits', stream: 'https://streaming.exclusive.radio/er/pussycatdolls/icecast.audio' },
   // 90s Britpop/alternative and 00s indie-rock artist channels (Exclusive Radio network).
-  { id: 'er-oasis', name: 'Oasis Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Oasis, all day — Britpop anthems nonstop', logo: 'https://www.google.com/s2/favicons?domain=oasis.com&sz=128', stream: 'https://streaming.exclusive.radio/er/oasis/icecast.audio' },
-  { id: 'er-blur', name: 'Blur Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Blur — from Parklife to The Ballad of Darren', logo: 'https://www.google.com/s2/favicons?domain=blur.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/blur/icecast.audio' },
-  { id: 'er-radiohead', name: 'Radiohead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Radiohead — Creep to In Rainbows and beyond', logo: 'https://www.google.com/s2/favicons?domain=radiohead.com&sz=128', stream: 'https://streaming.exclusive.radio/er/radiohead/icecast.audio' },
-  { id: 'er-nirvana', name: 'Nirvana Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nirvana — Nevermind and beyond', logo: 'https://www.google.com/s2/favicons?domain=nirvana.com&sz=128', stream: 'https://streaming.exclusive.radio/er/nirvana/icecast.audio' },
-  { id: 'er-green-day', name: 'Green Day Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Green Day — pop-punk essentials nonstop', stream: 'https://streaming.exclusive.radio/er/greenday/icecast.audio' },
-  { id: 'er-foo-fighters', name: 'Foo Fighters Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Foo Fighters, nonstop', logo: 'https://www.google.com/s2/favicons?domain=foofighters.com&sz=128', stream: 'https://streaming.exclusive.radio/er/foofighters/icecast.audio' },
-  { id: 'er-rhcp', name: 'Red Hot Chili Peppers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Red Hot Chili Peppers, nonstop', logo: 'https://www.google.com/s2/favicons?domain=chilipeppers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chilipeppers/icecast.audio' },
-  { id: 'er-arctic-monkeys', name: 'Arctic Monkeys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Arctic Monkeys — from the debut to The Car', logo: 'https://www.google.com/s2/favicons?domain=arcticmonkeys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arcticmonkeys/icecast.audio' },
-  { id: 'er-the-killers', name: 'The Killers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Killers — Hot Fuss and beyond', stream: 'https://streaming.exclusive.radio/er/thekillers/icecast.audio' },
-  { id: 'er-kings-of-leon', name: 'Kings of Leon Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kings of Leon, nonstop', logo: 'https://www.google.com/s2/favicons?domain=kingsofleon.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kingsofleon/icecast.audio' },
-  { id: 'er-kasabian', name: 'Kasabian Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kasabian, nonstop', logo: 'https://www.google.com/s2/favicons?domain=kasabian.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/kasabian/icecast.audio' },
   // Classic popular bands & singers artist radio (Exclusive Radio network) — every stream probed live before shipping.
-  { id: 'er-carpenters', name: 'Carpenters Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Carpenters songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=carpentersofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/carpenters/icecast.audio' },
-  { id: 'er-queen', name: 'Queen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Queen songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=queenonline.com&sz=128', stream: 'https://streaming.exclusive.radio/er/queen/icecast.audio' },
-  { id: 'er-santana', name: 'Santana Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Santana songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=santana.com&sz=128', stream: 'https://streaming.exclusive.radio/er/santana/icecast.audio' },
-  { id: 'er-abba', name: 'ABBA Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All ABBA songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=abbasite.com&sz=128', stream: 'https://streaming.exclusive.radio/er/abba/icecast.audio' },
-  { id: 'er-beatles', name: 'The Beatles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Beatles songs nonstop', stream: 'https://streaming.exclusive.radio/er/beatles/icecast.audio' },
-  { id: 'er-elvispresley', name: 'Elvis Presley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Elvis Presley songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=elvis.com&sz=128', stream: 'https://streaming.exclusive.radio/er/elvispresley/icecast.audio' },
-  { id: 'er-michaeljackson', name: 'Michael Jackson Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Michael Jackson songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=michaeljackson.com&sz=128', stream: 'https://streaming.exclusive.radio/er/michaeljackson/icecast.audio' },
-  { id: 'er-madonna', name: 'Madonna Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Madonna songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=madonna.com&sz=128', stream: 'https://streaming.exclusive.radio/er/madonna/icecast.audio' },
-  { id: 'er-eltonjohn', name: 'Elton John Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Elton John songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=eltonjohn.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eltonjohn/icecast.audio' },
-  { id: 'er-springsteen', name: 'Bruce Springsteen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bruce Springsteen songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=brucespringsteen.net&sz=128', stream: 'https://streaming.exclusive.radio/er/springsteen/icecast.audio' },
-  { id: 'er-aerosmith', name: 'Aerosmith Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Aerosmith songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=aerosmith.com&sz=128', stream: 'https://streaming.exclusive.radio/er/aerosmith/icecast.audio' },
-  { id: 'er-ledzeppelin', name: 'Led Zeppelin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Led Zeppelin songs nonstop', stream: 'https://streaming.exclusive.radio/er/ledzeppelin/icecast.audio' },
-  { id: 'er-pinkfloyd', name: 'Pink Floyd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Pink Floyd songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=pinkfloyd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/pinkfloyd/icecast.audio' },
-  { id: 'er-rollingstones', name: 'The Rolling Stones Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Rolling Stones songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=rollingstones.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rollingstones/icecast.audio' },
-  { id: 'er-acdc', name: 'AC/DC Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All AC/DC songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=acdc.com&sz=128', stream: 'https://streaming.exclusive.radio/er/acdc/icecast.audio' },
-  { id: 'er-metallica', name: 'Metallica Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Metallica songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=metallica.com&sz=128', stream: 'https://streaming.exclusive.radio/er/metallica/icecast.audio' },
-  { id: 'er-gunsnroses', name: 'Guns N\' Roses Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Guns N\' Roses songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=gunsnroses.com&sz=128', stream: 'https://streaming.exclusive.radio/er/gunsnroses/icecast.audio' },
-  { id: 'er-bonjovi', name: 'Bon Jovi Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bon Jovi songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bonjovi.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bonjovi/icecast.audio' },
-  { id: 'er-u2', name: 'U2 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All U2 songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=u2.com&sz=128', stream: 'https://streaming.exclusive.radio/er/u2/icecast.audio' },
-  { id: 'er-coldplay', name: 'Coldplay Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Coldplay songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=coldplay.com&sz=128', stream: 'https://streaming.exclusive.radio/er/coldplay/icecast.audio' },
-  { id: 'er-adele', name: 'Adele Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Adele songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=adele.com&sz=128', stream: 'https://streaming.exclusive.radio/er/adele/icecast.audio' },
-  { id: 'er-bryanadams', name: 'Bryan Adams Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bryan Adams songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bryanadams.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bryanadams/icecast.audio' },
-  { id: 'er-philcollins', name: 'Phil Collins Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Phil Collins songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=philcollins.com&sz=128', stream: 'https://streaming.exclusive.radio/er/philcollins/icecast.audio' },
-  { id: 'er-genesis', name: 'Genesis Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Genesis songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=genesis-music.com&sz=128', stream: 'https://streaming.exclusive.radio/er/genesis/icecast.audio' },
-  { id: 'er-fleetwoodmac', name: 'Fleetwood Mac Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Fleetwood Mac songs nonstop', stream: 'https://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio' },
-  { id: 'er-eagles', name: 'Eagles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eagles songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=eaglesband.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eagles/icecast.audio' },
-  { id: 'er-beachboys', name: 'The Beach Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Beach Boys songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=thebeachboys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/beachboys/icecast.audio' },
-  { id: 'er-beegees', name: 'Bee Gees Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bee Gees songs nonstop', stream: 'https://streaming.exclusive.radio/er/beegees/icecast.audio' },
-  { id: 'er-whitneyhouston', name: 'Whitney Houston Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Whitney Houston songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=whitneyhouston.com&sz=128', stream: 'https://streaming.exclusive.radio/er/whitneyhouston/icecast.audio' },
-  { id: 'er-steviewonder', name: 'Stevie Wonder Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Stevie Wonder songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=steviewonder.net&sz=128', stream: 'https://streaming.exclusive.radio/er/steviewonder/icecast.audio' },
-  { id: 'er-arethafranklin', name: 'Aretha Franklin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Aretha Franklin songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=aretha.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arethafranklin/icecast.audio' },
-  { id: 'er-marvingaye', name: 'Marvin Gaye Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Marvin Gaye songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=marvingaye.net&sz=128', stream: 'https://streaming.exclusive.radio/er/marvingaye/icecast.audio' },
-  { id: 'er-jamesbrown', name: 'James Brown Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All James Brown songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=jamesbrown.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jamesbrown/icecast.audio' },
-  { id: 'er-chuckberry', name: 'Chuck Berry Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chuck Berry songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=chuckberry.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chuckberry/icecast.audio' },
-  { id: 'er-royorbison', name: 'Roy Orbison Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Roy Orbison songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=royorbison.com&sz=128', stream: 'https://streaming.exclusive.radio/er/royorbison/icecast.audio' },
-  { id: 'er-neildiamond', name: 'Neil Diamond Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Neil Diamond songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=neildiamond.com&sz=128', stream: 'https://streaming.exclusive.radio/er/neildiamond/icecast.audio' },
-  { id: 'er-cher', name: 'Cher Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cher songs nonstop', stream: 'https://streaming.exclusive.radio/er/cher/icecast.audio' },
-  { id: 'er-dollyparton', name: 'Dolly Parton Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dolly Parton songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=dollyparton.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dollyparton/icecast.audio' },
-  { id: 'er-kennyrogers', name: 'Kenny Rogers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kenny Rogers songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=kennyrogers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kennyrogers/icecast.audio' },
-  { id: 'er-journey', name: 'Journey Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Journey songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=journeymusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/journey/icecast.audio' },
-  { id: 'er-foreigner', name: 'Foreigner Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Foreigner songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=foreigneronline.com&sz=128', stream: 'https://streaming.exclusive.radio/er/foreigner/icecast.audio' },
-  { id: 'er-chicago', name: 'Chicago Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chicago songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=chicagotheband.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chicago/icecast.audio' },
-  { id: 'er-tompetty', name: 'Tom Petty Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tom Petty songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=tompetty.com&sz=128', stream: 'https://streaming.exclusive.radio/er/tompetty/icecast.audio' },
-  { id: 'er-johnnycash', name: 'Johnny Cash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Johnny Cash songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=johnnycash.com&sz=128', stream: 'https://streaming.exclusive.radio/er/johnnycash/icecast.audio' },
-  { id: 'er-steelydan', name: 'Steely Dan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Steely Dan songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=steelydan.com&sz=128', stream: 'https://streaming.exclusive.radio/er/steelydan/icecast.audio' },
-  { id: 'er-doobiebrothers', name: 'The Doobie Brothers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Doobie Brothers songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=thedoobiebrothers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/doobiebrothers/icecast.audio' },
-  { id: 'er-vanmorrison', name: 'Van Morrison Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Van Morrison songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=vanmorrison.com&sz=128', stream: 'https://streaming.exclusive.radio/er/vanmorrison/icecast.audio' },
-  { id: 'er-boston', name: 'Boston Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Boston songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bandboston.com&sz=128', stream: 'https://streaming.exclusive.radio/er/boston/icecast.audio' },
-  { id: 'er-styx', name: 'Styx Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Styx songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=styxworld.com&sz=128', stream: 'https://streaming.exclusive.radio/er/styx/icecast.audio' },
-  { id: 'er-franksinatra', name: 'Frank Sinatra Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Frank Sinatra songs nonstop', stream: 'https://streaming.exclusive.radio/er/franksinatra/icecast.audio' },
-  { id: 'er-deanmartin', name: 'Dean Martin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dean Martin songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=deanmartin.com&sz=128', stream: 'https://streaming.exclusive.radio/er/deanmartin/icecast.audio' },
-  { id: 'er-bingcrosby', name: 'Bing Crosby Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bing Crosby songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bingcrosby.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bingcrosby/icecast.audio' },
-  { id: 'er-natkingcole', name: 'Nat King Cole Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nat King Cole songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=natkingcole.com&sz=128', stream: 'https://streaming.exclusive.radio/er/natkingcole/icecast.audio' },
-  { id: 'er-samcooke', name: 'Sam Cooke Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Sam Cooke songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=samcooke.com&sz=128', stream: 'https://streaming.exclusive.radio/er/samcooke/icecast.audio' },
-  { id: 'er-otisredding', name: 'Otis Redding Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Otis Redding songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=otisredding.com&sz=128', stream: 'https://streaming.exclusive.radio/er/otisredding/icecast.audio' },
   // Classical shelf: composer channels + world classical stations — every stream probed live before shipping.
-  { id: 'mozart-radio', name: 'Mozart Radio', region: 'Artist Radio', frequency: 'Mozart', language: 'Instrumental', description: 'All Mozart — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crmozart/icecast.audio' },
-  { id: 'beethoven-radio', name: 'Beethoven Radio', region: 'Artist Radio', frequency: 'Beethoven', language: 'Instrumental', description: 'All Beethoven — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crbeethoven/icecast.audio' },
-  { id: 'chopin-radio', name: 'Chopin Radio', region: 'Artist Radio', frequency: 'Chopin', language: 'Instrumental', description: 'All Chopin — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crchopin/icecast.audio' },
-  { id: 'vivaldi-radio', name: 'Vivaldi Radio', region: 'Artist Radio', frequency: 'Vivaldi', language: 'Instrumental', description: 'All Vivaldi — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crvivaldi/icecast.audio' },
-  { id: 'handel-radio', name: 'Handel Radio', region: 'Artist Radio', frequency: 'Handel', language: 'Instrumental', description: 'All Handel — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crhandel/icecast.audio' },
-  { id: 'brahms-radio', name: 'Brahms Radio', region: 'Artist Radio', frequency: 'Brahms', language: 'Instrumental', description: 'All Brahms — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crbrahms/icecast.audio' },
-  { id: 'schubert-radio', name: 'Schubert Radio', region: 'Artist Radio', frequency: 'Schubert', language: 'Instrumental', description: 'All Schubert — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crschubert/icecast.audio' },
-  { id: 'liszt-radio', name: 'Liszt Radio', region: 'Artist Radio', frequency: 'Liszt', language: 'Instrumental', description: 'All Liszt — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crliszt/icecast.audio' },
-  { id: 'debussy-radio', name: 'Debussy Radio', region: 'Artist Radio', frequency: 'Debussy', language: 'Instrumental', description: 'All Debussy — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crdebussy/icecast.audio' },
-  { id: 'ravel-radio', name: 'Ravel Radio', region: 'Artist Radio', frequency: 'Ravel', language: 'Instrumental', description: 'All Ravel — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crravel/icecast.audio' },
-  { id: 'verdi-radio', name: 'Verdi Radio', region: 'Artist Radio', frequency: 'Verdi', language: 'Instrumental', description: 'All Verdi — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crverdi/icecast.audio' },
-  { id: 'wagner-radio', name: 'Wagner Radio', region: 'Artist Radio', frequency: 'Wagner', language: 'Instrumental', description: 'All Wagner — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crwagner/icecast.audio' },
-  { id: 'sibelius-radio', name: 'Sibelius Radio', region: 'Artist Radio', frequency: 'Sibelius', language: 'Instrumental', description: 'All Sibelius — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crsibelius/icecast.audio' },
-  { id: 'tchaikovsky-radio', name: 'Tchaikovsky Radio', region: 'Artist Radio', frequency: 'Tchaikovsky', language: 'Instrumental', description: 'All Tchaikovsky — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crtchaikovsky/icecast.audio' },
-  { id: 'baroque-1fm', name: '1.FM Baroque Music', region: 'Classical', frequency: 'Baroque', language: 'Instrumental', description: 'Bach, Handel, Vivaldi and Telemann — baroque masters (1.FM)', logo: 'https://www.google.com/s2/favicons?domain=1.fm&sz=128', stream: 'https://strm112.1.fm/baroque_mobile_mp3' },
-  { id: 'wqxr', name: 'WQXR 105.9', region: 'Classical', frequency: '105.9 FM · New York', language: 'English', description: 'Classical music from New York (WQXR)', stream: 'https://stream.wqxr.org/wqxr-web' },
-  { id: 'kingfm', name: 'Classical KING FM', region: 'Classical', frequency: '98.1 FM · Seattle', language: 'English', description: 'Classical music from Seattle (KING FM)', logo: 'https://www.google.com/s2/favicons?domain=king.org&sz=128', stream: 'https://classicalking.streamguys1.com/king-fm-aac-128k' },
-  { id: 'kusc', name: 'KUSC 91.5', region: 'Classical', frequency: '91.5 FM · Los Angeles', language: 'English', description: 'Classical music from Los Angeles (KUSC)', logo: 'https://www.google.com/s2/favicons?domain=kusc.org&sz=128', stream: 'https://15053.live.streamtheworld.com/KUSCAAC96_SC' },
-  { id: 'abc-classic', name: 'ABC Classic', region: 'Classical', frequency: 'Digital · Australia', language: 'English', description: 'Australia classical music (ABC)', logo: 'https://www.google.com/s2/favicons?domain=abc.net.au&sz=128', stream: 'https://streaming.abc-cdn.net.au/audio/hls/classicfmnsw.m3u8?source=web' },
-  { id: 'abc-classic2', name: 'ABC Classic 2', region: 'Classical', frequency: 'Digital · Australia', language: 'English', description: 'ABC contemporary classical channel', logo: 'https://www.google.com/s2/favicons?domain=abc.net.au&sz=128', stream: 'https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web' },
-  { id: 'venice-classic', name: 'Venice Classic Radio', region: 'Classical', frequency: 'Digital', language: 'Instrumental', description: 'Classical music from Venice', logo: 'https://www.google.com/s2/favicons?domain=veniceclassicradio.eu&sz=128', stream: 'https://de2.streamingpulse.com/stream/vcr' },
-  { id: 'swiss-classic', name: 'Radio Swiss Classic', region: 'Classical', frequency: 'Digital', language: 'German', description: 'Classical music from Switzerland (SRG SSR)', stream: 'https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192' },
-  { id: 'vrt-klara', name: 'VRT Klara', region: 'Classical', frequency: 'Digital', language: 'Dutch', description: 'Flemish classical music (VRT Klara)', logo: 'https://www.google.com/s2/favicons?domain=vrt.be&sz=128', stream: 'https://icecast.vrtcdn.be/klara.aac' },
-  { id: 'wclv', name: 'WCLV 104.9', region: 'Classical', frequency: '104.9 FM · Cleveland', language: 'English', description: 'Classical music from Cleveland (WCLV)', logo: 'https://www.google.com/s2/favicons?domain=ideastream.org&sz=128', stream: 'https://live.ideastream.org/wclv.aac' },
-  { id: 'kmfa', name: 'KMFA 89.5', region: 'Classical', frequency: '89.5 FM · Austin', language: 'English', description: 'Classical music from Austin (KMFA)', logo: 'https://www.google.com/s2/favicons?domain=kmfa.org&sz=128', stream: 'https://kmfa-live-a.edge.audiocdn.com/11599_128k.mp3' },
-  { id: 'classicfm-calm', name: 'Classic FM Calm', region: 'Classical', frequency: 'Digital', language: 'Instrumental', description: 'Calm classical from Classic FM (UK)', logo: 'https://www.google.com/s2/favicons?domain=classicfm.com&sz=128', stream: 'https://media-ice.musicradio.com/ClassicFMCalmMP3' },
   // Modern pop & hip-hop artist radio (Exclusive Radio / bigFM / Vagalume) — every stream probed live before shipping.
-  { id: 'er-eminem', name: 'Eminem Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eminem songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=eminem.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eminem/icecast.audio' },
-  { id: 'er-shakira', name: 'Shakira Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shakira songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=shakira.com&sz=128', stream: 'https://streaming.exclusive.radio/er/shakira/icecast.audio' },
-  { id: 'er-oliviarodrigo', name: 'Olivia Rodrigo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Olivia Rodrigo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=oliviarodrigo.com&sz=128', stream: 'https://streaming.exclusive.radio/er/oliviarodrigo/icecast.audio' },
-  { id: 'er-taylorswift', name: 'Taylor Swift Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Taylor Swift songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=taylorswift.com&sz=128', stream: 'https://streaming.exclusive.radio/er/taylorswift/icecast.audio' },
-  { id: 'er-rihanna', name: 'Rihanna Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rihanna songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rihanna.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rihanna/icecast.audio' },
-  { id: 'er-katyperry', name: 'Katy Perry Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Katy Perry songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=katyperry.com&sz=128', stream: 'https://streaming.exclusive.radio/er/katyperry/icecast.audio' },
-  { id: 'er-ladygaga', name: 'Lady Gaga Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lady Gaga songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ladygaga.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ladygaga/icecast.audio' },
-  { id: 'er-arianagrande', name: 'Ariana Grande Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ariana Grande songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=arianagrande.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arianagrande/icecast.audio' },
-  { id: 'er-oliviarodrigo', name: 'Olivia Rodrigo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Olivia Rodrigo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=oliviarodrigo.com&sz=128', stream: 'https://streaming.exclusive.radio/er/oliviarodrigo/icecast.audio' },
-  { id: 'er-dojacat', name: 'Doja Cat Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Doja Cat songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dojacat.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dojacat/icecast.audio' },
-  { id: 'er-chappellroan', name: 'Chappell Roan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chappell Roan songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=chappellroan.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chappellroan/icecast.audio' },
-  { id: 'er-brunomars', name: 'Bruno Mars Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bruno Mars songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=brunomars.com&sz=128', stream: 'https://streaming.exclusive.radio/er/brunomars/icecast.audio' },
-  { id: 'er-dualipa', name: 'Dua Lipa Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dua Lipa songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dualipa.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dualipa/icecast.audio' },
-  { id: 'er-justinbieber', name: 'Justin Bieber Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Justin Bieber songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=justinbiebermusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/justinbieber/icecast.audio' },
-  { id: 'er-mileycyrus', name: 'Miley Cyrus Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Miley Cyrus songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=mileycyrus.com&sz=128', stream: 'https://streaming.exclusive.radio/er/mileycyrus/icecast.audio' },
-  { id: 'er-edsheeran', name: 'Ed Sheeran Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ed Sheeran songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=edsheeran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/edsheeran/icecast.audio' },
-  { id: 'er-brunomars', name: 'Bruno Mars Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bruno Mars songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=brunomars.com&sz=128', stream: 'https://streaming.exclusive.radio/er/brunomars/icecast.audio' },
-  { id: 'er-postmalone', name: 'Post Malone Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Post Malone songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=postmalone.com&sz=128', stream: 'https://streaming.exclusive.radio/er/postmalone/icecast.audio' },
-  { id: 'er-drake', name: 'Drake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Drake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=drakeofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/drake/icecast.audio' },
-  { id: 'er-kendricklamar', name: 'Kendrick Lamar Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kendrick Lamar songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kendricklamar/icecast.audio' },
-  { id: 'er-nickiminaj', name: 'Nicki Minaj Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nicki Minaj songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=nickiminaj.com&sz=128', stream: 'https://streaming.exclusive.radio/er/nickiminaj/icecast.audio' },
-  { id: 'er-cardib', name: 'Cardi B Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cardi B songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=cardib.com&sz=128', stream: 'https://streaming.exclusive.radio/er/cardib/icecast.audio' },
-  { id: 'er-kanyewest', name: 'Kanye West Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kanye West songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kanyewest/icecast.audio' },
-  { id: 'er-drdre', name: 'Dr. Dre Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dr. Dre songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/drdre/icecast.audio' },
-  { id: 'er-2pac', name: '2Pac Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All 2Pac songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=2pac.com&sz=128', stream: 'https://streaming.exclusive.radio/er/2pac/icecast.audio' },
-  { id: 'er-rundmc', name: 'Run-DMC Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Run-DMC songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rundmc.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rundmc/icecast.audio' },
-  { id: 'er-beastieboys', name: 'Beastie Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Beastie Boys songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=beastieboys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/beastieboys/icecast.audio' },
-  { id: 'er-theweeknd', name: 'The Weeknd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Weeknd songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theweeknd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theweeknd/icecast.audio' },
-  { id: 'er-justintimberlake', name: 'Justin Timberlake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Justin Timberlake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=justintimberlake.com&sz=128', stream: 'https://streaming.exclusive.radio/er/justintimberlake/icecast.audio' },
-  { id: 'er-christinaaguilera', name: 'Christina Aguilera Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Christina Aguilera songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=christinaaguilera.com&sz=128', stream: 'https://streaming.exclusive.radio/er/christinaaguilera/icecast.audio' },
-  { id: 'er-pink', name: 'P!nk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All P!nk songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=pinkspage.com&sz=128', stream: 'https://streaming.exclusive.radio/er/pink/icecast.audio' },
-  { id: 'er-demilovato', name: 'Demi Lovato Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Demi Lovato songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=demilovato.com&sz=128', stream: 'https://streaming.exclusive.radio/er/demilovato/icecast.audio' },
-  { id: 'er-camilacabello', name: 'Camila Cabello Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Camila Cabello songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=camilacabello.com&sz=128', stream: 'https://streaming.exclusive.radio/er/camilacabello/icecast.audio' },
-  { id: 'er-shawnmendes', name: 'Shawn Mendes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shawn Mendes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=shawnmendesofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/shawnmendes/icecast.audio' },
-  { id: 'er-harrystyles', name: 'Harry Styles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Harry Styles songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/harrystyles/icecast.audio' },
-  { id: 'er-maroon5', name: 'Maroon 5 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Maroon 5 songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=maroon5.com&sz=128', stream: 'https://streaming.exclusive.radio/er/maroon5/icecast.audio' },
-  { id: 'er-onerepublic', name: 'OneRepublic Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All OneRepublic songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/onerepublic/icecast.audio' },
-  { id: 'er-imaginedragons', name: 'Imagine Dragons Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Imagine Dragons songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=imaginedragonsmusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/imaginedragons/icecast.audio' },
-  { id: 'er-twentyonepilots', name: 'Twenty One Pilots Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Twenty One Pilots songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=twentyonepilots.com&sz=128', stream: 'https://streaming.exclusive.radio/er/twentyonepilots/icecast.audio' },
-  { id: 'er-lorde', name: 'Lorde Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lorde songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/lorde/icecast.audio' },
-  { id: 'er-charlieputh', name: 'Charlie Puth Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Charlie Puth songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=charlieputh.com&sz=128', stream: 'https://streaming.exclusive.radio/er/charlieputh/icecast.audio' },
-  { id: 'er-sia', name: 'Sia Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Sia songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/sia/icecast.audio' },
-  { id: 'er-niallhoran', name: 'Niall Horan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Niall Horan songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=niallhoran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/niallhoran/icecast.audio' },
-  { id: 'er-beyonce', name: 'Beyoncé Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Beyoncé songs nonstop (Vagalume artist channel)', logo: 'https://www.google.com/s2/favicons?domain=beyonce.com&sz=128', stream: 'https://stream.vagalume.fm/hls/1524166820939567/aac.m3u8' },
-  { id: 'er-paramore', name: 'Paramore Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paramore songs nonstop (Vagalume artist channel)', logo: 'https://www.google.com/s2/favicons?domain=paramore.net&sz=128', stream: 'https://stream.vagalume.fm/hls/1618433830478191/aac.m3u8' },
   // EDM artist radio (Exclusive Radio / NRJ / DFM) — every stream probed live before shipping. (bigFM slug pattern verified as catch-all fallback to one 2000s stream and NOT used.)
-  { id: 'er-calvin-harris', name: 'Calvin Harris Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Calvin Harris songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/calvinharris/icecast.audio' },
-  { id: 'er-avicii', name: 'Avicii Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Avicii songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=avicii.com&sz=128', stream: 'https://streaming.exclusive.radio/er/avicii/icecast.audio' },
-  { id: 'nrj-david-guetta', name: 'David Guetta Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All David Guetta songs nonstop (NRJ artist channel)', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/outdax6ubafg' },
-  { id: 'dfm-skrillex', name: 'Skrillex Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Skrillex songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=dfm.ru&sz=128', stream: 'https://dfm-skrillex.hostingradio.ru/skrillex96.aacp' },
-  { id: 'dfm-martin-garrix', name: 'Martin Garrix Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Martin Garrix songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=dfm.ru&sz=128', stream: 'https://dfm-garrix.hostingradio.ru/garrix96.aacp' },
-  { id: 'dfm-tiesto', name: 'Tiësto Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tiësto songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=tiesto.com&sz=128', stream: 'https://dfm-tiesto.hostingradio.ru/tiesto96.aacp' },
   // Alt & art-rock shelf (Exclusive Radio) — every stream identity-checked via its own ICY name.
-  { id: 'er-muse', name: 'Muse Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Muse songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/muse/icecast.audio' },
-  { id: 'er-depeche-mode', name: 'Depeche Mode Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Depeche Mode songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/depechemode/icecast.audio' },
-  { id: 'er-the-cure', name: 'The Cure Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Cure songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=thecure.com&sz=128', stream: 'https://streaming.exclusive.radio/er/thecure/icecast.audio' },
-  { id: 'er-new-order', name: 'New Order Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All New Order songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=neworder.com&sz=128', stream: 'https://streaming.exclusive.radio/er/neworder/icecast.audio' },
-  { id: 'er-rem', name: 'R.E.M. Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All R.E.M. songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/rem/icecast.audio' },
-  { id: 'er-zz-top', name: 'ZZ Top Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All ZZ Top songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=zztop.com&sz=128', stream: 'https://streaming.exclusive.radio/er/zztop/icecast.audio' },
-  { id: 'er-black-crows', name: 'The Black Crowes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Black Crowes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theblackcrowes.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theblackcrowes/icecast.audio' },
-  { id: 'er-keane', name: 'Keane Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Keane songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/keane/icecast.audio' },
-  { id: 'er-snow-patrol', name: 'Snow Patrol Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Snow Patrol songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=snowpatrol.com&sz=128', stream: 'https://streaming.exclusive.radio/er/snowpatrol/icecast.audio' },
-  { id: 'er-the-clash', name: 'The Clash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Clash songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theclash.com&sz=128', stream: 'https://streaming.exclusive.radio/er-app/theclash/icecast.audio' },
   // Guitar legends (Exclusive Radio), movie soundtracks — Bond & Godfather score — spoken poetry and reggaeton/latin urban.
-  { id: 'er-rod-stewart', name: 'Rod Stewart Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rod Stewart songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rodstewart.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rodstewart/icecast.audio' },
-  { id: 'er-eric-clapton', name: 'Eric Clapton Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eric Clapton songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ericclapton.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ericclapton/icecast.audio' },
-  { id: 'er-jimi-hendrix', name: 'Jimi Hendrix Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jimi Hendrix songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jimihendrix.com&sz=128', stream: 'https://streaming.exclusive.radio/er/hendrix/icecast.audio' },
-  { id: 'er-creedence', name: 'Creedence Clearwater Revival Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Creedence songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/creedence/icecast.audio' },
-  { id: 'er-moby', name: 'Moby Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Moby songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=moby.com&sz=128', stream: 'https://streaming.exclusive.radio/er/moby/icecast.audio' },
-  { id: 'er-daftpunk', name: 'Daft Punk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Daft Punk songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=daftpunk.com&sz=128', stream: 'https://streaming.exclusive.radio/er/daftpunk/icecast.audio' },
-  { id: 'er-kraftwerk', name: 'Kraftwerk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kraftwerk songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kraftwerk/icecast.audio' },
-  { id: 'er-jeanmicheljarre', name: 'Jean-Michel Jarre Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jean-Michel Jarre songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jeanmicheljarre.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jeanmicheljarre/icecast.audio' },
-  { id: 'er-petshopboys', name: 'Pet Shop Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Pet Shop Boys songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=petshopboys.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/petshopboys/icecast.audio' },
-  { id: 'er-erasure', name: 'Erasure Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Erasure songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/erasure/icecast.audio' },
-  { id: 'er-eurythmics', name: 'Eurythmics Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eurythmics songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/eurythmics/icecast.audio' },
-  { id: 'er-tearsforfears', name: 'Tears for Fears Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tears for Fears songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=tearsforfears.com&sz=128', stream: 'https://streaming.exclusive.radio/er/tearsforfears/icecast.audio' },
-  { id: 'er-omd', name: 'Orchestral Manoeuvres in the Dark Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Orchestral Manoeuvres in the Dark songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=omd.uk.com&sz=128', stream: 'https://streaming.exclusive.radio/er/omd/icecast.audio' },
-  { id: 'er-duranduran', name: 'Duran Duran Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Duran Duran songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=duranduran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/duranduran/icecast.audio' },
-  { id: 'er-prince', name: 'Prince Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Prince songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=prince.com&sz=128', stream: 'https://streaming.exclusive.radio/er/prince/icecast.audio' },
-  { id: 'er-kylie', name: 'Kylie Minogue Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kylie Minogue songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=kylie.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kylie/icecast.audio' },
-  { id: 'er-neilyoung', name: 'Neil Young Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Neil Young songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/neilyoung/icecast.audio' },
-  { id: 'er-cream', name: 'Cream Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cream songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=cream-official.com&sz=128', stream: 'https://streaming.exclusive.radio/er/cream/icecast.audio' },
-  { id: 'er-deeppurple', name: 'Deep Purple Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Deep Purple songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=deeppurple.com&sz=128', stream: 'https://streaming.exclusive.radio/er/deeppurple/icecast.audio' },
-  { id: 'er-blacksabbath', name: 'Black Sabbath Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Black Sabbath songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=blacksabbath.com&sz=128', stream: 'https://streaming.exclusive.radio/er/blacksabbath/icecast.audio' },
-  { id: 'er-lynyrdskynyrd', name: 'Lynyrd Skynyrd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lynyrd Skynyrd songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=lynyrdskynyrd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lynyrdskynyrd/icecast.audio' },
-  { id: 'er-gratefuldead', name: 'Grateful Dead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Grateful Dead songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dead.net&sz=128', stream: 'https://streaming.exclusive.radio/er/gratefuldead/icecast.audio' },
-  { id: 'er-supertramp', name: 'Supertramp Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Supertramp songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=supertramp.com&sz=128', stream: 'https://streaming.exclusive.radio/er/supertramp/icecast.audio' },
-  { id: 'er-toto', name: 'Toto Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Toto songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/toto/icecast.audio' },
-  { id: 'er-rush', name: 'Rush Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rush songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rush.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rush/icecast.audio' },
-  { id: 'er-yes', name: 'Yes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Yes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=yesworld.com&sz=128', stream: 'https://streaming.exclusive.radio/er/yes/icecast.audio' },
-  { id: 'er-badcompany', name: 'Bad Company Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bad Company songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/badcompany/icecast.audio' },
-  { id: 'er-garymoore', name: 'Gary Moore Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Gary Moore songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/garymoore/icecast.audio' },
-  { id: 'er-statusquo', name: 'Status Quo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Status Quo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=statusquo.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/statusquo/icecast.audio' },
-  { id: 'er-davidbowie', name: 'David Bowie Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All David Bowie songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=davidbowie.com&sz=128', stream: 'https://streaming.exclusive.radio/er/davidbowie/icecast.audio' },
-  { id: 'er-velvetunderground', name: 'The Velvet Underground Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Velvet Underground songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=velvetunderground.com&sz=128', stream: 'https://streaming.exclusive.radio/er/velvetunderground/icecast.audio' },
-  { id: 'er-blondie', name: 'Blondie Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Blondie songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=blondie.net&sz=128', stream: 'https://streaming.exclusive.radio/er/blondie/icecast.audio' },
-  { id: 'er-talkingheads', name: 'Talking Heads Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Talking Heads songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=talkingheads.com&sz=128', stream: 'https://streaming.exclusive.radio/er/talkingheads/icecast.audio' },
   // Offspring, Disney, motivation and poker radio.
-  { id: 'er-offspring', name: 'The Offspring Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Offspring songs nonstop', stream: 'https://stream.pcradio.ru/the_offspring-hi' },
-  { id: 'radio-disney-br', name: 'Rádio Disney 91.3 FM', region: 'Brazil', frequency: '91.3 FM · São Paulo', language: 'Portuguese', description: 'Disney music and kids’ entertainment from Brazil', logo: 'https://www.google.com/s2/favicons?domain=radio.disney.com.br&sz=128', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3' },
-  { id: 'radio-disney-ar', name: 'Radio Disney Argentina', region: 'Latin America', frequency: '94.3 FM · Buenos Aires', language: 'Spanish', description: 'Disney music and shows from Argentina', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac' },
-  { id: 'positively-motivation', name: 'Positively Motivation', region: 'Motivation & Mind', frequency: 'Digital', language: 'English', description: 'Positive thinking, motivation and wellbeing around the clock', logo: 'https://www.google.com/s2/favicons?domain=positivity.radio&sz=128', stream: 'https://streaming.positivity.radio/pr/motivation/icecast.audio' },
-  { id: 'nrj-sport-motivation', name: 'NRJ Sport Motivation', region: 'Motivation & Mind', frequency: 'Digital', language: 'French', description: 'Sport, mindset and motivation with NRJ', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/ousgxym4z85f' },
-  { id: 'good-morning-poker', name: 'Good Morning Poker', region: 'Poker & Games', frequency: 'Digital', language: 'English', description: 'Poker radio — tables, strategy and the poker lifestyle', stream: 'https://streamer.radio.co/s43556a89a/listen' },
   // Psychedelic, dream-pop and indie shelf — the Tame Impala lane.
-  { id: 'record-dream-pop', name: 'Radio Record Dream Pop', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Dream pop, shoegaze and psychedelic favourites', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/dreampop96.aacp' },
-  { id: 'record-00s', name: 'Radio Record 00s', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Y2K alt-pop, indie and electro hits', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/200096.aacp' },
-  { id: 'record-lofi', name: 'Radio Record Lo-Fi', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Chill lo-fi, beats and downtempo', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/lofi96.aacp' },
-  { id: 'record-hq', name: 'Radio Record HQ', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Radio Record’s full mix — pop, rock and electronic', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://air.unmixed.ru/record320' },
-  { id: 'psychedelicized', name: 'Psychedelicized Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Psychedelic rock, space rock and experimental grooves', stream: 'https://stream.psychedelicized.com/listen/psychedelicized/radio.mp3' },
-  { id: 'psychedelic-travel', name: 'Psychedelic Travel Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Psychedelic soundscapes for deep listening', stream: 'https://e20.yesstreaming.net:6148/stream' },
-  { id: 'psychedelic-secret', name: 'Psychedelic Secret Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Psychedelic beats and deep cuts', stream: 'https://solid48.streamupsolutions.com/proxy/bglsokon?mp=/=stream' },
-  { id: 'gorillaz-fm', name: 'Gorillaz FM', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Gorillaz FM — alternative, trip-hop and leftfield', stream: 'https://radio.dopebeat.xyz/GFM' },
-  { id: 'somafm-drone-zone', name: 'SomaFM Drone Zone', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Ambient and drone for deep listening', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/dronezone-128-mp3' },
-  { id: 'somafm-space-station', name: 'SomaFM Space Station', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Ambient space music for relaxation', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice2.somafm.com/spacestation-128-aac' },
-  { id: 'somafm-indie-pop', name: 'SomaFM Indie Pop Rocks', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Indie pop, twee and jangle-pop from the SomaFM network', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/indiepop-128-mp3' },
-  { id: 'somafm-underground-80s', name: 'SomaFM Underground 80s', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Early 80s new wave, synth and post-punk', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice4.somafm.com/u80s-128-mp3' },
-  { id: 'somafm-left-coast-70s', name: 'SomaFM Left Coast 70s', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'West coast 70s AOR, yacht rock and smooth grooves', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/seventies-320-mp3' },
-  { id: 'somafm-secret-agent', name: 'SomaFM Secret Agent', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Spy-jazz, lounge and exotica soundtrack', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/secretagent-128-mp3' },
-  { id: 'somafm-fluid', name: 'SomaFM Fluid', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Drown in liquid electronic beats', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/fluid-128-mp3' },
   // Nouvelle vague & friends — new wave, synth-pop, post-punk, cold wave,
   // goth and the dark electronic that grew out of them. Every stream here
   // was probed for live audio before it was listed.
-  { id: 'nv-gem-new-wave', name: 'GEM New Wave Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave, synth-pop and goth classics', stream: 'http://95.217.34.48:8928/stream' },
-  { id: 'nv-new-wave-radio', name: 'New Wave Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave and 80s alternative', stream: 'https://digitalaudiobroadcasting.net:1085/stream' },
-  { id: 'nv-teenage-kicks', name: 'Teenage Kicks Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave, new romantic and post-punk', stream: 'https://onlineradiobox.com/json/fr/teenagekicks/play' },
-  { id: 'nv-radio-nova', name: 'Radio Nova', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'Paris eclectic — new wave, cold wave and modern French indie', stream: 'https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac' },
-  { id: 'nv-graffiti-radio', name: 'Graffiti Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'Paris new wave, post-punk and alternative', stream: 'https://diffusion.lafrap.fr/graffiti.mp3' },
-  { id: 'nv-fandango-es', name: 'Rádio Fandango 102.5 FM', region: 'Nouvelle Vague & Synth', frequency: '102.5 FM · Madrid', language: 'Spanish', description: 'Spanish new wave, synthpop and indie', stream: 'https://s01.transmissaodigital.com:7112/stream' },
-  { id: 'nv-radiox-90s', name: 'Radio X 90s', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: '90s alternative, new wave and dance', stream: 'http://media-ice.musicradio.com/RadioX90sMP3' },
-  { id: 'nv-mix-ochentas', name: 'Mix Ochentas', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'Spanish', description: 'New wave, glam and 80s synth', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR13_s01AAC.aac' },
-  { id: 'nv-classic-alt', name: 'Classic Alternative', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Classic alternative, new wave and new romantic', stream: 'https://streaming.live365.com/a73319_2' },
-  { id: 'nv-alt-vintage', name: 'Alt Vintage', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Vintage alternative and new wave', stream: 'https://streaming.live365.com/a89825' },
-  { id: 'nv-nightride', name: 'Nightride FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave, retrowave and outrun', stream: 'https://stream.nightride.fm/nightride.mp3' },
-  { id: 'nv-nightride-darksynth', name: 'Nightride FM Darksynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darksynth and cinematic 80s', stream: 'https://stream.nightride.fm/darksynth.mp3' },
-  { id: 'nv-nightride-spacesynth', name: 'Nightride FM Spacesynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Space synth and cosmic new wave', stream: 'https://stream.nightride.fm/spacesynth.mp3' },
-  { id: 'nv-nightride-chillsynth', name: 'Nightride FM Chillsynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Chillsynth for the small hours', stream: 'https://stream.nightride.fm/chillsynth.mp3' },
-  { id: 'nv-nightride-horrorsynth', name: 'Nightride FM Horrorsynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Horrorsynth and gothic electronica', stream: 'https://stream.nightride.fm/horrorsynth.mp3' },
-  { id: 'nv-nightride-ebsm', name: 'Nightride FM EBSM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electronic body music and 80s EBM', stream: 'https://stream.nightride.fm/ebsm.mp3' },
-  { id: 'nv-sdx-synth', name: 'SDX Synthetic Experience', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'EBM, synth and futurepop', stream: 'http://radio.dawnshadow.se:8000/stream' },
-  { id: 'nv-caprice-electroclash', name: 'Radio Caprice Electroclash', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electroclash, synthcore, tech pop and nouveau disco', stream: 'http://79.120.39.202:8000/electroclash' },
-  { id: 'nv-future-synthpop', name: 'Future SynthPop Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Future synthpop and dreamwave', stream: 'https://cast3.my-control-panel.com/proxy/victor14/stream' },
-  { id: 'nv-krac-postpunk', name: 'KracRadio Post-Punk', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk and cold wave', stream: 'https://stream.kracradio.com/listen/postpunk/radio.mp3' },
-  { id: 'nv-krac-ebm', name: 'KracRadio EBM Industrial', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'EBM and industrial', stream: 'https://stream.kracradio.com/listen/ebm_industrial/radio.mp3' },
-  { id: 'nv-silens-clamor', name: 'Silens Clamor', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'French', description: 'Cold wave, post-punk and minimal synth', stream: 'https://www.silensclamor.com/live' },
-  { id: 'nv-laut-postpunk', name: 'laut.fm Postpunk', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk, goth and new wave', stream: 'http://stream.laut.fm/postpunk' },
-  { id: 'nv-laut-ebm', name: 'laut.fm EBM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electronic body music and industrial', stream: 'https://stream.laut.fm/ebm' },
-  { id: 'nv-dark-bites', name: 'Dark Bites', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave, goth and deathrock', stream: 'http://dark-bites.stream.laut.fm/dark-bites' },
-  { id: 'nv-htd-radio', name: 'HTD Radio — Hit the Dark', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Dark electronic and industrial', stream: 'https://htd-radio.stream.laut.fm/htd-radio' },
-  { id: 'nv-black-planet', name: 'Black Planet', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave and gothic', stream: 'http://stream.laut.fm/promofabrikamerica' },
-  { id: 'nv-radio-narcan', name: 'Radio Narcan', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave, cold wave and minimal synth', stream: 'https://stream.laut.fm/radionarcan' },
-  { id: 'nv-rockantenne-gothic', name: 'Rock Antenne Gothic', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Goth, darkwave and gothic rock', stream: 'https://s3-webradio.rockantenne.de/gothic' },
-  { id: 'nv-heavy-music-atm', name: 'Heavy Music Atmospheric', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Atmospheric dark music and post-punk', stream: 'http://stream.heavy-music.net:8176/stream' },
-  { id: 'nv-dark-hollow', name: 'Dark Hollow Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Gothic, darkwave and neoclassical', stream: 'https://ec3.yesstreaming.net:1970/stream' },
-  { id: 'nv-synthwave-city', name: 'Synthwave City FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave, retrowave and outrun', stream: 'https://synthwave-rex.radioca.st/stream' },
-  { id: 'nv-laut-synthwave', name: 'laut.fm Synthwave', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave and retrowave', stream: 'https://stream.laut.fm/synthwave' },
-  { id: 'nv-night-drive', name: 'Night Drive Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave and retrowave all night', stream: 'https://a5.asurahosting.com:7920/radio.mp3' },
-  { id: 'nv-luxury-lounge', name: 'Luxury Lounge Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Chillwave, retrowave and lounge synth', stream: 'http://188.40.109.114:8000/ices2' },
-  { id: 'nv-fluxfm', name: 'FluxFM', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Berlin', language: 'German', description: 'Berlin alternative, electronic and indie', stream: 'https://channels.fluxfm.de/FluxFM/stream.mp3' },
-  { id: 'nv-fluxfm-2000er', name: 'FluxFM 2000er', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Y2K pop, electro and alternative', stream: 'https://fluxmusic.api.radiosphere.io/channels/2000er/stream.aac?quality=10' },
-  { id: 'nv-fluxfm-chillout', name: 'FluxFM Electronic Chillout', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Electronic chillout and downtempo', stream: 'https://fluxmusic.api.radiosphere.io/channels/electronic-chillout/stream.mp3?quality=10' },
-  { id: 'nv-resonance', name: 'Resonance 104.4 FM', region: 'Nouvelle Vague & Synth', frequency: '104.4 FM · London', language: 'English', description: 'Eclectic London mix — new wave, jazz and electronica', stream: 'https://stream.resonance.fm/resonance' },
-  { id: 'nv-resonance-extra', name: 'Resonance Extra', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: 'Resonance’s second channel — leftfield and experimental', stream: 'http://stream.resonance.fm:8000/resonance-extra' },
-  { id: 'nv-wfmu', name: 'WFMU 91.1 FM', region: 'Nouvelle Vague & Synth', frequency: '91.1 FM · New Jersey', language: 'English', description: 'Freeform eclectic — new wave, punk and everything else', stream: 'https://stream0.wfmu.org/freeform-extrahigh-primary.aac' },
-  { id: 'nv-fip-rock', name: 'FIP Rock', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'FIP’s rock channel — new wave, post-punk and garage', stream: 'http://icecast.radiofrance.fr/fiprock-hifi.aac' },
-  { id: 'nv-fip-cultes', name: 'FIP Cultes', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'FIP’s cult channel — new wave, synth and odd gems', stream: 'http://radio-metadata.fr:8000/fipcultes' },
-  { id: 'nv-subcity', name: 'Subcity Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Alternative, electronic and new wave', stream: 'https://stream.subcity.org/listen' },
-  { id: 'nv-noods', name: 'Noods', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Eclectic electronic and leftfield', stream: 'https://noods-radio.radiocult.fm/stream' },
-  { id: 'nv-fm4-at', name: 'FM4', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Vienna', language: 'German', description: 'ORF FM4 — alternative, electronic and indie', stream: 'https://orf-live.ors-shoutcast.at/fm4-q2a' },
-  { id: 'nv-radio-paradise', name: 'Radio Paradise', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'English', description: 'Eclectic rock — new wave, prog and modern classics', stream: 'https://stream.radioparadise.com/mp3-192' },
-  { id: 'nv-rinse-fm', name: 'Rinse FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: 'Leftfield electronic and new wave', stream: 'https://admin.stream.rinse.fm/proxy/rinse_uk/stream' },
-  { id: 'nv-dogmazic', name: 'Dogmazic Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk, goth and darkwave', stream: 'http://radio.dogmazic.net:8000/stream.mp3' },
-  { id: 'nv-somafm-doomed', name: 'SomaFM Doomed', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'Instrumental', description: 'Dark industrial and doom ambient', stream: 'https://ice2.somafm.com/doomed-256-mp3' },
-  { id: 'er-katebush', name: 'Kate Bush Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kate Bush songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=katebush.com&sz=128', stream: 'https://streaming.exclusive.radio/er/katebush/icecast.audio' },
-  { id: 'er-emersonlakepalmer', name: 'Emerson, Lake & Palmer Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Emerson, Lake & Palmer songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/emersonlakepalmer/icecast.audio' },
-  { id: 'er-vanhalen', name: 'Van Halen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Van Halen songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/vanhalen/icecast.audio' },
-  { id: 'er-ironmaiden', name: 'Iron Maiden Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Iron Maiden songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ironmaiden.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ironmaiden/icecast.audio' },
-  { id: 'er-motorhead', name: 'Motörhead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Motörhead songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/motorhead/icecast.audio' },
-  { id: 'er-motleycrue', name: 'Mötley Crüe Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Mötley Crüe songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/motleycrue/icecast.audio' },
-  { id: 'er-whitesnake', name: 'Whitesnake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Whitesnake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=whitesnake.com&sz=128', stream: 'https://streaming.exclusive.radio/er/whitesnake/icecast.audio' },
-  { id: 'er-scorpions', name: 'The Scorpions Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Scorpions songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/scorpions/icecast.audio' },
-  { id: 'er-heart', name: 'Heart Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Heart songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rockheart.com&sz=128', stream: 'https://streaming.exclusive.radio/er/heart/icecast.audio' },
-  { id: 'er-csny', name: 'Crosby, Stills & Nash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Crosby, Stills & Nash songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=crosbystillsnash.com&sz=128', stream: 'https://streaming.exclusive.radio/er/csny/icecast.audio' },
-  { id: 'er-slade', name: 'Slade Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Slade songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/slade/icecast.audio' },
-  { id: 'movie-soundtracks-radio', name: 'Movie Soundtracks Radio (Bond & Godfather)', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'James Bond themes, The Godfather score and blockbuster movie soundtracks', logo: 'https://www.google.com/s2/favicons?domain=1.fm&sz=128', stream: 'https://strm112.1.fm/moviesoundtracks_mobile_mp3' },
-  { id: 'hearme-movies', name: 'HearMe Movie Soundtracks Radio', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Movie soundtracks — Bond, Godfather and more', logo: 'https://www.google.com/s2/favicons?domain=hearme.fm&sz=128', stream: 'https://radio.hearme.fm:8074/stream' },
-  { id: 'magic-movie-hits', name: 'Magic FM Movie Hits', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Film hits and cinema soundtracks', logo: 'https://www.google.com/s2/favicons?domain=kissfm.ro&sz=128', stream: 'https://dc.digi.live.kissfm.ro/magic-movies' },
-  { id: 'klassik-movie', name: 'Klassik Radio Movie', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Classical film scores and movie soundtracks', logo: 'https://www.google.com/s2/favicons?domain=klassikradio.de&sz=128', stream: 'https://live.streams.klassikradio.de/klassikradio-movie' },
-  { id: 'camp-radio', name: 'CAMP Radio (spoken word & poetry)', region: 'Spoken Word', frequency: 'Digital', language: 'French', description: 'Spoken-word poetry, rap and literature from the French arts scene', stream: 'https://listen.camp/campradio.ogg' },
-  { id: 'new-poetry-pops', name: 'New Poetry Pops', region: 'Spoken Word', frequency: 'Digital', language: 'Poetry', description: 'Poetry and spoken verse, song and beats', logo: 'https://www.google.com/s2/favicons?domain=vestaradio.com&sz=128', stream: 'https://stream10.vestaradio.com/New-Poetry-Pops' },
-  { id: 'indie-beat-spoken', name: 'The Indie Beat Radio — Spoken Word', region: 'Spoken Word', frequency: 'Digital', language: 'English', description: 'Spoken-word poetry, storytelling and verse', logo: 'https://www.google.com/s2/favicons?domain=theindiebeat.fm&sz=128', stream: 'https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_spoken/radio.mp3' },
-  { id: 'urbano-106', name: 'Urbano 106 (Latin urban & reggaeton)', region: 'Latin & Reggaeton', frequency: '105.9 FM · San José', language: 'Spanish', description: 'Reggaeton, Latin urban and hip-hop', logo: 'https://www.google.com/s2/favicons?domain=radioking.com&sz=128', stream: 'https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1' },
-  { id: 'tumbado-100', name: 'Tumbado al 100', region: 'Latin & Reggaeton', frequency: 'Digital', language: 'Spanish', description: 'Corridos, urbano and regional Mexican music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR46_S01AAC_SC' },
-  { id: 'er-jasonderulo', name: 'Jason Derulo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jason Derulo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jasonderulo.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jasonderulo/icecast.audio' },
-  { id: 'er-enriqueiglesias', name: 'Enrique Iglesias Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Enrique Iglesias songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=enriqueiglesias.com&sz=128', stream: 'https://streaming.exclusive.radio/er/enriqueiglesias/icecast.audio' },
-  { id: 'er-badbunny', name: 'Bad Bunny Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bad Bunny songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/badbunny/icecast.audio' },
-  { id: 'er-jbalvin', name: 'J Balvin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All J Balvin songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jbalvin.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jbalvin/icecast.audio' },
-  { id: 'er-karolg', name: 'Karol G Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Karol G songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/karolg/icecast.audio' },
-  { id: 'er-jamesblunt', name: 'James Blunt Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All James Blunt songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jamesblunt.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jamesblunt/icecast.audio' },
-  { id: 'er-georgeezra', name: 'George Ezra Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All George Ezra songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/georgeezra/icecast.audio' },
-  { id: 'er-lewiscapaldi', name: 'Lewis Capaldi Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lewis Capaldi songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=lewiscapaldi.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lewiscapaldi/icecast.audio' },
-  { id: 'er-sza', name: 'SZA Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All SZA songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/sza/icecast.audio' },
-  { id: 'er-thinlizzy', name: 'Thin Lizzy Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Thin Lizzy songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thinlizzy/icecast.audio' },
-  { id: 'er-simpleminds', name: 'Simple Minds Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Simple Minds songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=simpleminds.com&sz=128', stream: 'https://streaming.exclusive.radio/er/simpleminds/icecast.audio' },
-  { id: 'er-rorygallagher', name: 'Rory Gallagher Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rory Gallagher songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/rorygallagher/icecast.audio' },
   // Mods & 60s subculture shelf: Lennon/McCartney/Who/Kinks + mod revival — every stream probed live before shipping.
-  { id: 'er-lennon', name: 'John Lennon Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All John Lennon songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=johnlennon.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lennon/icecast.audio' },
-  { id: 'er-paul-mccartney', name: 'Paul McCartney Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paul McCartney songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=paulmccartney.com&sz=128', stream: 'https://streaming.exclusive.radio/er/paulmccartney/icecast.audio' },
-  { id: 'er-thewho', name: 'The Who Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Who songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thewho/icecast.audio' },
-  { id: 'er-thekinks', name: 'The Kinks Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Kinks songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thekinks/icecast.audio' },
-  { id: 'er-smallfaces', name: 'Small Faces Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Small Faces songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=thesmallfaces.com&sz=128', stream: 'https://streaming.exclusive.radio/er/smallfaces/icecast.audio' },
-  { id: 'er-madness', name: 'Madness Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Madness songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=madness.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/madness/icecast.audio' },
-  { id: 'er-paul-weller', name: 'Paul Weller Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paul Weller songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=paulweller.com&sz=128', stream: 'https://streaming.exclusive.radio/er/paulweller/icecast.audio' },
-  { id: 'er-theyardbirds', name: 'The Yardbirds Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Yardbirds songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theyardbirds.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theyardbirds/icecast.audio' },
-  { id: 'starbox-northern-soul', name: 'StarBox Northern Soul', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'Northern soul from StarBox Radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/starboxnorthernsoul/icecast.audio' },
   // Pop-punk revival, reggae-pop and new pop artist radio — every stream probed live before shipping.
-  { id: 'er-avrillavigne', name: 'Avril Lavigne Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Avril Lavigne songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=avrillavigne.com&sz=128', stream: 'https://streaming.exclusive.radio/er/avrillavigne/icecast.audio' },
-  { id: 'er-shaggy', name: 'Shaggy Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shaggy songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/shaggy/icecast.audio' },
-  { id: 'er-bobmarley', name: 'Bob Marley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bob Marley songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=bobmarley.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bobmarley/icecast.audio' },
-  { id: 'er-ub40', name: 'UB40 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All UB40 songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/ub40/icecast.audio' },
-  { id: 'er-ziggy-marley', name: 'Ziggy Marley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ziggy Marley songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ziggymarley.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ziggymarley/icecast.audio' },
-  { id: 'er-kelly-clarkson', name: 'Kelly Clarkson Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kelly Clarkson songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=kellyclarkson.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kellyclarkson/icecast.audio' },
-  { id: 'er-rita-ora', name: 'Rita Ora Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rita Ora songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ritaora.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ritaora/icecast.audio' },
-  { id: 'er-meghan-trainor', name: 'Meghan Trainor Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Meghan Trainor songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=meghan-trainor.com&sz=128', stream: 'https://streaming.exclusive.radio/er/meghantrainor/icecast.audio' },
-  { id: 'er-charli-xcx', name: 'Charli XCX Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Charli XCX songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=charlixcx.com&sz=128', stream: 'https://streaming.exclusive.radio/er/charlixcx/icecast.audio' },
-  { id: 'er-lana-del-rey', name: 'Lana Del Rey Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lana Del Rey songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/lanadelrey/icecast.audio' },
-  { id: 'er-britney', name: 'Britney Spears Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Britney Spears songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=britneyspears.com&sz=128', stream: 'https://streaming.exclusive.radio/er/britney/icecast.audio' },
-  { id: 'er-ramones', name: 'Ramones Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ramones — punk rock eternals nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ramones.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ramones/icecast.audio' },
   // Love songs radio — every stream probed live before shipping.
-  { id: 'rdmix-love-songs', name: 'RdMix Love Songs', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Nonstop love songs compilations', stream: 'https://maggie.torontocast.com:2020/stream/rdmixlovesongs' },
-  { id: 'heart181', name: '181.FM The Heart', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Love songs — the Heart of 181.FM', logo: 'https://www.google.com/s2/favicons?domain=181fm.com&sz=128', stream: 'https://listen.181fm.com/181-heart_128k.mp3' },
-  { id: 'lovetimes', name: 'LOVETIMES Romantic Hits', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Romantic music hits nonstop', stream: 'https://c15.radioboss.fm:8152/stream' },
-  { id: 'radiolove-live', name: 'Radio Love Live (New York)', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Love songs from New York', stream: 'https://streaming.radiostreamlive.com/radiolovelive_devices' },
-  { id: 'magicfm-love', name: 'Magic FM Love', region: 'Love Songs', frequency: 'Digital', language: 'Romanian', description: 'Romantic love songs (Kiss FM Romania)', logo: 'https://www.google.com/s2/favicons?domain=kissfm.ro&sz=128', stream: 'https://dc.digi.live.kissfm.ro/magiclove' },
-  { id: 'loveradio-es', name: 'LOVE RADIO España', region: 'Love Songs', frequency: 'Digital', language: 'Spanish', description: 'Spanish love songs and ballads', stream: 'https://loveradio.streamingmedia.it/espana' },
-  { id: 'slowlylove', name: 'Slowly Radio — Slow Love', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Slow love songs for quiet moments', stream: 'https://listen.radioking.com/radio/421816/stream/475126' },
   // Malaysian pop + Islamic radio, and Indonesian 90s/2000s pop — every stream probed live before shipping.
-  { id: 'slowrock90', name: 'Slow Rock 90', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malaysian slow rock 90s ballads', stream: 'https://stream.zeno.fm/hiut6cwfoneuv' },
-  { id: 'melody-fm-my', name: 'Melody FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malaysian pop hits', stream: 'https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8' },
-  { id: 'myfm', name: 'MY FM', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Chinese pop hits', stream: 'https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8' },
-  { id: 'mixfm-my', name: 'MIX FM', region: 'Malaysia', frequency: 'Digital', language: 'English', description: 'Adult pop hits with the morning crew', logo: 'https://www.google.com/s2/favicons?domain=mix.my&sz=128', stream: 'https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8' },
-  { id: 'eightfm', name: 'Eight FM', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Bilingual Chinese pop hits', logo: 'https://www.google.com/s2/favicons?domain=eight.audio&sz=128', stream: 'https://stream.rcs.revma.com/qp0xrd9mtd3vv' },
-  { id: 'goxuan', name: 'goXuan', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Chinese pop and youth entertainment', logo: 'https://www.google.com/s2/favicons?domain=goxuan.syok.my&sz=128', stream: 'https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8' },
-  { id: 'raaga-my', name: 'Raaga', region: 'Malaysia', frequency: 'Digital', language: 'Tamil', description: 'Tamil hits and Indian favourites', logo: 'https://www.google.com/s2/favicons?domain=raaga.syok.my&sz=128', stream: 'https://n06.rcs.revma.com/1ut6qwtbv4uvv' },
-  { id: 'indiabeat-my', name: 'India Beat', region: 'Malaysia', frequency: 'Digital', language: 'Hindi', description: 'Bollywood and Indian hits', stream: 'https://stream.rcs.revma.com/hrcdg9ubv4uvv/hls.m3u8' },
-  { id: 'koolfm', name: 'Kool FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malay pop hits (Media Prima)', logo: 'https://www.google.com/s2/favicons?domain=koolfm.audio&sz=128', stream: 'https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8' },
-  { id: 'cityplus-fm', name: 'CITYPlus FM', region: 'Malaysia', frequency: 'Digital', language: 'English', description: 'Business and lifestyle talk', stream: 'https://stream.rcs.revma.com/9ykdmcawe1bwv' },
-  { id: 'sabah-fm', name: 'Sabah FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Sabah — Malay and Kadazan hits', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac' },
-  { id: 'manisfm', name: 'Manis FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Kelantan Malay pop', stream: 'https://stream.rcs.revma.com/nzgauqq1v7zuv' },
-  { id: 'langkawi-fm', name: 'Langkawi FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Langkawi island radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FMAAC.aac' },
-  { id: 'sandakan-fm', name: 'Sandakan FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Sandakan', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC.aac' },
-  { id: 'waifm-iban', name: 'WAI FM (Iban)', region: 'Malaysia', frequency: 'Digital', language: 'Iban', description: 'Iban music from Sarawak (RTM)', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3' },
-  { id: 'ikimfm', name: 'IKIMfm', region: 'Malaysia', frequency: '91.5 FM · Kuala Lumpur', language: 'Malay', description: 'Islamic radio — dakwah, nasyid and talk', logo: 'https://www.google.com/s2/favicons?domain=ikimfm.my&sz=128', stream: 'https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8' },
-  { id: 'zayan-fm', name: 'Zayan', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Islamic contemporary radio (Astro)', logo: 'https://www.google.com/s2/favicons?domain=zayan.syok.my&sz=128', stream: 'https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8' },
-  { id: 'radioannur', name: 'Radio Annur', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Islamic radio from Johor', stream: 'https://listen.radioannurmainj.my/proxy/radioannur/stream' },
-  { id: 'asyik-fm', name: 'Asyik FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Malay cultural and Islamic songs', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC.aac' },
-  { id: 'sbfm-tembang', name: 'SB FM Tembang Kenangan', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian oldies and 90s pop kenangan', stream: 'https://stream.zeno.fm/d16n50mkzhhvv' },
-  { id: 'radiomusic-indo', name: 'Radio Music Indonesia', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian pop hits', stream: 'https://stream.zeno.fm/wvq442iwm6ztv' },
-  { id: 'mstream-indo', name: 'M-Stream Indo', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian pop streams', stream: 'https://stream.zeno.fm/iln4upodbvuuv' },
-  { id: 'suarasoneta', name: 'Suara Soneta', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Dangdut legend Rhoma Irama and Soneta', stream: 'https://a2.siar.us/listen/suarasoneta/radio.mp3' },
-  { id: 'radio-sholawat', name: 'Radio Sholawat', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian / Arabic', description: 'Sholawat and Islamic nasheed', stream: 'https://stream.zeno.fm/us5bsznu3rptv' },
-  { id: 'radio-rodja', name: 'Radio Rodja 756', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Islamic dakwah radio (Rodja)', stream: 'https://radioislamindonesia.com/rodja.mp3' },
   // Singapore online-only radio (via RadioSGP.com catalogue) — every stream probed live before shipping.
+
+  { id: 'bfm-my', name: 'BFM 89.9', region: 'Malaysia', frequency: '89.9 FM', language: 'English', description: 'Business and current affairs', stream: 'https://22253.live.streamtheworld.com/BFM_SC' },
+
+  { id: 'nasional-fm', name: 'Nasional FM', region: 'Malaysia', frequency: '88.5 FM', language: 'Malay', description: 'National news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3' },
+
+  { id: 'cna938', name: 'CNA 938', region: 'Singapore', frequency: '93.8 FM', language: 'English', description: 'News and current affairs · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/cna-938.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac' },
+
+  { id: 'money-fm', name: 'Money FM 89.3', region: 'Singapore', frequency: '89.3 FM', language: 'English', description: 'Business and markets', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac' },
+
+  { id: 'class95', name: 'CLASS 95', region: 'Singapore', frequency: '95.0 FM', language: 'English', description: 'Best mix of pop hits · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/class-95.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95AAC.aac' },
+
+  { id: 'gold905', name: 'GOLD 905', region: 'Singapore', frequency: '90.5 FM', language: 'English', description: 'Golden oldies and classics · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/gold-905.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905AAC.aac' },
+
+  { id: 'yes933', name: 'YES 933', region: 'Singapore', frequency: '93.3 FM', language: 'Chinese', description: 'Mandopop hits and Chinese favourites · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/yes-933.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac' },
+
+  { id: 'love972', name: 'LOVE 97.2', region: 'Singapore', frequency: '97.2 FM', language: 'Chinese', description: 'Chinese love songs and ballads · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/love-972.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aac' },
+
+  { id: 'capital958', name: 'CAPITAL 958', region: 'Singapore', frequency: '95.8 FM', language: 'Chinese', description: 'Chinese hits, news and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/capital-958.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FMAAC.aac' },
+
+  { id: 'kiss92', name: 'KISS92', region: 'Singapore', frequency: '92.0 FM', language: 'English', description: 'K-pop and Asian chart hits · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac' },
+
+  { id: 'fm987', name: '987FM', region: 'Singapore', frequency: '98.7 FM', language: 'English', description: 'Youth chart hits · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/987.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac' },
+
+  { id: 'warna942', name: 'Warna 94.2', region: 'Singapore', frequency: '94.2 FM', language: 'Malay', description: 'Malay hits and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/warna-942.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac' },
+
+  { id: 'ria897', name: 'Ria 89.7', region: 'Singapore', frequency: '89.7 FM', language: 'Malay', description: 'Malay music and entertainment · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/ria-897.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC.aac' },
+
+  { id: 'oli968', name: 'Oli 96.8', region: 'Singapore', frequency: '96.8 FM', language: 'Tamil', description: 'Tamil hits and Indian favourites · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/oli-968.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac' },
+
+  { id: 'symphony924', name: 'Symphony 92.4', region: 'Singapore', frequency: '92.4 FM', language: 'English', description: 'Classical music · meWATCH radio', logo: 'https://www16.mediacorp.sg/melisten/radiostation-logos/symphony-924.png', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924.mp3' },
+
+  { id: 'ufm1003', name: 'UFM100.3', region: 'Singapore', frequency: '100.3 FM', language: 'Chinese', description: 'Mandopop and easy listening · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac' },
+
+  { id: 'onefm913', name: 'ONE FM 91.3', region: 'Singapore', frequency: '91.3 FM', language: 'English', description: 'Pop hits and entertainment · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac' },
+
+  { id: 'hao963', name: '96.3好FM', region: 'Singapore', frequency: '96.3 FM', language: 'Chinese', description: 'Chinese hits and lifestyle · meWATCH radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac?dist=onlineradiobox' },
+
+  { id: 'abc-news-radio', name: 'ABC News Radio', region: 'Australia', frequency: 'National', language: 'English', description: 'Rolling news', stream: 'https://abc.streamguys1.com/live/newsradio/icecast.audio' },
+
+  { id: 'sky-news-au', name: 'Sky News Australia Radio', region: 'Australia', frequency: 'National', language: 'English', description: 'News and opinion', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWS.mp3' },
+
+  { id: '3aw', name: '3AW 693', region: 'Australia', frequency: '693 AM · Melbourne', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3AW.mp3' },
+
+  { id: '2gb', name: '2GB 873', region: 'Australia', frequency: '873 AM · Sydney', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/2GB.mp3' },
+
+  { id: '6pr', name: '6PR 882', region: 'Australia', frequency: '882 AM · Perth', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3' },
+
+  { id: '4bc', name: '4BC 882', region: 'Australia', frequency: '882 AM · Brisbane', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3' },
+
+  { id: 'bbc-ws', name: 'BBC World Service', region: 'United Kingdom', frequency: 'Global', language: 'English', description: 'World news', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service' },
+
+  { id: 'lbc-news', name: 'LBC News', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rolling UK news', stream: 'https://media-ssl.musicradio.com/LBCNewsUK' },
+
+  { id: 'times-radio', name: 'Times Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News, analysis and interviews', stream: 'https://times.live.stream.broadcasting.news/stream' },
+
+  { id: 'talksport', name: 'talkSPORT', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Sports news and talk', stream: 'https://radio.talksport.com/stream' },
+
+  { id: 'gb-news-radio', name: 'GB News Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News and opinion', stream: 'https://listen-gbnews.sharp-stream.com/gbnews.mp3' },
+
+  { id: 'talk-radio', name: 'TalkRadio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'News and debate', stream: 'https://radio.talkradio.co.uk/stream' },
+
+  { id: 'npr', name: 'NPR', region: 'United States', frequency: 'National', language: 'English', description: 'News and culture', stream: 'https://npr-ice.streamguys1.com/live.mp3' },
+
+  { id: 'bloomberg-radio', name: 'Bloomberg Radio', region: 'United States', frequency: '1130 AM · New York', language: 'English', description: 'Business and markets', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WBBRAMAAC48.aac' },
+
+  { id: 'fox-news-radio', name: 'Fox News Radio', region: 'United States', frequency: 'National', language: 'English', description: 'News and talk', stream: 'https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web' },
+
+  { id: 'msnbc', name: 'MSNBC', region: 'United States', frequency: 'National', language: 'English', description: 'News and analysis', stream: 'https://tunein.cdnstream1.com/3511_96.mp3' },
+
+  { id: 'rfi-english', name: 'RFI English', region: 'France', frequency: 'Global', language: 'English', description: 'World news from Paris', stream: 'https://rfienanglais64k.ice.infomaniak.ch/rfienanglais-64.mp3' },
+
+  { id: 'cfrb-1010', name: 'CFRB 1010', region: 'Canada', frequency: '1010 AM · Toronto', language: 'English', description: 'News and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/CFRBAM.mp3' },
+
+  { id: 'radio-klasik', name: 'Radio Klasik', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'Classic Malay music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3' },
+
+  { id: 'traxx-fm', name: 'Traxx FM', region: 'Malaysia', frequency: 'National', language: 'English', description: 'Music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FM.mp3' },
+
+  { id: 'ai-fm', name: 'Ai FM', region: 'Malaysia', frequency: 'National', language: 'Chinese', description: 'Chinese music, news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FM.mp3' },
+
+  { id: 'suria-fm', name: 'Suria FM', region: 'Malaysia', frequency: '105.3 FM', language: 'Malay', description: 'Malay music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3' },
+
+  { id: '988-my', name: '988', region: 'Malaysia', frequency: '98.8 FM', language: 'Chinese', description: 'Chinese music and entertainment', stream: 'https://28103.live.streamtheworld.com/988_FMAAC.aac' },
+
+  { id: 'fly-fm', name: 'Fly FM', region: 'Malaysia', frequency: '95.8 FM', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.rcs.revma.com/q17aka9mtd3vv' },
+
+  { id: 'sabah-vfm', name: 'Sabah VFM', region: 'Malaysia', frequency: '92.7 FM · Sabah', language: 'Malay', description: 'Sabah news, music and community', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac' },
+
+  { id: 'redfm', name: 'REDfm', region: 'Malaysia', frequency: '104.9 FM', language: 'English', description: 'Music, news and entertainment', stream: 'https://22273.live.streamtheworld.com/RED_FMAAC.aac' },
+
+  { id: 'hot-fm-my', name: 'Hot FM', region: 'Malaysia', frequency: '97.6 FM', language: 'Malay', description: 'Malay hit music, breakfast show and entertainment', stream: 'https://stream.rcs.revma.com/drakdf8mtd3vv' },
+
+  { id: 'rri-pro3', name: 'RRI Pro 3', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'National news and current affairs', stream: 'https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3' },
+
+  { id: 'elshinta', name: 'Elshinta', region: 'Indonesia', frequency: '90.0 FM · Jakarta', language: 'Indonesian', description: 'News, talk and information', stream: 'https://stream-ssl.arenastreaming.com:8000/jakarta' },
+
+  { id: 'sonora', name: 'Sonora 92.0', region: 'Indonesia', frequency: '92.0 FM · Jakarta', language: 'Indonesian', description: 'News and talk radio', stream: 'https://sonora-radio.arenastreaming.com/8130/stream' },
+
+  { id: 'rri-pro1', name: 'RRI Pro 1', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'News, culture and entertainment', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3' },
+
+  { id: 'rri-pro4', name: 'RRI Pro 4', region: 'Indonesia', frequency: 'National', language: 'Indonesian', description: 'Culture and regional music', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3' },
+
+  { id: 'gen-fm', name: 'Gen 98.7 FM', region: 'Indonesia', frequency: '98.7 FM · Jakarta', language: 'Indonesian', description: 'Pop music and entertainment', stream: 'https://ic2.mari.co.id:8443/genfm' },
+
+  { id: 'prambors', name: 'Prambors', region: 'Indonesia', frequency: '102.2 FM · Jakarta', language: 'Indonesian', description: 'Youth music and entertainment', stream: 'https://stream.rcs.revma.com/h77wwp48kxcwv' },
+
+  { id: 'delta-fm', name: 'Delta FM', region: 'Indonesia', frequency: '99.1 FM · Jakarta', language: 'Indonesian', description: 'Music and lifestyle', stream: 'https://stream.rcs.revma.com/k02rmq48kxcwv' },
+
+  { id: 'most-1058', name: 'Most 105.8', region: 'Indonesia', frequency: '105.8 FM · Jakarta', language: 'Indonesian', description: 'Music and entertainment', stream: 'https://ic2.mari.co.id:8443/mostfm' },
+
+  { id: 'jak-101', name: 'Jak 101 FM', region: 'Indonesia', frequency: '101.0 FM · Jakarta', language: 'Indonesian', description: 'Music, news and entertainment', stream: 'https://ic2.mari.co.id:8443/jakfm' },
+
+  { id: 'nova-100', name: 'Nova 100', region: 'Australia', frequency: '100.3 FM · Melbourne', language: 'English', description: 'Pop music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac' },
+
+  { id: 'kiis-1011', name: 'KIIS 101.1', region: 'Australia', frequency: '101.1 FM · Melbourne', language: 'English', description: 'Hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1011.mp3' },
+
+  { id: '2day-fm', name: '2Day FM', region: 'Australia', frequency: '104.1 FM · Sydney', language: 'English', description: 'Pop music and entertainment', stream: 'https://legacy.scahw.com.au/2day_32' },
+
+  { id: 'triple-m', name: 'Triple M Adelaide', region: 'Australia', frequency: '104.7 FM · Adelaide', language: 'English', description: 'Rock, sport and entertainment', stream: 'https://legacy.scahw.com.au/5mmm_32' },
+
+  { id: 'smooth-80s', name: 'Smooth 80s', region: 'Australia', frequency: 'Digital', language: 'English', description: '80s music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac' },
+
+  { id: 'au-3zzz', name: '3ZZZ 92.3', region: 'Australia', frequency: '92.3 FM Melbourne', language: 'Multilingual', description: 'Melbourne ethnic community radio in many languages', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZ.mp3' },
+
+  { id: 'au-3rrr', name: 'Triple R 102.7', region: 'Australia', frequency: '102.7 FM Melbourne', language: 'English', description: 'Melbourne independent and community radio', stream: 'https://ondemand.rrr.org.au/getstream?id=wshq' },
+
+  { id: 'au-3mbs', name: '3MBS 103.5', region: 'Australia', frequency: '103.5 FM Melbourne', language: 'English', description: 'Melbourne classical music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3MBS.mp3' },
+
+  { id: 'au-3cr', name: '3CR 855AM', region: 'Australia', frequency: '855 AM Melbourne', language: 'English', description: 'Melbourne community and activist radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/3CR.mp3' },
+
+  { id: 'au-gold104', name: 'Gold 104.3', region: 'Australia', frequency: '104.3 FM Melbourne', language: 'English', description: 'Classic hits for Melbourne', stream: 'https://ais-arn.streamguys1.com/au_004_icy' },
+
+  { id: 'au-fox1019', name: 'Fox 101.9', region: 'Australia', frequency: '101.9 FM Melbourne', language: 'English', description: 'Melbourne hit music and breakfast radio', stream: 'https://legacy.scahw.com.au/3fox_128' },
+
+  { id: 'au-joy949', name: 'JOY 94.9', region: 'Australia', frequency: '94.9 FM Melbourne', language: 'English', description: 'Melbourne LGBTIQA+ community radio', stream: 'https://stream.joy.org.au/proxy/joy949?mp=/live' },
+
+  { id: 'au-kiis1065', name: 'KIIS 106.5', region: 'Australia', frequency: '106.5 FM Sydney', language: 'English', description: 'Sydney hit music and breakfast radio', stream: 'https://ais-arn.streamguys1.com/au_007_icy' },
+
+  { id: 'au-wsfm1017', name: 'WSFM 101.7', region: 'Australia', frequency: '101.7 FM Sydney', language: 'English', description: 'Classic hits for Sydney', stream: 'https://ais-arn.streamguys1.com/au_002_icy' },
+
+  { id: 'au-2sm', name: '2SM 1269AM', region: 'Australia', frequency: '1269 AM Sydney', language: 'English', description: 'Sydney talk and classic hits', stream: 'https://cast4.asurahosting.com/proxy/2sm1269/stream' },
+
+  { id: 'au-2rph', name: '2RPH 1224AM', region: 'Australia', frequency: '1224 AM Sydney', language: 'English', description: 'Sydney radio reading service', stream: 'https://23203.live.streamtheworld.com/2RPH.mp3' },
+
+  { id: 'au-fbi', name: 'FBi Radio 94.5', region: 'Australia', frequency: '94.5 FM Sydney', language: 'English', description: 'Sydney independent music and culture', stream: 'https://streamer.fbiradio.com/stream' },
+
+  { id: 'au-2ser', name: '2SER 107.3', region: 'Australia', frequency: '107.3 FM Sydney', language: 'English', description: 'Sydney community radio and ideas', stream: 'https://livestream.2ser.com/streamrelay' },
+
+  { id: 'au-nova969', name: 'Nova 96.9', region: 'Australia', frequency: '96.9 FM Sydney', language: 'English', description: 'Sydney hit music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac' },
+
+  { id: 'au-triplem-sydney', name: 'Triple M Sydney 104.9', region: 'Australia', frequency: '104.9 FM Sydney', language: 'English', description: 'Sydney rock, sport and comedy', stream: 'https://legacy.scahw.com.au/2mmm_128' },
+
+  { id: 'capital-uk', name: 'Capital FM', region: 'United Kingdom', frequency: '95.8 FM · London', language: 'English', description: 'Hit music and entertainment', stream: 'https://media-ice.musicradio.com/CapitalMP3' },
+
+  { id: 'heart-london', name: 'Heart London', region: 'United Kingdom', frequency: '106.2 FM · London', language: 'English', description: 'Pop music and entertainment', stream: 'https://ice-the.musicradio.com/HeartLondonMP3' },
+
+  { id: 'virgin-uk', name: 'Virgin Radio UK', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock and entertainment', logo: 'https://cdn-profiles.tunein.com/s266113/images/logod.png', stream: 'https://radio.virginradio.co.uk/stream' },
+
+  { id: 'classic-fm', name: 'Classic FM', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Classical music', stream: 'https://media-ice.musicradio.com/ClassicFMMP3' },
+
+  { id: 'radio-x', name: 'Radio X', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock and alternative music', stream: 'https://icecast.thisisdax.com/RadioXUKMP3' },
+
+  { id: 'bbc-radio-1', name: 'BBC Radio 1', region: 'United Kingdom', frequency: '89.7–99.4 FM · National', language: 'English', description: 'New music, chart hits and entertainment', stream: 'https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-1-dance', name: 'BBC Radio 1 Dance', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Dance music from the Radio 1 DJs', stream: 'https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-1xtra', name: 'BBC Radio 1Xtra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Black music, UK rap and grime', stream: 'https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-1-anthems', name: 'BBC Radio 1 Anthems', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'All-day anthems from Radio 1', stream: 'https://as-hls-ww.live.cf.md.bbci.co.uk/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-2', name: 'BBC Radio 2', region: 'United Kingdom', frequency: '88–91 FM · National', language: 'English', description: 'Music, entertainment and conversation', stream: 'https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-3', name: 'BBC Radio 3', region: 'United Kingdom', frequency: '90–93 FM · National', language: 'English', description: 'Classical music, jazz, drama and arts', stream: 'https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-3-unwind', name: 'BBC Radio 3 Unwind', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Relaxing classical music to unwind', stream: 'https://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-4', name: 'BBC Radio 4', region: 'United Kingdom', frequency: '92–96 FM · National', language: 'English', description: 'Speech, news, drama, comedy and thought', stream: 'https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-4-extra', name: 'BBC Radio 4 Extra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Comedy, drama and archive classics', stream: 'https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-5-live', name: 'BBC Radio 5 Live', region: 'United Kingdom', frequency: '693/909 AM · National', language: 'English', description: 'Live sport, news and phone-ins', stream: 'https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-5-sports-extra', name: 'BBC Radio 5 Live Sports Extra', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Live sport commentaries and coverage', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8' },
+
+  { id: 'bbc-6-music', name: 'BBC Radio 6 Music', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'Alternative music and documentaries', stream: 'https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-asian-network', name: 'BBC Asian Network', region: 'United Kingdom', frequency: 'DAB · National', language: 'English', description: 'British Asian music, news and debate', stream: 'https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-scotland', name: 'BBC Radio Scotland', region: 'United Kingdom', frequency: 'FM · Scotland', language: 'English', description: 'Scottish music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-scotland-extra', name: 'BBC Radio Scotland Extra', region: 'United Kingdom', frequency: 'MW · Scotland', language: 'English', description: 'Extra coverage from BBC Scotland', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_scotland_mw.m3u8' },
+
+  { id: 'bbc-radio-nan-gaidheal', name: 'BBC Radio nan Gàidheal', region: 'United Kingdom', frequency: 'FM · Scotland', language: 'Scottish Gaelic', description: 'Gaelic music, news and culture', stream: 'https://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-wales', name: 'BBC Radio Wales', region: 'United Kingdom', frequency: 'FM · Wales', language: 'English', description: 'Welsh music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-cymru', name: 'BBC Radio Cymru', region: 'United Kingdom', frequency: 'FM · Wales', language: 'Welsh', description: 'Welsh-language music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-cymru-2', name: 'BBC Radio Cymru 2', region: 'United Kingdom', frequency: 'DAB · Wales', language: 'Welsh', description: 'Welsh alternative music and speech', stream: 'https://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-ulster', name: 'BBC Radio Ulster', region: 'United Kingdom', frequency: 'FM · Northern Ireland', language: 'English', description: 'Northern Ireland music, news and sport', stream: 'https://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-foyle', name: 'BBC Radio Foyle', region: 'United Kingdom', frequency: 'FM · Northern Ireland', language: 'English', description: 'Local radio for the north west', stream: 'https://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-orkney', name: 'BBC Radio Orkney', region: 'United Kingdom', frequency: 'FM · Orkney', language: 'English', description: 'Local radio for Orkney', stream: 'https://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-shetland', name: 'BBC Radio Shetland', region: 'United Kingdom', frequency: 'FM · Shetland', language: 'English', description: 'Local radio for Shetland', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shetland.m3u8' },
+
+  { id: 'bbc-ws-europe', name: 'BBC World Service Europe', region: 'United Kingdom', frequency: 'Online · Europe', language: 'English', description: 'BBC World Service for Europe', stream: 'https://as-hls-ww-live.akamaized.net/pool_86406537/live/ww/bbc_world_service_europe/bbc_world_service_europe.isml/bbc_world_service_europe-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-ws-news', name: 'BBC World Service News', region: 'United Kingdom', frequency: 'Online · Worldwide', language: 'English', description: 'World news from the BBC', stream: 'https://as-hls-ww.live.cf.md.bbci.co.uk/pool_07364996/live/ww/bbc_world_service_news_internet/bbc_world_service_news_internet.isml/bbc_world_service_news_internet-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-ws-australasia', name: 'BBC World Service Australasia', region: 'United Kingdom', frequency: 'Online · Australasia', language: 'English', description: 'BBC World Service for Australasia', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_australasia' },
+
+  { id: 'bbc-ws-east-asia', name: 'BBC World Service East Asia', region: 'United Kingdom', frequency: 'Online · East Asia', language: 'English', description: 'BBC World Service for East Asia', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_east_asia' },
+
+  { id: 'bbc-radio-berkshire', name: 'BBC Radio Berkshire', region: 'United Kingdom', frequency: 'FM/DAB · Berkshire', language: 'English', description: 'BBC local radio for Berkshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/bbc_radio_berkshire-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-bristol', name: 'BBC Radio Bristol', region: 'United Kingdom', frequency: 'FM/DAB · Bristol', language: 'English', description: 'BBC local radio for Bristol', stream: 'https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-cambridgeshire', name: 'BBC Radio Cambridgeshire', region: 'United Kingdom', frequency: 'FM/DAB · Cambridgeshire', language: 'English', description: 'BBC local radio for Cambridgeshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-cornwall', name: 'BBC Radio Cornwall', region: 'United Kingdom', frequency: 'FM/DAB · Cornwall', language: 'English', description: 'BBC local radio for Cornwall', stream: 'https://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-coventry-warwickshire', name: 'BBC Coventry & Warwickshire', region: 'United Kingdom', frequency: 'FM/DAB · Coventry & Warwickshire', language: 'English', description: 'BBC local radio for Coventry & Warwickshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-cumbria', name: 'BBC Radio Cumbria', region: 'United Kingdom', frequency: 'FM/DAB · Cumbria', language: 'English', description: 'BBC local radio for Cumbria', stream: 'https://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-derby', name: 'BBC Radio Derby', region: 'United Kingdom', frequency: 'FM/DAB · Derby', language: 'English', description: 'BBC local radio for Derby', stream: 'https://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-devon', name: 'BBC Radio Devon', region: 'United Kingdom', frequency: 'FM/DAB · Devon', language: 'English', description: 'BBC local radio for Devon', stream: 'https://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-essex', name: 'BBC Radio Essex', region: 'United Kingdom', frequency: 'FM/DAB · Essex', language: 'English', description: 'BBC local radio for Essex', stream: 'https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-gloucestershire', name: 'BBC Radio Gloucestershire', region: 'United Kingdom', frequency: 'FM/DAB · Gloucestershire', language: 'English', description: 'BBC local radio for Gloucestershire', stream: 'https://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-guernsey', name: 'BBC Radio Guernsey', region: 'United Kingdom', frequency: 'FM/DAB · Guernsey', language: 'English', description: 'BBC local radio for Guernsey', stream: 'https://as-hls-ww-live.akamaized.net/pool_65313722/live/ww/bbc_radio_guernsey/bbc_radio_guernsey.isml/bbc_radio_guernsey-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-hereford-worcester', name: 'BBC Radio Hereford & Worcester', region: 'United Kingdom', frequency: 'FM/DAB · Hereford & Worcester', language: 'English', description: 'BBC local radio for Hereford & Worcester', stream: 'https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-humberside', name: 'BBC Radio Humberside', region: 'United Kingdom', frequency: 'FM/DAB · Humberside', language: 'English', description: 'BBC local radio for Humberside', stream: 'https://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-jersey', name: 'BBC Radio Jersey', region: 'United Kingdom', frequency: 'FM/DAB · Jersey', language: 'English', description: 'BBC local radio for Jersey', stream: 'https://as-hls-ww-live.akamaized.net/pool_14000630/live/ww/bbc_radio_jersey/bbc_radio_jersey.isml/bbc_radio_jersey-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-kent', name: 'BBC Radio Kent', region: 'United Kingdom', frequency: 'FM/DAB · Kent', language: 'English', description: 'BBC local radio for Kent', stream: 'https://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-lancashire', name: 'BBC Radio Lancashire', region: 'United Kingdom', frequency: 'FM/DAB · Lancashire', language: 'English', description: 'BBC local radio for Lancashire', stream: 'https://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-leeds', name: 'BBC Radio Leeds', region: 'United Kingdom', frequency: 'FM/DAB · Leeds', language: 'English', description: 'BBC local radio for Leeds', stream: 'https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-leicester', name: 'BBC Radio Leicester', region: 'United Kingdom', frequency: 'FM/DAB · Leicester', language: 'English', description: 'BBC local radio for Leicester', stream: 'https://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-lincolnshire', name: 'BBC Radio Lincolnshire', region: 'United Kingdom', frequency: 'FM/DAB · Lincolnshire', language: 'English', description: 'BBC local radio for Lincolnshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-london', name: 'BBC Radio London', region: 'United Kingdom', frequency: 'FM/DAB · London', language: 'English', description: 'BBC local radio for London', stream: 'https://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-manchester', name: 'BBC Radio Manchester', region: 'United Kingdom', frequency: 'FM/DAB · Manchester', language: 'English', description: 'BBC local radio for Manchester', stream: 'https://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-merseyside', name: 'BBC Radio Merseyside', region: 'United Kingdom', frequency: 'FM/DAB · Merseyside', language: 'English', description: 'BBC local radio for Merseyside', stream: 'https://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-newcastle', name: 'BBC Radio Newcastle', region: 'United Kingdom', frequency: 'FM/DAB · Newcastle', language: 'English', description: 'BBC local radio for Newcastle', stream: 'https://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-norfolk', name: 'BBC Radio Norfolk', region: 'United Kingdom', frequency: 'FM/DAB · Norfolk', language: 'English', description: 'BBC local radio for Norfolk', stream: 'https://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-northampton', name: 'BBC Radio Northampton', region: 'United Kingdom', frequency: 'FM/DAB · Northampton', language: 'English', description: 'BBC local radio for Northampton', stream: 'https://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-nottingham', name: 'BBC Radio Nottingham', region: 'United Kingdom', frequency: 'FM/DAB · Nottingham', language: 'English', description: 'BBC local radio for Nottingham', stream: 'https://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-oxford', name: 'BBC Radio Oxford', region: 'United Kingdom', frequency: 'FM/DAB · Oxford', language: 'English', description: 'BBC local radio for Oxford', stream: 'https://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-sheffield', name: 'BBC Radio Sheffield', region: 'United Kingdom', frequency: 'FM/DAB · Sheffield', language: 'English', description: 'BBC local radio for Sheffield', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_sheffield.m3u8' },
+
+  { id: 'bbc-radio-shropshire', name: 'BBC Radio Shropshire', region: 'United Kingdom', frequency: 'FM/DAB · Shropshire', language: 'English', description: 'BBC local radio for Shropshire', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shropshire.m3u8' },
+
+  { id: 'bbc-radio-solent', name: 'BBC Radio Solent', region: 'United Kingdom', frequency: 'FM/DAB · Solent', language: 'English', description: 'BBC local radio for Solent', stream: 'https://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-somerset', name: 'BBC Radio Somerset', region: 'United Kingdom', frequency: 'FM/DAB · Somerset', language: 'English', description: 'BBC local radio for Somerset', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_somerset_sound.m3u8' },
+
+  { id: 'bbc-radio-stoke', name: 'BBC Radio Stoke', region: 'United Kingdom', frequency: 'FM/DAB · Stoke', language: 'English', description: 'BBC local radio for Stoke', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_stoke.m3u8' },
+
+  { id: 'bbc-radio-suffolk', name: 'BBC Radio Suffolk', region: 'United Kingdom', frequency: 'FM/DAB · Suffolk', language: 'English', description: 'BBC local radio for Suffolk', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_suffolk.m3u8' },
+
+  { id: 'bbc-radio-surrey', name: 'BBC Radio Surrey', region: 'United Kingdom', frequency: 'FM/DAB · Surrey', language: 'English', description: 'BBC local radio for Surrey', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_surrey.m3u8' },
+
+  { id: 'bbc-radio-sussex', name: 'BBC Radio Sussex', region: 'United Kingdom', frequency: 'FM/DAB · Sussex', language: 'English', description: 'BBC local radio for Sussex', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_sussex.m3u8' },
+
+  { id: 'bbc-radio-tees', name: 'BBC Radio Tees', region: 'United Kingdom', frequency: 'FM/DAB · Tees', language: 'English', description: 'BBC local radio for Tees', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_tees.m3u8' },
+
+  { id: 'bbc-radio-three-counties', name: 'BBC Three Counties Radio', region: 'United Kingdom', frequency: 'FM/DAB · Beds, Herts & Bucks', language: 'English', description: 'BBC local radio for Bedfordshire, Hertfordshire and Buckinghamshire', stream: 'https://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-west-midlands', name: 'BBC Radio West Midlands', region: 'United Kingdom', frequency: 'FM/DAB · West Midlands', language: 'English', description: 'BBC local radio for West Midlands', stream: 'https://as-hls-ww-live.akamaized.net/pool_05353924/live/ww/bbc_wm/bbc_wm.isml/bbc_wm-audio%3d128000.norewind.m3u8' },
+
+  { id: 'bbc-radio-wiltshire', name: 'BBC Radio Wiltshire', region: 'United Kingdom', frequency: 'FM/DAB · Wiltshire', language: 'English', description: 'BBC local radio for Wiltshire', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_wiltshire.m3u8' },
+
+  { id: 'bbc-radio-york', name: 'BBC Radio York', region: 'United Kingdom', frequency: 'FM/DAB · York', language: 'English', description: 'BBC local radio for York', stream: 'https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_york.m3u8' },
+
+  { id: 'planet-rock', name: 'Planet Rock', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Where rock lives — classic and modern rock', logo: 'https://cdn-profiles.tunein.com/s2377/images/logod.png', stream: 'https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=100&aw_0_1st.skey=1602676850' },
+
+  { id: 'absolute-radio', name: 'Absolute Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock, indie and anthems', logo: 'https://www.radioportal.ecatolico.com/images/stations/absoluteradio.webp', stream: 'https://stream-ar.hellorayo.co.uk/absoluteradio.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'absolute-classic-rock', name: 'Absolute Classic Rock', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Greatest rock of all time', stream: 'https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'absolute-90s', name: 'Absolute 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and indie from the 1990s', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png', stream: 'https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'absolute-00s', name: 'Absolute 00s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and indie from the 2000s', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796903/brand_manager/stations/u9pb7pyvwufaywva8qfv.png', stream: 'https://stream-ar.hellorayo.co.uk/absolute00shigh.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'radio-x-classic', name: 'Radio X Classic Rock', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Classic rock favourites', logo: 'https://www.google.com/s2/favicons?domain=radiox.co.uk&sz=128', stream: 'https://media-ice.musicradio.com/RadioXClassicRockMP3' },
+
+  { id: 'radio-x-90s', name: 'Radio X 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Indie and rock from the 1990s', logo: 'https://www.google.com/s2/favicons?domain=radiox.co.uk&sz=128', stream: 'https://media-ice.musicradio.com/RadioX90sMP3' },
+
+  { id: 'nme1', name: 'NME 1', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Indie, alternative and new music from NME', logo: 'https://www.google.com/s2/favicons?domain=nme.com&sz=128', stream: 'https://listen-msmn.sharp-stream.com/nme1.mp3' },
+
+  { id: 'nme2', name: 'NME 2', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'The next wave of alternative music', logo: 'https://www.google.com/s2/favicons?domain=nme.com&sz=128', stream: 'https://listen-msmn.sharp-stream.com/nme2.mp3' },
+
+  { id: 'nts1', name: 'NTS Radio 1', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Leftfield, electronic and eclectic from London', logo: 'https://www.google.com/s2/favicons?domain=nts.live&sz=128', stream: 'https://stream-relay-geo.ntslive.net/stream' },
+
+  { id: 'nts2', name: 'NTS Radio 2', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Second channel of live shows from London', logo: 'https://www.google.com/s2/favicons?domain=nts.live&sz=128', stream: 'https://stream-relay-geo.ntslive.net/stream2' },
+
+  { id: 'soho-radio', name: 'Soho Radio', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Independent music and culture from Soho', logo: 'https://www.google.com/s2/favicons?domain=sohoradiolondon.com&sz=128', stream: 'https://sohoradiomusic.doughunt.co.uk:8010/128mp3' },
+
+  { id: 'total-rock', name: 'TotalRock', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Rock and metal from London', logo: 'https://www.google.com/s2/favicons?domain=totalrock.com&sz=128', stream: 'https://s3.citrus3.com:8056/stream' },
+
+  { id: 'radio-wigwam', name: 'Radio Wigwam', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Indie and unsigned bands', logo: 'https://www.google.com/s2/favicons?domain=radiowigwam.co.uk&sz=128', stream: 'https://streaming.broadcast.radio/radio-wigwam' },
+
+  { id: 'hearme-00s', name: 'HearMe 00s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Rock and pop from the 2000s', logo: 'https://www.google.com/s2/favicons?domain=hearme.fm&sz=128', stream: 'https://radio.hearme.fm:8130/stream' },
+
+  { id: 'amazing-uk', name: 'Amazing Radio UK', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'New and unsigned British music', logo: 'https://www.google.com/s2/favicons?domain=amazingradio.com&sz=128', stream: 'https://amazingradio.stream.laut.fm/amazingradio' },
+
+  { id: 'caroline-uk', name: 'Radio Caroline', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'The legendary British rock and pop station', logo: 'https://www.google.com/s2/favicons?domain=radiocaroline.co.uk&sz=128', stream: 'https://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3' },
+
+  { id: 'z100', name: 'Z100', region: 'United States', frequency: '100.3 FM · New York', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.revma.ihrhls.com/zc1469' },
+
+  { id: 'kiis-la', name: 'KIIS FM', region: 'United States', frequency: '102.7 FM · Los Angeles', language: 'English', description: 'Hit music and entertainment', stream: 'https://stream.revma.ihrhls.com/zc185' },
+
+  { id: 'hot-97', name: 'Hot 97', region: 'United States', frequency: '97.1 FM · New York', language: 'English', description: 'Hip hop and R&B', stream: 'https://18313.live.streamtheworld.com/WQHTFMAAC.aac' },
+
+  { id: 'power-105', name: 'Power 105.1', region: 'United States', frequency: '105.1 FM · New York', language: 'English', description: 'Hip hop and R&B', stream: 'https://stream.revma.ihrhls.com/zc1481' },
+
+  { id: 'kroq', name: 'KROQ', region: 'United States', frequency: '106.7 FM · Los Angeles', language: 'English', description: 'Rock and alternative', stream: 'https://live.amperwave.net/direct/audacy-kroqfmaac-imc' },
+
+  { id: 'alt-987', name: 'ALT 98.7', region: 'United States', frequency: '98.7 FM · Los Angeles', language: 'English', description: 'LA alternative rock', stream: 'https://stream.revma.ihrhls.com/zc201' },
+
+  { id: 'dc101', name: 'DC101', region: 'United States', frequency: '101.1 FM · Washington DC', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc2525' },
+
+  { id: 'the-end-clt', name: '106.5 The End', region: 'United States', frequency: '106.5 FM · Charlotte', language: 'English', description: 'Alternative rock', stream: 'https://stream.revma.ihrhls.com/zc1597' },
+
+  { id: 'buzz-houston', name: 'The Buzz 94.5', region: 'United States', frequency: '94.5 FM · Houston', language: 'English', description: 'Houston rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc2281' },
+
+  { id: 'wjrr-orlando', name: 'WJRR 101.1', region: 'United States', frequency: '101.1 FM · Orlando', language: 'English', description: 'Orlando rock and alternative', stream: 'https://stream.revma.ihrhls.com/zc593' },
+
+  { id: 'q1033', name: 'Q103.3', region: 'United States', frequency: '103.3 FM · Temecula', language: 'English', description: 'Alternative and hard rock', stream: 'https://stream.revma.ihrhls.com/zc5130' },
+
+  { id: 'kink-pdx', name: 'KINK 101.9', region: 'United States', frequency: '101.9 FM · Portland', language: 'English', description: 'Portland modern rock and indie', stream: 'https://live.amperwave.net/direct/alphacorporate-kinkfmmp3-ibc4' },
+
+  { id: 'wtts-indy', name: '92.3 WTTS', region: 'United States', frequency: '92.3 FM · Indianapolis', language: 'English', description: 'Alternative and new music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WTTSAAC.aac' },
+
+  { id: 'alt-x', name: '113.FM Alt-X', region: 'United States', frequency: 'Digital', language: 'English', description: '90s and 2000s alternative', stream: 'https://113fm-atunwadigital.streamguys1.com/1001' },
+
+  { id: 'bob-rocks', name: '92.1 Bob Rocks', region: 'United States', frequency: '92.1 FM · Alabama', language: 'English', description: 'Rock and alternative', stream: 'https://hjv.streamguys1.com/wbhb.mp3' },
+
+  { id: 'third-rock', name: 'Third Rock Radio', region: 'United States', frequency: 'Digital', language: 'English', description: 'Indie and alternative', stream: 'https://rfcm.streamguys1.com/thirdrock-mp3' },
+
+  { id: 'wmms', name: '100.7 WMMS', region: 'United States', frequency: '100.7 FM · Cleveland', language: 'English', description: 'The Buzzard — classic and modern rock', stream: 'https://stream.revma.ihrhls.com/zc1741' },
+
+  { id: 'wdve', name: '102.5 WDVE', region: 'United States', frequency: '102.5 FM · Pittsburgh', language: 'English', description: 'Pittsburgh rock', stream: 'https://stream.revma.ihrhls.com/zc2017' },
+
+  { id: 'q1043', name: 'Q104.3', region: 'United States', frequency: '104.3 FM · New York', language: 'English', description: 'New York classic rock', stream: 'https://stream.revma.ihrhls.com/zc1465' },
+
+  { id: 'shanghai-101', name: 'Shanghai FM 101', region: 'China', frequency: '101.7 FM · Shanghai', language: 'Chinese', description: 'Pop music and entertainment', stream: 'https://lhttp.qingting.fm/live/274/64k.mp3' },
+
+  { id: 'sdba-947', name: 'SDBA Classics 94.7', region: 'China', frequency: '94.7 FM · Shanghai', language: 'Chinese', description: 'Classical and easy listening', stream: 'https://lhttp.qingting.fm/live/267/64k.mp3' },
+
+  { id: 'saudi-quran', name: 'Saudi Quran Radio', region: 'Saudi Arabia', frequency: 'National', language: 'Arabic', description: 'Quran recitation', stream: 'https://stream.radiojar.com/0tpy1h0kxtzuv' },
+
+  { id: 'dubai-eye', name: 'Dubai Eye 103.8', region: 'United Arab Emirates', frequency: '103.8 FM · Dubai', language: 'English', description: 'News, talk and entertainment', stream: 'https://gbradio.cdn.tibus.net/U105' },
+
+  { id: 'bbc-arabic', name: 'BBC Arabic Radio', region: 'Middle East', frequency: 'Global', language: 'Arabic', description: 'World news in Arabic', stream: 'https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio' },
+
+  { id: 'mc-doualiya', name: 'Monte Carlo Doualiya', region: 'Middle East', frequency: 'Global', language: 'Arabic', description: 'News and culture in Arabic', stream: 'https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3' },
+
+  { id: 'kuta-radio', name: 'Kuta Radio 106', region: 'Indonesia · Bali', frequency: '106.0 FM · Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://a7.siar.us/listen/radiokutafm/stream' },
+
+  { id: 'galuh-fm', name: 'Galuh FM Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and culture', stream: 'https://a12.siar.us:8390/stream' },
+
+  { id: 'radio-ar-bali', name: 'Radio AR Bali', region: 'Indonesia · Bali', frequency: 'Bali', language: 'Indonesian', description: 'Bali music and entertainment', stream: 'https://live.radioarbali.com:8450/radioar' },
+
+  { id: 'top-radio538', name: 'Radio 538', region: 'Top Hits', frequency: '538', language: 'Dutch', description: 'Dutch top-40 pop and dance hits', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3' },
+
+  { id: 'top-qmusic', name: 'Qmusic', region: 'Top Hits', frequency: 'National', language: 'Dutch', description: 'Contemporary pop hits from the Netherlands', stream: 'https://stream.qmusic.nl/qmusic/mp3' },
+
+  { id: 'top-nrj', name: 'NRJ', region: 'Top Hits', frequency: '100.3 FM', language: 'French', description: 'French pop and chart hits', stream: 'https://streaming.nrjaudio.fm/ou7xugf3s5gi' },
+
+  { id: 'top-oe3', name: 'Hitradio Ö3', region: 'Top Hits', frequency: 'National', language: 'German', description: 'Austrian pop and current chart hits', stream: 'https://orf-live.ors-shoutcast.at/oe3-q2a' },
+
+  { id: 'top-1live', name: '1LIVE', region: 'Top Hits', frequency: 'National', language: 'German', description: 'German pop, rock and new music', stream: 'https://wdr-1live-live.icecast.wdr.de/wdr/1live/live/mp3/128/stream.mp3' },
+
+  { id: 'top-swr3', name: 'SWR3', region: 'Top Hits', frequency: 'National', language: 'German', description: 'Pop and rock hits for Germany’s southwest', stream: 'https://liveradio.swr.de/sw282p3/swr3/' },
+
+  { id: 'top-los40', name: 'LOS40', region: 'Top Hits', frequency: '100.0 FM', language: 'Spanish', description: 'Spain’s top-40 pop and dance hits', stream: 'https://25603.live.streamtheworld.com/LOS40_SC' },
+
+  { id: 'top-virgin-italy', name: 'Virgin Radio Italy', region: 'Top Hits', frequency: 'National', language: 'Italian', description: 'Italian and international rock hits', stream: 'https://icy.unitedradio.it/Virgin.mp3' },
+
+  { id: 'genre-top-hits', name: '1LIVE Top Hits', region: 'Community & genres', frequency: 'Top hits', language: 'English', description: 'Current chart hits around the clock', stream: 'https://wdr-1live-tophits.icecast.wdr.de/wdr/1live/tophits/mp3/128/stream.mp3' },
+
+  { id: 'genre-90s', name: '90s90s Dance Radio', region: 'Community & genres', frequency: '90s', language: 'English', description: 'Dance and pop from the 1990s', stream: 'https://regiocast.streamabc.net/regc-90s90sdanceradio-mp3-192-7820726' },
+
+  { id: 'genre-hiphop', name: 'TNT Hip Hop Radio', region: 'Community & genres', frequency: 'Hip hop', language: 'English', description: 'Hip hop, rap and R&B', stream: 'https://tntradio.hostingradio.ru:8027/hhr128.mp3' },
+
+  { id: 'britpop-bob', name: 'Radio Bob! Britpop', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop and Britrock around the clock', stream: 'https://regiocast.streamabc.net/regc-bobbritpop-mp3-192-5617717' },
+
+  { id: 'britpop-maximum', name: 'Radio Maximum — Britpop', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop, British indie and guitar anthems', stream: 'https://maximum-britpop.hostingradio.ru/maxbritpop96.aacp' },
+
+  { id: 'britpop-fuzzy', name: 'Fuzzy Radio', region: 'Britpop', frequency: 'Indie', language: 'English', description: 'British indie, Britpop and alternative guitar music', stream: 'https://vega.streamerr.co:8730/radio.mp3' },
+
+  { id: 'genre-britpop', name: 'Britpop Radio', region: 'Britpop', frequency: 'Britpop', language: 'English', description: 'Britpop, Madchester and 90s British guitar music', stream: 'https://stream.laut.fm/britpop' },
+
+  { id: 'decade-absolute-00s', name: 'Absolute Radio 00s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Pop, rock and indie hits from the 2000s', stream: 'https://stream-ar.hellorayo.co.uk/absolute00shigh.aac' },
+
+  { id: 'decade-heart-00s', name: 'Heart 00s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Big pop hits from the 2000s', stream: 'https://media-ssl.musicradio.com/Heart00sMP3' },
+
+  { id: 'decade-0n-2000s', name: '0N 2000s', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'Nonstop 2000s pop and chart music', stream: 'https://0n-2000s.radionetz.de/0n-2000s.mp3' },
+
+  { id: 'decade-sunshine-2000s', name: 'Sunshine Live 2000s', region: '2000s & 2010s', frequency: '2000s', language: 'German', description: '2000s dance, pop and club hits', stream: 'https://stream.sunshine-live.de/2000er/mp3-192/' },
+
+  { id: 'decade-hitfm-2000s', name: 'Hit FM 2000s Hits', region: '2000s & 2010s', frequency: '2000s', language: 'English', description: 'The biggest hits of the 2000s', stream: 'https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac' },
+
+  { id: 'decade-absolute-10s', name: 'Absolute Radio 10s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Pop, rock and indie hits from the 2010s', stream: 'https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'decade-heart-10s', name: 'Heart 10s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Big pop hits from the 2010s', stream: 'https://media-ice.musicradio.com/Heart10sMP3' },
+
+  { id: 'decade-0n-2010s', name: '0N 2010s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: 'Nonstop 2010s pop and chart music', stream: 'https://0n-2010s.radionetz.de/0n-2010s.mp3' },
+
+  { id: 'decade-noise-2010s', name: 'Radio Noise 2010s', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: '2010s pop, dance and chart hits', stream: 'https://2010slive.radionoise.ro:9124/stream' },
+
+  { id: 'decade-hearme-2010s', name: 'HearMe 2010s Pop', region: '2000s & 2010s', frequency: '2010s', language: 'English', description: '2010s pop favourites all day', stream: 'https://radio.hearme.fm:8030/stream' },
+
+  { id: 'genre-britrock', name: 'Britrock & Indie', region: 'Community & genres', frequency: 'Britrock', language: 'English', description: 'British rock and independent guitar bands', stream: 'https://stream.laut.fm/indie' },
+
+  { id: 'genre-techno', name: 'EILO Techno Radio', region: 'Community & genres', frequency: 'Techno', language: 'English', description: 'Techno, hard techno and club tracks', stream: 'https://eilo.org/streamer.php?ch=techno' },
+
+  { id: 'genre-house', name: 'House Radio', region: 'Community & genres', frequency: 'House', language: 'English', description: 'House, tech-house and club mixes', stream: 'https://stream.laut.fm/house' },
+
+  { id: 'genre-deep-house', name: 'Deep House Radio', region: 'Community & genres', frequency: 'Deep house', language: 'English', description: 'Deep house and melodic club grooves', stream: 'https://c4.radioboss.fm:18286/dnh' },
+
+  { id: 'genre-edm', name: 'EDM 247', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Electronic dance music, nonstop', stream: 'https://ec6.yesstreaming.net:1455/stream' },
+
+  { id: 'genre-dance', name: 'bigFM Dance', region: 'Community & genres', frequency: 'Dance', language: 'English', description: 'Dance anthems and electronic pop', stream: 'https://stream.bigfm.de/dance/mp3-128/radio-browser' },
+
+  { id: 'genre-rave', name: 'HappyRave Radio', region: 'Community & genres', frequency: 'Rave', language: 'English', description: 'Rave, hardcore and happy hardcore', stream: 'https://happyrave-rex.radioca.st/stream' },
+
+  { id: 'genre-rock', name: 'Megarock Radio', region: 'Community & genres', frequency: 'Rock', language: 'English', description: 'Classic and modern rock', stream: 'https://stream3.megarockradio.net/' },
+
+  { id: 'genre-blues', name: 'Blues 247', region: 'Community & genres', frequency: 'Blues', language: 'English', description: 'Electric and acoustic blues', stream: 'https://ec3.yesstreaming.net:3685/stream' },
+
+  { id: 'genre-punk', name: 'Punk Radio', region: 'Community & genres', frequency: 'Punk', language: 'English', description: 'Punk, hardcore and garage', stream: 'https://stream.laut.fm/punk' },
+
+  { id: 'genre-ska', name: 'Ska Radio', region: 'Community & genres', frequency: 'Ska', language: 'English', description: 'Ska, rocksteady and two-tone', stream: 'https://stream.laut.fm/ska' },
+
+  { id: 'genre-indie-pop', name: 'Hear Me Indie', region: 'Community & genres', frequency: 'Indie pop', language: 'English', description: 'Independent pop and emerging artists', stream: 'https://radio.hearme.fm:8056/stream' },
+
+  { id: 'genre-indie-rock', name: 'KM Radio', region: 'Community & genres', frequency: 'Indie rock', language: 'English', description: 'Global indie rock, pop and country', stream: 'https://a6.asurahosting.com/listen/km_radio/radio.mp3' },
+
+  { id: 'genre-community', name: 'Community Radio', region: 'Community & genres', frequency: 'Community', language: 'English', description: 'Community radio, local voices and eclectic music', stream: 'https://stream.laut.fm/communityradio' },
+
+  { id: 'genre-running', name: 'Run Club Radio', region: 'Community & genres', frequency: 'Running', language: 'English', description: 'Inspirational running talk and uplifting songs for your run', stream: 'https://streaming.positivity.radio/pr/running/icecast.audio' },
+
+  { id: 'genre-marathon', name: 'Marathon Hits', region: 'Community & genres', frequency: 'Marathon', language: 'English', description: 'High-energy hits to carry you through long runs and race day', stream: 'https://streaming.nrjaudio.fm/ou6pz5xp336f' },
+
+  { id: 'genre-workout', name: 'Workout Energy', region: 'Community & genres', frequency: 'Workout', language: 'English', description: 'Nonstop workout, gym and training music', stream: 'https://stream.laut.fm/workout' },
+
+  { id: 'homeclub-sg', name: 'Homeclub SG', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Nonstop Homeclub SG mix, played from the official YouTube playlist.', playlistId: 'PLHocT3DHH7san7PG-FZDAeFww3mol1IwV' },
+
+  { id: 'mtv-classics', name: 'MTV Classics', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Classic MTV 90s music videos, played from a YouTube playlist.', playlistId: 'PLCQCtoOJpI_Dg1iO9xS2u24_2FtbyxCo2' },
+
+  { id: 'britpop-tv', name: 'Britpop TV', region: 'Britpop', frequency: 'Playlist', language: 'English', description: 'Britpop and 90s British guitar anthems, played from a YouTube playlist.', playlistId: 'PLJIN4yerwBlFOjuxrHfLtSYe3Fzm1pl7x' },
+
+  { id: 'genre-malay-rock', name: 'Sinar FM', region: 'Malaysia', frequency: 'Malay rock & pop', language: 'Malay', description: 'Malay rock, pop and classics', stream: 'https://stream.rcs.revma.com/azatk0tbv4uvv' },
+
+  { id: 'genre-indo-rock', name: 'I-Radio Jakarta', region: 'Community & genres', frequency: 'Indo rock & pop', language: 'Indonesian', description: 'Indonesian rock, pop and alternative', stream: 'https://stream.radiojar.com/4ywdgup3bnzuv' },
+
+  { id: 'edm-capital-dance', name: 'Capital Dance', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'The UK’s official dance music station', stream: 'https://media-ssl.musicradio.com/CapitalDance' },
+
+  { id: 'edm-tomorrowland', name: 'Tomorrowland One World Radio', region: 'EDM & DJ Radio', frequency: 'Festival radio', language: 'International', description: 'Festival anthems and big-room dance straight from Tomorrowland', logo: 'https://www.google.com/s2/favicons?domain=tomorrowland.com&sz=128', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac' },
+
+  { id: 'edm-umf', name: 'Ultra Music Festival Live', region: 'EDM & DJ Radio', frequency: 'Festival radio', language: 'International', description: 'The live sound of Ultra Music Festival', logo: 'https://www.google.com/s2/favicons?domain=ultrafestival.com&sz=128', stream: 'https://stations.radio-host.com/proxy/ultralive/stream' },
+
+  { id: 'edm-ncs', name: 'NCS Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'International', description: 'NoCopyrightSounds — future bass and electronic releases', logo: 'https://www.google.com/s2/favicons?domain=nocopyrightsounds.com&sz=128', stream: 'https://ncsradio.stream.laut.fm/ncsradio' },
+
+  { id: 'edm-club93', name: 'Club93', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'International', description: 'Club techno and deep electronic', logo: 'https://www.google.com/s2/favicons?domain=club93.fm&sz=128', stream: 'https://club93.stream.laut.fm/club93' },
+
+  { id: 'edm-laut', name: 'EDM Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'International', description: 'Electronic dance music around the clock', logo: 'https://www.google.com/s2/favicons?domain=laut.fm&sz=128', stream: 'https://stream.laut.fm/edm' },
+
+  { id: 'edm-spain', name: 'EDM Radio España', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'Spanish', description: 'The Spanish home of electronic dance music', logo: 'https://www.google.com/s2/favicons?domain=radiospain.fm&sz=128', stream: 'https://stream.zeno.fm/sbe8jjdhr2lvv' },
+
+  { id: 'edm-house-music', name: 'House Music Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'English', description: 'Pure house around the clock', logo: 'https://www.google.com/s2/favicons?domain=house-music-radio.com&sz=128', stream: 'https://uk4-vn.mixstream.net/8128/listen.mp3' },
+
+  { id: 'edm-play-house', name: 'Play House Music Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'House from the Play radio network', logo: 'https://www.google.com/s2/favicons?domain=playradio.com&sz=128', stream: 'https://listen.radioking.com/radio/224293/stream/267754' },
+
+  { id: 'edm-1fm-trance', name: '1.FM Amsterdam Trance Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'English', description: 'Trance and uplifting dance', logo: 'https://www.google.com/s2/favicons?domain=1fm.de&sz=128', stream: 'http://strm112.1.fm/atr_mobile_mp3' },
+
+  { id: 'edm-1fm-psytrance', name: '1.FM BPM Psytrance Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'English', description: 'Psytrance and psychedelic beats', logo: 'https://www.google.com/s2/favicons?domain=1fm.de&sz=128', stream: 'http://strm112.1.fm/psytrance_mobile_mp3' },
+
+  { id: 'edm-1fm-opera', name: '1.FM Opera House Music Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'English', description: 'Opera house and vocal dance music', logo: 'https://www.google.com/s2/favicons?domain=1fm.de&sz=128', stream: 'http://strm112.1.fm/opera_mobile_mp3' },
+
+  { id: 'edm-future-radio', name: 'Future Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'English', description: 'Electronic, breaks and future sounds', logo: 'https://www.google.com/s2/favicons?domain=futureradio.co.uk&sz=128', stream: 'http://radio.canstream.co.uk:8007/live.mp3' },
+
+  { id: 'edm-back2noize', name: 'Back2Noize Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'German', description: 'Electro, techno and the harder side of dance', logo: 'https://www.google.com/s2/favicons?domain=back2noize.com&sz=128', stream: 'https://securestreams4.autopo.st:1558/Back2Noize' },
+
+  { id: 'edm-pronoize', name: 'ProNoize Radio', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'German', description: 'Dark electro, minimal and industrial dance', logo: 'https://www.google.com/s2/favicons?domain=laut.fm&sz=128', stream: 'http://stream.laut.fm/pronoize-radio' },
+
+  { id: 'edm-fg-defected', name: 'FG Defected', region: 'EDM & DJ Radio', frequency: 'Digital · Paris', language: 'French', description: 'Defected Radio’s house floor — the festival’s own channel', logo: 'https://www.google.com/s2/favicons?domain=radiofg.fr&sz=128', stream: 'https://stream.rcs.revma.com/423ppf862quvv.mp3' },
+
+  { id: 'edm-nrj-edm', name: 'NRJ EDM', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'NRJ’s electronic channel', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/oumr2p8fnozc' },
+
+  { id: 'edm-nrj-ibiza', name: 'NRJ Ibiza', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Ibiza club anthems and deep house', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/outdfu6ubafg' },
+
+  { id: 'edm-nrj-hardstyle', name: 'NRJ Hardstyle', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Hardstyle and rawstyle', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/oug75vrb92oc' },
+
+  { id: 'edm-nrj-electro-chill', name: 'NRJ Electro Chill', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Chilled electro and melodic house', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ousrncm4z85f' },
+
+  { id: 'edm-nrj-deep', name: 'NRJ Deep', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Deep and tech house', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ouhseuapu6pb' },
+
+  { id: 'edm-nrj-sunset', name: 'NRJ Sunset', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Golden-hour house and chill dance', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ousv9cm4z85f' },
+
+  { id: 'edm-nrj-techno', name: 'NRJ Techno Story', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Techno, from the club to the dark', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ouvfmzoarp52' },
+
+  { id: 'edm-nrj-clubbin', name: 'NRJ Clubbin', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'The club-bin edits and bootlegs', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ou8onegk7oiu' },
+
+  { id: 'edm-nrj-at-work', name: 'NRJ At Work', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'Office-hour dance for the working day', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ou7xcof3s5gi' },
+
+  { id: 'edm-nrj-dance', name: 'NRJ Dance', region: 'EDM & DJ Radio', frequency: 'Digital', language: 'French', description: 'NRJ’s dance floor', logo: 'https://www.google.com/s2/favicons?domain=nrj.com&sz=128', stream: 'https://streaming.nrjaudio.fm/ouou7nfibkyn' },
+
+  { id: 'edm-ibiza-x', name: 'Ibiza X Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Ibiza club sound, house and dance', stream: 'https://stream.radiojar.com/p1f2vpv37reuv' },
+
+  { id: 'edm-technobase', name: 'TechnoBase.FM', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Hard dance, techno and club anthems', stream: 'https://listener3.mp3.tb-group.fm/tb.mp3' },
+
+  { id: 'edm-dancewave', name: 'Dance Wave', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'Nonstop dance and electronic hits', stream: 'https://dancewave.online/dance.mp3' },
+
+  { id: 'edm-intense', name: 'Intense Radio', region: 'Community & genres', frequency: 'EDM', language: 'English', description: 'High-energy dance and club music', stream: 'https://secure.live-streams.nl/main' },
+
+  { id: 'edm-fg', name: 'FG 93.8', region: 'Community & genres', frequency: 'EDM', language: 'French', description: 'French electronic and dance music', stream: 'https://edge1.radyotvonline.net/shoutcast/play/fg' },
+
+  { id: 'my-era-fm', name: 'Era FM', region: 'Malaysia', frequency: '103.3 FM', language: 'Malay', description: 'Malay pop and current hits', stream: 'https://stream.rcs.revma.com/gs7xxfmbv4uvv' },
+
+  { id: 'my-hitz', name: 'HITZ', region: 'Malaysia', frequency: '92.9 FM', language: 'English', description: 'Malaysia’s hit music station', stream: 'https://stream.rcs.revma.com/488kt4sbv4uvv' },
+
+  { id: 'my-lite-fm', name: 'LITE FM', region: 'Malaysia', frequency: '105.7 FM', language: 'English', description: 'Easy pop and contemporary favourites', stream: 'https://stream.rcs.revma.com/bn4ex8sbv4uvv' },
+
+  { id: 'my-thr-gegar', name: 'THR Gegar', region: 'Malaysia', frequency: '88.5 FM', language: 'Malay', description: 'Malay pop, hits and entertainment', stream: 'https://stream.rcs.revma.com/5k0z5ssbv4uvv' },
+
+  { id: 'my-cats-fm', name: 'Cats FM', region: 'Malaysia', frequency: '99.3 FM', language: 'Malay', description: 'Malay and English pop for Sarawak', stream: 'https://stream.rcs.revma.com/51qe53rv0y3vv.m4a' },
+
+  { id: 'my-terengganu-fm', name: 'Terengganu FM', region: 'Malaysia', frequency: '88.7 FM', language: 'Malay', description: 'Malay pop and local programming', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FMAAC_SC' },
+
+  { id: 'my-kelantan-fm', name: 'Kelantan FM', region: 'Malaysia', frequency: '97.3 FM', language: 'Malay', description: 'Malay pop and Kelantan community radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac' },
+
+  { id: 'id-hard-rock-fm', name: 'Hard Rock FM', region: 'Indonesia', frequency: '87.6 FM', language: 'Indonesian', description: 'Indonesian pop, rock and lifestyle radio', stream: 'https://n06.radiojar.com/7csmg90fuqruv' },
+
+  { id: 'id-female-radio', name: 'FeMale Radio', region: 'Indonesia', frequency: '97.9 FM', language: 'Indonesian', description: 'Pop, lifestyle and talk for women', stream: 'https://stream.rcs.revma.com/9thenqqd2ncwv' },
+
+  { id: 'id-trax-fm', name: 'Trax FM', region: 'Indonesia', frequency: '101.4 FM', language: 'Indonesian', description: 'Indonesian pop and hits', stream: 'https://traxfm.radioca.st/live' },
+
+  { id: 'id-rri-pro2', name: 'RRI Pro 2', region: 'Indonesia', frequency: '105.0 FM', language: 'Indonesian', description: 'Pop, entertainment and youth programming', stream: 'https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3' },
+
+  { id: 'id-z999', name: 'Z 99.9 FM', region: 'Indonesia', frequency: '99.9 FM', language: 'Indonesian', description: 'Jakarta pop and current hits', stream: 'https://svara-stream.radioddns.net/jakarta_z999fm_aac' },
+
+  { id: 'id-prambors-bandung', name: 'Prambors Bandung', region: 'Indonesia', frequency: '98.4 FM', language: 'Indonesian', description: 'Indonesian pop and youth hits', stream: 'https://stream-pd-bdg.dimasalfaridzi.my.id/prambors' },
+
+  { id: 'id-golden-hits', name: 'Golden Hits FM', region: 'Indonesia', frequency: 'Jakarta', language: 'Indonesian', description: 'Indonesian pop and nostalgic hits', stream: 'https://i.klikhost.com:9134/stream' },
+
+  { id: 'id-tiktok-hits', name: 'TikTok Hits', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Viral pop and TikTok chart hits', stream: 'https://tiktokhits.funstream.net/listen/tiktokhits/radio.aac' },
+
+  { id: 'id-alternatif-jakarta', name: 'Alternatif Radio Jakarta', region: 'Indonesia', frequency: 'Jakarta', language: 'Indonesian', description: 'Indonesian rock and alternative music', stream: 'https://void.idserverhost.com/8016/stream' },
+
+  { id: 'uk-lbc', name: 'LBC', region: 'United Kingdom', frequency: '97.3 FM London', language: 'English', description: 'London talk radio and national phone-in debate', stream: 'https://media-ssl.musicradio.com/LBCUKMP3' },
+
+  { id: 'uk-smooth-london', name: 'Smooth London', region: 'United Kingdom', frequency: '102.2 FM London', language: 'English', description: 'Easy listening and soul for London', stream: 'https://media-ssl.musicradio.com/SmoothLondonMP3' },
+
+  { id: 'uk-gold', name: 'Gold Radio', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Classic hits from the 60s, 70s and 80s', stream: 'https://media-ssl.musicradio.com/GoldMP3' },
+
+  { id: 'uk-heart-80s', name: 'Heart 80s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Nonstop 80s pop hits', stream: 'https://media-ssl.musicradio.com/Heart80sMP3' },
+
+  { id: 'uk-heart-90s', name: 'Heart 90s', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Nonstop 90s pop hits', stream: 'https://media-ssl.musicradio.com/Heart90sMP3' },
+
+  { id: 'uk-heart-dance', name: 'Heart Dance', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Dance and club classics', stream: 'https://media-ssl.musicradio.com/HeartDanceMP3' },
+
+  { id: 'uk-capital-xtra', name: 'Capital XTRA', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Hip-hop, R&B and UK rap', stream: 'https://media-the.musicradio.com/CapitalXTRALondonMP3' },
+
+  { id: 'uk-kiss', name: 'KISS UK', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Dance, pop and urban hits', stream: 'https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'uk-kerrang', name: 'Kerrang! Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'Rock, alternative and metal', logo: 'https://media.bauerradio.com/image/upload/c_crop,g_custom/v1679564543/brand_manager/stations/dx4kf5ptwfycmb4fydxa.png', stream: 'https://stream-al.hellorayo.co.uk/kerrang.aac?direct=true&aw_0_1st.skey=1602676850' },
+
+  { id: 'uk-greatest-hits', name: 'Greatest Hits Radio', region: 'United Kingdom', frequency: 'National', language: 'English', description: 'The biggest songs of the 70s, 80s and 90s', stream: 'https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true' },
+
+  { id: 'us-wnyc', name: 'WNYC 93.9', region: 'United States', frequency: '93.9 FM New York', language: 'English', description: 'New York public radio, news and culture', stream: 'https://fm939.wnyc.org/wnycfm' },
+
+  { id: 'us-kexp', name: 'KEXP 90.3', region: 'United States', frequency: '90.3 FM Seattle', language: 'English', description: 'Seattle indie, alternative and discovery radio', stream: 'https://kexp.streamguys1.com/kexp160.aac' },
+
+  { id: 'us-wbez', name: 'WBEZ 91.5', region: 'United States', frequency: '91.5 FM Chicago', language: 'English', description: 'Chicago public radio and local news', stream: 'https://stream.wbez.org/wbez128.mp3' },
+
+  { id: 'us-kqed', name: 'KQED 88.5', region: 'United States', frequency: '88.5 FM San Francisco', language: 'English', description: 'Bay Area public radio and news', stream: 'https://streams.kqed.org/kqedradio' },
+
+  { id: 'fm95-lukthung', name: 'FM 95 Luk Thung (มีเพลงมวย)', region: 'Thailand', frequency: '95.0 FM · Bangkok', language: 'Thai', description: 'Luk Thung with Chit Chai rhythm — the Muay Thai fight-music tradition from Bangkok', logo: 'https://www.google.com/s2/favicons?domain=mcot.net&sz=128', stream: 'https://play-fm95.mcot.net/fm95/fm95.m3u8' },
+
+  { id: 'lb-liban-libre', name: 'Radio Liban Libre', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Arabic music and talk', stream: 'https://edge.mixlr.com/channel/qtqeb' },
+
+  { id: 'lb-sawt-el-lobnan', name: 'Sawt El Lobnan (صوت كل لبنان)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Lebanese talk, news and music', stream: 'https://audio.osina.cloud:9323/stream' },
+
+  { id: 'lb-voice-of-lebanon', name: 'Voice of Lebanon (Sawt El Lobnan)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Lebanese voice — talk and pop', stream: 'https://l3.itworkscdn.net/itwaudio/9054/stream' },
+
+  { id: 'lb-anghamy', name: 'Anghamy (أغامي)', region: 'Lebanon', frequency: 'Digital', language: 'Arabic', description: 'Arabic folk and pop hits', stream: 'https://radio.avazfarsi.com:8010/radio.mp3' },
+
+  { id: 'eg-quran-cairo', name: 'Quran Radio Cairo', region: 'Egypt', frequency: 'Digital', language: 'Arabic', description: 'Quran radio from Cairo', stream: 'https://radio.xecod.com/station/quran-cairo' },
+
+  { id: 'jo-mazaj', name: 'Mazaj FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian hits and entertainment', stream: 'https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3' },
+
+  { id: 'jo-ain-fm', name: 'Ain FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian pop and talk', stream: 'https://radio.ainfm.site/ainfm' },
+
+  { id: 'jo-watar-fm', name: 'Watar FM', region: 'Jordan', frequency: 'Digital', language: 'Arabic', description: 'Jordanian music and news', stream: 'https://securestreams2.autopo.st:1243/live' },
+
+  { id: 'sy-rayan', name: 'Rayan FM', region: 'Syria', frequency: 'Digital', language: 'Arabic', description: 'Syrian music and entertainment', stream: 'https://broadcast.shoutstream.co.uk:8078/stream' },
+
+  { id: 'sy-al-karma', name: 'Al Karma FM', region: 'Syria', frequency: 'Digital', language: 'Arabic', description: 'Syrian pop and religious music', stream: 'https://broadcast.shoutstream.co.uk/stream/8112' },
+
+  { id: 'il-glglz', name: 'GLGLZ 94.8', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli chart top 40', stream: 'https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE' },
+
+  { id: 'il-103fm', name: 'Radio 103FM', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli pop and news', stream: 'https://cdn.cybercdn.live/103FM/Live/icecast.audio' },
+
+  { id: 'il-kan-gimel', name: 'KAN Gimel (כאן גימל)', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Israeli music and talk', stream: 'https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3' },
+
+  { id: 'il-ashams', name: 'A-Shams (إذاعة الشمس)', region: 'Israel', frequency: 'Digital', language: 'Arabic', description: 'Arabic radio for Israel', stream: 'https://cdna.streamgates.net/Ashams/Live/icecast.audio' },
+
+  { id: 'il-kol-chai', name: 'Kol Chai (קול חי)', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Hebrew pop and easy listening', stream: 'https://media2.93fm.co.il/live-new' },
+
+  { id: 'il-kol-chai-music', name: 'Kol Chai Music', region: 'Israel', frequency: 'Digital', language: 'Hebrew', description: 'Hebrew music channel', stream: 'https://media2.93fm.co.il/livemusic' },
+
+  { id: 'sa-al-arabiya', name: 'Al Arabiya FM', region: 'Saudi Arabia', frequency: 'Digital', language: 'Arabic', description: 'Arabic news, talk and entertainment', stream: 'https://fm.alarabiya.net/fm/myStream/playlist.m3u8' },
+
+  { id: 'ae-big-fm', name: 'Big FM 106.2', region: 'United Arab Emirates', frequency: 'Digital', language: 'Hindi / English', description: 'Bollywood hits in the Emirates', stream: 'https://funasia.streamguys1.com/live4' },
+
+  { id: 'sa-alifalif', name: 'AlifAlif FM', region: 'Saudi Arabia', frequency: 'Digital', language: 'Arabic', description: 'Saudi talk and entertainment', stream: 'https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3' },
+
+  { id: 'qa-qatar-radio', name: 'Qatar Radio', region: 'Qatar', frequency: 'Digital', language: 'Arabic', description: 'Qatari culture, music and talk', stream: 'https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8' },
+
+  { id: 'qa-aljazeera-arabic', name: 'Al Jazeera Arabic', region: 'Qatar', frequency: 'Digital', language: 'Arabic', description: 'Al Jazeera in Arabic', stream: 'https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8' },
+
+  { id: 'iq-sumerfm', name: 'SumerFm Iraq', region: 'Iraq', frequency: 'Digital', language: 'Arabic', description: 'Iraqi music and poetry', stream: 'https://l3.itworkscdn.net/itwaudio/9012/stream' },
+
+  { id: 'iq-alrasheed', name: 'Al Rasheed FM', region: 'Iraq', frequency: 'Digital', language: 'Arabic', description: 'Iraqi news and talk', stream: 'https://streaming.shoutcast.com/alrasheed-fm?1719771692024' },
+
+  { id: 'ps-alhara', name: 'Radio alHara', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Palestinian community radio', stream: 'https://stream.radioalhara.net/ra' },
+
+  { id: 'ps-sawt-elghad', name: 'Sawt El Ghad — Tarab', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Palestinian tarab and oldies', stream: 'https://sawtelghad.org:7007/;' },
+
+  { id: 'ps-gaza-radio', name: 'Gaza Radio 106.3 FM', region: 'Palestine', frequency: 'Digital', language: 'Arabic', description: 'Gaza news and talk', stream: 'https://c2.radioboss.fm:8961/stream' },
+
+  { id: 'dz-hits1', name: 'Hits 1 Algérie', region: 'Algeria', frequency: 'Digital', language: 'Arabic / French', description: 'Algerian pop and Top 40', stream: 'https://radio12.pro-fhi.net/listen/whmnrlow/stream' },
+
+  { id: 'dz-elbahdja', name: 'El Bahdja (الجزائر العاصمة)', region: 'Algeria', frequency: 'Digital', language: 'Arabic', description: 'Algerian music and talk', stream: 'https://webradio3.tda.dz:8001/ElBahdja_64K.mp3' },
+
+  { id: 'dz-jil-fm', name: 'Jil FM', region: 'Algeria', frequency: 'Digital', language: 'Arabic', description: 'Algerian youth radio', stream: 'https://webradio1.tda.dz:8001/Jeunesse_64K.mp3' },
+
+  { id: 'ma-radio-mars', name: 'Radio Mars', region: 'Morocco', frequency: 'Digital', language: 'Arabic', description: 'Moroccan music and talk', stream: 'https://radiomars.ice.infomaniak.ch/radiomars-128.mp3' },
+
+  { id: 'ma-mfm', name: 'MFM Radio', region: 'Morocco', frequency: 'Digital', language: 'Arabic', description: 'Moroccan hits', stream: 'https://a5.asurahosting.com:7980/radio.mp3' },
+
+  { id: 'ma-skyrock', name: 'Skyrock Casablanca', region: 'Morocco', frequency: 'Digital', language: 'French / Arabic', description: 'Casablanca hits and rap', stream: 'https://icecast.skyrock.net/s/casa_aac_64k' },
+
+  { id: 'tn-diwan', name: 'Diwan FM', region: 'Tunisia', frequency: 'Digital', language: 'Arabic', description: 'Tunisian music and talk', stream: 'https://streaming.diwanfm.net/stream' },
+
+  { id: 'tn-mosaique', name: 'Mosaique FM Tarab', region: 'Tunisia', frequency: 'Digital', language: 'Arabic', description: 'Tunisian tarab classics', stream: 'https://radio.mosaiquefm.net/mosatarab' },
+
+  { id: 'th-cool-fahrenheit', name: 'Cool Fahrenheit', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai pop and entertainment', stream: 'https://coolism-web3rd.cdn.byteark.com/stream/1/' },
+
+  { id: 'th-chili-radio', name: 'Chili Radio Thailand', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai 70s–90s hits', stream: 'https://stream.chiliradio.app/chiliclassics' },
+
+  { id: 'th-green-wave', name: 'Green Wave 106.5', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai easy listening and pop', stream: 'https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8' },
+
+  { id: 'th-top-radio', name: '93.5 Top Radio FM', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai oldies and hits', stream: 'https://a10.asurahosting.com:8250/radio.mp3' },
+
+  { id: 'th-flex-1045', name: 'Flex 104.5', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai pop and entertainment', stream: 'https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8' },
+
+  { id: 'th-family-106', name: '106 Family News Radio', region: 'Thailand', frequency: 'Digital', language: 'Thai', description: 'Thai news, talk and entertainment', stream: 'https://radio11.plathong.net/7138/;stream.mp3' },
+
+  { id: 'vn-vov-gthn', name: 'VOV Giao thông Hà Nội', region: 'Vietnam', frequency: 'Digital', language: 'Vietnamese', description: 'Hanoi music and traffic talk', stream: 'https://play.vovgiaothong.vn/live/gthn/playlist.m3u8' },
+
+  { id: 'ph-easy-rock', name: '96.3 Easy Rock Manila', region: 'Philippines', frequency: 'Digital', language: 'English / Filipino', description: 'Filipino rock and classics', stream: 'https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3' },
+
+  { id: 'ph-dzrh', name: 'DZRH Manila', region: 'Philippines', frequency: 'Digital', language: 'English / Filipino', description: 'Manila news, talk and music', stream: 'https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3' },
+
+  { id: 'tw-hit-fm', name: 'Hit FM Taiwan (中廣流行網)', region: 'Taiwan', frequency: 'Digital', language: 'Mandarin', description: 'Mandarin chart hits', stream: 'https://n03.rcs.revma.com/aw9uqyxy2tzuv' },
+
+  { id: 'tw-cbc-music', name: 'China Broadcasting Music (中廣音樂網)', region: 'Taiwan', frequency: 'Digital', language: 'Mandarin', description: 'Mandarin music and ballads', stream: 'https://n03.rcs.revma.com/ndk05tyy2tzuv' },
+
+  { id: 'hk-rthk-radio2', name: 'RTHK Radio 2', region: 'Hong Kong', frequency: 'Digital', language: 'Cantonese', description: 'Cantonese entertainment and music', stream: 'https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8' },
+
+  { id: 'mm-cherry-fm', name: 'Cherry FM', region: 'Myanmar', frequency: 'Digital', language: 'Burmese', description: 'Burmese pop and entertainment', stream: 'https://cherry.akiyaresearch.com:444/stream/89/' },
+
+  { id: 'mm-mandalay', name: 'MandalayFM', region: 'Myanmar', frequency: 'Digital', language: 'Burmese', description: 'Mandalay music and talk', stream: 'https://edge.mixlr.com/channel/nmtev' },
+
+  { id: 'kh-sweet-fm', name: 'Sweet FM 88', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer pop music', stream: 'https://n12.rcs.revma.com/whn9hqwstk3vv' },
+
+  { id: 'kh-pop-radio-21', name: 'Pop Radio 21', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer pop and entertainment', stream: 'https://listen.radioking.com/radio/318317/stream/365846' },
+
+  { id: 'kh-family-fm', name: 'Family FM 99.5', region: 'Cambodia', frequency: 'Digital', language: 'Khmer', description: 'Khmer family music and talk', stream: 'https://s14.myradiostream.com/10064/;.mp3' },
+
+  { id: 'la-lnr', name: 'Lao National Radio 103.7', region: 'Laos', frequency: 'Digital', language: 'Lao', description: 'Lao music and news', stream: 'https://radio.lnr.org.la/fm103' },
+
+  { id: 'bn-kristal', name: 'Kristal FM', region: 'Brunei', frequency: 'Digital', language: 'Malay', description: 'Brunei music and talk', stream: 'https://play.thestreamtech.com:7038/' },
+
+  { id: '1live-top-hits', name: '1LIVE Top Hits', region: 'Germany', frequency: 'Digital', language: 'German', description: 'The biggest hits of the day nonstop (WDR 1LIVE)', logo: 'https://www.google.com/s2/favicons?domain=1live.de&sz=128', stream: 'https://wdr-1live-tophits.icecast.wdr.de/wdr/1live/tophits/mp3/128/stream.mp3' },
+
+  { id: 'nrj-hits', name: 'NRJ Hits', region: 'France', frequency: 'Digital', language: 'French', description: 'The French hit machine — NRJ’s nonstop hits channel', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/ou7xugf3s5gi' },
+
+  { id: 'classic-american-top40', name: 'Classic American Top 40', region: 'United States', frequency: 'Digital', language: 'English', description: 'The American Top 40 countdown — chart classics all day', stream: 'https://stream.revma.ihrhls.com/zc6545' },
+
+  { id: 'radio-hot-100', name: 'Radio Hot 100', region: 'United States', frequency: 'Digital', language: 'English', description: 'Top 100 hits nonstop with the current chart records', logo: 'https://www.google.com/s2/favicons?domain=radiotime.com&sz=128', stream: 'https://radio-hot100.stream.laut.fm/radio-hot100' },
+
+  { id: 'hits-radio-maroc', name: 'Hit Radio Maroc', region: 'Morocco', frequency: 'Digital', language: 'Arabic / French', description: 'Moroccan hits and chart music nonstop', stream: 'https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3' },
+
+  { id: 'power-hit-radio-lt', name: 'Power Hit Radio', region: 'Lithuania', frequency: 'Digital', language: 'Lithuanian', description: 'Lithuanian chart hits and power pop', stream: 'https://n02a-eu.rcs.revma.com/f31w7e0fveuvv' },
+
+  { id: 'cn-cnr1', name: 'CNR-1 中国之声', region: 'China', frequency: 'National', language: 'Chinese', description: 'China National Radio news and current affairs', stream: 'https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8' },
+
+  { id: 'cn-shanghai-947', name: '上海经典音乐 FM94.7', region: 'China', frequency: '94.7 FM Shanghai', language: 'Chinese', description: 'Shanghai classical music radio', stream: 'https://ls-hw.qtfm.cn/live/267/64k.m3u8?format=aac' },
+
+  { id: 'cn-beijing-traffic', name: '北京交通广播', region: 'China', frequency: '103.9 FM Beijing', language: 'Chinese', description: 'Beijing traffic, news and city life', stream: 'https://brtv-radiolive.rbc.cn/alive/fm1039.m3u8' },
+
+  { id: 'cn-guangdong-music', name: '广东音乐之声', region: 'China', frequency: 'Guangdong', language: 'Chinese', description: 'Cantonese and Mandarin pop music', stream: 'https://ls-hw.qtfm.cn/live/1260/64k.m3u8?format=aac' },
+
+  { id: 'cn-jiangsu-pop', name: '江苏经典流行音乐', region: 'China', frequency: 'Jiangsu', language: 'Chinese', description: 'Classic Mandopop and Cantopop', stream: 'https://ls-hw.qtfm.cn/live/4938/64k.m3u8?format=aac' },
+
+  { id: 'cn-shanghai-finance', name: '上海第一财经 FM90.9', region: 'China', frequency: '90.9 FM Shanghai', language: 'Chinese', description: 'Shanghai business, markets and finance', stream: 'https://lhttp-hw.qtfm.cn/live/276/64k.mp3' },
+
+  { id: 'dance-esoterica-bigroom', name: 'Esoterica Big Room', region: 'Dance & Trance', frequency: 'Big room', language: 'English', description: 'Big-room and electro-house festival energy', stream: 'https://esoterica.servemp3.com:444/listen/bigroom_electrohouse/radio.mp3' },
+
+  { id: 'dance-mixadance', name: 'Mixadance FM', region: 'Dance & Trance', frequency: 'Dance', language: 'English', description: 'Nonstop dance, club and electronic hits', stream: 'https://stream.mixadance.fm/mixadance' },
+
+  { id: 'dance-playfm', name: 'PlayFm Dublin', region: 'Dance & Trance', frequency: 'Dance', language: 'English', description: 'Dublin dance and current pop remixes', stream: 'https://stream.playfmdublin.com/radio192.mp3' },
+
+  { id: 'dance-anonfm', name: 'Anon.FM', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Trance, progressive and underground EDM', stream: 'https://icecast.anon.fm/radio' },
+
+  { id: 'dance-joint-trance', name: 'Joint Radio Beat Trance', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Vocal trance and progressive euphoria', stream: 'https://jointil.com/stream-beat' },
+
+  { id: 'dance-sunshine-live', name: 'Sunshine Live', region: 'Dance & Trance', frequency: 'Dance', language: 'German', description: 'German dance, house and electronic music', stream: 'https://stream.sunshine-live.de/live/mp3-192/' },
+
+  { id: 'dance-fun-radio', name: 'Fun Radio Dance', region: 'Dance & Trance', frequency: 'Dance', language: 'Slovak', description: 'Dance-pop, club and electronic hits', stream: 'https://stream.funradio.sk:8000/fun192.mp3' },
+
+  { id: 'dance-fg-dj', name: 'FG DJ Radio', region: 'Dance & Trance', frequency: 'Electro house', language: 'French', description: 'French electro, house and club mixes', stream: 'https://stream.rcs.revma.com/ypqt40u0x1zuv' },
+
+  { id: 'dance-asot', name: 'A State of Trance Radio', region: 'Dance & Trance', frequency: 'Trance', language: 'English', description: 'Armin van Buuren’s trance world around the clock', stream: 'https://radiorecord.hostingradio.ru/asot96.aacp' },
+
+  { id: 'dance-future-house', name: 'Radio Record Future House', region: 'Dance & Trance', frequency: 'Future house', language: 'English', description: 'Future house and big-room club tracks', stream: 'https://radiorecord.hostingradio.ru/fut96.aacp' },
+
+  { id: 'now-hits-uk', name: 'Hits Radio UK', region: '2010s to Now', frequency: 'National', language: 'English', description: 'Current pop hits and chart music', stream: 'https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true' },
+
+  { id: 'now-1fm-top40', name: '1.FM Top 40', region: '2010s to Now', frequency: 'Top 40', language: 'English', description: 'Current top-40 pop and chart hits', stream: 'https://strm112.1.fm/top40_mobile_mp3' },
+
+  { id: 'now-181-power', name: '181.FM Power', region: '2010s to Now', frequency: 'Pop hits', language: 'English', description: 'Today’s pop, dance and chart favourites', stream: 'https://listen.181fm.com/181-power_128k.mp3' },
+
+  { id: 'now-1000hits', name: '1000 HITS Radio', region: '2010s to Now', frequency: 'Pop hits', language: 'Russian', description: 'Modern pop and chart hits from the 2010s onward', stream: 'https://stream.1000hit.ru:8000/stream128' },
+
+  { id: 'jk-jpop-sakura', name: 'J-Pop Sakura', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'J-pop, city pop and Japanese chart hits', stream: 'https://quincy.torontocast.com:2070/stream.mp3' },
+
+  { id: 'jk-japan-hits', name: 'asia DREAM radio — Japan Hits', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Current Japanese pop and chart music', stream: 'https://quincy.torontocast.com:2020/stream.mp3' },
+
+  { id: 'jk-sbs-popasia', name: 'SBS PopAsia', region: 'J-Pop & K-Pop', frequency: 'J/K-pop', language: 'English', description: 'Asian pop, J-pop and K-pop from SBS', stream: 'https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web' },
+
+  { id: 'jk-japan-citypop', name: 'Japan City Pop', region: 'J-Pop & K-Pop', frequency: 'City pop', language: 'Japanese', description: 'Japanese city pop, funk and 80s grooves', stream: 'https://play.streamafrica.net/japancitypop' },
+
+  { id: 'jk-tokyo-groove', name: 'Tokyo Groove FM', region: 'J-Pop & K-Pop', frequency: 'J-pop', language: 'Japanese', description: 'Tokyo pop, city pop and electronic grooves', stream: 'https://stm.sistemayuki.com:1155/stream' },
+
+  { id: 'jk-listenmoe-kpop', name: 'Listen.moe K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Round-the-clock Korean pop', stream: 'https://listen.moe/kpop/fallback' },
+
+  { id: 'jk-0n-kpop', name: '0N K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Nonstop K-pop and Korean chart hits', stream: 'https://0n-kpop.radionetz.de/0n-kpop.mp3' },
+
+  { id: 'jk-city-kpop', name: 'City K-Pop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'Modern K-pop, idols and chart favourites', stream: 'https://play.global.audio/citykpophi.aac' },
+
+  { id: 'jk-4u-kpop', name: '4U Kpop', region: 'J-Pop & K-Pop', frequency: 'K-pop', language: 'Korean', description: 'K-pop hits and new Korean releases', stream: 'https://live.4uradios.com/4ukpop.mp3' },
+
+  { id: 'sg-indie', name: 'SG Indie', region: 'Community & genres', frequency: 'Playlist', language: 'English', description: 'Only Singaporean indie bands and singers', playlistId: 'PLxk8SKxKD7btg5DHOGkdxl9R1pENTXwt7' },
+
+  { id: 'idobi-radio', name: 'idobi Radio', region: 'United States', frequency: 'Digital', language: 'English', description: 'Alternative, punk rock and new music', logo: 'https://www.google.com/s2/favicons?domain=idobi.com&sz=128', stream: 'https://idobi-live-a.cdnstream1.com/10723_128.mp3' },
+
+  { id: 'idobi-anthm', name: 'idobi Anthm', region: 'United States', frequency: 'Digital', language: 'English', description: 'Indie rock and new music discovery', logo: 'https://www.google.com/s2/favicons?domain=idobi.com&sz=128', stream: 'https://idobianthm.idobi.com/' },
+
+  { id: 'punkrockradio-ca', name: 'PunkRockRadio.ca', region: 'Canada', frequency: 'Digital', language: 'English', description: 'Punk and post-punk from Quebec', logo: 'https://www.google.com/s2/favicons?domain=punkrockradio.ca&sz=128', stream: 'https://stream.radio.co/s904013bb1/listen' },
+
+  { id: 'rock-antenne-punk', name: 'Rock Antenne Punk Rock', region: 'Germany', frequency: 'Digital', language: 'German', description: 'Punk rock nonstop', logo: 'https://www.google.com/s2/favicons?domain=rockantenne.de&sz=128', stream: 'https://mp3channels.webradio.rockantenne.de/punkrock.aac' },
+
+  { id: 'rtw-punk-rock', name: 'Rock The World Punk Rock', region: 'United Arab Emirates', frequency: 'Digital', language: 'English', description: 'Punk rock and rock classics', stream: 'https://drive.uber.radio/uber/rtwpunk/icecast.audio' },
+
+  { id: 'big-r-80s-punk', name: 'Big R 80s Punk Rock', region: 'United States', frequency: 'Digital', language: 'English', description: '80s punk rock hits', logo: 'https://www.google.com/s2/favicons?domain=bigrradio.com&sz=128', stream: 'https://bigrradio.cdnstream1.com/5218_128' },
+
+  { id: 'radio-bob-ska', name: 'Radio BOB! Ska', region: 'Germany', frequency: 'Digital', language: 'German', description: 'Ska, ska-punk and two-tone', logo: 'https://www.google.com/s2/favicons?domain=radiobob.de&sz=128', stream: 'https://regiocast.streamabc.net/regc-radiobobska6892150-mp3-192-1651077' },
+
+  { id: 'alpha-boys-radio', name: 'Alpha Boys School Radio', region: 'Jamaica', frequency: 'Digital · Kingston', language: 'English', description: 'Ska, reggae and jazz from Trench Town', stream: 'https://alphaboys-live.streamguys1.com/alphaboys.mp3' },
+
+  { id: 'reggae-chill-cafe', name: 'Reggae Chill Cafe', region: 'Canada', frequency: 'Digital', language: 'English', description: 'Laid-back reggae vibes all day', stream: 'https://maggie.torontocast.com:2020/stream/reggaechillcafe' },
+
+  { id: 'fip-reggae', name: 'FIP Reggae', region: 'France', frequency: 'Digital', language: 'French', description: 'Reggae selections from Radio France', stream: 'https://icecast.radiofrance.fr/fipreggae-hifi.aac' },
+
+  { id: 'planeta-reggae', name: 'Planeta Reggae', region: 'Brazil', frequency: 'Digital', language: 'Portuguese', description: 'Reggae from Brazil and the world', stream: 'https://stream3.svrdedicado.org:8302/stream' },
+
+  { id: 'king-dub-radio', name: 'King Dub Radio', region: 'France', frequency: 'Digital', language: 'French', description: 'Dub and reggae soundsystem style', stream: 'https://london-dedicated.myautodj.com:8862/stream' },
+
+  { id: 'somafm-heavyweight', name: 'SomaFM Heavyweight Reggae', region: 'United States', frequency: 'Digital', language: 'English', description: 'Reggae, rocksteady and ska', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice2.somafm.com/reggae-256-mp3' },
+
+  { id: 'lagrosse-reggae', name: 'La Grosse Radio Reggae', region: 'France', frequency: 'Digital', language: 'French', description: 'Reggae, dub and roots from France', logo: 'https://www.google.com/s2/favicons?domain=lagrosseradio.com&sz=128', stream: 'https://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3' },
+
+  { id: 'radioart-roots', name: 'Radio Art Roots Reggae', region: 'Greece', frequency: 'Digital', language: 'English', description: 'Roots reggae and ragga', stream: 'https://live.radioart.com/fRoots_reggae.mp3' },
+
+  { id: 'maestro-reggae', name: 'The Maestro Radio Reggae', region: 'Jamaica', frequency: 'Digital', language: 'English', description: 'Reggae, dancehall and lovers rock', stream: 'https://radio.themaestroradio.com/listen/maestro_reggae/radio.mp3' },
+
+  { id: 'irie-fm-jm', name: 'Irie FM', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaica reggae & dancehall with patois DJs', logo: 'https://www.google.com/s2/favicons?domain=iriefm.net&sz=128', stream: 'https://stream.iriefm.net:8008/stream' },
+
+  { id: 'zip-fm-jm', name: 'Zip 103 FM', region: 'Jamaica', frequency: '103.3 FM · Kingston', language: 'English / Jamaican Patois', description: 'Dancehall, hip hop and hits from Kingston', stream: 'https://stream.zeno.fm/c0ytcn43vxquv' },
+
+  { id: 'mello-fm-jm', name: 'Mello FM', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaican oldies, soca and dancehall classics', stream: 'https://stream.zeno.fm/vopem6jw8apuv' },
+
+  { id: 'generations-dancehall', name: 'Générations Dancehall', region: 'France', frequency: 'Digital', language: 'French', description: 'Dancehall and Afro-Caribbean hits', logo: 'https://www.google.com/s2/favicons?domain=generations.fr&sz=128', stream: 'https://generations-dancehall.ice.infomaniak.ch/generations-dancehall.aac' },
+
+  { id: 'dancehall-link', name: 'Dancehall Reggae Link', region: 'United States', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Dancehall reggae link-up nonstop', stream: 'https://streamer.radio.co/s30d82be5e/listen' },
+
+  { id: 'irie-storm-jm', name: 'IRIE Storm Radio', region: 'Jamaica', frequency: 'Digital', language: 'English / Jamaican Patois', description: 'Jamaican dancehall and reggae storm', stream: 'https://auds1.intacs.com/iriestormradio' },
+
+  { id: 'misoul-radio', name: 'Mi-Soul Radio', region: 'United Kingdom', frequency: 'Digital · London', language: 'English', description: 'Soul, R&B and jazz funk from London', logo: 'https://www.google.com/s2/favicons?domain=misoul.com&sz=128', stream: 'https://listen-misoul.sharp-stream.com/462_mi_soul_128_mp3' },
+
+  { id: 'power106-kpwr', name: 'Power 106 KPWR', region: 'United States', frequency: '105.9 FM · Los Angeles', language: 'English', description: 'LA R&B and hip hop', logo: 'https://www.google.com/s2/favicons?domain=power106.com&sz=128', stream: 'https://14943.live.streamtheworld.com/KPWRAAC.aac' },
+
+  { id: 'city-hiphop-rnb', name: 'City Hip Hop & R&B', region: 'Bulgaria', frequency: 'Digital', language: 'English', description: 'Hip hop and R&B nonstop', stream: 'https://play.global.audio/cityrabhi.aac' },
+
+  { id: 'funk-the-planet', name: 'Funk the Planet', region: 'United States', frequency: 'Digital', language: 'English', description: 'Contemporary R&B, funk and soul', stream: 'https://streaming.live365.com/a01484' },
+
+  { id: 'jfsr-radio', name: 'JFSR Jazz Funk Soul Radio', region: 'United Kingdom', frequency: 'Digital', language: 'English', description: 'Jazz funk and soul grooves', stream: 'https://s2.radio.co/s22ae5a8a6/listen' },
+
+  { id: 'jazzradio-soul', name: 'Jazz Radio Soul', region: 'France', frequency: 'Digital', language: 'English', description: 'Soul and R&B ballads', logo: 'https://www.google.com/s2/favicons?domain=jazzradio.fr&sz=128', stream: 'https://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3' },
+
+  { id: 'quiet-storm-radio', name: 'The Quiet Storm', region: 'United States', frequency: 'Digital', language: 'English', description: 'Slow-jam R&B after dark', stream: 'https://listen.nobexradio.com/station_wolfiewildquietstorm' },
+
+  { id: 'er-bts', name: 'BTS Radio', region: 'Artist Radio', frequency: 'Digital', language: 'Korean / English', description: 'All-BTS pop, by BTS fans (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/bts/icecast.audio' },
+
+  { id: 'er-backstreet-boys', name: 'Backstreet Boys Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: '90s boy band pop nonstop', stream: 'https://streaming.exclusive.radio/er/backstreetboys/icecast.audio' },
+
+  { id: 'er-one-direction', name: 'One Direction Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'One Direction hits and pop', stream: 'https://streaming.exclusive.radio/er-app/onedirection/icecast.audio' },
+
+  { id: 'er-take-that', name: 'Take That Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Take That and teen pop', stream: 'https://streaming.exclusive.radio/er/takethat/icecast.audio' },
+
+  { id: 'er-spice-girls', name: 'Spice Girls Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Spice Girls girl-power pop', stream: 'https://streaming.exclusive.radio/er/spicegirls/icecast.audio' },
+
+  { id: 'er-little-mix', name: 'Little Mix Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Little Mix pop hits', stream: 'https://streaming.exclusive.radio/er/littlemix/icecast.audio' },
+
+  { id: 'er-jonas-brothers', name: 'Jonas Brothers Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Jonas Brothers pop rock hits', stream: 'https://streaming.exclusive.radio/er/jonasbrothers/icecast.audio' },
+
+  { id: 'er-westlife', name: 'Westlife Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Westlife ballads and pop', stream: 'https://streaming.exclusive.radio/er/westlife/icecast.audio' },
+
+  { id: 'er-pussycat-dolls', name: 'Pussycat Dolls Radio', region: 'Artist Radio', frequency: 'Digital', language: 'English', description: 'Pussycat Dolls dance-pop hits', stream: 'https://streaming.exclusive.radio/er/pussycatdolls/icecast.audio' },
+
+  { id: 'er-oasis', name: 'Oasis Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Oasis, all day — Britpop anthems nonstop', logo: 'https://www.google.com/s2/favicons?domain=oasis.com&sz=128', stream: 'https://streaming.exclusive.radio/er/oasis/icecast.audio' },
+
+  { id: 'er-blur', name: 'Blur Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Blur — from Parklife to The Ballad of Darren', logo: 'https://www.google.com/s2/favicons?domain=blur.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/blur/icecast.audio' },
+
+  { id: 'er-radiohead', name: 'Radiohead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Radiohead — Creep to In Rainbows and beyond', logo: 'https://www.google.com/s2/favicons?domain=radiohead.com&sz=128', stream: 'https://streaming.exclusive.radio/er/radiohead/icecast.audio' },
+
+  { id: 'er-nirvana', name: 'Nirvana Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nirvana — Nevermind and beyond', logo: 'https://www.google.com/s2/favicons?domain=nirvana.com&sz=128', stream: 'https://streaming.exclusive.radio/er/nirvana/icecast.audio' },
+
+  { id: 'er-green-day', name: 'Green Day Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Green Day — pop-punk essentials nonstop', stream: 'https://streaming.exclusive.radio/er/greenday/icecast.audio' },
+
+  { id: 'er-foo-fighters', name: 'Foo Fighters Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Foo Fighters, nonstop', logo: 'https://www.google.com/s2/favicons?domain=foofighters.com&sz=128', stream: 'https://streaming.exclusive.radio/er/foofighters/icecast.audio' },
+
+  { id: 'er-rhcp', name: 'Red Hot Chili Peppers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Red Hot Chili Peppers, nonstop', logo: 'https://www.google.com/s2/favicons?domain=chilipeppers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chilipeppers/icecast.audio' },
+
+  { id: 'er-arctic-monkeys', name: 'Arctic Monkeys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Arctic Monkeys — from the debut to The Car', logo: 'https://www.google.com/s2/favicons?domain=arcticmonkeys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arcticmonkeys/icecast.audio' },
+
+  { id: 'er-the-killers', name: 'The Killers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Killers — Hot Fuss and beyond', stream: 'https://streaming.exclusive.radio/er/thekillers/icecast.audio' },
+
+  { id: 'er-kings-of-leon', name: 'Kings of Leon Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kings of Leon, nonstop', logo: 'https://www.google.com/s2/favicons?domain=kingsofleon.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kingsofleon/icecast.audio' },
+
+  { id: 'er-kasabian', name: 'Kasabian Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kasabian, nonstop', logo: 'https://www.google.com/s2/favicons?domain=kasabian.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/kasabian/icecast.audio' },
+
+  { id: 'er-carpenters', name: 'Carpenters Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Carpenters songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=carpentersofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/carpenters/icecast.audio' },
+
+  { id: 'er-queen', name: 'Queen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Queen songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=queenonline.com&sz=128', stream: 'https://streaming.exclusive.radio/er/queen/icecast.audio' },
+
+  { id: 'er-santana', name: 'Santana Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Santana songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=santana.com&sz=128', stream: 'https://streaming.exclusive.radio/er/santana/icecast.audio' },
+
+  { id: 'er-abba', name: 'ABBA Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All ABBA songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=abbasite.com&sz=128', stream: 'https://streaming.exclusive.radio/er/abba/icecast.audio' },
+
+  { id: 'er-beatles', name: 'The Beatles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Beatles songs nonstop', stream: 'https://streaming.exclusive.radio/er/beatles/icecast.audio' },
+
+  { id: 'er-elvispresley', name: 'Elvis Presley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Elvis Presley songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=elvis.com&sz=128', stream: 'https://streaming.exclusive.radio/er/elvispresley/icecast.audio' },
+
+  { id: 'er-michaeljackson', name: 'Michael Jackson Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Michael Jackson songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=michaeljackson.com&sz=128', stream: 'https://streaming.exclusive.radio/er/michaeljackson/icecast.audio' },
+
+  { id: 'er-madonna', name: 'Madonna Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Madonna songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=madonna.com&sz=128', stream: 'https://streaming.exclusive.radio/er/madonna/icecast.audio' },
+
+  { id: 'er-eltonjohn', name: 'Elton John Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Elton John songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=eltonjohn.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eltonjohn/icecast.audio' },
+
+  { id: 'er-springsteen', name: 'Bruce Springsteen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bruce Springsteen songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=brucespringsteen.net&sz=128', stream: 'https://streaming.exclusive.radio/er/springsteen/icecast.audio' },
+
+  { id: 'er-aerosmith', name: 'Aerosmith Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Aerosmith songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=aerosmith.com&sz=128', stream: 'https://streaming.exclusive.radio/er/aerosmith/icecast.audio' },
+
+  { id: 'er-ledzeppelin', name: 'Led Zeppelin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Led Zeppelin songs nonstop', stream: 'https://streaming.exclusive.radio/er/ledzeppelin/icecast.audio' },
+
+  { id: 'er-pinkfloyd', name: 'Pink Floyd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Pink Floyd songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=pinkfloyd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/pinkfloyd/icecast.audio' },
+
+  { id: 'er-rollingstones', name: 'The Rolling Stones Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Rolling Stones songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=rollingstones.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rollingstones/icecast.audio' },
+
+  { id: 'er-acdc', name: 'AC/DC Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All AC/DC songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=acdc.com&sz=128', stream: 'https://streaming.exclusive.radio/er/acdc/icecast.audio' },
+
+  { id: 'er-metallica', name: 'Metallica Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Metallica songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=metallica.com&sz=128', stream: 'https://streaming.exclusive.radio/er/metallica/icecast.audio' },
+
+  { id: 'er-gunsnroses', name: 'Guns N\' Roses Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Guns N\' Roses songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=gunsnroses.com&sz=128', stream: 'https://streaming.exclusive.radio/er/gunsnroses/icecast.audio' },
+
+  { id: 'er-bonjovi', name: 'Bon Jovi Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bon Jovi songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bonjovi.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bonjovi/icecast.audio' },
+
+  { id: 'er-u2', name: 'U2 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All U2 songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=u2.com&sz=128', stream: 'https://streaming.exclusive.radio/er/u2/icecast.audio' },
+
+  { id: 'er-coldplay', name: 'Coldplay Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Coldplay songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=coldplay.com&sz=128', stream: 'https://streaming.exclusive.radio/er/coldplay/icecast.audio' },
+
+  { id: 'er-adele', name: 'Adele Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Adele songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=adele.com&sz=128', stream: 'https://streaming.exclusive.radio/er/adele/icecast.audio' },
+
+  { id: 'er-bryanadams', name: 'Bryan Adams Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bryan Adams songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bryanadams.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bryanadams/icecast.audio' },
+
+  { id: 'er-philcollins', name: 'Phil Collins Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Phil Collins songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=philcollins.com&sz=128', stream: 'https://streaming.exclusive.radio/er/philcollins/icecast.audio' },
+
+  { id: 'er-genesis', name: 'Genesis Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Genesis songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=genesis-music.com&sz=128', stream: 'https://streaming.exclusive.radio/er/genesis/icecast.audio' },
+
+  { id: 'er-fleetwoodmac', name: 'Fleetwood Mac Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Fleetwood Mac songs nonstop', stream: 'https://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio' },
+
+  { id: 'er-eagles', name: 'Eagles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eagles songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=eaglesband.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eagles/icecast.audio' },
+
+  { id: 'er-beachboys', name: 'The Beach Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Beach Boys songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=thebeachboys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/beachboys/icecast.audio' },
+
+  { id: 'er-beegees', name: 'Bee Gees Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bee Gees songs nonstop', stream: 'https://streaming.exclusive.radio/er/beegees/icecast.audio' },
+
+  { id: 'er-whitneyhouston', name: 'Whitney Houston Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Whitney Houston songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=whitneyhouston.com&sz=128', stream: 'https://streaming.exclusive.radio/er/whitneyhouston/icecast.audio' },
+
+  { id: 'er-steviewonder', name: 'Stevie Wonder Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Stevie Wonder songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=steviewonder.net&sz=128', stream: 'https://streaming.exclusive.radio/er/steviewonder/icecast.audio' },
+
+  { id: 'er-arethafranklin', name: 'Aretha Franklin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Aretha Franklin songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=aretha.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arethafranklin/icecast.audio' },
+
+  { id: 'er-marvingaye', name: 'Marvin Gaye Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Marvin Gaye songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=marvingaye.net&sz=128', stream: 'https://streaming.exclusive.radio/er/marvingaye/icecast.audio' },
+
+  { id: 'er-jamesbrown', name: 'James Brown Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All James Brown songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=jamesbrown.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jamesbrown/icecast.audio' },
+
+  { id: 'er-chuckberry', name: 'Chuck Berry Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chuck Berry songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=chuckberry.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chuckberry/icecast.audio' },
+
+  { id: 'er-royorbison', name: 'Roy Orbison Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Roy Orbison songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=royorbison.com&sz=128', stream: 'https://streaming.exclusive.radio/er/royorbison/icecast.audio' },
+
+  { id: 'er-neildiamond', name: 'Neil Diamond Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Neil Diamond songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=neildiamond.com&sz=128', stream: 'https://streaming.exclusive.radio/er/neildiamond/icecast.audio' },
+
+  { id: 'er-cher', name: 'Cher Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cher songs nonstop', stream: 'https://streaming.exclusive.radio/er/cher/icecast.audio' },
+
+  { id: 'er-dollyparton', name: 'Dolly Parton Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dolly Parton songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=dollyparton.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dollyparton/icecast.audio' },
+
+  { id: 'er-kennyrogers', name: 'Kenny Rogers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kenny Rogers songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=kennyrogers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kennyrogers/icecast.audio' },
+
+  { id: 'er-journey', name: 'Journey Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Journey songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=journeymusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/journey/icecast.audio' },
+
+  { id: 'er-foreigner', name: 'Foreigner Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Foreigner songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=foreigneronline.com&sz=128', stream: 'https://streaming.exclusive.radio/er/foreigner/icecast.audio' },
+
+  { id: 'er-chicago', name: 'Chicago Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chicago songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=chicagotheband.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chicago/icecast.audio' },
+
+  { id: 'er-tompetty', name: 'Tom Petty Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tom Petty songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=tompetty.com&sz=128', stream: 'https://streaming.exclusive.radio/er/tompetty/icecast.audio' },
+
+  { id: 'er-johnnycash', name: 'Johnny Cash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Johnny Cash songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=johnnycash.com&sz=128', stream: 'https://streaming.exclusive.radio/er/johnnycash/icecast.audio' },
+
+  { id: 'er-steelydan', name: 'Steely Dan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Steely Dan songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=steelydan.com&sz=128', stream: 'https://streaming.exclusive.radio/er/steelydan/icecast.audio' },
+
+  { id: 'er-doobiebrothers', name: 'The Doobie Brothers Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Doobie Brothers songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=thedoobiebrothers.com&sz=128', stream: 'https://streaming.exclusive.radio/er/doobiebrothers/icecast.audio' },
+
+  { id: 'er-vanmorrison', name: 'Van Morrison Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Van Morrison songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=vanmorrison.com&sz=128', stream: 'https://streaming.exclusive.radio/er/vanmorrison/icecast.audio' },
+
+  { id: 'er-boston', name: 'Boston Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Boston songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bandboston.com&sz=128', stream: 'https://streaming.exclusive.radio/er/boston/icecast.audio' },
+
+  { id: 'er-styx', name: 'Styx Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Styx songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=styxworld.com&sz=128', stream: 'https://streaming.exclusive.radio/er/styx/icecast.audio' },
+
+  { id: 'er-franksinatra', name: 'Frank Sinatra Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Frank Sinatra songs nonstop', stream: 'https://streaming.exclusive.radio/er/franksinatra/icecast.audio' },
+
+  { id: 'er-deanmartin', name: 'Dean Martin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dean Martin songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=deanmartin.com&sz=128', stream: 'https://streaming.exclusive.radio/er/deanmartin/icecast.audio' },
+
+  { id: 'er-bingcrosby', name: 'Bing Crosby Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bing Crosby songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=bingcrosby.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bingcrosby/icecast.audio' },
+
+  { id: 'er-natkingcole', name: 'Nat King Cole Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nat King Cole songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=natkingcole.com&sz=128', stream: 'https://streaming.exclusive.radio/er/natkingcole/icecast.audio' },
+
+  { id: 'er-samcooke', name: 'Sam Cooke Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Sam Cooke songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=samcooke.com&sz=128', stream: 'https://streaming.exclusive.radio/er/samcooke/icecast.audio' },
+
+  { id: 'er-otisredding', name: 'Otis Redding Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Otis Redding songs nonstop', logo: 'https://www.google.com/s2/favicons?domain=otisredding.com&sz=128', stream: 'https://streaming.exclusive.radio/er/otisredding/icecast.audio' },
+
+  { id: 'mozart-radio', name: 'Mozart Radio', region: 'Artist Radio', frequency: 'Mozart', language: 'Instrumental', description: 'All Mozart — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crmozart/icecast.audio' },
+
+  { id: 'beethoven-radio', name: 'Beethoven Radio', region: 'Artist Radio', frequency: 'Beethoven', language: 'Instrumental', description: 'All Beethoven — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crbeethoven/icecast.audio' },
+
+  { id: 'chopin-radio', name: 'Chopin Radio', region: 'Artist Radio', frequency: 'Chopin', language: 'Instrumental', description: 'All Chopin — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crchopin/icecast.audio' },
+
+  { id: 'vivaldi-radio', name: 'Vivaldi Radio', region: 'Artist Radio', frequency: 'Vivaldi', language: 'Instrumental', description: 'All Vivaldi — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crvivaldi/icecast.audio' },
+
+  { id: 'handel-radio', name: 'Handel Radio', region: 'Artist Radio', frequency: 'Handel', language: 'Instrumental', description: 'All Handel — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crhandel/icecast.audio' },
+
+  { id: 'brahms-radio', name: 'Brahms Radio', region: 'Artist Radio', frequency: 'Brahms', language: 'Instrumental', description: 'All Brahms — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crbrahms/icecast.audio' },
+
+  { id: 'schubert-radio', name: 'Schubert Radio', region: 'Artist Radio', frequency: 'Schubert', language: 'Instrumental', description: 'All Schubert — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crschubert/icecast.audio' },
+
+  { id: 'liszt-radio', name: 'Liszt Radio', region: 'Artist Radio', frequency: 'Liszt', language: 'Instrumental', description: 'All Liszt — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crliszt/icecast.audio' },
+
+  { id: 'debussy-radio', name: 'Debussy Radio', region: 'Artist Radio', frequency: 'Debussy', language: 'Instrumental', description: 'All Debussy — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crdebussy/icecast.audio' },
+
+  { id: 'ravel-radio', name: 'Ravel Radio', region: 'Artist Radio', frequency: 'Ravel', language: 'Instrumental', description: 'All Ravel — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crravel/icecast.audio' },
+
+  { id: 'verdi-radio', name: 'Verdi Radio', region: 'Artist Radio', frequency: 'Verdi', language: 'Instrumental', description: 'All Verdi — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crverdi/icecast.audio' },
+
+  { id: 'wagner-radio', name: 'Wagner Radio', region: 'Artist Radio', frequency: 'Wagner', language: 'Instrumental', description: 'All Wagner — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crwagner/icecast.audio' },
+
+  { id: 'sibelius-radio', name: 'Sibelius Radio', region: 'Artist Radio', frequency: 'Sibelius', language: 'Instrumental', description: 'All Sibelius — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crsibelius/icecast.audio' },
+
+  { id: 'tchaikovsky-radio', name: 'Tchaikovsky Radio', region: 'Artist Radio', frequency: 'Tchaikovsky', language: 'Instrumental', description: 'All Tchaikovsky — classical radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/crtchaikovsky/icecast.audio' },
+
+  { id: 'baroque-1fm', name: '1.FM Baroque Music', region: 'Classical', frequency: 'Baroque', language: 'Instrumental', description: 'Bach, Handel, Vivaldi and Telemann — baroque masters (1.FM)', logo: 'https://www.google.com/s2/favicons?domain=1.fm&sz=128', stream: 'https://strm112.1.fm/baroque_mobile_mp3' },
+
+  { id: 'wqxr', name: 'WQXR 105.9', region: 'Classical', frequency: '105.9 FM · New York', language: 'English', description: 'Classical music from New York (WQXR)', stream: 'https://stream.wqxr.org/wqxr-web' },
+
+  { id: 'kingfm', name: 'Classical KING FM', region: 'Classical', frequency: '98.1 FM · Seattle', language: 'English', description: 'Classical music from Seattle (KING FM)', logo: 'https://www.google.com/s2/favicons?domain=king.org&sz=128', stream: 'https://classicalking.streamguys1.com/king-fm-aac-128k' },
+
+  { id: 'kusc', name: 'KUSC 91.5', region: 'Classical', frequency: '91.5 FM · Los Angeles', language: 'English', description: 'Classical music from Los Angeles (KUSC)', logo: 'https://www.google.com/s2/favicons?domain=kusc.org&sz=128', stream: 'https://15053.live.streamtheworld.com/KUSCAAC96_SC' },
+
+  { id: 'abc-classic', name: 'ABC Classic', region: 'Classical', frequency: 'Digital · Australia', language: 'English', description: 'Australia classical music (ABC)', logo: 'https://www.google.com/s2/favicons?domain=abc.net.au&sz=128', stream: 'https://streaming.abc-cdn.net.au/audio/hls/classicfmnsw.m3u8?source=web' },
+
+  { id: 'abc-classic2', name: 'ABC Classic 2', region: 'Classical', frequency: 'Digital · Australia', language: 'English', description: 'ABC contemporary classical channel', logo: 'https://www.google.com/s2/favicons?domain=abc.net.au&sz=128', stream: 'https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web' },
+
+  { id: 'venice-classic', name: 'Venice Classic Radio', region: 'Classical', frequency: 'Digital', language: 'Instrumental', description: 'Classical music from Venice', logo: 'https://www.google.com/s2/favicons?domain=veniceclassicradio.eu&sz=128', stream: 'https://de2.streamingpulse.com/stream/vcr' },
+
+  { id: 'swiss-classic', name: 'Radio Swiss Classic', region: 'Classical', frequency: 'Digital', language: 'German', description: 'Classical music from Switzerland (SRG SSR)', stream: 'https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192' },
+
+  { id: 'vrt-klara', name: 'VRT Klara', region: 'Classical', frequency: 'Digital', language: 'Dutch', description: 'Flemish classical music (VRT Klara)', logo: 'https://www.google.com/s2/favicons?domain=vrt.be&sz=128', stream: 'https://icecast.vrtcdn.be/klara.aac' },
+
+  { id: 'wclv', name: 'WCLV 104.9', region: 'Classical', frequency: '104.9 FM · Cleveland', language: 'English', description: 'Classical music from Cleveland (WCLV)', logo: 'https://www.google.com/s2/favicons?domain=ideastream.org&sz=128', stream: 'https://live.ideastream.org/wclv.aac' },
+
+  { id: 'kmfa', name: 'KMFA 89.5', region: 'Classical', frequency: '89.5 FM · Austin', language: 'English', description: 'Classical music from Austin (KMFA)', logo: 'https://www.google.com/s2/favicons?domain=kmfa.org&sz=128', stream: 'https://kmfa-live-a.edge.audiocdn.com/11599_128k.mp3' },
+
+  { id: 'classicfm-calm', name: 'Classic FM Calm', region: 'Classical', frequency: 'Digital', language: 'Instrumental', description: 'Calm classical from Classic FM (UK)', logo: 'https://www.google.com/s2/favicons?domain=classicfm.com&sz=128', stream: 'https://media-ice.musicradio.com/ClassicFMCalmMP3' },
+
+  { id: 'er-eminem', name: 'Eminem Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eminem songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=eminem.com&sz=128', stream: 'https://streaming.exclusive.radio/er/eminem/icecast.audio' },
+
+  { id: 'er-shakira', name: 'Shakira Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shakira songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=shakira.com&sz=128', stream: 'https://streaming.exclusive.radio/er/shakira/icecast.audio' },
+
+  { id: 'er-oliviarodrigo', name: 'Olivia Rodrigo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Olivia Rodrigo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=oliviarodrigo.com&sz=128', stream: 'https://streaming.exclusive.radio/er/oliviarodrigo/icecast.audio' },
+
+  { id: 'er-taylorswift', name: 'Taylor Swift Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Taylor Swift songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=taylorswift.com&sz=128', stream: 'https://streaming.exclusive.radio/er/taylorswift/icecast.audio' },
+
+  { id: 'er-rihanna', name: 'Rihanna Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rihanna songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rihanna.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rihanna/icecast.audio' },
+
+  { id: 'er-katyperry', name: 'Katy Perry Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Katy Perry songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=katyperry.com&sz=128', stream: 'https://streaming.exclusive.radio/er/katyperry/icecast.audio' },
+
+  { id: 'er-ladygaga', name: 'Lady Gaga Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lady Gaga songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ladygaga.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ladygaga/icecast.audio' },
+
+  { id: 'er-arianagrande', name: 'Ariana Grande Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ariana Grande songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=arianagrande.com&sz=128', stream: 'https://streaming.exclusive.radio/er/arianagrande/icecast.audio' },
+
+  { id: 'er-dojacat', name: 'Doja Cat Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Doja Cat songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dojacat.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dojacat/icecast.audio' },
+
+  { id: 'er-chappellroan', name: 'Chappell Roan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Chappell Roan songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=chappellroan.com&sz=128', stream: 'https://streaming.exclusive.radio/er/chappellroan/icecast.audio' },
+
+  { id: 'er-brunomars', name: 'Bruno Mars Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bruno Mars songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=brunomars.com&sz=128', stream: 'https://streaming.exclusive.radio/er/brunomars/icecast.audio' },
+
+  { id: 'er-dualipa', name: 'Dua Lipa Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dua Lipa songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dualipa.com&sz=128', stream: 'https://streaming.exclusive.radio/er/dualipa/icecast.audio' },
+
+  { id: 'er-justinbieber', name: 'Justin Bieber Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Justin Bieber songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=justinbiebermusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/justinbieber/icecast.audio' },
+
+  { id: 'er-mileycyrus', name: 'Miley Cyrus Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Miley Cyrus songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=mileycyrus.com&sz=128', stream: 'https://streaming.exclusive.radio/er/mileycyrus/icecast.audio' },
+
+  { id: 'er-edsheeran', name: 'Ed Sheeran Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ed Sheeran songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=edsheeran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/edsheeran/icecast.audio' },
+
+  { id: 'er-postmalone', name: 'Post Malone Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Post Malone songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=postmalone.com&sz=128', stream: 'https://streaming.exclusive.radio/er/postmalone/icecast.audio' },
+
+  { id: 'er-drake', name: 'Drake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Drake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=drakeofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/drake/icecast.audio' },
+
+  { id: 'er-kendricklamar', name: 'Kendrick Lamar Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kendrick Lamar songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kendricklamar/icecast.audio' },
+
+  { id: 'er-nickiminaj', name: 'Nicki Minaj Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Nicki Minaj songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=nickiminaj.com&sz=128', stream: 'https://streaming.exclusive.radio/er/nickiminaj/icecast.audio' },
+
+  { id: 'er-cardib', name: 'Cardi B Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cardi B songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=cardib.com&sz=128', stream: 'https://streaming.exclusive.radio/er/cardib/icecast.audio' },
+
+  { id: 'er-kanyewest', name: 'Kanye West Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kanye West songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kanyewest/icecast.audio' },
+
+  { id: 'er-drdre', name: 'Dr. Dre Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dr. Dre songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/drdre/icecast.audio' },
+
+  { id: 'er-2pac', name: '2Pac Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All 2Pac songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=2pac.com&sz=128', stream: 'https://streaming.exclusive.radio/er/2pac/icecast.audio' },
+
+  { id: 'er-rundmc', name: 'Run-DMC Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Run-DMC songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rundmc.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rundmc/icecast.audio' },
+
+  { id: 'er-beastieboys', name: 'Beastie Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Beastie Boys songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=beastieboys.com&sz=128', stream: 'https://streaming.exclusive.radio/er/beastieboys/icecast.audio' },
+
+  { id: 'er-theweeknd', name: 'The Weeknd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Weeknd songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theweeknd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theweeknd/icecast.audio' },
+
+  { id: 'er-justintimberlake', name: 'Justin Timberlake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Justin Timberlake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=justintimberlake.com&sz=128', stream: 'https://streaming.exclusive.radio/er/justintimberlake/icecast.audio' },
+
+  { id: 'er-christinaaguilera', name: 'Christina Aguilera Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Christina Aguilera songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=christinaaguilera.com&sz=128', stream: 'https://streaming.exclusive.radio/er/christinaaguilera/icecast.audio' },
+
+  { id: 'er-pink', name: 'P!nk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All P!nk songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=pinkspage.com&sz=128', stream: 'https://streaming.exclusive.radio/er/pink/icecast.audio' },
+
+  { id: 'er-demilovato', name: 'Demi Lovato Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Demi Lovato songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=demilovato.com&sz=128', stream: 'https://streaming.exclusive.radio/er/demilovato/icecast.audio' },
+
+  { id: 'er-camilacabello', name: 'Camila Cabello Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Camila Cabello songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=camilacabello.com&sz=128', stream: 'https://streaming.exclusive.radio/er/camilacabello/icecast.audio' },
+
+  { id: 'er-shawnmendes', name: 'Shawn Mendes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shawn Mendes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=shawnmendesofficial.com&sz=128', stream: 'https://streaming.exclusive.radio/er/shawnmendes/icecast.audio' },
+
+  { id: 'er-harrystyles', name: 'Harry Styles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Harry Styles songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/harrystyles/icecast.audio' },
+
+  { id: 'er-maroon5', name: 'Maroon 5 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Maroon 5 songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=maroon5.com&sz=128', stream: 'https://streaming.exclusive.radio/er/maroon5/icecast.audio' },
+
+  { id: 'er-onerepublic', name: 'OneRepublic Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All OneRepublic songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/onerepublic/icecast.audio' },
+
+  { id: 'er-imaginedragons', name: 'Imagine Dragons Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Imagine Dragons songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=imaginedragonsmusic.com&sz=128', stream: 'https://streaming.exclusive.radio/er/imaginedragons/icecast.audio' },
+
+  { id: 'er-twentyonepilots', name: 'Twenty One Pilots Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Twenty One Pilots songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=twentyonepilots.com&sz=128', stream: 'https://streaming.exclusive.radio/er/twentyonepilots/icecast.audio' },
+
+  { id: 'er-lorde', name: 'Lorde Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lorde songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/lorde/icecast.audio' },
+
+  { id: 'er-charlieputh', name: 'Charlie Puth Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Charlie Puth songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=charlieputh.com&sz=128', stream: 'https://streaming.exclusive.radio/er/charlieputh/icecast.audio' },
+
+  { id: 'er-sia', name: 'Sia Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Sia songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/sia/icecast.audio' },
+
+  { id: 'er-niallhoran', name: 'Niall Horan Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Niall Horan songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=niallhoran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/niallhoran/icecast.audio' },
+
+  { id: 'er-beyonce', name: 'Beyoncé Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Beyoncé songs nonstop (Vagalume artist channel)', logo: 'https://www.google.com/s2/favicons?domain=beyonce.com&sz=128', stream: 'https://stream.vagalume.fm/hls/1524166820939567/aac.m3u8' },
+
+  { id: 'er-paramore', name: 'Paramore Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paramore songs nonstop (Vagalume artist channel)', logo: 'https://www.google.com/s2/favicons?domain=paramore.net&sz=128', stream: 'https://stream.vagalume.fm/hls/1618433830478191/aac.m3u8' },
+
+  { id: 'er-calvin-harris', name: 'Calvin Harris Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Calvin Harris songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/calvinharris/icecast.audio' },
+
+  { id: 'er-avicii', name: 'Avicii Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Avicii songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=avicii.com&sz=128', stream: 'https://streaming.exclusive.radio/er/avicii/icecast.audio' },
+
+  { id: 'dfm-tiesto', name: 'Tiësto Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tiësto songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=tiesto.com&sz=128', stream: 'https://dfm-tiesto.hostingradio.ru/tiesto96.aacp' },
+
+  { id: 'dfm-skrillex', name: 'Skrillex Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Skrillex songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=skrillex.com&sz=128', stream: 'https://dfm-skrillex.hostingradio.ru/skrillex96.aacp' },
+
+  { id: 'dfm-swedish-house-mafia', name: 'Swedish House Mafia Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Swedish House Mafia songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=swedishhousemafia.com&sz=128', stream: 'https://dfm-housemafia.hostingradio.ru/housemafia96.aacp' },
+
+  { id: 'fg-martin-garrix', name: 'Martin Garrix Radio (FG)', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'Martin Garrix all night long (Radio FG artist channel)', logo: 'https://www.google.com/s2/favicons?domain=martingarrix.com&sz=128', stream: 'https://stream.rcs.revma.com/6zg5tahk5rcwv' },
+
+  { id: 'nrj-david-guetta', name: 'David Guetta Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All David Guetta songs nonstop (NRJ artist channel)', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/outdax6ubafg' },
+
+  { id: 'dfm-martin-garrix', name: 'Martin Garrix Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Martin Garrix songs nonstop (DFM artist channel)', logo: 'https://www.google.com/s2/favicons?domain=dfm.ru&sz=128', stream: 'https://dfm-garrix.hostingradio.ru/garrix96.aacp' },
+
+  { id: 'er-muse', name: 'Muse Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Muse songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/muse/icecast.audio' },
+
+  { id: 'er-depeche-mode', name: 'Depeche Mode Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Depeche Mode songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/depechemode/icecast.audio' },
+
+  { id: 'er-the-cure', name: 'The Cure Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Cure songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=thecure.com&sz=128', stream: 'https://streaming.exclusive.radio/er/thecure/icecast.audio' },
+
+  { id: 'er-new-order', name: 'New Order Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All New Order songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=neworder.com&sz=128', stream: 'https://streaming.exclusive.radio/er/neworder/icecast.audio' },
+
+  { id: 'er-rem', name: 'R.E.M. Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All R.E.M. songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/rem/icecast.audio' },
+
+  { id: 'er-zz-top', name: 'ZZ Top Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All ZZ Top songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=zztop.com&sz=128', stream: 'https://streaming.exclusive.radio/er/zztop/icecast.audio' },
+
+  { id: 'er-black-crows', name: 'The Black Crowes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Black Crowes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theblackcrowes.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theblackcrowes/icecast.audio' },
+
+  { id: 'er-keane', name: 'Keane Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Keane songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/keane/icecast.audio' },
+
+  { id: 'er-snow-patrol', name: 'Snow Patrol Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Snow Patrol songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=snowpatrol.com&sz=128', stream: 'https://streaming.exclusive.radio/er/snowpatrol/icecast.audio' },
+
+  { id: 'er-the-clash', name: 'The Clash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Clash songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theclash.com&sz=128', stream: 'https://streaming.exclusive.radio/er-app/theclash/icecast.audio' },
+
+  { id: 'er-rod-stewart', name: 'Rod Stewart Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rod Stewart songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rodstewart.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rodstewart/icecast.audio' },
+
+  { id: 'er-eric-clapton', name: 'Eric Clapton Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eric Clapton songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ericclapton.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ericclapton/icecast.audio' },
+
+  { id: 'er-jimi-hendrix', name: 'Jimi Hendrix Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jimi Hendrix songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jimihendrix.com&sz=128', stream: 'https://streaming.exclusive.radio/er/hendrix/icecast.audio' },
+
+  { id: 'er-creedence', name: 'Creedence Clearwater Revival Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Creedence songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/creedence/icecast.audio' },
+
+  { id: 'er-moby', name: 'Moby Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Moby songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=moby.com&sz=128', stream: 'https://streaming.exclusive.radio/er/moby/icecast.audio' },
+
+  { id: 'er-daftpunk', name: 'Daft Punk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Daft Punk songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=daftpunk.com&sz=128', stream: 'https://streaming.exclusive.radio/er/daftpunk/icecast.audio' },
+
+  { id: 'er-kraftwerk', name: 'Kraftwerk Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kraftwerk songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/kraftwerk/icecast.audio' },
+
+  { id: 'er-jeanmicheljarre', name: 'Jean-Michel Jarre Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jean-Michel Jarre songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jeanmicheljarre.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jeanmicheljarre/icecast.audio' },
+
+  { id: 'er-petshopboys', name: 'Pet Shop Boys Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Pet Shop Boys songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=petshopboys.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/petshopboys/icecast.audio' },
+
+  { id: 'er-erasure', name: 'Erasure Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Erasure songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/erasure/icecast.audio' },
+
+  { id: 'er-eurythmics', name: 'Eurythmics Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Eurythmics songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/eurythmics/icecast.audio' },
+
+  { id: 'er-tearsforfears', name: 'Tears for Fears Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Tears for Fears songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=tearsforfears.com&sz=128', stream: 'https://streaming.exclusive.radio/er/tearsforfears/icecast.audio' },
+
+  { id: 'er-omd', name: 'Orchestral Manoeuvres in the Dark Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Orchestral Manoeuvres in the Dark songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=omd.uk.com&sz=128', stream: 'https://streaming.exclusive.radio/er/omd/icecast.audio' },
+
+  { id: 'er-duranduran', name: 'Duran Duran Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Duran Duran songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=duranduran.com&sz=128', stream: 'https://streaming.exclusive.radio/er/duranduran/icecast.audio' },
+
+  { id: 'er-prince', name: 'Prince Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Prince songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=prince.com&sz=128', stream: 'https://streaming.exclusive.radio/er/prince/icecast.audio' },
+
+  { id: 'er-kylie', name: 'Kylie Minogue Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kylie Minogue songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=kylie.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kylie/icecast.audio' },
+
+  { id: 'er-neilyoung', name: 'Neil Young Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Neil Young songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/neilyoung/icecast.audio' },
+
+  { id: 'er-cream', name: 'Cream Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Cream songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=cream-official.com&sz=128', stream: 'https://streaming.exclusive.radio/er/cream/icecast.audio' },
+
+  { id: 'er-deeppurple', name: 'Deep Purple Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Deep Purple songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=deeppurple.com&sz=128', stream: 'https://streaming.exclusive.radio/er/deeppurple/icecast.audio' },
+
+  { id: 'er-blacksabbath', name: 'Black Sabbath Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Black Sabbath songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=blacksabbath.com&sz=128', stream: 'https://streaming.exclusive.radio/er/blacksabbath/icecast.audio' },
+
+  { id: 'er-lynyrdskynyrd', name: 'Lynyrd Skynyrd Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lynyrd Skynyrd songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=lynyrdskynyrd.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lynyrdskynyrd/icecast.audio' },
+
+  { id: 'er-gratefuldead', name: 'Grateful Dead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Grateful Dead songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=dead.net&sz=128', stream: 'https://streaming.exclusive.radio/er/gratefuldead/icecast.audio' },
+
+  { id: 'er-supertramp', name: 'Supertramp Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Supertramp songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=supertramp.com&sz=128', stream: 'https://streaming.exclusive.radio/er/supertramp/icecast.audio' },
+
+  { id: 'er-toto', name: 'Toto Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Toto songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/toto/icecast.audio' },
+
+  { id: 'er-rush', name: 'Rush Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rush songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rush.com&sz=128', stream: 'https://streaming.exclusive.radio/er/rush/icecast.audio' },
+
+  { id: 'er-yes', name: 'Yes Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Yes songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=yesworld.com&sz=128', stream: 'https://streaming.exclusive.radio/er/yes/icecast.audio' },
+
+  { id: 'er-badcompany', name: 'Bad Company Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bad Company songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/badcompany/icecast.audio' },
+
+  { id: 'er-garymoore', name: 'Gary Moore Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Gary Moore songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/garymoore/icecast.audio' },
+
+  { id: 'er-statusquo', name: 'Status Quo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Status Quo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=statusquo.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/statusquo/icecast.audio' },
+
+  { id: 'er-davidbowie', name: 'David Bowie Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All David Bowie songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=davidbowie.com&sz=128', stream: 'https://streaming.exclusive.radio/er/davidbowie/icecast.audio' },
+
+  { id: 'er-velvetunderground', name: 'The Velvet Underground Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Velvet Underground songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=velvetunderground.com&sz=128', stream: 'https://streaming.exclusive.radio/er/velvetunderground/icecast.audio' },
+
+  { id: 'er-blondie', name: 'Blondie Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Blondie songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=blondie.net&sz=128', stream: 'https://streaming.exclusive.radio/er/blondie/icecast.audio' },
+
+  { id: 'er-talkingheads', name: 'Talking Heads Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Talking Heads songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=talkingheads.com&sz=128', stream: 'https://streaming.exclusive.radio/er/talkingheads/icecast.audio' },
+
+  { id: 'er-offspring', name: 'The Offspring Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Offspring songs nonstop', stream: 'https://stream.pcradio.ru/the_offspring-hi' },
+
+  { id: 'radio-disney-br', name: 'Rádio Disney 91.3 FM', region: 'Brazil', frequency: '91.3 FM · São Paulo', language: 'Portuguese', description: 'Disney music and kids’ entertainment from Brazil', logo: 'https://www.google.com/s2/favicons?domain=radio.disney.com.br&sz=128', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3' },
+
+  { id: 'radio-disney-ar', name: 'Radio Disney Argentina', region: 'Latin America', frequency: '94.3 FM · Buenos Aires', language: 'Spanish', description: 'Disney music and shows from Argentina', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac' },
+
+  { id: 'positively-motivation', name: 'Positively Motivation', region: 'Motivation & Mind', frequency: 'Digital', language: 'English', description: 'Positive thinking, motivation and wellbeing around the clock', logo: 'https://www.google.com/s2/favicons?domain=positivity.radio&sz=128', stream: 'https://streaming.positivity.radio/pr/motivation/icecast.audio' },
+
+  { id: 'nrj-sport-motivation', name: 'NRJ Sport Motivation', region: 'Motivation & Mind', frequency: 'Digital', language: 'French', description: 'Sport, mindset and motivation with NRJ', logo: 'https://www.google.com/s2/favicons?domain=nrj.fr&sz=128', stream: 'https://streaming.nrjaudio.fm/ousgxym4z85f' },
+
+  { id: 'good-morning-poker', name: 'Good Morning Poker', region: 'Poker & Games', frequency: 'Digital', language: 'English', description: 'Poker radio — tables, strategy and the poker lifestyle', stream: 'https://streamer.radio.co/s43556a89a/listen' },
+
+  { id: 'record-dream-pop', name: 'Radio Record Dream Pop', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Dream pop, shoegaze and psychedelic favourites', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/dreampop96.aacp' },
+
+  { id: 'record-00s', name: 'Radio Record 00s', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Y2K alt-pop, indie and electro hits', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/200096.aacp' },
+
+  { id: 'record-lofi', name: 'Radio Record Lo-Fi', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Chill lo-fi, beats and downtempo', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://radiorecord.hostingradio.ru/lofi96.aacp' },
+
+  { id: 'record-hq', name: 'Radio Record HQ', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Radio Record’s full mix — pop, rock and electronic', logo: 'https://www.google.com/s2/favicons?domain=radiorecord.com.br&sz=128', stream: 'https://air.unmixed.ru/record320' },
+
+  { id: 'psychedelicized', name: 'Psychedelicized Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Psychedelic rock, space rock and experimental grooves', stream: 'https://stream.psychedelicized.com/listen/psychedelicized/radio.mp3' },
+
+  { id: 'psychedelic-travel', name: 'Psychedelic Travel Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Psychedelic soundscapes for deep listening', stream: 'https://e20.yesstreaming.net:6148/stream' },
+
+  { id: 'psychedelic-secret', name: 'Psychedelic Secret Radio', region: 'Psych & Indie', frequency: 'Digital', language: 'International', description: 'Psychedelic beats and deep cuts', stream: 'https://solid48.streamupsolutions.com/proxy/bglsokon?mp=/=stream' },
+
+  { id: 'gorillaz-fm', name: 'Gorillaz FM', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Gorillaz FM — alternative, trip-hop and leftfield', stream: 'https://radio.dopebeat.xyz/GFM' },
+
+  { id: 'somafm-drone-zone', name: 'SomaFM Drone Zone', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Ambient and drone for deep listening', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/dronezone-128-mp3' },
+
+  { id: 'somafm-space-station', name: 'SomaFM Space Station', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Ambient space music for relaxation', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice2.somafm.com/spacestation-128-aac' },
+
+  { id: 'somafm-indie-pop', name: 'SomaFM Indie Pop Rocks', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Indie pop, twee and jangle-pop from the SomaFM network', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/indiepop-128-mp3' },
+
+  { id: 'somafm-underground-80s', name: 'SomaFM Underground 80s', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'Early 80s new wave, synth and post-punk', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice4.somafm.com/u80s-128-mp3' },
+
+  { id: 'somafm-left-coast-70s', name: 'SomaFM Left Coast 70s', region: 'Psych & Indie', frequency: 'Digital', language: 'English', description: 'West coast 70s AOR, yacht rock and smooth grooves', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/seventies-320-mp3' },
+
+  { id: 'somafm-secret-agent', name: 'SomaFM Secret Agent', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Spy-jazz, lounge and exotica soundtrack', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/secretagent-128-mp3' },
+
+  { id: 'somafm-fluid', name: 'SomaFM Fluid', region: 'Psych & Indie', frequency: 'Digital', language: 'Instrumental', description: 'Drown in liquid electronic beats', logo: 'https://www.google.com/s2/favicons?domain=somafm.com&sz=128', stream: 'https://ice6.somafm.com/fluid-128-mp3' },
+
+  { id: 'nv-gem-new-wave', name: 'GEM New Wave Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave, synth-pop and goth classics', stream: 'http://95.217.34.48:8928/stream' },
+
+  { id: 'nv-new-wave-radio', name: 'New Wave Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave and 80s alternative', stream: 'https://digitalaudiobroadcasting.net:1085/stream' },
+
+  { id: 'nv-teenage-kicks', name: 'Teenage Kicks Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'New wave, new romantic and post-punk', stream: 'https://onlineradiobox.com/json/fr/teenagekicks/play' },
+
+  { id: 'nv-radio-nova', name: 'Radio Nova', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'Paris eclectic — new wave, cold wave and modern French indie', stream: 'https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac' },
+
+  { id: 'nv-graffiti-radio', name: 'Graffiti Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'Paris new wave, post-punk and alternative', stream: 'https://diffusion.lafrap.fr/graffiti.mp3' },
+
+  { id: 'nv-fandango-es', name: 'Rádio Fandango 102.5 FM', region: 'Nouvelle Vague & Synth', frequency: '102.5 FM · Madrid', language: 'Spanish', description: 'Spanish new wave, synthpop and indie', stream: 'https://s01.transmissaodigital.com:7112/stream' },
+
+  { id: 'nv-radiox-90s', name: 'Radio X 90s', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: '90s alternative, new wave and dance', stream: 'http://media-ice.musicradio.com/RadioX90sMP3' },
+
+  { id: 'nv-mix-ochentas', name: 'Mix Ochentas', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'Spanish', description: 'New wave, glam and 80s synth', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR13_s01AAC.aac' },
+
+  { id: 'nv-classic-alt', name: 'Classic Alternative', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Classic alternative, new wave and new romantic', stream: 'https://streaming.live365.com/a73319_2' },
+
+  { id: 'nv-alt-vintage', name: 'Alt Vintage', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Vintage alternative and new wave', stream: 'https://streaming.live365.com/a89825' },
+
+  { id: 'nv-nightride', name: 'Nightride FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave, retrowave and outrun', stream: 'https://stream.nightride.fm/nightride.mp3' },
+
+  { id: 'nv-nightride-darksynth', name: 'Nightride FM Darksynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darksynth and cinematic 80s', stream: 'https://stream.nightride.fm/darksynth.mp3' },
+
+  { id: 'nv-nightride-spacesynth', name: 'Nightride FM Spacesynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Space synth and cosmic new wave', stream: 'https://stream.nightride.fm/spacesynth.mp3' },
+
+  { id: 'nv-nightride-chillsynth', name: 'Nightride FM Chillsynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Chillsynth for the small hours', stream: 'https://stream.nightride.fm/chillsynth.mp3' },
+
+  { id: 'nv-nightride-horrorsynth', name: 'Nightride FM Horrorsynth', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Horrorsynth and gothic electronica', stream: 'https://stream.nightride.fm/horrorsynth.mp3' },
+
+  { id: 'nv-nightride-ebsm', name: 'Nightride FM EBSM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electronic body music and 80s EBM', stream: 'https://stream.nightride.fm/ebsm.mp3' },
+
+  { id: 'nv-sdx-synth', name: 'SDX Synthetic Experience', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'EBM, synth and futurepop', stream: 'http://radio.dawnshadow.se:8000/stream' },
+
+  { id: 'nv-caprice-electroclash', name: 'Radio Caprice Electroclash', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electroclash, synthcore, tech pop and nouveau disco', stream: 'http://79.120.39.202:8000/electroclash' },
+
+  { id: 'nv-future-synthpop', name: 'Future SynthPop Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Future synthpop and dreamwave', stream: 'https://cast3.my-control-panel.com/proxy/victor14/stream' },
+
+  { id: 'nv-krac-postpunk', name: 'KracRadio Post-Punk', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk and cold wave', stream: 'https://stream.kracradio.com/listen/postpunk/radio.mp3' },
+
+  { id: 'nv-krac-ebm', name: 'KracRadio EBM Industrial', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'EBM and industrial', stream: 'https://stream.kracradio.com/listen/ebm_industrial/radio.mp3' },
+
+  { id: 'nv-silens-clamor', name: 'Silens Clamor', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'French', description: 'Cold wave, post-punk and minimal synth', stream: 'https://www.silensclamor.com/live' },
+
+  { id: 'nv-laut-postpunk', name: 'laut.fm Postpunk', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk, goth and new wave', stream: 'http://stream.laut.fm/postpunk' },
+
+  { id: 'nv-laut-ebm', name: 'laut.fm EBM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Electronic body music and industrial', stream: 'https://stream.laut.fm/ebm' },
+
+  { id: 'nv-dark-bites', name: 'Dark Bites', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave, goth and deathrock', stream: 'http://dark-bites.stream.laut.fm/dark-bites' },
+
+  { id: 'nv-htd-radio', name: 'HTD Radio — Hit the Dark', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Dark electronic and industrial', stream: 'https://htd-radio.stream.laut.fm/htd-radio' },
+
+  { id: 'nv-black-planet', name: 'Black Planet', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave and gothic', stream: 'http://stream.laut.fm/promofabrikamerica' },
+
+  { id: 'nv-radio-narcan', name: 'Radio Narcan', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Darkwave, cold wave and minimal synth', stream: 'https://stream.laut.fm/radionarcan' },
+
+  { id: 'nv-rockantenne-gothic', name: 'Rock Antenne Gothic', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Goth, darkwave and gothic rock', stream: 'https://s3-webradio.rockantenne.de/gothic' },
+
+  { id: 'nv-heavy-music-atm', name: 'Heavy Music Atmospheric', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Atmospheric dark music and post-punk', stream: 'http://stream.heavy-music.net:8176/stream' },
+
+  { id: 'nv-dark-hollow', name: 'Dark Hollow Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Gothic, darkwave and neoclassical', stream: 'https://ec3.yesstreaming.net:1970/stream' },
+
+  { id: 'nv-synthwave-city', name: 'Synthwave City FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave, retrowave and outrun', stream: 'https://synthwave-rex.radioca.st/stream' },
+
+  { id: 'nv-laut-synthwave', name: 'laut.fm Synthwave', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave and retrowave', stream: 'https://stream.laut.fm/synthwave' },
+
+  { id: 'nv-night-drive', name: 'Night Drive Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Synthwave and retrowave all night', stream: 'https://a5.asurahosting.com:7920/radio.mp3' },
+
+  { id: 'nv-luxury-lounge', name: 'Luxury Lounge Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Chillwave, retrowave and lounge synth', stream: 'http://188.40.109.114:8000/ices2' },
+
+  { id: 'nv-fluxfm', name: 'FluxFM', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Berlin', language: 'German', description: 'Berlin alternative, electronic and indie', stream: 'https://channels.fluxfm.de/FluxFM/stream.mp3' },
+
+  { id: 'nv-fluxfm-2000er', name: 'FluxFM 2000er', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Y2K pop, electro and alternative', stream: 'https://fluxmusic.api.radiosphere.io/channels/2000er/stream.aac?quality=10' },
+
+  { id: 'nv-fluxfm-chillout', name: 'FluxFM Electronic Chillout', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'German', description: 'Electronic chillout and downtempo', stream: 'https://fluxmusic.api.radiosphere.io/channels/electronic-chillout/stream.mp3?quality=10' },
+
+  { id: 'nv-resonance', name: 'Resonance 104.4 FM', region: 'Nouvelle Vague & Synth', frequency: '104.4 FM · London', language: 'English', description: 'Eclectic London mix — new wave, jazz and electronica', stream: 'https://stream.resonance.fm/resonance' },
+
+  { id: 'nv-resonance-extra', name: 'Resonance Extra', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: 'Resonance’s second channel — leftfield and experimental', stream: 'http://stream.resonance.fm:8000/resonance-extra' },
+
+  { id: 'nv-wfmu', name: 'WFMU 91.1 FM', region: 'Nouvelle Vague & Synth', frequency: '91.1 FM · New Jersey', language: 'English', description: 'Freeform eclectic — new wave, punk and everything else', stream: 'https://stream0.wfmu.org/freeform-extrahigh-primary.aac' },
+
+  { id: 'nv-fip-rock', name: 'FIP Rock', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'FIP’s rock channel — new wave, post-punk and garage', stream: 'http://icecast.radiofrance.fr/fiprock-hifi.aac' },
+
+  { id: 'nv-fip-cultes', name: 'FIP Cultes', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Paris', language: 'French', description: 'FIP’s cult channel — new wave, synth and odd gems', stream: 'http://radio-metadata.fr:8000/fipcultes' },
+
+  { id: 'nv-subcity', name: 'Subcity Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Alternative, electronic and new wave', stream: 'https://stream.subcity.org/listen' },
+
+  { id: 'nv-noods', name: 'Noods', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Eclectic electronic and leftfield', stream: 'https://noods-radio.radiocult.fm/stream' },
+
+  { id: 'nv-fm4-at', name: 'FM4', region: 'Nouvelle Vague & Synth', frequency: 'Digital · Vienna', language: 'German', description: 'ORF FM4 — alternative, electronic and indie', stream: 'https://orf-live.ors-shoutcast.at/fm4-q2a' },
+
+  { id: 'nv-radio-paradise', name: 'Radio Paradise', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'English', description: 'Eclectic rock — new wave, prog and modern classics', stream: 'https://stream.radioparadise.com/mp3-192' },
+
+  { id: 'nv-rinse-fm', name: 'Rinse FM', region: 'Nouvelle Vague & Synth', frequency: 'Digital · London', language: 'English', description: 'Leftfield electronic and new wave', stream: 'https://admin.stream.rinse.fm/proxy/rinse_uk/stream' },
+
+  { id: 'nv-dogmazic', name: 'Dogmazic Radio', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'International', description: 'Post-punk, goth and darkwave', stream: 'http://radio.dogmazic.net:8000/stream.mp3' },
+
+  { id: 'nv-somafm-doomed', name: 'SomaFM Doomed', region: 'Nouvelle Vague & Synth', frequency: 'Digital', language: 'Instrumental', description: 'Dark industrial and doom ambient', stream: 'https://ice2.somafm.com/doomed-256-mp3' },
+
+  { id: 'er-katebush', name: 'Kate Bush Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kate Bush songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=katebush.com&sz=128', stream: 'https://streaming.exclusive.radio/er/katebush/icecast.audio' },
+
+  { id: 'er-emersonlakepalmer', name: 'Emerson, Lake & Palmer Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Emerson, Lake & Palmer songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/emersonlakepalmer/icecast.audio' },
+
+  { id: 'er-vanhalen', name: 'Van Halen Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Van Halen songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/vanhalen/icecast.audio' },
+
+  { id: 'er-ironmaiden', name: 'Iron Maiden Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Iron Maiden songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ironmaiden.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ironmaiden/icecast.audio' },
+
+  { id: 'er-motorhead', name: 'Motörhead Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Motörhead songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/motorhead/icecast.audio' },
+
+  { id: 'er-motleycrue', name: 'Mötley Crüe Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Mötley Crüe songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/motleycrue/icecast.audio' },
+
+  { id: 'er-whitesnake', name: 'Whitesnake Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Whitesnake songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=whitesnake.com&sz=128', stream: 'https://streaming.exclusive.radio/er/whitesnake/icecast.audio' },
+
+  { id: 'er-scorpions', name: 'The Scorpions Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Scorpions songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/scorpions/icecast.audio' },
+
+  { id: 'er-heart', name: 'Heart Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Heart songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=rockheart.com&sz=128', stream: 'https://streaming.exclusive.radio/er/heart/icecast.audio' },
+
+  { id: 'er-csny', name: 'Crosby, Stills & Nash Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Crosby, Stills & Nash songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=crosbystillsnash.com&sz=128', stream: 'https://streaming.exclusive.radio/er/csny/icecast.audio' },
+
+  { id: 'er-slade', name: 'Slade Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Slade songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/slade/icecast.audio' },
+
+  { id: 'movie-soundtracks-radio', name: 'Movie Soundtracks Radio (Bond & Godfather)', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'James Bond themes, The Godfather score and blockbuster movie soundtracks', logo: 'https://www.google.com/s2/favicons?domain=1.fm&sz=128', stream: 'https://strm112.1.fm/moviesoundtracks_mobile_mp3' },
+
+  { id: 'hearme-movies', name: 'HearMe Movie Soundtracks Radio', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Movie soundtracks — Bond, Godfather and more', logo: 'https://www.google.com/s2/favicons?domain=hearme.fm&sz=128', stream: 'https://radio.hearme.fm:8074/stream' },
+
+  { id: 'magic-movie-hits', name: 'Magic FM Movie Hits', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Film hits and cinema soundtracks', logo: 'https://www.google.com/s2/favicons?domain=kissfm.ro&sz=128', stream: 'https://dc.digi.live.kissfm.ro/magic-movies' },
+
+  { id: 'klassik-movie', name: 'Klassik Radio Movie', region: 'Film & Soundtracks', frequency: 'Digital', language: 'Instrumental', description: 'Classical film scores and movie soundtracks', logo: 'https://www.google.com/s2/favicons?domain=klassikradio.de&sz=128', stream: 'https://live.streams.klassikradio.de/klassikradio-movie' },
+
+  { id: 'camp-radio', name: 'CAMP Radio (spoken word & poetry)', region: 'Spoken Word', frequency: 'Digital', language: 'French', description: 'Spoken-word poetry, rap and literature from the French arts scene', stream: 'https://listen.camp/campradio.ogg' },
+
+  { id: 'new-poetry-pops', name: 'New Poetry Pops', region: 'Spoken Word', frequency: 'Digital', language: 'Poetry', description: 'Poetry and spoken verse, song and beats', logo: 'https://www.google.com/s2/favicons?domain=vestaradio.com&sz=128', stream: 'https://stream10.vestaradio.com/New-Poetry-Pops' },
+
+  { id: 'indie-beat-spoken', name: 'The Indie Beat Radio — Spoken Word', region: 'Spoken Word', frequency: 'Digital', language: 'English', description: 'Spoken-word poetry, storytelling and verse', logo: 'https://www.google.com/s2/favicons?domain=theindiebeat.fm&sz=128', stream: 'https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_spoken/radio.mp3' },
+
+  { id: 'urbano-106', name: 'Urbano 106 (Latin urban & reggaeton)', region: 'Latin & Reggaeton', frequency: '105.9 FM · San José', language: 'Spanish', description: 'Reggaeton, Latin urban and hip-hop', logo: 'https://www.google.com/s2/favicons?domain=radioking.com&sz=128', stream: 'https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1' },
+
+  { id: 'tumbado-100', name: 'Tumbado al 100', region: 'Latin & Reggaeton', frequency: 'Digital', language: 'Spanish', description: 'Corridos, urbano and regional Mexican music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR46_S01AAC_SC' },
+
+  { id: 'er-jasonderulo', name: 'Jason Derulo Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Jason Derulo songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jasonderulo.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jasonderulo/icecast.audio' },
+
+  { id: 'er-enriqueiglesias', name: 'Enrique Iglesias Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Enrique Iglesias songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=enriqueiglesias.com&sz=128', stream: 'https://streaming.exclusive.radio/er/enriqueiglesias/icecast.audio' },
+
+  { id: 'er-badbunny', name: 'Bad Bunny Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bad Bunny songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/badbunny/icecast.audio' },
+
+  { id: 'er-jbalvin', name: 'J Balvin Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All J Balvin songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jbalvin.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jbalvin/icecast.audio' },
+
+  { id: 'er-karolg', name: 'Karol G Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Karol G songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/karolg/icecast.audio' },
+
+  { id: 'er-jamesblunt', name: 'James Blunt Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All James Blunt songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=jamesblunt.com&sz=128', stream: 'https://streaming.exclusive.radio/er/jamesblunt/icecast.audio' },
+
+  { id: 'er-georgeezra', name: 'George Ezra Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All George Ezra songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/georgeezra/icecast.audio' },
+
+  { id: 'er-lewiscapaldi', name: 'Lewis Capaldi Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lewis Capaldi songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=lewiscapaldi.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lewiscapaldi/icecast.audio' },
+
+  { id: 'er-sza', name: 'SZA Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All SZA songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/sza/icecast.audio' },
+
+  { id: 'er-thinlizzy', name: 'Thin Lizzy Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Thin Lizzy songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thinlizzy/icecast.audio' },
+
+  { id: 'er-simpleminds', name: 'Simple Minds Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Simple Minds songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=simpleminds.com&sz=128', stream: 'https://streaming.exclusive.radio/er/simpleminds/icecast.audio' },
+
+  { id: 'er-rorygallagher', name: 'Rory Gallagher Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rory Gallagher songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/rorygallagher/icecast.audio' },
+
+  { id: 'er-lennon', name: 'John Lennon Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All John Lennon songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=johnlennon.com&sz=128', stream: 'https://streaming.exclusive.radio/er/lennon/icecast.audio' },
+
+  { id: 'er-paul-mccartney', name: 'Paul McCartney Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paul McCartney songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=paulmccartney.com&sz=128', stream: 'https://streaming.exclusive.radio/er/paulmccartney/icecast.audio' },
+
+  { id: 'er-thewho', name: 'The Who Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Who songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thewho/icecast.audio' },
+
+  { id: 'er-thekinks', name: 'The Kinks Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Kinks songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/thekinks/icecast.audio' },
+
+  { id: 'er-smallfaces', name: 'Small Faces Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Small Faces songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=thesmallfaces.com&sz=128', stream: 'https://streaming.exclusive.radio/er/smallfaces/icecast.audio' },
+
+  { id: 'er-madness', name: 'Madness Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Madness songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=madness.co.uk&sz=128', stream: 'https://streaming.exclusive.radio/er/madness/icecast.audio' },
+
+  { id: 'er-paul-weller', name: 'Paul Weller Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Paul Weller songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=paulweller.com&sz=128', stream: 'https://streaming.exclusive.radio/er/paulweller/icecast.audio' },
+
+  { id: 'er-theyardbirds', name: 'The Yardbirds Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All The Yardbirds songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=theyardbirds.com&sz=128', stream: 'https://streaming.exclusive.radio/er/theyardbirds/icecast.audio' },
+
+  { id: 'starbox-northern-soul', name: 'StarBox Northern Soul', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'Northern soul from StarBox Radio (Uber Radio)', stream: 'https://drive.uber.radio/uber/starboxnorthernsoul/icecast.audio' },
+
+  { id: 'er-avrillavigne', name: 'Avril Lavigne Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Avril Lavigne songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=avrillavigne.com&sz=128', stream: 'https://streaming.exclusive.radio/er/avrillavigne/icecast.audio' },
+
+  { id: 'er-shaggy', name: 'Shaggy Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Shaggy songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/shaggy/icecast.audio' },
+
+  { id: 'er-bobmarley', name: 'Bob Marley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Bob Marley songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=bobmarley.com&sz=128', stream: 'https://streaming.exclusive.radio/er/bobmarley/icecast.audio' },
+
+  { id: 'er-ub40', name: 'UB40 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All UB40 songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/ub40/icecast.audio' },
+
+  { id: 'er-ziggy-marley', name: 'Ziggy Marley Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ziggy Marley songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ziggymarley.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ziggymarley/icecast.audio' },
+
+  { id: 'er-kelly-clarkson', name: 'Kelly Clarkson Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Kelly Clarkson songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=kellyclarkson.com&sz=128', stream: 'https://streaming.exclusive.radio/er/kellyclarkson/icecast.audio' },
+
+  { id: 'er-rita-ora', name: 'Rita Ora Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Rita Ora songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ritaora.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ritaora/icecast.audio' },
+
+  { id: 'er-meghan-trainor', name: 'Meghan Trainor Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Meghan Trainor songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=meghan-trainor.com&sz=128', stream: 'https://streaming.exclusive.radio/er/meghantrainor/icecast.audio' },
+
+  { id: 'er-charli-xcx', name: 'Charli XCX Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Charli XCX songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=charlixcx.com&sz=128', stream: 'https://streaming.exclusive.radio/er/charlixcx/icecast.audio' },
+
+  { id: 'er-lana-del-rey', name: 'Lana Del Rey Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Lana Del Rey songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/lanadelrey/icecast.audio' },
+
+  { id: 'er-britney', name: 'Britney Spears Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Britney Spears songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=britneyspears.com&sz=128', stream: 'https://streaming.exclusive.radio/er/britney/icecast.audio' },
+
+  { id: 'er-ramones', name: 'Ramones Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Ramones — punk rock eternals nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=ramones.com&sz=128', stream: 'https://streaming.exclusive.radio/er/ramones/icecast.audio' },
+
+  { id: 'rdmix-love-songs', name: 'RdMix Love Songs', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Nonstop love songs compilations', stream: 'https://maggie.torontocast.com:2020/stream/rdmixlovesongs' },
+
+  { id: 'heart181', name: '181.FM The Heart', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Love songs — the Heart of 181.FM', logo: 'https://www.google.com/s2/favicons?domain=181fm.com&sz=128', stream: 'https://listen.181fm.com/181-heart_128k.mp3' },
+
+  { id: 'lovetimes', name: 'LOVETIMES Romantic Hits', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Romantic music hits nonstop', stream: 'https://c15.radioboss.fm:8152/stream' },
+
+  { id: 'radiolove-live', name: 'Radio Love Live (New York)', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Love songs from New York', stream: 'https://streaming.radiostreamlive.com/radiolovelive_devices' },
+
+  { id: 'magicfm-love', name: 'Magic FM Love', region: 'Love Songs', frequency: 'Digital', language: 'Romanian', description: 'Romantic love songs (Kiss FM Romania)', logo: 'https://www.google.com/s2/favicons?domain=kissfm.ro&sz=128', stream: 'https://dc.digi.live.kissfm.ro/magiclove' },
+
+  { id: 'loveradio-es', name: 'LOVE RADIO España', region: 'Love Songs', frequency: 'Digital', language: 'Spanish', description: 'Spanish love songs and ballads', stream: 'https://loveradio.streamingmedia.it/espana' },
+
+  { id: 'slowlylove', name: 'Slowly Radio — Slow Love', region: 'Love Songs', frequency: 'Digital', language: 'English', description: 'Slow love songs for quiet moments', stream: 'https://listen.radioking.com/radio/421816/stream/475126' },
+
+  { id: 'slowrock90', name: 'Slow Rock 90', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malaysian slow rock 90s ballads', stream: 'https://stream.zeno.fm/hiut6cwfoneuv' },
+
+  { id: 'melody-fm-my', name: 'Melody FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malaysian pop hits', stream: 'https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8' },
+
+  { id: 'myfm', name: 'MY FM', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Chinese pop hits', stream: 'https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8' },
+
+  { id: 'mixfm-my', name: 'MIX FM', region: 'Malaysia', frequency: 'Digital', language: 'English', description: 'Adult pop hits with the morning crew', logo: 'https://www.google.com/s2/favicons?domain=mix.my&sz=128', stream: 'https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8' },
+
+  { id: 'eightfm', name: 'Eight FM', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Bilingual Chinese pop hits', logo: 'https://www.google.com/s2/favicons?domain=eight.audio&sz=128', stream: 'https://stream.rcs.revma.com/qp0xrd9mtd3vv' },
+
+  { id: 'goxuan', name: 'goXuan', region: 'Malaysia', frequency: 'Digital', language: 'Chinese', description: 'Chinese pop and youth entertainment', logo: 'https://www.google.com/s2/favicons?domain=goxuan.syok.my&sz=128', stream: 'https://n07a-eu.rcs.revma.com/xt9nhzsbv4uvv/7_1kpxic2j08fx102/playlist.m3u8' },
+
+  { id: 'raaga-my', name: 'Raaga', region: 'Malaysia', frequency: 'Digital', language: 'Tamil', description: 'Tamil hits and Indian favourites', logo: 'https://www.google.com/s2/favicons?domain=raaga.syok.my&sz=128', stream: 'https://n06.rcs.revma.com/1ut6qwtbv4uvv' },
+
+  { id: 'indiabeat-my', name: 'India Beat', region: 'Malaysia', frequency: 'Digital', language: 'Hindi', description: 'Bollywood and Indian hits', stream: 'https://stream.rcs.revma.com/hrcdg9ubv4uvv/hls.m3u8' },
+
+  { id: 'koolfm', name: 'Kool FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Malay pop hits (Media Prima)', logo: 'https://www.google.com/s2/favicons?domain=koolfm.audio&sz=128', stream: 'https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8' },
+
+  { id: 'cityplus-fm', name: 'CITYPlus FM', region: 'Malaysia', frequency: 'Digital', language: 'English', description: 'Business and lifestyle talk', stream: 'https://stream.rcs.revma.com/9ykdmcawe1bwv' },
+
+  { id: 'sabah-fm', name: 'Sabah FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Sabah — Malay and Kadazan hits', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac' },
+
+  { id: 'manisfm', name: 'Manis FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Kelantan Malay pop', stream: 'https://stream.rcs.revma.com/nzgauqq1v7zuv' },
+
+  { id: 'langkawi-fm', name: 'Langkawi FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Langkawi island radio', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FMAAC.aac' },
+
+  { id: 'sandakan-fm', name: 'Sandakan FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Sandakan', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC.aac' },
+
+  { id: 'waifm-iban', name: 'WAI FM (Iban)', region: 'Malaysia', frequency: 'Digital', language: 'Iban', description: 'Iban music from Sarawak (RTM)', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3' },
+
+  { id: 'ikimfm', name: 'IKIMfm', region: 'Malaysia', frequency: '91.5 FM · Kuala Lumpur', language: 'Malay', description: 'Islamic radio — dakwah, nasyid and talk', logo: 'https://www.google.com/s2/favicons?domain=ikimfm.my&sz=128', stream: 'https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8' },
+
+  { id: 'zayan-fm', name: 'Zayan', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Islamic contemporary radio (Astro)', logo: 'https://www.google.com/s2/favicons?domain=zayan.syok.my&sz=128', stream: 'https://n04.rcs.revma.com/7ww2a4tbv4uvv/4_vpzncxu6ffle02/playlist.m3u8' },
+
+  { id: 'radioannur', name: 'Radio Annur', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'Islamic radio from Johor', stream: 'https://listen.radioannurmainj.my/proxy/radioannur/stream' },
+
+  { id: 'asyik-fm', name: 'Asyik FM', region: 'Malaysia', frequency: 'Digital', language: 'Malay', description: 'RTM Malay cultural and Islamic songs', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC.aac' },
+
+  { id: 'sbfm-tembang', name: 'SB FM Tembang Kenangan', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian oldies and 90s pop kenangan', stream: 'https://stream.zeno.fm/d16n50mkzhhvv' },
+
+  { id: 'radiomusic-indo', name: 'Radio Music Indonesia', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian pop hits', stream: 'https://stream.zeno.fm/wvq442iwm6ztv' },
+
+  { id: 'mstream-indo', name: 'M-Stream Indo', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Indonesian pop streams', stream: 'https://stream.zeno.fm/iln4upodbvuuv' },
+
+  { id: 'suarasoneta', name: 'Suara Soneta', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Dangdut legend Rhoma Irama and Soneta', stream: 'https://a2.siar.us/listen/suarasoneta/radio.mp3' },
+
+  { id: 'radio-sholawat', name: 'Radio Sholawat', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian / Arabic', description: 'Sholawat and Islamic nasheed', stream: 'https://stream.zeno.fm/us5bsznu3rptv' },
+
+  { id: 'radio-rodja', name: 'Radio Rodja 756', region: 'Indonesia', frequency: 'Digital', language: 'Indonesian', description: 'Islamic dakwah radio (Rodja)', stream: 'https://radioislamindonesia.com/rodja.mp3' },
+
   { id: 'oletop-radio-fm', name: 'OLe Top Radio FM', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore online hits radio (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://c34.radioboss.fm:9044/stream' },
+
   { id: 'jia883', name: '88.3JIA', region: 'Singapore', frequency: 'Online', language: 'Chinese', description: 'Singapore Chinese pop and online hits (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC_SC' },
+
   { id: 'power98-love-songs', name: 'Power 98 Love Songs', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Love songs stream from Power 98 (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGSAAC.aac' },
+
   { id: 'radio-melody-bjorn', name: 'Radio Melody (Brother Bjorn)', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Melody and golden oldies with Brother Bjorn (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://ssl.geckohost.nz/proxy/bjorn?mp=/stream' },
+
   { id: 'fm973-blasts', name: '973FM: Blasts That Last', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Blasts from the past — golden oldies hits (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://c16.radioboss.fm:8115/stream' },
+
   { id: 'thitsarparami-radio', name: 'Thitsarparami Dhamma Radio', region: 'Singapore', frequency: 'Online', language: 'Burmese', description: 'Buddhist Dhamma talks and chanting (via RadioSGP)', logo: 'https://www.google.com/s2/favicons?domain=thitsarparami.org&sz=128', stream: 'https://radio.thitsarparami.org/listen/radio/radio.mp3' },
+
   { id: 'naga-fm-sg', name: 'Naga FM', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore online music radio (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://stream.radiopanel.cobrasoft.org/naga-fm/mp3' },
+
   { id: 'jia-kpop', name: '88.3JIA K-POP', region: 'Singapore', frequency: 'Online', language: 'Korean', description: 'K-pop channel from 88.3JIA (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://22243.live.streamtheworld.com/JIA_KPOP_S01.mp3' },
+
   { id: 'xradio-sg', name: 'XRadio', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore indie online radio (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://azura.xradio.zone/listen/xradio/radio.mp3' },
+
   { id: 'pozhil-fm', name: 'Pozhil FM', region: 'Singapore', frequency: 'Online', language: 'Tamil', description: 'Tamil online radio from Singapore (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://stream.zeno.fm/ssnf4ya44d0uv' },
+
   { id: 'mixx-music-sg', name: 'Mixx Music Radio', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore online music mix (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://sonic.mediacp.eu:8020/stream' },
+
   { id: 'indiego-sg', name: 'indiego', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore indie online radio (via RadioSGP)', logo: 'https://www.google.com/s2/favicons?domain=indiego.com&sz=128', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac' },
+
   { id: 'barakath-radio', name: 'Barakath Radio', region: 'Singapore', frequency: 'Online', language: 'Malay', description: 'Islamic radio from Singapore (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://stream.rcs.revma.com/cy0s94xf268uv' },
+
   { id: 'champion-fm-sg', name: 'Champion FM', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore online radio (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://hls.cloudrad.io/932980dd/stream.m3u8' },
+
   { id: 'nakshatra-radio', name: 'Nakshatra Radio', region: 'Singapore', frequency: 'Online', language: 'Tamil', description: 'Indian music radio from Singapore (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://14943.live.streamtheworld.com/NAKSHATRA_S01AAC_SC' },
+
   { id: 'radio-masti-sg', name: 'Radio Masti 24x7', region: 'Singapore', frequency: 'Online', language: 'Hindi', description: 'Indian hits radio from Singapore (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://d1xx1qndjrmnw2.cloudfront.net/radiosgmasti.m3u8' },
+
   { id: 'radio-chutney', name: 'Radio Chutney', region: 'Singapore', frequency: 'Online', language: 'Hindi / Tamil', description: 'Chutney, Bollywood and Indian hits (via RadioSGP)', logo: 'https://www.google.com/s2/favicons?domain=radiochutney.com&sz=128', stream: 'https://streamer.radio.co/sf30c61bda/listen' },
+
   { id: 'ys995-fm', name: 'YS 995 FM', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Singapore online music radio (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://stream.laut.fm/ys995fm' },
+
   { id: 'jia-cantopop', name: '88.3JIA CantoPop', region: 'Singapore', frequency: 'Online', language: 'Cantonese', description: 'Cantonese pop channel from 88.3JIA (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/HARRYS_S02.mp3' },
+
   { id: 'smoothjazz-sg', name: 'Smooth Jazz Singapore', region: 'Singapore', frequency: 'Online', language: 'English', description: 'Smooth jazz streams (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHJAZZ_S01_SC' },
+
   { id: 'bisme-islamic', name: 'Bisme Islamic Radio', region: 'Singapore', frequency: 'Online', language: 'Malay / Arabic', description: 'Islamic radio from Singapore (via RadioSGP)', site: 'https://radiosgp.com', stream: 'https://stream.rcs.revma.com/pcr8x50uty8uv' },
 ];
 

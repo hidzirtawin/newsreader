@@ -322,6 +322,21 @@ async function browserChecks() {
       assert.ok(artistOrder.length >= 200, `artist block has only ${artistOrder.length} stations`);
       const sorted = [...artistOrder].sort((a, b) => a.localeCompare(b));
       assert.ok(artistOrder.join('|') === sorted.join('|'), 'artist block is not alphabetical');
+      // EDM & DJ — festival radio and the DJs' own channels.
+      const edmRegion = await page.evaluate(() => {
+        const section = [...document.querySelectorAll('.listen-region')]
+          .find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'EDM & DJ Radio');
+        return section ? section.querySelectorAll('.station-card').length : 0;
+      });
+      assert.ok(edmRegion >= 20, `EDM & DJ shelf has only ${edmRegion} stations`);
+      for (const [id, query] of [['edm-tomorrowland', 'Tomorrowland'], ['edm-ncs', 'NCS Radio'], ['er-avicii', 'Avicii Radio'], ['dfm-tiesto', 'Tiësto Radio']]) {
+        await page.fill('[data-radio-search]', query);
+        await page.waitForTimeout(500);
+        const visible = await page.locator(`[data-station-id="${id}"]`).isVisible();
+        assert.ok(visible, `${query} is not findable`);
+      }
+      await page.fill('[data-radio-search]', '');
+      await page.waitForTimeout(300);
       const arianaIndex = artistOrder.findIndex((name) => /Ariana Grande/i.test(name));
       const katyIndex = artistOrder.findIndex((name) => /Katy Perry/i.test(name));
       assert.ok(arianaIndex >= 0 && katyIndex >= 0, 'pop artist channels missing from the artist block');
