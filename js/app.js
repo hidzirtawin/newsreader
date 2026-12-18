@@ -7690,6 +7690,11 @@ function renderRadioView() {
       const stations = RADIO_STATIONS.filter(
         (station) => station.region === region && !favoriteIds.has(station.id),
       );
+      // The artist block holds hundreds of channels, so it reads
+      // alphabetically — any name is a short scroll away.
+      if (region === ARTIST_REGION) {
+        stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
+      }
       return stations.length ? regionSection(region, stations) : '';
     }).join('')}
   </div>`;

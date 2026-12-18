@@ -303,6 +303,29 @@ async function browserChecks() {
       await page.fill('[data-radio-search]', '');
       await page.waitForTimeout(300);
       assert.ok(await page.locator('[data-station-id="kroq"]').isVisible(), 'clearing radio search did not restore stations');
+      // Pop artist channels — present, findable, and the artist block reads
+      // alphabetically so any name is a short scroll away.
+      for (const [id, query] of [['er-arianagrande', 'Ariana Grande'], ['er-katyperry', 'Katy Perry']]) {
+        await page.fill('[data-radio-search]', query);
+        await page.waitForTimeout(500);
+        const visible = await page.locator(`[data-station-id="${id}"]`).isVisible();
+        assert.ok(visible, `${query} radio is not findable`);
+      }
+      await page.fill('[data-radio-search]', '');
+      await page.waitForTimeout(300);
+      const artistOrder = await page.evaluate(() => {
+        const section = [...document.querySelectorAll('.listen-region')]
+          .find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'Artist Radio');
+        if (!section) return [];
+        return [...section.querySelectorAll('.station-name')].map((el) => el.textContent.trim());
+      });
+      assert.ok(artistOrder.length >= 200, `artist block has only ${artistOrder.length} stations`);
+      const sorted = [...artistOrder].sort((a, b) => a.localeCompare(b));
+      assert.ok(artistOrder.join('|') === sorted.join('|'), 'artist block is not alphabetical');
+      const arianaIndex = artistOrder.findIndex((name) => /Ariana Grande/i.test(name));
+      const katyIndex = artistOrder.findIndex((name) => /Katy Perry/i.test(name));
+      assert.ok(arianaIndex >= 0 && katyIndex >= 0, 'pop artist channels missing from the artist block');
+      assert.ok(arianaIndex < 12 && katyIndex < 120, `artist channels are buried (Ariana ${arianaIndex}, Katy ${katyIndex})`);
       await page.setViewportSize({ width: 390, height: 844 });
       await page.waitForTimeout(600);
       const iphoneFit = await page.evaluate(() => ({
@@ -852,7 +875,12 @@ async function browserChecks() {
       await card.click();
       await page.waitForSelector('#readerListenBtn', { timeout: 20_000 });
       await page.click('#readerListenBtn');
-      await page.waitForTimeout(20000);
+      // Speech synthesis can take a while to spin up under load, so wait for
+      // the audio to actually move rather than for a fixed slice of time.
+      await page.waitForFunction(() => {
+        const audio = document.getElementById('piperAudio');
+        return audio && !audio.paused && (audio.currentTime || 0) > 0.1;
+      }, null, { timeout: 60_000 }).catch(() => {});
       const state = await page.evaluate(() => {
         const audio = document.getElementById('piperAudio');
         const highlight = (typeof CSS !== 'undefined' && CSS.highlights)
