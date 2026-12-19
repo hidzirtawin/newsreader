@@ -2235,6 +2235,8 @@ export const RADIO_STATIONS = [
   { id: 'radio-klasik', name: 'Radio Klasik', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'Classic Malay music', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3' },
 
   { id: 'traxx-fm', name: 'Traxx FM', region: 'Malaysia', frequency: 'National', language: 'English', description: 'Music and entertainment', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FM.mp3' },
+  { id: 'muzik-fm', name: 'Muzik FM', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'RTM’s Malay music station', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MUZIKFM_SC' },
+  { id: 'mykampus-fm', name: 'MyKampus FM', region: 'Malaysia', frequency: 'National', language: 'Malay', description: 'RTM’s student and youth station', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KAMPUS_FMAAC_SC' },
 
   { id: 'ai-fm', name: 'Ai FM', region: 'Malaysia', frequency: 'National', language: 'Chinese', description: 'Chinese music, news and talk', stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FM.mp3' },
 
