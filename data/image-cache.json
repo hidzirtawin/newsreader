@@ -4148,8 +4148,8 @@
     "at": 1795915445657
   },
   "https://www.cbsnews.com/48-hours/episode-schedule/": {
-    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2022/09/22/23f1bcdf-10e4-46e5-914c-8b0bfca1a801/thumbnail/1200x630/029a84c9bdee7c9364620d11e3c20150/48hrs-thumbprint.jpg",
-    "at": 1796543478690
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2022/09/22/23f1bcdf-10e4-46e5-914c-8b0bfca1a801/thumbnail/1200x630/029a84c9bdee7c9364620d11e3c20150/48hrs-thumbprint.jpg",
+    "at": 1797702666395
   },
   "https://au.news.yahoo.com/bad-chaos-one-nation-function-201053128.html": {
     "imageUrl": "https://s.yimg.com/lo/mysterio/api/dfaabd6cfb59116f308613a5de579e85e7935bf2f9f658dac6da381832779cfd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnca_newswire_424%2F01ffb34228384d2a2d1521f4488a2aa5.jpg",
@@ -21410,5 +21410,217 @@
   "https://tass.com/world/2238309": {
     "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261219/1496827.jpg",
     "at": 1797687145629
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
+    "at": 1797702663389
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&quality=80",
+    "at": 1797702663395
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700813.jpg?resize=1620%2C1080&quality=80",
+    "at": 1797702663398
+  },
+  "https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/": {
+    "imageUrl": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650",
+    "at": 1797702663417
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80",
+    "at": 1797702663431
+  },
+  "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440",
+    "at": 1797702663462
+  },
+  "https://www.channelnewsasia.com/sport/aces-wilson-and-heats-adebayo-announce-engagement-and-pregnancy-6727336": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--TcJsZKKT--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T171731Z_2_LYNXMPEMBI0EO_RTROPTP_3_GAMING-GTA-VI-MIAMI-LAUNCH.JPG?itok=dOVpSB4K",
+    "at": 1797702663573
+  },
+  "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/2759b540-f84b-45d2-9b48-f128e7c5a99c/thumbnail/1200x630/4f9354b5b29a9452466b2f32b7a59d9b/ap26353068022257.jpg",
+    "at": 1797702666407
+  },
+  "https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/dd15c14d-5421-42d3-ab5e-b348713e8530/thumbnail/1200x630/341c92cfd4217f64d726081d12c7fda3/version04.jpg",
+    "at": 1797702666439
+  },
+  "https://www.cbsnews.com/video/mentalist-oz-pearlman-talks-new-special-magic-of-the-mind/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/01dbbeaa-81e0-4f74-b8e3-2ef5242ab9ac/thumbnail/1200x630/14d4c7e54b83b13d45844661b63d7290/cbsn-fusion-mentalist-oz-pearlman-talks-new-special-magic-of-the-mind-thumbnail.jpg",
+    "at": 1797702666441
+  },
+  "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-performs-its-snowing/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/92050d93-0f27-4bcb-9bea-0df96023e4ee/thumbnail/1200x630/62fcda37d78d624fc0d3f72760627bc4/cbs-saturday-morning-47-clean-backup-8-58-35-am-2026-12-19-sstetlvg.jpg",
+    "at": 1797702666469
+  },
+  "https://www.cbsnews.com/video/this-nyc-indian-restaurant-won-a-michelin-star-in-its-first-year/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/a12b38d3-3625-4959-9b69-414bd7d439d7/thumbnail/1200x630/0b46927a2bf6ae995f3bcbff543c3e89/cbsn-fusion-this-nyc-indian-restaurant-won-a-michelin-star-in-its-first-year-thumbnail.jpg",
+    "at": 1797702666473
+  },
+  "https://www.channelnewsasia.com/sport/chelsea-beat-brighton-maintain-unbeaten-wsl-run-6727276": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--HD6B_H0J--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T154209Z_1_LYNXMPEMBI0CX_RTROPTP_3_SOCCER-ENGLAND-BHA-CHE.JPG?itok=T-ln5jpH",
+    "at": 1797702666493
+  },
+  "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-have-your-merry-christmas-with-me/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/8ac6a0b7-a5bf-49ee-a8e1-87c89f2d657f/thumbnail/1200x630/a6a29eb56cb40d6ffd1ade9c52a8c8d6/cbs-saturday-morning-47-clean-backup-8-47-57-am-2026-12-19-ssnnqnvw.jpg",
+    "at": 1797702666494
+  },
+  "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-christmas-time-is-here/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/5e1da202-1897-411f-880c-03d2512c0d31/thumbnail/1200x630/9e57899ffdbdd7d1102476e97312930a/cbs-saturday-morning-47-clean-backup-8-46-46-am-2026-12-19-sshrryif.jpg",
+    "at": 1797702666509
+  },
+  "https://www.cbsnews.com/video/dunesday-weekend-could-break-box-office-records/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/d326da6b-3ced-4b7b-8c38-9fadb882ec73/thumbnail/1200x630/e65497642659d21206558c5187badf67/cbsn-fusion-dunesday-weekend-could-break-box-office-records-thumbnail.jpg",
+    "at": 1797702666528
+  },
+  "https://www.cbsnews.com/video/cbs-mornings-deals-121926/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/82620763-176f-42b9-8b2f-6f855e6754d3/thumbnail/1200x630/0787ff81004f846b39f56d6b9d9822c9/cbsn-fusion-cbs-mornings-deals-121926-thumbnail.jpg",
+    "at": 1797702666536
+  },
+  "https://www.cbsnews.com/video/another-wartime-christmas-in-ukraine/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/24c1e317-080e-4a3f-b7a7-980a2c70457b/thumbnail/1200x630/c046197bfede20e81c3dd5011b9bc1cc/cbsn-fusion-another-wartime-christmas-in-ukraine-thumbnail.jpg",
+    "at": 1797702666545
+  },
+  "https://www.cbsnews.com/video/teaching-kids-about-gratitude-in-a-season-of-gift-giving/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/a0f34386-27ef-4a00-a1af-46ea6d7453ed/thumbnail/1200x630/767d51a8c0ef708ae018acead531d69b/cbsn-fusion-teaching-kids-about-gratitude-in-a-season-of-gift-giving-thumbnail.jpg",
+    "at": 1797702666610
+  },
+  "https://www.dw.com/zh/%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BE%9D%E7%84%B6%E7%B4%A7%E7%BB%B7-%E4%BA%9A%E6%B4%B2%E9%82%BB%E5%9B%BD%E5%BF%A7%E5%BF%83%E5%BF%A1%E5%BF%A1/a-80266531?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/59244760_6.jpg",
+    "at": 1797702666709
+  },
+  "https://www.channelnewsasia.com/sport/haaland-helps-man-city-down-hull-newcastle-thrash-10-man-brentford-6727221": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--lbQLNfEq--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T143803Z_1_LYNXMPEMBI0BX_RTROPTP_3_SOCCER-ENGLAND-BRE-NEW.JPG?itok=5x0kz_KD",
+    "at": 1797702666819
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869777": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P01-261220-324.jpg",
+    "at": 1797702666826
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869785": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P02-261220-009.jpg",
+    "at": 1797702666830
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869786": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P02-261220-008.jpg",
+    "at": 1797702666834
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869787": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/p03-261220-aa3.jpg",
+    "at": 1797702666837
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/p02-261220-n316.jpg",
+    "at": 1797702666872
+  },
+  "https://www.dw.com/zh/%E6%B6%89%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E6%88%8F%E6%9C%8D%E4%BA%89%E8%AE%AE%20%E3%80%8A%E6%B2%99%E4%B8%983%E3%80%8B%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%98%A0%E5%8F%96%E6%B6%88/a-80266270?maca=chi-rss-chi-all-1127-rdf": {
+    "imageUrl": "https://static.dw.com/image/80266325_6.jpg",
+    "at": 1797702666981
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869782": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P02-261220-AA1.jpg",
+    "at": 1797702667020
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869788": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P03-261220-007.jpg",
+    "at": 1797702667044
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869789": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/p03-261220-aa2.jpg",
+    "at": 1797702667073
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869790": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/p03-261220-aa1.jpg",
+    "at": 1797702667189
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869773": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/p01-261220-new1.jpg",
+    "at": 1797702667192
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869792": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P03-261220-604.jpg",
+    "at": 1797702667241
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869775": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P01-261220-004.jpg",
+    "at": 1797702667245
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869776": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P01-261220-314.jpg",
+    "at": 1797702667249
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869794": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P01-261220-601.jpg",
+    "at": 1797702667274
+  },
+  "https://www.jpost.com/opinion/article-918546": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750905",
+    "at": 1797702667343
+  },
+  "https://www.jpost.com/diaspora/antisemitism/article-918693": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751484",
+    "at": 1797702667348
+  },
+  "https://www.jpost.com/israel-news/article-918695": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751076",
+    "at": 1797702667387
+  },
+  "https://www.jpost.com/israel-news/article-918694": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751362",
+    "at": 1797702667393
+  },
+  "https://www.livemint.com/news/india/who-is-justice-bv-nagarathna-set-to-become-indias-first-woman-chief-justice-in-2027-11797693099969.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/19/600x338/BV_Nagarathna_1797698772974_lkSw_1797698777017_quNQ_27382758-cd09-4084-8acd-4343fafa0ba8_dhLd.jpg",
+    "at": 1797702667448
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869784": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P02-261220-005.jpg",
+    "at": 1797702667458
+  },
+  "https://www.livemint.com/news/trends/bigg-boss-20-grand-finale-qazi-touqeer-vs-scout-op-who-has-edge-in-winner-race-check-winner-runner-up-money-prize-11797697218866.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/19/600x338/Untitled_design_-_2026-12-19T220035.847_1797697844739_ldde_1797697850878_V4S4_bae8dae0-6b4e-40f6-bd60-36b71117ee92_TpEL.png",
+    "at": 1797702667475
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869791": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P03-261220-006.jpg",
+    "at": 1797702667636
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869793": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P03-261220-325.jpg",
+    "at": 1797702667792
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/20/P01-261220-315.jpg",
+    "at": 1797702667981
+  },
+  "https://www.globaltimes.cn/page/202612/1376537.shtml": {
+    "imageUrl": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-19/8aa98733-abd5-4d9a-a1a5-3551fd83b04c.jpeg",
+    "at": 1797702668136
+  },
+  "https://tass.com/world/2238339": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261219/1496831.jpg",
+    "at": 1797702669023
+  },
+  "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108574638-1797607308310-gettyimages-2203575344-rjtls033d.jpeg?v=1797607410&w=1920&h=1080",
+    "at": 1797702669952
+  },
+  "https://tass.com/world/2238337": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261219/1496835.jpg",
+    "at": 1797702669960
+  },
+  "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108572610-1797458246957-Gen_Z_30_v2.png?v=1797458392&w=1920&h=1080",
+    "at": 1797702670016
+  },
+  "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569277-1797006835670-gettyimages-2277874313-capitol-blue-skies-03.jpeg?v=1797007033&w=1920&h=1080",
+    "at": 1797702670046
+  },
+  "https://www.mmafighting.com/pfl/526705/taylor-lapilus-promises-big-show-against-boring-wrestling-style-in-pfl-lyon-title-fight": {
+    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/PFL_20260523_JP2_7592.jpg?quality=90&strip=all&crop=4.4%2C11.407160403112%2C86.4%2C67.854463367351&w=1200",
+    "at": 1797702670157
   }
 }
