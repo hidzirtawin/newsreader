@@ -340,7 +340,6 @@ const els = {
   driveFwdBtn: $('#driveFwdBtn'),
   driveRateBtn: $('#driveRateBtn'),
   driveVoiceBtn: $('#driveVoiceBtn'),
-  driveVoiceLabel: $('#driveVoiceLabel'),
   driveTitle: $('#driveTitle'),
   driveSub: $('#driveSub'),
   driveTrack: $('#driveTrack'),
@@ -11151,7 +11150,7 @@ globalThis.tawinVoice = { run: runVoiceCommand, find: findStationByName, support
 function setVoiceListening(on, label) {
   voiceListening = on;
   els.driveVoiceBtn.classList.toggle('listening', on);
-  els.driveVoiceLabel.textContent = label || (on ? 'Listening…' : 'Say a command');
+  els.driveVoiceBtn.setAttribute('aria-label', label || (on ? 'Listening…' : 'Voice command'));
   els.dockVoiceBtn.classList.toggle('listening', on);
 }
 
