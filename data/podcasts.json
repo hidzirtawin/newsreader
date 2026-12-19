@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:31:34.772Z",
+  "updatedAt": "2026-12-19T12:36:07.835Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -458,6 +458,18 @@
       "description": "The biggest stories of the day, explained by the journalists reporting them.",
       "episodes": [
         {
+          "id": "art-60b0211f1dc7",
+          "showId": "the-daily",
+          "showName": "The Daily",
+          "title": "Andrew Garfield Feels It All. Including in This Interview.",
+          "description": "The actor, who plays Sam Altman in his latest movie, is flooded with gratitude, disgusted and overwhelmed. Thoughts? Email us at theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscr",
+          "pubDate": "2026-12-19T11:00:00.000Z",
+          "duration": 2783,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bf54f59a-d80f-465a-88ca-474a8dd1e040/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bf54f59a-d80f-465a-88ca-474a8dd1e040&feed=Sl5CSM3S",
+          "imageUrl": "https://image.simplecastcdn.com/images/082bdd7f-2cfd-41ac-b245-e50a79e0e871/535fbada-6052-4f38-8236-3f4d4238c9bc/3000x3000/19theinterview_applespotify.jpg?aid=rss_feed",
+          "link": "https://www.nytimes.com/the-daily"
+        },
+        {
           "id": "art-dcebc233b08f",
           "showId": "the-daily",
           "showName": "The Daily",
@@ -875,18 +887,6 @@
           "duration": 2601,
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9180f736-fc34-4d0a-9e91-2c950688d797/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9180f736-fc34-4d0a-9e91-2c950688d797&feed=Sl5CSM3S",
           "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/118124e3-c6d3-44b5-8cf2-b8c4e10b4956/3000x3000/03thedaily_30songwriters_spotifyapple.jpg?aid=rss_feed",
-          "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "art-5480bd345a9d",
-          "showId": "the-daily",
-          "showName": "The Daily",
-          "title": "Daniel Radcliffe, Mariska Hargitay and the Happiest List on Earth",
-          "description": "With war, political wrangling and price hikes jockeying for headlines, it’s a rare thing to sit for an hour with a large group of strangers and focus on the small pleasures in life. But that’s what the show “Every Brilliant Thing” is all about. Since 2013, Duncan Macmillan’s audience-participation-heavy play has been performed in dozens of languages in hundreds of locations across the globe. It revolves around a cent",
-          "pubDate": "2026-04-26T10:00:00.000Z",
-          "duration": 2468,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6fbefa58-4114-4059-945d-6efa75f94257/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=6fbefa58-4114-4059-945d-6efa75f94257&feed=Sl5CSM3S",
-          "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/b65754e0-8176-43d3-9a32-bea180383bf7/3000x3000/everybrilliantthing73000x3000.jpg?aid=rss_feed",
           "link": "https://www.nytimes.com/the-daily"
         }
       ]
@@ -1348,6 +1348,18 @@
       "description": "The top business and markets stories in a short daily briefing.",
       "episodes": [
         {
+          "id": "art-8142958e8133",
+          "showId": "wsj-whats-news",
+          "showName": "WSJ What's News",
+          "title": "The Movies Actually Worth Your Time This 2026 Holiday Season",
+          "description": "Between awards heavyweights and the \"Dunesday\" madness, your holiday watch list is filling up fast. Host Melony Roy is joined by WSJ film and culture reporter Esther Zuckerman and associate editor Brian P. Kelly to cut through the noise and break down the movies actually worth your time this season. To watch the video version of this episode, visit our WSJ Podcasts YouTube channel or the video page of WSJ.com Further",
+          "pubDate": "2026-12-19T11:00:00.000Z",
+          "duration": 1263,
+          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/66e5bf80-cdae-461a-a42d-22fb2d71db42/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=66e5bf80-cdae-461a-a42d-22fb2d71db42&feed=BA5QWI2p",
+          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
           "id": "art-6039627ac231",
           "showId": "wsj-whats-news",
           "showName": "WSJ What's News",
@@ -1764,18 +1776,6 @@
           "pubDate": "2026-11-30T11:16:00.000Z",
           "duration": 829,
           "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/4da0d017-0e79-4b8f-8753-7dff10019081/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=4da0d017-0e79-4b8f-8753-7dff10019081&feed=BA5QWI2p",
-          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
-          "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "art-57a82bd4e53e",
-          "showId": "wsj-whats-news",
-          "showName": "WSJ What's News",
-          "title": "The Growing Cost of Caring for America’s Aging Population",
-          "description": "P.M. Edition for Nov. 25. The price of caring for older Americans is upending household budgets and adult children’s personal lives, as U.S. economy reporter Jeanne Whalen explains. Plus, trade reporter Gavin Bade walks us through the Trump administration’s new tariff plan . And the U.S. Army detonated nearly 10,000 pounds of toxic lead explosives at an ammunition plant in Iowa after days of controversy over how best",
-          "pubDate": "2026-11-25T22:06:00.000Z",
-          "duration": 870,
-          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/c85933b6-5947-49ba-974f-4f7cf7eda04e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=c85933b6-5947-49ba-974f-4f7cf7eda04e&feed=BA5QWI2p",
           "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
           "link": "https://www.wsj.com/podcasts/whats-news"
         }
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-cb626d8b3739",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "The Happy Pod: The gingerbread man that ran away",
+          "description": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are taking part in a co",
+          "pubDate": "2026-12-19T12:00:00.000Z",
+          "duration": 1589,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pv1f18.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0pv1dyr"
+        },
+        {
           "id": "art-7a7c16b7de71",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqyvdg.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pqyvrf.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0pqyvr1"
-        },
-        {
-          "id": "art-9b3d16505aed",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "North Korea leader on historic visit to China",
-          "description": "The North Korean leader Kim Jong Un is in Beijing for talks with President Xi Jinping - his first state visit to China since coming to power 15 years ago. Beijing is trying to strengthen its influence on North Korea at a time when the country has been drawing closer to Russia. For his part, Mr Kim is hoping to boost his own international standing, and make his country less isolated on the world stage. Also: The lower",
-          "pubDate": "2026-12-01T16:53:00.000Z",
-          "duration": 1940,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pqvpc9.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0pqvp84"
         }
       ]
     },
@@ -4908,6 +4908,18 @@
       "description": "Singapore and world headlines from The Straits Times newsroom.",
       "episodes": [
         {
+          "id": "art-4c6738d00de9",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 2:05pm NEWS HEADLINES",
+          "description": "2026-12-19 14:05 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-19T06:21:12.000Z",
+          "duration": 203,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/62df8e70-cf52-4f0b-a722-b52500689212/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-2-05pm-news-headlines"
+        },
+        {
           "id": "art-dfccdfc5bf00",
           "showId": "straits-times-headlines",
           "showName": "ST News Headlines",
@@ -5326,18 +5338,6 @@
           "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/f55875c4-8c2f-48ce-ab33-b5230058f39b/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
           "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
           "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-1-01pm-news-headlines-3"
-        },
-        {
-          "id": "art-6838fd47b17b",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 12:31pm NEWS HEADLINES",
-          "description": "2026-12-17 12:31 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-17T04:54:18.000Z",
-          "duration": 197,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/bef9f9a0-9830-49d6-9ab0-b5230050b7f6/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-12-31pm-news-headlines-2"
         }
       ]
     },
@@ -17368,6 +17368,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the greek-speaking community.",
       "episodes": [
         {
+          "id": "art-67ef06214019",
+          "showId": "sbs-greek",
+          "showName": "SBS Greek",
+          "title": "Δελτίο Ειδήσεων Σάββατο 19 Δεκεμβρίου 2026",
+          "description": "Ειδήσεις στα Ελληνικά από την Αυστραλία και όλο τον κόσμο. #sbsaudiopodcast",
+          "pubDate": "2026-12-19T07:07:00.000Z",
+          "duration": 560,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261219180805_882760-greek-bf973f77-66e3-427e-a7bf-a8b6f97d35ec.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-8c7e-d035-a5e3-8c7fa7370000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261219180807_867911-sbs-podcasts-sbsgreek-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/news-bulletin-saturday-december-19-2026/3xbk1bm1d"
+        },
+        {
           "id": "art-abd665f9bd8a",
           "showId": "sbs-greek",
           "showName": "SBS Greek",
@@ -17786,18 +17798,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261211184119_491056-greek-d576c146-358c-4f5f-bbc6-8a75bb9a6191.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-6404-db30-a9b7-64c705040000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261211184122_167883-sbs-podcasts-sbsgreek-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/everything-you-need-to-know-about-australias-cyberattack-wave/2i7fmd4ox"
-        },
-        {
-          "id": "art-2d2484487a4f",
-          "showId": "sbs-greek",
-          "showName": "SBS Greek",
-          "title": "Food for thought network: εικοσιπέντε χρόνια προσφοράς στην Ελληνίδα της Αυστραλίας",
-          "description": "Ένα τέταρτο του αιώνα συμπλήρωσε φέτος το Δίκτυο Πνευματικής Τροφής (Food for Thought Network), που εδρεύει στη Μελβούρνη. Τα τελευταία χρόνια το Δίκτυο έχει επεκταθεί σε παγκόσμιο επίπεδο προσελκύοντας Ελληνίδες της διασποράς από κάθε γωνιά της γης. #sbsaudiopodcast",
-          "pubDate": "2026-12-11T07:29:00.000Z",
-          "duration": 1150,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261211182940_116155-greek-cf9fddfb-fe61-4d51-8eaa-5f15999a488a.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-63cc-db30-a9b7-67cf928f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261211204137_288488-sbs-podcasts-sbsgreek-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/food-for-thought-25-years-of-service-to-greek-women-of-australia/6rf8j43a0"
         }
       ]
     },
@@ -19148,6 +19148,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
         {
+          "id": "art-8c3f198eefed",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Top News: Shoppers warned to buy only what they need as cyberattacks threaten supply chains",
+          "description": "Listen to the Top News of 19/12/2026 in Hindi.",
+          "pubDate": "2026-12-19T06:05:00.000Z",
+          "duration": 243,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261219170614_079905-hindi-bf33c542-5eaf-4785-98a3-cfe0ab0cfdbc.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-8cd0-d5ed-a3bf-ccf6e5860000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261219170616_179788-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-shoppers-warned-to-buy-only-what-they-need-as-cyberattacks-threaten-supply-chains/5z1ivjnlw"
+        },
+        {
           "id": "art-2e2e55904bda",
           "showId": "sbs-hindi",
           "showName": "SBS Hindi",
@@ -19566,18 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261210170126_186313-hindi-bollywood-time-121226-without-song.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-5dec-de8e-a3ea-5dfe7f7d0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261210170347_736142-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/sbs-bollywood-time-film-ramayana-may-hit-chinese-theatres-in-january-2027/0o52b5tsb"
-        },
-        {
-          "id": "art-796edb8b2001",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "Top News: Growing cyber crisis to be investigated",
-          "description": "Listen to the top news of 10/12/26 in Hindi #sbsaudiopodcast",
-          "pubDate": "2026-12-10T02:53:00.000Z",
-          "duration": 228,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261210135410_424423-hindi-4ce27ab5-67cd-44b4-b66a-baac4b162ff1.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-5dd9-d66b-a7fe-7ff9e90b0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261210165250_397486-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-growing-cyber-crisis-to-be-investigated/b5ljlyof7"
         }
       ]
     },
@@ -20038,6 +20038,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the italian-speaking community.",
       "episodes": [
         {
+          "id": "art-7cd2695724a3",
+          "showId": "sbs-italian",
+          "showName": "SBS Italian",
+          "title": "La musica è guarigione, parola di Rosita Brucoli",
+          "description": "È uscito il 27 novembre 2026 “Fiori Distrutti”, il nuovo singolo con cui la cantautrice pugliese torna sulle scene dopo l’album “Siamo Stati Guai”: \"In questa canzone m’immagino di avere il potere di guarire le persone\". #sbsaudiopodcast",
+          "pubDate": "2026-12-19T07:27:00.000Z",
+          "duration": 784,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-italian/20261219182818_612806-italian-4bd94c65-5152-4fd0-a406-81b965b696f9.mp3?awCollectionId=sbs-italian&awGenre=NEWS&awEpisodeId=000001a2-862f-d8c8-adb3-be3f672a0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-italian/20261219182821_318369-sbs-podcasts-sbsitalian-3000x3000px.png",
+          "link": "https://www.sbs.com.au/language/italian/it/podcast-episode/la-musica-e-guarigione-parola-di-rosita-brucoli/ldy5gc5yw"
+        },
+        {
           "id": "art-2cfadc3990e4",
           "showId": "sbs-italian",
           "showName": "SBS Italian",
@@ -20456,18 +20468,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-italian/20261213120022_183360-italian-cf3dcfaf-003c-4eab-903e-38a2d0796b87.mp3?awCollectionId=sbs-italian&awGenre=NEWS&awEpisodeId=000001a2-530c-d728-aba6-d3af3f140000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-italian/20261213120024_498987-sbs-podcasts-sbsitalian-3000x3000px.png",
           "link": "https://www.sbs.com.au/language/italian/it/podcast-episode/redfern-simbolo-di-attivismo-e-autodeterminazione-per-gli-aborigeni/jxlmepy8v"
-        },
-        {
-          "id": "art-d716b395b700",
-          "showId": "sbs-italian",
-          "showName": "SBS Italian",
-          "title": "Rocco Granata: \"Mentre suonavo a Bruxelles, vidi un poster delle sigarette Marina\"",
-          "description": "Dall’emigrazione della sua famiglia dalla Calabria al Belgio, alla nascita di una delle canzoni italiane più celebri al mondo: Rocco Granata ripercorre la sua storia personale e artistica, raccontando anche l'ispirazione dietro il successo internazionale della canzone Marina. #sbsaudiopodcast",
-          "pubDate": "2026-12-13T00:06:00.000Z",
-          "duration": 726,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-italian/20261213110646_185062-italian-61d4a1be-0d52-4c06-8818-12ba071b86da.mp3?awCollectionId=sbs-italian&awGenre=NEWS&awEpisodeId=000001a2-5dae-d565-a1be-ffae90430000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-italian/20261213122831_626655-sbs-podcasts-sbsitalian-3000x3000px.png",
-          "link": "https://www.sbs.com.au/language/italian/it/podcast-episode/rocco-granata-mentre-improvvisavo-con-la-fisarmonica-a-bruxelles-vidi-un-poster-delle-sigarette-marina/hcx1pdmbe"
         }
       ]
     },
@@ -20482,6 +20482,18 @@
       "site": "https://www.sbs.com.au/language/japanese/ja/podcast/sbs-japanese",
       "description": "Independent SBS Audio news and stories from Australia and the japanese-speaking community.",
       "episodes": [
+        {
+          "id": "art-534363af5f43",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "The Slingers（MF 637） - ザ・スリンガーズ（MF 637）",
+          "description": "Australian band The Slingers have released their latest single, “Before the Fall.” Known for their sound influenced by country, blues and classic rock, along with their distinctive vocals, the band continues to make its mark. Naomune Anzai, who produced the new single, shares insights into the creative process. - オーストラリアのバンド「The Slingers」が、最新シングル「Before the Fall」をリリースしました。カントリーやブルース、クラシックロックの影響を受けたサウンドと、メンバーの歌声が魅力のバン",
+          "pubDate": "2026-12-19T06:00:00.000Z",
+          "duration": 297,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261219170111_794963-japanese-245febee-c0c6-4c36-a4fc-004c81ecb8ee.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-8286-d839-abff-9a86d11c0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261219170113_810260-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/the-slingersmf-637/9i7hsa5ft"
+        },
         {
           "id": "art-d9673bb1bbd8",
           "showId": "sbs-japanese",
@@ -20901,18 +20913,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-japanese/20261209143027_205160-japanese-6134f37c-9290-400b-8ea1-48bed1e1996b.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-500d-d009-a7fa-7a1f80db0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-japanese/20261209143032_046548-japanese-1.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/e3l2cphle"
-        },
-        {
-          "id": "art-968f0f9a0f7d",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "What creators carry: Hirokazu Koreeda on his film 'Look Back' - クリエイターが背負う業と覚悟を撮る、映画「ルックバック」是枝裕和監督",
-          "description": "Look Back, directed by Hirokazu Koreeda, was the opening film of the 30th Japanese Film Festival in Australia. The film began its theatrical release across Australia on 3 December. We spoke with Kore-eda about the film, the themes that interest him as a filmmaker, and the kinds of stories he hopes to explore in future projects. - オーストラリアの第30回日本映画祭でオープニング作品として披露された是枝裕和監督の映画「ルックバック」。12月３日から、オーストラリア各地で上映が始まりました。作品についてや、",
-          "pubDate": "2026-12-08T08:00:00.000Z",
-          "duration": 739,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261208190014_594318-japanese-f452f40f-01af-42df-b1fa-9fef4c1a6ca3.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-53e5-dc9d-abfa-57e503340000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261208203852_693736-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/what-creators-carry-hirokazu-koreeda-on-his-film-look-back/td2id0qtt"
         }
       ]
     },
@@ -25378,6 +25378,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-32011d85f934",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "Summer English: Everyday moments | Verbs about eating - 【SBS学英语】夏日特别系列之日常时刻 | 描述吃的动词",
+          "description": "Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 通过本期播客，练习使用和“吃”相关的动词，了解 slurp、crunch、munch、chew、lick、nibble、swallow、burp、gulp 等词的含义。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - Keep practising the phrases from this episode and test what yo",
+          "pubDate": "2026-12-19T07:00:00.000Z",
+          "duration": 465,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-xue-ying-yu/20261219180119_191374-mandarin-d3e55f49-5bad-4233-90e1-cbc0d6137725.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-7e34-d5ed-a3bf-fe76e7ec0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-xue-ying-yu/20261219180121_559934-learn-english-in-mandarin-3000-x-3000.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/summer-english-everyday-moments-verbs-about-eating/yme9r0r9s"
+        },
+        {
           "id": "art-0df1f640172f",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25796,18 +25808,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/mandarin-news-flash/20261215163147_718823-mandarin-15122026-newsflash.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-782c-d8c8-adb3-fc3dc1b60000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/mandarin-news-flash/20261215163150_083627-sbs-podcasts-mandarin-news-flash-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sbs-news-flash-in-mandarin-australia-capital-cities-50c-heat-climate-warning/p9dvj3efd"
-        },
-        {
-          "id": "art-dcc6143b6cbe",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "AI影响澳洲就业市场：哪些职业面临冲击？哪些岗位有望受益？",
-          "description": "一份新的就业预测报告指出，在澳大利亚的就业市场，人工智能（AI）将对各种行业和职业带来不同影响。一些职业受到人工智能的冲击较大，而另一些职业则有望借助人工智能提升工作效率，迎来更多发展机会。（点击播客，收听详情） #sbsaudiopodcast #sbsmandarin #mandarin",
-          "pubDate": "2026-12-15T04:25:00.000Z",
-          "duration": 326,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261215152604_229745-mandarin-fcf13669-1442-40c9-bee6-7d61cfcace58.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-77e2-d73b-abea-f7eef43f0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261215152935_286013-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/the-jobs-likely-to-take-a-hit-from-ai-and-those-that-will-benefit/cw8ht4j2z"
         }
       ]
     },
@@ -26268,6 +26268,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the nepali-speaking community.",
       "episodes": [
         {
+          "id": "art-aac03f35373b",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "Adelaide enjoys sunshine while Cairns sees showers: Sunday, 20 December - घमाइलो एडिलेड, केर्न्समा झरिमय दिन: आइतवार २० डिसेम्बरको मौसम",
+          "description": "Weather update for major cities across Australia in Nepali. This update features tomorrow’s forecast for the following cities: Broome, Perth, Adelaide, Melbourne, Hobart, Albury-Wodonga, Canberra, Wollongong, Sydney, Newcastle, Brisbane, Townsville, Cairns, Darwin and Alice Springs. - अस्ट्रेलियाका १५ मुख्य शहरहरूमा भोलि मौसम कस्तो होला? यस अपडेटमा निम्न स्थानको मौसमी पूर्वानुमान समावेश छ: ब्रूम, पर्थ, एडिलेड, मेलबर्",
+          "pubDate": "2026-12-19T06:15:00.000Z",
+          "duration": 129,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261219171519_813601-nepali-f4599762-c3c9-4c0a-8c5b-0dbe2b967eb0.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-82c1-d839-abff-9ac310170000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261219171521_671714-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-201226/d8ifv0pqe"
+        },
+        {
+          "id": "art-b7089f286b6a",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "High of 38C in Alice Springs, Canberra's low to 10: Sunday, 20 December weather update - कतै ३८, कतै न्युनतम १० डिग्री: आइतवार, २० डिसेम्बरको मौसम",
+          "description": "Weather update for major cities across Australia in Nepali. This update features tomorrow’s forecast for the following cities: Broome, Perth, Adelaide, Melbourne, Hobart, Albury-Wodonga, Canberra, Wollongong, Sydney, Newcastle, Brisbane, Townsville, Cairns, Darwin and Alice Springs. - अस्ट्रेलियाका १५ मुख्य शहरहरूमा भोलि मौसम कस्तो होला? यस अपडेटमा निम्न स्थानको मौसमी पूर्वानुमान समावेश छ: ब्रूम, पर्थ, एडिलेड, मेलबर्",
+          "pubDate": "2026-12-19T05:45:00.000Z",
+          "duration": 105,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261219164517_724442-nepali-181226-weather-201226final-sbs-id-34583043.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-86ef-db6e-a9a7-9eff153a0000&dur_cat=1",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261219164521_147521-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-201226/xjjw3s6o6"
+        },
+        {
           "id": "art-5f5954932447",
           "showId": "sbs-nepali",
           "showName": "SBS Nepali",
@@ -26674,30 +26698,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261209164850_154988-nepali-dfbd7b91-d25f-4ea7-91e1-77898fcc4e07.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-5839-dc9d-abfa-5d7964730000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261216171824_956996-sbs-podcasts-sbsnepali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/domestic-violence-survivors-story-part-4/yijm3sxf4"
-        },
-        {
-          "id": "art-d15d6144d720",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "Jennifer Peedom on the ‘real’ inspiration behind Tenzing - तेन्जिङ पछाडीको वास्तविक प्रेरणाबारे अस्ट्रेलियन फिल्मकर्मी जेनिफर पीडम",
-          "description": "Australian filmmaker Jennifer Peedom is best known for acclaimed documentaries such as Sherpa and Mountain. After years of working closely with communities in Nepal’s Himalayas, she has turned her attention to one of mountaineering’s most iconic figures: Tenzing Norgay. - सगरमाथाको पहिलो आरोहण गर्ने मध्येका एक, तेन्जिङ नोर्गेको जीवनलाई लिएर, एकजना अस्ट्रेलियन डकुमेन्ट्री निर्मात्री जेनिफर पीडमले ‘तेन्जिङ’ नामक चलचित्",
-          "pubDate": "2026-12-09T02:08:00.000Z",
-          "duration": 1338,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261209130844_126783-nepali-091226-tenzing-peedom-pod-mr-final-sbs-id-34514026.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-5500-dc9d-abfa-556178300000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261209132107_032015-sbs-podcasts-sbsnepali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-jenniferpeedom-081226/y48ctk3u1"
-        },
-        {
-          "id": "art-cd1a7dd6a099",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "Australian man accused of spying, cyber-attacks hit Woolworths and Australia Post: 9 December top stories - एक अस्ट्रेलियनमाथि जासुसीको आरोप, वुल्वर्थ्स र अस्ट्रेलिया पोस्टमा साइबर आक्रमण: ९ डिसेम्बरका प्रमुख खबरहरू",
-          "description": "Listen to Wednesday, 9 December 2026′s top news stories from Australia and beyond. - बुधवार, ९ डिसेम्बर २०२६ का प्रमुख समाचार सुन्नुहोस्। Listen to today’s top stories, including Australian man accused of spying to face court today, Australia Post and Woolworths reeling from cyber hacks, Anti-government protests ramp up in Albania, and England's football regulator investigates an Australian official. Subscribe to the",
-          "pubDate": "2026-12-08T22:59:00.000Z",
-          "duration": 279,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261209095929_908745-nepali-091226-newsflash.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-57a4-d565-a1be-ffae57030000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261209100612_443963-sbs-podcasts-sbsnepali-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-newsflash-091226/ifhd0nlno"
         }
       ]
     },
@@ -29383,6 +29383,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the russian-speaking community.",
       "episodes": [
         {
+          "id": "art-613e33ef4d0e",
+          "showId": "sbs-russian",
+          "showName": "SBS Russian",
+          "title": "Программа SBS Russian — эфир от 19.12.2026",
+          "description": "Программу SBS Russian в прямом эфире можно слушать по радио, на нашем сайте и в приложении SBS Audio. Программа также доступна в записи, в подкастах. #sbsaudiopodcast Больше историй, интервью и новостей от SBS Russian доступно здесь . Слушайте программу на русском языке SBS по понедельникам, четвергам и субботам в 12 часов дня. Читайте нас в Facebook , смотрите в Instagram и YouTube и подпишитесь на наши подкасты по ",
+          "pubDate": "2026-12-19T06:00:00.000Z",
+          "duration": 3492,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-russian/20261219170050_802407-russian-1830740f-da30-4fe4-b052-5b93d92bc032.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a2-872d-df79-a7bb-9f6f0c3a0000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-russian/20261219170053_827480-sbs-podcasts-sbsrussian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/sbs-russian-program-19-12-2026/jtscqaiob"
+        },
+        {
           "id": "art-d1c8f02680dd",
           "showId": "sbs-russian",
           "showName": "SBS Russian",
@@ -29801,18 +29813,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-russian/20261209132441_792432-russian-2a854e91-f5c6-43b2-a0a2-ef9275a33a42.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a2-5882-de8e-a3ea-5c960b2c0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-russian/20261209132444_776663-sbs-podcasts-sbsrussian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/sbs-news-in-russian-9-12-2026/63ezcbo0m"
-        },
-        {
-          "id": "art-d522b2b965cf",
-          "showId": "sbs-russian",
-          "showName": "SBS Russian",
-          "title": "#125 Returning or exchanging an item (Med) - Учим английский. И возвращаем товар",
-          "description": "Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about refund, exchange or store credit. - Узнайте фразы, которые пригодятся, если вам нужно вернуть товар в магазин. Потренируйтесь объяснять, почему вещь не подошла, а также просить о возврате денег, обмене товара или начислении кредитных баллов в магазине. Keep practising the phrases from",
-          "pubDate": "2026-12-08T23:08:00.000Z",
-          "duration": 535,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/learn-english-russian/20261209100829_603625-russian-e3fec30e-8010-43dc-a767-c2ab4b47bd20.mp3?aisGetOriginalStream=true&awCollectionId=sbs-russian&awGenre=News&awEpisodeId=000001a2-57d5-d703-afe6-f7ff3cc80000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/learn-english-russian/20261209100832_405366-learn-english-in-russian-3000-x-3000.jpg",
-          "link": "https://www.sbs.com.au/language/russian/ru/podcast-episode/125-returning-or-exchanging-an-item-med/wnr7yzobx"
         }
       ]
     },
@@ -33833,6 +33833,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the thai-speaking community.",
       "episodes": [
         {
+          "id": "art-84cb69552a24",
+          "showId": "sbs-thai",
+          "showName": "SBS Thai",
+          "title": "สรุปข่าวรอบสัปดาห์ 18 ธันวาคม 2569",
+          "description": "เหตุโจมตีหาดบอนไดครบ 1 ปี ขยายบริการสุขภาพจิตช่วยผู้ได้รับผลกระทบ | เตือนเมืองใหญ่ในออสเตรเลียอาจร้อนแตะ 50 องศาในอีกไม่กี่ทศวรรษ | ตำรวจ NSW ระงับบริการออนไลน์กว่า 12 รายการ หลังถูกโจมตีทางไซเบอร์ | รัฐบาลเตือนอย่าแห่กักตุนสินค้า หลังวูลเวิร์ธส์ถูกแฮ็ก | วิจัยชี้ผู้อพยพและผู้ลี้ภัยในออสเตรเลียเสี่ยงถูกทิ้งไว้ข้างหลังในยุค AI #sbsaudiopodcast",
+          "pubDate": "2026-12-19T10:00:00.000Z",
+          "duration": 253,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-thai/20261219210020_875351-thai-c516ec64-7dbe-4a34-8d32-7fa8af5d0678.mp3?awCollectionId=sbs-thai&awGenre=NEWS&awEpisodeId=000001a2-86eb-d786-a9ee-e7ff15ef0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-thai/20261219210023_379827-sbs-podcasts-sbsthai-3000x3000px-update.jpg",
+          "link": "https://www.sbs.com.au/language/thai/th/podcast-episode/weekly-news-warp-181226/33ub3sk60"
+        },
+        {
           "id": "art-879b47b3f763",
           "showId": "sbs-thai",
           "showName": "SBS Thai",
@@ -34251,18 +34263,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-thai/20261204170530_612935-thai-71928a98-9465-488c-9e66-cd8c5c74f8b9.mp3?awCollectionId=sbs-thai&awGenre=NEWS&awEpisodeId=000001a2-3f8e-dc19-a1ff-3fef20f30000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-thai/20261204170533_328671-sbs-podcasts-sbsthai-3000x3000px-update.jpg",
           "link": "https://www.sbs.com.au/language/thai/th/podcast-episode/big-brief-041226/zn1pwgbgh"
-        },
-        {
-          "id": "art-551a258a4fc9",
-          "showId": "sbs-thai",
-          "showName": "SBS Thai",
-          "title": "สรุปข่าวรอบวัน 4 ธันวาคม 2569",
-          "description": "ACCC เตรียมเรียกร้องบทลงโทษ Woolworths หลังศาลชี้แคมเปญลดราคาทำให้ผู้บริโภคเข้าใจผิด | ออสเตรเลียเผชิญอากาศร้อนจัด หลายพื้นที่อุณหภูมิพุ่งแตะ 40 องศาเซลเซียส | รัฐนิวเซาท์เวลส์เปิดศูนย์ช่วยเหลือผู้ได้รับผลกระทบ ก่อนครบรอบ 1 ปีเหตุก่อการร้ายที่หาดบอนได #sbsaudiopodcast",
-          "pubDate": "2026-12-04T05:28:00.000Z",
-          "duration": 239,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-thai/20261204162903_660850-thai-e0f64b13-1765-4430-9947-568d8c66120f.mp3?awCollectionId=sbs-thai&awGenre=NEWS&awEpisodeId=000001a2-3f80-de3e-a7eb-ff8044260000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-thai/20261204162906_017342-sbs-podcasts-sbsthai-3000x3000px-update.jpg",
-          "link": "https://www.sbs.com.au/language/thai/th/podcast-episode/news-flash-041226/xroz75dji"
         }
       ]
     },
@@ -35613,6 +35613,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the ukrainian-speaking community.",
       "episodes": [
         {
+          "id": "art-ce5d7e2846cf",
+          "showId": "sbs-ukrainian",
+          "showName": "SBS Ukrainian",
+          "title": "Всесв. Отець Андрій Микитюк про Різдво і розважання не тільки про свято. Чи вміємо ми побачити свою християнську гідність...",
+          "description": "Напередодні Різдва Христового Всесв. Отець Андрій Микитюк, парох Мельбурнської парафії Свв. Верховних Апостолів Петра і Павла, глава Пасторальної Ради Мельбурнської єпархії Свв. Верховних Апостолів Петра і Павла, у розмові з SBS Ukrainian, зокрема, наголошує на важливості одного із найбільших християнських свят та приготуваннях до нього. Також мова йде і про проєкт відновлення Катедри Свв. Верх. Апостолів Петра і Пав",
+          "pubDate": "2026-12-19T08:21:00.000Z",
+          "duration": 941,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261219192122_097785-ukrainian-9b750e15-4a3a-4c61-8074-78e98694aaa5.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a2-8d34-d8f6-abee-cdb6e4600000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261219194918_329202-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/fr-andriy-mykytiuk-christmas-and-reflection-are-we-able-to-see-our-christian-dignity/8yvdpxzjf"
+        },
+        {
           "id": "art-30c14caac43e",
           "showId": "sbs-ukrainian",
           "showName": "SBS Ukrainian",
@@ -36031,18 +36043,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261111094333_126724-ukrainian-ca3b2742-939d-4745-ad24-d0ab75f59e24.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a1-c78f-d781-a9a1-f7af521e0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261111094335_222412-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/how-to-recognise-and-respond-to-child-abuse/6f7i46f7o"
-        },
-        {
-          "id": "art-8bfa9a101062",
-          "showId": "sbs-ukrainian",
-          "showName": "SBS Ukrainian",
-          "title": "\"Київська перепічка\" - проєкт, який повинен вас зацікавити",
-          "description": "У розмові з SBS Ukrainian українська волонтерка-активістка Олена Кулик зі Сіднею розповідає про досить цікавий та актуальний новий мистецький проєкт - театральну мандрівку Австралією добре відомої Ірми Вітовської з \"Київською перепічкою\"... У розмові з SBS Ukrainian українська волонтерка-активістка Олена Кулик зі Сіднею розповідає про досить цікавий та актуальний новий мистецький проєкт - театральну листопадово-грудн",
-          "pubDate": "2026-11-07T06:56:00.000Z",
-          "duration": 751,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261107175701_422944-ukrainian-b8ebbad8-0372-4095-81ff-e8dc811c3ecd.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a1-b4ac-df5d-a5b9-b7bc00380000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261107175704_967523-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/ukrainians-in-sydney-cultural-project/2y4hdjk2x"
         }
       ]
     },
@@ -36503,6 +36503,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-1c7c15f8a746",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Cổ nhạc Việt Nam - Câu chuyện Chúa Giáng Sinh",
+          "description": "Xin mời quý vị nghe Chương trình đặc biệt Câu chuyện Chúa Giáng Sinh do nghệ sĩ Thanh Tuấn ca sĩ Hương Thủy và Ngọc Hà trình bày #sbsaudiopodcast",
+          "pubDate": "2026-12-19T08:30:00.000Z",
+          "duration": 909,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261219193023_720536-vietnamese-0dca6618-b0cc-4e26-8026-0be20e43816e.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-7d66-d0ea-aba3-7ff63f270000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261219193026_316132-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/co-nhac-viet-nam-cau-chuyen-chua-giang-sinh/b7yp60qd9"
+        },
+        {
+          "id": "art-e0c63547f966",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bản tin tối 19-12-2026",
+          "description": "Tranh cãi chính trị bùng phát quanh kết quả cuộc điều tra về chủ nghĩa bài Do Thái. Luigi Mangione bị kết án tù vì sát hại lãnh đạo một công ty bảo hiểm y tế tại Mỹ. Và Việt Nam đề xuất tạm dừng cấm xuất cảnh vì nợ thuế. #sbsaudiopodcast",
+          "pubDate": "2026-12-19T08:20:00.000Z",
+          "duration": 356,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261219192022_554764-vietnamese-191226-news.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-8d59-d8c9-adbf-cdfd2ebd0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261219192135_919104-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-19-12-2026/z777ikwa0"
+        },
+        {
           "id": "art-bdad8dbaea20",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36909,30 +36933,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261215174912_036668-vietnamese-3cf3fcef-0856-430e-af6d-b3ebd87c5888.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-786b-dfcf-a9e7-fd6fc0820000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261215175634_798600-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/nguoi-dan-uc-co-nen-mo-them-mot-tai-khoan-ngan-hang-vi-sao-nen-phan-bo-tien-o-nhieu-noi/1klfwxk4w"
-        },
-        {
-          "id": "art-5607bfffa4d5",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Why are public holidays different across Australia? - Vì sao ngày nghỉ lễ khác nhau giữa các tiểu bang và vùng lãnh thổ ở Úc?",
-          "description": "In Australia, public holidays can mark important events, celebrate local traditions or recognise workers’ rights. Public holidays can be a welcome day off, but they can also be confusing. That’s because Australia’s public holiday calendar varies depending on where you live. From Eight Hours Day to Picnic Day, this episode explores the stories behind Australia’s public holidays and how they might affect your everyday ",
-          "pubDate": "2026-12-15T06:06:00.000Z",
-          "duration": 749,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/huong-dan-dinh-cu/20261215170723_458262-vietnamese-fd2825d3-6d2d-4045-b0b1-9be1c6722cbc.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-77b5-df79-a7bb-ffff52df0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/huong-dan-dinh-cu/20261215170726_339310-sbs-ausexpl-podcasttile-vietnamese-3000x3000.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/why-are-public-holidays-different-across-australia/hvlqltjdj"
-        },
-        {
-          "id": "art-9daf0ecc2ac1",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Người Úc gặp rắc rối ở nước ngoài: Việt Nam nằm trong top 5 quốc gia cần hỗ trợ lãnh sự",
-          "description": "Theo số liệu mới từ Bộ Ngoại giao Úc, Việt Nam đứng thứ năm trong danh sách các quốc gia có nhiều trường hợp công dân Úc cần hỗ trợ lãnh sự nhất trong năm tài chính 2025–2026, với 537 trường hợp. Trong đó, có 87 trường hợp liên quan đến tử vong và 13 trường hợp bị tạm giữ vì vấn đề nhập cư. Trên phạm vi toàn cầu, số người Úc cần hỗ trợ lãnh sự ở nước ngoài tăng 11%. #sbsaudiopodcast",
-          "pubDate": "2026-12-15T05:32:00.000Z",
-          "duration": 524,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261215163320_707005-vietnamese-6963e4f5-b814-4d28-8eba-d3006d0ed7c3.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-77e7-dfcf-a9e7-ffe75f9e0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261215163450_579134-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/nguoi-uc-gap-rac-roi-o-nuoc-ngoai-viet-nam-nam-trong-top-5-quoc-gia-can-ho-tro-lanh-su/216roxy0h"
         }
       ]
     },
@@ -48663,6 +48663,18 @@
       "description": "Performance, psychology, health and life advice with Chris Williamson.",
       "episodes": [
         {
+          "id": "art-53efbffdad5a",
+          "showId": "modern-wisdom",
+          "showName": "Modern Wisdom",
+          "title": "Ancient Rome, Christianity & Charles Dickens - Tom Holland - #1191",
+          "description": "Tom Holland is a British historian, podcaster, and author. Expect to learn why we’re still obsessed with Ancient Rome, just how insane Rome’s most notorious emperors really were, whether America is destined to fall like Rome, how Christianity rewired Western morality, how Charles Dickens shaped modern Christmas, why we may never solve the mystery of Jack the Ripper, and much more... Sponsors: Get 35% off your first s",
+          "pubDate": "2026-12-19T06:00:00.000Z",
+          "duration": 4948,
+          "audioUrl": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB8704856999.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/e90e4388-2c77-11f1-9c5d-8be23df55f02/image/c8bb79f280b483d082bb5202c7e32dd8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/e90e4388-2c77-11f1-9c5d-8be23df55f02"
+        },
+        {
           "id": "art-453780452e0e",
           "showId": "modern-wisdom",
           "showName": "Modern Wisdom",
@@ -49081,18 +49093,6 @@
           "audioUrl": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5394683966.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/50ccae82-2c74-11f1-8711-678a084fc4d2/image/d80c8bc386ff557d8f66c3ba3d922c08.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/50ccae82-2c74-11f1-8711-678a084fc4d2"
-        },
-        {
-          "id": "art-f6e2cf424739",
-          "showId": "modern-wisdom",
-          "showName": "Modern Wisdom",
-          "title": "How To Make Your Creativity Beat The Algorithm (Live Performance) - Dylan Gossett - #1155",
-          "description": "Dylan Gossett is a country singer, songwriter, and music producer. Dylan's breakout hit 'Coal' took him from an aspiring musician in Austin, Texas, to a rising name in country music. But what did that seemingly overnight success actually take, how has it changed his life, and what has he learned about making a living doing what he loves? Expect to learn the creative process behind Dylan’s hit ‘Coal’ and the decisions",
-          "pubDate": "2026-09-26T05:00:00.000Z",
-          "duration": 5359,
-          "audioUrl": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB6392802403.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3c4aff90-2c74-11f1-b806-17be9d6a1815/image/e76348c3616b80b9162594c5116fef9a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/3c4aff90-2c74-11f1-b806-17be9d6a1815"
         }
       ]
     },
@@ -49123,7 +49123,7 @@
           "id": "art-96d49c4bc4dd",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+          "title": "Why Do We Sabotage Our Own Goals? The Brain Science Behind New Year's Failure | Joe Hudson",
           "description": "Why do we repeat the exact same self destructive habits year after year after year? Executive coach Joe Hudson reveals why New Year's resolutions and personal change fail, unpacking the psychology that keeps us stuck and how to finally break free. Joe Hudson is a highly sought after executive coach and former venture capitalist who has transformed the lives of top tier entrepreneurs, politicians, and business titans ",
           "pubDate": "2026-12-17T06:00:00.000Z",
           "duration": 7423,
@@ -49171,7 +49171,7 @@
           "id": "art-cfc4dd303e49",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+          "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
           "description": "Is luck just random chance, or is there a science that allows you to engineer life changing opportunities on demand? Stanford neuroscientist Dr. Tina Seelig reveals how to make your own luck by taking small, calculated risks, opening your eyes to hidden opportunities, and breaking free when you feel stuck. Dr. Tina Seelig holds a PhD in neuroscience from Stanford Medical School and has spent 26 years teaching creativ",
           "pubDate": "2026-12-07T06:00:00.000Z",
           "duration": 6561,
@@ -68268,6 +68268,18 @@
       "description": "Meticulously researched true-crime cases from Australia and around the world.",
       "episodes": [
         {
+          "id": "art-bbd2e4076327",
+          "showId": "casefile",
+          "showName": "Casefile True Crime",
+          "title": "Case 361: Gisèle Pelicot",
+          "description": "*** Content warnings: Rape, drug-facilitated sexual assault, chemical submission, domestic abuse, intimate partner violence *** In late 2020, 67-year-old French wife, mother and grandmother Gisèle Pelicot was concerned about a mystery illness she’d been suffering over the past decade. Fearful she might have cancer, Alzheimer’s, or some other fatal disease, she’d consulted numerous doctors and specialists in the hopes",
+          "pubDate": "2026-12-19T09:06:40.000Z",
+          "duration": 6404,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/6b26463e70ca419a8ab7e8b9/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1797670527694-97c16b8f-03aa-4fa5-98b0-82db134edb58.jpeg",
+          "link": "https://shows.acast.com/casefile-true-crime/episodes/case-361-gisele-pelicot"
+        },
+        {
           "id": "art-34cef4ef63fe",
           "showId": "casefile",
           "showName": "Casefile True Crime",
@@ -68686,18 +68698,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69e9f9f40b4baf3bf2b8737d/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1776941045090-86f408b4-6b31-436b-a39b-03cd33ff7eb0.jpeg",
           "link": "https://shows.acast.com/casefile-true-crime/episodes/case-339-waco-part-23"
-        },
-        {
-          "id": "art-0ec34dc93fa6",
-          "showId": "casefile",
-          "showName": "Casefile True Crime",
-          "title": "Case 339: Waco (Part 1/3)",
-          "description": "[Part 1 of 3] *** Content warning: Gun violence, sexual abuse, child sexual abuse, child abuse *** In 1981, a 20-year-old named Vernon Howell drove more than two hours from his hometown in east Texas to visit a church near Waco that was home to a group known as the Branch Davidians. Vernon would be welcomed into the church’s fold, setting off a course of events that would ultimately end in tragedy and permanently alt",
-          "pubDate": "2026-04-18T07:28:16.000Z",
-          "duration": 5342,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69e33290289eeb2c7b6d7ddf/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/679acff465f74095106abfaa/1776497059394-90a4a248-efed-45bd-bc8f-1cea7a3cba4e.jpeg",
-          "link": "https://shows.acast.com/casefile-true-crime/episodes/case-339-waco-part-13"
         }
       ]
     },
@@ -72281,7 +72281,7 @@
           "pubDate": "2021-04-26T10:53:56.000Z",
           "duration": 1321,
           "audioUrl": "https://traffic.megaphone.fm/LIME6850115756.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://podcasts.apple.com/us/podcast/shipworm/id1561888136"
         },
         {
@@ -72293,7 +72293,7 @@
           "pubDate": "2018-12-17T11:30:00.000Z",
           "duration": 3080,
           "audioUrl": "https://traffic.megaphone.fm/END8175933345.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d805ce-ec7b-11e8-a994-cbb643b213d3"
         },
         {
@@ -72305,7 +72305,7 @@
           "pubDate": "2018-12-10T11:30:00.000Z",
           "duration": 2731,
           "audioUrl": "https://traffic.megaphone.fm/END4896628514.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1af04392-cd85-11e8-9b84-b3b4324a4240"
         },
         {
@@ -72317,7 +72317,7 @@
           "pubDate": "2018-12-03T14:30:00.000Z",
           "duration": 146,
           "audioUrl": "https://traffic.megaphone.fm/END6693763128.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5819690a-f6c6-11e8-85eb-e7bbc5b6d496"
         },
         {
@@ -72329,7 +72329,7 @@
           "pubDate": "2018-11-26T11:30:00.000Z",
           "duration": 2883,
           "audioUrl": "https://traffic.megaphone.fm/END8519555629.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d3b974-ec7b-11e8-a994-ef0073021ae5"
         },
         {
@@ -72341,7 +72341,7 @@
           "pubDate": "2018-11-19T11:30:00.000Z",
           "duration": 265,
           "audioUrl": "https://traffic.megaphone.fm/END3656833804.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/060f45ee-eba4-11e8-be31-df1057bac157"
         },
         {
@@ -72353,7 +72353,7 @@
           "pubDate": "2018-11-12T11:30:00.000Z",
           "duration": 2245,
           "audioUrl": "https://traffic.megaphone.fm/END2272325986.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae6b2e6-cd85-11e8-9b84-0b14cf13e4c0"
         },
         {
@@ -72365,7 +72365,7 @@
           "pubDate": "2018-11-05T11:30:00.000Z",
           "duration": 519,
           "audioUrl": "https://traffic.megaphone.fm/END4015289687.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5d38d4a2-e0b4-11e8-9218-33ed2bcc1f2c"
         },
         {
@@ -72377,7 +72377,7 @@
           "pubDate": "2018-10-30T10:30:00.000Z",
           "duration": 2416,
           "audioUrl": "https://traffic.megaphone.fm/END7807306578.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae2a62e-cd85-11e8-9b84-7b4e3bd70736"
         },
         {
@@ -72389,7 +72389,7 @@
           "pubDate": "2018-10-30T10:20:00.000Z",
           "duration": 305,
           "audioUrl": "https://traffic.megaphone.fm/END8325141324.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/ec7aa682-db3b-11e8-8ab4-f38e5bc0d818"
         },
         {
@@ -72401,7 +72401,7 @@
           "pubDate": "2018-10-17T10:00:00.000Z",
           "duration": 116,
           "audioUrl": "https://traffic.megaphone.fm/END4497080178.mp3?updated=1539752575",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/be798aa4-d1af-11e8-aac9-0f00f16d761d"
         },
         {
@@ -72413,7 +72413,7 @@
           "pubDate": "2015-12-15T16:16:00.000Z",
           "duration": 91,
           "audioUrl": "https://traffic.megaphone.fm/PPY5123317076.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72425,7 +72425,7 @@
           "pubDate": "2015-12-14T08:44:00.000Z",
           "duration": 1728,
           "audioUrl": "https://traffic.megaphone.fm/PPY9056298836.mp3?updated=1506980337",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72437,7 +72437,7 @@
           "pubDate": "2015-12-08T17:19:00.000Z",
           "duration": 159,
           "audioUrl": "https://traffic.megaphone.fm/PPY2333304536.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72449,7 +72449,7 @@
           "pubDate": "2015-11-23T07:56:00.000Z",
           "duration": 2363,
           "audioUrl": "https://traffic.megaphone.fm/PPY4904467682.mp3?updated=1506980264",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72461,7 +72461,7 @@
           "pubDate": "2015-11-17T16:45:00.000Z",
           "duration": 74,
           "audioUrl": "https://traffic.megaphone.fm/PPY4023729451.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72473,7 +72473,7 @@
           "pubDate": "2015-11-02T10:35:00.000Z",
           "duration": 1778,
           "audioUrl": "https://traffic.megaphone.fm/PPY3648025165.mp3?updated=1540852771",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72485,7 +72485,7 @@
           "pubDate": "2015-10-31T13:31:00.000Z",
           "duration": 149,
           "audioUrl": "https://traffic.megaphone.fm/PPY7609801761.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72497,7 +72497,7 @@
           "pubDate": "2015-10-12T07:04:00.000Z",
           "duration": 2164,
           "audioUrl": "https://traffic.megaphone.fm/PPY9238840702.mp3?updated=1540853119",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72509,7 +72509,7 @@
           "pubDate": "2015-09-26T00:00:00.000Z",
           "duration": 86,
           "audioUrl": "https://traffic.megaphone.fm/PPY2140674475.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72521,7 +72521,7 @@
           "pubDate": "2015-09-06T00:00:00.000Z",
           "duration": 1454,
           "audioUrl": "https://traffic.megaphone.fm/PPY6041397439.mp3?updated=1506978356",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72533,7 +72533,7 @@
           "pubDate": "2015-07-21T00:00:00.000Z",
           "duration": 1921,
           "audioUrl": "https://traffic.megaphone.fm/PPY1976106885.mp3?updated=1506978111",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone.imgix.net/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         }
       ]
@@ -79006,6 +79006,18 @@
       "description": "Espionage and current affairs — Russia’s plan to put nuclear weapons in space and the rest of the spy file.",
       "episodes": [
         {
+          "id": "art-2c30c48abb75",
+          "showId": "secrets-and-spies",
+          "showName": "Secrets and Spies",
+          "title": "Israel After Netanyahu and Europe's Covert Campaign Against Russia | Espresso Martini",
+          "description": "In the final Espresso Martini of 2026, Chris and Matt start in Jerusalem, where former IDF chief Gadi Eisenkot has ousted Benjamin Netanyahu at the head of a fragile minority government, and ask how much actually changes on Gaza, the West Bank, Lebanon, and Iran when the tone shifts but the country doesn't. Then it's on to Legoland, a covert network of European intelligence services, grown out of a UK-led partnership",
+          "pubDate": "2026-12-19T07:00:00.000Z",
+          "duration": 3977,
+          "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/3725dfdb-8a3c-4a48-8ded-22b02118f70a/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=3725dfdb-8a3c-4a48-8ded-22b02118f70a&feed=cLTfHjFw",
+          "imageUrl": "https://image.simplecastcdn.com/images/6215cda8-011d-4ccd-9fe8-c389912a62af/97c5f9ea-6755-411a-b447-44ea2bec5bf8/3000x3000/em-73-audio-art.png?aid=rss_feed",
+          "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/?post_type=gp_podcast_episode&p=387"
+        },
+        {
           "id": "art-f1551b7de941",
           "showId": "secrets-and-spies",
           "showName": "Secrets and Spies",
@@ -79424,18 +79436,6 @@
           "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/100d72a7-5ef2-495b-9536-883b517b9e86/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=100d72a7-5ef2-495b-9536-883b517b9e86&feed=cLTfHjFw",
           "imageUrl": "https://image.simplecastcdn.com/images/50fe0e/50fe0eb3-5634-4207-8086-ad3ca4631993/100d72a7-5ef2-495b-9536-883b517b9e86/3000x3000/43649035.png?aid=rss_feed",
           "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/episodes/s10-ep44-a-spy-at-war-with-charles-beaumont/"
-        },
-        {
-          "id": "art-85b6a9369542",
-          "showId": "secrets-and-spies",
-          "showName": "Secrets and Spies",
-          "title": "No show on Saturday 9th May. We will return on 16th May. Chris has some episode recommendations from our back catalogue",
-          "description": "There will be no show on Saturday 9th May as we are on a production break. We will return on Saturday 16th May Chris has some recommendations from our back catalogue. Chris's Episode recommendations From CIA to CEO with Rupal Patel Audio: https://pod.fo/e/371b55 YouTube: https://youtu.be/94-vBjgdNzA Former CIA analyst Rupal Patel joins Chris to explore reinvention, resilience and life after intelligence, from tactica",
-          "pubDate": "2026-05-08T09:21:44.000Z",
-          "duration": 81,
-          "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/8eb6889b-3c2d-4d47-b0e5-6e01c2098c23/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=8eb6889b-3c2d-4d47-b0e5-6e01c2098c23&feed=cLTfHjFw",
-          "imageUrl": "https://image.simplecastcdn.com/images/6215cda8-011d-4ccd-9fe8-c389912a62af/0249cd23-9e06-4e63-ad91-5f7b62f372de/3000x3000/secrets_and_spies_1.jpg?aid=rss_feed",
-          "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/episodes/no-show-on-saturday-9th-may-we-will-return-on-16th-may-chris-has-some-episode-recommendations-from-our-back-catalogue/"
         }
       ]
     },
@@ -81965,6 +81965,18 @@
       "description": "Special-operations veterans and military leaders in long-form conversation.",
       "episodes": [
         {
+          "id": "art-fa4926945a10",
+          "showId": "team-house",
+          "showName": "The Team House",
+          "title": "Inside the CIA's Non-Official Cover (NOC) Program | Sam Oyken",
+          "description": "Jack sits down with “Sam,” a former CIA nonofficial cover (NOC) officer whose identity remains classified, to discuss his secret life overseas, recruiting foreign intelligence sources, and hunting weapons of mass destruction in Iraq. From operating without diplomatic immunity to his bitter battle with CIA leadership, Sam reveals the realities of clandestine espionage and the institutional dysfunction that inspired hi",
+          "pubDate": "2026-12-19T08:05:02.000Z",
+          "duration": 7796,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/77139577/noc_yt.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa3406b3a969aca85035a4064cb3eec6.jpg",
+          "link": "https://www.spreaker.com/episode/inside-the-cia-s-non-official-cover-noc-program-sam-oyken--77139577"
+        },
+        {
           "id": "art-6935eea9e3d7",
           "showId": "team-house",
           "showName": "The Team House",
@@ -82383,18 +82395,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/75701140/eyes_on_houtshi_pution_trump_deal.mp3",
           "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/28bf819ef0946bf9f5a52c972f6c3471.jpg",
           "link": "https://www.spreaker.com/episode/houthis-pound-saudi-airports-trump-throws-putin-a-lifeline-eyes-on-geopolitics--75701140"
-        },
-        {
-          "id": "art-d8f9458b81b7",
-          "showId": "team-house",
-          "showName": "The Team House",
-          "title": "The FBI Double Agent Who Targeted the GRU | Naveed Jamali",
-          "description": "Naveed Jamali tells the story of how he went from a family business in New York to working with the FBI as a double agent against Russian military intelligence before eventually becoming a Naval Intelligence officer. We also discuss how the Russians recruit assets, the psychological toll of undercover work, encounters with suspected Chinese intelligence, and why counterintelligence still matters today. Today's Sponso",
-          "pubDate": "2026-10-10T07:08:46.000Z",
-          "duration": 8039,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/clrtpod.com/m/api.spreaker.com/download/episode/75676639/naveed_fbi_agent.mp3",
-          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d19500bedd30300dff2f5b0cd7bd0b62.jpg",
-          "link": "https://www.spreaker.com/episode/the-fbi-double-agent-who-targeted-the-gru-naveed-jamali--75676639"
         }
       ]
     },
@@ -84190,6 +84190,18 @@
       "description": "Fr. Mike Schmitz reads through the Bible with daily context and commentary.",
       "episodes": [
         {
+          "id": "art-a7b1d841ce0d",
+          "showId": "bible-in-a-year",
+          "showName": "The Bible in a Year",
+          "title": "Day 353: Sharing the Gospel (2026)",
+          "description": "Fr. Mike shares how verse 1 Peter 3:15 about being ready to give a reason for the faith that is within us has been one of the most influential Bible verses for him. As we start reading 1 Thessalonians today, Fr. Mike also highlights how Paul is encouraged by the faith of the Thessalonians and stresses the importance of not only sharing the gospel but also sharing our very selves. Today's readings are 1 Peter 3-5, 1 T",
+          "pubDate": "2026-12-19T08:15:00.000Z",
+          "duration": 1449,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/8fd04934-ee85-43f2-9532-e3e93f258cab.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
+          "link": "https://bibleinayear.fireside.fm/day-353-2026"
+        },
+        {
           "id": "art-f8353da68bb2",
           "showId": "bible-in-a-year",
           "showName": "The Bible in a Year",
@@ -84608,18 +84620,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/6784e3e6-e36d-483e-9ea9-060e1fddd67a.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
           "link": "https://bibleinayear.fireside.fm/day-320-2026"
-        },
-        {
-          "id": "art-3cc8f53e1299",
-          "showId": "bible-in-a-year",
-          "showName": "The Bible in a Year",
-          "title": "Day 319: Come, Follow Me (2026)",
-          "description": "Fr, Mike compares the story of the rich young man to the story of Zacchaeus, highlighting the difference in their willingness to follow Christ with their whole hearts. Looking at the stories of these young men, Fr. Mike invites us to reflect on our willingness to follow Christ with all that we are and all that we have. Today we read Luke 17-19 and Proverbs 26:13-16. For the complete reading plan, visit ascensionpress",
-          "pubDate": "2026-11-15T08:15:00.000Z",
-          "duration": 1464,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/dc514a01-ed14-4860-bc30-f36af49f982c.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
-          "link": "https://bibleinayear.fireside.fm/day-319-2026"
         }
       ]
     },
@@ -84634,6 +84634,18 @@
       "site": "https://ascensionpress.com",
       "description": "A daily walk through the Catholic Catechism with Fr. Mike Schmitz.",
       "episodes": [
+        {
+          "id": "art-0d281734cd85",
+          "showId": "catechism-in-a-year",
+          "showName": "The Catechism in a Year",
+          "title": "Day 353: The Lord's Prayer (2026)",
+          "description": "Diving into the Lord's Prayer, we look at the origin, meaning, and significance of this prayer. The Catechism reveals the Our Father as \"the summary of the whole Gospel\" as it includes all that we believe. Fr. Mike helps us understand that this prayer focuses our hearts on the Father and prioritizes our desires. As we begin this prayer in the Father's name, we know who we are addressing, and we know we can trust the ",
+          "pubDate": "2026-12-19T08:15:00.000Z",
+          "duration": 978,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/da0ee947-b196-43ea-b17e-21275ada5e23.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
+          "link": "https://catechisminayear.fireside.fm/day-353-2026"
+        },
         {
           "id": "art-2acd9b6f81d5",
           "showId": "catechism-in-a-year",
@@ -85053,18 +85065,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/2bd35c1f-0cb0-4a4a-9e31-de228869be49.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
           "link": "https://catechisminayear.fireside.fm/day-318-2026"
-        },
-        {
-          "id": "art-244daec2e897",
-          "showId": "catechism-in-a-year",
-          "showName": "The Catechism in a Year",
-          "title": "Day 317: International Justice and Solidarity (2026)",
-          "description": "Internationally, there is often a large gap in the resources between countries. The Catechism explains the justice and solidarity that should exist among all nations, rich and poor. Rich nations have a duty of solidarity, charity, and justice to support nations who are unable to fully ensure their own development. Fr. Mike emphasizes that direct aid is not all the Church advocates for, but that we also have a duty to",
-          "pubDate": "2026-11-13T08:15:00.000Z",
-          "duration": 879,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/cef9823e-56a4-4492-8cd0-7db803a7e46c.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
-          "link": "https://catechisminayear.fireside.fm/day-317-2026"
         }
       ]
     },
@@ -86415,6 +86415,18 @@
       "description": "Daily Bible teaching from pastor Alistair Begg.",
       "episodes": [
         {
+          "id": "art-dc94f2a8f2df",
+          "showId": "truth-for-life",
+          "showName": "Truth For Life",
+          "title": "The Magnificat (Part 2 of 3)",
+          "description": "What we sing matters! It reveals a lot about us and can influence our hearts and minds—as well as those around us. What do we learn about Jesus’ mother, Mary, from her song of praise, the Magnificat? Find out on Truth For Life with Alistair Begg. ----------------------------------------- • Click here and look for \"FROM THE SERMON\" to stream or read the full message. • This program is part of the series ‘History, Myst",
+          "pubDate": "2026-12-19T08:00:00.000Z",
+          "duration": 0,
+          "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Dec-19-2026.mp3",
+          "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
+          "link": "https://www.truthforlife.org/broadcasts/2026/12/19/the-magnificat-part-2-of-3-/"
+        },
+        {
           "id": "art-f5e6e1c8948b",
           "showId": "truth-for-life",
           "showName": "Truth For Life",
@@ -86809,18 +86821,6 @@
           "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Nov-11-2026.mp3",
           "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
           "link": "https://www.truthforlife.org/broadcasts/2026/11/11/new-life-new-lifestyle-part-1-of-2/"
-        },
-        {
-          "id": "art-461789a9cdce",
-          "showId": "truth-for-life",
-          "showName": "Truth For Life",
-          "title": "How Great a Salvation! (Part 2 of 2)",
-          "description": "Do you worry you’ll fail to persevere in faith to the very end? Are you confident you’ll go to heaven—or are you merely hoping that’s the final outcome? Hear a message of assurance for all believers when you join us on Truth For Life with Alistair Begg. ----------------------------------------- • Click here and look for \"FROM THE SERMON\" to stream or read the full message. • This program is part of the series ‘The St",
-          "pubDate": "2026-11-10T08:00:00.000Z",
-          "duration": 0,
-          "audioUrl": "https://tflmedia-new.s3.amazonaws.com/Podcasts/Truth_For_Life_Nov-10-2026.mp3",
-          "imageUrl": "https://www.truthforlife.org/static/uploads/itunesconnect/iTunes_Thumbnail_DailyProgram.jpg",
-          "link": "https://www.truthforlife.org/broadcasts/2026/11/10/how-great-a-salvation-part-2-of-2/"
         }
       ]
     },
@@ -87281,6 +87281,18 @@
       "description": "Lectures and reminders on faith, justice and the life of the Prophet.",
       "episodes": [
         {
+          "id": "art-509262053ca8",
+          "showId": "omar-suleiman",
+          "showName": "Omar Suleiman",
+          "title": "What If YouRe Chasing The Wrong Success",
+          "description": "",
+          "pubDate": "2026-12-18T07:06:29.000Z",
+          "duration": 1384,
+          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-what-if-youre-chasing-the-wrong-success-2026-12-18.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
+          "link": "https://muslimcentral.com/omar-suleiman-what-if-youre-chasing-the-wrong-success"
+        },
+        {
           "id": "art-20c5196ce80e",
           "showId": "omar-suleiman",
           "showName": "Omar Suleiman",
@@ -87699,18 +87711,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-the-firsts-sawad-ibn-ghaziyya-ra-seeking-payback-from-the-prophet-2026-10-12.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
           "link": "https://muslimcentral.com/omar-suleiman-the-firsts-sawad-ibn-ghaziyya-ra-seeking-payback-from-the-prophet"
-        },
-        {
-          "id": "art-7eceadfb4162",
-          "showId": "omar-suleiman",
-          "showName": "Omar Suleiman",
-          "title": "Why They Keep Calling Al-Aqsa The Temple Mount",
-          "description": "",
-          "pubDate": "2026-10-11T04:41:29.000Z",
-          "duration": 916,
-          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-why-they-keep-calling-al-aqsa-the-temple-mount-2026-10-11.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
-          "link": "https://muslimcentral.com/omar-suleiman-why-they-keep-calling-al-aqsa-the-temple-mount"
         }
       ]
     },
@@ -88171,6 +88171,18 @@
       "description": "Quran, Seerah and Islamic sciences with Shaykh Abdul Nasir Jangda.",
       "episodes": [
         {
+          "id": "art-0f2dda8fc1a0",
+          "showId": "abdul-nasir-jangda",
+          "showName": "Abdul Nasir Jangda",
+          "title": "Divine Ethics Tafsir Of Surah Hujurat With",
+          "description": "",
+          "pubDate": "2026-12-19T07:06:25.000Z",
+          "duration": 7255,
+          "audioUrl": "https://podcasts.muslimcentral.com/abdul-nasir-jangda/abdul-nasir-jangda-muslimcentral.com-divine-ethics-tafsir-of-surah-hujurat-with-2026-12-19.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/abdul-nasir-jangda.jpg",
+          "link": "https://muslimcentral.com/abdul-nasir-jangda-divine-ethics-tafsir-of-surah-hujurat-with"
+        },
+        {
           "id": "art-996bf77d0006",
           "showId": "abdul-nasir-jangda",
           "showName": "Abdul Nasir Jangda",
@@ -88589,18 +88601,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/abdul-nasir-jangda/abdul-nasir-jangda-muslimcentral.com-prophetic-wisdom-25-the-weight-of-honesty-2026-03-17.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/abdul-nasir-jangda.jpg",
           "link": "https://muslimcentral.com/abdul-nasir-jangda-prophetic-wisdom-25-the-weight-of-honesty"
-        },
-        {
-          "id": "art-53893c83a321",
-          "showId": "abdul-nasir-jangda",
-          "showName": "Abdul Nasir Jangda",
-          "title": "Prophetic Wisdom #24 Never Leave The House Without Doing This First",
-          "description": "",
-          "pubDate": "2026-03-16T15:12:39.000Z",
-          "duration": 198,
-          "audioUrl": "https://podcasts.muslimcentral.com/abdul-nasir-jangda/abdul-nasir-jangda-muslimcentral.com-prophetic-wisdom-24-never-leave-the-house-without-doing-this-first-2026-03-16.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/abdul-nasir-jangda.jpg",
-          "link": "https://muslimcentral.com/abdul-nasir-jangda-prophetic-wisdom-24-never-leave-the-house-without-doing-this-first"
         }
       ]
     },
@@ -101703,6 +101703,18 @@
       "description": "Yoga, mysticism and inner transformation with Sadhguru.",
       "episodes": [
         {
+          "id": "art-db6af4e6fb5d",
+          "showId": "sadhguru",
+          "showName": "The Sadhguru Podcast",
+          "title": "There is Only One Problem In Your Life #DailyWisdom",
+          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
+          "pubDate": "2026-12-19T12:30:00.000Z",
+          "duration": 91,
+          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC2196746806.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/070b4e0a-fb97-11f1-bee8-e7e6dce45baf/image/e35428f4b8f495f01507eac4f8cbd331.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/070b4e0a-fb97-11f1-bee8-e7e6dce45baf"
+        },
+        {
           "id": "art-8206c55d4b90",
           "showId": "sadhguru",
           "showName": "The Sadhguru Podcast",
@@ -102121,18 +102133,6 @@
           "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC8550945264.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7c340190-e8aa-11f1-a2a2-bb3873ded4e1/image/96d6a6f19c102128b87c7b994306fa99.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/7c340190-e8aa-11f1-a2a2-bb3873ded4e1"
-        },
-        {
-          "id": "art-359583f99f60",
-          "showId": "sadhguru",
-          "showName": "The Sadhguru Podcast",
-          "title": "Dhyanalinga - The Dream of Enlightened Beings #DailyWisdom",
-          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
-          "pubDate": "2026-11-24T12:30:00.000Z",
-          "duration": 159,
-          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC4750117487.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/8cf72a54-e754-11f1-93d6-83632ec029e8/image/e35428f4b8f495f01507eac4f8cbd331.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/8cf72a54-e754-11f1-93d6-83632ec029e8"
         }
       ]
     },
@@ -108823,6 +108823,18 @@
       "description": "How everything works, explained one topic at a time.",
       "episodes": [
         {
+          "id": "art-a092912ea92b",
+          "showId": "stuff-you-should-know",
+          "showName": "Stuff You Should Know",
+          "title": "Selects: Sand Dunes: They Are What You Think They Are",
+          "description": "Sand dunes are exactly what you think they are. But still pretty interesting. Learn all about them in this classic episode! See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-19T10:00:00.000Z",
+          "duration": 2498,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/72b3c6e2-2b75-4c5a-9ea4-b52100f50287/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+          "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
+          "link": "https://omny.fm/shows/stuff-you-should-know-1/selects-sand-dunes-they-are-what-you-think-they-are"
+        },
+        {
           "id": "art-45a0fbb94728",
           "showId": "stuff-you-should-know",
           "showName": "Stuff You Should Know",
@@ -109241,18 +109253,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/99503c59-d34b-4493-949c-b4f8013dd5cc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
           "imageUrl": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
           "link": "https://omny.fm/shows/stuff-you-should-know-1/the-wilmington-massacre"
-        },
-        {
-          "id": "art-eea9a4764643",
-          "showId": "stuff-you-should-know",
-          "showName": "Stuff You Should Know",
-          "title": "Short Stuff: Weather Balloons",
-          "description": "Weather balloons are the workhorse of the meteorological world, which is why they&rsquo;ve been used daily around the world for most of a century. Let&rsquo;s salute these unsung heroes of weather prediction by getting to know them better. See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-11-04T10:00:00.000Z",
-          "duration": 820,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c7779fc4-34d1-4743-a8b5-b4ef013fc89b/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-          "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c7779fc4-34d1-4743-a8b5-b4ef013fc89b/image.jpg?t=1793042729&size=Large",
-          "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-weather-balloons"
         }
       ]
     },
@@ -110159,6 +110159,18 @@
       "description": "Daily football news, debate and reaction from the Premier League and beyond.",
       "episodes": [
         {
+          "id": "art-e8415b02ff02",
+          "showId": "bbc-football-daily",
+          "showName": "Football Daily",
+          "title": "Marcus Tavernier & James Hill: Can Bournemouth win the Europa League?",
+          "description": "Does the Bournemouth squad believe that they can win the Europa League? Betty Glover sits down with Marcus Tavernier and James Hill to discuss European ambitions and the season-so-far. What is Marco Rose really like and did it take time to adapt to his style of play? Plus, the pair discuss familial influences and national team ambitions as well.",
+          "pubDate": "2026-12-19T10:00:00.000Z",
+          "duration": 809,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptzptx.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0ptztnr.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0ptztml"
+        },
+        {
           "id": "art-d93d58dfa35f",
           "showId": "bbc-football-daily",
           "showName": "Football Daily",
@@ -110577,18 +110589,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pln5t9.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pln6hz.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0pln6dk"
-        },
-        {
-          "id": "art-00a271ae3abf",
-          "showId": "bbc-football-daily",
-          "showName": "Football Daily",
-          "title": "TCV: A hat-trick of headers and what makes a good summariser?",
-          "description": "John Murray, Ian Dennis and Alistair Bruce-Ball return with more stories from the world of commentary. John and Ian are at Wembley following the England squad announcement. Hear from Thomas Tuchel on Jobe Bellingham and Josh King's inclusions, and why it'll be difficult for Cole Palmer to get back into the squad. John also tells us which crucial piece of equipment was missing for his trip to Barcelona. And who will p",
-          "pubDate": "2026-11-06T19:52:00.000Z",
-          "duration": 3425,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plr87h.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pdqb0w.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0plqn9l"
         }
       ]
     },
@@ -110603,6 +110603,18 @@
       "site": "https://theathletic.com/podcasts/",
       "description": "Smart football analysis, tactics and reporting from The Athletic’s writers.",
       "episodes": [
+        {
+          "id": "art-393e28bd5a2a",
+          "showId": "the-athletic-fc",
+          "showName": "The Athletic FC Podcast",
+          "title": "What Is… the most absurd moment of 2026?",
+          "description": "It’s fair to say 2026 has been quite absurd in the world of football. From Thomas Frank’s Arsenal coffee cup incident in January, all the way to December, when Man United fan protestors blocked their own team’s bus from exiting the training ground ahead of their match against Coventry. Host Kate Mason is joined by the Athletic’s Tim Spiers and Dan Kilpatrick to go through the wildest moments of the year. They choose ",
+          "pubDate": "2026-12-19T06:00:00.000Z",
+          "duration": 3106,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6b2534f10651d777dbd2259a/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1786953726297-3fe5721a-6c1b-4fc0-87c6-ecf6182f5980.jpeg",
+          "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/what-is-the-most-absurd-moment-of-2026"
+        },
         {
           "id": "art-6229f0c6b3c9",
           "showId": "the-athletic-fc",
@@ -111022,18 +111034,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6aec9e153be80be7f3a4435f/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1793891857651-b59ac70f-6f42-40ad-ba43-de1fffd910f5.jpeg",
           "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/who-is-the-worst-team-in-the-premier-league"
-        },
-        {
-          "id": "art-3c1093d59c89",
-          "showId": "the-athletic-fc",
-          "showName": "The Athletic FC Podcast",
-          "title": "Jason Wilcox and the surging scrutiny on sporting directors",
-          "description": "Jason Wilcox has been in the eye of the storm at Manchester United ever since Lisandro Martinez publicly blamed the club’s Director of Football for the current balance of the squad. So with sporting directors more in vogue and recognisable than ever before, are they no longer safe from scrutiny? Kate Mason is joined by former England international Rob Green and the The Athletic's Matt Slater and Adam Crafton, plus Jo",
-          "pubDate": "2026-11-05T17:11:40.000Z",
-          "duration": 2404,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6818be7d1d28d62313ac8ef3/e/6aecb8cd2cf7bf4244418a31/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/6818be7d1d28d62313ac8ef3/1793978918716-f8bbed9d-ec83-4161-a3c5-1420e6971d97.jpeg",
-          "link": "https://shows.acast.com/the-athletic-fc-podcast/episodes/jason-wilcox-and-the-shifting-scrutiny-on-sporting-directors"
         }
       ]
     },
@@ -111048,6 +111048,18 @@
       "site": "https://www.youtube.com/@TifoFootball",
       "description": "Tactics, data and the stories behind the way football is played.",
       "episodes": [
+        {
+          "id": "art-346c23d3cc55",
+          "showId": "tifo-football",
+          "showName": "Tifo Football Podcast",
+          "title": "Ring for Analysis: Inside Man Utd’s Annual Staff Meeting",
+          "description": "Manchester United chief executive Omar Berrada generally uses the club’s annual staff meeting to reflect on the previous 12 months. Which makes this year’s gathering particularly challenging. Joe and Jon perform Ring for Analysis on an article by Laurie Whitwell, that goes inside last week’s session. https://www.nytimes.com/athletic/7865569/2026/12/16/manchester-united-premier-league-staff-meeting-analysis/ Hosted on",
+          "pubDate": "2026-12-19T07:00:00.000Z",
+          "duration": 2334,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6b241e1491cfe5b33d370eae/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg",
+          "link": "https://shows.acast.com/tifo-football-podcast/episodes/ring-for-analysis-inside-man-utds-annual-staff-meeting"
+        },
         {
           "id": "art-01ba8c00c8cd",
           "showId": "tifo-football",
@@ -111467,18 +111479,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6ad219ea0b78602b1f79b458/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg",
           "link": "https://shows.acast.com/tifo-football-podcast/episodes/ring-for-analysis-damning-verdict-on-footballs-finances"
-        },
-        {
-          "id": "art-f17a5d829d29",
-          "showId": "tifo-football",
-          "showName": "Tifo Football Podcast",
-          "title": "Man Utd Martinez fallout & Real Madrid comeback",
-          "description": "Lisandro Martinez’s home truths after Champions League defeat for Manchester United, a comeback win for Real Madrid against Roma and a humbling defeat for Manchester City against Paris St Germain were all discussed in this episode of the Tifo Football podcast. This episode of the Tifo football podcast is hosted by Joe Devine, features JJ Bull, Tomás Hill López-Menchero & Jon Mackenzie and is produced by Steve Hankey.",
-          "pubDate": "2026-10-15T16:08:31.000Z",
-          "duration": 4090,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6ad0f5bfb1eba96fa1f15637/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1792079599722-4b5ef682-800e-4c56-bebd-ae04fb702d8a.jpeg",
-          "link": "https://shows.acast.com/tifo-football-podcast/episodes/man-utd-martinez-fallout-real-madrid-comeback"
         }
       ]
     },
@@ -119949,6 +119949,18 @@
       "description": "Robert Kiyosaki’s straight-talking advice on investing, personal finance and starting a business.",
       "episodes": [
         {
+          "id": "art-e71a27ce1cc3",
+          "showId": "rich-dad-radio",
+          "showName": "Rich Dad Radio Show",
+          "title": "Buy, Hold, Diversify? Robert Kiyosaki Says WRONG (Do This Instead)",
+          "description": "Robert Kiyosaki explains why \"buy, hold, and diversify\" is the wrong advice, and the one question the rich ask instead before every investment. At 18, a smiling salesman sold Robert his first mutual fund. When he told his rich dad, he got a one-word question he couldn't answer, followed by a lesson he's carried for more than 50 years: \"I am concerned about what kind of investor you are becoming, more than what invest",
+          "pubDate": "2026-12-19T10:00:00.000Z",
+          "duration": 1687,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_12.19.26_-_Audio.mp3?dest-id=5081130",
+          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
+          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/buy-hold-diversify-robert-kiyosaki-says-wrong-do-this-instead"
+        },
+        {
           "id": "art-7e9faf6407a6",
           "showId": "rich-dad-radio",
           "showName": "Rich Dad Radio Show",
@@ -120367,18 +120379,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/RK_PC_8.22.26_-_4_asset_classes.mp3?dest-id=5081130",
           "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
           "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/the-only-four-things-worth-investing-in"
-        },
-        {
-          "id": "art-fc8f4c3ee508",
-          "showId": "rich-dad-radio",
-          "showName": "Rich Dad Radio Show",
-          "title": "How War With Iran Could Send Oil Prices Higher",
-          "description": "The Iran war and oil prices are closely connected because conflict around the Strait of Hormuz can disrupt one of the world's most important energy corridors—and the consequences can spread throughout the global economy. In this episode of The Rich Dad Radio Show, Robert Kiyosaki sits down with retired U.S. Army Colonel Douglas Macgregor to examine the conflict involving Iran from both a geopolitical and investor per",
-          "pubDate": "2026-08-19T10:00:00.000Z",
-          "duration": 1817,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/f324239a-d552-47c7-9754-1f1f4f00f388/260818_RichDad_Colonel_Douglas_Macgregor-Audio_Only_Version12.21_and_29.05.mp3?dest-id=5081130",
-          "imageUrl": "https://static.libsyn.com/p/assets/9/f/c/7/9fc772feb9b1a54f16c3140a3186d450/94e6d3b72c7f159042235bf1bc22a192.jpg",
-          "link": "https://f324239a-d552-47c7-9754-1f1f4f00f388.libsyn.com/how-war-with-iran-could-send-oil-prices-higher"
         }
       ]
     },
@@ -121729,6 +121729,18 @@
       "description": "Training advice, race stories and motivation for runners of every level.",
       "episodes": [
         {
+          "id": "art-b7ff544d070a",
+          "showId": "running-channel",
+          "showName": "The Running Channel Podcast",
+          "title": "201: Is Running A Sub-3 Marathon The New Normal?",
+          "description": "Scroll through social media, and you'd think every runner is suddenly running a sub-3 marathon. But is a sub-3 really the new normal, or are we only seeing the fastest few? The Running Channel Podcast tackles one big topic each episode, amongst helpful tips and light-hearted chat on the latest news in the running world. Hosted by Sarah Hartley (amateur runner) and Andy Baddeley (former pro runner) alongside Rick Kels",
+          "pubDate": "2026-12-19T07:00:00.000Z",
+          "duration": 2276,
+          "audioUrl": "https://episodes.captivate.fm/episode/cef42474-3551-4ee8-9a18-706a7e2a8f9a.mp3",
+          "imageUrl": "https://artwork.captivate.fm/2c7b6b55-4b3a-4ef8-8078-80b7eed870c6/XuvrsvFTLbZBGeaNXRR2A0TY.jpeg",
+          "link": "https://runningchannel.captivate.fm/episode/is-running-a-sub-3-marathon-the-new-normal"
+        },
+        {
           "id": "art-5b10b53155e1",
           "showId": "running-channel",
           "showName": "The Running Channel Podcast",
@@ -122147,18 +122159,6 @@
           "audioUrl": "https://episodes.captivate.fm/episode/ac2b5ff3-9392-4009-8191-7034bf8c9338.mp3",
           "imageUrl": "https://artwork.captivate.fm/2c7b6b55-4b3a-4ef8-8078-80b7eed870c6/XuvrsvFTLbZBGeaNXRR2A0TY.jpeg",
           "link": "https://runningchannel.captivate.fm/episode/173-the-running-questions-everyone-wants-answered"
-        },
-        {
-          "id": "art-dace5361c62f",
-          "showId": "running-channel",
-          "showName": "The Running Channel Podcast",
-          "title": "172: What Can We Learn from Elites & Why the Enhanced Games Failed",
-          "description": "Andy and Rick are joined by Mark from The Running Channel to break down an extraordinary year for elite running. In April alone, five of the ten fastest men’s marathon times in history were recorded, while this year has also seen a new women’s-only marathon world record and a new indoor 800m World Record. In the trail world, Rachel Entrekin smashed the Cocodona 250 course record by an incredible seven hours. Clearly,",
-          "pubDate": "2026-05-30T06:00:00.000Z",
-          "duration": 2909,
-          "audioUrl": "https://episodes.captivate.fm/episode/50060d19-b33c-4f29-9ea4-878f796dbb57.mp3",
-          "imageUrl": "https://artwork.captivate.fm/2c7b6b55-4b3a-4ef8-8078-80b7eed870c6/XuvrsvFTLbZBGeaNXRR2A0TY.jpeg",
-          "link": "https://runningchannel.captivate.fm/episode/172-what-amateur-runners-can-learn-from-elites-and-why-the-enhanced-games-failed"
         }
       ]
     },
@@ -131906,7 +131906,7 @@
           "id": "art-4f44dd6b297a",
           "showId": "cycling-podcast",
           "showName": "The Cycling Podcast",
-          "title": "S14 Ep131: Vuelta a Espana 2026 | Stage 11 | Vera > Calar Alto",
+          "title": "S14 Ep131: Vuelta a Espana 2026 | Stage 12 | Vera > Calar Alto",
           "description": "The 2026 Vuelta a España rolls out from Monte Carlo, and we’re on the ground for the eleventh straight year to bring you all of the action. Join Daniel Friebe, Michele Pelacci, Larry Warbasse and others for a three-week journey unlike any other. Episode sponsor Saily If you are travelling abroad and want to reduce or even eliminate roaming charges you need an eSim from Saily, brought to you by the creators of NordVPN",
           "pubDate": "2026-09-03T20:24:10.000Z",
           "duration": 4236,
@@ -141551,6 +141551,18 @@
       "description": "Hip-hop news, music and culture from Joe Budden and the JBP crew.",
       "episodes": [
         {
+          "id": "art-a876d8c9c9c9",
+          "showId": "joe-budden",
+          "showName": "The Joe Budden Podcast",
+          "title": "Episode 991 | \"The No Matter What Club\"",
+          "description": "Joe makes the mistake of bringing up Christmas bonuses (29:15) before he and Ice give two VERY different reviews of 'Avengers: Doomsday' (43:25) SPOILER ALERT . Marc and Mona share their thoughts on the Jacky Liang protests (1:10:45), Joe has a few questions about marriage when you're worth $150 billion (1:22:25), and Michelle Obama has the guys looking at former First Ladies a little differently (1:38:00). Also, new",
+          "pubDate": "2026-12-19T10:00:00.000Z",
+          "duration": 13042,
+          "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/Joe_Budden_Podcast_991.mp3?dest-id=2422538",
+          "imageUrl": "https://static.libsyn.com/p/assets/3/5/0/6/3506567a80a59cefe55e3c100dce7605/11111.png",
+          "link": "http://www.patreon.com/joebudden"
+        },
+        {
           "id": "art-baaa4619ce88",
           "showId": "joe-budden",
           "showName": "The Joe Budden Podcast",
@@ -141968,18 +141980,6 @@
           "duration": 12065,
           "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/Joe_Budden_Podcast_956.mp3?dest-id=2422538",
           "imageUrl": "https://static.libsyn.com/p/assets/6/2/1/3/62136ad95075e7f616c3140a3186d450/111.png",
-          "link": "http://www.patreon.com/joebudden"
-        },
-        {
-          "id": "art-550b57970b34",
-          "showId": "joe-budden",
-          "showName": "The Joe Budden Podcast",
-          "title": "Episode 955 | \"Lights, Lies, Action\"",
-          "description": "The JBP kicks off its latest episode discussing Lionel Richie's comments about Chris Brown & Usher (37:25) before turning to Charlamagne tha God vs. Ray Daniels due to Ray's thoughts on Roc Nation and the next JAY-Z album (1:18:41). Mona discusses the allegations against Sidney Starr (1:56:25), updates in the Lil Durk trial (2:12:33), and Marc Lamont Hill shares info on his interview with DJ Vlad (2:18:12). Also, Rus",
-          "pubDate": "2026-08-15T09:00:00.000Z",
-          "duration": 10438,
-          "audioUrl": "https://verifi.podscribe.com/rss/p/traffic.libsyn.com/secure/jbpod/Joe_Budden_Podcast_955.mp3?dest-id=2422538",
-          "imageUrl": "https://static.libsyn.com/p/assets/0/3/2/7/03277633d9ace3b9d959afa2a1bf1c87/1111.png",
           "link": "http://www.patreon.com/joebudden"
         }
       ]
@@ -150863,6 +150863,18 @@
       "description": "Military leaders share practical lessons on command, character and professional growth.",
       "episodes": [
         {
+          "id": "art-00600a83870a",
+          "showId": "green-notebook",
+          "showName": "From The Green Notebook",
+          "title": "Character Leads and Competence Follows with General Wayne Eyre",
+          "description": "Send us Fan Mail General Wayne Eyre, former Chief of the Defence Staff of Canada and author of Into the Breach: A Soldier's Journey , returns to the show to talk about his memoir. General Eyre was last on the show while he was still serving as Canada's top military officer. This time, he's retired, and he and Joe talk through the leadership lessons from his career, from brigade command to leading the Canadian Armed F",
+          "pubDate": "2026-12-19T12:00:00.000Z",
+          "duration": 4441,
+          "audioUrl": "https://www.buzzsprout.com/1410526/episodes/20292590-character-leads-and-competence-follows-with-general-wayne-eyre.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/1tc1abpcmom3bjtcnj0q6h9j8ga9?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-20292590"
+        },
+        {
           "id": "art-5aae73c483cd",
           "showId": "green-notebook",
           "showName": "From The Green Notebook",
@@ -151281,18 +151293,6 @@
           "audioUrl": "https://www.buzzsprout.com/1410526/episodes/18115277-the-7-rules-of-power-with-dr-jeffrey-pfeffer.mp3",
           "imageUrl": "https://storage.buzzsprout.com/1rajn861i5mrnpshea7qziuuyk3y?.jpg",
           "link": "https://rss.buzzsprout.com/Buzzsprout-18115277"
-        },
-        {
-          "id": "art-112a08b8ac4a",
-          "showId": "green-notebook",
-          "showName": "From The Green Notebook",
-          "title": "Wisdom Takes Work with Ryan Holiday",
-          "description": "Send us Fan Mail New York Times bestselling author Ryan Holiday returns to From the Green Notebook for his third conversation with Joe—this time diving into the themes of his latest and final book in the Stoic Virtues series, Wisdom Takes Work . In this wide-ranging conversation, Ryan and Joe discuss the importance of curiosity, humility, and deep reflection in a world where shortcuts and surface-level thinking often",
-          "pubDate": "2025-10-18T12:00:00.000Z",
-          "duration": 4046,
-          "audioUrl": "https://www.buzzsprout.com/1410526/episodes/18031752-wisdom-takes-work-with-ryan-holiday.mp3",
-          "imageUrl": "https://storage.buzzsprout.com/jxhm8749q2j7crcrhmnzmi33dwhu?.jpg",
-          "link": "https://rss.buzzsprout.com/Buzzsprout-18031752"
         }
       ]
     },
@@ -187325,6 +187325,18 @@
       "description": "Soccer betting podcast covering the Premier League and European football.",
       "episodes": [
         {
+          "id": "art-0fbd73b7d88c",
+          "showId": "bet-betting-the-pitch",
+          "showName": "Betting the Pitch",
+          "title": "Soccer Best Bets: England Premier League | La Liga | Serie A | Bundesliga",
+          "description": "Subscribe to Patreon for exclusive content: patreon.com/thereal_gwarnerFollow my picks on Twitter: twitter.com/thereal_gwarner​​🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6346162841059328",
+          "pubDate": "2026-12-19T06:33:30.000Z",
+          "duration": 1678,
+          "audioUrl": "https://anchor.fm/s/8ec002cc/podcast/play/131744966/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439883421-44100-2-1fbee6b11e24f.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/23849483/23849483-1649435547379-65dfbc27f4284.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/therealgwarner/episodes/Soccer-Best-Bets-England-Premier-League--La-Liga--Serie-A--Bundesliga-e3uj1o6"
+        },
+        {
           "id": "art-5c9cba3c5ca5",
           "showId": "bet-betting-the-pitch",
           "showName": "Betting the Pitch",
@@ -187743,18 +187755,6 @@
           "audioUrl": "https://anchor.fm/s/8ec002cc/podcast/play/127553329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2F434277590-44100-2-45f8c00463f75.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/23849483/23849483-1792121156069-780269aab556a.jpg",
           "link": "https://podcasters.spotify.com/pod/show/therealgwarner/episodes/NFL-Best-Bets-Week-6-5-3-L8-e3qj4bh"
-        },
-        {
-          "id": "art-4f2e51e5315b",
-          "showId": "bet-betting-the-pitch",
-          "showName": "Betting the Pitch",
-          "title": "Europa League Best Bets: Matchday 02",
-          "description": "Subscribe to Patreon for exclusive content: patreon.com/thereal_gwarnerFollow my picks on Twitter: twitter.com/thereal_gwarner​​🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6346162841059328",
-          "pubDate": "2026-10-15T05:43:55.000Z",
-          "duration": 1684,
-          "audioUrl": "https://anchor.fm/s/8ec002cc/podcast/play/127504095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-15%2F434209091-44100-2-846eac6a3c569.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/23849483/23849483-1649435547379-65dfbc27f4284.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/therealgwarner/episodes/Europa-League-Best-Bets-Matchday-02-e3qhk8v"
         }
       ]
     },
@@ -191401,6 +191401,18 @@
       "description": "College basketball betting podcast — lines, picks and value.",
       "episodes": [
         {
+          "id": "art-9927ba1fd5b4",
+          "showId": "bet-coast-to-coast-hoops",
+          "showName": "Coast to Coast Hoops",
+          "title": "12/19/26-Coast To Coast Hoops",
+          "description": "Today on Coast To Coast Hoops Greg recaps Thursday's results, talks to Rocco Miller of Bracketeer.org about how the top teams that scheduled this season, the sport’s top mid-majors, & sleeper teams to watch & Greg picks & analyzes EVERY Friday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit?usp=sharing Thi",
+          "pubDate": "2026-12-19T08:00:00.000Z",
+          "duration": 11962,
+          "audioUrl": "https://traffic.megaphone.fm/BRCM6441710461.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/dbd8a0c0-fb7d-11f1-a69b-4fc7c2c19a58"
+        },
+        {
           "id": "art-c00e0f8e4b92",
           "showId": "bet-coast-to-coast-hoops",
           "showName": "Coast to Coast Hoops",
@@ -191819,18 +191831,6 @@
           "audioUrl": "https://traffic.megaphone.fm/BRCM6280132229.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/7011fc2e-dffd-11f1-8f84-334e1bc5ba80"
-        },
-        {
-          "id": "art-2f692a07e75e",
-          "showId": "bet-coast-to-coast-hoops",
-          "showName": "Coast to Coast Hoops",
-          "title": "11/13/26-Coast To Coast Hoops",
-          "description": "Today on Coast To Coast Hoops Greg recaps Thursday’s results, talks to Ivetta Abramyan of Bracketeer.org about her early season takeaways, the moneyline underdogs that have cashed in recent days, & the Atlantic Sun outlook & Greg picks & analyzes EVERY Friday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit",
-          "pubDate": "2026-11-13T08:00:00.000Z",
-          "duration": 8276,
-          "audioUrl": "https://traffic.megaphone.fm/BRCM2247608603.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/daa0335a-df33-11f1-b9a5-5bbdffd428e1"
         }
       ]
     },
@@ -191846,6 +191846,30 @@
       "site": "https://vsin.com/podcasts/best-bets/",
       "description": "VSiN’s Best Bets — daily sports betting show across the major leagues.",
       "episodes": [
+        {
+          "id": "art-09318b2d1894",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "Sports Gambling Podcast | December 18, 2026 | Hour 3",
+          "description": "In this hour of the Sports Gambling Podcast, Sean Green and Ryan Kramer discuss their best parlays with 'Tale of the Tape'. Also, joining the show is Colby Dant, SGP Network, to preview his best picks for CFB. Edge Boost: New users, sign up with promo code VSiN, make a minimum $100 deposit into your EDGE Boost account, and EDGE Boost will match your deposit up to $100 https://www.edgeboost.bet/guide/?oid=198&affid=86",
+          "pubDate": "2026-12-19T06:00:15.000Z",
+          "duration": 2667,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/7fafb1cf-7a21-4260-bd5c-3d2bef14f3d3/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=7fafb1cf-7a21-4260-bd5c-3d2bef14f3d3&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-6b4e6cdb813f",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "Sports Gambling Podcast | December 18, 2026 | Hour 2",
+          "description": "In this hour of the Sports Gambling Podcast, Sean Green and Ryan Kramer preview the pleaser card in the NFL. Also, joining the show is CJ Sullivan to discuss the best ladder bets in the NFL. Edge Boost: New users, sign up with promo code VSiN, make a minimum $100 deposit into your EDGE Boost account, and EDGE Boost will match your deposit up to $100 https://www.edgeboost.bet/guide/?oid=198&affid=86 Na Hoku: Looking f",
+          "pubDate": "2026-12-19T05:36:05.000Z",
+          "duration": 2692,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/92f798b8-9ed6-445a-ace2-6f56cae92bef/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=92f798b8-9ed6-445a-ace2-6f56cae92bef&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
         {
           "id": "art-0fae97440977",
           "showId": "bet-vsin-best-bets",
@@ -192251,30 +192275,6 @@
           "pubDate": "2026-12-17T14:13:35.000Z",
           "duration": 2698,
           "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/04931d42-02d4-464e-9503-983cfef08b2c/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=04931d42-02d4-464e-9503-983cfef08b2c&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-16088098c768",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "VSiN By The Books | December 17, 2026 | Hour 1",
-          "description": "In this hour of VSiN By The Books hosts Dave Ross and Jensen Lewis talk about the NFL Week 15, College Football Playoffs, and the NBA. Dave and Jensen take a look at the TNF matchup between the 49ers and Chargers. The hosts preview the matches for the Week 15. The hosts wrap the hour up with their best bets. Start today for just $9.99—or save 50% with a VSiN Pro annual subscription. Sign up now at VSiN.com/subscribe ",
-          "pubDate": "2026-12-17T13:29:38.000Z",
-          "duration": 2698,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/01d82310-b662-416d-9c46-1c126a3dfa03/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=01d82310-b662-416d-9c46-1c126a3dfa03&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-c3e7e9796164",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "Cashing Out | | December 16, 2026 | Hour 3",
-          "description": "In this episode of Cashing Out, Dustin Swedelson previews week 15 of the NFL, College Football Bowl games and Playoff, and wraps the show up with his daily Morning Bets. Justin Tricarico joins live in-studio to discuss Thomas Castellanos line movement. Also, Wes Reynolds joined the show to analyze the Indiana vs BYU College Football Playoff game. Circa: How about a Vegas getaway on Derek Stevens? VSiN and Circa have ",
-          "pubDate": "2026-12-17T07:06:51.000Z",
-          "duration": 2681,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/f4eecad4-09e1-44c1-b769-ba2ca9175017/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=f4eecad4-09e1-44c1-b769-ba2ca9175017&feed=iXBZFZCf",
           "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
           "link": "https://www.vsin.com/about/podcasts-welcome/"
         }
@@ -216418,6 +216418,18 @@
       "description": "Intelligence, covert action and real-world espionage across MI6, the CIA, Mossad and beyond.",
       "episodes": [
         {
+          "id": "art-2c30c48abb75",
+          "showId": "secrets-and-spies",
+          "showName": "Secrets and Spies",
+          "title": "Israel After Netanyahu and Europe's Covert Campaign Against Russia | Espresso Martini",
+          "description": "In the final Espresso Martini of 2026, Chris and Matt start in Jerusalem, where former IDF chief Gadi Eisenkot has ousted Benjamin Netanyahu at the head of a fragile minority government, and ask how much actually changes on Gaza, the West Bank, Lebanon, and Iran when the tone shifts but the country doesn't. Then it's on to Legoland, a covert network of European intelligence services, grown out of a UK-led partnership",
+          "pubDate": "2026-12-19T07:00:00.000Z",
+          "duration": 3977,
+          "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/3725dfdb-8a3c-4a48-8ded-22b02118f70a/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=3725dfdb-8a3c-4a48-8ded-22b02118f70a&feed=cLTfHjFw",
+          "imageUrl": "https://image.simplecastcdn.com/images/6215cda8-011d-4ccd-9fe8-c389912a62af/97c5f9ea-6755-411a-b447-44ea2bec5bf8/3000x3000/em-73-audio-art.png?aid=rss_feed",
+          "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/?post_type=gp_podcast_episode&p=387"
+        },
+        {
           "id": "art-f1551b7de941",
           "showId": "secrets-and-spies",
           "showName": "Secrets and Spies",
@@ -216836,18 +216848,6 @@
           "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/100d72a7-5ef2-495b-9536-883b517b9e86/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=100d72a7-5ef2-495b-9536-883b517b9e86&feed=cLTfHjFw",
           "imageUrl": "https://image.simplecastcdn.com/images/50fe0e/50fe0eb3-5634-4207-8086-ad3ca4631993/100d72a7-5ef2-495b-9536-883b517b9e86/3000x3000/43649035.png?aid=rss_feed",
           "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/episodes/s10-ep44-a-spy-at-war-with-charles-beaumont/"
-        },
-        {
-          "id": "art-85b6a9369542",
-          "showId": "secrets-and-spies",
-          "showName": "Secrets and Spies",
-          "title": "No show on Saturday 9th May. We will return on 16th May. Chris has some episode recommendations from our back catalogue",
-          "description": "There will be no show on Saturday 9th May as we are on a production break. We will return on Saturday 16th May Chris has some recommendations from our back catalogue. Chris's Episode recommendations From CIA to CEO with Rupal Patel Audio: https://pod.fo/e/371b55 YouTube: https://youtu.be/94-vBjgdNzA Former CIA analyst Rupal Patel joins Chris to explore reinvention, resilience and life after intelligence, from tactica",
-          "pubDate": "2026-05-08T09:21:44.000Z",
-          "duration": 81,
-          "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/50fe0eb3-5634-4207-8086-ad3ca4631993/episodes/8eb6889b-3c2d-4d47-b0e5-6e01c2098c23/audio/128/default.mp3?aid=rss_feed&awCollectionId=50fe0eb3-5634-4207-8086-ad3ca4631993&awEpisodeId=8eb6889b-3c2d-4d47-b0e5-6e01c2098c23&feed=cLTfHjFw",
-          "imageUrl": "https://image.simplecastcdn.com/images/6215cda8-011d-4ccd-9fe8-c389912a62af/0249cd23-9e06-4e63-ad91-5f7b62f372de/3000x3000/secrets_and_spies_1.jpg?aid=rss_feed",
-          "link": "https://bleav.com/shows/secrets-and-spies-podcast-espionage-global-issues-current-affairs/episodes/no-show-on-saturday-9th-may-we-will-return-on-16th-may-chris-has-some-episode-recommendations-from-our-back-catalogue/"
         }
       ]
     },
@@ -220412,6 +220412,18 @@
       "description": "Nouman Ali Khan’s Bayyinah Q&A sessions and A Deeper Look series, collected by Muslim Central.",
       "episodes": [
         {
+          "id": "art-a78e805a0557",
+          "showId": "nouman-ali-khan-qanda",
+          "showName": "Nouman Ali Khan: Q&A & Deeper Look",
+          "title": "You Obey Allah... Except For This One Thing",
+          "description": "",
+          "pubDate": "2026-12-18T06:06:53.000Z",
+          "duration": 1673,
+          "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-you-obey-allah-except-for-this-one-thing-2026-12-18.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
+          "link": "https://muslimcentral.com/nouman-ali-khan-you-obey-allah-except-for-this-one-thing"
+        },
+        {
           "id": "art-a3e3857e7e30",
           "showId": "nouman-ali-khan-qanda",
           "showName": "Nouman Ali Khan: Q&A & Deeper Look",
@@ -220830,18 +220842,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-is-the-quran-biased-toward-men-truth-or-propaganda-q-a-2026-09-17.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
           "link": "https://muslimcentral.com/nouman-ali-khan-is-the-quran-biased-toward-men-truth-or-propaganda-qa"
-        },
-        {
-          "id": "art-ef7bd21b9e3d",
-          "showId": "nouman-ali-khan-qanda",
-          "showName": "Nouman Ali Khan: Q&A & Deeper Look",
-          "title": "The Undefeatable Force of The Quran - Deeper Look- Surah Al-Jinn",
-          "description": "",
-          "pubDate": "2026-09-15T06:00:43.000Z",
-          "duration": 1466,
-          "audioUrl": "https://podcasts.muslimcentral.com/nak/nouman-ali-khan-muslimcentral.com-the-undefeatable-force-of-the-quran-deeper-look-surah-al-jinn-2026-09-15.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/nouman-ali-khan.jpg",
-          "link": "https://muslimcentral.com/nouman-ali-khan-the-undefeatable-force-of-the-quran-deeper-look-surah-al-jinn"
         }
       ]
     },
