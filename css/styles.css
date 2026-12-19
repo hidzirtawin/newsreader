@@ -4978,37 +4978,6 @@ body.has-audio-dock {
   color: #fbbf24;
 }
 
-.drive-voice {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 56px;
-  padding: 0 22px;
-  border: 2px solid #334155;
-  background: #0f172a;
-  color: #e2e8f0;
-  font-size: clamp(1rem, 2.6vh, 1.3rem);
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.drive-voice svg {
-  width: 22px;
-  height: 22px;
-  flex-shrink: 0;
-}
-
-.drive-voice.listening {
-  border-color: var(--highlight-green, #22c55e);
-  color: var(--highlight-green, #22c55e);
-  animation: pulse 1.2s infinite;
-}
-
-.drive-voice-hint {
-  font-size: clamp(0.85rem, 2vh, 1.05rem);
-  color: #64748b;
-}
-
 .dock-drive,
 .dock-sleep {
   flex-shrink: 0;
@@ -5023,19 +4992,13 @@ body.has-audio-dock {
   color: var(--highlight-green, #22c55e);
 }
 
-.dock-voice {
-  flex-shrink: 0;
-}
-
-.dock-voice.listening,
 .dock-drive.listening {
   border-color: var(--highlight-green, #22c55e);
   color: var(--highlight-green, #22c55e);
   animation: pulse 1.2s infinite;
 }
 
-.dock-drive svg,
-.dock-voice svg {
+.dock-drive svg {
   width: 18px;
   height: 18px;
 }

@@ -330,7 +330,6 @@ const els = {
   dockCloseBtn: $('#dockCloseBtn'),
   dockBookmarkBtn: $('#dockBookmarkBtn'),
   dockDriveBtn: $('#dockDriveBtn'),
-  dockVoiceBtn: $('#dockVoiceBtn'),
   driveOverlay: $('#driveOverlay'),
   driveCloseBtn: $('#driveCloseBtn'),
   drivePlayBtn: $('#drivePlayBtn'),
@@ -339,14 +338,12 @@ const els = {
   driveBackBtn: $('#driveBackBtn'),
   driveFwdBtn: $('#driveFwdBtn'),
   driveRateBtn: $('#driveRateBtn'),
-  driveVoiceBtn: $('#driveVoiceBtn'),
   driveTitle: $('#driveTitle'),
   driveSub: $('#driveSub'),
   driveTrack: $('#driveTrack'),
   driveKicker: $('#driveKicker'),
   driveArtwork: $('#driveArtwork'),
   driveStatus: $('#driveStatus'),
-  driveVoiceHint: $('#driveVoiceHint'),
 };
 
 const state = {
@@ -11030,11 +11027,6 @@ function updateDriveOverlay() {
   }
 }
 
-/* ---- Hands-free voice commands (on-device Web Speech API) ---- */
-const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
-let voiceRecognition = null;
-let voiceListening = false;
-
 /* ---- Station logos (drive mode / lock screen) ----
  * Prefer an explicit station.logo. Otherwise resolve a brand domain and use
  * Google's favicon service (stable, no key). Falls back to the app icon. */
@@ -11139,120 +11131,6 @@ function startRadioTrackPoll() {
   const token = radioTrackToken;
   pollRadioTrack(token);
   radioTrackTimer = setInterval(() => pollRadioTrack(token), 25000);
-}
-
-function voiceSupported() { return Boolean(SpeechRecognitionCtor); }
-
-// Narrow hook: lets automated tests (and keyboard/automation fans) run the
-// same command parser the microphone uses.
-globalThis.tawinVoice = { run: runVoiceCommand, find: findStationByName, supported: voiceSupported };
-
-function setVoiceListening(on, label) {
-  voiceListening = on;
-  els.driveVoiceBtn.classList.toggle('listening', on);
-  els.driveVoiceBtn.setAttribute('aria-label', label || (on ? 'Listening…' : 'Voice command'));
-  els.dockVoiceBtn.classList.toggle('listening', on);
-}
-
-function adjustVoiceVolume(delta) {
-  const next = Math.min(1, Math.max(0, Number(els.dockVolume.value) + delta));
-  els.dockVolume.value = String(next);
-  els.audioPlayer.volume = next;
-  safeSet('newsreader_volume', String(next));
-  showToast(`Volume ${Math.round(next * 100)}%`);
-}
-
-function findStationByName(query) {
-  const clean = query.toLowerCase().replace(/[^a-z0-9. ]/g, ' ').replace(/\s+/g, ' ').trim();
-  if (!clean) return null;
-  let best = null;
-  let bestScore = 0;
-  for (const station of RADIO_STATIONS) {
-    const name = station.name.toLowerCase();
-    let score = 0;
-    if (clean === name) score = 100;
-    else if (name.includes(clean) || clean.includes(name)) score = 80;
-    else {
-      const words = name.split(/[\s.]+/).filter((word) => word.length >= 3);
-      const hits = words.filter((word) => clean.includes(word)).length;
-      if (hits && hits === words.length) score = 60;
-      else if (hits) score = 20 + hits * 10;
-      // "play BBC London": every spoken token in the station name scores high.
-      const spoken = clean.split(/[\s.]+/).filter((word) => word.length >= 3);
-      if (spoken.length && spoken.every((word) => name.includes(word))) score = Math.max(score, 75);
-    }
-    if (score > bestScore) { bestScore = score; best = station; }
-  }
-  return bestScore >= 60 ? best : null;
-}
-
-function pauseForVoice() {
-  if (state.player.type === 'podcast') {
-    podcastWantPlaying = false;
-    clearPodcastStallTimer();
-  }
-  els.audioPlayer.pause();
-  if (state.player.type === 'podcast') savePodcastPosition(true);
-}
-
-function runVoiceCommand(raw) {
-  const text = String(raw || '').toLowerCase().trim();
-  if (!text) return;
-  showToast(`Heard: “${raw}”`);
-  if (!els.driveOverlay.hidden) els.driveStatus.textContent = `“${raw}”`;
-  if (/\bnext\b.*(station|song|track)|^(next|forward)$/.test(text)) { stepPlayback(1); return; }
-  if (/\b(previous|back|last)\b.*(station|song|track)|^(previous|back)$/.test(text)) { stepPlayback(-1); return; }
-  if (/\b(pause|stop)\b/.test(text)) { pauseForVoice(); return; }
-  if (/\b(resume|continue|unpause)\b/.test(text) || /^play$/.test(text)) { togglePlayback(); return; }
-  if (/\b(louder|volume up)\b/.test(text)) { adjustVoiceVolume(0.1); return; }
-  if (/\b(quieter|softer|volume down)\b/.test(text)) { adjustVoiceVolume(-0.1); return; }
-  if (/\b(play|listen)\b/.test(text)) {
-    const query = text.replace(/\b(play|listen to|listen|radio|station|please|fm)\b/g, ' ');
-    const station = findStationByName(query);
-    if (station) { playStation(station); return; }
-    if (els.audioPlayer.src) { togglePlayback(); return; }
-    showToast('No station matched. Try “Play KROQ”.');
-    return;
-  }
-  showToast('Try: “Play KROQ”, “Next station”, or “Pause”.');
-}
-
-function startVoiceCommand() {
-  if (!voiceSupported()) {
-    showToast('Voice commands are not supported in this browser.');
-    return;
-  }
-  if (voiceListening) {
-    try { voiceRecognition?.stop(); } catch { /* already stopping */ }
-    return;
-  }
-  try {
-    if (!voiceRecognition) {
-      voiceRecognition = new SpeechRecognitionCtor();
-      voiceRecognition.lang = 'en-US';
-      voiceRecognition.interimResults = false;
-      voiceRecognition.maxAlternatives = 1;
-      voiceRecognition.onresult = (event) => {
-        const transcript = event.results?.[0]?.[0]?.transcript || '';
-        runVoiceCommand(transcript);
-      };
-      voiceRecognition.onerror = (event) => {
-        setVoiceListening(false);
-        if (event.error === 'not-allowed' || event.error === 'service-not-allowed') {
-          showToast('Microphone access is needed for voice commands.');
-        } else if (event.error !== 'aborted' && event.error !== 'no-speech') {
-          showToast('Did not catch that. Try again.');
-        }
-      };
-      voiceRecognition.onend = () => setVoiceListening(false);
-    }
-    voiceRecognition.start();
-    setVoiceListening(true, 'Listening…');
-    if (!els.driveOverlay.hidden) els.driveStatus.textContent = 'Listening…';
-  } catch {
-    setVoiceListening(false);
-    showToast('Voice commands are not available right now.');
-  }
 }
 
 const PODCAST_PROGRESS_KEY = 'newsreader_podcast_progress_v1';
@@ -12212,7 +12090,7 @@ els.dockSleepBtn?.addEventListener('click', () => {
   setSleepTimer(next);
 });
 
-// Test/diagnostic hook (same pattern as tawinVoice).
+// Test/diagnostic hook.
 globalThis.tawinSleepTimer = {
   set: (minutes) => setSleepTimer(Number(minutes) || 0),
   remainingMs: () => Math.max(0, (sleepTimer.endsAt || 0) - Date.now()),
@@ -12268,9 +12146,8 @@ document.addEventListener('visibilitychange', () => {
 els.dockCloseBtn.addEventListener('click', closeAudioDock);
 els.dockBookmarkBtn?.addEventListener('click', () => addAudiobookMark());
 
-/* Drive mode + voice controls */
+/* Drive mode controls */
 els.dockDriveBtn.addEventListener('click', openDriveMode);
-els.dockVoiceBtn.addEventListener('click', startVoiceCommand);
 els.driveCloseBtn.addEventListener('click', closeDriveMode);
 els.drivePlayBtn.addEventListener('click', togglePlayback);
 els.drivePrevBtn.addEventListener('click', () => stepPlayback(-1));
@@ -12282,12 +12159,6 @@ els.driveFwdBtn.addEventListener('click', () => {
   els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + 15);
 });
 els.driveRateBtn.addEventListener('click', () => stepPlaybackRate(1));
-els.driveVoiceBtn.addEventListener('click', startVoiceCommand);
-if (!voiceSupported()) {
-  els.dockVoiceBtn.hidden = true;
-  els.driveVoiceBtn.hidden = true;
-  els.driveVoiceHint.hidden = true;
-}
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && !els.driveOverlay.hidden) closeDriveMode();
 });

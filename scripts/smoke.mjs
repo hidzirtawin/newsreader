@@ -374,11 +374,12 @@ async function browserChecks() {
       await page.waitForSelector('#driveOverlay:not([hidden])', { timeout: 5_000 });
       const title = (await page.textContent('#driveTitle')).trim();
       assert.ok(title === 'KROQ', `drive title is ${title}`);
-      const voiceBtn = await page.evaluate(() => {
-        const el = document.getElementById('dockVoiceBtn');
-        return Boolean(el) && !el.hidden;
-      });
-      assert.ok(voiceBtn, 'voice button missing');
+      // No voice-command controls anywhere: the dock and drive mode are
+      // buttons-only.
+      const voiceControls = await page.evaluate(() => [
+        'dockVoiceBtn', 'driveVoiceBtn', 'driveVoiceHint',
+      ].filter((id) => document.getElementById(id)));
+      assert.ok(voiceControls.length === 0, `voice controls still present: ${voiceControls.join(', ')}`);
       const logoSrc = await page.evaluate(() => {
         const img = document.querySelector('#driveArtwork img');
         return img ? img.getAttribute('src') || '' : '';
@@ -405,7 +406,7 @@ async function browserChecks() {
       await page.click('#dockCloseBtn');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
-      return 'big controls + voice ready';
+      return 'big controls, no voice';
     });
 
     await check('art wall', async () => {
