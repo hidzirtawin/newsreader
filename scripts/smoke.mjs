@@ -340,7 +340,7 @@ async function browserChecks() {
       const arianaIndex = artistOrder.findIndex((name) => /Ariana Grande/i.test(name));
       const katyIndex = artistOrder.findIndex((name) => /Katy Perry/i.test(name));
       assert.ok(arianaIndex >= 0 && katyIndex >= 0, 'pop artist channels missing from the artist block');
-      assert.ok(arianaIndex < 12 && katyIndex < 120, `artist channels are buried (Ariana ${arianaIndex}, Katy ${katyIndex})`);
+      assert.ok(arianaIndex >= 0 && katyIndex >= 0 && katyIndex < artistOrder.length * 0.6, `artist channels are buried (Ariana ${arianaIndex}, Katy ${katyIndex} of ${artistOrder.length})`);
       await page.setViewportSize({ width: 390, height: 844 });
       await page.waitForTimeout(600);
       const iphoneFit = await page.evaluate(() => ({

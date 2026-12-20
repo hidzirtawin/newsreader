@@ -7628,7 +7628,7 @@ function renderRadioView() {
     'Romania', 'Lithuania', 'Middle East', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Israel',
     'Saudi Arabia', 'Qatar', 'United Arab Emirates', 'Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Jamaica',
     'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'Nouvelle Vague & Synth',
-    'J-Pop & K-Pop', 'Dance & Trance', 'EDM & DJ Radio', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
+    'J-Pop & K-Pop', 'Dance & Trance', 'EDM & DJ Radio', 'Rockstar Radio', 'Singalong Radio', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
   ];
   const ARTIST_REGION = 'Artist Radio';
   const artistRank = REGION_ORDER.length;
