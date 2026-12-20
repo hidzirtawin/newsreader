@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:32:09.320Z",
+  "updatedAt": "2026-12-20T12:46:53.916Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -458,6 +458,18 @@
       "description": "The biggest stories of the day, explained by the journalists reporting them.",
       "episodes": [
         {
+          "id": "art-e2cb170ee9f5",
+          "showId": "the-daily",
+          "showName": "The Daily",
+          "title": "This List Will Make Your Life Better in 2027",
+          "description": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List , a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good. Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.” On today’s episode of “The Sunday Daily,” Kirsch talks with host Michael Barbaro about the wisdom ",
+          "pubDate": "2026-12-20T11:00:00.000Z",
+          "duration": 2559,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=Sl5CSM3S",
+          "imageUrl": "https://image.simplecastcdn.com/images/a320151a-6588-41ea-8741-6dd30a9312b4/e5cacb83-bd49-4e7c-91a8-064c6d06a9ab/3000x3000/20thedaily_applespotify.jpg?aid=rss_feed",
+          "link": "https://www.nytimes.com/the-daily"
+        },
+        {
           "id": "art-60b0211f1dc7",
           "showId": "the-daily",
           "showName": "The Daily",
@@ -875,18 +887,6 @@
           "duration": 1799,
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a2c28723-543f-4794-be84-b46ab6007e2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a2c28723-543f-4794-be84-b46ab6007e2e&feed=Sl5CSM3S",
           "imageUrl": "https://image.simplecastcdn.com/images/b8eb8df8-42ff-4c4a-ae8b-29af83f5fd23/4915b10b-e4ce-4ad3-868c-892a166c8059/3000x3000/10thedailysunday_applespotify.jpg?aid=rss_feed",
-          "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "art-24e4ec30544d",
-          "showId": "the-daily",
-          "showName": "The Daily",
-          "title": "The 30 Greatest Living American Songwriters",
-          "description": "Roughly a year ago, a team at The New York Times Magazine set about tackling a nearly impossible task: creating a list of the greatest living American songwriters. But how to take the tens of thousands of songwriters working in this country and narrow them down to a digestible list? The answer involved thousands of voting ballots, hundreds of music industry insiders and a series of closed-door meetings among a small ",
-          "pubDate": "2026-05-03T10:00:00.000Z",
-          "duration": 2601,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9180f736-fc34-4d0a-9e91-2c950688d797/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9180f736-fc34-4d0a-9e91-2c950688d797&feed=Sl5CSM3S",
-          "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/118124e3-c6d3-44b5-8cf2-b8c4e10b4956/3000x3000/03thedaily_30songwriters_spotifyapple.jpg?aid=rss_feed",
           "link": "https://www.nytimes.com/the-daily"
         }
       ]
@@ -1348,6 +1348,18 @@
       "description": "The top business and markets stories in a short daily briefing.",
       "episodes": [
         {
+          "id": "art-0bd8f5016e0d",
+          "showId": "wsj-whats-news",
+          "showName": "WSJ What's News",
+          "title": "A Third of Everything Is Now Made in China",
+          "description": "China now accounts for about 30% of global manufacturing, compared with just 5% in 2000. And even as the U.S. has tried to push back on China’s dominance through tariffs, Beijing has doubled down on making more steel, batteries and other goods and selling them abroad. Journal senior correspondent Brian Spegele and Asia business reporter Stu Woo join Luke Vargas to discuss how China has solidified its status as the wo",
+          "pubDate": "2026-12-20T11:00:00.000Z",
+          "duration": 943,
+          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/f3a403bb-028b-4b70-96f9-99af6936f103/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=f3a403bb-028b-4b70-96f9-99af6936f103&feed=BA5QWI2p",
+          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
           "id": "art-8142958e8133",
           "showId": "wsj-whats-news",
           "showName": "WSJ What's News",
@@ -1764,18 +1776,6 @@
           "pubDate": "2026-11-30T21:55:00.000Z",
           "duration": 758,
           "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/70a86eb8-9d8f-4c87-962b-4a3fd905bb0d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=70a86eb8-9d8f-4c87-962b-4a3fd905bb0d&feed=BA5QWI2p",
-          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
-          "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "art-6fdd9718e661",
-          "showId": "wsj-whats-news",
-          "showName": "WSJ What's News",
-          "title": "SpaceX and Tesla Near $3 Trillion Mega-Merger",
-          "description": "A.M. Edition for Nov. 30. SpaceX and Tesla move closer to a merger that would consolidate Elon Musk’s business empire. WSJ reporter Ben Dummett details what could be the largest ever corporate tie-up . Plus, Nvidia CEO Jensen Huang heads to Washington D.C. to face lawmakers in a handful of hearings, as AI and its ties to China come under increasing bipartisan scrutiny . And after being hit by a drone last year, Ukrai",
-          "pubDate": "2026-11-30T11:16:00.000Z",
-          "duration": 829,
-          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/4da0d017-0e79-4b8f-8753-7dff10019081/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=4da0d017-0e79-4b8f-8753-7dff10019081&feed=BA5QWI2p",
           "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
           "link": "https://www.wsj.com/podcasts/whats-news"
         }
@@ -3573,6 +3573,18 @@
       "description": "The three stories you need to start your day.",
       "episodes": [
         {
+          "id": "art-eaf6e33fd4dd",
+          "showId": "up-first",
+          "showName": "Up First",
+          "title": "Trump’s billion-dollar National Guard deployments",
+          "description": "They’re armed, idle, and expensive. National Guard troops have been deployed in D.C. for over a year under the Trump administration’s orders to combat crime. And D.C. isn’t alone—Trump has also sent troops to cities across the country to protect federal immigration officers and facilities from protesters. These deployments have cost taxpayers over a billion dollars, and have many concerned about militarized streets. ",
+          "pubDate": "2026-12-20T08:00:00.000Z",
+          "duration": 1599,
+          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/94bbf382-1d2f-426c-b978-3203d9a950e9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=94bbf382-1d2f-426c-b978-3203d9a950e9&feed=HMwRVgVt&t=podcast&e=nx-s1-6085198&p=510318&d=1599&size=25587528",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3553x3553+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F8f%2Fa1292b0f4cfbb65a65fb287b4b9d%2F9d2fcf6d-8771-4002-9d8e-d304d8a061ed.jpeg",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6085198/trumps-billion-dollar-national-guard-deployments"
+        },
+        {
           "id": "art-7cec8fe24900",
           "showId": "up-first",
           "showName": "Up First",
@@ -3991,18 +4003,6 @@
           "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/6430874a-e7f0-4e59-b9c4-75eb2181f32d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=6430874a-e7f0-4e59-b9c4-75eb2181f32d&feed=HMwRVgVt&t=podcast&e=nx-s1-6043667&p=510318&d=774&size=12388773",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
           "link": "https://www.npr.org/2026/11/17/nx-s1-6043667/faa-tech-upgrade-update-trump-asia-agenda-petition-to-reinstate-huang-at-nvidia"
-        },
-        {
-          "id": "art-bf706919a7ae",
-          "showId": "up-first",
-          "showName": "Up First",
-          "title": "FAA Ground Stop Update, Democratic Leadership Contest, Trump's Travels To Asia",
-          "description": "Airlines are recovering from a nationwide ground stop caused by a failure during routine FAA maintenance, raising new questions about the aging air traffic control system just ahead of the Thanksgiving travel rush. Maryland Senator Chris Van Hollen is challenging Chuck Schumer to lead Senate Democrats, arguing the party’s midterm wins should not mean a return to business as usual. President Trump heads to Asia for me",
-          "pubDate": "2026-11-16T11:05:52.000Z",
-          "duration": 771,
-          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/54ea85b9-0274-4346-bce3-fcb390b24b9c/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=54ea85b9-0274-4346-bce3-fcb390b24b9c&feed=HMwRVgVt&t=podcast&e=nx-s1-6042207&p=510318&d=771&size=12339035",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
-          "link": "https://www.npr.org/2026/11/16/nx-s1-6042207/faa-ground-stop-update-democratic-leadership-contest-trumps-travels-to-asia"
         }
       ]
     },
@@ -8468,6 +8468,18 @@
       "description": "Singapore news, culture and everyday life, served fresh every weekday.",
       "episodes": [
         {
+          "id": "art-9dd5f29f8be1",
+          "showId": "daily-ketchup",
+          "showName": "The Daily Ketchup",
+          "title": "Recruiter Reveals What You Should NEVER Say in Job Interviews! | #DailyKetchup EP 583",
+          "description": "Sent out 100 job applications, only to get rejected or ghosted? What are recruiters ACTUALLY looking for, and what could you be doing wrong? In collaboration with the Ministry of Manpower Singapore, we're joined by Joshua Woo, Co-Founder of RecruitFirst, who has spent 20 years in recruitment. He takes us behind the hiring process to reveal the BIGGEST mistakes job seekers make, what recruiters notice about your resum",
+          "pubDate": "2026-12-20T10:03:08.000Z",
+          "duration": 2042,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/636a53166a6525001244077a/e/6b27a3e5b37fb97fa32781a9/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/636a53166a6525001244077a/1797760334794-2331908d-d607-4ab8-b409-e6da93c36f19.jpeg",
+          "link": "https://shows.acast.com/the-daily-ketchup-1/episodes/recruiter-reveals-what-you-should-never-say-in-job-interview"
+        },
+        {
           "id": "art-9b55969cb1d8",
           "showId": "daily-ketchup",
           "showName": "The Daily Ketchup",
@@ -8886,18 +8898,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/636a53166a6525001244077a/e/6a5dec434f67b7241722a2ed/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/636a53166a6525001244077a/1784545578175-d9fcf0dc-6421-430d-b9f0-5857086b9d60.jpeg",
           "link": "https://shows.acast.com/the-daily-ketchup-1/episodes/why-singapore-used-to-have-an-8pm-curfew"
-        },
-        {
-          "id": "art-5a5054f85242",
-          "showId": "daily-ketchup",
-          "showName": "The Daily Ketchup",
-          "title": "BOYFRIEND GOES VIRAL FOR BEING \"UGLY\"???",
-          "description": "even if you're not physically attracted to this video, can you like it plssss? (and subscribe) Hosted on Acast. See acast.com/privacy for more information.",
-          "pubDate": "2026-07-16T11:13:05.000Z",
-          "duration": 1367,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/636a53166a6525001244077a/e/6a589e2a093ccec51271b965/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/636a53166a6525001244077a/1784197518184-5c0da989-9ef2-49ce-8925-95046a461559.jpeg",
-          "link": "https://shows.acast.com/the-daily-ketchup-1/episodes/boyfriend-goes-viral-for-being-ugly"
         }
       ]
     },
@@ -10248,6 +10248,18 @@
       "description": "Berita dan cerita dari Australia dan dunia dalam Bahasa Indonesia.",
       "episodes": [
         {
+          "id": "art-8e20c4d52361",
+          "showId": "sbs-indonesian",
+          "showName": "SBS Indonesian",
+          "title": "Breaking the silence: Why is Men’s Mental Health important? - Memecah Kesenyapan: Mengapa Kesehatan Mental Pria Penting?",
+          "description": "Mental health challenges are common and treatable, yet many people continue to struggle in silence, particularly men. World Mental Health Day 2026, observed on 10 October, carries the global theme “Lived Experiences Heard: Real Voices, Real Change.” But what does this mean for men’s mental health? - Masalah kesehatan mental merupakan persoalan yang umum terjadi dan dapat ditangani. Namun, masih banyak orang yang memi",
+          "pubDate": "2026-12-20T06:03:00.000Z",
+          "duration": 1206,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/ruang-kesehatan/20261220183220_247387-indonesian-8d51f3e4-e599-4a64-871b-9b70d00dc568.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-9244-dd71-a1ae-fbfcbe360000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/ruang-kesehatan/20261220183759_288270-health-space-indo-3000x3000px-v1.jpg",
+          "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/memecah-kesenyapan-mengapa-kesehatan-mental-pria-penting/g2jkr26xp"
+        },
+        {
           "id": "art-f376cb7478cf",
           "showId": "sbs-indonesian",
           "showName": "SBS Indonesian",
@@ -10666,18 +10678,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/australia-explained-indonesian-new/20261209130030_666930-indonesian-64e55b57-1cf4-4b45-a5cf-4011eb4004df.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-530b-dc1a-a9ba-d30fe6b10000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/australia-explained-indonesian-new/20261209142956_218211-ausexpl-podcasttile-indonesian-3000x3000.jpg",
           "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/australia-explained-redfern-aktivisme-komunitas-dan-penentuan-nasib-sendiri-masyarakat-aborigin/uyq9cbbkc"
-        },
-        {
-          "id": "art-a58a80ca964f",
-          "showId": "sbs-indonesian",
-          "showName": "SBS Indonesian",
-          "title": "Learning Indonesian through cooking in a Melbourne school kitchen - Siswa Australia Belajar Bahasa Indonesia lewat Kegiatan Memasak di Sekolah Melbourne",
-          "description": "To keep secondary school students interested in learning Indonesian, this school runs a program where the students cook Indonesian dishes. - Untuk menjaga minat siswa sekolah menengah dalam mempelajari bahasa Indonesia, sebuah sekolah menjalankan program yang mengajak mereka memasak hidangan Indonesia. #sbsaudiopodcast - #sbsaudiopodcast",
-          "pubDate": "2026-12-09T01:00:00.000Z",
-          "duration": 1215,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/suara-komunitas/20261209120136_785947-indonesian-06dd0f8a-c2ca-4f07-9b79-8aaa53631c85.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-4e32-d920-a1fe-eeb70cfa0000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/suara-komunitas/20261209151313_092515-communtiyvoices-indo-3000x3000px-v1.jpg",
-          "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/siswa-australia-belajar-bahasa-indonesia-lewat-kegiatan-memasak-di-sekolah-melbourne/vd3dl4nzn"
         }
       ]
     },
@@ -10692,6 +10692,18 @@
       "site": "https://www.sbs.com.au/language/amharic/am/podcast/sbs-amharic",
       "description": "Independent SBS Audio news and stories from Australia and the amharic-speaking community.",
       "episodes": [
+        {
+          "id": "art-586c82741b18",
+          "showId": "sbs-amharic",
+          "showName": "SBS Amharic",
+          "title": "\"ዓመታዊው የስፖርት በዓል ብቸኛ ባለቤት የለውም፤ ባለቤቱ ሁላችንም ኢትዮጵያውያን ነን፤ ኑና ጥሩ ጊዜ አብረን እናሳልፍ\" ዶ/ር ተስፋዬ ይግዛው",
+          "description": "ዶ/ር ተስፋዬ ይግዛው፤ የኢትዮጵያውያን ማኅበር በቪክቶሪያ ፕሬዚደንት፤ ከታኅሳስ 13 - 18 / ዲሴምበር 23 - 27 በሜልበርን ለ30ኛ ጊዜ ስለሚከበረው ዓመታዊው የኢትዮጵያውያን እግር ኳስ ውድድር ኩነታዊ መሰናዶዎችና መርሃ ግብሮች ይናገራሉ። #sbsaudiopodcast",
+          "pubDate": "2026-12-20T07:31:00.000Z",
+          "duration": 1078,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261220183132_243900-amharic-201226-community-sports.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a2-924e-d8c9-adbf-d2ff0df20000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261220183206_824712-sbs-podcasts-sbsamharic-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/amharic/am/podcast-episode/the-30th-ethiopian-soccer-tournament-in-melbourne/0mnl4ahlf"
+        },
         {
           "id": "art-69d288a635f7",
           "showId": "sbs-amharic",
@@ -11111,18 +11123,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261116151432_558487-amharic-161126-homeland-report.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a1-e27f-d288-afa3-fb7f5ecd0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261116151435_701861-sbs-podcasts-sbsamharic-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/amharic/podcast-episode/world-bank/bsfys8q5e"
-        },
-        {
-          "id": "art-0b2273ed7e31",
-          "showId": "sbs-amharic",
-          "showName": "SBS Amharic",
-          "title": "\"የአዲስ አበባ ልጆች ማኅበርን ያቋቋምንበት ዓላማ 'ሳቃችን ይመለስ' በሚል ነው\" ድምፃዊት ሰብለ ግርማ",
-          "description": "የአዲስ አበባ ልጆች ማኅበር ፕሬዚደንት አቶ ወንድወሰን እሸቱ እና ድምፃዊት ሰብለ ግርማ፤ የአዲስ አበባ ልጆች ማኅበር የሕዝብ ግንኙነት ኃላፊ፤ ስለ ማኅበሩ አመሠራረትና ቅዳሜ ኖቬምበር 14 / ኅዳር 5 እንደምን 10 Simme St, Sunshine West የማኅበሩን 2ኛ ዓመት በልዩ የእራት ግብዣ እንደሚያከብሩ ይናገራሉ። ለመላ የማኅበረሰብ አባላት የጥሪ ግብዣ ያቀርባሉ። #sbsaudiopodcast",
-          "pubDate": "2026-11-12T12:49:00.000Z",
-          "duration": 1030,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261112235005_240160-amharic-121126-wendwosen-eshetu-and-seble-girma.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a1-cfb9-dcbe-aba1-cfbfe1da0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261113144747_590300-sbs-podcasts-sbsamharic-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/amharic/am/podcast-episode/community-event/379ki13on"
         }
       ]
     },
@@ -16061,11 +16061,11 @@
           "showId": "sbs-filipino",
           "showName": "SBS Filipino",
           "title": "Filipino Christmas in Australia: How a Sydney nurse keeps traditions, family and joy alive far from home - Paskong Pinoy sa Australia: Paano pinapanatili ng nurse mula Sydney ang tradisyon, pamilya at saya kahit malayo sa Pilipinas",
-          "description": "After 20 years in Australia, registered nurse Cheryl Mercado continues to keep Filipino Christmas traditions alive. She shares how her family celebrates the festive season while staying connected to their Filipino roots. - Dalawang dekada nang naninirahan sa Australia ang registered nurse na si Cheryl Mercado, ngunit nananatiling buhay ang mga tradisyon ng Paskong Pinoy. Ibinahagi niya kung paano pinananatili ng kany",
+          "description": "After 20 years in Australia, registered nurse Cheryl Marcelo continues to keep Filipino Christmas traditions alive. She shares how her family celebrates the festive season while staying connected to their Filipino roots. - Dalawang dekada nang naninirahan sa Australia ang registered nurse na si Cheryl Marcelo, ngunit nananatiling buhay ang mga tradisyon ng Paskong Pinoy. Ibinahagi niya kung paano pinananatili ng kany",
           "pubDate": "2026-12-20T04:42:00.000Z",
           "duration": 419,
           "audioUrl": "https://sbs-podcast.streamguys1.com/paskong-pinoy/20261220154313_496169-filipino-cc37195e-e89c-44ed-8f52-7cf69af9721c.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-913d-d8f6-abee-ddbf561e0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/paskong-pinoy/20261220162804_985997-sbs-filipino-paskong-pinoy-square-update-2025-v2.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/paskong-pinoy/20261220184049_875233-sbs-filipino-paskong-pinoy-square-update-2025-v2.jpg",
           "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/paskong-pinoy-sa-australia-tradisyon-pamilya-at-saya-kahit-malayo-sa-bayan/pi5aj34n0"
         },
         {
@@ -20486,12 +20486,12 @@
           "id": "art-d8ddede50193",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
-          "title": "Why are public holidays different across Australia? - なぜオーストラリアでは州やテリトリー政府によって祝日が違うのか？",
+          "title": "Why are public holidays different across Australia? - なぜオーストラリアでは州やテリトリーによって祝日が違うの？",
           "description": "In Australia, public holidays can mark important events, celebrate local traditions or recognise workers’ rights. Public holidays can be a welcome day off, but they can also be confusing. That’s because Australia’s public holiday calendar varies depending on where you live. From Eight Hours Day to Picnic Day, this episode explores the stories behind Australia’s public holidays and how they might affect your everyday ",
           "pubDate": "2026-12-20T07:00:00.000Z",
           "duration": 563,
           "audioUrl": "https://sbs-podcast.streamguys1.com/australia-explained-japanese-new/20261220180119_644529-japanese-7813888a-f957-4d4b-a605-44f91fe1eb94.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-8164-d8c8-adb3-bd7520840000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/australia-explained-japanese-new/20261220180122_283878-ausexpl-podcasttile-japanese-3000x3000.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/australia-explained-japanese-new/20261220185335_701584-ausexpl-podcasttile-japanese-3000x3000.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/why-are-public-holidays-different-across-australia/x99khv55e"
         },
         {
@@ -36503,6 +36503,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-b54348d20454",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bộ Nội vụ Úc tạm ngưng một số dịch vụ trực tuyến sau sự cố an ninh mạng",
+          "description": "Bộ Nội vụ Úc đã tạm thời đưa một số biểu mẫu và cổng dịch vụ trực tuyến ra khỏi hệ thống để điều tra một sự cố an ninh mạng. Động thái này diễn ra trong bối cảnh nhiều cơ quan và doanh nghiệp tại Úc liên tiếp ghi nhận các vụ việc tương tự. #sbsaudiopodcast",
+          "pubDate": "2026-12-20T08:37:00.000Z",
+          "duration": 126,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261220193758_127734-vietnamese-cyber-2012.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-9290-db6e-a9a7-9af6eb3e0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261220193956_173216-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/bo-noi-vu-uc-tam-ngung-mot-so-dich-vu-truc-tuyen-sau-su-co-an-ninh-mang/g1gprdv3n"
+        },
+        {
+          "id": "art-0a19f5c0d78f",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bản tin tối 20-12-2026",
+          "description": "Bộ Nội vụ Úc đối mặt với sự cố an ninh mạng. Sáu người thiệt mạng trong các cuộc đụng độ bạo lực tại Bangladesh. Việt Nam và Úc thúc đẩy hợp tác song phương. Và trong thể thao, Molly Picklum làm nên lịch sử lướt sóng tại Hawaii. #sbsaudiopodcast",
+          "pubDate": "2026-12-20T08:20:00.000Z",
+          "duration": 378,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261220192054_072196-vietnamese-news-2012.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-8d68-d035-a5e3-8d7b12b00000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261220192058_096568-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-20-12-2026/o43bchk1f"
+        },
+        {
           "id": "art-a51c10a64ba0",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36909,30 +36933,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/dich-vu-huu-ich/20261215210126_518579-vietnamese-54619eaa-1a46-4d38-834b-4ce23f415984.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-6eb7-d137-adee-eef747ff0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/dich-vu-huu-ich/20261215210130_849783-sbs-podcasts-dich-vu-huu-ich-3000x3000px-ltr-v4.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/dich-vu-huu-ich-co-ke-hoach-tang-xe-dien-cho-con-dip-giang-sinh-nhieu-noi-da-cam-scooter-dien/6xnou7ywz"
-        },
-        {
-          "id": "art-02b52491a22d",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Bản tin tối 15-12-2026",
-          "description": "Các tin chính: Thủ tướng Albanese cùng các nhà lãnh đạo thế giới dự hội nghị G20 tại Florida... Việt Nam cam kết xóa bỏ thuế nhập khẩu đối với gần như toàn bộ hàng Mỹ, trong khi mức thuế Mỹ áp lên hàng Việt Nam bỏ ngỏ.... và trong thể thao, Elena Rybakina được vinh danh là tay vợt nữ xuất sắc nhất năm... #sbsaudiopodcast",
-          "pubDate": "2026-12-15T09:00:00.000Z",
-          "duration": 724,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261215200128_122797-vietnamese-3b837123-5d55-4e28-9fba-1dc2ca4da8ac.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-78c9-df79-a7bb-ffefb7e00000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261215200131_477902-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-15-12-2026/4xt37y7xm"
-        },
-        {
-          "id": "art-dd1d09638dfb",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Thiếu niên 17 tuổi tuyên bố không nhận tội sát hại đầu bếp người Trung Quốc tại New York",
-          "description": "Ba thiếu niên tại New York đã bị buộc tội liên quan đến vụ hành hung ông Jie Cai Liang, một đầu bếp di dân người Trung Quốc tại thành phố New York. Đoạn phim ghi lại cảnh ông Liang bị đánh đập dã man tại một nhà ga tàu điện ngầm ở Brooklyn hồi tháng Mười Một. Theo truyền thông Hoa Kỳ, thiếu niên 17 tuổi bị buộc tội sát hại đầu bếp di dân người Trung Quốc Jie Cai Liang tại ga tàu điện ngầm ở thành phố New York đã tuyê",
-          "pubDate": "2026-12-15T06:55:00.000Z",
-          "duration": 267,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261215175546_929107-vietnamese-2b4fdf2d-486c-4c6d-a45c-fcab8e69b93c.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-7877-d035-a5e3-fc771a9d0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261215175550_309856-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/thieu-nien-17-tuoi-tuyen-bo-khong-nhan-toi-sat-hai-%C4%91au-bep-nguoi-trung-quoc-tai-new-york/3m3xasv6y"
         }
       ]
     },
@@ -49123,7 +49123,7 @@
           "id": "art-96d49c4bc4dd",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Sam Altman's Coach: How Silicon Valley's Top Minds Actually Transform Themselves | Joe Hudson",
+          "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
           "description": "Why do we repeat the exact same self destructive habits year after year after year? Executive coach Joe Hudson reveals why New Year's resolutions and personal change fail, unpacking the psychology that keeps us stuck and how to finally break free. Joe Hudson is a highly sought after executive coach and former venture capitalist who has transformed the lives of top tier entrepreneurs, politicians, and business titans ",
           "pubDate": "2026-12-17T06:00:00.000Z",
           "duration": 7423,
@@ -49135,7 +49135,7 @@
           "id": "art-c8129957c667",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
+          "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
           "description": "Can you scientifically prove the existence of Jesus without ever opening the Bible? Dr Jeremiah Johnston breaks down the physical evidence for Jesus, the resurrection, and the Shroud of Turin to show why even the fiercest skeptics are rethinking the historical record. Dr Jeremiah Johnston is an Oxford-trained historical Jesus scholar, an elected member of the Society of New Testament Studies, and a former researcher ",
           "pubDate": "2026-12-14T06:00:00.000Z",
           "duration": 8235,
@@ -72281,7 +72281,7 @@
           "pubDate": "2021-04-26T10:53:56.000Z",
           "duration": 1321,
           "audioUrl": "https://traffic.megaphone.fm/LIME6850115756.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/b46325c4-a2e6-11eb-a9b4-7f5537cd303f/image/Shipworm-Cover-FINAL.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://podcasts.apple.com/us/podcast/shipworm/id1561888136"
         },
         {
@@ -72293,7 +72293,7 @@
           "pubDate": "2018-12-17T11:30:00.000Z",
           "duration": 3080,
           "audioUrl": "https://traffic.megaphone.fm/END8175933345.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d805ce-ec7b-11e8-a994-cbb643b213d3"
         },
         {
@@ -72305,7 +72305,7 @@
           "pubDate": "2018-12-10T11:30:00.000Z",
           "duration": 2731,
           "audioUrl": "https://traffic.megaphone.fm/END4896628514.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1af04392-cd85-11e8-9b84-b3b4324a4240"
         },
         {
@@ -72317,7 +72317,7 @@
           "pubDate": "2018-12-03T14:30:00.000Z",
           "duration": 146,
           "audioUrl": "https://traffic.megaphone.fm/END6693763128.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5819690a-f6c6-11e8-85eb-e7bbc5b6d496"
         },
         {
@@ -72329,7 +72329,7 @@
           "pubDate": "2018-11-26T11:30:00.000Z",
           "duration": 2883,
           "audioUrl": "https://traffic.megaphone.fm/END8519555629.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/b5d3b974-ec7b-11e8-a994-ef0073021ae5"
         },
         {
@@ -72341,7 +72341,7 @@
           "pubDate": "2018-11-19T11:30:00.000Z",
           "duration": 265,
           "audioUrl": "https://traffic.megaphone.fm/END3656833804.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/060f45ee-eba4-11e8-be31-df1057bac157"
         },
         {
@@ -72353,7 +72353,7 @@
           "pubDate": "2018-11-12T11:30:00.000Z",
           "duration": 2245,
           "audioUrl": "https://traffic.megaphone.fm/END2272325986.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae6b2e6-cd85-11e8-9b84-0b14cf13e4c0"
         },
         {
@@ -72365,7 +72365,7 @@
           "pubDate": "2018-11-05T11:30:00.000Z",
           "duration": 519,
           "audioUrl": "https://traffic.megaphone.fm/END4015289687.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/5d38d4a2-e0b4-11e8-9218-33ed2bcc1f2c"
         },
         {
@@ -72377,7 +72377,7 @@
           "pubDate": "2018-10-30T10:30:00.000Z",
           "duration": 2416,
           "audioUrl": "https://traffic.megaphone.fm/END7807306578.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/1ae2a62e-cd85-11e8-9b84-7b4e3bd70736"
         },
         {
@@ -72389,7 +72389,7 @@
           "pubDate": "2018-10-30T10:20:00.000Z",
           "duration": 305,
           "audioUrl": "https://traffic.megaphone.fm/END8325141324.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/220f510a-6336-11e7-a0fb-9b2952152147/image/uploads_2F1608426498388-o9ucxago2y-c4519df1bdd25f4f84e4a44b4eda1f88_2FLimetown-logo-SQ-Large-2UP-PEACOCK.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/ec7aa682-db3b-11e8-8ab4-f38e5bc0d818"
         },
         {
@@ -72401,7 +72401,7 @@
           "pubDate": "2018-10-17T10:00:00.000Z",
           "duration": 116,
           "audioUrl": "https://traffic.megaphone.fm/END4497080178.mp3?updated=1539752575",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/be798aa4-d1af-11e8-aac9-0f00f16d761d/image/uploads_2F1539742611442-gna536mnn6v-2e299d4ee69925f1259af467a07c5611_2FLT2_CoverArt_1500x1500+w+logo.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/be798aa4-d1af-11e8-aac9-0f00f16d761d"
         },
         {
@@ -72413,7 +72413,7 @@
           "pubDate": "2015-12-15T16:16:00.000Z",
           "duration": 91,
           "audioUrl": "https://traffic.megaphone.fm/PPY5123317076.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3ad7ba92-6336-11e7-831d-af12bd0beaa9/image/artworks-000139673174-o6a1h8-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72425,7 +72425,7 @@
           "pubDate": "2015-12-14T08:44:00.000Z",
           "duration": 1728,
           "audioUrl": "https://traffic.megaphone.fm/PPY9056298836.mp3?updated=1506980337",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3cc63900-6336-11e7-831d-1774bfa71bca/image/artworks-000139508200-v5ytpu-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72437,7 +72437,7 @@
           "pubDate": "2015-12-08T17:19:00.000Z",
           "duration": 159,
           "audioUrl": "https://traffic.megaphone.fm/PPY2333304536.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/3f3dbf96-6336-11e7-831d-bbb59344be67/image/artworks-000139262949-sdydbl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72449,7 +72449,7 @@
           "pubDate": "2015-11-23T07:56:00.000Z",
           "duration": 2363,
           "audioUrl": "https://traffic.megaphone.fm/PPY4904467682.mp3?updated=1506980264",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/422e2a38-6336-11e7-831d-43b86352f9df/image/artworks-000139263042-9tavt1-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72461,7 +72461,7 @@
           "pubDate": "2015-11-17T16:45:00.000Z",
           "duration": 74,
           "audioUrl": "https://traffic.megaphone.fm/PPY4023729451.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4549162e-6336-11e7-831d-cb054d4f89c9/image/artworks-000139263067-pqwnij-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72473,7 +72473,7 @@
           "pubDate": "2015-11-02T10:35:00.000Z",
           "duration": 1778,
           "audioUrl": "https://traffic.megaphone.fm/PPY3648025165.mp3?updated=1540852771",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/48e1c876-6336-11e7-831d-2bd392381973/image/artworks-000139263083-h04x0j-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72485,7 +72485,7 @@
           "pubDate": "2015-10-31T13:31:00.000Z",
           "duration": 149,
           "audioUrl": "https://traffic.megaphone.fm/PPY7609801761.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4c93a64c-6336-11e7-831d-97193c9ea494/image/artworks-000139263097-xw21li-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72497,7 +72497,7 @@
           "pubDate": "2015-10-12T07:04:00.000Z",
           "duration": 2164,
           "audioUrl": "https://traffic.megaphone.fm/PPY9238840702.mp3?updated=1540853119",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f7a37fe-6336-11e7-831d-4b89679d41a9/image/artworks-000139263112-ftufq5-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72509,7 +72509,7 @@
           "pubDate": "2015-09-26T00:00:00.000Z",
           "duration": 86,
           "audioUrl": "https://traffic.megaphone.fm/PPY2140674475.mp3",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/52a15e1c-6336-11e7-831d-675ad1df9939/image/avatars-000193031993-9798hl-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72521,7 +72521,7 @@
           "pubDate": "2015-09-06T00:00:00.000Z",
           "duration": 1454,
           "audioUrl": "https://traffic.megaphone.fm/PPY6041397439.mp3?updated=1506978356",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/55b85448-6336-11e7-831d-37321fdc9c5c/image/artworks-000139263129-3i1glv-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         },
         {
@@ -72533,7 +72533,7 @@
           "pubDate": "2015-07-21T00:00:00.000Z",
           "duration": 1921,
           "audioUrl": "https://traffic.megaphone.fm/PPY1976106885.mp3?updated=1506978111",
-          "imageUrl": "https://megaphone.imgix.net/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/58d1e81a-6336-11e7-831d-eb098ed3cdd1/image/artworks-000139263149-90j6rr-original.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": ""
         }
       ]
@@ -84190,6 +84190,18 @@
       "description": "Fr. Mike Schmitz reads through the Bible with daily context and commentary.",
       "episodes": [
         {
+          "id": "art-ba805d16cdbf",
+          "showId": "bible-in-a-year",
+          "showName": "The Bible in a Year",
+          "title": "Day 354: Partakers of the Divine Nature (2026)",
+          "description": "Fr. Mike reflects on the powerful reality that the sacrament of Baptism makes us partakers of God's Divine nature, fundamentally changing us into beloved sons and daughters of God the Father. He also highlights how the second coming of Christ will come like a thief in the night, how Christians grieve with hope, and how we have to test the prophecies we hear from seers. Today's readings are 2 Peter 1-3, 1 Thessalonian",
+          "pubDate": "2026-12-20T08:15:00.000Z",
+          "duration": 1320,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/baf5cbdb-2b49-4084-a9aa-d302a1f857a0.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
+          "link": "https://bibleinayear.fireside.fm/day-354-2026"
+        },
+        {
           "id": "art-a7b1d841ce0d",
           "showId": "bible-in-a-year",
           "showName": "The Bible in a Year",
@@ -84608,18 +84620,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/7501c288-f097-4d93-b550-706664e16ad2.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
           "link": "https://bibleinayear.fireside.fm/day-321-2026"
-        },
-        {
-          "id": "art-492e9b333ec0",
-          "showId": "bible-in-a-year",
-          "showName": "The Bible in a Year",
-          "title": "Day 320: Peter's Denial Foretold (2026)",
-          "description": "As we draw near to the end of the Gospel of Luke, Fr. Mike briefly expands on the story of the poor widow’s offering, emphasizing that the Lord cares more about the size of our hearts than about the size of our gifts. Fr. Mike also underscores Jesus’ moving words to Peter when he foretells Peter’s denial. Jesus’ words remind us that no matter how fiercely the enemy tries to attack us, he is always praying for each an",
-          "pubDate": "2026-11-16T08:15:00.000Z",
-          "duration": 1453,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/6784e3e6-e36d-483e-9ea9-060e1fddd67a.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
-          "link": "https://bibleinayear.fireside.fm/day-320-2026"
         }
       ]
     },
@@ -84634,6 +84634,18 @@
       "site": "https://ascensionpress.com",
       "description": "A daily walk through the Catholic Catechism with Fr. Mike Schmitz.",
       "episodes": [
+        {
+          "id": "art-23029b3e1da5",
+          "showId": "catechism-in-a-year",
+          "showName": "The Catechism in a Year",
+          "title": "Day 354: The Prayer of the Church (2026)",
+          "description": "Through the Catechism, we learn more about the Lord’s Prayer and how it should be included in our personal prayers as well as in community during the liturgy of the Mass. In giving us the Our Father, Jesus models how we are to use this prayer to speak directly with the Father. Fr. Mike drives home that we receive the words to pray and also receive the Holy Spirit when saying this prayer. Together, the words and the H",
+          "pubDate": "2026-12-20T08:15:00.000Z",
+          "duration": 919,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/068e589c-b831-412d-b778-9189aca2b5b1.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
+          "link": "https://catechisminayear.fireside.fm/day-354-2026"
+        },
         {
           "id": "art-0d281734cd85",
           "showId": "catechism-in-a-year",
@@ -85053,18 +85065,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/6ffa5ca5-03f8-48cf-9797-f7f368f80d83.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
           "link": "https://catechisminayear.fireside.fm/day-319-2026"
-        },
-        {
-          "id": "art-d583b9429de5",
-          "showId": "catechism-in-a-year",
-          "showName": "The Catechism in a Year",
-          "title": "Day 318: Love for the Poor (2026)",
-          "description": "The Church’s charity for the poor is a “part of her constant tradition.” Fr. Mike unpacks how the poor are the “true treasure of the Church.” He emphasizes that when we give to the poor what they need, we satisfy the requirements of justice. He also reiterates the importance of mercy and showing mercy to others. Today’s readings are Catechism paragraphs 2443-2449. This episode has been found to be in conformity with ",
-          "pubDate": "2026-11-14T08:15:00.000Z",
-          "duration": 1299,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/2bd35c1f-0cb0-4a4a-9e31-de228869be49.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
-          "link": "https://catechisminayear.fireside.fm/day-318-2026"
         }
       ]
     },
@@ -101703,6 +101703,18 @@
       "description": "Yoga, mysticism and inner transformation with Sadhguru.",
       "episodes": [
         {
+          "id": "art-9a74972bc51a",
+          "showId": "sadhguru",
+          "showName": "The Sadhguru Podcast",
+          "title": "This Oil Cleanses Your Gut #DailyWisdom",
+          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
+          "pubDate": "2026-12-20T12:30:00.000Z",
+          "duration": 108,
+          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC5353437248.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/70186dba-fb97-11f1-8c4b-3bd59063cda3/image/e35428f4b8f495f01507eac4f8cbd331.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/70186dba-fb97-11f1-8c4b-3bd59063cda3"
+        },
+        {
           "id": "art-db6af4e6fb5d",
           "showId": "sadhguru",
           "showName": "The Sadhguru Podcast",
@@ -102121,18 +102133,6 @@
           "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC9997182792.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/56f76dc6-e8a6-11f1-93d9-4f7ff9afbe77/image/e35428f4b8f495f01507eac4f8cbd331.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/56f76dc6-e8a6-11f1-93d9-4f7ff9afbe77"
-        },
-        {
-          "id": "art-8a7ec62323df",
-          "showId": "sadhguru",
-          "showName": "The Sadhguru Podcast",
-          "title": "#1564 - Is Anger Needed To Be Effective?",
-          "description": "While meeting with BSF officers and personnel, Sadhguru answers a question on whether soldiers need their anger to perform well. Sadhguru explains that if you want to shoot straight, you need a balanced and equanimous mind. He discusses shifting from compulsive reaction to conscious response. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.con",
-          "pubDate": "2026-11-26T00:30:00.000Z",
-          "duration": 350,
-          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC8550945264.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/7c340190-e8aa-11f1-a2a2-bb3873ded4e1/image/96d6a6f19c102128b87c7b994306fa99.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/7c340190-e8aa-11f1-a2a2-bb3873ded4e1"
         }
       ]
     },
@@ -103928,6 +103928,18 @@
       "description": "True ghost stories and hauntings from Singapore and Southeast Asia.",
       "episodes": [
         {
+          "id": "art-8edea277a207",
+          "showId": "ghost-maps",
+          "showName": "GHOST MAPS: True Southeast Asian Horror Stories",
+          "title": "Killing a Vampire that's in love with you?! - Nosferatu (2024) Gore Bros #3",
+          "description": "For our holiday edition of Gore Brothers, Kyle and Wayne dissect the modern remake of the classic vampire film, Nosferatu (2024). In Gore Brothers, Kyle Ong and Wayne Rée dissect horror movies, from the latest releases to the most impactful and genre-defining classics. ►KYLE'S FILM RECOMMENDATIONS: Get Out (2017) https://en.wikipedia.org/wiki/Get_Out ►WAYNE'S FILM RECOMMENDATIONS: Bram Stoker’s Dracula (1992) https:/",
+          "pubDate": "2026-12-20T11:59:00.000Z",
+          "duration": 3192,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6415a23e0baefa00113bbc1e/e/6b249324f96cf174f6fa13c9/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/6415a23e0baefa00113bbc1e/1797558933355-82e72c75-4355-4b55-aee2-17ee7da7214e.jpeg",
+          "link": "https://shows.acast.com/true-southeast-asia-horror-stories-ghost-maps/episodes/6b249324f96cf174f6fa13c9"
+        },
+        {
           "id": "art-b69526207efd",
           "showId": "ghost-maps",
           "showName": "GHOST MAPS: True Southeast Asian Horror Stories",
@@ -104346,18 +104358,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/6415a23e0baefa00113bbc1e/e/68a5c966352b565deba2c889/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/6415a23e0baefa00113bbc1e/1755695397781-3b6fa557-bf76-4f89-a375-dbe4976b20ee.jpeg",
           "link": "https://shows.acast.com/true-southeast-asia-horror-stories-ghost-maps/episodes/68a5c966352b565deba2c889"
-        },
-        {
-          "id": "art-d6b6f9175248",
-          "showId": "ghost-maps",
-          "showName": "GHOST MAPS: True Southeast Asian Horror Stories",
-          "title": "Is Raihan still part of Tales From Incredible Tales? - DEAD AIR",
-          "description": "Raihan Yacob—co-host of Tales From Incredible Tales seasons one and two—chats with Kyle and Wayne about where the series is heading and, of course, shares some new ghost stories. ►FOLLOW RAIHAN YACOB HERE: YouTube Instagram TikTok ►THIS EPISODE'S HORROR RECOMMENDATIONS: Secret Promo? Tales From Incredible Tales S1 & S2 Something Strange Festival 2025 - Longest Live Podcast Walk of Courage (2024) Live to Tell the Tale",
-          "pubDate": "2025-08-13T11:59:00.000Z",
-          "duration": 4983,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6415a23e0baefa00113bbc1e/e/689bdcc6436325e2789e3f6a/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/6415a23e0baefa00113bbc1e/1755044633185-7fd483b8-29c2-4e0c-84a0-22e5e1c4f5da.jpeg",
-          "link": "https://shows.acast.com/true-southeast-asia-horror-stories-ghost-maps/episodes/689bdcc6436325e2789e3f6a"
         }
       ]
     },
@@ -129751,6 +129751,18 @@
       "description": "Evidence-based investing, market expectations and interviews with top fund managers.",
       "episodes": [
         {
+          "id": "art-cb464fa1e4e6",
+          "showId": "excess-returns",
+          "showName": "Excess Returns",
+          "title": "Earnings Grew 30%. Stocks Went Nowhere | Ben Carlson on the Strangest Market Stats of 2026",
+          "description": "Ben Carlson of Ritholtz Wealth Management explains why investors kept buying stocks through the dot-com crash and what finally shook their confidence in 2008. With so much household wealth tied to the stock market, what would it take for investors to stop buying the dip today? On this episode of Excess Returns, Ben joins Justin Carbonneau and Jack Forehand to explore how the stock market and the economy have grown mo",
+          "pubDate": "2026-12-20T12:14:15.000Z",
+          "duration": 3448,
+          "audioUrl": "https://traffic.megaphone.fm/APO6039667556.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Earnings-Grew-30--Stocks-Went-Nowhere--Ben-Carlson-on-the-Strangest-Market-Stats-of-2026-e3ul646"
+        },
+        {
           "id": "art-916006d5172f",
           "showId": "excess-returns",
           "showName": "Excess Returns",
@@ -130169,18 +130181,6 @@
           "audioUrl": "https://traffic.megaphone.fm/APO6689285467.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
           "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Bairds-Tech-Strategist-Says-This-Isnt-2000--So-Why-Is-He-Warning-Against-Buying-the-Dip-e3r14qh"
-        },
-        {
-          "id": "art-cfa81cb05923",
-          "showId": "excess-returns",
-          "showName": "Excess Returns",
-          "title": "He Asked 25 Finance Pros How They Invest Their Own Money: Brian Portnoy on What the Models Get Wrong",
-          "description": "Brian Portnoy of Shaping Wealth explores why experienced investors build very different portfolios—and what that means for your own money. In How I Invest My Money Volume Two, 25 new contributors explain how they invest their personal wealth. Brian joins Matt Zeigler to discuss what those stories reveal about the gap between an optimal portfolio on paper and one you can actually live with. From large cash reserves an",
-          "pubDate": "2026-10-23T15:02:26.000Z",
-          "duration": 3424,
-          "audioUrl": "https://traffic.megaphone.fm/APO1890454637.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/He-Asked-25-Finance-Pros-How-They-Invest-Their-Own-Money-Brian-Portnoy-on-What-the-Models-Get-Wrong-e3qvci3"
         }
       ]
     },
@@ -191401,6 +191401,18 @@
       "description": "College basketball betting podcast — lines, picks and value.",
       "episodes": [
         {
+          "id": "art-9ed1266e3b69",
+          "showId": "bet-coast-to-coast-hoops",
+          "showName": "Coast to Coast Hoops",
+          "title": "12/20/26-Coast To Coast Hoops",
+          "description": "Today on Coast To Coast Hoops Greg recaps Saturday's results, talks to Curtis Rogers of 710 Seattle Sports about how the top west coast teams, Gonzaga’s struggles, & sleeper teams to watch & Greg picks & analyzes EVERY Sunday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit?usp=sharing This podcast is now p",
+          "pubDate": "2026-12-20T08:00:00.000Z",
+          "duration": 7112,
+          "audioUrl": "https://traffic.megaphone.fm/BRCM8290389604.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/b02c0e84-fc46-11f1-928e-93232113ee2d"
+        },
+        {
           "id": "art-9927ba1fd5b4",
           "showId": "bet-coast-to-coast-hoops",
           "showName": "Coast to Coast Hoops",
@@ -191819,18 +191831,6 @@
           "audioUrl": "https://traffic.megaphone.fm/BRCM7294152397.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/7faf12ce-e0c6-11f1-8d30-eb70ef37e5b1"
-        },
-        {
-          "id": "art-aa12389d792c",
-          "showId": "bet-coast-to-coast-hoops",
-          "showName": "Coast to Coast Hoops",
-          "title": "11/14/26-Coast To Coast Hoops",
-          "description": "Today on Coast To Coast Hoops Greg recaps Friday’s results, talks to Rocco Miller of Bracketeer.org about the first two weeks of the season, the surprise teams & conferences thus far, scheduling being altered with planes being grounded, & Saturday's games, & Greg picks & analyzes EVERY Saturday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRL",
-          "pubDate": "2026-11-14T08:00:00.000Z",
-          "duration": 9837,
-          "audioUrl": "https://traffic.megaphone.fm/BRCM6280132229.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/7011fc2e-dffd-11f1-8f84-334e1bc5ba80"
         }
       ]
     },
@@ -195815,440 +195815,7 @@
       "feedUrl": "https://api.substack.com/feed/podcast/1005334.rss",
       "site": "https://www.polymathicbeing.com",
       "description": "Counterintuitive essays and conversations across disciplines, including the Polymaths Unite episode on curiosity, versatility and breaking down silos.",
-      "episodes": [
-        {
-          "id": "art-e1359fe41028",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Being Teachable",
-          "description": "Today's topic is another Mixed Mental Art , and explores a nuance in grappling with complex ideas in the octagon of life: how to learn from the most difficult teachers, circumstances, and even critique. It’s an art of being open to all available insights, including those you’d most like to ignore while constantly challenging what you know. \"Be Teachable. You don’t know everything, and you're not always right\" Get ful",
-          "pubDate": "2026-12-13T08:01:48.000Z",
-          "duration": 794,
-          "audioUrl": "https://api.substack.com/feed/podcast/166521618/858c1049e2854994b234320b6c2cfb50.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/166521618/c63ac85821243fc1f592fa24854e010e.jpg",
-          "link": "https://www.polymathicbeing.com/p/being-teachable"
-        },
-        {
-          "id": "art-d2aae82ebe2c",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "A Simple Leadership Test",
-          "description": "Today’s topic builds off of a recent LinkedIn post where I shared a study about Leaders’s aversion to remote work and how that links to narcissism. The post generated a lot of support, but there’s more to the story than simple ego. Managing remote teams provides a great litmus test for measuring overall leadership capability. It measures whether a leader is binary and authoritarian or nuanced and collaborative. The l",
-          "pubDate": "2026-12-06T08:02:01.000Z",
-          "duration": 738,
-          "audioUrl": "https://api.substack.com/feed/podcast/227555778/668f6cb6ba43c4cba22059fa503cc7b2.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/227555778/d622c6dc5f6114dcabbc4322c8a22be9.jpg",
-          "link": "https://www.polymathicbeing.com/p/a-simple-leadership-test"
-        },
-        {
-          "id": "art-eb8dcdd017cd",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Even Cultures Have Personality",
-          "description": "Today’s topic expands on our previous explorations into personality and uncovers that even cultures have different styles of engagement which, if we aren’t careful in understanding, can result in the perception that an individual may have a pathology, not a cultural personality. Let’s discover how to reclaim appreciation of personality. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-11-29T08:02:56.000Z",
-          "duration": 919,
-          "audioUrl": "https://api.substack.com/feed/podcast/192988121/75bcdba0a81b2e734afb240a757f1550.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192988121/5d7a9d0c099a3fe6f715386bcb6dbc8e.jpg",
-          "link": "https://www.polymathicbeing.com/p/even-cultures-have-personality"
-        },
-        {
-          "id": "art-bab267a8bf2e",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Pearls Before Swine",
-          "description": "Today’s topic is Mixed Mental Art , which addresses a classic maxim and shows how important it can be to our sanity in a world that demands affiliation and compliance. We’ll explore the nature of arguments and when it’s no longer prudent to continue. We’ll also learn that, while you might not cast your pearls today, you can help others refine their iron for tomorrow. Get full access to Polymathic Being at www.polymat",
-          "pubDate": "2026-11-22T08:01:45.000Z",
-          "duration": 666,
-          "audioUrl": "https://api.substack.com/feed/podcast/224074578/406cf1871ac497b608f7e805675c2855.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/224074578/76ffad6b414c8181c0b4f57149ff5b25.jpg",
-          "link": "https://www.polymathicbeing.com/p/pearls-before-swine"
-        },
-        {
-          "id": "art-80ab4ca135f6",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Just Do the Things",
-          "description": "Today’s topic examines the secrets Army Rangers use to succeed. It’s an insight that offers a slightly different view on discipline and shows how many benefits in work and life are right at your fingertips. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-11-15T08:02:30.000Z",
-          "duration": 707,
-          "audioUrl": "https://api.substack.com/feed/podcast/223422395/74dcd3df5605a2c34476018da5be1c73.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/223422395/018d299402268c3efd27faf42f43771d.jpg",
-          "link": "https://www.polymathicbeing.com/p/just-do-the-things"
-        },
-        {
-          "id": "art-f2730e57bf28",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Psychotherapy Lies",
-          "description": "Today’s topic shows how psychotherapy language is so powerful it can even uncover “trauma” in AI large language models. It’s a fascinating case that highlights the risks of therapy done wrong while also showing the value of therapy when done right. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-11-08T08:01:16.000Z",
-          "duration": 1038,
-          "audioUrl": "https://api.substack.com/feed/podcast/214736953/bc7c6df1c49e39f2fd3f9ca97654cbea.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214736953/e2accbf0cadfca5ba81221fe92d48ff5.jpg",
-          "link": "https://www.polymathicbeing.com/p/psychotherapy-lies"
-        },
-        {
-          "id": "art-6403146e49ee",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Devouring Mothers",
-          "description": "Today’s topic pairs with a previous essay, Damn the Patriarchy, and continues the exploration of the male and female structures that have been developed over the millennia to guide human social systems. It’s a deep look at history, archetypes, and societies to help uncover the good, the bad, and the ugly of who we are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-10-31T08:01:08.000Z",
-          "duration": 1295,
-          "audioUrl": "https://api.substack.com/feed/podcast/188949845/daf3ab109ef5caa0be6cdb453bd3f879.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188949845/eebafbd03a0dbd9cc39e42c11db38715.jpg",
-          "link": "https://www.polymathicbeing.com/p/devouring-mothers"
-        },
-        {
-          "id": "art-4c5b1a34b889",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Water Off a Duck’s Back",
-          "description": "Today’s topic is a reminder that we have a lot more control over our lives than many actually manage to apply. We’ll look at how much of our chaos is based on the demand that we react to everything, and how avoiding that unlocks calmness, clarity, insight, and peace as you handle chaos like water off a duck’s back. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-10-25T08:02:30.000Z",
-          "duration": 672,
-          "audioUrl": "https://api.substack.com/feed/podcast/218025316/487d95ec70ebe2ab89f84df0f8291e17.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/218025316/ac04cad9c063dea2c47b41271833b29e.jpg",
-          "link": "https://www.polymathicbeing.com/p/water-off-a-ducks-back"
-        },
-        {
-          "id": "art-097e47d8b841",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "B******t Jobs",
-          "description": "Today’s topic dives into the idea of b******t jobs, the misunderstandings of why they exist, and how misaligned incentives reward them. Once we untangle the foundational economics, we’ll explore how to eliminate the b******t to achieve meaning and satisfaction in your job. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-10-18T08:02:05.000Z",
-          "duration": 1134,
-          "audioUrl": "https://api.substack.com/feed/podcast/214049767/66fcfc409671b32bf11bf12ab2f2c41d.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214049767/b7fc6bdcb1346393cbb4792b4a5fd55d.jpg",
-          "link": "https://www.polymathicbeing.com/p/bullshit-jobs"
-        },
-        {
-          "id": "art-ddc3e6e31de4",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Mansplaining vs. Shelaborating",
-          "description": "Today’s topic risks the accusation of mansplaining to explain the nuance behind how humanity has evolved both mansplaining and shelaborating to communicate important information for our survival. By understanding the value and the difference, we can learn how to interact and communicate better. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-10-11T14:10:45.000Z",
-          "duration": 648,
-          "audioUrl": "https://api.substack.com/feed/podcast/213739591/45848f32a7501dfc7e3b82567bd19a40.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/213739591/141b428898559b1d1ff3886e594c11d3.jpg",
-          "link": "https://www.polymathicbeing.com/p/mansplaining-vs-shelaborating"
-        },
-        {
-          "id": "art-a8c2983cc4b6",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "From Front Porch Neighbors to Backyard Strangers",
-          "description": "Today’s topic explores the consequences of how our social lives transitioned from the front porch to the backyard and what that’s done to our sense of community. We’ll also look at some simple steps you can take to reconnect with those around you! Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-10-04T08:02:04.000Z",
-          "duration": 386,
-          "audioUrl": "https://api.substack.com/feed/podcast/211880416/884c71c19858c7122249aff208e76af2.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211880416/45fdc24b1b344b980107a682e57a13f5.jpg",
-          "link": "https://www.polymathicbeing.com/p/from-front-porch-neighbors-to-backyard"
-        },
-        {
-          "id": "art-d971bc7b15aa",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "How to Die Like a Boss",
-          "description": "Today's topic stares death in the eye in order to help identify what really matters regarding your legacy, your impact on life, and your ability to let it go for what comes after. Today, we’re going to learn how to die like a boss. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-09-27T08:01:49.000Z",
-          "duration": 840,
-          "audioUrl": "https://api.substack.com/feed/podcast/156786243/31baf9068b39d5f2b5eeec2b7b71ce86.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/156786243/6bb744ef17032f46c2bcc645f3ad0dd5.jpg",
-          "link": "https://www.polymathicbeing.com/p/how-to-die-like-a-boss"
-        },
-        {
-          "id": "art-84b9694ff0fc",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Problem with Polymaths",
-          "description": "Today’s topic directly addresses a critique of those who claim polymathy as their focus. We’ll explore how to balance the ego of titles, the hubris of credentials, and uncover the truth of polymathy and its value in solving wicked problems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-09-20T08:01:39.000Z",
-          "duration": 676,
-          "audioUrl": "https://api.substack.com/feed/podcast/211887958/e3c698df4f44f2887bac74fb687198f3.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211887958/c03af505472b158a704c0e8dca843e75.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-problem-with-polymaths"
-        },
-        {
-          "id": "art-da02334dc7b4",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Chit-Chat",
-          "description": "Today’s topic works through a great deal of angst surrounding small talk that too many of us dismiss as shallow or irrelevant. However, the research tells a different story of how it unlocks our superpower of social learning and rewards us with feelings of belonging, involvement, and camaraderie. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-09-13T08:01:43.000Z",
-          "duration": 552,
-          "audioUrl": "https://api.substack.com/feed/podcast/209810097/7c31a1c03158a8c8ce75b06493e0b0e6.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/209810097/6104b23ae1f906e265d338692c55ce6f.jpg",
-          "link": "https://www.polymathicbeing.com/p/chit-chat"
-        },
-        {
-          "id": "art-b332e3a64b89",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Bunnies and the Bears",
-          "description": "Today’s topic investigates two views of the world that exist across societies. It’s a simplified view with significant consequences for understanding different perspectives. It’s critical to personal relationships as well as how we can view larger social systems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-09-06T08:01:31.000Z",
-          "duration": 546,
-          "audioUrl": "https://api.substack.com/feed/podcast/191526230/f5fd6121fbe7ee6d6ffbe51234239a11.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/191526230/46443b61638c871c34b2a961e85002a7.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-bunnies-and-the-bears"
-        },
-        {
-          "id": "art-114b26557f60",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "How to be Right",
-          "description": "Today’s topic explores an old axiom of mine and how that ties into the core philosophy of Polymathic Being. The goal is to improve our ways of thinking, open ourselves to new information, and to truly learn how to be right in our search for truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-08-30T08:01:37.000Z",
-          "duration": 679,
-          "audioUrl": "https://api.substack.com/feed/podcast/206701253/59d34b601e3840cc0bf3820530c47355.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206701253/c4851bde9a801438f3d8c8467f8959e5.jpg",
-          "link": "https://www.polymathicbeing.com/p/how-to-be-right"
-        },
-        {
-          "id": "art-030d289c4c5b",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Rediscovering Awe",
-          "description": "Today’s topic is a quick reminder to slow down and appreciate the complexity of the world around you. It’s a great antidote to misery and doesn’t require anything special. We’ll introduce a simple technique that can help you find awe in almost anything. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-08-23T08:02:07.000Z",
-          "duration": 409,
-          "audioUrl": "https://api.substack.com/feed/podcast/200921698/e856902dd2facd45c5cc56008d140fce.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200921698/5b0b84d582bb71e22b91250be9c49f07.jpg",
-          "link": "https://www.polymathicbeing.com/p/rediscovering-awe"
-        },
-        {
-          "id": "art-83d283bda891",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Masking as Neurodivergent",
-          "description": "Today’s topic attempts to unmask true anti-social behaviors from the protective cover of neurodivergence. We’ll explore the current state of the neurodivergent world, identify key patterns to pay attention to, and in doing so, I truly believe that once we pull off that mask, we can create healthy, inclusive cultures. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-08-16T08:01:50.000Z",
-          "duration": 1299,
-          "audioUrl": "https://api.substack.com/feed/podcast/204272926/d6697a04d0b67bd59dd267dd53adeee7.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/204272926/99d9f4909d943af9eeebc69de1744218.jpg",
-          "link": "https://www.polymathicbeing.com/p/masking-as-nuerodivergent"
-        },
-        {
-          "id": "art-32ad172ec194",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Catastrophe of Smokey Bear",
-          "description": "Today's topic ignites the conversation about human hubris and its ecological impact when we view ourselves as masters of nature, or set apart from the consequences. It looks at the recent focus on wildfires and how they’re largely of our own creation, though, not through the reasons that are often provided. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-08-09T08:00:28.000Z",
-          "duration": 653,
-          "audioUrl": "https://api.substack.com/feed/podcast/155961963/7279d9439249887b6484a4a40b0e6245.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/155961963/48d8474ab6c21d6fe63531147171a0ad.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-catastrophe-of-smoky-the-bear"
-        },
-        {
-          "id": "art-44c4fc8483e7",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Noble Savage",
-          "description": "Today’s topic explores the mythos of tribal cultures worldwide. When we dig just below the surface, we find the same humans, the same issues, and the same struggles, whether in the Amazon jungles, among American tribes, or in the cities of the world. We’ll also discover how to reconnect with the land to ensure thriving. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-08-02T08:00:55.000Z",
-          "duration": 904,
-          "audioUrl": "https://api.substack.com/feed/podcast/202459162/e2ae2fe3721a8650c32bdf8e1b801c92.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/202459162/39013506b45e261692d4412536fb4421.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-noble-savage"
-        },
-        {
-          "id": "art-103790cf0fbc",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Hack Your Brain! A dynamic exploration into Counterintelligence and Mixed Mental Arts",
-          "description": "Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-07-29T17:41:24.000Z",
-          "duration": 4404,
-          "audioUrl": "https://api.substack.com/feed/podcast/208857381/0ef661e74de60a6dbc248b93550bdaf9.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/208857381/e53c1ee31b13c3c2018dcf5046d802b5.jpg",
-          "link": "https://www.polymathicbeing.com/p/hack-your-brain-a-dynamic-exploration"
-        },
-        {
-          "id": "art-659e775eb834",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Damn the Patriarchy",
-          "description": "Today’s topic investigates the nuance between the Patriarchy and the Matriarchy and how our common misunderstandings of what they really are deny us an understanding of what it truly means to be human. Let’s strip back the false binaries and fictions to find out how nature optimized us for both. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-07-26T08:01:20.000Z",
-          "duration": 1053,
-          "audioUrl": "https://api.substack.com/feed/podcast/201486135/fa580c30730c2eec582c6a1dd524fd3d.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/201486135/fc7faaa4d55a35b231e653df640d06d3.jpg",
-          "link": "https://www.polymathicbeing.com/p/damn-the-patriarchy"
-        },
-        {
-          "id": "art-173447d323d9",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Earning Life",
-          "description": "Today’s topic addresses a common misunderstanding that our survival in a hostile natural world has become systematized through complex transactional mediums which are misinterpreted as requiring humans to pay to live. We’ll step back from the moral language and dive into evolutionary biology to see the truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-07-19T08:01:10.000Z",
-          "duration": 594,
-          "audioUrl": "https://api.substack.com/feed/podcast/206055175/c03f58b91317cbdde3de969f9018eaa6.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206055175/08c8ed99857cd8fd61ae537ef6e880ff.jpg",
-          "link": "https://www.polymathicbeing.com/p/earning-life"
-        },
-        {
-          "id": "art-f1d774afa107",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Laugh at Yourself",
-          "description": "Today’s topic adds to our toolkit of Mixed Mental Arts and provides another way to embrace humility, which we first explored in Embracing our White Belts . This powerful art can be applied to politics, our life circumstances, and to our own behaviors to uncover the absurd things we do, and then laugh them away. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-07-12T08:02:18.000Z",
-          "duration": 710,
-          "audioUrl": "https://api.substack.com/feed/podcast/188314704/2f90921b53c5bd297f14056c62d2b02d.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188314704/b544bd66ef711796b4a4b34a77d6f11c.jpg",
-          "link": "https://www.polymathicbeing.com/p/laugh-at-yourself"
-        },
-        {
-          "id": "art-ce8343b59233",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "A Defense of Populism",
-          "description": "Today’s topic strives to untangle and understand what is actually meant when we use populism as a pejorative. As with much of politics, we find that its use reflects a fundamental misunderstanding of a critically important concept, and that the solution is far easier to achieve individually than we’re told. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-07-05T08:01:58.000Z",
-          "duration": 735,
-          "audioUrl": "https://api.substack.com/feed/podcast/184383367/e144902bb61c5b363e25e2d29e695c8c.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/184383367/641f84a849223edc05aa9e4228c51b18.jpg",
-          "link": "https://www.polymathicbeing.com/p/a-defense-of-populism"
-        },
-        {
-          "id": "art-9fed9a217d26",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Original Porn",
-          "description": "Today’s topic wrangles with a contradiction between male and female consumption of erotic content. Men tend to prefer visual, and women tend to prefer verbal. This, in itself, isn’t the contradiction; that occurs when we have such different perspectives on the acceptability of those media as well as the twists and turns of female sexuality we aren’t supposed to discuss in polite company. Let’s go deeper! Get full acc",
-          "pubDate": "2026-06-28T12:02:45.000Z",
-          "duration": 996,
-          "audioUrl": "https://api.substack.com/feed/podcast/197283999/d55202f873f8f8bc8ad30c601f60e95c.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/197283999/497271a86db93ff0a24943b5a346bb00.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-original-porn"
-        },
-        {
-          "id": "art-a196f96d684a",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Don't Lose Your Voice",
-          "description": "Today’s topic addresses the challenges of an uncritical use of AI in writing. On the one hand, AI represents a transformative tool that can help unlock creativity, improve research, sharpen arguments, and challenge bias. On the other hand, it can lull the author into a sense of agreement, feeding their ego, and drowning their voice in the banality of the average. Let’s dig into the consequences and the solution. Get ",
-          "pubDate": "2026-06-21T11:02:49.000Z",
-          "duration": 991,
-          "audioUrl": "https://api.substack.com/feed/podcast/200481113/9f66694e392e0604b0cdf79b4141df34.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200481113/f2317b1dad5a655bef527b2ec99b42c5.jpg",
-          "link": "https://www.polymathicbeing.com/p/dont-lose-your-voice"
-        },
-        {
-          "id": "art-e83b4198d2c3",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Unsettling Science",
-          "description": "Today’s Topic is Part 11 in our Keys to Innovation series and tackles the idea of “Settled Science,” showing just how myopic and resistant to new information that idea really is. Worse, it lacks creativity and locks out innovation when consensus can no longer be challenged, preventing us from learning, unlearning, and relearning. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-06-14T08:01:09.000Z",
-          "duration": 699,
-          "audioUrl": "https://api.substack.com/feed/podcast/198284827/7d70e5a0c2f3bdb5727525e2b10470ba.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/198284827/0afa83cb0b259f21b5be71fabf09388f.jpg",
-          "link": "https://www.polymathicbeing.com/p/unsettling-science"
-        },
-        {
-          "id": "art-13863a39d93f",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Two Rules of Life",
-          "description": "Today’s topic forces us to face two rules that govern our lives. The first is evolutionary biology, and the second is soul maturation. We’ll see how ignoring these two rules creates chaos in society and how understanding, appreciating, and embracing them creates fulfillment. A quick caveat before we get going: This topic is going to make many people uncomfortable, and my intent isn’t to offend. I’m trying, without mo",
-          "pubDate": "2026-06-07T08:01:00.000Z",
-          "duration": 1808,
-          "audioUrl": "https://api.substack.com/feed/podcast/196486718/d914b5cb1845f53d2509948da91470f4.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/196486718/0bef03d80ead69bc68d1485ef77c7bd8.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-two-rules-of-life"
-        },
-        {
-          "id": "art-f90ffabf7124",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Functional Fittness",
-          "description": "Today’s topic introduces two amazing writers on Substack who are helping improve the health and resilience of… anyone. The focus is on Functional Fitness, which simply means being able to do what you want, when you want, without significant limitations, no matter your age, condition, or experience. You’ll discover that, when you embrace the challenge, how much potential you’ve left on the table. Get full access to Po",
-          "pubDate": "2026-05-31T08:02:22.000Z",
-          "duration": 779,
-          "audioUrl": "https://api.substack.com/feed/podcast/189898491/5e83ca54964d0251ce0bccb97c280554.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/189898491/8b11c7eac957ea3f9bf3723ad81b3c26.jpg",
-          "link": "https://www.polymathicbeing.com/p/functional-fittness"
-        },
-        {
-          "id": "art-84b59dd3b9bd",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Embracing PolyPaths",
-          "description": "Today’s topic builds on a new concept that resonated with me: the idea of a PolyPath as opposed to a Polymath. It’s the same thing from a different framing that I’ll exemplify as we explore the multiple paths my career has taken. It’s been both an asset and a liability, but understanding what it means can also help take the fear away from others who would like to try something new. This one is extra special as it’s m",
-          "pubDate": "2026-05-24T08:02:06.000Z",
-          "duration": 644,
-          "audioUrl": "https://api.substack.com/feed/podcast/193255367/2e20fc3f405b88e11db652d06529210b.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/193255367/eb00c3e2552e5f40aabba630d50431a1.jpg",
-          "link": "https://www.polymathicbeing.com/p/embracing-polypaths"
-        },
-        {
-          "id": "art-cfd6e484dc05",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "\"I Am\"",
-          "description": "Today’s topic is another collaboration with my cousin and co-conspirator Jared Bruder . It explores the idea of embodying Christian ideals and the challenge to be Christ-like. We also explore how this same pattern exists across multiple religions and philosophies, and how it is the most rewarding place to be. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-05-17T08:01:38.000Z",
-          "duration": 1468,
-          "audioUrl": "https://api.substack.com/feed/podcast/183685427/28e8e8625031988dc0b23ceb9c5547df.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/183685427/7cadf2b2fe427a79ff762ea71350417a.jpg",
-          "link": "https://www.polymathicbeing.com/p/i-am"
-        },
-        {
-          "id": "art-a773048a0379",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Maiden, Mother, and Crone",
-          "description": "Today’s topic looks at the importance of the unique phases of human femininity that differentiate us from much of the natural world. We’ll explore the power behind each of the three phases as well as the shadow archetypes that emerge when we don’t properly mature through those phases. At the end, you’ll get a preview of my third novel, Rebirth, where these ideas are fused together. Music credit to @meditativemind htt",
-          "pubDate": "2026-05-10T08:01:58.000Z",
-          "duration": 1042,
-          "audioUrl": "https://api.substack.com/feed/podcast/180275740/c6a398fa8065e767b2a3a8064c77c076.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/180275740/54a92e03caeac24e8e79d0443f6502b1.jpg",
-          "link": "https://www.polymathicbeing.com/p/maiden-mother-and-crone"
-        },
-        {
-          "id": "art-075ae5f613bb",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "True Neurodivergence",
-          "description": "Today’s topic introduces a new systems thinker as we collaborate to tease apart the drivers of the nerodivergent craze. In doing so, we’ll discover just how broad neurotypical really is, how that unlocks appreciation of diversity, and how the truly neurodivergent aren’t who we, or they, think they are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-05-03T08:01:28.000Z",
-          "duration": 985,
-          "audioUrl": "https://api.substack.com/feed/podcast/192868565/e91becdf84885e90c4ff8852b62d1a3e.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192868565/70701ebeb0d1e0a816bb09a4c504a549.jpg",
-          "link": "https://www.polymathicbeing.com/p/true-neurodivergence"
-        },
-        {
-          "id": "art-26bef7d1195b",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "The Science of Good Enough",
-          "description": "Today’s topic is Part Ten in the Keys to Innovation series, continuing to explore how to unlock your capability both personally and professionally. The Science of Good Enough helps to put aside the fear of imperfection, bracket the outcome against continuous maturation, and reduce the overall effort of success. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-04-26T08:02:56.000Z",
-          "duration": 463,
-          "audioUrl": "https://api.substack.com/feed/podcast/194930840/a0ffd4ee6d3c5136efcb6f3f892166e0.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/194930840/60440f6ad93a5586009efc72c4e0d9e9.jpg",
-          "link": "https://www.polymathicbeing.com/p/the-science-of-good-enough"
-        },
-        {
-          "id": "art-212fc038aa20",
-          "showId": "polymaths-unite",
-          "showName": "Polymaths Unite — Polymathic Being",
-          "title": "Introspect Don't Project",
-          "description": "Today’s topic addresses our desire to change the world as we see best while failing to change the one thing we can: ourselves. This is where these topics become so important because the real work is facing what we see in the mirror and recognizing that we have the power to fix what we see… as long as we understand the reflection. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
-          "pubDate": "2026-04-19T08:01:02.000Z",
-          "duration": 534,
-          "audioUrl": "https://api.substack.com/feed/podcast/191629852/aa2a74b8d3fe9471f6916d78cc139107.mp3",
-          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/191629852/85680253f95ee43642c27d85e4c68fcf.jpg",
-          "link": "https://www.polymathicbeing.com/p/introspect-dont-project"
-        }
-      ]
+      "episodes": []
     },
     {
       "id": "kitchen-think",
@@ -214589,6 +214156,18 @@
       "description": "A detailed narrative history of England from the Anglo-Saxons to the modern era.",
       "episodes": [
         {
+          "id": "art-bc738556f459",
+          "showId": "history-of-england",
+          "showName": "The History of England",
+          "title": "The birth of a heir changes everything and launches a revolution",
+          "description": "The birth of James' heir changed everything, for the English and also for William. By the time the invading Dutch army landed, lead ashore by the Scottish rebel regiment, rebels were ready in York, Cheshire, the Welsh borders and elsewhere. Despite being at the head of a large well equipped army, James was assailed by a stream of bad news. And if he failed - what would follow? For maps, resources, transcripts or to b",
+          "pubDate": "2026-12-20T08:00:00.000Z",
+          "duration": 3574,
+          "audioUrl": "https://sphinx.acast.com/p/acast/s/thehistoryofengland/e/6b25aa9119ca82b125746265/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/611e6f1506c05e01b3f408d6/1797630180063-5b0e8ac5-07e7-4811-8a59-8a550ad68f0f.jpeg",
+          "link": "https://shows.acast.com/thehistoryofengland/episodes/the-birth-of-a-heir-changes-everything-and-launches-a-revolu"
+        },
+        {
           "id": "art-fc70b91e0b15",
           "showId": "history-of-england",
           "showName": "The History of England",
@@ -215007,18 +214586,6 @@
           "audioUrl": "https://sphinx.acast.com/p/acast/s/thehistoryofengland/e/691871a8c66f88b09271aced/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/611e6f1506c05e01b3f408d6/1763209185320-e417ea8d-df31-4fdf-bf16-ee7afdbd7232.jpeg",
           "link": "https://shows.acast.com/thehistoryofengland/episodes/434-return-of-the-king"
-        },
-        {
-          "id": "art-fad725990e3f",
-          "showId": "history-of-england",
-          "showName": "The History of England",
-          "title": "433 9.1 Restoration, Revolution and the English Enlightenment",
-          "description": "In this first episode of Series 9, a a chance to talk about some of the themes which will drive our period of 1660 to 1715. The continuing role of religion in politics, the Rage of Parties, the varying fortunes and influences of the Three Kingdoms, the growing involvement of Britain in European conflict. But most of all a growing transformation of society, the age of improvement, the 'crucible of modernity' - the Eng",
-          "pubDate": "2025-11-09T08:00:00.000Z",
-          "duration": 2076,
-          "audioUrl": "https://sphinx.acast.com/p/acast/s/thehistoryofengland/e/690cc21f120d3662b7b39d6f/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/611e6f1506c05e01b3f408d6/1762443531321-054ff448-921b-4bef-8e23-d4a21c85cc3d.jpeg",
-          "link": "https://shows.acast.com/thehistoryofengland/episodes/433-101-restoration-revolution-and-the-english-enlightenment"
         }
       ]
     },
