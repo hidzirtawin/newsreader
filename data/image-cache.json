@@ -1373,7 +1373,7 @@
   },
   "https://www.gmanetwork.com/news/": {
     "imageUrl": "https://images.gmanews.tv/webpics/2015/10/default_new_2015_10_12_15_40_12.jpg",
-    "at": 1796547196856
+    "at": 1797751495257
   },
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916312": {
     "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748198",
@@ -22150,5 +22150,105 @@
   "https://www.goal.com/en/news/bloody-scene-spoils-barcelona-s-big-night-worrying-injury-for-flick-s-goalkeeper/bltbfd98de2f7f924bb": {
     "imageUrl": "https://assets.goal.com/images/v3/getty-2310019582/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DAORRGY4A====/GettyImages-2310019582.jpg",
     "at": 1797744519739
+  },
+  "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2779ba85-1797749178.jpg?resize=1920%2C1440",
+    "at": 1797751491559
+  },
+  "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354005135117-1797741899.jpg?resize=1920%2C1440",
+    "at": 1797751491575
+  },
+  "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/": {
+    "imageUrl": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZDSO.jpg?w=650",
+    "at": 1797751491610
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797747986.jpg?resize=1920%2C1080&quality=80",
+    "at": 1797751491659
+  },
+  "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&quality=80",
+    "at": 1797751491677
+  },
+  "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797163547.jpg?resize=1920%2C1440",
+    "at": 1797751491750
+  },
+  "https://www.cnn.com/2026/12/20/sport/miami-defeats-texas-tech": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-20t020727z-1316366457-mt1usatoday30630824-rtrmadp-3-ncaa-football-cfp-national-playoff-first-round-texas-tech-at-miami-fl.JPG?c=16x9&q=w_800,c_fill",
+    "at": 1797751491882
+  },
+  "https://www.cnn.com/2026/12/19/sport/bucks-penalized-salary-cap-circumvention-intl-hnk": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1042568764.jpg?c=16x9&q=w_800,c_fill",
+    "at": 1797751492056
+  },
+  "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/beff54d9-9b8c-4b1f-bc3f-a0772004137d/thumbnail/1200x630/8453a3c967a1c3451788110ebdecc201/gettyimages-2309072295.jpg",
+    "at": 1797751492731
+  },
+  "https://www.beritaharian.sg/sukan/dua-gol-gakpo-lonjak-liverpool-tangga-ketiga-selepas-tewaskan-tottenham": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/a05f1777847be191e599aebd84e7ce814cca0fa75ab3ba85f849f64fad1e296f?t=og",
+    "at": 1797751493650
+  },
+  "https://www.channelnewsasia.com/sport/injuries-hit-australia-new-zealand-extend-lead-222-runs-in-second-test-6727666": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--J91WswX8--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/one-cms/images/2021-06/sport.png?itok=tWViTKI2",
+    "at": 1797751493991
+  },
+  "https://www.jpost.com/middle-east/article-918731": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751516",
+    "at": 1797751494489
+  },
+  "https://www.jpost.com/american-politics/article-918729": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751513",
+    "at": 1797751494499
+  },
+  "https://www.jpost.com/american-politics/article-918727": {
+    "imageUrl": "https://www.jpost.com/httphandlers/showimage.ashx?id=329135",
+    "at": 1797751494541
+  },
+  "https://www.jpost.com/american-politics/article-918724": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
+    "at": 1797751494752
+  },
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740534",
+    "at": 1797751494780
+  },
+  "https://indianexpress.com/article/education/iit-bombay-early-induction-programme-nit-students-mtech-phd-nith-nita-svnit-vnit-nagpur-admission-11012437/": {
+    "imageUrl": "https://images.indianexpress.com/2026/12/iit-bombay-iitbac.jpg",
+    "at": 1797751494870
+  },
+  "https://www.livemint.com/news/india/lupin-sells-brazilian-arm-medquimica-for-40-million-heres-what-changes-11797745950491.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/20/600x338/lupin_1797747219833_LxMw_1797747224700_b0uE_984d5eff-f87e-46ed-ade3-26222ead8d83_Jrwq.png",
+    "at": 1797751496013
+  },
+  "https://www.businesstimes.com.sg/opinion-features/lutnick-has-raised-interesting-questions-about-bessent-and-greer": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/98893218b3de61b6072f173f829d1d1083a15545ac86c2ce245bff6ad6d3b4c0?t=og&f=webp&w=240",
+    "at": 1797751496320
+  },
+  "https://tass.com/emergencies/2238431": {
+    "imageUrl": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261220/1496859.jpg",
+    "at": 1797751496849
+  },
+  "https://www.chosun.com/english/industry-en/2026/12/20/TKZA5U4SLBAWLFFOYGMYHZII7Y/": {
+    "imageUrl": "https://www.chosun.com/resizer/v2/2YVMJEWADFEJVLJ4GYMPMYUY5A.jpg?auth=359741b3d2bd4cce9ce3c8b519acc7823c164c0e9985ca9ada42c42ab7b8b21e&width=1200&height=630&smart=true",
+    "at": 1797751497615
+  },
+  "https://www.goal.com/en/news/barcelona-goalkeeper-joan-garcia-nose-injury-real-sociedad-hansi-flick/blt2efae21680f52615": {
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2310019582/crop/MM5DGMRQGA5DCOBQGA5G433XMU5DAORQ/GettyImages-2310019582.jpg",
+    "at": 1797751498774
+  },
+  "https://boxingnews.com/news/brian-norman-jr-vs-abel-ramos-result-and-reaction": {
+    "imageUrl": "https://boxingnews.com/api/og?type=news&title=Brian+Norman+Jr.+beats+Abel+Ramos+by+UD+on+19+December+2026&sport=boxing",
+    "at": 1797751498846
+  },
+  "https://boxingnews.com/news/liam-paro-vs-devin-haney-result-and-reaction": {
+    "imageUrl": "https://boxingnews.com/api/og?type=news&title=Devin+Haney+beats+Liam+Paro+by+UD+on+19+December+2026&sport=boxing",
+    "at": 1797751498933
+  },
+  "https://boxingnews.com/news/jesus-ramos-vs-francis-hogan-result-and-reaction": {
+    "imageUrl": "https://boxingnews.com/api/og?type=news&title=Jesus+Ramos+beats+Francis+Hogan+by+KO+in+round+12+on+19+December+2026&sport=boxing",
+    "at": 1797751499367
   }
 }
