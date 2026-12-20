@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=338">
+  <link rel="stylesheet" href="./css/styles.css?v=339">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -250,6 +250,17 @@
           </svg>
         </span>
         <span class="quick-access-text"><strong>Art</strong><small>Paintings & sculpture</small></span>
+      </button>
+      <button type="button" class="quick-access-card" data-open-drive aria-pressed="false" title="Open drive mode">
+        <span class="quick-access-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 11l1.6-4.8A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.2L19 11"></path>
+            <path d="M3 11h18v6H3z"></path>
+            <circle cx="7.5" cy="17.5" r="1.8"></circle>
+            <circle cx="16.5" cy="17.5" r="1.8"></circle>
+          </svg>
+        </span>
+        <span class="quick-access-text"><strong>Drive</strong><small>Now playing</small></span>
       </button>
     </section>
     <nav class="topics-bar" id="topicsBar" aria-label="News topics"></nav>
@@ -1038,6 +1049,10 @@
       <button id="driveRateBtn" class="drive-btn drive-btn-small drive-rate" type="button" aria-label="Playback speed">1×</button>
     </div>
     <div id="driveStatus" class="drive-status" role="status"></div>
+    <div class="drive-picker">
+      <div id="driveChips" class="drive-chips" aria-label="Browse radio and podcasts"></div>
+      <div id="driveStationList" class="drive-station-list"></div>
+    </div>
   </div>
 
   <div id="appToast" class="toast" role="status" aria-live="polite" hidden>

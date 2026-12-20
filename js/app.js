@@ -342,6 +342,8 @@ const els = {
   driveSub: $('#driveSub'),
   driveTrack: $('#driveTrack'),
   driveKicker: $('#driveKicker'),
+  driveChips: $('#driveChips'),
+  driveStationList: $('#driveStationList'),
   driveArtwork: $('#driveArtwork'),
   driveStatus: $('#driveStatus'),
 };
@@ -7610,6 +7612,27 @@ function toggleFavoriteStation(id) {
   return favorites.has(id);
 }
 
+// Region order: countries and news desks first, themes next, and the big
+// artist-radio block last so it reads as one section. Shared by the radio
+// desk and the drive-mode picker.
+const RADIO_REGION_ORDER = [
+  'Malaysia', 'Singapore', 'Indonesia', 'Indonesia · Bali', 'Thailand', 'China', 'Vietnam', 'Philippines',
+  'Taiwan', 'Hong Kong', 'Myanmar', 'Cambodia', 'Laos', 'Brunei', 'Japan · Korea',
+  'United Kingdom', 'United States', 'Canada', 'Australia', 'France', 'Brazil', 'Spain', 'Greece', 'Bulgaria',
+  'Romania', 'Lithuania', 'Middle East', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Israel',
+  'Saudi Arabia', 'Qatar', 'United Arab Emirates', 'Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Jamaica',
+  'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'Nouvelle Vague & Synth',
+  'J-Pop & K-Pop', 'Dance & Trance', 'EDM & DJ Radio', 'Rockstar Radio', 'Singalong Radio', 'Classical',
+  'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
+];
+const ARTIST_REGION_NAME = 'Artist Radio';
+
+function radioRegionRank(name) {
+  if (name === ARTIST_REGION_NAME) return RADIO_REGION_ORDER.length;
+  const index = RADIO_REGION_ORDER.indexOf(name);
+  return index === -1 ? RADIO_REGION_ORDER.length - 0.5 : index;
+}
+
 function renderRadioView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'radio';
@@ -7621,15 +7644,7 @@ function renderRadioView() {
 
   // Region order: countries and news desks first, themes next, and the big
   // artist-radio block last so it reads as one section.
-  const REGION_ORDER = [
-    'Malaysia', 'Singapore', 'Indonesia', 'Indonesia · Bali', 'Thailand', 'China', 'Vietnam', 'Philippines',
-    'Taiwan', 'Hong Kong', 'Myanmar', 'Cambodia', 'Laos', 'Brunei', 'Japan · Korea',
-    'United Kingdom', 'United States', 'Canada', 'Australia', 'France', 'Brazil', 'Spain', 'Greece', 'Bulgaria',
-    'Romania', 'Lithuania', 'Middle East', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Israel',
-    'Saudi Arabia', 'Qatar', 'United Arab Emirates', 'Egypt', 'Morocco', 'Algeria', 'Tunisia', 'Jamaica',
-    'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'Nouvelle Vague & Synth',
-    'J-Pop & K-Pop', 'Dance & Trance', 'EDM & DJ Radio', 'Rockstar Radio', 'Singalong Radio', 'Classical', 'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
-  ];
+  const REGION_ORDER = RADIO_REGION_ORDER;
   const ARTIST_REGION = 'Artist Radio';
   const artistRank = REGION_ORDER.length;
   const regionRank = (name) => {
@@ -10979,15 +10994,103 @@ function restoreLastStation() {
 function openDriveMode() {
   els.driveOverlay.hidden = false;
   document.body.classList.add('drive-active');
+  document.querySelector('[data-open-drive]')?.setAttribute('aria-pressed', 'true');
   updateDriveOverlay();
+  renderDrivePicker();
   if (state.player.playing) acquireWakeLock();
 }
 
 function closeDriveMode() {
   els.driveOverlay.hidden = true;
   document.body.classList.remove('drive-active');
+  document.querySelector('[data-open-drive]')?.setAttribute('aria-pressed', 'false');
   releaseWakeLock();
   if (els.driveStatus) els.driveStatus.textContent = '';
+}
+
+/* ---- Drive picker: every radio station and podcast, in the overlay ----
+ * Chips choose a shelf (favourites, radio, podcasts, or any radio region);
+ * the list below plays a station or the latest episode with one tap, so
+ * switching while driving never leaves the big-controls screen. */
+let driveFilter = '';
+
+function driveStationRow(station) {
+  const playing = isRadioPlaying(station.id);
+  return `<button type="button" class="drive-station${playing ? ' playing' : ''}" data-drive-station="${esc(station.id)}">
+    <span class="drive-station-name">${esc(station.name)}</span>
+    <span class="drive-station-meta">${esc(station.region)}${station.frequency ? ` · ${esc(station.frequency)}` : ''}</span>
+    ${playing ? '<span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>' : ''}
+  </button>`;
+}
+
+function drivePodcastRow(show) {
+  const playing = state.player.type === 'podcast' && String(state.player.showId) === String(show.id);
+  return `<button type="button" class="drive-station${playing ? ' playing' : ''}" data-drive-podcast="${esc(show.id)}">
+    <span class="drive-station-name">${esc(show.name)}</span>
+    <span class="drive-station-meta">${esc(show.publisher || show.hosts || 'Podcast')}</span>
+    ${playing ? '<span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>' : ''}
+  </button>`;
+}
+
+function renderDrivePicker() {
+  const chipsHost = els.driveChips;
+  const listHost = els.driveStationList;
+  if (!chipsHost || !listHost) return;
+  const favouriteIds = readFavoriteStationIds();
+  const favouriteStations = RADIO_STATIONS.filter((station) => favouriteIds.has(station.id));
+  const regions = [...new Set(RADIO_STATIONS.map((station) => station.region))]
+    .sort((left, right) => radioRegionRank(left) - radioRegionRank(right) || left.localeCompare(right));
+  if (!driveFilter) driveFilter = favouriteStations.length ? 'favourites' : 'radio';
+
+  const chips = [
+    ['favourites', `★ Favourites${favouriteStations.length ? ` ${favouriteStations.length}` : ''}`],
+    ['radio', 'Radio'],
+    ['podcasts', 'Podcasts'],
+    ...regions.map((region) => [`region:${region}`, region]),
+  ];
+  chipsHost.innerHTML = chips.map(([value, label]) => (
+    `<button type="button" class="drive-chip${driveFilter === value ? ' active' : ''}" data-drive-filter="${esc(value)}" aria-pressed="${driveFilter === value ? 'true' : 'false'}">${esc(label)}</button>`
+  )).join('');
+
+  let rows = [];
+  if (driveFilter === 'favourites') {
+    rows = favouriteStations.map(driveStationRow);
+  } else if (driveFilter === 'radio') {
+    rows = RADIO_STATIONS.map(driveStationRow);
+  } else if (driveFilter === 'podcasts') {
+    const shows = visiblePodcastShows();
+    const followed = shows.filter((show) => isShowFollowed(show));
+    const rest = shows.filter((show) => !isShowFollowed(show))
+      .sort((left, right) => String(podcastGroupFor(left)).localeCompare(String(podcastGroupFor(right))) || left.name.localeCompare(right.name));
+    rows = [...followed, ...rest].map(drivePodcastRow);
+  } else if (driveFilter.startsWith('region:')) {
+    const region = driveFilter.slice('region:'.length);
+    const stations = RADIO_STATIONS.filter((station) => station.region === region);
+    if (region === ARTIST_REGION_NAME) stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
+    rows = stations.map(driveStationRow);
+  }
+  listHost.innerHTML = rows.join('') || '<p class="drive-list-empty">Nothing here yet.</p>';
+}
+
+/* Tap a podcast in drive mode: play its latest episode, or open the show
+ * if its episodes have not been loaded yet. */
+function playDrivePodcast(showId) {
+  const show = PODCAST_SHOWS.find((item) => item.id === showId);
+  if (!show) return;
+  if (isAfterDarkShow(show) && afterDarkIsLocked()) {
+    requireAfterDarkUnlock(() => playDrivePodcast(showId));
+    return;
+  }
+  const episodes = sortEpisodes(state.podcastEpisodeMap[show.id] || []);
+  if (episodes.length) {
+    playEpisode(episodes[0]);
+    setTimeout(() => { updateDriveOverlay(); renderDrivePicker(); }, 300);
+    return;
+  }
+  closeDriveMode();
+  state.podcastQuery = '';
+  applyPodcastSelection(show.id);
+  if (state.podcastEpisodes.length) playEpisode(state.podcastEpisodes[0]);
 }
 
 function updateDriveOverlay() {
@@ -12159,6 +12262,27 @@ els.driveFwdBtn.addEventListener('click', () => {
   els.audioPlayer.currentTime = Math.min(els.audioPlayer.duration || 0, els.audioPlayer.currentTime + 15);
 });
 els.driveRateBtn.addEventListener('click', () => stepPlaybackRate(1));
+document.querySelector('[data-open-drive]')?.addEventListener('click', openDriveMode);
+els.driveChips?.addEventListener('click', (event) => {
+  const chip = event.target.closest('[data-drive-filter]');
+  if (!chip) return;
+  driveFilter = chip.dataset.driveFilter || '';
+  renderDrivePicker();
+});
+els.driveStationList?.addEventListener('click', (event) => {
+  const stationBtn = event.target.closest('[data-drive-station]');
+  if (stationBtn) {
+    const station = RADIO_STATIONS.find((item) => item.id === stationBtn.dataset.driveStation);
+    if (station) {
+      playStation(station);
+      updateDriveOverlay();
+      renderDrivePicker();
+    }
+    return;
+  }
+  const podcastBtn = event.target.closest('[data-drive-podcast]');
+  if (podcastBtn) playDrivePodcast(podcastBtn.dataset.drivePodcast || '');
+});
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && !els.driveOverlay.hidden) closeDriveMode();
 });

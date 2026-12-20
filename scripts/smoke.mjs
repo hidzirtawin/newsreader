@@ -472,6 +472,45 @@ async function browserChecks() {
       return `${cards} paintings`;
     });
 
+    await check('drive tab picker', async () => {
+      await page.click('[data-quick-topic="top"]');
+      await page.waitForSelector('.news-card', { timeout: 15_000 });
+      await page.click('[data-open-drive]');
+      await page.waitForSelector('#driveOverlay:not([hidden])', { timeout: 5_000 });
+      await page.waitForTimeout(700);
+      const chips = await page.locator('[data-drive-filter]').count();
+      const rows = await page.locator('[data-drive-station], [data-drive-podcast]').count();
+      // a region chip narrows the list
+      await page.click('[data-drive-filter="region:Malaysia"]');
+      await page.waitForTimeout(400);
+      const malaysiaRows = await page.locator('[data-drive-station]').count();
+      // picking from the list plays it and updates the now-playing area
+      await page.click('[data-drive-station="traxx-fm"]');
+      await page.waitForFunction(() => document.getElementById('driveTitle')?.textContent?.trim() === 'Traxx FM', null, { timeout: 10_000 }).catch(() => {});
+      const driveTitle = (await page.textContent('#driveTitle').catch(() => '')).trim();
+      const playingRow = await page.locator('.drive-station.playing .drive-station-name').first().textContent().catch(() => '');
+      // podcasts are one chip away
+      await page.click('[data-drive-filter="podcasts"]');
+      await page.waitForTimeout(400);
+      const podcastRows = await page.locator('[data-drive-podcast]').count();
+      // always leave the app in a clean state for the checks that follow
+      await page.evaluate(() => document.getElementById('audioPlayer').pause());
+      await page.keyboard.press('Escape');
+      await page.waitForTimeout(400);
+      const closed = await page.evaluate(() => document.getElementById('driveOverlay').hidden);
+      await page.click('#dockCloseBtn').catch(() => {});
+      await page.waitForTimeout(300);
+
+      assert.ok(chips >= 10, `drive picker has only ${chips} chips`);
+      assert.ok(rows >= 100, `drive picker has only ${rows} rows`);
+      assert.ok(malaysiaRows >= 30, `Malaysia chip shows only ${malaysiaRows} stations`);
+      assert.ok(driveTitle === 'Traxx FM', `picked station did not start (${driveTitle})`);
+      assert.ok(/Traxx FM/.test(playingRow || ''), 'picked station is not marked playing');
+      assert.ok(podcastRows >= 10, `drive picker has only ${podcastRows} podcasts`);
+      assert.ok(closed, 'drive overlay did not close');
+      return `${chips} chips, ${rows} rows`;
+    });
+
     await check('magazine rack', async () => {
       await page.evaluate(() => document.querySelector('[data-nav-category="culture"]')?.click());
       await page.waitForTimeout(500);

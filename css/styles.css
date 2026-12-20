@@ -4978,6 +4978,103 @@ body.has-audio-dock {
   color: #fbbf24;
 }
 
+/* Drive picker: shelf chips over a scrollable station list */
+.drive-picker {
+  width: min(640px, 94vw);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 2px;
+  text-align: left;
+}
+
+.drive-chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.drive-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.drive-chip {
+  flex: 0 0 auto;
+  padding: 8px 14px;
+  border: 1.5px solid #1e293b;
+  border-radius: 999px;
+  background: #0b1220;
+  color: #cbd5e1;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.drive-chip.active {
+  border-color: #14b8a6;
+  background: #0f766e;
+  color: #fff;
+}
+
+.drive-station-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: min(30vh, 280px);
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.drive-station {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  background: #0b1220;
+  color: #e2e8f0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.drive-station.playing {
+  border-color: #14b8a6;
+  color: #5eead4;
+}
+
+.drive-station-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drive-station-meta {
+  flex-shrink: 0;
+  max-width: 38%;
+  font-size: 0.68rem;
+  color: #64748b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drive-list-empty {
+  padding: 8px 4px;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
 .dock-drive,
 .dock-sleep {
   flex-shrink: 0;
