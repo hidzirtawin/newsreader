@@ -5066,6 +5066,7 @@ export const PODCAST_SHOWS = [
     hosts: 'Jocko Willink',
     region: 'United States',
     category: 'Military Leadership',
+    group: 'Military Leadership',
     feedUrl: 'https://feeds.redcircle.com/64a89f88-a245-4098-8d8d-496325ec4f74',
     site: 'https://jocko.com',
     description: 'Leadership, discipline and military lessons from Jocko Willink.',
@@ -5076,7 +5077,7 @@ export const PODCAST_SHOWS = [
     publisher: 'Life.Church',
     hosts: 'Craig Groeschel',
     region: 'United States',
-    category: 'Military Leadership',
+    category: 'Leadership & Management',
     feedUrl: 'https://feeds.simplecast.com/atgtihd0',
     site: 'https://www.craiggroeschel.com/leadershippodcast',
     description: 'Short, practical lessons on leading yourself, developing teams and making better decisions.',
@@ -5087,7 +5088,7 @@ export const PODCAST_SHOWS = [
     publisher: 'Dave Stachowiak',
     hosts: 'Dave Stachowiak',
     region: 'United States',
-    category: 'Military Leadership',
+    category: 'Leadership & Management',
     feedUrl: 'https://feeds.podcastmirror.com/coaching-for-leaders',
     site: 'https://coachingforleaders.com/podcast/',
     description: 'Weekly conversations and practical coaching for people who lead teams.',
@@ -5098,7 +5099,7 @@ export const PODCAST_SHOWS = [
     publisher: 'The Leadership Podcast',
     hosts: 'Jan Rutherford & Jim Vaselopulos',
     region: 'United States',
-    category: 'Military Leadership',
+    category: 'Leadership & Management',
     feedUrl: 'https://rss.libsyn.com/shows/81834/destinations/381054.xml',
     site: 'https://theleadershippodcast.com/',
     description: 'Interviews with great leaders and influential authors about leadership in practice.',
@@ -5109,7 +5110,7 @@ export const PODCAST_SHOWS = [
     publisher: 'Maxwell Leadership',
     hosts: 'John C. Maxwell & guests',
     region: 'United States',
-    category: 'Military Leadership',
+    category: 'Leadership & Management',
     feedUrl: 'https://rss.libsyn.com/shows/124817/destinations/741200.xml',
     site: 'https://www.maxwellleadership.com/podcast/',
     description: 'Leadership principles, communication and team development from John Maxwell and guests.',
@@ -5120,7 +5121,7 @@ export const PODCAST_SHOWS = [
     publisher: 'Acast',
     hosts: 'Martin G. Moore & Michelle Ockers',
     region: 'Australia',
-    category: 'Military Leadership',
+    category: 'Leadership & Management',
     feedUrl: 'https://feeds.acast.com/public/shows/2fec86c4-2f6a-5de0-abd4-1301a5d509fc',
     site: 'https://nobsleadership.com/podcast/',
     description: 'Direct, practical leadership lessons for executives and people managers.',
@@ -7726,7 +7727,6 @@ export const PODCAST_SHOWS = [
     description: 'Leadership lessons from military service, translated for teams and everyday life.',
   },
   {
-  {
     id: 'ocs-singapore',
     name: 'OCS Singapore Army Officer',
     publisher: 'Singapore Armed Forces',
@@ -7761,17 +7761,6 @@ export const PODCAST_SHOWS = [
     feedUrl: 'https://armypodcast.army.mil/feed/',
     site: 'https://armypodcast.army.mil',
     description: 'US Army officer professional development and leadership content.',
-  {
-    id: 'jocko-podcast',
-    name: 'Jocko Podcast',
-    publisher: 'Jocko Willink',
-    hosts: 'Jocko Willink',
-    region: 'United States',
-    category: 'Military Leadership',
-    group: 'Military Leadership',
-    feedUrl: 'https://jockopodcast.com/feed/',
-    site: 'https://jockopodcast.com',
-    description: 'Retired US Navy SEAL Commander Jocko Willink on leadership, discipline and extreme ownership.',
   },
   {
     id: 'mick-nelson',
@@ -7785,46 +7774,7 @@ export const PODCAST_SHOWS = [
     site: 'https://www.micknelson.com',
     description: 'Former Army officer and combat veteran on leadership and life.',
   },
-
-  },  {
-    id: 'ocs-singapore',
-    name: 'OCS Singapore Army Officer',
-    publisher: 'Singapore Armed Forces',
-    hosts: 'Ministry of Defence',
-    region: 'Singapore',
-    category: 'Military Leadership',
-    group: 'Military Leadership',
-    feedUrl: 'https://www.mindef.gov.sg/defenceweb/feed/podcast/',
-    site: 'https://www.mindef.gov.sg',
-    description: 'Officer Cadet School and SAF officer training podcasts.',
-  },
   {
-    id: 'uk-army-officer',
-    name: 'British Army Officer',
-    publisher: 'British Army',
-    hosts: 'British Army',
-    region: 'United Kingdom',
-    category: 'Military Leadership',
-    group: 'Military Leadership',
-    feedUrl: 'https://www.army.mod.uk/podcast/feed/',
-    site: 'https://www.army.mod.uk',
-    description: 'British Army officer training and leadership content.',
-  },
-  {
-    id: 'usa-army-officer',
-    name: 'US Army Officer',
-    publisher: 'US Army',
-    hosts: 'US Army',
-    region: 'United States',
-    category: 'Military Leadership',
-    group: 'Military Leadership',
-    feedUrl: 'https://armypodcast.army.mil/feed/',
-    site: 'https://armypodcast.army.mil',
-    description: 'US Army officer professional development and leadership content.',
-  },
-
-
-
     id: 'principles-of-war',
     name: 'The Principles of War',
     publisher: 'James Eling',
@@ -10579,7 +10529,7 @@ export const PODCAST_SHOWS = [
     site: 'https://www.youtube.com/channel/UCxeJgnyfWrnAK6CbrS5JiWQ',
     description: 'A large collection of Goggins speeches, training clips and hard-earned lessons, played from the channel’s YouTube uploads.',
   },
-  {  {  {  {  {  {  {  {  {  {  {  {  // Chart-toppers pulled from the Apple Podcasts directory (iTunes Lookup) —
+  // Chart-toppers pulled from the Apple Podcasts directory (iTunes Lookup) —
   // long-running #1 shows that were missing from the catalogue.
   {
     id: 'armchair-expert',
@@ -10778,7 +10728,11 @@ export const PODCAST_SHOWS = [
   },
 ];
 
-/* 
+/* After Dark is a private shelf: it is hidden from every search bar and
+ * every picker until the reader unlocks it with their password. The
+ * password starts as the default below and can be changed on the device. */
+export const AFTER_DARK_GROUP = 'After Dark';
+export const AFTER_DARK_DEFAULT_PASSWORD = '001200';
 
 export const PODCAST_GROUPS = [
   'Sports Betting',
