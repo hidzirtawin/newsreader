@@ -9530,6 +9530,87 @@ function youTubeFeedTargetForShow(show) {
   return null;
 }
 
+/* Parse a YouTube playlist page into video entries. The RSS feed only
+ * returns the latest 15 items; the playlist page carries the complete
+ * series (all 22 episodes of the OCS series, for example). */
+function parseYouTubePlaylistPage(html) {
+  try {
+    const match = String(html || '').match(/var ytInitialData = (\{[\s\S]*?\});<\/script>/);
+    if (!match) return [];
+    const data = JSON.parse(match[1]);
+    const videos = [];
+    const seen = new Set();
+    const toNumber = (label) => {
+      const text = String(label || '').trim().toUpperCase().replace(/,/g, '');
+      const value = parseFloat(text);
+      if (!Number.isFinite(value)) return '';
+      if (text.endsWith('K')) return String(Math.round(value * 1000));
+      if (text.endsWith('M')) return String(Math.round(value * 1000000));
+      if (text.endsWith('B')) return String(Math.round(value * 1000000000));
+      return /^\d+$/.test(text) ? text : '';
+    };
+    const walk = (node) => {
+      if (!node || typeof node !== 'object') return;
+      if (Array.isArray(node)) { node.forEach(walk); return; }
+      const lockup = node.lockupViewModel;
+      if (lockup?.contentId && !seen.has(lockup.contentId)
+        && (!lockup.contentType || String(lockup.contentType).includes('VIDEO'))) {
+        seen.add(lockup.contentId);
+        const meta = lockup.metadata?.lockupMetadataViewModel;
+        const title = meta?.title?.content || 'Video';
+        const sources = lockup.contentImage?.thumbnailViewModel?.image?.sources || [];
+        const thumb = [...sources].sort((a, b) => (b.width || 0) - (a.width || 0))[0]?.url || '';
+        const rows = meta?.metadata?.contentMetadataViewModel?.metadataRows || [];
+        let views = '';
+        let publishedText = '';
+        for (const row of rows) {
+          const parts = (row.metadataParts || []).map((part) => part.text?.content || '').filter(Boolean);
+          if (parts.some((part) => /ago$/i.test(part)) || parts.some((part) => /views?$/i.test(part))) {
+            views = toNumber(parts[0]);
+            publishedText = parts.slice(1).join(' · ');
+          }
+        }
+        let length = '';
+        for (const overlay of lockup.contentImage?.thumbnailViewModel?.overlays || []) {
+          for (const badge of overlay.thumbnailBottomOverlayViewModel?.badges || []) {
+            const text = badge.thumbnailBadgeViewModel?.text || '';
+            if (/^\d+:\d+/.test(text)) length = text;
+          }
+        }
+        videos.push({
+          videoId: lockup.contentId,
+          title,
+          description: '',
+          published: '',
+          publishedText,
+          views,
+          length,
+          imageUrl: thumb,
+          externalUrl: `https://www.youtube.com/watch?v=${lockup.contentId}`,
+        });
+      }
+      for (const value of Object.values(node)) walk(value);
+    };
+    walk(data);
+    return videos;
+  } catch { return []; }
+}
+
+async function fetchYouTubePlaylistVideos(playlistId) {
+  const pageUrl = `https://www.youtube.com/playlist?list=${encodeURIComponent(playlistId)}`;
+  try {
+    const response = await fetch(
+      `${REMOTE_DATA_BASE}/article?url=${encodeURIComponent(pageUrl)}`,
+      { signal: AbortSignal.timeout(25000) },
+    );
+    if (response.ok) {
+      const videos = parseYouTubePlaylistPage(await response.text());
+      if (videos.length) return videos;
+    }
+  } catch { /* fall through to the RSS feed below */ }
+  return [];
+}
+
 async function fetchYouTubeRecentVideos(show) {
   const target = youTubeFeedTargetForShow(show);
   if (!target) return;
@@ -9539,7 +9620,10 @@ async function fetchYouTubeRecentVideos(show) {
   if (!state.youtubeRecentVideos[key]) state.youtubeRecentStatus[key] = 'loading';
   try {
     let videos = [];
-    if (target.kind === 'channel') {
+    if (target.kind === 'playlist') {
+      videos = await fetchYouTubePlaylistVideos(target.id);
+    }
+    if (!videos.length && target.kind === 'channel') {
       try {
         const response = await fetch(
           `${REMOTE_DATA_BASE}/youtube-recent?channelId=${encodeURIComponent(target.id)}&limit=30`,
