@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:39:57.672Z",
+  "updatedAt": "2026-12-21T11:44:15.431Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1765,11 +1765,6 @@
       "id": "military-sherpa",
       "name": "The Military Sherpa Leadership Podcast",
       "feedUrl": "https://feeds.captivate.fm/military-sherpa/"
-    },
-    {
-      "id": "ocs-singapore",
-      "name": "OCS Singapore Army Officer",
-      "feedUrl": "https://www.mindef.gov.sg/defenceweb/feed/podcast/"
     },
     {
       "id": "uk-army-officer",
