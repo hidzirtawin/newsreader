@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:52:26.721Z",
+  "updatedAt": "2026-12-21T22:44:18.261Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1768,18 +1768,23 @@
     },
     {
       "id": "uk-army-officer",
-      "name": "British Army Officer",
-      "feedUrl": "https://www.army.mod.uk/podcast/feed/"
+      "name": "The Army Bloke — British Army Officers",
+      "feedUrl": "https://rss.buzzsprout.com/2543626.rss"
     },
     {
       "id": "usa-army-officer",
-      "name": "US Army Officer",
-      "feedUrl": "https://armypodcast.army.mil/feed/"
+      "name": "The Operational Arch — US Army Officers",
+      "feedUrl": "https://anchor.fm/s/c6c2bc14/podcast/rss"
     },
     {
-      "id": "mick-nelson",
-      "name": "Mick Nelson",
-      "feedUrl": "https://www.micknelson.com/feed/"
+      "id": "ausa-army-matters",
+      "name": "AUSA’s Army Matters Podcast",
+      "feedUrl": "https://feed.podbean.com/podcast.ausa.org/feed.xml"
+    },
+    {
+      "id": "foreign-area-officer",
+      "name": "The Foreign Area Officer Podcast",
+      "feedUrl": "https://feed.podbean.com/TheForeignAreaOfficerPodcast/feed.xml"
     },
     {
       "id": "the-spear",
