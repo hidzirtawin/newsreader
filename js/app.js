@@ -7653,10 +7653,16 @@ function renderRadioView() {
     // Unlisted regions slot in just before the artist block.
     return index === -1 ? artistRank - 0.5 : index;
   };
-  const regions = [...new Set(RADIO_STATIONS.map((station) => station.region))]
-    .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
   const favoriteIds = readFavoriteStationIds();
   const favoriteStations = RADIO_STATIONS.filter((station) => favoriteIds.has(station.id));
+
+  // --- Only render the first 6 regions initially for fast first paint ---
+  // Remaining regions appear after the user taps "View all regions".
+  const ALL_REGIONS = [...new Set(RADIO_STATIONS.map((station) => station.region))]
+    .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
+  const INITIAL_REGIONS = ALL_REGIONS.slice(0, 6);
+  const remainingRegions = ALL_REGIONS.slice(6);
+
   const stationCard = (station) => {
     const playing = isRadioPlaying(station.id);
     const favorite = favoriteIds.has(station.id);
@@ -7683,6 +7689,58 @@ function renderRadioView() {
       <div class="station-grid">${stations.map(stationCard).join('')}</div>
     </section>`;
 
+  // Render initial regions + remaining button
+  const initialRegionSections = INITIAL_REGIONS.map((region) => {
+    const stations = RADIO_STATIONS.filter(
+      (station) => station.region === region && !favoriteIds.has(station.id),
+    );
+    if (region === ARTIST_REGION) {
+      stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
+    }
+    return stations.length ? regionSection(region, stations) : '';
+  }).join('');
+
+  const viewAllHtml = remainingRegions.length
+    ? `<div class="view-all-regions">
+         <button type="button" class="view-all-btn" data-view-all-regions>View all ${remainingRegions.length} regions</button>
+       </div>`
+    : '';
+
+  // Show remaining regions when user taps "View all regions"
+  const viewAllRegions = () => {
+    const allRegions = [...new Set(RADIO_STATIONS.map((station) => station.region))]
+      .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
+    const initialSet = new Set(INITIAL_REGIONS);
+    const remaining = allRegions.filter((r) => !initialSet.has(r));
+    if (!remaining.length) return;
+    const favIds = readFavoriteStationIds();
+    const sections = remaining.map((region) => {
+      const stations = RADIO_STATIONS.filter(
+        (station) => station.region === region && !favIds.has(station.id),
+      );
+      if (region === ARTIST_REGION) {
+        stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
+      }
+      return stations.length ? regionSection(region, stations) : '';
+    }).join('');
+    els.feedList.innerHTML = `<div class="listen-view">
+      <div class="listen-hero">
+        <span class="listen-hero-kicker"><span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span> Live audio</span>
+        <h2>News radio, live</h2>
+        <p>${RADIO_STATIONS.length} live stations — news and talk, plus artist radios for the classics, alt-rock, punk and ska, reggae and dancehall, EDM, classical, movie soundtracks (Bond, Godfather) and spoken-word poetry. Search it, star favourites, and keep listening hands-free with Drive mode, voice commands, lock-screen controls and a sleep timer.</p>
+        <div class="podcast-search-box radio-search-box">
+          <label class="visually-hidden" for="radioSearchInput">Search stations</label>
+          <input id="radioSearchInput" type="search" class="podcast-search-input" data-radio-search placeholder="Search ${RADIO_STATIONS.length} stations — artist, genre, city, country…" value="${esc(state.radioQuery || '')}" autocomplete="off">
+          <button type="button" class="podcast-search-clear" data-clear-radio-search aria-label="Clear station search"${state.radioQuery ? '' : ' hidden'}>×</button>
+        </div>
+        <p class="radio-search-status" data-radio-search-status hidden></p>
+      </div>
+      <p class="listen-empty" data-radio-no-results hidden>No stations match your search.</p>
+      ${favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : ''}
+      ${sections}
+    </div>`;
+  };
+
   els.feedList.innerHTML = `<div class="listen-view">
     <div class="listen-hero">
       <span class="listen-hero-kicker"><span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span> Live audio</span>
@@ -7697,17 +7755,8 @@ function renderRadioView() {
     </div>
     <p class="listen-empty" data-radio-no-results hidden>No stations match your search.</p>
     ${favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : ''}
-    ${regions.map((region) => {
-      const stations = RADIO_STATIONS.filter(
-        (station) => station.region === region && !favoriteIds.has(station.id),
-      );
-      // The artist block holds hundreds of channels, so it reads
-      // alphabetically — any name is a short scroll away.
-      if (region === ARTIST_REGION) {
-        stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
-      }
-      return stations.length ? regionSection(region, stations) : '';
-    }).join('')}
+    ${initialRegionSections}
+    ${viewAllHtml}
   </div>`;
 
   setStatus(`Live radio · ${RADIO_STATIONS.length} stations · news, music, classical, soundtracks, poetry`);
@@ -12288,6 +12337,11 @@ document.addEventListener('keydown', (event) => {
 });
 
 els.feedList.addEventListener('click', (event) => {
+  if (event.target.closest('[data-view-all-regions]')) {
+    event.preventDefault();
+    viewAllRegions();
+    return;
+  }
   if (event.target.closest('[data-add-podcast]')) {
     event.preventDefault();
     addPodcastFromPrompt();
