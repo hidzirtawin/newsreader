@@ -7614,6 +7614,7 @@ const RADIO_REGION_ORDER = [
   'Community & genres', 'Top Hits', '2000s & 2010s', '2010s to Now', 'Britpop', 'Nouvelle Vague & Synth',
   'J-Pop & K-Pop', 'Dance & Trance', 'EDM & DJ Radio', 'Rockstar Radio', 'Singalong Radio', 'Classical',
   'Film & Soundtracks', 'Spoken Word', 'Love Songs', 'Latin & Reggaeton',
+  'BFBS Radio', 'AFN 360', 'Veteran & Community',
 ];
 const ARTIST_REGION_NAME = 'Artist Radio';
 
