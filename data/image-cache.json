@@ -24286,5 +24286,45 @@
   "https://barbend.com/go/polar-dive-max/": {
     "imageUrl": "http://polardiveusa.com/cdn/shop/files/Excellent_4.85.jpg?v=1778641117",
     "at": 1797900649988
+  },
+  "https://www.cnn.com/2026/12/21/us/video/new-heartworm-treatment-approach-could-help-shelter-dogs-find-homes-faster-lead-tapper": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/150520121811-pet-puppy.jpg?q=x_3,y_398,h_1684,w_2993,c_crop/w_800",
+    "at": 1797902692367
+  },
+  "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&w=1920&h=1080",
+    "at": 1797902693194
+  },
+  "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/b6278895-2564-4d33-b167-de2a1fbf267b/thumbnail/1200x630/eb88b4a0f66de8222aa5cc61a6d80ed4/cbsn-fusion-thieves-stole-homeless-kids-bags-toys-not-spirit-thumbnail.jpg",
+    "at": 1797902693204
+  },
+  "https://www.cbsnews.com/video/surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout/": {
+    "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/9c829091-4fc2-4534-9c51-acbbae7f5335/thumbnail/1200x630/3fafb83d3d65af00c364d752774a286b/cbsn-fusion-surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout-thumbnail.jpg",
+    "at": 1797902693208
+  },
+  "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/f29c72ee-d09a-40fb-97f9-e12b1869612d/thumbnail/1200x630/ade7ed4a8be088bb58e9eb2e1a472f03/cbsn-fusion-timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown-thumbnail.jpg",
+    "at": 1797902693365
+  },
+  "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/a43e28cc-e46b-4723-b1f9-7ff20a264bfb/thumbnail/1200x630/4adae7e0cc1764d6bdab359a871bc50a/cbsn-fusion-how-frankie-valli-skyrocketed-fame-created-hits-like-sherry-thumbnail.jpg",
+    "at": 1797902693408
+  },
+  "https://www.jpost.com/israel-news/article-918929": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751747",
+    "at": 1797902694665
+  },
+  "https://www.jpost.com/israel-news/article-918936": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751496",
+    "at": 1797902695648
+  },
+  "https://www.jpost.com/international/article-918938": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751758",
+    "at": 1797902695650
+  },
+  "https://nos.nl/l/2644955": {
+    "imageUrl": "https://images.cdn.nos.nl/4/F/F/5/j/U/fFaLnRwdo5JxUC2g71jqQgR3Xmt7UPvd4fDjFZn/0x75x1440x810-1280x720.jpg",
+    "at": 1797902695651
   }
 }
