@@ -433,9 +433,6 @@ const state = {
   lessonTopics: [],
   lessonTopic: '',
   magazineArticles: [],
-  artworks: [],
-  artError: '',
-  artSeed: 0,
   playbackRate: 1,
   deepstashVideos: [],
   deepstashVideosLoading: false,
@@ -5314,7 +5311,7 @@ const NAV_CATEGORIES = [
   { id: 'sports', label: 'SPORTS', topics: ['sports', 'sport-football', 'sport-football-highlights', 'sport-cricket', 'sport-rugby-league', 'sport-afl', 'sport-rugby-union', 'sport-boxing', 'sport-mma', 'sport-tennis', 'sport-f1', 'sport-golf', 'sport-nba', 'sport-nfl', 'sport-running', 'sport-bodybuilding', 'sport-skateboarding', 'sport-fishing'] },
   { id: 'life', label: 'LIFE', topics: ['health', 'science', 'lifestyle'] },
   { id: 'food', label: 'FOOD & DRINKS', topics: ['food', 'food-reviews', 'food-drinks', 'food-recipes'] },
-  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'art', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
+  { id: 'culture', label: 'CULTURE', topics: ['entertainment', 'movies', 'music', 'gaming', 'comedy', 'magazine', 'horology', 'horology-revolution', 'the-rake-magazine', 'perfume'] },
   { id: 'celebrity', label: 'CELEBRITY', topics: ['celebrity', 'celebrity-hollywood', 'celebrity-us', 'celebrity-uk', 'celebrity-australia'] },
   { id: 'media', label: 'WATCH & LISTEN', topics: ['video', 'nusantara-video', 'islam', 'live-tv', 'podcasts', 'audiobooks', 'lessons', 'radio'] },
 ];
@@ -6939,11 +6936,6 @@ async function loadTopic(topicId, { forceLive = false } = {}) {
   if (topic.type === 'livetv') {
     state.listenMode = '';
     renderLiveTvView();
-    return;
-  }
-  if (topic.id === 'art') {
-    state.listenMode = 'art';
-    renderArtWall();
     return;
   }
   if (topic.id === 'magazine') {
@@ -9943,138 +9935,6 @@ async function ensureDeepstashVideos() {
   }
 }
 
-/* ---- Art wall: paintings only. A card shows the picture, the name of the
- * artwork, the artist and a very brief story. Tap for a full-screen look,
- * shuffle for another set. ---- */
-const ART_SHUFFLE_SEED = 20261217;
-
-function artShuffle(list, seed = ART_SHUFFLE_SEED) {
-  const out = [...list];
-  let x = seed >>> 0;
-  for (let i = out.length - 1; i > 0; i -= 1) {
-    x = (x * 1664525 + 1013904223) >>> 0;
-    const j = x % (i + 1);
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
-async function loadArtworks(force = false) {
-  if (state.artworks.length && !force) return;
-  try {
-    const response = await fetch(`./data/artworks.json?ts=${Date.now()}`, { cache: 'no-cache' });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    state.artworks = Array.isArray(data?.artworks) ? data.artworks : [];
-    state.artUpdatedAt = data?.updatedAt || '';
-    artVersionStamp = state.artUpdatedAt;
-  } catch {
-    state.artworks = [];
-    state.artError = 'Artwork could not be loaded.';
-  }
-}
-
-/* The wall rotates: a background job publishes a new catalogue every three
- * hours. We compare the small version stamp first, and only pull the whole
- * catalogue when it really changed. */
-const ART_REFRESH_MS = 3 * 60 * 60 * 1000;
-let artVersionStamp = '';
-let artRefreshTimer = null;
-
-async function checkArtUpdates({ announce = false } = {}) {
-  try {
-    const response = await fetch(`./data/version.json?ts=${Date.now()}`, { cache: 'no-cache' });
-    if (!response.ok) return false;
-    const version = await response.json();
-    const stamp = String(version?.art || '');
-    if (!stamp || stamp === artVersionStamp) return false;
-    const before = state.artworks.length;
-    await loadArtworks(true);
-    // A new wall deserves a new shuffle, otherwise the same pictures stay.
-    state.artSeed = (state.artSeed || ART_SHUFFLE_SEED) + 7919;
-    if (state.listenMode === 'art') renderArtWall();
-    if (announce) {
-      showToast(`The art wall grew — ${state.artworks.length - before >= 0 ? state.artworks.length : before} works.`);
-    }
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-function scheduleArtRefresh() {
-  clearInterval(artRefreshTimer);
-  artRefreshTimer = setInterval(() => { checkArtUpdates(); }, ART_REFRESH_MS);
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) checkArtUpdates();
-  });
-}
-
-function renderArtWall() {
-  if (els.marketPanel) els.marketPanel.hidden = true;
-  state.listenMode = 'art';
-  hideFeedStates();
-  setRefreshSpinning(false);
-  els.feedList.hidden = false;
-  els.feedSourcesDetails.hidden = true;
-  els.feedUpdateStatus.hidden = true;
-
-  if (!state.artworks.length) {
-    els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
-      <span class="listen-hero-kicker">Art</span><h2>ART</h2>
-      <div class="listen-empty">${esc(state.artError || 'Loading the wall…')}</div>
-    </div></div>`;
-    loadArtworks().then(() => { if (state.listenMode === 'art') renderArtWall(); });
-    return;
-  }
-
-  const works = artShuffle(state.artworks, state.artSeed || ART_SHUFFLE_SEED);
-  const cards = works.map((work, index) => `
-    <button type="button" class="art-card" data-art-index="${index}" aria-label="${esc(work.title || 'Artwork')}">
-      <span class="art-card-frame"><img src="${esc(work.image)}" alt="${esc(work.title || '')}" loading="lazy" decoding="async" data-art-img></span>
-      <span class="art-card-title">${esc(work.title || '')}</span>
-      <span class="art-card-artist">${esc(work.artist || 'Unknown artist')}</span>
-      <span class="art-card-story">${esc(work.story || '')}</span>
-    </button>`).join('');
-
-  els.feedList.innerHTML = `<div class="listen-view">
-    <div class="listen-hero podcast-hero art-hero">
-      <span class="listen-hero-kicker">Art</span>
-      <h2>ART</h2>
-      <div class="podcast-actions-row">
-        <button type="button" class="form-btn" data-art-shuffle>↻ Another wall</button>
-      </div>
-    </div>
-    <div class="art-grid">${cards}</div>
-  </div>`;
-  setStatus(`Art · ${works.length} paintings`);
-}
-
-function openArtLightbox(index) {
-  const works = artShuffle(state.artworks, state.artSeed || ART_SHUFFLE_SEED);
-  const work = works[index];
-  if (!work) return;
-  const existing = document.getElementById('artLightbox');
-  if (existing) existing.remove();
-  const box = document.createElement('div');
-  box.id = 'artLightbox';
-  box.className = 'art-lightbox';
-  box.innerHTML = `<div class="art-lightbox-inner">
-      <img src="${esc(work.imageLarge || work.image)}" alt="${esc(work.title || '')}">
-      <div class="art-lightbox-title">${esc(work.title || '')}</div>
-      <div class="art-lightbox-artist">${esc(work.artist || 'Unknown artist')}</div>
-      <div class="art-lightbox-story">${esc(work.story || '')}</div>
-      <div class="art-lightbox-meta">${esc([work.year, work.medium].filter(Boolean).join(' · '))}</div>
-      <button type="button" class="art-lightbox-close" aria-label="Close">×</button>
-    </div>`;
-  document.body.appendChild(box);
-  const close = () => { box.remove(); document.removeEventListener('keydown', onKey); };
-  const onKey = (event) => { if (event.key === 'Escape') close(); };
-  box.addEventListener('click', (event) => { if (event.target === box || event.target.closest('.art-lightbox-close')) close(); });
-  document.addEventListener('keydown', onKey);
-  box.querySelector('.art-lightbox-close')?.focus();
-}
-
 /* ---- After Dark lock ----
  * The After Dark shelf is private: while it is locked its shows are
  * invisible to every search bar, picker, suggestion list and trending
@@ -12541,16 +12401,6 @@ els.feedList.addEventListener('click', (event) => {
     applyPodcastSelection('deepstash-youtube');
     return;
   }
-  const artCard = event.target.closest('[data-art-index]');
-  if (artCard) {
-    openArtLightbox(Number(artCard.dataset.artIndex));
-    return;
-  }
-  if (event.target.closest('[data-art-shuffle]')) {
-    state.artSeed = (state.artSeed || ART_SHUFFLE_SEED) + 7919;
-    renderArtWall();
-    return;
-  }
   const trendingOpenBtn = event.target.closest('[data-trending-open]');
   if (trendingOpenBtn) {
     const item = (state.podcastTrendingResults || [])[Number(trendingOpenBtn.dataset.trendingOpen)];
@@ -13142,11 +12992,6 @@ els.feedList.addEventListener('error', (event) => {
   const image = event.target;
   if (image?.tagName === 'IMG') {
     // A picture that will not load leaves an empty frame, never a broken icon.
-    if (image.hasAttribute('data-art-img')) {
-      image.setAttribute('data-art-missing', '');
-      image.style.display = 'none';
-      return;
-    }
     image.style.display = 'none';
     image.closest('.media')?.classList.add('image-failed');
   }
@@ -14782,9 +14627,6 @@ function boot() {
   // Playback speed is remembered across sessions.
   const savedRate = Number(safeGet(PLAYBACK_RATE_KEY));
   applyPlaybackRate(Number.isFinite(savedRate) && savedRate >= 0.5 ? savedRate : 1);
-
-  // The art wall rotates every three hours; check for a new catalogue.
-  scheduleArtRefresh();
 
   const lastChoice = lastPlaybackChoice();
   if (lastChoice === 'radio') restoreLastStation();

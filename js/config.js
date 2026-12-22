@@ -1185,17 +1185,6 @@ const LESSONS_TOPIC = {
 const audiobooksTopicIndex = TOPICS.findIndex((topic) => topic.id === 'audiobooks');
 TOPICS.splice(audiobooksTopicIndex === -1 ? TOPICS.length : audiobooksTopicIndex + 1, 0, LESSONS_TOPIC);
 
-/* Art wall: artworks only — no news, no words beyond the title. */
-const ART_TOPIC = {
-  id: 'art',
-  label: 'ART',
-  title: 'Art',
-  type: 'art',
-  feeds: [],
-};
-const artTopicIndex = TOPICS.findIndex((topic) => topic.id === 'lessons');
-TOPICS.splice(artTopicIndex === -1 ? TOPICS.length : artTopicIndex + 1, 0, ART_TOPIC);
-
 const COMEDY_TOPIC = {
   id: 'comedy',
   label: 'COMEDY',

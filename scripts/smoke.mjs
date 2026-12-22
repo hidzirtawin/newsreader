@@ -409,69 +409,6 @@ async function browserChecks() {
       return 'big controls, no voice';
     });
 
-    await check('art wall', async () => {
-      await page.click('[data-quick-topic="art"]');
-      await page.waitForSelector('.art-card', { timeout: 30_000 });
-      await page.waitForTimeout(1500);
-      const cards = await page.locator('.art-card').count();
-      assert.ok(cards >= 600, `only ${cards} paintings`);
-      const first = await page.evaluate(() => {
-        const card = document.querySelector('.art-card');
-        const img = card?.querySelector('img');
-        return {
-          title: card?.querySelector('.art-card-title')?.textContent?.trim() || '',
-          artist: card?.querySelector('.art-card-artist')?.textContent?.trim() || '',
-          story: card?.querySelector('.art-card-story')?.textContent?.trim() || '',
-          loaded: Boolean(img && img.complete && img.naturalWidth > 0),
-        };
-      });
-      assert.ok(first.loaded, 'artwork image did not load');
-      assert.ok(first.title.length > 0, 'artwork has no name');
-      assert.ok(first.artist.length > 0, 'artwork has no artist');
-      assert.ok(first.story.length > 12, 'artwork has no story');
-      // paintings only — no sculpture, ceramics or other objects
-      const catalogue = await page.evaluate(async () => {
-        const response = await fetch('./data/artworks.json');
-        const data = await response.json();
-        const types = [...new Set((data.artworks || []).map((a) => a.type))];
-        const bad = (data.artworks || []).filter((a) => /sculpt|bronze|marble|ceramic|porcelain|coin|furniture|textile|armou?r|architect|vessel|statue|carving|metalwork/i.test(a.type || ''));
-        return { total: (data.artworks || []).length, types, bad: bad.length };
-      });
-      const pictorial = /painting|print|drawing|watercolor|photograph|manuscript/i;
-      assert.ok(catalogue.types.every((t) => pictorial.test(t)), `non-pictorial types in the wall: ${catalogue.types.join(', ')}`);
-      assert.ok(catalogue.bad === 0, `${catalogue.bad} sculptures/objects left in the wall`);
-      // The wall rotates: the catalogue carries a cursor and a version stamp.
-      const rotation = await page.evaluate(async () => {
-        const data = await (await fetch('./data/artworks.json')).json();
-        const version = await (await fetch('./data/version.json')).json();
-        const origins = [...new Set((data.artworks || []).map((a) => a.origin))];
-        return { page: data.rotationPage || 0, stamp: version.art || '', origins: origins.length, updated: data.updatedAt || '' };
-      });
-      assert.ok(rotation.page > 0, 'art catalogue has no rotation cursor');
-      assert.ok(rotation.stamp.length > 0, 'version.json has no art stamp');
-      assert.ok(rotation.origins >= 20, `the wall covers only ${rotation.origins} places`);
-      await page.click('.art-card');
-      await page.waitForSelector('#artLightbox', { timeout: 5_000 });
-      const lightbox = await page.evaluate(() => ({
-        title: document.querySelector('.art-lightbox-title')?.textContent?.trim() || '',
-        artist: document.querySelector('.art-lightbox-artist')?.textContent?.trim() || '',
-        story: document.querySelector('.art-lightbox-story')?.textContent?.trim() || '',
-      }));
-      assert.ok(lightbox.artist.length > 0 && lightbox.story.length > 12, 'lightbox missing artist or story');
-      await page.keyboard.press('Escape');
-      await page.waitForTimeout(300);
-      assert.ok(await page.evaluate(() => !document.getElementById('artLightbox')), 'art lightbox did not close');
-      // the wall must reshuffle when asked
-      const before = await page.evaluate(() => document.querySelector('.art-card-title')?.textContent?.trim());
-      await page.click('[data-art-shuffle]');
-      await page.waitForTimeout(800);
-      const after = await page.evaluate(() => document.querySelector('.art-card-title')?.textContent?.trim());
-      assert.ok(before !== after, 'the wall did not reshuffle');
-      await page.click('[data-quick-topic="top"]');
-      await page.waitForSelector('.news-card', { timeout: 15_000 });
-      return `${cards} paintings`;
-    });
-
     await check('drive tab picker', async () => {
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
