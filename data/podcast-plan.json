@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:53:07.513Z",
+  "updatedAt": "2026-12-22T00:52:54.470Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -1768,18 +1768,23 @@
     },
     {
       "id": "uk-army-officer",
-      "name": "British Army Officer",
-      "feedUrl": "https://www.army.mod.uk/podcast/feed/"
+      "name": "The Army Bloke — British Army Officers",
+      "feedUrl": "https://rss.buzzsprout.com/2543626.rss"
     },
     {
       "id": "usa-army-officer",
-      "name": "US Army Officer",
-      "feedUrl": "https://armypodcast.army.mil/feed/"
+      "name": "The Operational Arch — US Army Officers",
+      "feedUrl": "https://anchor.fm/s/c6c2bc14/podcast/rss"
     },
     {
-      "id": "mick-nelson",
-      "name": "Mick Nelson",
-      "feedUrl": "https://www.micknelson.com/feed/"
+      "id": "ausa-army-matters",
+      "name": "AUSA’s Army Matters Podcast",
+      "feedUrl": "https://feed.podbean.com/podcast.ausa.org/feed.xml"
+    },
+    {
+      "id": "foreign-area-officer",
+      "name": "The Foreign Area Officer Podcast",
+      "feedUrl": "https://feed.podbean.com/TheForeignAreaOfficerPodcast/feed.xml"
     },
     {
       "id": "the-spear",
@@ -2980,6 +2985,61 @@
       "id": "bear-brook",
       "name": "Bear Brook",
       "feedUrl": "https://feeds.megaphone.fm/TPG7540613670"
+    },
+    {
+      "id": "zero-blog-thirty",
+      "name": "Zero Blog Thirty — Bold American Pod",
+      "feedUrl": "https://mcsorleys.barstoolsports.com/feed/zero-blog-thirty"
+    },
+    {
+      "id": "team-never-quit",
+      "name": "Team Never Quit",
+      "feedUrl": "https://audioboom.com/channels/5035699.rss"
+    },
+    {
+      "id": "sogcast",
+      "name": "SOGCast: Untold Stories of MAC V SOG",
+      "feedUrl": "https://feeds.redcircle.com/31f97087-e73f-4564-97ef-acf211bdee2e"
+    },
+    {
+      "id": "former-action-guys",
+      "name": "Former Action Guys Podcast",
+      "feedUrl": "https://www.spreaker.com/show/3632052/episodes/feed"
+    },
+    {
+      "id": "urban-valor",
+      "name": "Urban Valor: the podcast",
+      "feedUrl": "https://rss.buzzsprout.com/1895619.rss"
+    },
+    {
+      "id": "lions-led-by-donkeys",
+      "name": "Lions Led By Donkeys Podcast",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:457245963/sounds.rss"
+    },
+    {
+      "id": "unauthorized-pacific-war",
+      "name": "The Unauthorized History of the Pacific War",
+      "feedUrl": "https://feeds.acast.com/public/shows/6ad65d49940d9631560e7589"
+    },
+    {
+      "id": "fighter-pilot-podcast",
+      "name": "Fighter Pilot Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/SAHI9787219723"
+    },
+    {
+      "id": "cleared-hot",
+      "name": "Cleared Hot",
+      "feedUrl": "https://rss.pdrl.fm/9cf902/feeds.captivate.fm/clearedhot/"
+    },
+    {
+      "id": "lawfare-podcast",
+      "name": "The Lawfare Podcast",
+      "feedUrl": "https://feeds.acast.com/public/shows/60518a52f69aa815d2dba41c"
+    },
+    {
+      "id": "irregular-warfare-podcast",
+      "name": "Irregular Warfare Podcast",
+      "feedUrl": "https://feed.podbean.com/IrregularWarfare/feed.xml"
     }
   ]
 }
