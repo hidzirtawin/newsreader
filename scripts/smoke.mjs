@@ -514,9 +514,6 @@ async function browserChecks() {
       assert.ok(psychVisible >= 100, `psychology topic filter wrong: ${psychVisible}`);
       await page.click('[data-lesson-topic=""]');
       await page.waitForTimeout(400);
-      await page.waitForSelector('.ds-video-card', { timeout: 45_000 });
-      const videoCards = await page.locator('.ds-video-card').count();
-      assert.ok(videoCards >= 4, `only ${videoCards} Deepstash video cards`);
       const sisterCards = await page.locator('.sister-card').count();
       assert.ok(sisterCards >= 4, `only ${sisterCards} sister app cards`);
       const dropdownOpen = await page.evaluate(() => document.querySelector('.sister-dropdown')?.hasAttribute('open'));

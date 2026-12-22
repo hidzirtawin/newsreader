@@ -7682,44 +7682,7 @@ body.has-audio-dock .reader-service-frame {
   color: var(--highlight-green, #16a34a);
 }
 
-/* Deepstash Watch strip in the Lessons desk */
-.ds-video-row {
-  display: flex;
-  gap: 14px;
-  overflow-x: auto;
-  padding: 4px 2px 14px;
-  scroll-snap-type: x proximity;
-}
-
-.ds-video-card {
-  flex: 0 0 auto;
-  width: 216px;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  padding: 0;
-  background: none;
-  border: 0;
-  text-align: left;
-  cursor: pointer;
-  scroll-snap-align: start;
-}
-
-.ds-video-thumb {
-  position: relative;
-  display: block;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--bg-subtle);
-}
-
-.ds-video-thumb img {
-  width: 216px;
-  height: 121px;
-  object-fit: cover;
-  display: block;
-}
-
+/* Video duration badge (used by sister app video thumbs) */
 .ds-video-len {
   position: absolute;
   right: 6px;
@@ -7730,21 +7693,6 @@ body.has-audio-dock .reader-service-frame {
   color: #fff;
   font-size: 0.68rem;
   font-weight: 700;
-}
-
-.ds-video-title {
-  font-size: 0.82rem;
-  font-weight: 700;
-  line-height: 1.3;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.ds-video-meta {
-  font-size: 0.7rem;
-  color: var(--text-secondary);
 }
 
 .lesson-import-row {
