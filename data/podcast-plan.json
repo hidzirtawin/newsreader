@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:08:40.230Z",
+  "updatedAt": "2026-12-23T05:11:41.154Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -3065,6 +3065,61 @@
       "id": "prosperity-question",
       "name": "The Prosperity Question",
       "feedUrl": "https://feed.podbean.com/TheProsperityQuestion/feed.xml"
+    },
+    {
+      "id": "unstopable-prosperity",
+      "name": "Charles Payne’s Unstoppable Prosperity Podcast",
+      "feedUrl": "https://feeds.megaphone.fm/FOXM1919136837"
+    },
+    {
+      "id": "prosperity-podcast-kim-butler",
+      "name": "The Prosperity Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/63902/destinations/252363.xml"
+    },
+    {
+      "id": "power-prosperity-randy-gage",
+      "name": "Power Prosperity Podcast with Randy Gage",
+      "feedUrl": "https://anchor.fm/s/30269c8/podcast/rss"
+    },
+    {
+      "id": "peak-prosperity",
+      "name": "Peak Prosperity",
+      "feedUrl": "https://feeds.blubrry.com/feeds/1469494.xml"
+    },
+    {
+      "id": "positivity-prosperity",
+      "name": "The Positivity & Prosperity Podcast",
+      "feedUrl": "https://anchor.fm/s/67c7df0/podcast/rss"
+    },
+    {
+      "id": "prosperity-generator",
+      "name": "The Prosperity Generator",
+      "feedUrl": "https://feed.podbean.com/theprosperitygenerator/feed.xml"
+    },
+    {
+      "id": "infinite-prosperity",
+      "name": "The Infinite Prosperity Podcast",
+      "feedUrl": "https://anchor.fm/s/7da42e78/podcast/rss"
+    },
+    {
+      "id": "shared-prosperity-kalamazoo",
+      "name": "Shared Prosperity Podcast",
+      "feedUrl": "https://anchor.fm/s/68668e70/podcast/rss"
+    },
+    {
+      "id": "financial-prosperity-ellen-bessner",
+      "name": "Ellen Bessner’s Financial Prosperity Podcast",
+      "feedUrl": "https://rss.libsyn.com/shows/592845/destinations/5152260.xml"
+    },
+    {
+      "id": "path-of-prosperity-james-allen",
+      "name": "The Path of Prosperity by James Allen",
+      "feedUrl": "https://www.loyalbooks.com/book/the-path-of-prosperity-by-james-allen/feed"
+    },
+    {
+      "id": "wealth-beyond-riches",
+      "name": "Wealth Beyond Riches",
+      "feedUrl": "https://rss.buzzsprout.com/2289075.rss"
     }
   ]
 }
