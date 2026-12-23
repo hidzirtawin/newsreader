@@ -9215,15 +9215,14 @@ async function resamplePodcastAiBuffer(decoded) {
   return rendered.getChannelData(0);
 }
 
-async function decodePodcastAiAudio(arrayBuffer) {
-  const AudioCtx = window.AudioContext || window.webkitAudioContext;
-  if (!AudioCtx) throw new Error('audio-unsupported');
-  const ctx = new AudioCtx();
+async function decodePodcastAiAudio(arrayBuffer, audioCtx) {
+  const ctx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+  const ownCtx = !audioCtx;
   let decoded;
   try {
     decoded = await ctx.decodeAudioData(arrayBuffer.slice(0));
   } finally {
-    try { await ctx.close(); } catch { /* noop */ }
+    if (ownCtx) { try { await ctx.close(); } catch { /* noop */ } }
   }
   return resamplePodcastAiBuffer(decoded);
 }
@@ -9241,15 +9240,14 @@ function trimPodcastAiMp3Sync(arrayBuffer) {
   return arrayBuffer;
 }
 
-async function decodePodcastAiMp3Chunk(arrayBuffer) {
-  const AudioCtx = window.AudioContext || window.webkitAudioContext;
-  if (!AudioCtx) throw new Error('audio-unsupported');
-  const ctx = new AudioCtx();
+async function decodePodcastAiMp3Chunk(arrayBuffer, audioCtx) {
+  const ctx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+  const ownCtx = !audioCtx;
   let decoded;
   try {
     decoded = await ctx.decodeAudioData(trimPodcastAiMp3Sync(arrayBuffer).slice(0));
   } finally {
-    try { await ctx.close(); } catch { /* noop */ }
+    if (ownCtx) { try { await ctx.close(); } catch { /* noop */ } }
   }
   return resamplePodcastAiBuffer(decoded);
 }
@@ -9341,53 +9339,75 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
   const cancelled = () => token !== podcastAiRunToken;
   if (ui.run) ui.run.disabled = true;
   const malay = lang === 'malay';
+  let activeAudioCtx = null;
   try {
     setPodcastAiStatus(malay ? 'Menyemak audio…' : 'Checking audio…');
     setPodcastAiProgress(0.02);
+    let totalBytes = 0;
+    let contentType = '';
+    let headBuffer = new ArrayBuffer(0);
     let source = null;
     if (state.downloads.has(String(episode.id))) {
       const record = await getDownload(episode.id).catch(() => null);
       if (record?.blob) source = { blob: record.blob };
     }
-    if (!source) {
-      const audioUrl = episode.audioUrl || '';
-      if (!audioUrl) throw new Error('no-audio');
-      const url = audioUrl.includes('/audio?url=') ? audioUrl : `${REMOTE_DATA_BASE}/audio?url=${encodeURIComponent(audioUrl)}`;
-      source = { url };
-    }
-    if (cancelled()) return;
-    // Small ranged probe: tells us total size, format and lets us skip ID3 tags.
-    let totalBytes = 0;
-    let contentType = '';
-    let headBuffer = new ArrayBuffer(0);
-    if (source.blob) {
+    if (source?.blob) {
       totalBytes = source.blob.size || 0;
       contentType = String(source.blob.type || '').toLowerCase();
       headBuffer = await source.blob.slice(0, 64).arrayBuffer();
     } else {
-      // Content-Range is not CORS-exposed, so read the full length from HEAD.
-      try {
-        const head = await fetch(source.url, { method: 'HEAD', signal: AbortSignal.timeout(20000) });
-        if (head.ok) {
-          contentType = String(head.headers.get('content-type') || '').toLowerCase();
-          totalBytes = Number(head.headers.get('content-length') || 0);
+      const audioUrl = episode.audioUrl || '';
+      if (!audioUrl) throw new Error('no-audio');
+      const proxyUrl = audioUrl.includes('/audio?url=') ? audioUrl : `${REMOTE_DATA_BASE}/audio?url=${encodeURIComponent(audioUrl)}`;
+      const candidates = [];
+      // Try the publisher's own CDN first when it allows CORS; fall back to
+      // the Worker proxy. This avoids an extra hop on phones where it works.
+      if (/^https?:\/\//i.test(audioUrl) && !audioUrl.includes('/audio?url=')) candidates.push(audioUrl);
+      candidates.push(proxyUrl);
+      let chosen = null;
+      let lastError = null;
+      for (const candidate of candidates) {
+        try {
+          let candidateType = '';
+          let candidateLength = 0;
+          try {
+            const head = await fetch(candidate, { method: 'HEAD', signal: AbortSignal.timeout(12000) });
+            if (head.ok) {
+              candidateType = String(head.headers.get('content-type') || '').toLowerCase();
+              candidateLength = Number(head.headers.get('content-length') || 0);
+            }
+          } catch { /* ranged probe below may still work */ }
+          const probe = await fetch(candidate, {
+            headers: { Range: 'bytes=0-63' },
+            signal: AbortSignal.timeout(20000),
+          });
+          if (!probe.ok && probe.status !== 206) throw new Error(`audio-${probe.status}`);
+          const probeType = String(probe.headers.get('content-type') || '').toLowerCase();
+          const probeLength = Number(probe.headers.get('content-length') || 0);
+          const rangeMatch = String(probe.headers.get('content-range') || '').match(/\/(\d+)\s*$/);
+          if (rangeMatch && !candidateLength) candidateLength = Number(rangeMatch[1]);
+          let probeBuffer;
+          if (probe.status === 206) {
+            probeBuffer = await probe.arrayBuffer();
+          } else if (!probeLength || probeLength <= 12 * 1024 * 1024) {
+            probeBuffer = await probe.arrayBuffer();
+            if (!candidateLength) candidateLength = probeBuffer.byteLength;
+          } else {
+            try { await probe.body?.cancel?.(); } catch { /* noop */ }
+          }
+          if (!probeBuffer || !probeBuffer.byteLength) throw new Error('audio-empty');
+          if (!candidateLength) throw new Error('audio-no-length');
+          chosen = { url: candidate, totalBytes: candidateLength, contentType: candidateType || probeType, headBuffer: probeBuffer };
+          break;
+        } catch (error) {
+          lastError = error;
         }
-      } catch { /* fall through to the ranged probe */ }
-      const probe = await fetch(source.url, {
-        headers: { Range: 'bytes=0-63' },
-        signal: AbortSignal.timeout(30000),
-      });
-      if (!probe.ok && probe.status !== 206) throw new Error(`audio-${probe.status}`);
-      if (!contentType) contentType = String(probe.headers.get('content-type') || '').toLowerCase();
-      const responseLength = Number(probe.headers.get('content-length') || 0);
-      if (probe.status === 206) {
-        headBuffer = await probe.arrayBuffer();
-      } else if (!responseLength || responseLength <= 12 * 1024 * 1024) {
-        headBuffer = await probe.arrayBuffer();
-        if (!totalBytes) totalBytes = headBuffer.byteLength;
-      } else {
-        try { await probe.body?.cancel?.(); } catch { /* noop */ }
       }
+      if (!chosen) throw lastError || new Error('audio-unreachable');
+      source = { url: chosen.url };
+      totalBytes = chosen.totalBytes;
+      contentType = chosen.contentType;
+      headBuffer = chosen.headBuffer;
     }
     if (cancelled()) return;
     const headBytes = new Uint8Array(headBuffer);
@@ -9411,9 +9431,13 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
     setPodcastAiStatus(malay ? 'Memuatkan model AI (muat turun pertama ~45 MB)…' : 'Loading AI model (first run downloads ~45 MB)…');
     const transcriber = await loadPodcastAiTranscriber();
     if (cancelled()) return;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) throw new Error('audio-unsupported');
+    activeAudioCtx = new AudioCtx();
+    try { await activeAudioCtx.resume(); } catch { /* decode still works when suspended */ }
     const parts = [];
-    const CHUNK_BYTES = 600 * 1024;
-    const whisperWindow = 16000 * 25;
+    const CHUNK_BYTES = 1024 * 1024;
+    const whisperWindow = 16000 * 30;
     const transcribeAudio = async (audio) => {
       for (let start = 0; start < audio.length; start += whisperWindow) {
         if (cancelled()) return;
@@ -9430,48 +9454,61 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       let offset = audioStart;
       let chunkNumber = 0;
       let failedChunks = 0;
-      let firstChunk = true;
+      const pendingChunks = new Map();
+      const totalChunks = totalBytes ? Math.max(1, Math.ceil((totalBytes - audioStart) / CHUNK_BYTES)) : 0;
+      const schedule = (start, end) => {
+        if (pendingChunks.has(start)) return;
+        const promise = fetchPodcastAiRange(source, start, end)
+          .then((buffer) => ({ buffer }))
+          .catch((error) => ({ error }));
+        pendingChunks.set(start, promise);
+      };
       while (!totalBytes || offset < totalBytes) {
         if (cancelled()) return;
         const end = totalBytes ? Math.min(totalBytes - 1, offset + CHUNK_BYTES - 1) : offset + CHUNK_BYTES - 1;
         chunkNumber += 1;
+        schedule(offset, end);
+        if (totalBytes) {
+          for (let ahead = 1; ahead <= 2; ahead += 1) {
+            const aheadStart = offset + ahead * CHUNK_BYTES;
+            if (aheadStart >= totalBytes) break;
+            schedule(aheadStart, Math.min(totalBytes - 1, aheadStart + CHUNK_BYTES - 1));
+          }
+        }
         const fraction = totalBytes ? Math.min(1, offset / totalBytes) : 0;
-        setPodcastAiProgress(0.06 + fraction * 0.86);
         const percent = Math.round(fraction * 100);
+        setPodcastAiProgress(0.06 + fraction * 0.86);
         setPodcastAiStatus(malay
-          ? `Bahagian ${chunkNumber}: memuat turun & menstranskripsi — ${percent}% audio`
-          : `Part ${chunkNumber}: downloading & transcribing — ${percent}% of audio`);
-        let buffer;
-        try {
-          buffer = await fetchPodcastAiRange(source, offset, end);
-        } catch (error) {
+          ? `Bahagian ${chunkNumber}${totalChunks ? ` daripada ${totalChunks}` : ''}: memuat turun & menstranskripsi — ${percent}% audio`
+          : `Part ${chunkNumber}${totalChunks ? ` of ${totalChunks}` : ''}: downloading & transcribing — ${percent}% of audio`);
+        const settled = await pendingChunks.get(offset);
+        pendingChunks.delete(offset);
+        if (settled?.error) {
           failedChunks += 1;
-          if (failedChunks >= 4 && !parts.length) throw error;
+          if (failedChunks >= 4 && !parts.length) throw settled.error;
           if (totalBytes && end + 1 >= totalBytes) break;
-          if (!totalBytes && buffer === undefined && chunkNumber > 1) break;
+          if (!totalBytes) break;
           offset = end + 1;
-          firstChunk = false;
           continue;
         }
+        const buffer = settled?.buffer;
         if (!buffer || buffer.byteLength === 0) break;
         let audio = null;
         try {
-          audio = await decodePodcastAiMp3Chunk(buffer);
+          audio = await decodePodcastAiMp3Chunk(buffer, activeAudioCtx);
           failedChunks = 0;
         } catch {
           // A range can start/end mid-frame. Skip that boundary and keep going.
           failedChunks += 1;
           if (failedChunks >= 6 && !parts.length) throw new Error('decode-failed');
         }
-        buffer = null;
         if (audio && audio.length) await transcribeAudio(audio);
         audio = null;
         if (cancelled()) return;
-        const chunkLength = end - offset + 1;
         offset = end + 1;
-        firstChunk = false;
-        if (!totalBytes && chunkLength < CHUNK_BYTES) break;
+        if (!totalBytes && buffer.byteLength < CHUNK_BYTES) break;
       }
+      pendingChunks.clear();
     } else {
       // Small non-MP3 file: safe to decode in one go.
       if (!totalBytes) throw new Error('format-unsupported');
@@ -9481,7 +9518,7 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       if (cancelled()) return;
       setPodcastAiProgress(0.22);
       setPodcastAiStatus(malay ? 'Menyahkod audio…' : 'Decoding audio…');
-      const audio = await decodePodcastAiAudio(full);
+      const audio = await decodePodcastAiAudio(full, activeAudioCtx);
       if (cancelled()) return;
       setPodcastAiProgress(0.3);
       setPodcastAiStatus(malay ? 'Menstranskripsi…' : 'Transcribing…');
@@ -9512,6 +9549,7 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
           : (malay ? `Maaf, audio ini tidak dapat diproses (${code}).` : `Sorry, this episode could not be processed (${code}).`);
     setPodcastAiStatus(friendly);
   } finally {
+    if (activeAudioCtx) { try { await activeAudioCtx.close(); } catch { /* noop */ } }
     if (token === podcastAiRunToken && ui.run) ui.run.disabled = false;
   }
 }
