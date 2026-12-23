@@ -9218,7 +9218,7 @@ function renderPodcastAiResult(result) {
     const points = Array.isArray(value) ? value : (Array.isArray(value?.points) ? value.points : []);
     const tldr = !Array.isArray(value) && value?.tldr ? String(value.tldr) : '';
     const parts = [];
-    if (tldr) parts.push(`<p class="podcast-ai-tldr">${esc(tldr)}</p>`);
+    if (tldr) parts.push(`<p class="podcast-ai-tldr"><span class="podcast-ai-tldr-label">TL;DR</span> ${esc(tldr)}</p>`);
     if (points.length) parts.push(`<ul>${points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>`);
     summary.innerHTML = parts.length ? parts.join('') : `<p>${esc('No summary could be made from this transcript.')}</p>`;
   }
@@ -9446,19 +9446,26 @@ function splitPodcastAiSentences(text) {
   return sentences;
 }
 
-function tidyPodcastAiSentence(sentence) {
+function professionalizePodcastSentence(sentence) {
   let out = String(sentence || '').replace(/\s+/g, ' ').trim();
   out = out.replace(/\b(?:um+|uh+|erm+|hmm+)\b[,]?\s*/gi, ' ');
-  out = out.replace(/\b(?:you know|i mean|kind of|sort of|if you will)\b[,]?\s*/gi, ' ');
-  out = out.replace(/\s+([,.!?;:])/g, '$1').replace(/\s+/g, ' ').trim();
-  if (out && /^[a-z]/.test(out)) out = out.charAt(0).toUpperCase() + out.slice(1);
+  out = out.replace(/\b(?:you know(?: what i mean)?|i mean|kind of|sort of|kinda|sorta|basically|literally|if you will|to be honest|at the end of the day|or whatever|and stuff(?: like that)?|and things like that)\b[,]?\s*/gi, ' ');
+  out = out.replace(/^(?:(?:and|so|but|well|yeah|okay|ok|right|now|then|also|actually|basically)\b[,]?\s*)+/i, '');
+  out = out.replace(/^(?:i|we)\s+(?:think|guess|feel like|mean)\s+(?:that\s+)?/i, '');
+  out = out.replace(/\b(\w+)\s+\1\b/gi, '$1');
+  out = out.replace(/\s+([,.!?;:])/g, '$1').replace(/([,;:])\s*([.!?…])/g, '$2').replace(/([,.!?;:])(?=[A-Za-z0-9])/g, '$1 ');
+  out = out.replace(/\s+/g, ' ').replace(/^[,;:\-–—\s]+|[,;:\-–—\s]+$/g, '').trim();
+  if (out) out = out.charAt(0).toUpperCase() + out.slice(1);
+  if (out && !/[.!?…]$/.test(out)) out = `${out.replace(/[\s,;:–—-]+$/, '')}.`;
+  out = out.replace(/,?\s+(?:and|but|so|or|because|which|that|with|for|to|of|in|on|at|from|by|as)\s*([.!?…])$/i, '$1');
+  out = out.replace(/\.{2,}/g, '.').replace(/\s+/g, ' ').trim();
   return out;
 }
 
 function summarizePodcastTranscript(text, language = 'english', context = '') {
   const lang = language === 'malay' ? 'malay' : 'english';
   const stop = new Set((lang === 'malay'
-    ? 'yang dan di ke dari untuk pada dengan dalam ini itu adalah ialah akan tidak tak saya kami kita anda mereka sebagai juga oleh atau tetapi kerana sebab boleh ada telah sudah lebih sangat tentang kepada bagi antara apabila jika kalau supaya agar bahwa bahawa para seorang satu dua tiga serta maka namun jadi sehingga atas bawah luar hanya masih belum pernah sedang merupakan secara banyak sedikit semua setiap beberapa nya pun lah kah macam memang jadi saja sahaja juga pula lagi akan hendak mahu perlu kena buat dibuat membuat kata berkata cakap bercakap orang benda perkara hal sini situ sana sekarang tadi nanti kemudian sebelum selepas'
+    ? 'yang dan di ke dari untuk pada dengan dalam ini itu adalah ialah akan tidak tak saya kami kita anda mereka sebagai juga oleh atau tetapi kerana sebab boleh ada telah sudah lebih sangat tentang kepada bagi antara apabila jika kalau supaya agar bahwa bahawa para seorang satu dua tiga serta maka namun jadi sehingga atas bawah luar hanya masih belum pernah sedang merupakan secara banyak sedikit semua setiap beberapa nya pun lah kah macam memang saja sahaja pula lagi hendak mahu perlu kena buat dibuat membuat kata berkata cakap bercakap orang benda perkara hal sini situ sana sekarang tadi nanti kemudian sebelum selepas'
     : 'a an the and or but if then than that this these those of in on at to for from by with as is are was were be been being have has had do does did will would can could should may might not no nor so very more most much many some any all each every other into over under again once here there when where why how what which who whom whose about after before between during through above below up down out off just also only own same too yeah okay ok right well like just really actually basically literally kinda sorta going gonna wanna gotta know think thought mean said say says talking talk thing things stuff kind sort lot lots people person time times way ways make makes made making get gets got getting want wants want to'
   ).split(/\s+/).filter(Boolean));
   const rawSentences = String(text || '').replace(/\s+/g, ' ').trim().match(/[^.!?…]+[.!?…]+/g) || [String(text || '').trim()];
@@ -9467,22 +9474,25 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
   let orderIndex = 0;
   for (const raw of rawSentences) {
     orderIndex += 1;
-    const rawTrimmed = String(raw || '').replace(/\s+/g, ' ').trim();
-    let sentence = rawTrimmed.replace(/^(?:and|so|but|well|yeah|okay|ok|right|you know|i mean|um+|uh+|like|now|then|also|actually|basically)[,\s]+/i, '').trim();
-    if (!sentence) continue;
-    if (sentence && /^[a-z]/.test(sentence)) sentence = sentence.charAt(0).toUpperCase() + sentence.slice(1);
-    if (sentence.length < 45 || sentence.length > 340) continue;
+    const sentence = professionalizePodcastSentence(raw);
+    if (sentence.length < 50 || sentence.length > 260) continue;
+    if (/^(?:hello|hi|hey|good (?:morning|afternoon|evening)|welcome|my name is)\b/i.test(sentence)) continue;
+    if (/^(?:welcome to|thank you for|thanks for|i'm joined by|we're joined by|let's get started)\b/i.test(sentence)) continue;
+    const badFiller = (sentence.match(/\b(?:um|uh|you know|i mean|kinda|sorta|basically|literally|gonna|wanna|gotta|thingy)\b/gi) || []).length;
+    if (badFiller > 0) continue;
     const words = foldSearchText(sentence).match(/[a-z0-9]+/g) || [];
     const content = words.filter((word) => word.length >= 3 && !stop.has(word));
-    if (content.length < 4) continue;
+    if (content.length < 5) continue;
+    const contentRatio = content.length / Math.max(1, words.length);
+    if (contentRatio < 0.36) continue;
     const set = new Set(content);
     for (const word of set) df.set(word, (df.get(word) || 0) + 1);
     const fillerMatches = (sentence.match(/\b(?:you know|i mean|um+|uh+|basically|literally|kind of|sort of|kinda|sorta|if you will|i guess|i think|but again|to be honest|at the end of the day)\b/gi) || []).length;
-    candidates.push({ sentence, orderIndex, wordCount: words.length, content, set, fillerMatches });
+    candidates.push({ sentence, orderIndex, wordCount: words.length, content, set, fillerMatches, contentRatio });
   }
   if (!candidates.length) {
-    const fallback = String(text || '').replace(/\s+/g, ' ').trim();
-    return fallback ? { tldr: fallback.slice(0, 280), points: [] } : { tldr: '', points: [] };
+    const fallback = professionalizePodcastSentence(String(text || '').replace(/\s+/g, ' ').trim()).slice(0, 280);
+    return fallback ? { tldr: fallback, points: [] } : { tldr: '', points: [] };
   }
   const totalSentences = candidates.length;
   const contextSet = new Set((foldSearchText(context).match(/[a-z0-9]+/g) || []).filter((word) => word.length >= 4 && !stop.has(word)));
@@ -9493,28 +9503,28 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
       const idf = Math.log(1 + totalSentences / docFreq);
       let tf = 0;
       for (const token of candidate.content) if (token === word) tf += 1;
-      const contextBoost = contextSet.has(word) ? 1.12 : 1;
+      const contextBoost = contextSet.has(word) ? 1.08 : 1;
       weight += (1 + Math.log(tf)) * idf * contextBoost;
     }
-    let score = weight / Math.sqrt(Math.max(4, candidate.wordCount));
+    let score = weight / Math.sqrt(Math.max(6, candidate.wordCount));
     const lower = candidate.sentence.toLowerCase();
     if (/\b(?:conclusion|in conclusion|the key|the point|important|remember|summary|strategy|result|therefore|the answer|the lesson|the main thing|biggest|challenge|opportunity|productivity|inflation|economy|growth)\b/i.test(lower)
       || (lang === 'malay' && /\b(?:kesimpulan|kunci|penting|ingat|ringkasan|strategi|hasil|oleh itu|jawapan|pelajaran|utama|cabaran|peluang|produktiviti|inflasi|ekonomi|pertumbuhan)\b/i.test(lower))) {
-      score *= 1.22;
+      score *= 1.18;
     }
     const fillerRatio = candidate.fillerMatches / Math.max(8, candidate.wordCount);
     score *= Math.max(0.45, 1 - fillerRatio * 1.6);
-    const stopRatio = 1 - candidate.content.length / Math.max(1, candidate.wordCount);
-    score *= Math.max(0.35, 1 - stopRatio * 0.9);
-    if (/^(?:i|we)\s+(?:think|guess|mean|want|just|gonna|wanna|kind of|sort of|have)\b/i.test(candidate.sentence)) score *= 0.72;
-    if (/\?$/.test(candidate.sentence) && candidate.content.length < 7) score *= 0.6;
-    if (candidate.wordCount < 7) score *= 0.7;
+    score *= Math.max(0.35, 1 - (1 - candidate.contentRatio) * 1.1);
+    if (/^(?:i|we)\s+(?:think|guess|mean|want|just|gonna|wanna|kind of|sort of|have)\b/i.test(candidate.sentence)) score *= 0.68;
+    if (/\?$/.test(candidate.sentence)) score *= 0.5;
+    if (candidate.sentence.length < 70) score *= 0.82;
+    if (candidate.sentence.length > 190) score *= 0.78;
     candidate.baseScore = score;
   }
   const maxScore = Math.max(...candidates.map((candidate) => candidate.baseScore));
   for (const candidate of candidates) candidate.score = maxScore > 0 ? candidate.baseScore / maxScore : 0;
-  const maxPoints = Math.min(6, Math.max(Math.min(3, totalSentences), Math.ceil(totalSentences * 0.12)));
-  const pool = [...candidates].sort((left, right) => right.score - left.score).slice(0, 90);
+  const maxSelect = Math.min(5, Math.max(3, Math.ceil(totalSentences * 0.07) + 1));
+  const pool = [...candidates].sort((left, right) => right.score - left.score).slice(0, 80);
   const jaccard = (left, right) => {
     let intersection = 0;
     for (const word of left) if (right.has(word)) intersection += 1;
@@ -9522,7 +9532,7 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
     return union ? intersection / union : 0;
   };
   const selected = [];
-  while (selected.length < maxPoints && pool.length) {
+  while (selected.length < maxSelect && pool.length) {
     let bestIndex = -1;
     let bestValue = -Infinity;
     for (let index = 0; index < pool.length; index += 1) {
@@ -9532,7 +9542,7 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
       for (const chosen of selected) {
         maxSimilarity = Math.max(maxSimilarity, jaccard(candidate.set, chosen.set));
       }
-      const mmr = candidate.score - 0.6 * maxSimilarity;
+      const mmr = candidate.score - 0.62 * maxSimilarity;
       if (mmr > bestValue) {
         bestValue = mmr;
         bestIndex = index;
@@ -9543,15 +9553,14 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
     chosen.picked = true;
     selected.push(chosen);
   }
-  const ordered = [...selected].sort((left, right) => left.orderIndex - right.orderIndex);
-  const points = ordered.map((candidate) => tidyPodcastAiSentence(candidate.sentence)).filter(Boolean);
   const top = [...selected].sort((left, right) => right.score - left.score);
-  let tldr = '';
-  if (top.length) {
-    tldr = tidyPodcastAiSentence(top[0].sentence);
-    const second = top[1] ? tidyPodcastAiSentence(top[1].sentence) : '';
-    if (second && tldr.length + second.length < 320) tldr = `${tldr} ${second}`;
-  }
+  const tldrCandidate = top.find((candidate) => candidate.sentence.length <= 220) || top[0];
+  const tldr = tldrCandidate ? professionalizePodcastSentence(tldrCandidate.sentence) : '';
+  const points = selected
+    .filter((candidate) => candidate !== tldrCandidate)
+    .sort((left, right) => left.orderIndex - right.orderIndex)
+    .map((candidate) => professionalizePodcastSentence(candidate.sentence))
+    .filter(Boolean);
   return { tldr, points };
 }
 
