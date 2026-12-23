@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=362">
+  <link rel="stylesheet" href="./css/styles.css?v=363">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -588,6 +588,14 @@
               <option value="malay">Bahasa Melayu</option>
             </select>
           </div>
+          <div class="podcast-picker">
+            <label class="podcast-picker-label" for="podcastAiModel">Whisper model</label>
+            <select id="podcastAiModel" class="podcast-select">
+              <option value="tiny">Fast — Tiny (~45 MB)</option>
+              <option value="base">Better — Base (~80 MB)</option>
+              <option value="small">Best — Small (~250 MB)</option>
+            </select>
+          </div>
           <button type="button" id="podcastAiRunBtn" class="form-btn">✨ Transcribe &amp; summarise</button>
         </div>
         <p id="podcastAiStatus" class="podcast-ai-status" role="status" aria-live="polite"></p>
@@ -600,7 +608,7 @@
           <h3 class="podcast-ai-section-title">Transcript / Transkrip</h3>
           <div id="podcastAiTranscript" class="podcast-ai-transcript"></div>
         </section>
-        <p class="podcast-ai-note">Pick the language spoken in the episode. Ads and music are skipped automatically. Runs on this device — first use downloads ~45 MB. / Pilih bahasa yang dituturkan dalam episod. Iklan dan muzik dilangkau secara automatik. Dijalankan pada peranti ini — penggunaan pertama memuat turun ~45 MB.</p>
+        <p class="podcast-ai-note">Pick the language spoken in the episode and the Whisper model: Tiny is fastest, Base is more accurate, Small is best but heavy (desktop). Ads and music are skipped automatically. / Pilih bahasa dan model Whisper: Tiny paling laju, Base lebih tepat, Small paling baik tetapi berat (desktop). Iklan dan muzik dilangkau secara automatik.</p>
       </div>
     </div>
   </div>

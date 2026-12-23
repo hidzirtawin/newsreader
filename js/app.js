@@ -9121,14 +9121,41 @@ function podcastSearchResultsMarkup(query = '') {
  * points. Nothing leaves the device. */
 let podcastAiEpisode = null;
 let podcastAiRunToken = 0;
-let podcastAiPipelinePromise = null;
+const podcastAiPipelinePromises = new Map();
 const podcastAiCache = new Map();
+const PODCAST_AI_MODELS = {
+  tiny: { id: 'Xenova/whisper-tiny', label: 'Whisper Tiny', size: '~45 MB' },
+  base: { id: 'Xenova/whisper-base', label: 'Whisper Base', size: '~80 MB' },
+  small: { id: 'Xenova/whisper-small', label: 'Whisper Small', size: '~250 MB' },
+};
+function selectedPodcastAiModelKey(value) {
+  const key = value || safeGet('newsreader_podcast_ai_model_v1') || 'tiny';
+  return PODCAST_AI_MODELS[key] ? key : 'tiny';
+}
+function loadPodcastAiTranscriber(modelKey = 'tiny') {
+  const key = selectedPodcastAiModelKey(modelKey);
+  const model = PODCAST_AI_MODELS[key];
+  if (!podcastAiPipelinePromises.has(key)) {
+    const promise = (async () => {
+      const mod = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5');
+      mod.env.allowLocalModels = false;
+      mod.env.useBrowserCache = true;
+      return mod.pipeline('automatic-speech-recognition', model.id, { dtype: 'q8' });
+    })().catch((error) => {
+      podcastAiPipelinePromises.delete(key);
+      throw error;
+    });
+    podcastAiPipelinePromises.set(key, promise);
+  }
+  return podcastAiPipelinePromises.get(key);
+}
 
 function podcastAiModalElements() {
   return {
     modal: document.getElementById('podcastAiModal'),
     episode: document.getElementById('podcastAiEpisode'),
     language: document.getElementById('podcastAiLanguage'),
+    model: document.getElementById('podcastAiModel'),
     run: document.getElementById('podcastAiRunBtn'),
     status: document.getElementById('podcastAiStatus'),
     progressWrap: document.getElementById('podcastAiProgressWrap'),
@@ -9187,21 +9214,6 @@ function cancelPodcastAi() {
   podcastAiRunToken += 1;
   const { run } = podcastAiModalElements();
   if (run) run.disabled = false;
-}
-
-async function loadPodcastAiTranscriber() {
-  if (!podcastAiPipelinePromise) {
-    podcastAiPipelinePromise = (async () => {
-      const mod = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5');
-      mod.env.allowLocalModels = false;
-      mod.env.useBrowserCache = true;
-      return mod.pipeline('automatic-speech-recognition', 'Xenova/whisper-tiny', { dtype: 'q8' });
-    })().catch((error) => {
-      podcastAiPipelinePromise = null;
-      throw error;
-    });
-  }
-  return podcastAiPipelinePromise;
 }
 
 async function resamplePodcastAiBuffer(decoded) {
@@ -9515,17 +9527,21 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
   return { tldr, points };
 }
 
-async function startPodcastAiForEpisode(episode, language = 'english', { force = false } = {}) {
+async function startPodcastAiForEpisode(episode, language = 'english', { force = false, modelKey = '' } = {}) {
   if (!episode) return;
   const lang = language === 'malay' ? 'malay' : 'english';
+  const modelChoice = selectedPodcastAiModelKey(modelKey);
+  const model = PODCAST_AI_MODELS[modelChoice];
   podcastAiEpisode = episode;
   podcastAiRunToken += 1;
   const token = podcastAiRunToken;
   const ui = podcastAiModalElements();
   if (ui.language) ui.language.value = lang;
+  if (ui.model) ui.model.value = modelChoice;
   safeSet('newsreader_podcast_ai_language_v1', lang);
+  safeSet('newsreader_podcast_ai_model_v1', modelChoice);
   resetPodcastAiView(episode);
-  const cacheKey = `${episode.id}|${lang}`;
+  const cacheKey = `${episode.id}|${lang}|${modelChoice}`;
   const cached = podcastAiCache.get(cacheKey);
   if (cached && !force) {
     renderPodcastAiResult(cached);
@@ -9624,8 +9640,10 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       audioStart = totalBytes && endOfTag >= totalBytes ? 0 : endOfTag;
     }
     setPodcastAiProgress(0.05);
-    setPodcastAiStatus(malay ? 'Memuatkan model AI (muat turun pertama ~45 MB)…' : 'Loading AI model (first run downloads ~45 MB)…');
-    const transcriber = await loadPodcastAiTranscriber();
+    setPodcastAiStatus(malay
+      ? `Memuatkan ${model.label} (${model.size} — muat turun pertama)…`
+      : `Loading ${model.label} (${model.size} first download)…`);
+    const transcriber = await loadPodcastAiTranscriber(modelChoice);
     if (cancelled()) return;
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     if (!AudioCtx) throw new Error('audio-unsupported');
@@ -9764,11 +9782,13 @@ function openPodcastAiModal(episode) {
   const ui = podcastAiModalElements();
   if (!ui.modal) return;
   const savedLang = safeGet('newsreader_podcast_ai_language_v1') === 'malay' ? 'malay' : 'english';
+  const savedModel = selectedPodcastAiModelKey();
   if (ui.language) ui.language.value = savedLang;
+  if (ui.model) ui.model.value = savedModel;
   podcastAiEpisode = episode;
   resetPodcastAiView(episode);
   openModal(ui.modal);
-  startPodcastAiForEpisode(episode, savedLang);
+  startPodcastAiForEpisode(episode, savedLang, { modelKey: savedModel });
 }
 
 function currentPodcastAiEpisode() {
@@ -14700,12 +14720,20 @@ document.getElementById('closePodcastAiBtn')?.addEventListener('click', () => cl
 document.getElementById('podcastAiRunBtn')?.addEventListener('click', () => {
   if (!podcastAiEpisode) return;
   const language = document.getElementById('podcastAiLanguage')?.value || 'english';
-  startPodcastAiForEpisode(podcastAiEpisode, language, { force: true });
+  const modelKey = document.getElementById('podcastAiModel')?.value || 'tiny';
+  startPodcastAiForEpisode(podcastAiEpisode, language, { force: true, modelKey });
 });
 document.getElementById('podcastAiLanguage')?.addEventListener('change', (event) => {
   const language = event.target?.value === 'malay' ? 'malay' : 'english';
   safeSet('newsreader_podcast_ai_language_v1', language);
-  if (podcastAiEpisode) startPodcastAiForEpisode(podcastAiEpisode, language);
+  const modelKey = document.getElementById('podcastAiModel')?.value || 'tiny';
+  if (podcastAiEpisode) startPodcastAiForEpisode(podcastAiEpisode, language, { modelKey });
+});
+document.getElementById('podcastAiModel')?.addEventListener('change', (event) => {
+  const modelKey = selectedPodcastAiModelKey(event.target?.value);
+  safeSet('newsreader_podcast_ai_model_v1', modelKey);
+  const language = document.getElementById('podcastAiLanguage')?.value === 'malay' ? 'malay' : 'english';
+  if (podcastAiEpisode) startPodcastAiForEpisode(podcastAiEpisode, language, { modelKey });
 });
 document.querySelector('[data-import-opml]')?.addEventListener('click', () => document.getElementById('opmlInput')?.click());
 document.querySelector('[data-add-podcast-link]')?.addEventListener('click', () => addPodcastFromPrompt());
