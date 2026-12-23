@@ -2336,8 +2336,8 @@
     "at": 1795798862074
   },
   "https://www.cbssports.com/": {
-    "imageUrl": "https://sportsfly.cbsistatic.com/fly-934/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
-    "at": 1797455801207
+    "imageUrl": "https://sportsfly.cbsistatic.com/fly-943/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+    "at": 1798061440913
   },
   "https://medicalxpress.com/news/2026-11-brain-immune-cells-weaken-motor.html": {
     "imageUrl": "https://scx2.b-cdn.net/gfx/news/hires/2026/brain-immune-cells-cou.jpg",
@@ -26182,5 +26182,257 @@
   "https://www.goal.com/en/news/luis-enrique-responds-to-mourinho-s-attacks-and-rules-out-barcelona-return/blt90967417f78164f3": {
     "imageUrl": "https://assets.goal.com/images/v3/blt24f3a45b325aed4b/crop/MM5DCOBXGI5DCMBVGM5G433XMU5DIOB2GA======/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-11-10T121656.583.png",
     "at": 1798043496109
+  },
+  "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&w=1920&h=1080",
+    "at": 1798061437822
+  },
+  "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108278350-17736693212026-03-16t132532z_1775551828_rc2p5kaagqj7_rtrmadp_0_usa-china.jpeg?v=1773669380&w=1920&h=1080",
+    "at": 1798061437856
+  },
+  "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108432771-1792420713935-gettyimages-2300899125-es2_6954_csisntth.jpeg?v=1792420777&w=1920&h=1080",
+    "at": 1798061437864
+  },
+  "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c276a8861-1798055786.jpg?resize=1920%2C1440",
+    "at": 1798061437865
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1798058663.jpg?resize=1920%2C1080&quality=80",
+    "at": 1798061437871
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798055288.jpg?resize=1920%2C1080&quality=80",
+    "at": 1798061437937
+  },
+  "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
+    "at": 1798061437945
+  },
+  "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
+    "at": 1798061437971
+  },
+  "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/2026-10-16t121023z-2060620919-rc2a4oaztdxa-rtrmadp-3-ukraine-crisis-starlink-frontline.JPG?c=16x9&q=w_800,c_fill",
+    "at": 1798061437996
+  },
+  "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c138bf2fd-1798050700.jpg?resize=1200%2C675",
+    "at": 1798061438004
+  },
+  "https://www.cnn.com/2026/12/23/politics/judge-blocks-trump-admin-remove-somali-refugees": {
+    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/c2025-12-03t224634z-715696869-rc279iaaja9g-rtrmadp-3-usa-trump-minnesota.jpg?c=16x9&q=w_800,c_fill",
+    "at": 1798061438021
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&quality=80",
+    "at": 1798061438023
+  },
+  "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9319-1798048400.jpeg?resize=1920%2C1181",
+    "at": 1798061438037
+  },
+  "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c25b5-1798055349.jpg?resize=1920%2C1440",
+    "at": 1798061438044
+  },
+  "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-dec-27-2026/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/05/19/29e97ef9-63b6-4d30-a396-229cbd890c16/thumbnail/1200x630/a5d518169b0519b53d4770651459e6c6/1716136133271.png",
+    "at": 1798061438083
+  },
+  "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-28T193931Z_979691987_UP1EM6S1ILUH9_RTRMADP_3_SOCCER-WORLDCUP-ZAF-CAN-1798052233.jpg?resize=1920%2C1440",
+    "at": 1798061438089
+  },
+  "https://www.cbsnews.com/video/tripledemic-threatening-health-ahead-of-holidays/": {
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/48f72016-4f8a-4995-b476-66ae138da193/thumbnail/1200x630/fb3729603794ebd89cf5946d3816f7e5/cbsn-fusion-tripledemic-threatening-health-ahead-of-holidays-thumbnail.jpg",
+    "at": 1798061438102
+  },
+  "https://www.cbsnews.com/video/anthropic-releases-new-claude-models-with-controversial-restrictions-on-ai-research/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/ebd08741-8df9-49c0-abb3-da5ecd2b4d11/thumbnail/1200x630/e3880468735147b46d5a259d0620d231/cbsn-fusion-anthropic-releases-new-claude-models-with-controversial-restrictions-on-ai-research-thumbnail.jpg",
+    "at": 1798061438126
+  },
+  "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108268450-1771854657817-gettyimages-526243022-img_6011.jpeg?v=1776098442&w=1920&h=1080",
+    "at": 1798061438136
+  },
+  "https://www.cbsnews.com/video/steve-hartman-on-his-most-memorable-on-the-road-stories-from-2026/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/67c269b5-f6c6-47de-8ce0-6920609c119a/thumbnail/1200x630/1ea11a97fc7b4bff494a1be8d916beae/hartmanotr.jpg",
+    "at": 1798061438141
+  },
+  "https://www.cbsnews.com/video/2028-presidential-hopefuls-laying-groundwork-for-white-house-campaigns/": {
+    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/c8e93783-ad56-4de7-8d7a-000b64329082/thumbnail/1200x630/55574d72f9d5c742ed28751de6f0fd25/cbsn-fusion-2028-presidential-hopefuls-laying-groundwork-for-white-house-campaigns-thumbnail.jpg",
+    "at": 1798061438147
+  },
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss": {
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__E3BP98G__v1__HighRes__FblKuwKsaSuperCupAhliNassrPodium-1798052947.jpg?resize=1920%2C1440",
+    "at": 1798061438165
+  },
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080",
+    "at": 1798061438191
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870009": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P01-261224-011.jpg",
+    "at": 1798061438451
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870010": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P01-261224-012.jpg",
+    "at": 1798061438455
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870013": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P01-261224-601.jpg",
+    "at": 1798061438469
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870021": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-021.jpg",
+    "at": 1798061438473
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870022": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-014.jpg",
+    "at": 1798061438485
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870023": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-018.jpg",
+    "at": 1798061438492
+  },
+  "https://www.beritaharian.sg/singapura/pemandu-bas-maut-ditembak-polis-di-bke-45-kenderaan-rosak-21-cedera-dek-dilanggar-bas": {
+    "imageUrl": "https://cassette.sphdigital.com.sg/image/beritaharian/0cb1c6a22c54fa61ef3913ac906f4236c3424df4f4929941d0ecc4ed18c1e948?t=og",
+    "at": 1798061438500
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-019.jpg",
+    "at": 1798061438503
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870025": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-329.jpg",
+    "at": 1798061438510
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870011": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P01-261224-341.jpg",
+    "at": 1798061438511
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870012": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P01-261224-342.jpg",
+    "at": 1798061438511
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870027": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-606.jpg",
+    "at": 1798061438521
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870028": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-022.jpg",
+    "at": 1798061438529
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870029": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-020.jpg",
+    "at": 1798061438530
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870030": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-017.jpg",
+    "at": 1798061438530
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870031": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-603.jpg",
+    "at": 1798061438539
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870032": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-016.jpg",
+    "at": 1798061438546
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870033": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P02-261224-023.jpg",
+    "at": 1798061438547
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870026": {
+    "imageUrl": "https://img.taipeitimes.com/images/2026/12/24/P03-261224-605.jpg",
+    "at": 1798061438636
+  },
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919188": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752069",
+    "at": 1798061438717
+  },
+  "https://www.channelnewsasia.com/sport/ronaldo-strikes-al-nassr-win-saudi-super-cup-6734786": {
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--SneasM1B--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T185049Z_1_LYNXMPEMBM1HA_RTROPTP_3_SOCCER-SAUDI-AHL-NSR.JPG?itok=98wVzCQ5",
+    "at": 1798061438726
+  },
+  "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919186": {
+    "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742325",
+    "at": 1798061438771
+  },
+  "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/news_3_1733464427658_1733464446564.jpg",
+    "at": 1798061438777
+  },
+  "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227": {
+    "imageUrl": "https://static.nrk.no/nrkno/serum/2.0.532/common/img/default.jpg",
+    "at": 1798061438853
+  },
+  "https://www.livemint.com/news/us-news/winter-storm-snarls-us-holiday-travel-as-east-braces-for-floods-11798056734750.html": {
+    "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/news2_1733464197434_1733464227231.jpg",
+    "at": 1798061438895
+  },
+  "https://www.globaltimes.cn/page/202612/1376765.shtml": {
+    "imageUrl": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-07-10/0422a90d-6129-4333-9aa8-227fae3e0788.jpeg",
+    "at": 1798061439299
+  },
+  "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
+    "at": 1798061440728
+  },
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+    "at": 1798061440749
+  },
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+    "at": 1798061440870
+  },
+  "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/": {
+    "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+    "at": 1798061440914
+  },
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": {
+    "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
+    "at": 1798061440916
+  },
+  "https://www.sherdog.com/news/news/Jake-Paul-Cedric-Doumbe-make-weight-before-heated-Dubai-faceoff-204102": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261223064154_22.JPG",
+    "at": 1798061440955
+  },
+  "https://www.mmafighting.com/ufc/527680/morning-report-marc-goddard-explains-more-affirmative-action-in-punishing-fouls-in-mma": {
+    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/10/gettyimages-2301792062.jpg?quality=90&strip=all&crop=0%2C10.73001828249%2C100%2C78.53996343502&w=1200",
+    "at": 1798061441032
+  },
+  "https://www.mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california": {
+    "imageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2172717610.jpg?quality=90&strip=all&crop=0%2C2.3152746414804%2C100%2C78.534031413613&w=1200",
+    "at": 1798061441036
+  },
+  "https://www.sherdog.com/news/news/Paulo-Costa-says-hed-fight-Josh-Hokit-at-any-weight-with-UFC-future-open-204103": {
+    "imageUrl": "https://www1-cdn.sherdog.com/_images/headers/20261223065940_4.JPEG",
+    "at": 1798061441072
+  },
+  "https://www.cnbc.com/2026/12/23/trump-farm-bill.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108344037-17857822702026-08-03t183443z_1808020807_rc22rmaivytd_rtrmadp_0_usa-trump.jpeg?v=1798045386&w=1920&h=1080",
+    "at": 1798061441108
+  },
+  "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/": {
+    "imageUrl": "https://runningmagazine.ca/wp-content/uploads/2026/08/LIVR0056-resized-to-1250x833-1-e1786969324811.jpeg",
+    "at": 1798061441521
+  },
+  "https://runningmagazine.ca/the-scene/hockey-canada-selects-ottawa-lions-sprinter-for-its-world-championship-roster/": {
+    "imageUrl": "https://runningmagazine.ca/wp-content/uploads/2019/03/Ottawa-Lions-e1798055806163.jpg",
+    "at": 1798061441526
+  },
+  "https://www.cnbc.com/video/2026/12/23/ai-safety-regulation-looms-for-2027-says-tusk-ventures-bradley-tusk.html": {
+    "imageUrl": "https://image.cnbcfm.com/api/v1/image/108576876-17980437141798043711-50425189493-1080pnbcnews.jpg?v=1798043713&w=1920&h=1080",
+    "at": 1798061441774
+  },
+  "https://bioengineer.org/philippine-skateboarding-results-came-before-most-public-parks/": {
+    "imageUrl": "https://bioengineer.org/wp-content/uploads/2026/12/stackrss-featured-11677.png",
+    "at": 1798061441875
   }
 }
