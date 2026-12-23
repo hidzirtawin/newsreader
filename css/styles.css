@@ -8240,6 +8240,17 @@ body.has-audio-dock .reader-service-frame {
   color: var(--text-muted);
 }
 
+.podcast-ai-tldr {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-left: 3px solid #8b5cf6;
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
 .podcast-ai-summary ul {
   display: flex;
   flex-direction: column;

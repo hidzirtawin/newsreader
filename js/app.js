@@ -9159,10 +9159,13 @@ function renderPodcastAiResult(result) {
   const { summarySection, summary, transcriptSection, transcript } = podcastAiModalElements();
   if (summarySection) summarySection.hidden = false;
   if (summary) {
-    const points = Array.isArray(result?.summary) ? result.summary : [];
-    summary.innerHTML = points.length
-      ? `<ul>${points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>`
-      : `<p>${esc('No summary could be made from this transcript.')}</p>`;
+    const value = result?.summary;
+    const points = Array.isArray(value) ? value : (Array.isArray(value?.points) ? value.points : []);
+    const tldr = !Array.isArray(value) && value?.tldr ? String(value.tldr) : '';
+    const parts = [];
+    if (tldr) parts.push(`<p class="podcast-ai-tldr">${esc(tldr)}</p>`);
+    if (points.length) parts.push(`<ul>${points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>`);
+    summary.innerHTML = parts.length ? parts.join('') : `<p>${esc('No summary could be made from this transcript.')}</p>`;
   }
   if (transcriptSection) transcriptSection.hidden = false;
   if (transcript) transcript.textContent = result?.transcript || '';
@@ -9264,6 +9267,75 @@ async function fetchPodcastAiRange(source, start, end) {
   return response.arrayBuffer();
 }
 
+const PODCAST_AI_SPONSOR_RE = /\b(sponsored by|brought to you by|this episode is (?:sponsored|supported|brought)|support for (?:this|our) (?:podcast|show) comes from|today'?s episode is sponsored|advertisement|paid (?:partner|promotion)|promo code|promocode|coupon code|discount code|exclusive offer|free trial|money[- ]back guarantee|terms (?:and|&) conditions|terms apply)\b/i;
+const PODCAST_AI_CTA_RE = /\b(use (?:code|promo)|sign up (?:today|now|for)|visit|go to|head to|learn more|order now|call now|book now|download (?:the|our)|available on (?:the )?app store|link in (?:the )?(?:show notes|description)|see (?:the )?show notes|check out|start (?:your )?free|get (?:yours|it) (?:today|now|free)|layari|kunjungi|muat turun|pautan di|penerangan)\b/i;
+const PODCAST_AI_URL_RE = /(?:https?:\/\/|www\.[a-z0-9-]+|[a-z0-9-]+\.(?:com|co|io|net|org|au|uk|app|fm|ly|tv)\b)/i;
+const PODCAST_AI_AD_EXTRA_RE = /\b(offer|discount|promo|sponsor|subscription|trial|voucher|deal|save \d+%|% off|diskaun|tawaran|promosi|langganan|percuma|jimat)\b/i;
+const PODCAST_AI_MUSIC_ONLY_RE = /^(?:music|applause|laughter|silence|inaudible|foreign language|speaking in foreign language|singing|instrumental)[\s.,!?…]*$/i;
+const PODCAST_AI_BOILERPLATE_RE = /^(?:thanks? (?:you )?for listening|thank you for tuning in|welcome to (?:the|our) (?:show|podcast)|like and subscribe|don'?t forget to subscribe|subscribe (?:and|for)|leave us a (?:review|rating)|see you (?:next time|soon)|catch you (?:next time|in the next episode))\b/i;
+
+function isPodcastAiAdSentence(sentence) {
+  const text = String(sentence || '').toLowerCase();
+  if (!text.trim()) return false;
+  if (PODCAST_AI_SPONSOR_RE.test(text)) return true;
+  if (/\b(ditaja oleh|ditaja|tajaan|penaja|iklan berbayar|kod promosi|tawaran eksklusif)\b/.test(text)) return true;
+  let hits = 0;
+  if (PODCAST_AI_CTA_RE.test(text)) hits += 1;
+  if (PODCAST_AI_URL_RE.test(text)) hits += 1;
+  if (PODCAST_AI_AD_EXTRA_RE.test(text)) hits += 1;
+  return hits >= 2;
+}
+
+/* Drop ad reads and music/noise markers from a Whisper window. */
+function filterPodcastAiSpeech(text) {
+  let out = String(text || '');
+  out = out.replace(/[♪♫♬🎵🎶🔊]/g, ' ');
+  out = out.replace(/\[[^\]]{0,80}(?:music|applause|laughter|silence|inaudible|singing|song|instrumental|foreign language)[^\]]*\]/gi, ' ');
+  out = out.replace(/\((?:music|applause|laughter|silence|inaudible|singing|song)[^)]{0,50}\)/gi, ' ');
+  out = out.replace(/\b(?:la la la|na na na|ooh ooh ooh|doo doo doo|yeah yeah yeah yeah)\b/gi, ' ');
+  // Protect URLs and decimal numbers so sentence splitting does not break on
+  // their dots (e.g. "acme.com" splitting into "...acme" and "com.").
+  const protectedTokens = [];
+  const protect = (match) => {
+    protectedTokens.push(match);
+    return ` __P${protectedTokens.length - 1}__ `;
+  };
+  out = out.replace(/https?:\/\/\S+|www\.[^\s,]+|[a-z0-9-]+\.(?:com|co|io|net|org|au|uk|app|fm|ly|tv)\b/gi, protect);
+  out = out.replace(/\b(\d+)\.(\d+)\b/g, protect);
+  const restore = (fragment) => String(fragment || '').replace(/__P(\d+)__/g, (_m, index) => protectedTokens[Number(index)] || '');
+  const sentences = out.match(/[^.!?…]+[.!?…]+|[^.!?…]+$/g) || [out];
+  const kept = [];
+  for (const rawSentence of sentences) {
+    const sentence = restore(rawSentence).replace(/\s+/g, ' ').trim();
+    if (!sentence) continue;
+    if (PODCAST_AI_MUSIC_ONLY_RE.test(sentence)) continue;
+    if (PODCAST_AI_BOILERPLATE_RE.test(sentence)) continue;
+    if (isPodcastAiAdSentence(sentence)) continue;
+    if ((sentence.match(/[a-zA-ZÀ-ÿ0-9]/g) || []).length < 2) continue;
+    kept.push(sentence);
+  }
+  return kept.join(' ').replace(/\s+/g, ' ').trim();
+}
+
+/* Silence gate: skip windows that contain no speech before running Whisper. */
+function podcastAiWindowHasSpeech(audio) {
+  if (!audio?.length) return false;
+  const frame = 1600;
+  let total = 0;
+  let frames = 0;
+  let max = 0;
+  for (let offset = 0; offset < audio.length; offset += frame) {
+    const end = Math.min(audio.length, offset + frame);
+    let sum = 0;
+    for (let i = offset; i < end; i += 1) sum += audio[i] * audio[i];
+    const rms = Math.sqrt(sum / Math.max(1, end - offset));
+    total += rms;
+    frames += 1;
+    if (rms > max) max = rms;
+  }
+  return total / Math.max(1, frames) > 0.0012 && max > 0.006;
+}
+
 function cleanPodcastAiTranscript(text) {
   let out = String(text || '').replace(/\r/g, '\n').replace(/[ \t]+/g, ' ').trim();
   if (!out) return '';
@@ -9334,46 +9406,113 @@ function splitPodcastAiSentences(text) {
   return sentences;
 }
 
-function summarizePodcastTranscript(text, language = 'english') {
-  const sentences = splitPodcastAiSentences(text);
-  if (sentences.length <= 2) return sentences;
-  const stop = new Set((language === 'malay'
-    ? 'yang dan di ke dari untuk pada dengan dalam ini itu adalah ialah akan tidak tak saya kami kita anda mereka sebagai juga oleh atau tetapi kerana sebab boleh ada telah sudah lebih sangat tentang kepada bagi antara apabila jika kalau supaya agar bahwa bahawa para seorang satu dua tiga serta maka namun jadi sehingga atas bawah luar hanya masih belum pernah sedang merupakan secara banyak sedikit semua setiap beberapa nya pun lah kah'
-    : 'a an the and or but if then than that this these those of in on at to for from by with as is are was were be been being have has had do does did will would can could should may might not no nor so very more most much many some any all each every other into over under again once here there when where why how what which who whom whose about after before between during through above below up down out off just also only own same too'
+function tidyPodcastAiSentence(sentence) {
+  let out = String(sentence || '').replace(/\s+/g, ' ').trim();
+  out = out.replace(/\b(?:um+|uh+|erm+|hmm+)\b[,]?\s*/gi, ' ');
+  out = out.replace(/\b(?:you know|i mean|kind of|sort of|if you will)\b[,]?\s*/gi, ' ');
+  out = out.replace(/\s+([,.!?;:])/g, '$1').replace(/\s+/g, ' ').trim();
+  if (out && /^[a-z]/.test(out)) out = out.charAt(0).toUpperCase() + out.slice(1);
+  return out;
+}
+
+function summarizePodcastTranscript(text, language = 'english', context = '') {
+  const lang = language === 'malay' ? 'malay' : 'english';
+  const stop = new Set((lang === 'malay'
+    ? 'yang dan di ke dari untuk pada dengan dalam ini itu adalah ialah akan tidak tak saya kami kita anda mereka sebagai juga oleh atau tetapi kerana sebab boleh ada telah sudah lebih sangat tentang kepada bagi antara apabila jika kalau supaya agar bahwa bahawa para seorang satu dua tiga serta maka namun jadi sehingga atas bawah luar hanya masih belum pernah sedang merupakan secara banyak sedikit semua setiap beberapa nya pun lah kah macam memang jadi saja sahaja juga pula lagi akan hendak mahu perlu kena buat dibuat membuat kata berkata cakap bercakap orang benda perkara hal sini situ sana sekarang tadi nanti kemudian sebelum selepas'
+    : 'a an the and or but if then than that this these those of in on at to for from by with as is are was were be been being have has had do does did will would can could should may might not no nor so very more most much many some any all each every other into over under again once here there when where why how what which who whom whose about after before between during through above below up down out off just also only own same too yeah okay ok right well like just really actually basically literally kinda sorta going gonna wanna gotta know think thought mean said say says talking talk thing things stuff kind sort lot lots people person time times way ways make makes made making get gets got getting want wants want to'
   ).split(/\s+/).filter(Boolean));
-  const words = foldSearchText(text).match(/[a-z0-9]+/g) || [];
-  const freq = new Map();
-  for (const word of words) {
-    if (word.length < 3 || stop.has(word)) continue;
-    freq.set(word, (freq.get(word) || 0) + 1);
+  const rawSentences = String(text || '').replace(/\s+/g, ' ').trim().match(/[^.!?…]+[.!?…]+/g) || [String(text || '').trim()];
+  const candidates = [];
+  const df = new Map();
+  let orderIndex = 0;
+  for (const raw of rawSentences) {
+    orderIndex += 1;
+    const rawTrimmed = String(raw || '').replace(/\s+/g, ' ').trim();
+    let sentence = rawTrimmed.replace(/^(?:and|so|but|well|yeah|okay|ok|right|you know|i mean|um+|uh+|like|now|then|also|actually|basically)[,\s]+/i, '').trim();
+    if (!sentence) continue;
+    if (sentence && /^[a-z]/.test(sentence)) sentence = sentence.charAt(0).toUpperCase() + sentence.slice(1);
+    if (sentence.length < 45 || sentence.length > 340) continue;
+    const words = foldSearchText(sentence).match(/[a-z0-9]+/g) || [];
+    const content = words.filter((word) => word.length >= 3 && !stop.has(word));
+    if (content.length < 4) continue;
+    const set = new Set(content);
+    for (const word of set) df.set(word, (df.get(word) || 0) + 1);
+    const fillerMatches = (sentence.match(/\b(?:you know|i mean|um+|uh+|basically|literally|kind of|sort of|kinda|sorta|if you will|i guess|i think|but again|to be honest|at the end of the day)\b/gi) || []).length;
+    candidates.push({ sentence, orderIndex, wordCount: words.length, content, set, fillerMatches });
   }
-  const cues = language === 'malay'
-    ? ['kesimpulan', 'penting', 'utama', 'ingat', 'ringkasan', 'strategi', 'kejayaan', 'pertumbuhan', 'kerana', 'hasil', 'oleh itu']
-    : ['conclusion', 'important', 'key', 'main', 'remember', 'summary', 'strategy', 'success', 'because', 'result', 'therefore'];
-  const scored = sentences.map((sentence, index) => {
-    const tokens = (foldSearchText(sentence).match(/[a-z0-9]+/g) || []).filter((word) => word.length >= 3 && !stop.has(word));
-    let score = 0;
-    for (const token of new Set(tokens)) score += freq.get(token) || 0;
-    if (tokens.length) score = score / Math.sqrt(tokens.length);
-    const lower = sentence.toLowerCase();
-    if (cues.some((cue) => lower.includes(cue))) score += 4;
-    if (index < 2) score += 2;
-    if (index === sentences.length - 1) score += 1;
-    return { sentence, index, score };
-  });
-  const count = Math.max(3, Math.min(6, Math.ceil(sentences.length * 0.15)));
-  const picked = [];
-  const seen = new Set();
-  for (const entry of scored.sort((left, right) => right.score - left.score || left.index - right.index)) {
-    const key = foldSearchText(entry.sentence).slice(0, 120);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    picked.push(entry);
-    if (picked.length >= count) break;
+  if (!candidates.length) {
+    const fallback = String(text || '').replace(/\s+/g, ' ').trim();
+    return fallback ? { tldr: fallback.slice(0, 280), points: [] } : { tldr: '', points: [] };
   }
-  return picked
-    .sort((left, right) => left.index - right.index)
-    .map((entry) => entry.sentence);
+  const totalSentences = candidates.length;
+  const contextSet = new Set((foldSearchText(context).match(/[a-z0-9]+/g) || []).filter((word) => word.length >= 4 && !stop.has(word)));
+  for (const candidate of candidates) {
+    let weight = 0;
+    for (const word of candidate.set) {
+      const docFreq = df.get(word) || 1;
+      const idf = Math.log(1 + totalSentences / docFreq);
+      let tf = 0;
+      for (const token of candidate.content) if (token === word) tf += 1;
+      const contextBoost = contextSet.has(word) ? 1.12 : 1;
+      weight += (1 + Math.log(tf)) * idf * contextBoost;
+    }
+    let score = weight / Math.sqrt(Math.max(4, candidate.wordCount));
+    const lower = candidate.sentence.toLowerCase();
+    if (/\b(?:conclusion|in conclusion|the key|the point|important|remember|summary|strategy|result|therefore|the answer|the lesson|the main thing|biggest|challenge|opportunity|productivity|inflation|economy|growth)\b/i.test(lower)
+      || (lang === 'malay' && /\b(?:kesimpulan|kunci|penting|ingat|ringkasan|strategi|hasil|oleh itu|jawapan|pelajaran|utama|cabaran|peluang|produktiviti|inflasi|ekonomi|pertumbuhan)\b/i.test(lower))) {
+      score *= 1.22;
+    }
+    const fillerRatio = candidate.fillerMatches / Math.max(8, candidate.wordCount);
+    score *= Math.max(0.45, 1 - fillerRatio * 1.6);
+    const stopRatio = 1 - candidate.content.length / Math.max(1, candidate.wordCount);
+    score *= Math.max(0.35, 1 - stopRatio * 0.9);
+    if (/^(?:i|we)\s+(?:think|guess|mean|want|just|gonna|wanna|kind of|sort of|have)\b/i.test(candidate.sentence)) score *= 0.72;
+    if (/\?$/.test(candidate.sentence) && candidate.content.length < 7) score *= 0.6;
+    if (candidate.wordCount < 7) score *= 0.7;
+    candidate.baseScore = score;
+  }
+  const maxScore = Math.max(...candidates.map((candidate) => candidate.baseScore));
+  for (const candidate of candidates) candidate.score = maxScore > 0 ? candidate.baseScore / maxScore : 0;
+  const maxPoints = Math.min(6, Math.max(Math.min(3, totalSentences), Math.ceil(totalSentences * 0.12)));
+  const pool = [...candidates].sort((left, right) => right.score - left.score).slice(0, 90);
+  const jaccard = (left, right) => {
+    let intersection = 0;
+    for (const word of left) if (right.has(word)) intersection += 1;
+    const union = left.size + right.size - intersection;
+    return union ? intersection / union : 0;
+  };
+  const selected = [];
+  while (selected.length < maxPoints && pool.length) {
+    let bestIndex = -1;
+    let bestValue = -Infinity;
+    for (let index = 0; index < pool.length; index += 1) {
+      const candidate = pool[index];
+      if (candidate.picked) continue;
+      let maxSimilarity = 0;
+      for (const chosen of selected) {
+        maxSimilarity = Math.max(maxSimilarity, jaccard(candidate.set, chosen.set));
+      }
+      const mmr = candidate.score - 0.6 * maxSimilarity;
+      if (mmr > bestValue) {
+        bestValue = mmr;
+        bestIndex = index;
+      }
+    }
+    if (bestIndex === -1) break;
+    const chosen = pool[bestIndex];
+    chosen.picked = true;
+    selected.push(chosen);
+  }
+  const ordered = [...selected].sort((left, right) => left.orderIndex - right.orderIndex);
+  const points = ordered.map((candidate) => tidyPodcastAiSentence(candidate.sentence)).filter(Boolean);
+  const top = [...selected].sort((left, right) => right.score - left.score);
+  let tldr = '';
+  if (top.length) {
+    tldr = tidyPodcastAiSentence(top[0].sentence);
+    const second = top[1] ? tidyPodcastAiSentence(top[1].sentence) : '';
+    if (second && tldr.length + second.length < 320) tldr = `${tldr} ${second}`;
+  }
+  return { tldr, points };
 }
 
 async function startPodcastAiForEpisode(episode, language = 'english', { force = false } = {}) {
@@ -9499,10 +9638,19 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       for (let start = 0; start < audio.length; start += whisperWindow) {
         if (cancelled()) return;
         const slice = audio.subarray(start, Math.min(audio.length, start + whisperWindow));
+        if (!podcastAiWindowHasSpeech(slice)) continue;
         const output = await transcriber(slice, { language: lang, task: 'transcribe', no_repeat_ngram_size: 4, repetition_penalty: 1.15 });
         if (cancelled()) return;
-        const text = cleanPodcastAiTranscript(String(output?.text || ''));
-        if (text) parts.push(text);
+        const raw = String(output?.text || '');
+        const speech = filterPodcastAiSpeech(raw);
+        if (!speech) continue;
+        const text = cleanPodcastAiTranscript(speech);
+        if (!text) continue;
+        // A long raw output that collapses to almost nothing was a music /
+        // noise hallucination loop — drop the whole window.
+        if (raw.length > 400 && text.length < raw.length * 0.22) continue;
+        if (!/[a-zA-ZÀ-ÿ]{3,}/.test(text)) continue;
+        parts.push(text);
         await new Promise((resolve) => setTimeout(resolve, 0));
       }
     };
@@ -9581,11 +9729,11 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       setPodcastAiStatus(malay ? 'Menstranskripsi…' : 'Transcribing…');
       await transcribeAudio(audio);
     }
-    const transcript = cleanPodcastAiTranscript(parts.join('\n\n'));
+    const transcript = cleanPodcastAiTranscript(filterPodcastAiSpeech(parts.join('\n\n')));
     if (!transcript) throw new Error('empty-transcript');
     setPodcastAiProgress(0.96);
     setPodcastAiStatus(malay ? 'Menyediakan ringkasan…' : 'Writing summary…');
-    const summary = summarizePodcastTranscript(transcript, lang);
+    const summary = summarizePodcastTranscript(transcript, lang, `${selectedPodcastShow()?.name || ''} ${episode.title || ''}`);
     const result = { transcript, summary, language: lang };
     podcastAiCache.set(cacheKey, result);
     if (cancelled()) return;
