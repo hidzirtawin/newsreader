@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:19:58.266Z",
+  "updatedAt": "2026-12-23T08:18:34.632Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -10248,6 +10248,18 @@
       "description": "Berita dan cerita dari Australia dan dunia dalam Bahasa Indonesia.",
       "episodes": [
         {
+          "id": "art-8957f6104c23",
+          "showId": "sbs-indonesian",
+          "showName": "SBS Indonesian",
+          "title": "The latest news SBS Audio Indonesian Program – Wednesday 23 December 2026 - Berita Terkini SBS Audio Program Bahasa Indonesia – Rabu 23 Desember 2026",
+          "description": "The latest news SBS Audio Indonesian Program – Wednesday 23 December 2026. - Berita Terkini SBS Audio Program Bahasa Indonesia – Rabu 23 Desember 2026. #sbsaudiopodcast - #sbsaudiopodcast",
+          "pubDate": "2026-12-23T05:42:00.000Z",
+          "duration": 474,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-indonesian/20261223184233_539695-indonesian-e5a48690-4f2b-4470-8953-39c6ab9dbe25.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-a1d4-dd90-a9a2-a5fe68c70000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-indonesian/20261223184700_514398-sbs-podcasts-sbsindonesian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/berita-terkini-sbs-audio-program-bahasa-indonesia-rabu-23-desember-2026/2u3o11ud5"
+        },
+        {
           "id": "art-c0ed59e955b1",
           "showId": "sbs-indonesian",
           "showName": "SBS Indonesian",
@@ -10666,18 +10678,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-indonesian/20261211130113_280498-indonesian-1496f54d-540d-4ce9-b6da-696308cd6139.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-5de4-d7bd-a9e3-fdec4b160000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-indonesian/20261211133648_102326-sbs-podcasts-sbsindonesian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/rangkuman-berita-mingguan-sbs-audio-program-bahasa-indonesia-jumat-11-desember-2026/kcczaw70u"
-        },
-        {
-          "id": "art-e0c44c7afbf3",
-          "showId": "sbs-indonesian",
-          "showName": "SBS Indonesian",
-          "title": "Don’t wait until you develop a chronic condition - Jangan Tunggu Sampai Anda Mengalami Kondisi Kronis",
-          "description": "The theme for Australia Men’s Health Week 2026 (held 15-21 June) was ‘See a GP’ which was reinforce by a campaign ‘101 Reasons to See Your GP’ an initiative highlighted everyday signs, symptoms, and life moments from mood shifts to overlooked physical changes as reasons to make an appointment. Why do many men delay getting care? - Tema untuk Pekan Kesehatan Pria Australia (Australia Men’s Health Week) tahun 2026 (yan",
-          "pubDate": "2026-12-10T06:47:00.000Z",
-          "duration": 1423,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/ruang-kesehatan/20261210174725_331909-indonesian-42f3460f-16a0-456f-be4b-d8008bff1f48.mp3?awCollectionId=sbs-indonesian&awGenre=NEWS&awEpisodeId=000001a2-5ea2-d66b-a7fe-7fb28a750000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/ruang-kesehatan/20261210181729_237831-health-space-indo-3000x3000px-v1.jpg",
-          "link": "https://www.sbs.com.au/language/indonesian/id/podcast-episode/jangan-tunggu-sampai-anda-mengalami-kondisi-kronis/za5ymcvkz"
         }
       ]
     },
@@ -14253,6 +14253,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the cantonese-speaking community.",
       "episodes": [
         {
+          "id": "art-6e1e13be6b21",
+          "showId": "sbs-cantonese",
+          "showName": "SBS Cantonese",
+          "title": "SBS晚間新聞 (2026 年 12 月 23 日)",
+          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "pubDate": "2026-12-23T07:30:00.000Z",
+          "duration": 544,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261223183122_397831-cantonese-c40080cd-8f7c-4446-842d-defa27572f93.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-a19a-d786-a9ee-e79f24f40000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261223183124_984994-sbs-podcasts-sbscantonese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261223-sbscantonese-nightly-news/bjhr2i371"
+        },
+        {
           "id": "art-6f6712b334d3",
           "showId": "sbs-cantonese",
           "showName": "SBS Cantonese",
@@ -14671,18 +14683,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261219101250_507063-cantonese-69cdef73-8da0-4e17-9a9a-158efb69198d.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-8b5f-dce6-a9a7-ebdf9a6d0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261219101252_676768-sbs-podcasts-sbscantonese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-19122026/aaz4e8fuj"
-        },
-        {
-          "id": "art-f04dcffd22b0",
-          "showId": "sbs-cantonese",
-          "showName": "SBS Cantonese",
-          "title": "SBS晚間新聞 (2026 年 12 月 18 日)",
-          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "pubDate": "2026-12-18T07:58:00.000Z",
-          "duration": 558,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261218185851_400087-cantonese-44584b97-c4a9-4fb5-815e-8ea47d45d8d5.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-8816-df79-a7bb-9f7e36960000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-cantonese/20261218185855_047597-sbs-podcasts-sbscantonese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261218-sbscantonese-nightly-news/7h58p1gm3"
         }
       ]
     },
@@ -16033,6 +16033,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the filipino-speaking community.",
       "episodes": [
         {
+          "id": "art-365c3520ab00",
+          "showId": "sbs-filipino",
+          "showName": "SBS Filipino",
+          "title": "This Pinay-Aussie helped build Respect Ballarat, an initiative to prevent gender-based violence in Ballarat - Pinay-Aussie tumulong sa pagbuo ng initiative para maiwasan ang gender-based violence sa Ballarat",
+          "description": "In 2024 , three Ballarat-based women were killed as a result of gender based violence. Respect Victoria built a four-year initiative that became Respect Ballarat. - Taong 2024 naging sentro ng pansin ang Ballarat noong naging biktima at namatay ang tatlong babae bunga karahasan o gendered violence. Sinimulan ng Respect Victoria ang apat na taong initiative para Respect Ballarat. #sbsaudiopodcast 📢 Where to Catch SBS",
+          "pubDate": "2026-12-23T06:39:00.000Z",
+          "duration": 1002,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-filipino/20261223173942_248745-filipino-5698c095-2aae-4c36-83fb-661aa4fff3bf.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-a14f-d786-a9ee-e75f86af0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-filipino/20261223182154_472778-sbs-podcasts-sbsfilipino-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/pinay-aussie-tumulong-sa-pagbuo-ng-initiative-para-maiwasan-ang-gender-based-violence-sa-ballarat/u6pz8os10"
+        },
+        {
           "id": "art-f2ad768dab6e",
           "showId": "sbs-filipino",
           "showName": "SBS Filipino",
@@ -16451,18 +16463,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/pinoy-pride/20261213142857_017292-filipino-75347dbb-fd72-42d5-8a5c-318958a07735.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-6d4a-dede-a9e3-fd7f6d800000&dur_cat=4",
           "imageUrl": "https://sbs-rss.streamguys1.com/pinoy-pride/20261213143428_735067-sbs-filipino-pinoy-pride-3000x3000px-concept-1.jpg",
           "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/higit-pa-sa-sining-pinay-aussie-artist-mula-nsw-binibigyang-buhay-ang-diwa-ng-pakikipagkapwa-tao/km2iy7anl"
-        },
-        {
-          "id": "art-fe0c33b469d9",
-          "showId": "sbs-filipino",
-          "showName": "SBS Filipino",
-          "title": "Trending: Black Eyed Peas' Apl De Ap named among GQ Philippines' Men of the Year - Trending: Apl De Ap ng Black Eyed Peas kasama sa GQ Philippines' Men of the Year",
-          "description": "On SBS Filipino's Trending podcast, from global music superstar to community advocate, Filipino-American rapper and Black Eyed Peas member Apl.de.ap has been recognised as one of GQ Philippines' Men of the Year 2026. - Sa Trending podcast ng SBS Filipino, mula sa pagiging global music superstar hanggang sa pagtulong sa mga Pilipino, kinilala ang Filipino-American rapper at Black Eyed Peas member na si Apl.de.ap bilan",
-          "pubDate": "2026-12-13T01:47:00.000Z",
-          "duration": 254,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/trending-ngayon/20261213124736_440472-filipino-b5bc7815-b342-4c09-a8f5-c4b5709f4c0f.mp3?awCollectionId=sbs-filipino&awGenre=NEWS&awEpisodeId=000001a2-6d08-d15b-a1ab-6f58e7960000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/trending-ngayon/20261213125910_308759-sbs-podcasts-trending-ngayon-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/filipino/fil/podcast-episode/trending-apl-de-ap-ng-black-eyed-peas-kasama-sa-gq-philippines-men-of-the-year/smt8ziqrt"
         }
       ]
     },
@@ -17368,6 +17368,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the greek-speaking community.",
       "episodes": [
         {
+          "id": "art-329e69400ad6",
+          "showId": "sbs-greek",
+          "showName": "SBS Greek",
+          "title": "Δελτίο Ειδήσεων Τετάρτη 23 Δεκεβρίου 2026",
+          "description": "Ακούστε ειδήσεις από την Αυστραλία, την Ελλάδα, την κύπρο και τον διεθνή χώρο #sbsaudiopodcast",
+          "pubDate": "2026-12-23T07:55:00.000Z",
+          "duration": 796,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261223185554_644360-greek-950a6eab-3748-4fce-9626-1fe73d5bdeed.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-a13d-dd71-a1ae-ebbd3acb0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261223185557_201014-sbs-podcasts-sbsgreek-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/news-in-greek-23-12-2026/h2lyeu33s"
+        },
+        {
           "id": "art-8a3c672ba677",
           "showId": "sbs-greek",
           "showName": "SBS Greek",
@@ -17786,18 +17798,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261216180544_667306-greek-96ff91d5-727e-4c15-9e64-6ba0dfcd3b3a.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-7d9e-d73b-abea-fdde623c0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261216180547_604415-sbs-podcasts-sbsgreek-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/ammochostos-proposal-rejected-at-new-york-meeting/8nkrnd7ao"
-        },
-        {
-          "id": "art-ea3175675566",
-          "showId": "sbs-greek",
-          "showName": "SBS Greek",
-          "title": "Δελτίο Ειδήσεων Τετάρτη 16 Δεκεμβρίου 2026",
-          "description": "Ειδήσεις από την Αυστραλία, την Ελλάδα, την Κύπρο και τον διεθνή χώρο #sbsaudiopodcast",
-          "pubDate": "2026-12-16T06:52:00.000Z",
-          "duration": 792,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-greek/20261216175236_937777-greek-5bb17d9d-dbaf-4051-b5c4-c21c1ec1927b.mp3?awCollectionId=sbs-greek&awGenre=News&awEpisodeId=000001a2-7d91-dfcf-a9e7-fdd5354f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-greek/20261216175240_163816-sbs-podcasts-sbsgreek-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/greek/el/podcast-episode/news-in-greek-16-12-2026/yf1r2ws5v"
         }
       ]
     },
@@ -19148,6 +19148,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
         {
+          "id": "art-cf491c60411a",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Top News: Overnight rain helps halt bushfire spread near Ballarat in Victoria",
+          "description": "Listen to the Top News of 23/12/26 in Hindi. #sbsaudiopodcast",
+          "pubDate": "2026-12-23T07:20:00.000Z",
+          "duration": 325,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261223182101_528915-hindi-ffbc1f42-ede2-4660-bce4-6c69b6625b84.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-a1af-dcd8-adbe-f1ff22ad0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261223182104_916881-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-231226/nzm9zz3an"
+        },
+        {
           "id": "art-45c4c2954b33",
           "showId": "sbs-hindi",
           "showName": "SBS Hindi",
@@ -19566,18 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261214155302_361209-hindi-141226-bondi-one-year-on.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-72c9-ddca-a5ae-facfa7cf0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261214155304_504081-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/i-still-feel-unsafe-indian-australian-eyewitness-recalls-bondi-attack-a-year-later/hwbf5lvij"
-        },
-        {
-          "id": "art-90b3e7ed7982",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "Top News: Woolworths shelves bare as cyber attack hits distribution",
-          "description": "Listen to the Top News of 13/12/2026 in Hindi.",
-          "pubDate": "2026-12-13T06:12:00.000Z",
-          "duration": 281,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261213171253_767673-hindi-44042223-ab86-4742-967d-aa4ce082a3b7.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-6e06-dd0d-afbe-7ebf01bd0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261213171256_643328-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-woolworths-shelves-bare-as-cyber-attack-hits-distribution/rv892quf2"
         }
       ]
     },
@@ -20483,6 +20483,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the japanese-speaking community.",
       "episodes": [
         {
+          "id": "art-dfba39ae4d16",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "G. Debussy's Noël des enfants qui n'ont plus de maison (VIVA! Opera 99 Extra) - C.ドビュッシーの「もう家のない子供たちのクリスマス」 (VIVA! Opera 99 番外編)",
+          "description": "Composed during the World War I, this work is believed to be Debussy's final song. The lyrics, also written by Debussy, portrays Christmas through the eyes of children who have lost their homes to war. What do you feel when you hear the heartbreaking plea, \"Father Christmas, please don't visit the enemy\"? It is also fascinating to hear how Debussy, often described as an 'Impressionist' composer, set such intense and ",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 317,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261223190030_170189-japanese-6078ee03-540a-4216-81a6-cf5a7316a226.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-724b-d137-adee-fe6b29f60000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261223190032_757652-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/g-debussys-noel-des-enfants-qui-nont-plus-de-maison-viva-opera-99/kv2slvj0d"
+        },
+        {
           "id": "art-cc6b1a6ded38",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
@@ -20901,18 +20913,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261213180151_418259-japanese-08eddd32-1206-401e-95bf-0a5853f0276c.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-62b3-df6a-a9fe-7fff16be0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261217181648_912075-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/redfern-aboriginal-activism-community-and-self-determination/7t3lm54jc"
-        },
-        {
-          "id": "art-32eb17279a73",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "Toshinori Sakamoto of Wadaiko Rindo marks 30 years of sharing wadaiko in Australia - オーストラリアで和太鼓を伝えて30年、和太鼓りんどう・坂本敏範",
-          "description": "Wadaiko Rindo, a Melbourne-based taiko drumming group, is celebrating its 30th anniversary this year. With a branch now established in Sydney, the group continues to share the art of taiko across Australia through performances and workshops. To mark this milestone, we're revisiting our 2020 interview with Toshinori Sakamoto, founder and director of Wadaiko Rindo. - メルボルンを拠点とする和太鼓グループ、和太鼓りんどうが今年30周年を迎えました。現在はシドニーにも支部を",
-          "pubDate": "2026-12-13T06:00:00.000Z",
-          "duration": 781,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261213170027_904856-japanese-ed59afeb-7ec2-4c8d-b8d3-28d4a10e1d54.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-645a-dd0d-afbe-74ffb82e0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261213170029_858211-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/toshinori-sakamoto-of-wadaiko-rindo-marks-30-years-of-sharing-wadaiko-in-australia/b2gc4nkbg"
         }
       ]
     },
@@ -22263,6 +22263,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the korean-speaking community.",
       "episodes": [
         {
+          "id": "art-034d4e9e88fa",
+          "showId": "sbs-korean",
+          "showName": "SBS Korean",
+          "title": "2026년 12월 23일 수요일 SBS 한국어 프로그램",
+          "description": "2026년12월 23일 수요일에 방송된 SBS 한국어 프로그램 전체를 들으실 수 있습니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:48:00.000Z",
+          "duration": 2722,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261223174851_480000-korean-26ec2de7-235a-4a7a-abba-a58030cd224b.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-a19e-d035-a5e3-a5ff14350000&dur_cat=4",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261223174950_610463-sbs-podcasts-sbskorean-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-program-full-231226/dlrjyea5c"
+        },
+        {
+          "id": "art-6adfa78e076c",
+          "showId": "sbs-korean",
+          "showName": "SBS Korean",
+          "title": "하루 10분 호주 뉴스: 12월 23일 수요일",
+          "description": "주요 뉴스부터 환율, 날씨까지. 오늘의 호주 소식을 한국어로 간편하게 전해드립니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:18:00.000Z",
+          "duration": 641,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261223171845_750169-korean-3c4fd070-235e-448a-aab7-8548ae900163.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-a0fd-df79-a7bb-bfffacb20000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261223171928_609897-sbs-podcasts-sbskorean-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-daily-news-231226/n1virk5ck"
+        },
+        {
           "id": "art-acfdeed81e8a",
           "showId": "sbs-korean",
           "showName": "SBS Korean",
@@ -22669,30 +22693,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261216164342_150876-korean-49a51bf9-7845-4019-9196-4e1a647d648b.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-7d14-d73b-abea-fd5cefd60000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261216164344_677217-sbs-podcasts-sbskorean-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/korean-daily-news-161226/g6hfjr4jv"
-        },
-        {
-          "id": "art-9b87adf87bdc",
-          "showId": "sbs-korean",
-          "showName": "SBS Korean",
-          "title": "친절한 경제: 휴대폰 은행 앱이 멈춘다면… 비상용 현금, 얼마면 될까?",
-          "description": "호주에서 잇따른 사이버 공격으로 디지털 금융 서비스의 취약성이 드러난 가운데, 가정에서 준비해야 할 적정 비상용 현금 규모와 현금 결제 의무화 규정, 예금자 보호 제도의 적용 범위를 짚어봅니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
-          "pubDate": "2026-12-16T05:21:00.000Z",
-          "duration": 570,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/australian-economic-news/20261216162136_392774-korean-c5b87ee0-92da-4e9d-90ac-602aa6fa78c8.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-7d24-d8c8-adb3-fd3576970000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/australian-economic-news/20261216162140_004354-sbs-korean-economic-briefing-two-in-one-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/kind-economy-1612-cash/2cfxuonzq"
-        },
-        {
-          "id": "art-936075afd29c",
-          "showId": "sbs-korean",
-          "showName": "SBS Korean",
-          "title": "현장 취재: 맥주 한 잔에 담긴 한국의 맛… 전통 발효와 현대 양조의 만남",
-          "description": "한국의 전통 발효 기술과 지역 식재료를 현대 수제맥주에 접목한 한국 맥주의 독특한 매력이 시드니에서 소개됐습니다. 호주 공영방송 SBS 한국어 프로그램은 호주 한인 커뮤니티를 위한 뉴스와 생활 정보, 그리고 다양한 이야기를 전합니다. 호주와 한국을 잇는 신뢰할 수 있는 콘텐츠를 만나보세요. 더 많은 뉴스와 팟캐스트는 SBS 한국어 프로그램 웹사이트에서 확인하세요. www.sbs.com.au/korean #sbsaudiopodcast",
-          "pubDate": "2026-12-16T04:01:00.000Z",
-          "duration": 700,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/korean-communities/20261216150159_923493-korean-e62dedec-f9b2-4b6e-a4f8-7845113e684a.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-7ce0-d8c8-adb3-fcf58c540000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/korean-communities/20261216150206_786106-sbs-podcasts-k-people-3000x3000px-ltr.png",
-          "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/discover-korean-craft-beer/8ky0mavbp"
         }
       ]
     },
@@ -24488,6 +24488,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the malayalam-speaking community.",
       "episodes": [
         {
+          "id": "art-165dc17a9fcd",
+          "showId": "sbs-malayalam",
+          "showName": "SBS Malayalam",
+          "title": "മഞ്ഞുപെയ്യുന്ന തെരുവുകൾ മുതൽ വേനൽച്ചൂടുള്ള ഓസ്‌ട്രേലിയ വരെ; വ്യത്യസ്തമായ ക്രിസ്മസ് കാഴ്ചകളെക്കുറിച്ച് അറിയാം...",
+          "description": "ലോകത്തിന്റെ വിവിധ ഭാഗങ്ങളിൽ ക്രിസ്മസ് ആഘോഷങ്ങൾ വ്യത്യസ്തമാണ്. വെളിച്ചം നിറഞ്ഞ തെരുവുകൾ, ജിഞ്ചർബ്രെഡ് ഗ്രാമങ്ങൾ, അലങ്കരിച്ച ട്രാക്ടറുകളുടെ ഘോഷയാത്ര, മഞ്ഞുറഞ്ഞ കടലിലെ നീന്തൽ... ഓരോ നാടിനും പറയാനുണ്ട് വേറിട്ട ക്രിസ്മസ് വിശേഷങ്ങൾ. ആഘോഷങ്ങളുടെ ഈ വൈവിധ്യത്തിലൂടെ ലോകം ക്രിസ്മസിനെ വരവേൽക്കുന്നത് എങ്ങനെയെന്ന് കേൾക്കാം... #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:19:00.000Z",
+          "duration": 737,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261223171958_702987-malayalam-06248805-ef9b-4b46-93e1-242afe31817c.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-a185-dd90-a9a2-a5bfe54e0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261223172003_897591-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/christmas-time-is-coming-and-for-many-that-means-lights-festivities-and-as-many-gingerbread-houses-as-one-can-carry/iyumjgu5w"
+        },
+        {
           "id": "art-0e09699668c2",
           "showId": "sbs-malayalam",
           "showName": "SBS Malayalam",
@@ -24906,18 +24918,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261204155757_317898-malayalam-196a70b6-cb21-4efd-866f-088ef23410ef.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-3a1e-d298-afe3-3a7e1ea50000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261204160653_783305-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/government-imposes-new-fee-for-visa-applicants-in-australia/9gzg3mgoe"
-        },
-        {
-          "id": "art-86fe9289d42a",
-          "showId": "sbs-malayalam",
-          "showName": "SBS Malayalam",
-          "title": "ഇന്നത്തെ വാർത്ത: ' Adult crime, adult time ' ക്രിസ്മസിന് മുമ്പ്; വിക്ടോറിയയിൽ പുതിയ മന്ത്രിസഭ",
-          "description": "2026 ഡിസംബർ മൂന്നിലെ ഓസ്ട്രേലിയയിലെ ഏറ്റവും പ്രധാന വാർത്തകൾ കേൾക്കാം... #sbsaudiopodcast",
-          "pubDate": "2026-12-03T06:10:00.000Z",
-          "duration": 347,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-malayalam/20261203171049_111056-malayalam-31a1acff-31f7-4912-afd9-0878c0237b9d.mp3?awCollectionId=sbs-malayalam&awGenre=News&awEpisodeId=000001a2-3a7f-d4c3-a5fe-be7f4d3e0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-malayalam/20261203172108_192786-sbs-podcasts-sbsmalayalam-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/malayalam/ml/podcast-episode/sbs-malayalam-todays-news-3-december-2026/fqm8fxf5y"
         }
       ]
     },
@@ -26268,6 +26268,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the nepali-speaking community.",
       "episodes": [
         {
+          "id": "art-7c98c372068b",
+          "showId": "sbs-nepali",
+          "showName": "SBS Nepali",
+          "title": "Stormy, rainy conditions in Brisbane and Newcastle, Perth to reach 38°: Thursday, 24 December weather update - ब्रिस्बेन र न्युकासलमा हावाहुरीका साथ झरीमय दिन, पर्थमा ३८ डिग्रीको रापिलो दिन: बिहीवार, २४ डिसेम्बरको मौसम",
+          "description": "Weather update for major cities across Australia in Nepali. This update features tomorrow’s forecast for the following cities: Broome, Perth, Adelaide, Melbourne, Hobart, Albury-Wodonga, Canberra, Wollongong, Sydney, Newcastle, Brisbane, Townsville, Cairns, Darwin and Alice Springs. - अस्ट्रेलियाका १५ मुख्य शहरहरूमा भोलि मौसम कस्तो होला? यस अपडेटमा निम्न स्थानको मौसमी पूर्वानुमान समावेश छ: ब्रूम, पर्थ, एडिलेड, मेलबर्",
+          "pubDate": "2026-12-23T06:15:00.000Z",
+          "duration": 132,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261223171628_668432-nepali-231226-weatherthurs.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-a02c-d035-a5e3-a47fc3c30000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261223171632_624505-sbs-podcasts-sbsnepali-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-241226/tyl12zfyx"
+        },
+        {
           "id": "art-5ef040c3d99d",
           "showId": "sbs-nepali",
           "showName": "SBS Nepali",
@@ -26686,18 +26698,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-nepali/20261212164519_029883-nepali-weatherupdateforsun-remote-131226-mixdown.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-627f-d5e7-a5eb-fbff579f0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-nepali/20261212164523_093151-sbs-podcasts-sbsnepali-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/sbsnepali-aus-weather-131226/f795w8qrn"
-        },
-        {
-          "id": "art-c6dd78007411",
-          "showId": "sbs-nepali",
-          "showName": "SBS Nepali",
-          "title": "What does a Total Fire Ban mean? - अस्ट्रेलिया बुझ्नुहोस्: 'टोटल फायर ब्यान' बारे तपाईँले जान्नै पर्ने कुरा",
-          "description": "It takes only a tiny spark to start a bushfire. On hot, dry and windy days that spark could come from your BBQ or power tool. During periods of extreme fire danger, some everyday activities that could trigger an uncontrollable blaze are off limits. These restrictions are known as a Total Fire Ban. In this episode we unpack why Total Fire Bans matter and what rules we must follow to reduce the risk of fires starting o",
-          "pubDate": "2026-12-12T05:11:00.000Z",
-          "duration": 685,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/settlement-guide-nepali/20261212161206_442185-nepali-68f9664c-1b2e-4792-b79d-a94c27222abb.mp3?awCollectionId=sbs-nepali&awGenre=News&awEpisodeId=000001a2-6847-db39-a9a3-eb477c6d0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/settlement-guide-nepali/20261212161406_815994-sbs-ausexpl-podcasttile-nepali-3000x3000.jpg",
-          "link": "https://www.sbs.com.au/language/nepali/ne/podcast-episode/what-does-a-total-fire-ban-mean/5mibtwtl8"
         }
       ]
     },
@@ -28048,6 +28048,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the polish-speaking community.",
       "episodes": [
         {
+          "id": "art-582ac3cd1478",
+          "showId": "sbs-polish",
+          "showName": "SBS Polish",
+          "title": "Tydzień w historii Australii - 22 - 28 grudnia",
+          "description": "Co wydarzyło się w Australii między 22 a 28 grudnia na przestrzeni lat? Czy wiecie, że 22 grudnia 1899 r. ustanowiono prawa wyborcze kobiet w Australii Zachodniej. Stan ten uchwalił pełne prawa wyborcze dla kobiet, stając się jednym z pionierów na świecie w tym zakresie. Czy wiecie, że 26 grudnia 1945 wystartowała inauguracyjna edycja słynnego wyścigu jachtów z Sydney na Tasmanię, który stał się coroczną świąteczną t",
+          "pubDate": "2026-12-23T07:12:00.000Z",
+          "duration": 406,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261223181247_946173-polish-f3a9de94-47fe-4c07-bf51-a6803b1508d8.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-a1ad-dd90-a9a2-a5bfca680000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261223181250_252104-sbs-podcasts-sbspolish-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/tydzien-w-historii-australii-22-28-grudnia/e259rqoqh"
+        },
+        {
           "id": "art-92470aedee7f",
           "showId": "sbs-polish",
           "showName": "SBS Polish",
@@ -28466,18 +28478,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261209170434_382766-polish-0a52b719-8cc7-409a-945f-62e14b50a9b5.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-595d-d009-a7fa-7b5f76b50000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261210173011_215794-sbs-podcasts-sbspolish-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/maturalne-emocje-wyniki-juz-za-chwile/9zl8rtphr"
-        },
-        {
-          "id": "art-fc52c3eb1307",
-          "showId": "sbs-polish",
-          "showName": "SBS Polish",
-          "title": "„BONDI: 7 Minutes That Changed Australia” na kanale SBS i na SBS on Demands",
-          "description": "„BONDI: 7 Minutes That Changed Australia” przedstawia historie ocalałych, rodzin ofiar, ratowników oraz członków społeczności Bondi. 14 grudnia 2025 roku, gdy społeczność żydowska w Sydney zgromadziła się na plaży Bondi, by świętować Chanukę, doszło do ataku, w którym zginęło 15 osób, a ponad 40 zostało rannych. Jego skutki odczuli ludzie w całej Australii. Rok później ocaleni, rodziny ofiar i służby ratunkowe wciąż ",
-          "pubDate": "2026-12-09T05:26:00.000Z",
-          "duration": 343,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-polish/20261209162706_688003-polish-d9eeda97-4b28-40cc-b596-8d14c0e7893d.mp3?awCollectionId=sbs-polish&awGenre=News&awEpisodeId=000001a2-593a-dec4-adee-5fbee0480000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-polish/20261209162709_727149-sbs-podcasts-sbspolish-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/polish/pl/podcast-episode/bondi-7-minutes-that-changed-australia-na-kanale-sbs-i-na-sbs-on-demands/eccn69x1q"
         }
       ]
     },
@@ -28938,6 +28938,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the punjabi-speaking community.",
       "episodes": [
         {
+          "id": "art-b074e3753ab8",
+          "showId": "sbs-punjabi",
+          "showName": "SBS Punjabi",
+          "title": "ਕ੍ਰਿਸਮਸ ਮੌਕੇ ਆਸਟ੍ਰੇਲੀਆਈ ਪੰਜਾਬੀ ਭਾਈਚਾਰੇ ਵੱਲੋਂ ਲੋੜਵੰਦਾਂ ਦੀ ਮਦਦ ਲਈ ਵਿਸ਼ੇਸ਼ ਉਪਰਾਲੇ",
+          "description": "ਆਸਟ੍ਰੇਲੀਆ ਸਮੇਤ ਦੁਨੀਆ ਦੇ ਵੱਖ-ਵੱਖ ਦੇਸ਼ਾਂ ਵਿੱਚ ਵੱਸਦੇ ਭਾਰਤੀ ਭਾਈਚਾਰੇ ਦੇ ਬਹੁਤ ਸਾਰੇ ਲੋਕ ਕ੍ਰਿਸਮਸ ਨੂੰ ਉਤਸ਼ਾਹ ਨਾਲ ਮਨਾਉਂਦੇ ਹਨ। ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਬਹੁ-ਸੱਭਿਆਚਾਰਕ ਸਮਾਜ ਵਿੱਚ ਆਪਸੀ ਸਾਂਝ ਅਤੇ ਭਾਈਚਾਰਕ ਏਕਤਾ ਦੀ ਮਿਸਾਲ ਪੇਸ਼ ਕਰਦਿਆਂ, ਕੁਝ ਪੰਜਾਬੀ ਸੰਸਥਾਵਾਂ ਕ੍ਰਿਸਮਸ ਮੌਕੇ ਲੋੜਵੰਦਾਂ ਦੀ ਮਦਦ ਲਈ ਵਿਸ਼ੇਸ਼ ਉਪਰਾਲੇ ਕਰ ਰਹੀਆਂ ਹਨ। ਚਾਰ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਕੁਰਬਾਨੀ ਅਤੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ‘ਵੰਡ ਛਕੋ’ ਤੇ ‘ਸਰਬੱਤ ਦੇ ਭਲੇ’ ਦੇ ਸਿਧਾਂਤਾਂ ਤੋਂ ਪ੍ਰੇਰਿਤ ਇਹ ਸੰਸਥਾਵਾਂ ਧਾਰਮਿਕ ਅਤੇ ਸੱਭਿਆਚਾਰਕ ਵਖਰੇਵਿਆ",
+          "pubDate": "2026-12-23T06:30:00.000Z",
+          "duration": 527,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261223173141_526266-punjabi-774c461e-5ce7-45c9-99ac-68c008790eb3.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-76d1-d8c8-adb3-fef5d8280000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261223173144_287166-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/australias-punjabi-community-continue-their-christmas-special-initiatives-to-serve-humanity/1hbjlhb97"
+        },
+        {
           "id": "art-70dd5f403995",
           "showId": "sbs-punjabi",
           "showName": "SBS Punjabi",
@@ -29356,18 +29368,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261214160024_552291-punjabi-news-14122026.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-7273-d137-adee-fe7397340000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261214160026_499519-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/bondi-terror-victims-remembered-leaders-lay-wreaths-survivors-speak/yyzafyjkl"
-        },
-        {
-          "id": "art-caf5107ec6be",
-          "showId": "sbs-punjabi",
-          "showName": "SBS Punjabi",
-          "title": "ਅਖਾਣ ਕਹਾਣੀ: 'ਭੁੱਖਾ ਨੰਗਾ ਯਾਰ ਬਣਾਇਆ, ਬੂਹੇ ਬਹਿ ਕੇ ਖੰਘੇ' ਦਾ ਮਤਲਬ ਅਤੇ ਇਤਿਹਾਸ",
-          "description": "ਐਸ ਬੀ ਐਸ ਪੰਜਾਬੀ ਦੀ ਨਵੀਂ ਲੜੀ ‘ਅਖਾਣ ਕਹਾਣੀ’ ਵਿੱਚ ਅਸੀਂ ਪੰਜਾਬੀ ਦੇ ਪੁਰਾਣੇ ਅਤੇ ਵਿਸਰ ਰਹੇ ਅਖਾਣਾਂ ਦੇ ਇਤਿਹਾਸ, ਮੂਲ ਅਤੇ ਅਰਥਾਂ ਬਾਰੇ ਜਾਣਦੇ ਹਾਂ। ਇਸ ਪੌਡਕਾਸਟ ਵਿੱਚ ਐਸ ਬੀ ਐਸ ਪੰਜਾਬੀ ਦੇ ਮਸੂਦ ਮੱਲ੍ਹੀ, ਲਹਿੰਦੇ ਪੰਜਾਬ ਤੋਂ ਸਾਹਿਤ ਮਾਹਿਰ ਅਹਿਸਾਨ ਬਾਜਵਾ ਨਾਲ ‘ਭੁੱਖਾ ਨੰਗਾ ਯਾਰ ਬਣਾਇਆ, ਬੂਹੇ ਬਹਿ ਕੇ ਖੰਘੇ' ਅਖਾਣ ਦੇ ਪਿਛੋਕੜ, ਇਤਿਹਾਸ, ਅਰਥ ਅਤੇ ਅੱਜ ਦੇ ਸਮੇਂ ਵਿੱਚ ਇਸਦੀ ਸਾਰਥਕਤਾ ਬਾਰੇ ਗੱਲਬਾਤ ਕਰ ਰਹੇ ਹਨ। #sbsaudiopodcast",
-          "pubDate": "2026-12-14T01:01:00.000Z",
-          "duration": 416,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261214120221_008662-punjabi-11122026-29-pukha-nanga-yaar-banaya-bohay-beh-k-khangay.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-5d97-dc1a-a9ba-df9fa51c0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261214120224_529670-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/the-meaning-and-history-of-the-phrase-bhukha-nanga-yaar-banaya-bohay-beh-k-khangay/xh0zdd3u2"
         }
       ]
     },
@@ -32498,6 +32498,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the tamil-speaking community.",
       "episodes": [
         {
+          "id": "art-eee747f2f896",
+          "showId": "sbs-tamil",
+          "showName": "SBS Tamil",
+          "title": "ஆஸ்திரேலிய கடவுச்சீட்டுக்கான கட்டணம் மீண்டும் அதிகரிக்கிறது!",
+          "description": "ஆஸ்திரேலிய பாஸ்போர்ட் -கடவுச்சீட்டுக்கான கட்டணம் ஜனவரி 1 முதல் அதிகரிக்கப்படுகிறது. இதுகுறித்த செய்தியைத் தருகிறார் றேனுகா துரைசிங்கம். #sbsaudiopodcast Australian passport fees set to rise",
+          "pubDate": "2026-12-23T06:33:00.000Z",
+          "duration": 156,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tamil/20261223173349_130461-tamil-passportfee-231226.mp3?awCollectionId=sbs-tamil&awGenre=News&awEpisodeId=000001a2-a195-d5ed-a3bf-e1f796f80000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tamil/20261223173351_752085-sbs-podcasts-sbstamil-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/tamil/ta/podcast-episode/australian-passport-fees-set-to-rise/ijaazgclh"
+        },
+        {
           "id": "art-0797ad7e4a93",
           "showId": "sbs-tamil",
           "showName": "SBS Tamil",
@@ -32916,18 +32928,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tamil/20261214141017_247642-tamil-0aefa0b8-b9c4-42ee-8d01-ceee6243c2f1.mp3?awCollectionId=sbs-tamil&awGenre=News&awEpisodeId=000001a2-727d-dd35-a5ab-767f812e0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tamil/20261214141021_294440-sbs-podcasts-sbstamil-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/tamil/ta/podcast-episode/australians-are-about-to-get-a-dazzling-display-in-the-night-sky-heres-when-to-watch/wmcefwf1w"
-        },
-        {
-          "id": "art-927e173e3b93",
-          "showId": "sbs-tamil",
-          "showName": "SBS Tamil",
-          "title": "சைபர் தாக்குதல்கள் – தடுக்க முடியாவிட்டாலும் தவிர்க்கமுடியும்",
-          "description": "பல ஆஸ்திரேலிய வணிக நிறுவனங்கள் மட்டுமல்ல, அரச அமைப்புகள் மீதும் பல சைபர் தாக்குதல்கள் அண்மைய நாட்களில் நடந்துள்ளன.இதிலிருந்து எம்மையும் எம் தரவுகளையும் எப்படிப் பாதுகாத்துக் கொள்ளலாம் என்று சிட்னி பல்கலைக்கழகத்தின் கணினி அறிவியல் நிபுணர் Dr. அரவிந்த தியாகராஜன் அவர்களுடன் கேட்டறிந்து கொள்கிறார் குலசேகரம் சஞ்சயன். #sbsaudiopodcast Cyberattacks – May not be prevented, but can be avoided",
-          "pubDate": "2026-12-14T01:15:00.000Z",
-          "duration": 775,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tamil/20261214121526_791075-tamil-93aca10c-42b0-4658-b333-15e5ad9228c9.mp3?awCollectionId=sbs-tamil&awGenre=News&awEpisodeId=000001a2-71ac-dd35-a5ab-75febb440000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tamil/20261214121530_029760-sbs-podcasts-sbstamil-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/tamil/ta/podcast-episode/cyberattacks-may-not-be-prevented-but-can-be-avoided/sghrwxzkt"
         }
       ]
     },
@@ -32942,6 +32942,18 @@
       "site": "https://www.sbs.com.au/language/telugu/en/podcast/sbs-telugu",
       "description": "Independent SBS Audio news and stories from Australia and the telugu-speaking community.",
       "episodes": [
+        {
+          "id": "art-96687cc2d0b0",
+          "showId": "sbs-telugu",
+          "showName": "SBS Telugu",
+          "title": "తేనెలూరు తెలుగు Ep14 : బాల మేథను పెంచే బాలగేయాలు",
+          "description": "‘తల్లి నుడికంటె పరమామృతంబుకలదె’ అన్నారు పెద్దలు. అలాంటి నుడికారాన్ని భావితరాల వారికి అందించడానికి అక్షరం ఇస్తే సరిపోదు. ఆ అక్షరాన్ని అర్థం చేసుకునే సామర్ధ్యాన్ని కూడా ఇవ్వాలి. అందుకు తగిన భాషా పరిజ్ఞానాన్ని, సంస్కృతిని వారికి అందించాలి. అ, ఆ లతోపాటుగా అమ్మపాడే లాలిపాటలో, తాతమ్మ చెప్పే పేదరాశిపెద్దమ్మ కథలలో, వీథి అరుగుల మీద దాసయ్య చిట్టి, పొట్టి గేయాలలో భాషా, భావం నిక్షిప్తమయిన సాహితీ సంపదను, ప్రతి తెలుగింటి ముంగిలి ఒ",
+          "pubDate": "2026-12-23T06:40:00.000Z",
+          "duration": 502,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/telugu-bhasha-dinotsavam/20261223174052_870899-telugu-E0B0AC-E0B0B2-E0B0B8-E0B0B9-E0B0A4-E0B0AF.mp3?awCollectionId=sbs-telugu&awGenre=News&awEpisodeId=000001a2-a194-dce6-a9a7-eb9fb5450000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/telugu-bhasha-dinotsavam/20261223174257_518532-sbs-podcasts-sbs-telugu-langugae-day-3000x3000px-ltr.jpg",
+          "link": "https://www.sbs.com.au/language/telugu/te/podcast-episode/ep14-telugu-bala-geyalu/2tghfmb8w"
+        },
         {
           "id": "art-8ecc40aa603e",
           "showId": "sbs-telugu",
@@ -33361,18 +33373,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-telugu/20261113105815_378171-03-friday-news.mp3?awCollectionId=sbs-telugu&awGenre=News&awEpisodeId=000001a1-ce13-d781-a9a1-ffbf1f7c0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-telugu/20261113105819_885559-sbs-podcasts-telugu2-inlanguage-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/telugu/te/podcast-episode/australias-biggest-employers-are-cutting-jobs-what-does-it-mean-for-the-economy/1tyas103b"
-        },
-        {
-          "id": "art-7d92f5f248b0",
-          "showId": "sbs-telugu",
-          "showName": "SBS Telugu",
-          "title": "News update: మెల్‌బోర్న్‌లో డెలివరీ డ్రైవర్ హత్య.. నగర భద్రతపై ఆందోళన..",
-          "description": "నమస్కారం .. ఈ రోజు ముఖ్యాంశాలు.. #sbsaudiopodcast SBS తెలుగు ద్వారా తాజా ఆస్ట్రేలియా, అంతర్జాతీయ వార్తలు, మరియు కమ్యూనిటీ కథలను తెలుగులో వినండి. మరిన్ని ఆసక్తికరమైన శీర్షికలను SBS Telugu Podcast Collectionలో వినవచ్చు. అదనంగా, SBS ఆడియో యాప్ లేదా SBS తెలుగు వెబ్‌సైట్ ద్వారా కూడా వినొచ్చు. తాజా అప్డేట్‌ల కోసం మా Facebook మరియు Instagram పేజీలను ఫాలో చేయండి.",
-          "pubDate": "2026-11-12T03:24:00.000Z",
-          "duration": 332,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-telugu/20261112142458_484784-02-thursday-news.mp3?awCollectionId=sbs-telugu&awGenre=News&awEpisodeId=000001a1-cdc2-d781-a9a1-fdee85fe0000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-telugu/20261112142502_024885-sbs-podcasts-telugu2-inlanguage-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/telugu/te/podcast-episode/delivery-driver-death-leaves-family-devastated/ztoofjzqw"
         }
       ]
     },
@@ -35613,6 +35613,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the ukrainian-speaking community.",
       "episodes": [
         {
+          "id": "art-845c1eb7764c",
+          "showId": "sbs-ukrainian",
+          "showName": "SBS Ukrainian",
+          "title": "Як \"Щедрик\" (Carol of the Bells) Леонтовича понад 100 літ тому підкорив планету",
+          "description": "З архіву SBS Ukrainian. 3 грудня 1877 року, село Монастирок (сучасна Вінниччина) – на світ з'являється Микола Леонтович. Через кілька десятків років він стане композитором, адаптовуватиме українські народні пісні до хорового співу та робитиме це геніально. ...I ось \"Щедрик\", завдяки оригінальній обробці уславленого композитора Миколи Леонтовича, підкорив світ і став символом Різдва Христового. З архіву SBS Ukrainian.",
+          "pubDate": "2026-12-23T07:33:00.000Z",
+          "duration": 748,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261223183403_093139-ukrainian-20122022-schedryk-carol-of-the-bells-mykola-leontovych.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a2-a1d0-db6e-a9a7-b9f62b180000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261223185206_819822-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/carol-of-the-bells-mykola-leontovych-%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BA%D0%B0-%D0%B4%D0%B7%D0%B2%D0%BE%D0%BD%D1%96%D0%B2/nel4vk2z9"
+        },
+        {
+          "id": "art-2dc0e9415dd8",
+          "showId": "sbs-ukrainian",
+          "showName": "SBS Ukrainian",
+          "title": "Згадуємо Василя Симоненка (1935—1963)",
+          "description": "З архіву SBS Ukrainian, 2005. Василь Симоненко – український поет, журналіст, письменник, шістдесятник (1935—1963). Псевдоніми — В. Щербань, С. Василенко, Симон. Протягом короткого життя В. Симоненко написав поезії, провідною темою яких є любов до рідної землі, відповідальність за її долю, новели, пробував створити кіносценарій зі студентського життя, став автором численних статей, театральних і літературних рецензій",
+          "pubDate": "2026-12-23T06:45:00.000Z",
+          "duration": 512,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261223174548_436655-ukrainian-9374d8d9-ec8c-40f7-b775-7073b1479b48.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a2-a18a-d035-a5e3-a5fb3fdc0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261223174551_512003-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/vasyl-symonenko-1935-1963-ukrainian-poet-journalist-and-activist/vr5i1qzj3"
+        },
+        {
           "id": "art-7bacb65226df",
           "showId": "sbs-ukrainian",
           "showName": "SBS Ukrainian",
@@ -35621,7 +35645,7 @@
           "pubDate": "2026-12-23T06:02:00.000Z",
           "duration": 308,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261223170314_127503-ukrainian-0ee39453-28e7-446d-8eeb-2d579a35f774.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a2-a163-d786-a9ee-e777a0b10000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261223170916_178672-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261223185303_059638-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/australian-book-launch-for-under-siege-in-ukraine-witnessing-russias-full-scale-invasion-by-hugh-bohane/67bnpojki"
         },
         {
@@ -35633,7 +35657,7 @@
           "pubDate": "2026-12-19T08:21:00.000Z",
           "duration": 941,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261219192122_097785-ukrainian-9b750e15-4a3a-4c61-8074-78e98694aaa5.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a2-8d34-d8f6-abee-cdb6e4600000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261219194918_329202-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261223185048_217170-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/fr-andriy-mykytiuk-christmas-and-reflection-are-we-able-to-see-our-christian-dignity/8yvdpxzjf"
         },
         {
@@ -36019,30 +36043,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261113162526_965154-ukrainian-e383e63a-f77a-4f84-8f53-bdf314ad37f4.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a1-d347-d1b3-a3e1-f7ef85e90000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261119091054_406766-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/sbs-news-in-ukrainian-australia-ukraine-world/vwsdrvrqj"
-        },
-        {
-          "id": "art-af65a57788fd",
-          "showId": "sbs-ukrainian",
-          "showName": "SBS Ukrainian",
-          "title": "Україна сьогодні - 13-11-2026",
-          "description": "До наступних переговорів щодо війни РФ проти України долучаться представники Європи. Про це заявив посланець США Стів Віткофф після зустрічі з російським лідером Володимиром Путіним у Москві. «Вони наші партнери, і для них важливо бути залученими», – цитує Віткоффа CNN. Також пишуть, що за словами Джареда Кушнера, нові мирні перемовини між Україною, рф, США та Європою можуть відбутися вже наступного тижня. Далі амери",
-          "pubDate": "2026-11-13T04:54:00.000Z",
-          "duration": 699,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261113155413_083824-ukrainian-7e4d99f3-d96b-4afa-9105-497691711f48.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a1-d334-d8a8-a7bf-d33cad800000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261113155415_229850-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/ukraine-today-13-11-2026-latest-news-home-report-ukraine-world/nr5zfpm7t"
-        },
-        {
-          "id": "art-05c8af21b6f1",
-          "showId": "sbs-ukrainian",
-          "showName": "SBS Ukrainian",
-          "title": "Ольга Стеценко про навчання і життя відновленої української школи у Тасманії",
-          "description": "До 75-ліття українського шкільництва в Австралії - розмова SBS Ukrainian із п-і Ольгою Стеценко про відновлену опісля багатьох літ українську школу у Гобарті, що у Тасманії... До 75-ліття українського шкільництва в Австралії - розмова SBS Ukrainian із п-і Ольгою Стеценко про відновлену опісля багатьох літ українську школу у Гобарті, що у Тасманії... #sbsaudiopodcast",
-          "pubDate": "2026-11-12T22:02:00.000Z",
-          "duration": 689,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Ukrainian/20261113090212_782960-ukrainian-83ce3236-0f55-4552-99c1-3b0e7b138c11.mp3?aisGetOriginalStream=true&awCollectionId=sbs-ukrainian&awGenre=News&awEpisodeId=000001a1-d1b0-dacb-adbb-d7f6f0510000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Ukrainian/20261113092550_061214-sbs-podcasts-sbsukrainian-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/ukrainian/uk/podcast-episode/ukrainian-school-in-hobart-tasmania/cmhezxqqg"
         }
       ]
     },
@@ -36503,6 +36503,42 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-77abd9fe206c",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Một cộng đồng tại Tây Sydney có khả năng dành sự ủng hộ cho đảng One Nation",
+          "description": "Đảng One Nation đã giành chiến thắng mang tính lịch sử trong các cuộc bầu cử trên khắp cả nước trong năm nay. #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:51:00.000Z",
+          "duration": 629,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261223175210_975842-vietnamese-231226-one-nation-fowler-podcast.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-a1a2-d5ed-a3bf-e1f673050000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261223175338_596829-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/mot-cong-%C4%91ong-tai-tay-sydney-co-kha-nang-danh-su-ung-ho-cho-%C4%91ang-one-nation/p24cdauxc"
+        },
+        {
+          "id": "art-53190bd4e5e1",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Tại sao nhiều người cao niên Úc trì hoãn việc nghỉ hưu?",
+          "description": "Mỗi dịp Giáng sinh, bà Susan đều tự đặt ra một 'lời hứa' với chính mình. Và năm nào bà cũng không giữ được lời hứa đó. Ngày càng nhiều người Úc trì hoãn việc nghỉ hưu. Với một số người, lý do là để đảm bảo an toàn tài chính. Với những người khác, vấn đề lại phức tạp hơn. Vì yêu công việc của mình, bà Susan cảm thấy khó lòng nghỉ hưu dù bà tự hứa hết năm này qua năm khác. #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:39:00.000Z",
+          "duration": 695,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261223174014_273543-vietnamese-231226-delayed-retirement-podcast.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-a199-d8f6-abee-edbf6ae90000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261223174016_958837-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/tai-sao-nhieu-nguoi-cao-nien-uc-tri-hoan-viec-nghi-huu/dozeyzwdk"
+        },
+        {
+          "id": "art-94a8f8349c41",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Nam diễn viên kiêm đạo diễn lừng danh Clint Eastwood qua đời ở tuổi 96",
+          "description": "Clint Eastwood trở thành ngôi sao vào thập niên 60 với bộ ba phim \"Dollars\". Rồi từ hình tượng những nhân vật gai góc, ông đã chuyển sang vai trò đạo diễn và đoạt nhiều giải thưởng danh giá. #sbsaudiopodcast",
+          "pubDate": "2026-12-23T06:30:00.000Z",
+          "duration": 132,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261223173102_864931-vietnamese-231226-clint-eastwood-podcast.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-a18f-dcd8-adbe-f1dfa87a0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261223173105_796543-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/nam-dien-vien-kiem-%C4%91ao-dien-lung-danh-clint-eastwood-qua-%C4%91oi-o-tuoi-96/84ily55dn"
+        },
+        {
           "id": "art-176a8f2d1b71",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36897,42 +36933,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261218200021_553883-vietnamese-5663cc0c-f7f1-4961-b11d-23fa3d5a0b97.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-87ed-d839-abff-9fef9f4e0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261218200023_604899-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-18-12-2026/liiqt64aa"
-        },
-        {
-          "id": "art-c6a106995fd7",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Báo cáo của Ủy ban Điều tra Hoàng gia: Úc sẽ làm gì để chống chủ nghĩa bài Do Thái?",
-          "description": "Báo cáo cuối cùng của Ủy ban Điều tra Hoàng gia kết luận rằng không có cơ sở hợp lý để quy trách nhiệm vụ tấn công Bondi cho những sai sót tình báo. Nhưng báo cáo đề xuất hàng loạt thay đổi về hoạt động cảnh sát, luật biểu tình và các biện pháp đối phó với chủ nghĩa bài Do Thái tại Úc. #sbsaudiopodcast",
-          "pubDate": "2026-12-18T06:54:00.000Z",
-          "duration": 440,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261218175502_790309-vietnamese-roycomm-report.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-87df-df79-a7bb-9ffff9550000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261218175504_970686-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/bao-cao-uy-ban-%C4%91ieu-tra-hoang-gia-uc-se-lam-gi-de-chong-chu-nghia-bai-do-thai/tinvdlmbg"
-        },
-        {
-          "id": "art-e02e94204810",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Nước Úc trong tuần: Có cần tu chính Luật bảo vệ riêng tư ?",
-          "description": "Phần lớn doanh nghiệp Úc không bắt buộc phải báo cáo các vụ rò rỉ dữ liệu, thậm chí không phải tuân thủ một số quy định bảo vệ thông tin cá nhân, vì một lỗ hổng trong Luật bảo vệ quyền riêng tư. #sbsaudiopodcast",
-          "pubDate": "2026-12-18T05:56:00.000Z",
-          "duration": 880,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261218165713_880834-vietnamese-697de510-99bc-44d7-912b-7f5258e1c828.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-87b3-d339-adf3-afb36c240000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261218165716_512265-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/nuoc-uc-trong-tuan-co-can-tu-chinh-luat-bao-ve-quyen-rieng-tu/m956b2gmp"
-        },
-        {
-          "id": "art-f4f7bf17da26",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "G20: Tiệc tùng xa hoa, bất đồng sâu sắc và những gì Úc đạt được",
-          "description": "Thủ tướng Anthony Albanese đã trở về Úc sau hội nghị thượng đỉnh G20 tại Hoa Kỳ, nơi những buổi tiếp đón xa hoa diễn ra bên cạnh các cuộc tranh luận gay gắt và những kết quả ngoại giao trái chiều. Úc đạt được tiến triển trong thương mại và hợp tác an ninh mạng, nhưng việc tìm kiếm tiếng nói chung giữa các cường quốc về những vấn đề toàn cầu vẫn gặp nhiều trở ngại. #sbsaudiopodcast",
-          "pubDate": "2026-12-18T05:12:00.000Z",
-          "duration": 706,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261218161305_591106-vietnamese-48741e60-63b5-4794-907c-420dc20860e1.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-8785-dce6-a9a7-ef9fd84f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261218165816_403349-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/g20-tiec-tung-xa-hoa-bat-dong-sau-sac-va-nhung-gi-uc-dat-duoc/ipwmn4pa7"
         }
       ]
     },
@@ -49111,7 +49111,7 @@
           "id": "art-8f054d2e13e9",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+          "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
           "description": "Is the traditional 9 to 5 path officially broken? Serial entrepreneurs Daniel Priestley and Chris Koerner reveal the exact step by step process for how to start a business and become an entrepreneur in 2027, using AI and zero risk validation to turn simple ideas into 7 figure empires. Daniel Priestley is a renowned entrepreneur and bestselling author of seven books, including Key Person of Influence, who has built se",
           "pubDate": "2026-12-21T06:00:00.000Z",
           "duration": 9934,
@@ -49147,7 +49147,7 @@
           "id": "art-c8129957c667",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
+          "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
           "description": "Can you scientifically prove the existence of Jesus without ever opening the Bible? Dr Jeremiah Johnston breaks down the physical evidence for Jesus, the resurrection, and the Shroud of Turin to show why even the fiercest skeptics are rethinking the historical record. Dr Jeremiah Johnston is an Oxford-trained historical Jesus scholar, an elected member of the Society of New Testament Studies, and a former researcher ",
           "pubDate": "2026-12-14T06:00:00.000Z",
           "duration": 8235,
@@ -50445,6 +50445,18 @@
       "description": "Leadership, discipline and military lessons from Jocko Willink.",
       "episodes": [
         {
+          "id": "art-76374961285d",
+          "showId": "jocko-podcast",
+          "showName": "Jocko Podcast",
+          "title": "572: Bearing, Courage, and Moral Standards",
+          "description": ">Join Jocko Underground Full Episodes Breaking down the 14 leadership traits established by the United States Marine Corps. Developing character, building trust, making decisions under pressure, maintaining integrity, and understanding the difference between knowing leadership principles and actually living them. A framework for becoming a better leader and a better human being going into 2027. 00:00:00 — The 14 Lead",
+          "pubDate": "2026-12-23T08:00:58.000Z",
+          "duration": 6520,
+          "audioUrl": "https://audio3.redcircle.com/episodes/6e647655-85d5-4e72-9c5e-cc7a44718f9f/stream.mp3",
+          "imageUrl": "https://media.redcircle.com/images/2026/12/21/1/95366d00-6749-4a5d-a654-dc135d146086_jkopod_1400_572.jpg",
+          "link": "http://jockopodcast.com/"
+        },
+        {
           "id": "art-930f6d8c258e",
           "showId": "jocko-podcast",
           "showName": "Jocko Podcast",
@@ -50862,18 +50874,6 @@
           "duration": 12164,
           "audioUrl": "https://audio3.redcircle.com/episodes/275f9c04-249b-4d80-8a27-319c1cd160a3/stream.mp3",
           "imageUrl": "https://media.redcircle.com/images/2026/8/11/22/70e5bd89-1e5f-41e1-9fa2-567809963e3d_jkopod_1400_553.jpg",
-          "link": "http://jockopodcast.com/"
-        },
-        {
-          "id": "art-548726f18150",
-          "showId": "jocko-podcast",
-          "showName": "Jocko Podcast",
-          "title": "Jocko Underground: Why Do People Refuse to Learn or Talk About The Future Of The World Around Us?",
-          "description": ">Join Jocko Underground Full Episodes People don't want to learn about what's coming in the future. The differences in our definition of \"Leadership\". How to get your kids to take on interests that stick. What to do when you've outgrown the drinking crowd. What to do if you have trust issues with women. Support this podcast at — https://redcircle.com/jocko-podcast/exclusive-content",
-          "pubDate": "2026-08-10T07:05:49.000Z",
-          "duration": 812,
-          "audioUrl": "https://audio3.redcircle.com/episodes/cfdb489b-1d49-487f-bf88-53f63c91b691/stream.mp3",
-          "imageUrl": "https://media.redcircle.com/images/2026/8/3/22/e19a3ff0-fc35-4d5d-93b5-aa7dfb2b8dac_cover_art_underground_bw.jpg",
           "link": "http://jockopodcast.com/"
         }
       ]
@@ -109297,6 +109297,18 @@
       "description": "The economy explained with stories, experiments and a sense of humour.",
       "episodes": [
         {
+          "id": "art-41bc87646c55",
+          "showId": "planet-money",
+          "showName": "Planet Money",
+          "title": "The Santa Suit (update)",
+          "description": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all kinds of businesses. Yes, really. We did a show in 2015 about this case. Back then, tariffs were the forgotten distant cousin of the economy. The fight sounded almost quaint. But a lot has changed in a decade. And after tariffs to",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 1151,
+          "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F40%2F00b916f1449b9e661f9a8cb50fc3%2Ff9f13649-662b-4124-9125-e8bd131a9564.png",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update"
+        },
+        {
           "id": "art-0a90579882fb",
           "showId": "planet-money",
           "showName": "Planet Money",
@@ -109715,18 +109727,6 @@
           "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/13c82386-c3fe-4d77-ada1-b2fd72596278/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=13c82386-c3fe-4d77-ada1-b2fd72596278&feed=hvWWWzRv&t=podcast&e=nx-s1-5943609&p=510289&d=2444&size=39106438",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F3e%2Fb1%2F4160db9d46289546b424411c6f73%2F8c0266e1-df29-4ab8-8b8e-9b76696a07b5.jpg",
           "link": "https://www.npr.org/2026/08/26/nx-s1-5943609/summer-school-antarctica"
-        },
-        {
-          "id": "art-6325ada9fa17",
-          "showId": "planet-money",
-          "showName": "Planet Money",
-          "title": "Who decides what big box sells? Our GAME got us answers",
-          "description": "There’s a room where the fates of retail products are decided. Will they make it onto the shelves of the big box stores? Usually the rest of us can’t get inside the room where decisions are made – until now! Today on the show, we pitch the Planet Money game, Sell Me a Sasquatch, to big box retailers. We go behind the scenes to learn about how products end up on big box store shelves, what’s going on inside the minds ",
-          "pubDate": "2026-08-21T21:17:27.000Z",
-          "duration": 2278,
-          "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9130f48d-4fd4-444e-b120-02f86c0e2cf5/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9130f48d-4fd4-444e-b120-02f86c0e2cf5&feed=hvWWWzRv&t=podcast&e=nx-s1-5940897&p=510289&d=2278&size=36461592",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1900x1900+739+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb1%2F3d%2Fbc5eefc34677bb92537f8deffde7%2F0689a0dd-3260-4655-be33-f35244287783.jpg",
-          "link": "https://www.npr.org/2026/08/21/nx-s1-5940897/buyer-boardgame-bigbox-target-walmart"
         }
       ]
     },
@@ -119088,6 +119088,18 @@
       "description": "Blind items, celebrity rumours and the stories behind the headlines.",
       "episodes": [
         {
+          "id": "art-ffaa8abbad81",
+          "showId": "beyond-the-blinds",
+          "showName": "Beyond The Blinds",
+          "title": "500. Pop Culture Kiki: Johnny Depp, Beyonce, Bennifer, & More!",
+          "description": "Approximate Timestamps (adjust by a few minutes due to ads) 02:00 - Intro 02:59 - Johnny Depp 04:47 - Justin Timberlake 09:04 - Beyonce 10:36 - Movie Moment: Dune 3, Avengers: Doomsday 17:22 - James Kennedy 18:32 - Summer House 21:17 - Ads 25:17 - Bozoma Saint John 31:11 - Robyn Dixon 34:59 - Raising the Cannons 41:03 - Taylor Swift 44:17 - Gypsy Rose 46:24 - Ben Affleck and Jennifer Lopez 48:49 - Lizzo and Gwen Stef",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 5392,
+          "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL8189950437.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/1f480c9c-fe49-11f1-92ee-f3fb2d3b0edb"
+        },
+        {
           "id": "art-bdc3e18d03f2",
           "showId": "beyond-the-blinds",
           "showName": "Beyond The Blinds",
@@ -119506,18 +119518,6 @@
           "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL4331207672.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/ba8fb722-c7f3-11f1-b5f3-83c53ac90b1f"
-        },
-        {
-          "id": "art-bd4274abbdbf",
-          "showId": "beyond-the-blinds",
-          "showName": "Beyond The Blinds",
-          "title": "471. Pop Culture Kiki: Shane Gillis, Selma Blair, Kelly Clarkson, & More",
-          "description": "Approximate Timestamps (adjust by a few minutes due to ads) 00:57 - Intro 04:24 - Movie Moment: Verity, A Talent for Murder 11:38 - Shane Gillis 16:57 - Ads 21:27 - Kelly Clarkson 28:24 - The Dynasty: UConn 29:47 - Britney Spears 33:12 - Taylor Swift 39:00 - Diddy 44:49 - Selma Blair 48:36 - Mia Goth 51:04 - Felicity 54:27 - Tate McRae 57:58 - Ads 01:01:04 - Kardashians 01:04:32 - Kacey Musgraves 01:07:39 - RJ Mitte,",
-          "pubDate": "2026-10-14T08:00:00.000Z",
-          "duration": 4532,
-          "audioUrl": "https://pdst.fm/e/clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/204/traffic.megaphone.fm/CTL1364607526.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bbd07b2-4340-11ed-813d-db219ef09e0a/image/BTB_Cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/f7b841e6-c744-11f1-8657-5732f773a4a8"
         }
       ]
     },
@@ -135626,6 +135626,18 @@
       "description": "Manifestation, self-worth and healing through Lacy Phillips’ neural reprogramming work.",
       "episodes": [
         {
+          "id": "art-d24111f6dd99",
+          "showId": "expanded-podcast",
+          "showName": "EXPANDED Podcast by To Be Magnetic",
+          "title": "Ep. 439 - The Formula to Manifest Anything with Erin & Sara Foster + Cameron Oaks Rogers",
+          "description": "You've visualized, journaled, and made the vision board. So why hasn't anything changed? For this holiday episode, we're sharing the best of two conversations: Jessica with Cameron Oaks Rogers on Conversations with Cam , and Lacy with Erin and Sara Foster on World's First Podcast . Together, they break down how manifestation really works, from how your subconscious decides what you think is possible to how to expand,",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 3746,
+          "audioUrl": "https://pscrb.fm/rss/p/cdn.simplecast.com/media/audio/transcoded/6ed68bce-1caa-458c-adc1-91d51f277e0e/46843434-2a3b-4a37-b496-4007c421e2e5/episodes/audio/group/8babf19b-4ca0-480a-8e8d-c2ec90df70e6/group-item/da5dd7b1-04bc-45d0-9107-fb5147298950/128_default_tc.mp3?aid=rss_feed&feed=ujLshhme",
+          "imageUrl": "https://image.simplecastcdn.com/images/eb226389-3fc7-4811-952c-a5f875fcf1a8/6800bf3b-d662-4498-8dac-40b08556fdf1/3000x3000/expanded-202025-20thumbnail.jpg?aid=rss_feed",
+          "link": "https://tobemagnetic.com/expanded-podcast"
+        },
+        {
           "id": "art-6cb8b1a5a3a1",
           "showId": "expanded-podcast",
           "showName": "EXPANDED Podcast by To Be Magnetic",
@@ -136044,18 +136056,6 @@
           "audioUrl": "https://pscrb.fm/rss/p/cdn.simplecast.com/media/audio/transcoded/6ed68bce-1caa-458c-adc1-91d51f277e0e/46843434-2a3b-4a37-b496-4007c421e2e5/episodes/audio/group/8da574d3-35bd-48f8-a6f8-0b543886f76f/group-item/ba404c6b-5a37-447e-bcc2-e9e9a3aeb284/128_default_tc.mp3?aid=rss_feed&feed=ujLshhme",
           "imageUrl": "https://image.simplecastcdn.com/images/eb226389-3fc7-4811-952c-a5f875fcf1a8/6800bf3b-d662-4498-8dac-40b08556fdf1/3000x3000/expanded-202025-20thumbnail.jpg?aid=rss_feed",
           "link": "https://tobemagnetic.com/expanded-podcast"
-        },
-        {
-          "id": "art-8d17304b7580",
-          "showId": "expanded-podcast",
-          "showName": "EXPANDED Podcast by To Be Magnetic",
-          "title": "Ep. 403 - How to Surrender & Trust Your Timeline: Navigating Long-Term Manifestations",
-          "description": "What if what you deserve is already here, just waiting for you to be ready? Could releasing the timeline be the medicine that finally lets you connect with it? In this episode, Jessica pulls back the curtain on a major manifestation that's been unfolding over 4 years. She shares the layers of healing, growth, and understanding she's moved through—and what she discovered was actually standing between her and what she ",
-          "pubDate": "2026-04-17T07:00:00.000Z",
-          "duration": 3611,
-          "audioUrl": "https://pscrb.fm/rss/p/cdn.simplecast.com/media/audio/transcoded/6ed68bce-1caa-458c-adc1-91d51f277e0e/46843434-2a3b-4a37-b496-4007c421e2e5/episodes/audio/group/74c4a5bb-19fa-44e9-81a5-1475cff46bf7/group-item/e861a9b9-3d0b-4171-911a-4df5d3f1f973/128_default_tc.mp3?aid=rss_feed&feed=ujLshhme",
-          "imageUrl": "https://image.simplecastcdn.com/images/eb226389-3fc7-4811-952c-a5f875fcf1a8/6800bf3b-d662-4498-8dac-40b08556fdf1/3000x3000/expanded-202025-20thumbnail.jpg?aid=rss_feed",
-          "link": "https://tobemagnetic.com/expanded-podcast"
         }
       ]
     },
@@ -136070,6 +136070,18 @@
       "site": "https://www.breakingbeautypodcast.com",
       "description": "Beauty editors on launches, skincare science and the products actually worth buying.",
       "episodes": [
+        {
+          "id": "art-58b0a3552e59",
+          "showId": "breaking-beauty",
+          "showName": "Breaking Beauty Podcast",
+          "title": "Tracee Ellis Ross on Her Skincare Secrets, Face Mask Buffets, Dream Closet Staples (and a Gym Bag Fail!)",
+          "description": "Please enjoy this special replay episode, which originally aired in October 2022. What's behind Tracee Ellis Ross's signature red lip? Which skin-care products does she layer on a lazy Sunday? And which two designers would fill her dream closet? Actress, producer and Pattern Beauty founder Tracee Ellis Ross joins us for a candid conversation about beauty, aging and self-love. Best known for \"Girlfriends\" and \"Black-i",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 3599,
+          "audioUrl": "https://pscrb.fm/rss/p/arttrk.com/p/DM22A/pdst.fm/e/www.claritaspod.com/measure/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/cd1b4aac-8bef-4528-afb4-193a875bbc90.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+          "imageUrl": "https://content.production.cdn.art19.com/images/12/3a/44/77/123a4477-3418-4119-951c-b084ee2689e3/d6bfc71b40b8a31b1a40ad398459a9fd4a47318c44b966ac80500f3a65bd4ab5de6d54fca2419d82d67f3938d1dc9f536c95273ca91d9fa49316e15665700c22.jpeg",
+          "link": ""
+        },
         {
           "id": "art-ce2c9b163289",
           "showId": "breaking-beauty",
@@ -136488,18 +136500,6 @@
           "duration": 1561,
           "audioUrl": "https://pscrb.fm/rss/p/arttrk.com/p/DM22A/pdst.fm/e/www.claritaspod.com/measure/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/9175e671-5182-47b5-8520-4738ee1ae1a6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
           "imageUrl": "https://content.production.cdn.art19.com/images/d8/f8/af/23/d8f8af23-9a96-4795-92ac-98367b40dc89/05bb8393407e428c68adb88d674f38abde59fab517682c81f9b2324180ba1a2ace95c4d75653b1ad947f8695ca8e0a7d392372ad73ad95c389bda31dbf6c0c4c.jpeg",
-          "link": ""
-        },
-        {
-          "id": "art-9fba84eb6e3e",
-          "showId": "breaking-beauty",
-          "showName": "Breaking Beauty Podcast",
-          "title": "#DamnGood Foundations Guide! Why Armani, NARS & Estée Lauder Re-Formulated (and Our New Faves to Buy ASAP)",
-          "description": "It’s 2026 and everyone’s asking: why has my Holy Grail foundation been reformulated?! We’re explaining the reason behind the industry-wide shakeup this week. From a $16.99 drugstore dupe to a luxury splurge at $145 — we’re uncovering what’s #DamnGood now in the next-gen foundation landscape. What you’ll learn in this episode: Why major foundation brands — including Armani, Estée Lauder and NARS — have been forced to ",
-          "pubDate": "2026-04-22T07:00:00.000Z",
-          "duration": 3452,
-          "audioUrl": "https://pscrb.fm/rss/p/arttrk.com/p/DM22A/pdst.fm/e/www.claritaspod.com/measure/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/fc0380f7-241d-4ce4-9491-033188b128c0.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-          "imageUrl": "https://content.production.cdn.art19.com/images/a9/cb/d6/80/a9cbd680-57ae-401c-9181-a0e1e0070f13/b1002b8d1369790f38492e6ed423585015d1e58fbc7e187cee99e5656766bff540f9f3c4b75298bfd18b1c4c1d888375642ba92dcd6086b01334f6b4e9605911.jpeg",
           "link": ""
         }
       ]
@@ -137406,6 +137406,18 @@
       "description": "Beauty, wellness and entrepreneurship conversations about building a bigger life.",
       "episodes": [
         {
+          "id": "art-ebceb133de98",
+          "showId": "dream-bigger",
+          "showName": "The Dream Bigger Podcast",
+          "title": "Glow Up Series, Part 2: Framework for Goal Setting & Investing In Yourself",
+          "description": "On today’s episode, we’re continuing the annual Glow Up Series with Part 2: Framework for Goal Setting & Investing In Yourself. I’m breaking down how to turn your vision for your future self into actionable goals, from identifying your three biggest priorities to creating quarterly, monthly, and weekly steps to help you stay on track. We’re also getting into the importance of consistency, building routines, managing ",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 2178,
+          "audioUrl": "https://pscrb.fm/rss/p/claritaspod.com/measure/arttrk.com/p/DM22A/pdst.fm/e/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/cc5808a4-c926-495c-a27d-368ec18802b9.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+          "imageUrl": "https://content.production.cdn.art19.com/images/7d/a8/92/f4/7da892f4-e296-4e86-ba88-e71bb9425edc/5703c56bbea40c7ba2bf14eee76861d17ac879c3f64f7623c9745b866bf23d41455f49cdf1ff47cb80d154f9ba7a7c885d43cc458356c3eae7cb7c20a440bdcd.jpeg",
+          "link": ""
+        },
+        {
           "id": "art-31fc73a9b40d",
           "showId": "dream-bigger",
           "showName": "The Dream Bigger Podcast",
@@ -137822,18 +137834,6 @@
           "pubDate": "2026-05-08T07:00:00.000Z",
           "duration": 2476,
           "audioUrl": "https://pscrb.fm/rss/p/claritaspod.com/measure/arttrk.com/p/DM22A/pdst.fm/e/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/cdfe6347-60bf-4f9f-8091-87c9cc6ddfbf.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-          "imageUrl": "https://content.production.cdn.art19.com/images/7d/a8/92/f4/7da892f4-e296-4e86-ba88-e71bb9425edc/5703c56bbea40c7ba2bf14eee76861d17ac879c3f64f7623c9745b866bf23d41455f49cdf1ff47cb80d154f9ba7a7c885d43cc458356c3eae7cb7c20a440bdcd.jpeg",
-          "link": ""
-        },
-        {
-          "id": "art-363bbba980ae",
-          "showId": "dream-bigger",
-          "showName": "The Dream Bigger Podcast",
-          "title": "How to Stop Caring What People Think & Find Your Purpose with Mark Manson",
-          "description": "On today’s episode, I’m joined by Mark Manson, New York Time’s bestselling author and creator, to talk about how to stop caring what other people think and start building a life rooted in purpose. We dive into the psychology behind why we’re so preoccupied with others’ opinions, including the “spotlight effect,” and how that fear keeps so many people stuck. Mark shares why the goal isn’t to stop caring entirely, but ",
-          "pubDate": "2026-05-06T07:00:00.000Z",
-          "duration": 2662,
-          "audioUrl": "https://pscrb.fm/rss/p/claritaspod.com/measure/arttrk.com/p/DM22A/pdst.fm/e/mgln.ai/e/369/swap.fm/track/rMcaufTTUA0ts8Gfif7m/rss.art19.com/episodes/65ba91d1-731a-439e-b56e-09f6c1cf9e07.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
           "imageUrl": "https://content.production.cdn.art19.com/images/7d/a8/92/f4/7da892f4-e296-4e86-ba88-e71bb9425edc/5703c56bbea40c7ba2bf14eee76861d17ac879c3f64f7623c9745b866bf23d41455f49cdf1ff47cb80d154f9ba7a7c885d43cc458356c3eae7cb7c20a440bdcd.jpeg",
           "link": ""
         }
@@ -140521,6 +140521,18 @@
       "description": "Narrative history of America’s presidents, frontiers, crises and turning points.",
       "episodes": [
         {
+          "id": "art-ee20bdda3981",
+          "showId": "american-history-tellers",
+          "showName": "American History Tellers",
+          "title": "Amistad Rebellion | The Middle Passage | 1",
+          "description": "In 1839, years after the United States and other powers had outlawed the transatlantic slave trade, Spanish traders seized a group of Africans in present-day Sierra Leone and loaded them onto a slave ship bound for Cuba, to be sold in a Havana slave market. Later that summer, 53 of the captives would be loaded onto the schooner Amistad , where they would launch a desperate revolt for their freedom. See Privacy Policy",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 2293,
+          "audioUrl": "https://rss.art19.com/episodes/d18a1477-b9ae-4652-97e5-78de2c42dcab.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+          "imageUrl": "https://content.production.cdn.art19.com/images/29/03/75/0e/2903750e-0ed3-488b-9096-158e2d0e825c/5de55cbe200588843216d1c35f4119bf642157cc8b7585181b1367c29317d42fba9ca97b9745adac411a6bfa833bcc5331437b963b59d7e7ecc479f2a3f67ddc.jpeg",
+          "link": ""
+        },
+        {
           "id": "art-6ce0a4c23dd2",
           "showId": "american-history-tellers",
           "showName": "American History Tellers",
@@ -140937,18 +140949,6 @@
           "pubDate": "2026-04-29T07:00:00.000Z",
           "duration": 2291,
           "audioUrl": "https://rss.art19.com/episodes/5fd8a858-1923-4b89-898f-f92a09cc1ae4.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-          "imageUrl": "https://content.production.cdn.art19.com/images/29/03/75/0e/2903750e-0ed3-488b-9096-158e2d0e825c/5de55cbe200588843216d1c35f4119bf642157cc8b7585181b1367c29317d42fba9ca97b9745adac411a6bfa833bcc5331437b963b59d7e7ecc479f2a3f67ddc.jpeg",
-          "link": ""
-        },
-        {
-          "id": "art-7d1a20dae74a",
-          "showId": "american-history-tellers",
-          "showName": "American History Tellers",
-          "title": "The 1900 Galveston Hurricane | City of Doom | 3",
-          "description": "On September 9, 1900, the residents of Galveston, Texas woke up to find their island in ruins. Entire neighborhoods had vanished overnight. Telegraph, telephone, and electrical lines were destroyed, as were the four bridges connecting Galveston to the mainland. Bloodied men, women, and children stumbled through the streets. And thousands of corpses were strewn amongst the wreckage, victims of what remains America’s d",
-          "pubDate": "2026-04-22T07:02:00.000Z",
-          "duration": 2277,
-          "audioUrl": "https://rss.art19.com/episodes/9262fc41-07e2-4709-a858-4bb0ea07d375.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
           "imageUrl": "https://content.production.cdn.art19.com/images/29/03/75/0e/2903750e-0ed3-488b-9096-158e2d0e825c/5de55cbe200588843216d1c35f4119bf642157cc8b7585181b1367c29317d42fba9ca97b9745adac411a6bfa833bcc5331437b963b59d7e7ecc479f2a3f67ddc.jpeg",
           "link": ""
         }
@@ -171506,6 +171506,18 @@
       "description": "Jenna and Angela revisit The Office episode by episode with behind-the-scenes stories.",
       "episodes": [
         {
+          "id": "art-9d0dafd87fcf",
+          "showId": "office-ladies",
+          "showName": "Office Ladies",
+          "title": "An Office Ladies Tradition: The Star Wars Holiday Special",
+          "description": "It’s an Office Ladies Holiday tradition! This week on Office Ladies 6.0, Jenna and Angela are running back their breakdown of the infamous 1978 Star Wars Holiday Special! The ladies unpack the chaotic journey of Han Solo and Chewbacca attempting to reach Kashyyyk in time for Life Day, exploring why this legendary broadcast remains one of the stranger artifacts in galaxy far, far away lore. Along the way, Angela spotl",
+          "pubDate": "2026-12-23T08:01:00.000Z",
+          "duration": 4972,
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/serve.castfire.com/audio/8283141/8283141_2026-04-18-054541.192.mp3?rssID=6271",
+          "imageUrl": "https://images.castfire.com/image/661/0/0/0/0-8382793.jpg",
+          "link": "https://rss.amperwave.net/v2/feed/audacynetwork/55563a5a-89c6-11f0-aa08-fff2e9d165ac"
+        },
+        {
           "id": "art-d7d7afea147d",
           "showId": "office-ladies",
           "showName": "Office Ladies",
@@ -171924,18 +171936,6 @@
           "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/serve.castfire.com/audio/8283218/8283218_2026-04-18-052618.192.mp3?rssID=6271",
           "imageUrl": "https://images.castfire.com/image/661/8046/36598/8283218/8283218_2026-04-18-052618-8515190.jpg",
           "link": "https://rss.amperwave.net/v2/feed/audacynetwork/50d95192-89c6-11f0-aa08-1bba1d93174d"
-        },
-        {
-          "id": "art-8559ef71a127",
-          "showId": "office-ladies",
-          "showName": "Office Ladies",
-          "title": "Christine Taylor",
-          "description": "This week on Office Ladies 6.0, Jenna and Angela are joined by the incredible actress and podcaster Christine Taylor! The ladies kick things off with a nostalgic chit-chat question about childhood lunchboxes, before diving into Christine's '90s-inspired podcast, Hey Dude…The 90s Called! (which unlocks a core memory for Matt). They chat about her iconic role as Marcia Brady, her early audition days, and her deep love ",
-          "pubDate": "2026-09-02T04:01:00.000Z",
-          "duration": 3162,
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/serve.castfire.com/audio/8283198/8283198_2026-04-18-051638.192.mp3?rssID=6271",
-          "imageUrl": "https://images.castfire.com/image/661/8046/36598/8283198/8283198_2026-04-18-051638-8515047.jpg",
-          "link": "https://rss.amperwave.net/v2/feed/audacynetwork/51f76e42-89c6-11f0-aa08-3376fff1e551"
         }
       ]
     },
@@ -183560,6 +183560,18 @@
       "description": "Surgical education, operative technique and career guidance for trainees and practising surgeons.",
       "episodes": [
         {
+          "id": "art-8cc3a21ef58a",
+          "showId": "behind-the-knife",
+          "showName": "Behind The Knife: The Surgery Podcast",
+          "title": "Behind the Knife ABSITE 2027 - Vascular - Part 1",
+          "description": "Behind the Knife ABSITE 2027 – DOMINATE the ABSITE with our high-yield episodes. Check out the NEW 4th edition of our ABSITE Podcast Companion Book which is completely up-to-date with more high quality images, charts, and mnemonics! Available on Amazon: https://www.amazon.com/dp/B0HS3568JS ABSITE Question Bank : Built to help you master general surgery, it features over 750 rigorous, board-style questions designed to",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 2870,
+          "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8996059.mp3?modified=1797611258&sid=5046960&source=rss",
+          "imageUrl": "https://audioboom.com/i/39463562.jpg",
+          "link": "https://audioboom.com/posts/8996059"
+        },
+        {
           "id": "art-c43ec3b3bf47",
           "showId": "behind-the-knife",
           "showName": "Behind The Knife: The Surgery Podcast",
@@ -183978,18 +183990,6 @@
           "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8961199.mp3?modified=1791299507&sid=5046960&source=rss",
           "imageUrl": "https://audioboom.com/i/39463562.jpg",
           "link": "https://audioboom.com/posts/8961199"
-        },
-        {
-          "id": "art-295839450633",
-          "showId": "behind-the-knife",
-          "showName": "Behind The Knife: The Surgery Podcast",
-          "title": "Journal Review in Vascular Surgery: Vascular Extremity Trauma",
-          "description": "It’s 2 a.m. and a patient with a GSW to the thigh is rolling into the trauma bay. He’s hypotensive, tachycardic, and has a tourniquet in place. Do you get a CTA or go straight to the OR? What do you do with the tourniquet? Join us as we work through this and two other cases of extremity vascular trauma and break down the literature to answer these questions and discuss how we should approach these challenging injurie",
-          "pubDate": "2026-10-12T07:00:00.000Z",
-          "duration": 2853,
-          "audioUrl": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8961191.mp3?modified=1791299123&sid=5046960&source=rss",
-          "imageUrl": "https://audioboom.com/i/39463562.jpg",
-          "link": "https://audioboom.com/posts/8961191"
         }
       ]
     },
@@ -197307,6 +197307,18 @@
       "description": "College basketball betting podcast — lines, picks and value.",
       "episodes": [
         {
+          "id": "art-ccbcff028cfc",
+          "showId": "bet-coast-to-coast-hoops",
+          "showName": "Coast to Coast Hoops",
+          "title": "12/23/26-Coast To Coast Hoops",
+          "description": "Today on Coast To Coast Hoops Greg recaps Tuesday's results, talks to Tristan Freeman of Busting Brackets about Illinois’ dominance, the ACC landscape, & the great 2nd & 3rd tier of teams in the sport, & Greg picks & analyzes EVERY Wednesday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit?usp=sharing This ",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 3948,
+          "audioUrl": "https://traffic.megaphone.fm/BRCM8875472703.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/c3cdc03e-fea0-11f1-8f1b-9fae05323e95"
+        },
+        {
           "id": "art-59e94efcfb51",
           "showId": "bet-coast-to-coast-hoops",
           "showName": "Coast to Coast Hoops",
@@ -197725,18 +197737,6 @@
           "audioUrl": "https://traffic.megaphone.fm/BRCM4948107960.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/245559c2-e320-11f1-b84c-5b3bdde9ad3d"
-        },
-        {
-          "id": "art-ff3864f1bd77",
-          "showId": "bet-coast-to-coast-hoops",
-          "showName": "Coast to Coast Hoops",
-          "title": "11/17/26-Coast To Coast Hoops",
-          "description": "Today on Coast To Coast Hoops Greg recaps Monday’s results, talks to Robbie LaStella of Bracketeer.org about his early season takeaways, American Conference landscape, & Tuesday’s big games, & Greg picks & analyzes EVERY Tuesday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit?usp=sharing This podcast is no",
-          "pubDate": "2026-11-17T08:00:00.000Z",
-          "duration": 9253,
-          "audioUrl": "https://traffic.megaphone.fm/BRCM2402822539.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/6f6cedb8-e257-11f1-ac35-cbdb296bfd46"
         }
       ]
     },
@@ -197752,6 +197752,18 @@
       "site": "https://vsin.com/podcasts/best-bets/",
       "description": "VSiN’s Best Bets — daily sports betting show across the major leagues.",
       "episodes": [
+        {
+          "id": "art-caf73f290a90",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "Cashing Out | December 22, 2026 | Hour 3",
+          "description": "In this hour of Cashing Out, Dustin Swedelson discusses the trending topics in the VSiN community with 'Night Bites'. Also, joining the show is Michael Fiddle, Yahoo! Sports, to analyze the best bets in the NBA. Betr: Betr Rips — get the thrill of opening a pack of real, physical trading cards right on your phone: pick a pack, see the potential value, rip it in seconds, then ship the card to your door or sell it back",
+          "pubDate": "2026-12-23T07:05:40.000Z",
+          "duration": 2683,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/e5d8217d-d9de-406f-8407-3386cb3313af/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=e5d8217d-d9de-406f-8407-3386cb3313af&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
         {
           "id": "art-fceb66e8b50a",
           "showId": "bet-vsin-best-bets",
@@ -198169,18 +198181,6 @@
           "pubDate": "2026-12-21T06:02:16.000Z",
           "duration": 2674,
           "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/0d6a6552-be23-4f32-9f51-26a2a0348492/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=0d6a6552-be23-4f32-9f51-26a2a0348492&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-23da042c8759",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "Cashing Out | December 20, 2026 | Hour 2",
-          "description": "In this hour of Cashing Out, Dustin Swedelson recaps the NFL matchups from earlier today and discusses some NFL futures bets. Circa: How about a Vegas getaway on Derek Stevens? VSiN and Circa have teamed up for a special holiday offer: become a new VSiN Pro annual subscriber with promo code CIRCA and get a FREE two-night stay at Circa Resort & Casino in downtown Las Vegas. $240 gets you a full year of VSiN Pro — just",
-          "pubDate": "2026-12-21T05:40:35.000Z",
-          "duration": 2694,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/30771220-b49a-4254-89e3-4ff344507c0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=30771220-b49a-4254-89e3-4ff344507c0e&feed=iXBZFZCf",
           "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
           "link": "https://www.vsin.com/about/podcasts-welcome/"
         }
@@ -201721,7 +201721,440 @@
       "feedUrl": "https://api.substack.com/feed/podcast/1005334.rss",
       "site": "https://www.polymathicbeing.com",
       "description": "Counterintuitive essays and conversations across disciplines, including the Polymaths Unite episode on curiosity, versatility and breaking down silos.",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "art-b55ddacfffb2",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Jingle Jangle Fallacy",
+          "description": "Today’s topic introduces an interesting and challenging linguistic trap most of us are unaware of. In the end, it’s about appreciating the Jingle Jangle Fallacy and the value of intentionally examining words and their meanings to better understand the world around us. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-12-20T08:01:50.000Z",
+          "duration": 514,
+          "audioUrl": "https://api.substack.com/feed/podcast/211246982/5624333d158c82293e1b0ed1569000f0.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211246982/2442de81fc6b27db93f05142c77448af.jpg",
+          "link": "https://www.polymathicbeing.com/p/jingle-jangle-fallacy"
+        },
+        {
+          "id": "art-e1359fe41028",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Being Teachable",
+          "description": "Today's topic is another Mixed Mental Art , and explores a nuance in grappling with complex ideas in the octagon of life: how to learn from the most difficult teachers, circumstances, and even critique. It’s an art of being open to all available insights, including those you’d most like to ignore while constantly challenging what you know. \"Be Teachable. You don’t know everything, and you're not always right\" Get ful",
+          "pubDate": "2026-12-13T08:01:48.000Z",
+          "duration": 794,
+          "audioUrl": "https://api.substack.com/feed/podcast/166521618/858c1049e2854994b234320b6c2cfb50.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/166521618/c63ac85821243fc1f592fa24854e010e.jpg",
+          "link": "https://www.polymathicbeing.com/p/being-teachable"
+        },
+        {
+          "id": "art-d2aae82ebe2c",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "A Simple Leadership Test",
+          "description": "Today’s topic builds off of a recent LinkedIn post where I shared a study about Leaders’s aversion to remote work and how that links to narcissism. The post generated a lot of support, but there’s more to the story than simple ego. Managing remote teams provides a great litmus test for measuring overall leadership capability. It measures whether a leader is binary and authoritarian or nuanced and collaborative. The l",
+          "pubDate": "2026-12-06T08:02:01.000Z",
+          "duration": 738,
+          "audioUrl": "https://api.substack.com/feed/podcast/227555778/668f6cb6ba43c4cba22059fa503cc7b2.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/227555778/d622c6dc5f6114dcabbc4322c8a22be9.jpg",
+          "link": "https://www.polymathicbeing.com/p/a-simple-leadership-test"
+        },
+        {
+          "id": "art-eb8dcdd017cd",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Even Cultures Have Personality",
+          "description": "Today’s topic expands on our previous explorations into personality and uncovers that even cultures have different styles of engagement which, if we aren’t careful in understanding, can result in the perception that an individual may have a pathology, not a cultural personality. Let’s discover how to reclaim appreciation of personality. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-29T08:02:56.000Z",
+          "duration": 919,
+          "audioUrl": "https://api.substack.com/feed/podcast/192988121/75bcdba0a81b2e734afb240a757f1550.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192988121/5d7a9d0c099a3fe6f715386bcb6dbc8e.jpg",
+          "link": "https://www.polymathicbeing.com/p/even-cultures-have-personality"
+        },
+        {
+          "id": "art-bab267a8bf2e",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Pearls Before Swine",
+          "description": "Today’s topic is Mixed Mental Art , which addresses a classic maxim and shows how important it can be to our sanity in a world that demands affiliation and compliance. We’ll explore the nature of arguments and when it’s no longer prudent to continue. We’ll also learn that, while you might not cast your pearls today, you can help others refine their iron for tomorrow. Get full access to Polymathic Being at www.polymat",
+          "pubDate": "2026-11-22T08:01:45.000Z",
+          "duration": 666,
+          "audioUrl": "https://api.substack.com/feed/podcast/224074578/406cf1871ac497b608f7e805675c2855.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/224074578/76ffad6b414c8181c0b4f57149ff5b25.jpg",
+          "link": "https://www.polymathicbeing.com/p/pearls-before-swine"
+        },
+        {
+          "id": "art-80ab4ca135f6",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Just Do the Things",
+          "description": "Today’s topic examines the secrets Army Rangers use to succeed. It’s an insight that offers a slightly different view on discipline and shows how many benefits in work and life are right at your fingertips. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-15T08:02:30.000Z",
+          "duration": 707,
+          "audioUrl": "https://api.substack.com/feed/podcast/223422395/74dcd3df5605a2c34476018da5be1c73.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/223422395/018d299402268c3efd27faf42f43771d.jpg",
+          "link": "https://www.polymathicbeing.com/p/just-do-the-things"
+        },
+        {
+          "id": "art-f2730e57bf28",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Psychotherapy Lies",
+          "description": "Today’s topic shows how psychotherapy language is so powerful it can even uncover “trauma” in AI large language models. It’s a fascinating case that highlights the risks of therapy done wrong while also showing the value of therapy when done right. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-11-08T08:01:16.000Z",
+          "duration": 1038,
+          "audioUrl": "https://api.substack.com/feed/podcast/214736953/bc7c6df1c49e39f2fd3f9ca97654cbea.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214736953/e2accbf0cadfca5ba81221fe92d48ff5.jpg",
+          "link": "https://www.polymathicbeing.com/p/psychotherapy-lies"
+        },
+        {
+          "id": "art-6403146e49ee",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Devouring Mothers",
+          "description": "Today’s topic pairs with a previous essay, Damn the Patriarchy, and continues the exploration of the male and female structures that have been developed over the millennia to guide human social systems. It’s a deep look at history, archetypes, and societies to help uncover the good, the bad, and the ugly of who we are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-31T08:01:08.000Z",
+          "duration": 1295,
+          "audioUrl": "https://api.substack.com/feed/podcast/188949845/daf3ab109ef5caa0be6cdb453bd3f879.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188949845/eebafbd03a0dbd9cc39e42c11db38715.jpg",
+          "link": "https://www.polymathicbeing.com/p/devouring-mothers"
+        },
+        {
+          "id": "art-4c5b1a34b889",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Water Off a Duck’s Back",
+          "description": "Today’s topic is a reminder that we have a lot more control over our lives than many actually manage to apply. We’ll look at how much of our chaos is based on the demand that we react to everything, and how avoiding that unlocks calmness, clarity, insight, and peace as you handle chaos like water off a duck’s back. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-25T08:02:30.000Z",
+          "duration": 672,
+          "audioUrl": "https://api.substack.com/feed/podcast/218025316/487d95ec70ebe2ab89f84df0f8291e17.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/218025316/ac04cad9c063dea2c47b41271833b29e.jpg",
+          "link": "https://www.polymathicbeing.com/p/water-off-a-ducks-back"
+        },
+        {
+          "id": "art-097e47d8b841",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "B******t Jobs",
+          "description": "Today’s topic dives into the idea of b******t jobs, the misunderstandings of why they exist, and how misaligned incentives reward them. Once we untangle the foundational economics, we’ll explore how to eliminate the b******t to achieve meaning and satisfaction in your job. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-18T08:02:05.000Z",
+          "duration": 1134,
+          "audioUrl": "https://api.substack.com/feed/podcast/214049767/66fcfc409671b32bf11bf12ab2f2c41d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/214049767/b7fc6bdcb1346393cbb4792b4a5fd55d.jpg",
+          "link": "https://www.polymathicbeing.com/p/bullshit-jobs"
+        },
+        {
+          "id": "art-ddc3e6e31de4",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Mansplaining vs. Shelaborating",
+          "description": "Today’s topic risks the accusation of mansplaining to explain the nuance behind how humanity has evolved both mansplaining and shelaborating to communicate important information for our survival. By understanding the value and the difference, we can learn how to interact and communicate better. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-11T14:10:45.000Z",
+          "duration": 648,
+          "audioUrl": "https://api.substack.com/feed/podcast/213739591/45848f32a7501dfc7e3b82567bd19a40.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/213739591/141b428898559b1d1ff3886e594c11d3.jpg",
+          "link": "https://www.polymathicbeing.com/p/mansplaining-vs-shelaborating"
+        },
+        {
+          "id": "art-a8c2983cc4b6",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "From Front Porch Neighbors to Backyard Strangers",
+          "description": "Today’s topic explores the consequences of how our social lives transitioned from the front porch to the backyard and what that’s done to our sense of community. We’ll also look at some simple steps you can take to reconnect with those around you! Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-10-04T08:02:04.000Z",
+          "duration": 386,
+          "audioUrl": "https://api.substack.com/feed/podcast/211880416/884c71c19858c7122249aff208e76af2.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211880416/45fdc24b1b344b980107a682e57a13f5.jpg",
+          "link": "https://www.polymathicbeing.com/p/from-front-porch-neighbors-to-backyard"
+        },
+        {
+          "id": "art-d971bc7b15aa",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "How to Die Like a Boss",
+          "description": "Today's topic stares death in the eye in order to help identify what really matters regarding your legacy, your impact on life, and your ability to let it go for what comes after. Today, we’re going to learn how to die like a boss. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-27T08:01:49.000Z",
+          "duration": 840,
+          "audioUrl": "https://api.substack.com/feed/podcast/156786243/31baf9068b39d5f2b5eeec2b7b71ce86.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/156786243/6bb744ef17032f46c2bcc645f3ad0dd5.jpg",
+          "link": "https://www.polymathicbeing.com/p/how-to-die-like-a-boss"
+        },
+        {
+          "id": "art-84b9694ff0fc",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Problem with Polymaths",
+          "description": "Today’s topic directly addresses a critique of those who claim polymathy as their focus. We’ll explore how to balance the ego of titles, the hubris of credentials, and uncover the truth of polymathy and its value in solving wicked problems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-20T08:01:39.000Z",
+          "duration": 676,
+          "audioUrl": "https://api.substack.com/feed/podcast/211887958/e3c698df4f44f2887bac74fb687198f3.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/211887958/c03af505472b158a704c0e8dca843e75.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-problem-with-polymaths"
+        },
+        {
+          "id": "art-da02334dc7b4",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Chit-Chat",
+          "description": "Today’s topic works through a great deal of angst surrounding small talk that too many of us dismiss as shallow or irrelevant. However, the research tells a different story of how it unlocks our superpower of social learning and rewards us with feelings of belonging, involvement, and camaraderie. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-13T08:01:43.000Z",
+          "duration": 552,
+          "audioUrl": "https://api.substack.com/feed/podcast/209810097/7c31a1c03158a8c8ce75b06493e0b0e6.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/209810097/6104b23ae1f906e265d338692c55ce6f.jpg",
+          "link": "https://www.polymathicbeing.com/p/chit-chat"
+        },
+        {
+          "id": "art-b332e3a64b89",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Bunnies and the Bears",
+          "description": "Today’s topic investigates two views of the world that exist across societies. It’s a simplified view with significant consequences for understanding different perspectives. It’s critical to personal relationships as well as how we can view larger social systems. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-09-06T08:01:31.000Z",
+          "duration": 546,
+          "audioUrl": "https://api.substack.com/feed/podcast/191526230/f5fd6121fbe7ee6d6ffbe51234239a11.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/191526230/46443b61638c871c34b2a961e85002a7.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-bunnies-and-the-bears"
+        },
+        {
+          "id": "art-114b26557f60",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "How to be Right",
+          "description": "Today’s topic explores an old axiom of mine and how that ties into the core philosophy of Polymathic Being. The goal is to improve our ways of thinking, open ourselves to new information, and to truly learn how to be right in our search for truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-30T08:01:37.000Z",
+          "duration": 679,
+          "audioUrl": "https://api.substack.com/feed/podcast/206701253/59d34b601e3840cc0bf3820530c47355.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206701253/c4851bde9a801438f3d8c8467f8959e5.jpg",
+          "link": "https://www.polymathicbeing.com/p/how-to-be-right"
+        },
+        {
+          "id": "art-030d289c4c5b",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Rediscovering Awe",
+          "description": "Today’s topic is a quick reminder to slow down and appreciate the complexity of the world around you. It’s a great antidote to misery and doesn’t require anything special. We’ll introduce a simple technique that can help you find awe in almost anything. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-23T08:02:07.000Z",
+          "duration": 409,
+          "audioUrl": "https://api.substack.com/feed/podcast/200921698/e856902dd2facd45c5cc56008d140fce.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200921698/5b0b84d582bb71e22b91250be9c49f07.jpg",
+          "link": "https://www.polymathicbeing.com/p/rediscovering-awe"
+        },
+        {
+          "id": "art-83d283bda891",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Masking as Neurodivergent",
+          "description": "Today’s topic attempts to unmask true anti-social behaviors from the protective cover of neurodivergence. We’ll explore the current state of the neurodivergent world, identify key patterns to pay attention to, and in doing so, I truly believe that once we pull off that mask, we can create healthy, inclusive cultures. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-16T08:01:50.000Z",
+          "duration": 1299,
+          "audioUrl": "https://api.substack.com/feed/podcast/204272926/d6697a04d0b67bd59dd267dd53adeee7.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/204272926/99d9f4909d943af9eeebc69de1744218.jpg",
+          "link": "https://www.polymathicbeing.com/p/masking-as-nuerodivergent"
+        },
+        {
+          "id": "art-32ad172ec194",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Catastrophe of Smokey Bear",
+          "description": "Today's topic ignites the conversation about human hubris and its ecological impact when we view ourselves as masters of nature, or set apart from the consequences. It looks at the recent focus on wildfires and how they’re largely of our own creation, though, not through the reasons that are often provided. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-09T08:00:28.000Z",
+          "duration": 653,
+          "audioUrl": "https://api.substack.com/feed/podcast/155961963/7279d9439249887b6484a4a40b0e6245.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/155961963/48d8474ab6c21d6fe63531147171a0ad.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-catastrophe-of-smoky-the-bear"
+        },
+        {
+          "id": "art-44c4fc8483e7",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Noble Savage",
+          "description": "Today’s topic explores the mythos of tribal cultures worldwide. When we dig just below the surface, we find the same humans, the same issues, and the same struggles, whether in the Amazon jungles, among American tribes, or in the cities of the world. We’ll also discover how to reconnect with the land to ensure thriving. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-08-02T08:00:55.000Z",
+          "duration": 904,
+          "audioUrl": "https://api.substack.com/feed/podcast/202459162/e2ae2fe3721a8650c32bdf8e1b801c92.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/202459162/39013506b45e261692d4412536fb4421.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-noble-savage"
+        },
+        {
+          "id": "art-103790cf0fbc",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Hack Your Brain! A dynamic exploration into Counterintelligence and Mixed Mental Arts",
+          "description": "Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-29T17:41:24.000Z",
+          "duration": 4404,
+          "audioUrl": "https://api.substack.com/feed/podcast/208857381/0ef661e74de60a6dbc248b93550bdaf9.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/208857381/e53c1ee31b13c3c2018dcf5046d802b5.jpg",
+          "link": "https://www.polymathicbeing.com/p/hack-your-brain-a-dynamic-exploration"
+        },
+        {
+          "id": "art-659e775eb834",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Damn the Patriarchy",
+          "description": "Today’s topic investigates the nuance between the Patriarchy and the Matriarchy and how our common misunderstandings of what they really are deny us an understanding of what it truly means to be human. Let’s strip back the false binaries and fictions to find out how nature optimized us for both. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-26T08:01:20.000Z",
+          "duration": 1053,
+          "audioUrl": "https://api.substack.com/feed/podcast/201486135/fa580c30730c2eec582c6a1dd524fd3d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/201486135/fc7faaa4d55a35b231e653df640d06d3.jpg",
+          "link": "https://www.polymathicbeing.com/p/damn-the-patriarchy"
+        },
+        {
+          "id": "art-173447d323d9",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Earning Life",
+          "description": "Today’s topic addresses a common misunderstanding that our survival in a hostile natural world has become systematized through complex transactional mediums which are misinterpreted as requiring humans to pay to live. We’ll step back from the moral language and dive into evolutionary biology to see the truth. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-19T08:01:10.000Z",
+          "duration": 594,
+          "audioUrl": "https://api.substack.com/feed/podcast/206055175/c03f58b91317cbdde3de969f9018eaa6.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/206055175/08c8ed99857cd8fd61ae537ef6e880ff.jpg",
+          "link": "https://www.polymathicbeing.com/p/earning-life"
+        },
+        {
+          "id": "art-f1d774afa107",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Laugh at Yourself",
+          "description": "Today’s topic adds to our toolkit of Mixed Mental Arts and provides another way to embrace humility, which we first explored in Embracing our White Belts . This powerful art can be applied to politics, our life circumstances, and to our own behaviors to uncover the absurd things we do, and then laugh them away. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-12T08:02:18.000Z",
+          "duration": 710,
+          "audioUrl": "https://api.substack.com/feed/podcast/188314704/2f90921b53c5bd297f14056c62d2b02d.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/188314704/b544bd66ef711796b4a4b34a77d6f11c.jpg",
+          "link": "https://www.polymathicbeing.com/p/laugh-at-yourself"
+        },
+        {
+          "id": "art-ce8343b59233",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "A Defense of Populism",
+          "description": "Today’s topic strives to untangle and understand what is actually meant when we use populism as a pejorative. As with much of politics, we find that its use reflects a fundamental misunderstanding of a critically important concept, and that the solution is far easier to achieve individually than we’re told. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-07-05T08:01:58.000Z",
+          "duration": 735,
+          "audioUrl": "https://api.substack.com/feed/podcast/184383367/e144902bb61c5b363e25e2d29e695c8c.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/184383367/641f84a849223edc05aa9e4228c51b18.jpg",
+          "link": "https://www.polymathicbeing.com/p/a-defense-of-populism"
+        },
+        {
+          "id": "art-9fed9a217d26",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Original Porn",
+          "description": "Today’s topic wrangles with a contradiction between male and female consumption of erotic content. Men tend to prefer visual, and women tend to prefer verbal. This, in itself, isn’t the contradiction; that occurs when we have such different perspectives on the acceptability of those media as well as the twists and turns of female sexuality we aren’t supposed to discuss in polite company. Let’s go deeper! Get full acc",
+          "pubDate": "2026-06-28T12:02:45.000Z",
+          "duration": 996,
+          "audioUrl": "https://api.substack.com/feed/podcast/197283999/d55202f873f8f8bc8ad30c601f60e95c.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/197283999/497271a86db93ff0a24943b5a346bb00.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-original-porn"
+        },
+        {
+          "id": "art-a196f96d684a",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Don't Lose Your Voice",
+          "description": "Today’s topic addresses the challenges of an uncritical use of AI in writing. On the one hand, AI represents a transformative tool that can help unlock creativity, improve research, sharpen arguments, and challenge bias. On the other hand, it can lull the author into a sense of agreement, feeding their ego, and drowning their voice in the banality of the average. Let’s dig into the consequences and the solution. Get ",
+          "pubDate": "2026-06-21T11:02:49.000Z",
+          "duration": 991,
+          "audioUrl": "https://api.substack.com/feed/podcast/200481113/9f66694e392e0604b0cdf79b4141df34.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/200481113/f2317b1dad5a655bef527b2ec99b42c5.jpg",
+          "link": "https://www.polymathicbeing.com/p/dont-lose-your-voice"
+        },
+        {
+          "id": "art-e83b4198d2c3",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Unsettling Science",
+          "description": "Today’s Topic is Part 11 in our Keys to Innovation series and tackles the idea of “Settled Science,” showing just how myopic and resistant to new information that idea really is. Worse, it lacks creativity and locks out innovation when consensus can no longer be challenged, preventing us from learning, unlearning, and relearning. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-06-14T08:01:09.000Z",
+          "duration": 699,
+          "audioUrl": "https://api.substack.com/feed/podcast/198284827/7d70e5a0c2f3bdb5727525e2b10470ba.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/198284827/0afa83cb0b259f21b5be71fabf09388f.jpg",
+          "link": "https://www.polymathicbeing.com/p/unsettling-science"
+        },
+        {
+          "id": "art-13863a39d93f",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Two Rules of Life",
+          "description": "Today’s topic forces us to face two rules that govern our lives. The first is evolutionary biology, and the second is soul maturation. We’ll see how ignoring these two rules creates chaos in society and how understanding, appreciating, and embracing them creates fulfillment. A quick caveat before we get going: This topic is going to make many people uncomfortable, and my intent isn’t to offend. I’m trying, without mo",
+          "pubDate": "2026-06-07T08:01:00.000Z",
+          "duration": 1808,
+          "audioUrl": "https://api.substack.com/feed/podcast/196486718/d914b5cb1845f53d2509948da91470f4.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/196486718/0bef03d80ead69bc68d1485ef77c7bd8.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-two-rules-of-life"
+        },
+        {
+          "id": "art-f90ffabf7124",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Functional Fittness",
+          "description": "Today’s topic introduces two amazing writers on Substack who are helping improve the health and resilience of… anyone. The focus is on Functional Fitness, which simply means being able to do what you want, when you want, without significant limitations, no matter your age, condition, or experience. You’ll discover that, when you embrace the challenge, how much potential you’ve left on the table. Get full access to Po",
+          "pubDate": "2026-05-31T08:02:22.000Z",
+          "duration": 779,
+          "audioUrl": "https://api.substack.com/feed/podcast/189898491/5e83ca54964d0251ce0bccb97c280554.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/189898491/8b11c7eac957ea3f9bf3723ad81b3c26.jpg",
+          "link": "https://www.polymathicbeing.com/p/functional-fittness"
+        },
+        {
+          "id": "art-84b59dd3b9bd",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Embracing PolyPaths",
+          "description": "Today’s topic builds on a new concept that resonated with me: the idea of a PolyPath as opposed to a Polymath. It’s the same thing from a different framing that I’ll exemplify as we explore the multiple paths my career has taken. It’s been both an asset and a liability, but understanding what it means can also help take the fear away from others who would like to try something new. This one is extra special as it’s m",
+          "pubDate": "2026-05-24T08:02:06.000Z",
+          "duration": 644,
+          "audioUrl": "https://api.substack.com/feed/podcast/193255367/2e20fc3f405b88e11db652d06529210b.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/193255367/eb00c3e2552e5f40aabba630d50431a1.jpg",
+          "link": "https://www.polymathicbeing.com/p/embracing-polypaths"
+        },
+        {
+          "id": "art-cfd6e484dc05",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "\"I Am\"",
+          "description": "Today’s topic is another collaboration with my cousin and co-conspirator Jared Bruder . It explores the idea of embodying Christian ideals and the challenge to be Christ-like. We also explore how this same pattern exists across multiple religions and philosophies, and how it is the most rewarding place to be. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-05-17T08:01:38.000Z",
+          "duration": 1468,
+          "audioUrl": "https://api.substack.com/feed/podcast/183685427/28e8e8625031988dc0b23ceb9c5547df.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/183685427/7cadf2b2fe427a79ff762ea71350417a.jpg",
+          "link": "https://www.polymathicbeing.com/p/i-am"
+        },
+        {
+          "id": "art-a773048a0379",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "Maiden, Mother, and Crone",
+          "description": "Today’s topic looks at the importance of the unique phases of human femininity that differentiate us from much of the natural world. We’ll explore the power behind each of the three phases as well as the shadow archetypes that emerge when we don’t properly mature through those phases. At the end, you’ll get a preview of my third novel, Rebirth, where these ideas are fused together. Music credit to @meditativemind htt",
+          "pubDate": "2026-05-10T08:01:58.000Z",
+          "duration": 1042,
+          "audioUrl": "https://api.substack.com/feed/podcast/180275740/c6a398fa8065e767b2a3a8064c77c076.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/180275740/54a92e03caeac24e8e79d0443f6502b1.jpg",
+          "link": "https://www.polymathicbeing.com/p/maiden-mother-and-crone"
+        },
+        {
+          "id": "art-075ae5f613bb",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "True Neurodivergence",
+          "description": "Today’s topic introduces a new systems thinker as we collaborate to tease apart the drivers of the nerodivergent craze. In doing so, we’ll discover just how broad neurotypical really is, how that unlocks appreciation of diversity, and how the truly neurodivergent aren’t who we, or they, think they are. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-05-03T08:01:28.000Z",
+          "duration": 985,
+          "audioUrl": "https://api.substack.com/feed/podcast/192868565/e91becdf84885e90c4ff8852b62d1a3e.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/192868565/70701ebeb0d1e0a816bb09a4c504a549.jpg",
+          "link": "https://www.polymathicbeing.com/p/true-neurodivergence"
+        },
+        {
+          "id": "art-26bef7d1195b",
+          "showId": "polymaths-unite",
+          "showName": "Polymaths Unite — Polymathic Being",
+          "title": "The Science of Good Enough",
+          "description": "Today’s topic is Part Ten in the Keys to Innovation series, continuing to explore how to unlock your capability both personally and professionally. The Science of Good Enough helps to put aside the fear of imperfection, bracket the outcome against continuous maturation, and reduce the overall effort of success. Get full access to Polymathic Being at www.polymathicbeing.com/subscribe",
+          "pubDate": "2026-04-26T08:02:56.000Z",
+          "duration": 463,
+          "audioUrl": "https://api.substack.com/feed/podcast/194930840/a0ffd4ee6d3c5136efcb6f3f892166e0.mp3",
+          "imageUrl": "https://substackcdn.com/feed/podcast/1005334/post/194930840/60440f6ad93a5586009efc72c4e0d9e9.jpg",
+          "link": "https://www.polymathicbeing.com/p/the-science-of-good-enough"
+        }
+      ]
     },
     {
       "id": "kitchen-think",
@@ -217715,6 +218148,18 @@
       "description": "Oral history interviews with older Singaporeans about kampongs, trades, schools and everyday life.",
       "episodes": [
         {
+          "id": "art-f33a85eb4071",
+          "showId": "chronicles-old-singapore",
+          "showName": "Chronicles of Old Singapore",
+          "title": "Frederick Puah – British Hainan: New Chapter at Seng Poh Road Part 2",
+          "description": "Welcome to Chronicles of Old Singapore. Frederick Puah had a previous life before setting up British Hainan. After finishing at the Rollei-Government Training Centre, he worked for Japanese manufacturer Morimoto, maker of industrial sewing machines, and trained in Osaka. It was not a fully separate life though, for he has applied the lessons he learned from the Japanese to running his restaurant and managing the empl",
+          "pubDate": "2026-12-23T02:11:41.000Z",
+          "duration": 1605,
+          "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/132034023/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fc09e6733-a774-42ea-94fb-2ff73bb4ab61.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1797991891018-3c86e885b8b65.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Frederick-Puah--British-Hainan-New-Chapter-at-Seng-Poh-Road-Part-2--Chronicles-of-Old-Singapore-e3urs17"
+        },
+        {
           "id": "art-61688ed1a5e2",
           "showId": "chronicles-old-singapore",
           "showName": "Chronicles of Old Singapore",
@@ -218133,18 +218578,6 @@
           "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/124416997/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-19%2F771ac763-bf83-88ee-4a35-ff9d53f31e31.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1787106099587-b83f9ecd5daba.jpg",
           "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Matthew-Lui--SJI-Boy-to-Harbour-Pilot-Part-2--Chronicles-of-Old-Singapore-e3njdh5"
-        },
-        {
-          "id": "art-8e7998a4acc1",
-          "showId": "chronicles-old-singapore",
-          "showName": "Chronicles of Old Singapore",
-          "title": "Jeffrey Eng – Teochew Qiaopi of Singapore & China Part 1",
-          "description": "Welcome to Chronicles of Old Singapore. The qiaopi (remittance letters) came to light in the Teochew hit film Dear You. Local Teochew Jeffrey Eng shows us his large collection, except these were in finger-sized envelopes. Jeff talks about the messages and remittances that linked three generations of the Engs with their home village in Chaozhou. The letters capture major changes in the histories of Singapore and China",
-          "pubDate": "2026-08-16T03:45:38.000Z",
-          "duration": 2882,
-          "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/124277236/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-16%2F366f9da2-0de6-289a-04e5-a0609cb79cbc.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1786851929501-2dff6f960579.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Jeffrey-Eng--Teochew-Qiaopi-of-Singapore--China-Part-1--Chronicles-of-Old-Singapore-e3nf51k"
         }
       ]
     },
@@ -227234,6 +227667,18 @@
       "description": "Curious, funny and deeply human conversations with scientists about volcanoes, trees, brains, insects and everything in between.",
       "episodes": [
         {
+          "id": "art-26bf7eb5bb5f",
+          "showId": "ologies-with-alie-ward",
+          "showName": "Ologies with Alie Ward",
+          "title": "Exoplanetology (DISTANT WORLDS) with Cassandra Hall",
+          "description": "Glimmers in the dark. Whirling disks. Molten surfaces. Diamond rain. Baby planets. Virtual time machines. Lauded astrophysicist, National Geographic Explorer, Assistant Professor of Computational Astrophysics at University of Georgia, and Exoplanetologist Dr. Cassandra Hall sits down to address our questions. We’ll explore what qualifies as an exoplanet, how many exoplanets are out there, why we’ve only detected abou",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 4334,
+          "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/b9a0b0f1-34e7-4d8d-876b-68fb4c86bda6/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=b9a0b0f1-34e7-4d8d-876b-68fb4c86bda6&feed=FO6kxYGj",
+          "imageUrl": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
+          "link": "https://www.siriusxm.com/"
+        },
+        {
           "id": "art-2510e7ef3ac6",
           "showId": "ologies-with-alie-ward",
           "showName": "Ologies with Alie Ward",
@@ -227652,18 +228097,6 @@
           "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/e0255286-83b5-4537-af86-2e2d8fc6c13b/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=e0255286-83b5-4537-af86-2e2d8fc6c13b&feed=FO6kxYGj",
           "imageUrl": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
           "link": "https://www.siriusxm.com/"
-        },
-        {
-          "id": "art-92f05e678c48",
-          "showId": "ologies-with-alie-ward",
-          "showName": "Ologies with Alie Ward",
-          "title": "Awe Psychology (WONDER) with Dacher Keltner",
-          "description": "Awe?! You can study this? You can, and it turns out it’s really important for our mental health. Dr. Dacher Keltner, the legendary UC Berkeley psychology professor, author, and founding director of the Greater Good Science Center, lent us some time to chat about his research into what makes us feel awe, and how that sense of vastness can make our lives and relationships richer. From spending some time under starry sk",
-          "pubDate": "2026-06-03T07:00:00.000Z",
-          "duration": 2356,
-          "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/4d0d2903-5dfa-4346-bd07-afceb96b877a/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=4d0d2903-5dfa-4346-bd07-afceb96b877a&feed=FO6kxYGj",
-          "imageUrl": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
-          "link": "https://www.siriusxm.com/"
         }
       ]
     },
@@ -227678,6 +228111,18 @@
       "site": "https://www.npr.org/lifekit",
       "description": "Practical, expert-backed guidance on health, money, relationships, sleep, work and everyday life.",
       "episodes": [
+        {
+          "id": "art-acf1062abe17",
+          "showId": "life-kit",
+          "showName": "Life Kit",
+          "title": "We all die. How to talk about it",
+          "description": "Death can be an uncomfortable and scary topic. But J.S. Park, a hospital chaplain and author of As Long as You Need: Permission to Grieve , says talking about it can help us prepare for and process death — our own and the deaths of those we love. In this episode of Life Kit, Park shares how to support someone who’s dying, what death can look like, and how to consider death without obsession or fear. This episode was ",
+          "pubDate": "2026-12-23T08:00:00.000Z",
+          "duration": 1426,
+          "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/afeff097-7e23-49f3-a028-0bcdbf43bce1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=afeff097-7e23-49f3-a028-0bcdbf43bce1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6081666&p=510338&d=1426&size=22825630",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1f%2F71%2Ffbdb09ab4c4087aa9c8e2618361e%2F67a1f69c-4a97-4077-9018-a1819ba99230.jpg",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6081666/we-all-die-how-to-talk-about-it"
+        },
         {
           "id": "art-50862ba2f467",
           "showId": "life-kit",
@@ -228097,18 +228542,6 @@
           "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/f211ba75-8972-426a-a27a-577509d04a6f/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=f211ba75-8972-426a-a27a-577509d04a6f&feed=XkY2SBZJ&t=podcast&e=nx-s1-5986354&p=510338&d=1152&size=18440403",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F18%2Fe4%2F0d12f55f405196c67fc7abdcf8d8%2Fb0e03c50-8038-4ff1-bdc7-d6cd4a34e9c1.jpg",
           "link": "https://www.npr.org/2026/10/01/nx-s1-5986354/theres-still-time-to-reach-your-2026-money-goals"
-        },
-        {
-          "id": "art-2bbf5764cfe0",
-          "showId": "life-kit",
-          "showName": "Life Kit",
-          "title": "Worried you’re being overcharged when shopping online? Listen to this",
-          "description": "When shopping online, you and another person could be buying the exact same item, and you'll pay more because of who you are, where you are and your purchase history. In this episode of Life Kit, author Lindsay Owens shares tips from her new book Gouged on how to avoid getting ripped off by surveillance pricing — and get a fair price. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episod",
-          "pubDate": "2026-09-29T07:00:02.000Z",
-          "duration": 1390,
-          "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/0942c6f1-f32a-43d0-976c-f60541028943/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=0942c6f1-f32a-43d0-976c-f60541028943&feed=XkY2SBZJ&t=podcast&e=nx-s1-5983674&p=510338&d=1390&size=22254698",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F63%2Fbb%2F57506bc24f60ab54e62fe298cbd8%2F02672140-95da-4a56-b28b-98312ea72a35.jpg",
-          "link": "https://www.npr.org/2026/09/29/nx-s1-5983674/worried-youre-being-overcharged-when-shopping-online-listen-to-this"
         }
       ]
     },
@@ -241605,6 +242038,18 @@
       "description": "Karen and Georgia tell each other their favourite murder stories — funny, respectful and deeply researched.",
       "episodes": [
         {
+          "id": "art-c5e736cba949",
+          "showId": "my-favorite-murder",
+          "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
+          "title": "Rewind with Karen & Georgia - 130: Mike is Right",
+          "description": "It's time to Rewind with Karen & Georgia! This week, K & G recap Episode 130: Mike is Right. Georgia discussed the fall of the Romanovs and Karen covered the case of Fred and Rosemary West. Tune in for all-new commentary, case updates and more! Whether you've listened a thousand times or you're new to the show, join the conversation as we look back on our old episodes and discuss the life lessons we&rsquo;ve learned ",
+          "pubDate": "2026-12-23T08:01:00.000Z",
+          "duration": 6267,
+          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/b6364cdf-f872-4e3d-8498-b519013fa182/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
+          "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/b6364cdf-f872-4e3d-8498-b519013fa182/image.jpg?t=1797455041&size=Large",
+          "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/rewind-with-karen-georgia-130-mike-is-right"
+        },
+        {
           "id": "art-778131702e8a",
           "showId": "my-favorite-murder",
           "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
@@ -242023,18 +242468,6 @@
           "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/c1a6a18f-a9c4-499e-a17c-b4d7014930f8/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
           "imageUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
           "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/draft-mini-508"
-        },
-        {
-          "id": "art-b1983ee69e35",
-          "showId": "my-favorite-murder",
-          "showName": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
-          "title": "Bonus Episode - Advice with Karen and Georgia",
-          "description": "Karen and Georgia give listeners advice about moms dating scammers, finding true love and proper kitchen etiquette. Presented by Cars.com. See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-10-02T07:01:00.000Z",
-          "duration": 1016,
-          "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/4b6c5355-1cbb-41ed-a10c-b4c701255132/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
-          "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/draft-advice-3"
         }
       ]
     },
