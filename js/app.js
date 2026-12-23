@@ -4414,6 +4414,7 @@ function openModal(modal) {
 
 function closeModal(modal) {
   if (!modal) return;
+  if (modal.id === 'podcastAiModal') cancelPodcastAi();
   modal.classList.remove('open');
   modal.setAttribute('inert', '');
   modal.setAttribute('aria-hidden', 'true');
@@ -9114,6 +9115,303 @@ function podcastSearchResultsMarkup(query = '') {
   return showMarkup + episodeMarkup + directoryMarkup + addByLinkPrompt + directoryRow;
 }
 
+/* ---- AI summary & transcript for podcast episodes ----
+ * Runs on-device: Transformers.js Whisper (English / Bahasa Melayu) turns
+ * the episode audio into text, then extractive summarisation picks the key
+ * points. Nothing leaves the device. */
+let podcastAiEpisode = null;
+let podcastAiRunToken = 0;
+let podcastAiPipelinePromise = null;
+const podcastAiCache = new Map();
+
+function podcastAiModalElements() {
+  return {
+    modal: document.getElementById('podcastAiModal'),
+    episode: document.getElementById('podcastAiEpisode'),
+    language: document.getElementById('podcastAiLanguage'),
+    run: document.getElementById('podcastAiRunBtn'),
+    status: document.getElementById('podcastAiStatus'),
+    progressWrap: document.getElementById('podcastAiProgressWrap'),
+    progressBar: document.getElementById('podcastAiProgressBar'),
+    summarySection: document.getElementById('podcastAiSummarySection'),
+    summary: document.getElementById('podcastAiSummary'),
+    transcriptSection: document.getElementById('podcastAiTranscriptSection'),
+    transcript: document.getElementById('podcastAiTranscript'),
+  };
+}
+
+function podcastAiLanguageLabel(language) {
+  return language === 'malay' ? 'Bahasa Melayu' : 'English';
+}
+
+function setPodcastAiProgress(fraction) {
+  const { progressWrap, progressBar } = podcastAiModalElements();
+  if (progressWrap) progressWrap.hidden = false;
+  if (progressBar) progressBar.style.width = `${Math.max(0, Math.min(100, Math.round(fraction * 100)))}%`;
+}
+
+function setPodcastAiStatus(message) {
+  const { status } = podcastAiModalElements();
+  if (status) status.textContent = message;
+}
+
+function renderPodcastAiResult(result) {
+  const { summarySection, summary, transcriptSection, transcript } = podcastAiModalElements();
+  if (summarySection) summarySection.hidden = false;
+  if (summary) {
+    const points = Array.isArray(result?.summary) ? result.summary : [];
+    summary.innerHTML = points.length
+      ? `<ul>${points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>`
+      : `<p>${esc('No summary could be made from this transcript.')}</p>`;
+  }
+  if (transcriptSection) transcriptSection.hidden = false;
+  if (transcript) transcript.textContent = result?.transcript || '';
+}
+
+function resetPodcastAiView(episode) {
+  const ui = podcastAiModalElements();
+  if (ui.episode) ui.episode.textContent = episode ? `${episode.showName || selectedPodcastShow()?.name || 'Podcast'} — ${episode.title || 'Episode'}` : '';
+  if (ui.summarySection) ui.summarySection.hidden = true;
+  if (ui.transcriptSection) ui.transcriptSection.hidden = true;
+  if (ui.summary) ui.summary.innerHTML = '';
+  if (ui.transcript) ui.transcript.textContent = '';
+  if (ui.progressWrap) ui.progressWrap.hidden = true;
+  if (ui.progressBar) ui.progressBar.style.width = '0%';
+  if (ui.status) ui.status.textContent = '';
+}
+
+function cancelPodcastAi() {
+  podcastAiRunToken += 1;
+  const { run } = podcastAiModalElements();
+  if (run) run.disabled = false;
+}
+
+async function loadPodcastAiTranscriber() {
+  if (!podcastAiPipelinePromise) {
+    podcastAiPipelinePromise = (async () => {
+      const mod = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5');
+      mod.env.allowLocalModels = false;
+      mod.env.useBrowserCache = true;
+      return mod.pipeline('automatic-speech-recognition', 'Xenova/whisper-tiny', { dtype: 'q8' });
+    })().catch((error) => {
+      podcastAiPipelinePromise = null;
+      throw error;
+    });
+  }
+  return podcastAiPipelinePromise;
+}
+
+async function decodePodcastAiAudio(arrayBuffer) {
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  const OfflineCtx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  if (!AudioCtx || !OfflineCtx) throw new Error('audio-unsupported');
+  const ctx = new AudioCtx();
+  let decoded;
+  try {
+    decoded = await ctx.decodeAudioData(arrayBuffer.slice(0));
+  } finally {
+    try { await ctx.close(); } catch { /* noop */ }
+  }
+  const targetRate = 16000;
+  const length = Math.max(1, Math.ceil(decoded.duration * targetRate));
+  const offline = new OfflineCtx(1, length, targetRate);
+  const source = offline.createBufferSource();
+  source.buffer = decoded;
+  source.connect(offline.destination);
+  source.start(0);
+  const rendered = await offline.startRendering();
+  return rendered.getChannelData(0);
+}
+
+function splitPodcastAiSentences(text) {
+  const clean = String(text || '').replace(/\s+/g, ' ').trim();
+  if (!clean) return [];
+  const matches = clean.match(/[^.!?…]+[.!?…]+/g);
+  const sentences = (matches || [clean])
+    .map((sentence) => sentence.trim())
+    .filter((sentence) => sentence.length > 12);
+  if (!sentences.length) return [clean];
+  const tail = clean.slice((matches || []).join(' ').length).trim();
+  if (tail.length > 20) sentences.push(tail);
+  return sentences;
+}
+
+function summarizePodcastTranscript(text, language = 'english') {
+  const sentences = splitPodcastAiSentences(text);
+  if (sentences.length <= 2) return sentences;
+  const stop = new Set((language === 'malay'
+    ? 'yang dan di ke dari untuk pada dengan dalam ini itu adalah ialah akan tidak tak saya kami kita anda mereka sebagai juga oleh atau tetapi kerana sebab boleh ada telah sudah lebih sangat tentang kepada bagi antara apabila jika kalau supaya agar bahwa bahawa para seorang satu dua tiga serta maka namun jadi sehingga atas bawah luar hanya masih belum pernah sedang merupakan secara banyak sedikit semua setiap beberapa nya pun lah kah'
+    : 'a an the and or but if then than that this these those of in on at to for from by with as is are was were be been being have has had do does did will would can could should may might not no nor so very more most much many some any all each every other into over under again once here there when where why how what which who whom whose about after before between during through above below up down out off just also only own same too'
+  ).split(/\s+/).filter(Boolean));
+  const words = foldSearchText(text).match(/[a-z0-9]+/g) || [];
+  const freq = new Map();
+  for (const word of words) {
+    if (word.length < 3 || stop.has(word)) continue;
+    freq.set(word, (freq.get(word) || 0) + 1);
+  }
+  const cues = language === 'malay'
+    ? ['kesimpulan', 'penting', 'utama', 'ingat', 'ringkasan', 'strategi', 'kejayaan', 'pertumbuhan', 'kerana', 'hasil', 'oleh itu']
+    : ['conclusion', 'important', 'key', 'main', 'remember', 'summary', 'strategy', 'success', 'because', 'result', 'therefore'];
+  const scored = sentences.map((sentence, index) => {
+    const tokens = (foldSearchText(sentence).match(/[a-z0-9]+/g) || []).filter((word) => word.length >= 3 && !stop.has(word));
+    let score = 0;
+    for (const token of new Set(tokens)) score += freq.get(token) || 0;
+    if (tokens.length) score = score / Math.sqrt(tokens.length);
+    const lower = sentence.toLowerCase();
+    if (cues.some((cue) => lower.includes(cue))) score += 4;
+    if (index < 2) score += 2;
+    if (index === sentences.length - 1) score += 1;
+    return { sentence, index, score };
+  });
+  const count = Math.max(3, Math.min(6, Math.ceil(sentences.length * 0.15)));
+  const picked = [];
+  const seen = new Set();
+  for (const entry of scored.sort((left, right) => right.score - left.score || left.index - right.index)) {
+    const key = foldSearchText(entry.sentence).slice(0, 120);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    picked.push(entry);
+    if (picked.length >= count) break;
+  }
+  return picked
+    .sort((left, right) => left.index - right.index)
+    .map((entry) => entry.sentence);
+}
+
+async function startPodcastAiForEpisode(episode, language = 'english', { force = false } = {}) {
+  if (!episode) return;
+  const lang = language === 'malay' ? 'malay' : 'english';
+  podcastAiEpisode = episode;
+  podcastAiRunToken += 1;
+  const token = podcastAiRunToken;
+  const ui = podcastAiModalElements();
+  if (ui.language) ui.language.value = lang;
+  safeSet('newsreader_podcast_ai_language_v1', lang);
+  resetPodcastAiView(episode);
+  const cacheKey = `${episode.id}|${lang}`;
+  const cached = podcastAiCache.get(cacheKey);
+  if (cached && !force) {
+    renderPodcastAiResult(cached);
+    setPodcastAiStatus(lang === 'malay' ? 'Dimuatkan daripada cache peranti ini.' : 'Loaded from this device’s cache.');
+    return;
+  }
+  const cancelled = () => token !== podcastAiRunToken;
+  if (ui.run) ui.run.disabled = true;
+  const malay = lang === 'malay';
+  try {
+    setPodcastAiStatus(malay ? 'Menyediakan audio…' : 'Preparing audio…');
+    setPodcastAiProgress(0.02);
+    let audioSource = episode.audioUrl || '';
+    if (state.downloads.has(String(episode.id))) {
+      const record = await getDownload(episode.id).catch(() => null);
+      if (record?.blob) audioSource = URL.createObjectURL(record.blob);
+    }
+    if (!audioSource) throw new Error('no-audio');
+    const fetchUrl = audioSource.startsWith('blob:')
+      ? audioSource
+      : `${REMOTE_DATA_BASE}/audio?url=${encodeURIComponent(audioSource)}`;
+    const response = await fetch(fetchUrl, { signal: AbortSignal.timeout(120000) });
+    if (!response.ok) throw new Error(`audio-${response.status}`);
+    const total = Number(response.headers.get('content-length') || 0);
+    let arrayBuffer;
+    if (response.body) {
+      const reader = response.body.getReader();
+      const chunks = [];
+      let received = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (cancelled()) return;
+        chunks.push(value);
+        received += value.length;
+        if (total > 0) {
+          setPodcastAiProgress(0.02 + Math.min(0.18, (received / total) * 0.18));
+          setPodcastAiStatus(`${malay ? 'Memuat turun audio' : 'Downloading audio'} — ${formatBytes(received)} / ${formatBytes(total)}`);
+        }
+      }
+      const merged = new Uint8Array(chunks.reduce((sum, chunk) => sum + chunk.length, 0));
+      let offset = 0;
+      for (const chunk of chunks) { merged.set(chunk, offset); offset += chunk.length; }
+      arrayBuffer = merged.buffer;
+    } else {
+      arrayBuffer = await response.arrayBuffer();
+    }
+    if (cancelled()) return;
+    setPodcastAiProgress(0.22);
+    setPodcastAiStatus(malay ? 'Menyahkod audio…' : 'Decoding audio…');
+    const audio = await decodePodcastAiAudio(arrayBuffer);
+    if (cancelled()) return;
+    setPodcastAiProgress(0.26);
+    setPodcastAiStatus(malay ? 'Memuatkan model AI (muat turun pertama ~45 MB)…' : 'Loading AI model (first run downloads ~45 MB)…');
+    const transcriber = await loadPodcastAiTranscriber();
+    if (cancelled()) return;
+    const chunkSeconds = 25;
+    const sampleRate = 16000;
+    const chunkLength = sampleRate * chunkSeconds;
+    const chunkCount = Math.max(1, Math.ceil(audio.length / chunkLength));
+    const parts = [];
+    for (let index = 0; index < chunkCount; index += 1) {
+      if (cancelled()) return;
+      const start = index * chunkLength;
+      const end = Math.min(audio.length, start + chunkLength);
+      const chunk = audio.subarray(start, end);
+      setPodcastAiProgress(0.26 + (0.68 * index) / chunkCount);
+      setPodcastAiStatus(malay
+        ? `Menstranskripsi bahagian ${index + 1} daripada ${chunkCount}…`
+        : `Transcribing part ${index + 1} of ${chunkCount}…`);
+      const output = await transcriber(chunk, { language: lang, task: 'transcribe' });
+      if (cancelled()) return;
+      const text = String(output?.text || '').trim();
+      if (text) parts.push(text);
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    }
+    const transcript = parts.join('\n\n').replace(/[ \t]+\n/g, '\n').trim();
+    if (!transcript) throw new Error('empty-transcript');
+    setPodcastAiProgress(0.96);
+    setPodcastAiStatus(malay ? 'Menyediakan ringkasan…' : 'Writing summary…');
+    const summary = summarizePodcastTranscript(transcript, lang);
+    const result = { transcript, summary, language: lang };
+    podcastAiCache.set(cacheKey, result);
+    if (cancelled()) return;
+    renderPodcastAiResult(result);
+    setPodcastAiProgress(1);
+    setPodcastAiStatus(malay
+      ? 'Selesai — transkrip dan ringkasan dijana pada peranti ini.'
+      : 'Done — transcript and summary generated on this device.');
+  } catch (error) {
+    if (cancelled()) return;
+    const message = String(error?.message || error);
+    setPodcastAiStatus(malay
+      ? `Maaf, audio ini tidak dapat diproses (${message}).`
+      : `Sorry, this episode could not be processed (${message}).`);
+  } finally {
+    if (token === podcastAiRunToken && ui.run) ui.run.disabled = false;
+  }
+}
+
+function openPodcastAiModal(episode) {
+  if (!episode) return;
+  const ui = podcastAiModalElements();
+  if (!ui.modal) return;
+  const savedLang = safeGet('newsreader_podcast_ai_language_v1') === 'malay' ? 'malay' : 'english';
+  if (ui.language) ui.language.value = savedLang;
+  podcastAiEpisode = episode;
+  resetPodcastAiView(episode);
+  openModal(ui.modal);
+  startPodcastAiForEpisode(episode, savedLang);
+}
+
+function currentPodcastAiEpisode() {
+  const show = selectedPodcastShow();
+  const list = state.podcastEpisodes?.length ? state.podcastEpisodes : (show ? state.podcastEpisodeMap[show.id] || [] : []);
+  if (!list.length) return null;
+  if (state.player.type === 'podcast') {
+    const playing = list.find((episode) => String(episode.id) === String(state.player.id));
+    if (playing) return playing;
+  }
+  return list[0];
+}
+
 function renderPodcastsView() {
   if (els.marketPanel) els.marketPanel.hidden = true;
   state.listenMode = 'podcasts';
@@ -9149,6 +9447,7 @@ function renderPodcastsView() {
         </div>
       </div>
       <div class="episode-actions">
+        <button type="button" class="episode-ai" data-podcast-ai="${esc(episode.id)}" aria-label="AI summary and transcript for ${esc(episode.title)}" title="AI summary &amp; transcript">✨</button>
         <button type="button" class="episode-download" data-download-episode="${esc(episode.id)}" data-state="${state.downloads.has(String(episode.id)) ? 'done' : (state.downloadProgress.has(String(episode.id)) ? 'active' : 'idle')}" aria-label="${state.downloads.has(String(episode.id)) ? 'Remove the offline download' : 'Download for offline listening'}">
           ${downloadButtonInner(episode.id)}
         </button>
@@ -9287,6 +9586,7 @@ function renderPodcastsView() {
       </label>
       <div class="podcast-actions-row">
         <button type="button" class="podcast-add-btn" data-add-shows>+ Add shows</button>
+        ${!isExternalPodcast(show) && episodes.length ? '<button type="button" class="podcast-add-btn podcast-ai-btn" data-podcast-ai-hero>✨ AI summary &amp; transcript</button>' : ''}
         ${isShowFollowed(show)
           ? `<button type="button" class="podcast-add-btn podcast-remove-btn" data-remove-show="${esc(show.id)}" aria-label="Remove ${esc(show.name)} from My podcasts">Remove from My podcasts</button>`
           : (getPodcastGroup(show) !== 'My podcasts' && !isExternalPodcast(show) ? `<button type="button" class="podcast-add-btn" data-follow-show="${esc(show.id)}">Follow</button>` : '')}
@@ -12274,6 +12574,23 @@ els.feedList.addEventListener('click', (event) => {
     });
     return;
   }
+  const podcastAiBtn = event.target.closest('[data-podcast-ai], [data-podcast-ai-hero]');
+  if (podcastAiBtn) {
+    event.preventDefault();
+    let episode = null;
+    const epId = podcastAiBtn.dataset.podcastAi || '';
+    if (epId) {
+      const episodes = state.podcastEpisodes || [];
+      episode = episodes.find((item) => String(item.id) === String(epId))
+        || (state.podcastEpisodeMap[state.podcastShowId] || []).find((item) => String(item.id) === String(epId))
+        || (state.podcastEpisodeMap[selectedPodcastShow()?.id] || []).find((item) => String(item.id) === String(epId));
+    } else {
+      episode = currentPodcastAiEpisode();
+    }
+    if (episode) openPodcastAiModal(episode);
+    else showToast('Tap an episode with audio to use AI summary & transcript.');
+    return;
+  }
   const removeShowBtn = event.target.closest('[data-remove-show]');
   if (removeShowBtn) {
     event.preventDefault();
@@ -14009,6 +14326,17 @@ document.getElementById('closeAddShowsBtn')?.addEventListener('click', () => clo
 document.getElementById('afterDarkForm')?.addEventListener('submit', submitAfterDarkGate);
 document.getElementById('closeAfterDarkBtn')?.addEventListener('click', () => closeAfterDarkGate());
 document.getElementById('afterDarkCancel')?.addEventListener('click', () => closeAfterDarkGate());
+document.getElementById('closePodcastAiBtn')?.addEventListener('click', () => closeModal(document.getElementById('podcastAiModal')));
+document.getElementById('podcastAiRunBtn')?.addEventListener('click', () => {
+  if (!podcastAiEpisode) return;
+  const language = document.getElementById('podcastAiLanguage')?.value || 'english';
+  startPodcastAiForEpisode(podcastAiEpisode, language, { force: true });
+});
+document.getElementById('podcastAiLanguage')?.addEventListener('change', (event) => {
+  const language = event.target?.value === 'malay' ? 'malay' : 'english';
+  safeSet('newsreader_podcast_ai_language_v1', language);
+  if (podcastAiEpisode) startPodcastAiForEpisode(podcastAiEpisode, language);
+});
 document.querySelector('[data-import-opml]')?.addEventListener('click', () => document.getElementById('opmlInput')?.click());
 document.querySelector('[data-add-podcast-link]')?.addEventListener('click', () => addPodcastFromPrompt());
 els.addShowsLinkForm?.addEventListener('submit', async (event) => {

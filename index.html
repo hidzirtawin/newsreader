@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=357">
+  <link rel="stylesheet" href="./css/styles.css?v=358">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -567,6 +567,40 @@
             <button type="button" id="afterDarkCancel" class="form-btn form-btn-ghost">Cancel</button>
           </div>
         </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Podcast AI summary & transcript -->
+  <div id="podcastAiModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="podcastAiTitle" aria-hidden="true" inert>
+    <div class="modal-content podcast-ai-content">
+      <div class="modal-header">
+        <h2 id="podcastAiTitle" class="modal-title">✨ AI Summary &amp; Transcript</h2>
+        <button id="closePodcastAiBtn" class="modal-close" type="button" aria-label="Close AI summary and transcript">&times;</button>
+      </div>
+      <div class="modal-body podcast-ai-body">
+        <p id="podcastAiEpisode" class="podcast-ai-episode"></p>
+        <div class="podcast-ai-controls">
+          <div class="podcast-picker">
+            <label class="podcast-picker-label" for="podcastAiLanguage">Language / Bahasa</label>
+            <select id="podcastAiLanguage" class="podcast-select">
+              <option value="english">English</option>
+              <option value="malay">Bahasa Melayu</option>
+            </select>
+          </div>
+          <button type="button" id="podcastAiRunBtn" class="form-btn">✨ Transcribe &amp; summarise</button>
+        </div>
+        <p id="podcastAiStatus" class="podcast-ai-status" role="status" aria-live="polite"></p>
+        <div id="podcastAiProgressWrap" class="podcast-ai-progress" hidden><div id="podcastAiProgressBar" class="podcast-ai-progress-bar"></div></div>
+        <section id="podcastAiSummarySection" class="podcast-ai-section" hidden>
+          <h3 class="podcast-ai-section-title">Summary / Ringkasan</h3>
+          <div id="podcastAiSummary" class="podcast-ai-summary"></div>
+        </section>
+        <section id="podcastAiTranscriptSection" class="podcast-ai-section" hidden>
+          <h3 class="podcast-ai-section-title">Transcript / Transkrip</h3>
+          <div id="podcastAiTranscript" class="podcast-ai-transcript"></div>
+        </section>
+        <p class="podcast-ai-note">Pick the language spoken in the episode. Runs on this device with a small AI model — first use downloads ~45 MB; long episodes take a few minutes. / Pilih bahasa yang dituturkan dalam episod. Dijalankan pada peranti ini — penggunaan pertama memuat turun ~45 MB.</p>
       </div>
     </div>
   </div>
