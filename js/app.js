@@ -9264,6 +9264,63 @@ async function fetchPodcastAiRange(source, start, end) {
   return response.arrayBuffer();
 }
 
+function cleanPodcastAiTranscript(text) {
+  let out = String(text || '').replace(/\r/g, '\n').replace(/[ \t]+/g, ' ').trim();
+  if (!out) return '';
+  // Collapse stuttered letters inside tokens: "necnecnec..." -> "nec".
+  out = out.replace(/([a-z]{2,})\1{2,}/gi, '$1');
+  const tokenKey = (token) => foldSearchText(token).replace(/[^a-z0-9]+/g, '');
+  // Find consecutive repeated token blocks (2-12 words, or one word 4+ times)
+  // and keep only the first occurrence. Loops in Whisper output look exactly
+  // like this: "make it possible to make it possible to ...".
+  const tokens = out.split(/\s+/).filter(Boolean);
+  const sameBlock = (startA, startB, length) => {
+    for (let offset = 0; offset < length; offset += 1) {
+      if (tokenKey(tokens[startA + offset]) !== tokenKey(tokens[startB + offset])) return false;
+    }
+    return true;
+  };
+  let index = 0;
+  let edits = 0;
+  while (index < tokens.length && edits < 4000) {
+    let collapsed = false;
+    for (let length = 1; length <= 12 && index + length * 2 <= tokens.length; length += 1) {
+      const minRepeats = length === 1 ? 4 : 2;
+      let repeats = 1;
+      while (index + (repeats + 1) * length <= tokens.length && sameBlock(index, index + repeats * length, length)) {
+        repeats += 1;
+      }
+      if (repeats >= minRepeats) {
+        const removeCount = (repeats - 1) * length;
+        tokens.splice(index + length, removeCount);
+        edits += 1;
+        collapsed = true;
+        break;
+      }
+    }
+    if (!collapsed) index += 1;
+  }
+  out = tokens.join(' ').replace(/\s+([,.!?;:])/g, '$1').replace(/([.!?])\1{2,}/g, '$1').trim();
+  // Drop exact duplicate sentences later in the transcript (a common loop
+  // artefact when a long episode drifts into silence or music).
+  const sentenceMatches = out.match(/[^.!?…]+[.!?…]+/g);
+  if (sentenceMatches && sentenceMatches.length > 1) {
+    const seen = new Set();
+    const kept = [];
+    for (const raw of sentenceMatches) {
+      const sentence = raw.trim();
+      if (!sentence) continue;
+      const key = foldSearchText(sentence).replace(/[^a-z0-9 ]+/g, '').replace(/\s+/g, ' ').trim();
+      if (key.length > 24 && seen.has(key)) continue;
+      if (key.length > 24) seen.add(key);
+      kept.push(sentence);
+    }
+    const tail = out.slice(out.lastIndexOf(sentenceMatches[sentenceMatches.length - 1]) + sentenceMatches[sentenceMatches.length - 1].length).trim();
+    out = (kept.join(' ') + (tail ? ` ${tail}` : '')).trim();
+  }
+  return out;
+}
+
 function splitPodcastAiSentences(text) {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
   if (!clean) return [];
@@ -9442,9 +9499,9 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       for (let start = 0; start < audio.length; start += whisperWindow) {
         if (cancelled()) return;
         const slice = audio.subarray(start, Math.min(audio.length, start + whisperWindow));
-        const output = await transcriber(slice, { language: lang, task: 'transcribe' });
+        const output = await transcriber(slice, { language: lang, task: 'transcribe', no_repeat_ngram_size: 4, repetition_penalty: 1.15 });
         if (cancelled()) return;
-        const text = String(output?.text || '').trim();
+        const text = cleanPodcastAiTranscript(String(output?.text || ''));
         if (text) parts.push(text);
         await new Promise((resolve) => setTimeout(resolve, 0));
       }
@@ -9524,7 +9581,7 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       setPodcastAiStatus(malay ? 'Menstranskripsi…' : 'Transcribing…');
       await transcribeAudio(audio);
     }
-    const transcript = parts.join('\n\n').replace(/[ \t]+\n/g, '\n').trim();
+    const transcript = cleanPodcastAiTranscript(parts.join('\n\n'));
     if (!transcript) throw new Error('empty-transcript');
     setPodcastAiProgress(0.96);
     setPodcastAiStatus(malay ? 'Menyediakan ringkasan…' : 'Writing summary…');
