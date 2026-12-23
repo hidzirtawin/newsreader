@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:23:05.106Z",
+  "updatedAt": "2026-12-23T05:08:40.230Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -3060,6 +3060,11 @@
       "id": "framework-thinking-strategy",
       "name": "Framework: Thinking Tools for Strategy & Decisions",
       "feedUrl": "https://anchor.fm/s/110afc830/podcast/rss"
+    },
+    {
+      "id": "prosperity-question",
+      "name": "The Prosperity Question",
+      "feedUrl": "https://feed.podbean.com/TheProsperityQuestion/feed.xml"
     }
   ]
 }

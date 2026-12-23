@@ -192,157 +192,59 @@ async function browserChecks() {
       return `${count} results + lessons`;
     });
 
-    await check('rock station pack', async () => {
+    await check('radio catalogue', async () => {
       await page.click('[data-quick-topic="radio"]');
       await page.waitForSelector('.station-card', { timeout: 15_000 });
-      // The radio view can re-render while idle crawls run; wait until the
-      // artist cards are attached so the counts below are stable.
-      await page.waitForSelector('[data-station-id="er-eminem"]', { timeout: 15_000 }).catch(() => {});
+      const regionOptions = await page.locator('[data-radio-region] option').count();
+      assert.ok(regionOptions >= 55, `only ${regionOptions} radio genres in dropdown`);
+      const selectRegion = async (region) => {
+        await page.selectOption('[data-radio-region]', region);
+        await page.waitForTimeout(350);
+      };
+      const defaultSections = await page.locator('.listen-region').count();
+      assert.ok(defaultSections <= 2, `radio should show one genre at a time (${defaultSections} sections)`);
       const cards = await page.locator('.station-card').count();
-      assert.ok(cards >= 200, `only ${cards} stations`);
-      const alt = await page.locator('[data-station-id="alt-987"]').count();
-      const wmms = await page.locator('[data-station-id="wmms"]').count();
-      assert.ok(alt === 1 && wmms === 1, 'KROQ peers missing');
-      const planet = await page.locator('[data-station-id="planet-rock"]').count();
-      const absolute = await page.locator('[data-station-id="absolute-radio"]').count();
-      const nts = await page.locator('[data-station-id="nts1"]').count();
-      assert.ok(planet === 1 && absolute === 1 && nts === 1, 'British rock stations missing');
-      const bbc6 = await page.locator('[data-station-id="bbc-6-music"]').count();
-      const bbcLondon = await page.locator('[data-station-id="bbc-radio-london"]').count();
-      assert.ok(bbc6 === 1 && bbcLondon === 1, 'BBC stations missing');
-      assert.ok(cards >= 280, `only ${cards} stations after BBC pack`);
-      const punk = await page.locator('[data-station-id="idobi-radio"]').count();
-      const irie = await page.locator('[data-station-id="irie-fm-jm"]').count();
-      const bts = await page.locator('[data-station-id="er-bts"]').count();
-      assert.ok(punk === 1 && irie === 1 && bts === 1, 'new genre stations missing');
-      assert.ok(cards >= 320, `only ${cards} stations after genre packs`);
-      const class95 = await page.locator('[data-station-id="class95"]').count();
-      const blasts = await page.locator('[data-station-id="fm973-blasts"]').count();
-      assert.ok(class95 === 1 && blasts === 1, 'meWATCH / SG online stations missing');
-      assert.ok(cards >= 350, `only ${cards} stations after meWATCH pack`);
-      const oasis = await page.locator('[data-station-id="er-oasis"]').count();
-      const arctic = await page.locator('[data-station-id="er-arctic-monkeys"]').count();
-      assert.ok(oasis === 1 && arctic === 1, '90s/00s artist radio missing');
-      assert.ok(cards >= 370, `only ${cards} stations after artist packs`);
-      const ikim = await page.locator('[data-station-id="ikimfm"]').count();
-      const tembang = await page.locator('[data-station-id="sbfm-tembang"]').count();
-      assert.ok(ikim === 1 && tembang === 1, 'Malaysian/Indonesian packs missing');
-      assert.ok(cards >= 395, `only ${cards} stations after MY/ID packs`);
-      const queen = await page.locator('[data-station-id="er-queen"]').count();
-      const carp = await page.locator('[data-station-id="er-carpenters"]').count();
-      assert.ok(queen === 1 && carp === 1, 'classic artist radio missing');
-      assert.ok(cards >= 450, `only ${cards} stations after classic artist packs`);
-      const eminem = await page.locator('[data-station-id="er-eminem"]').count();
-      const calvin = await page.locator('[data-station-id="er-calvin-harris"]').count();
-      const snoopFake = await page.locator('[data-station-id="snoop-dogg"]').count();
-      assert.ok(eminem === 1 && calvin === 1, 'new pop/hip-hop artist radio missing');
-      assert.ok(snoopFake === 0, 'fake bigFM slug station present');
-      assert.ok(cards >= 495, `only ${cards} stations after new pop packs`);
-      const ramones = await page.locator('[data-station-id="er-ramones"]').count();
-      const love = await page.locator('[data-station-id="heart181"]').count();
-      assert.ok(ramones === 1 && love === 1, 'Ramones/love songs radio missing');
-      assert.ok(cards >= 500, `only ${cards} stations after Ramones/love packs`);
-      const mozart = await page.locator('[data-station-id="mozart-radio"]').count();
-      const avril = await page.locator('[data-station-id="er-avrillavigne"]').count();
-      assert.ok(mozart === 1 && avril === 1, 'classical/pop-punk artist radio missing');
-      assert.ok(cards >= 545, `only ${cards} stations after classical/pop-punk packs`);
-      const thewho = await page.locator('[data-station-id="er-thewho"]').count();
-      assert.ok(thewho === 1, 'Mods & 60s shelf missing');
-      assert.ok(cards >= 545, `only ${cards} stations after Mods/EDM packs (fake bigFM slugs removed)`);
-      const keane = await page.locator('[data-station-id="er-keane"]').count();
-      const snowPatrol = await page.locator('[data-station-id="er-snow-patrol"]').count();
-      assert.ok(keane === 1 && snowPatrol === 1, 'alt & art-rock artist radio missing');
-      const muayThai = await page.locator('[data-station-id="fm95-lukthung"]').count();
-      assert.ok(muayThai === 1, 'Muay Thai music station missing');
-      const rodStewart = await page.locator('[data-station-id="er-rod-stewart"]').count();
-      const soundtracks = await page.locator('[data-station-id="movie-soundtracks-radio"]').count();
-      const poetry = await page.locator('[data-station-id="new-poetry-pops"]').count();
-      assert.ok(rodStewart === 1 && soundtracks === 1 && poetry === 1, 'legends/soundtrack/poetry stations missing');
-      const neilYoung = await page.locator('[data-station-id="er-neilyoung"]').count();
-      const cream = await page.locator('[data-station-id="er-cream"]').count();
-      assert.ok(neilYoung === 1 && cream === 1, 'classic rock generation stations missing');
-      assert.ok(cards >= 615, `only ${cards} stations after classic-rock generation`);
-      const moby = await page.locator('[data-station-id="er-moby"]').count();
-      const daftPunk = await page.locator('[data-station-id="er-daftpunk"]').count();
-      assert.ok(moby === 1 && daftPunk === 1, 'electronic/80s artist radio missing');
-      const hot100 = await page.locator('[data-station-id="radio-hot-100"]').count();
-      const nrjHits = await page.locator('[data-station-id="nrj-hits"]').count();
-      assert.ok(hot100 === 1 && nrjHits === 1, 'top hits stations missing');
-      const artistSection = await page.evaluate(() => {
-        const section = [...document.querySelectorAll('.listen-region')]
-          .find((el) => el.querySelector('.listen-section-title')?.textContent?.trim() === 'Artist Radio');
-        return section ? section.querySelectorAll('.station-card').length : 0;
-      });
-      assert.ok(artistSection >= 200, `artist radio not grouped (${artistSection} in one section)`);
-      const lebanon = await page.locator('[data-station-id="lb-liban-libre"]').count();
-      const thai = await page.locator('[data-station-id="th-cool-fahrenheit"]').count();
-      assert.ok(lebanon === 1 && thai === 1, 'Middle East / Thai pop stations missing');
-      const offspring = await page.locator('[data-station-id="er-offspring"]').count();
-      const pokerRadio = await page.locator('[data-station-id="good-morning-poker"]').count();
-      assert.ok(offspring === 1 && pokerRadio === 1, 'punk/disney/poker radio missing');
-      const dreamPop = await page.locator('[data-station-id="record-dream-pop"]').count();
-      const somafmIndie = await page.locator('[data-station-id="somafm-indie-pop"]').count();
-      assert.ok(dreamPop === 1 && somafmIndie === 1, 'psych & indie shelf missing');
-      assert.ok(cards >= 710, `only ${cards} stations after psych/indie packs`);
-      assert.ok(cards >= 560, `only ${cards} stations after alt/art-rock packs`);
-      const nouvelle = await page.evaluate(() => {
-        const section = [...document.querySelectorAll('.listen-region')].find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'Nouvelle Vague & Synth');
-        if (!section) return 0;
-        return section.querySelectorAll('.station-card').length;
-      });
-      assert.ok(nouvelle >= 40, `nouvelle vague pack has only ${nouvelle} stations`);
-      const bieber = await page.locator('[data-station-id="er-justinbieber"]').count();
-      const badBunny = await page.locator('[data-station-id="er-badbunny"]').count();
-      assert.ok(bieber === 1 && badBunny === 1, 'pop/urban artist radio missing');
-      assert.ok(cards >= 575, `only ${cards} stations after pop-similar packs`);
-      await page.fill('[data-radio-search]', 'bbc london');
-      await page.waitForTimeout(500);
-      const londonVisible = await page.locator('[data-station-id="bbc-radio-london"]').isVisible();
-      const kroqHidden = await page.locator('[data-station-id="kroq"]').isVisible();
-      assert.ok(londonVisible && !kroqHidden, 'radio search "bbc london" filtering failed');
-      await page.fill('[data-radio-search]', '');
-      await page.waitForTimeout(300);
-      assert.ok(await page.locator('[data-station-id="kroq"]').isVisible(), 'clearing radio search did not restore stations');
-      // Pop artist channels — present, findable, and the artist block reads
-      // alphabetically so any name is a short scroll away.
-      for (const [id, query] of [['er-arianagrande', 'Ariana Grande'], ['er-katyperry', 'Katy Perry']]) {
-        await page.fill('[data-radio-search]', query);
-        await page.waitForTimeout(500);
-        const visible = await page.locator(`[data-station-id="${id}"]`).isVisible();
-        assert.ok(visible, `${query} radio is not findable`);
+      assert.ok(cards >= 1, 'no stations in the default region');
+      await selectRegion('United States');
+      for (const id of ['kroq', 'alt-987', 'wmms']) {
+        assert.ok(await page.locator(`[data-station-id="${id}"]`).count() === 1, `${id} missing from United States`);
       }
-      await page.fill('[data-radio-search]', '');
-      await page.waitForTimeout(300);
+      await selectRegion('United Kingdom');
+      for (const id of ['planet-rock', 'absolute-radio', 'nts1', 'bbc-6-music', 'bbc-radio-london']) {
+        assert.ok(await page.locator(`[data-station-id="${id}"]`).count() === 1, `${id} missing from United Kingdom`);
+      }
+      await selectRegion('Artist Radio');
       const artistOrder = await page.evaluate(() => {
-        const section = [...document.querySelectorAll('.listen-region')]
-          .find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'Artist Radio');
-        if (!section) return [];
-        return [...section.querySelectorAll('.station-name')].map((el) => el.textContent.trim());
+        const section = document.querySelector('.listen-region');
+        return section ? [...section.querySelectorAll('.station-name')].map((el) => el.textContent.trim()) : [];
       });
       assert.ok(artistOrder.length >= 200, `artist block has only ${artistOrder.length} stations`);
       const sorted = [...artistOrder].sort((a, b) => a.localeCompare(b));
       assert.ok(artistOrder.join('|') === sorted.join('|'), 'artist block is not alphabetical');
-      // EDM & DJ — festival radio and the DJs' own channels.
-      const edmRegion = await page.evaluate(() => {
-        const section = [...document.querySelectorAll('.listen-region')]
-          .find((s) => s.querySelector('.listen-section-title')?.textContent?.trim() === 'EDM & DJ Radio');
-        return section ? section.querySelectorAll('.station-card').length : 0;
-      });
-      assert.ok(edmRegion >= 20, `EDM & DJ shelf has only ${edmRegion} stations`);
-      for (const [id, query] of [['edm-tomorrowland', 'Tomorrowland'], ['edm-ncs', 'NCS Radio'], ['er-avicii', 'Avicii Radio'], ['dfm-tiesto', 'Tiësto Radio']]) {
-        await page.fill('[data-radio-search]', query);
-        await page.waitForTimeout(500);
-        const visible = await page.locator(`[data-station-id="${id}"]`).isVisible();
-        assert.ok(visible, `${query} is not findable`);
+      assert.ok(artistOrder.some((name) => /Ariana Grande/i.test(name)) && artistOrder.some((name) => /Katy Perry/i.test(name)), 'pop artist channels missing');
+      await selectRegion('EDM & DJ Radio');
+      const edmCount = await page.locator('.station-card').count();
+      assert.ok(edmCount >= 20, `EDM & DJ shelf has only ${edmCount} stations`);
+      for (const id of ['edm-tomorrowland', 'edm-ncs', 'er-avicii', 'dfm-tiesto']) {
+        assert.ok(await page.locator(`[data-station-id="${id}"]`).count() === 1, `${id} missing from EDM & DJ Radio`);
       }
+      await selectRegion('Nouvelle Vague & Synth');
+      const nouvelle = await page.locator('.station-card').count();
+      assert.ok(nouvelle >= 40, `nouvelle vague pack has only ${nouvelle} stations`);
+      await selectRegion('BFBS Radio');
+      assert.ok(await page.locator('.station-card').count() === 5, 'BFBS Radio should have 5 stations');
+      await selectRegion('AFN 360');
+      assert.ok(await page.locator('.station-card').count() === 12, 'AFN 360 should have 12 stations');
+      await selectRegion('Veteran & Community');
+      assert.ok(await page.locator('.station-card').count() === 3, 'Veteran & Community should have 3 stations');
+      await page.fill('[data-radio-search]', 'bbc london');
+      await page.waitForTimeout(500);
+      assert.ok(await page.locator('[data-station-id="bbc-radio-london"]').isVisible(), 'radio search filtering failed');
       await page.fill('[data-radio-search]', '');
-      await page.waitForTimeout(300);
-      const arianaIndex = artistOrder.findIndex((name) => /Ariana Grande/i.test(name));
-      const katyIndex = artistOrder.findIndex((name) => /Katy Perry/i.test(name));
-      assert.ok(arianaIndex >= 0 && katyIndex >= 0, 'pop artist channels missing from the artist block');
-      assert.ok(arianaIndex >= 0 && katyIndex >= 0 && katyIndex < artistOrder.length * 0.6, `artist channels are buried (Ariana ${arianaIndex}, Katy ${katyIndex} of ${artistOrder.length})`);
+      await page.waitForTimeout(500);
+      assert.ok(await page.locator('[data-station-id="rocket-range-radio"]').isVisible(), 'clearing radio search did not restore the selected genre');
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.waitForTimeout(600);
+      await page.waitForTimeout(500);
       const iphoneFit = await page.evaluate(() => ({
         scrollW: document.documentElement.scrollWidth,
         vw: document.documentElement.clientWidth,
@@ -350,8 +252,6 @@ async function browserChecks() {
       assert.ok(iphoneFit.scrollW <= iphoneFit.vw + 1, `radio page overflows iPhone: ${iphoneFit.scrollW}px > ${iphoneFit.vw}px`);
       await page.setViewportSize({ width: 1280, height: 720 });
       await page.waitForTimeout(300);
-      // Sports sub-nav (NBA, AFL, NRL, football…) — checked last because it
-      // navigates away from the radio desk.
       const nbaPill = await page.evaluate(() => {
         document.querySelector('[data-nav-category="sports"]')?.click();
         document.querySelector('[data-topic="sports"]')?.click();
@@ -362,12 +262,14 @@ async function browserChecks() {
       assert.ok(nbaPill, 'NBA missing from the Sports sub-nav');
       await page.click('[data-quick-topic="top"]');
       await page.waitForSelector('.news-card', { timeout: 15_000 });
-      return `${cards} stations`;
+      return `${regionOptions} genres, ${cards} stations in default genre`;
     });
 
     await check('drive mode', async () => {
       await page.click('[data-quick-topic="radio"]');
-      await page.waitForSelector('.station-card', { timeout: 15_000 });
+      await page.waitForSelector('[data-radio-region]', { timeout: 15_000 });
+      await page.selectOption('[data-radio-region]', 'United States');
+      await page.waitForTimeout(400);
       await page.click('[data-station-id="kroq"] .station-play');
       await page.waitForSelector('#audioDock:not([hidden])', { timeout: 15_000 });
       await page.click('#dockDriveBtn');

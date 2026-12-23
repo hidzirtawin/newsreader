@@ -390,7 +390,7 @@ const state = {
   toastHideTimer: null,
   listenMode: '',
   radioQuery: '',
-  radioShowAll: false,
+  radioRegion: '',
   libraryQuery: '',
   libraryCollection: 'all',
   readerChapters: [],
@@ -7646,16 +7646,18 @@ function renderRadioView() {
     // Unlisted regions slot in just before the artist block.
     return index === -1 ? artistRank - 0.5 : index;
   };
+  const ALL_REGIONS = [...new Set(RADIO_STATIONS.map((station) => station.region))]
+    .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
   const favoriteIds = readFavoriteStationIds();
   const favoriteStations = RADIO_STATIONS.filter((station) => favoriteIds.has(station.id));
 
-  // --- Only render the first 6 regions initially for fast first paint ---
-  // "View all regions" (or typing a search) switches to the full catalogue.
-  const ALL_REGIONS = [...new Set(RADIO_STATIONS.map((station) => station.region))]
-    .sort((left, right) => regionRank(left) - regionRank(right) || left.localeCompare(right));
-  const showAllRegions = state.radioShowAll || Boolean(String(state.radioQuery || '').trim());
-  const INITIAL_REGIONS = showAllRegions ? ALL_REGIONS : ALL_REGIONS.slice(0, 6);
-  const remainingRegions = showAllRegions ? [] : ALL_REGIONS.slice(6);
+  const storedRegion = state.radioRegion || safeGet('newsreader_radio_region_v1') || '';
+  const validStored = ALL_REGIONS.includes(storedRegion) || (storedRegion === '__favourites' && favoriteStations.length);
+  const selectedRegion = validStored ? storedRegion : ALL_REGIONS[0];
+  state.radioRegion = selectedRegion;
+
+  const query = String(state.radioQuery || '').trim();
+  const tokens = searchTokens(query);
 
   const stationCard = (station) => {
     const playing = isRadioPlaying(station.id);
@@ -7683,22 +7685,51 @@ function renderRadioView() {
       <div class="station-grid">${stations.map(stationCard).join('')}</div>
     </section>`;
 
-  // Render initial regions + remaining button
-  const initialRegionSections = INITIAL_REGIONS.map((region) => {
+  const stationsForRegion = (region) => {
     const stations = RADIO_STATIONS.filter(
       (station) => station.region === region && !favoriteIds.has(station.id),
     );
     if (region === ARTIST_REGION) {
       stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
     }
-    return stations.length ? regionSection(region, stations) : '';
-  }).join('');
+    return stations;
+  };
 
-  const viewAllHtml = remainingRegions.length
-    ? `<div class="view-all-regions">
-         <button type="button" class="view-all-btn" data-view-all-regions>View all ${remainingRegions.length} regions</button>
-       </div>`
-    : '';
+  let bodyMarkup = '';
+  if (tokens.length) {
+    const grouped = new Map();
+    for (const station of RADIO_STATIONS) {
+      const match = searchFieldsScore([
+        station.name, station.region, station.frequency || '', station.language || '', station.description || '',
+      ], query) >= 0;
+      if (!match) continue;
+      if (!grouped.has(station.region)) grouped.set(station.region, []);
+      grouped.get(station.region).push(station);
+    }
+    bodyMarkup = ALL_REGIONS.filter((region) => grouped.has(region)).map((region) => {
+      const stations = grouped.get(region);
+      if (region === ARTIST_REGION) {
+        stations.sort((left, right) => String(left.name).localeCompare(String(right.name)));
+      }
+      return regionSection(region, stations);
+    }).join('');
+  } else if (selectedRegion === '__favourites') {
+    bodyMarkup = favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : '';
+  } else {
+    const parts = [];
+    if (favoriteStations.length) parts.push(regionSection('★ Favourites', favoriteStations));
+    const stations = stationsForRegion(selectedRegion);
+    if (stations.length) parts.push(regionSection(selectedRegion, stations));
+    bodyMarkup = parts.join('');
+  }
+
+  const regionOptions = [
+    ...(favoriteStations.length ? [`<option value="__favourites"${selectedRegion === '__favourites' ? ' selected' : ''}>★ Favourites (${favoriteStations.length})</option>`] : []),
+    ...ALL_REGIONS.map((region) => {
+      const count = RADIO_STATIONS.filter((station) => station.region === region).length;
+      return `<option value="${esc(region)}"${selectedRegion === region ? ' selected' : ''}>${esc(region)} (${count})</option>`;
+    }),
+  ].join('');
 
   els.feedList.innerHTML = `<div class="listen-view">
     <div class="listen-hero">
@@ -7710,12 +7741,16 @@ function renderRadioView() {
         <input id="radioSearchInput" type="search" class="podcast-search-input" data-radio-search placeholder="Search ${RADIO_STATIONS.length} stations — artist, genre, city, country…" value="${esc(state.radioQuery || '')}" autocomplete="off">
         <button type="button" class="podcast-search-clear" data-clear-radio-search aria-label="Clear station search"${state.radioQuery ? '' : ' hidden'}>×</button>
       </div>
+      <div class="podcast-picker radio-region-picker">
+        <label class="podcast-picker-label" for="radioRegionSelect">Genre / region</label>
+        <select id="radioRegionSelect" class="podcast-select" data-radio-region aria-label="Choose a radio genre or region">
+          ${regionOptions}
+        </select>
+      </div>
       <p class="radio-search-status" data-radio-search-status hidden></p>
     </div>
     <p class="listen-empty" data-radio-no-results hidden>No stations match your search.</p>
-    ${favoriteStations.length ? regionSection('★ Favourites', favoriteStations) : ''}
-    ${initialRegionSections}
-    ${viewAllHtml}
+    ${bodyMarkup}
   </div>`;
 
   setStatus(`Live radio · ${RADIO_STATIONS.length} stations · news, music, classical, soundtracks, poetry`);
@@ -7728,32 +7763,18 @@ function applyRadioFilter() {
   const status = document.querySelector('[data-radio-search-status]');
   const noResults = document.querySelector('[data-radio-no-results]');
   const clearBtn = document.querySelector('[data-clear-radio-search]');
+  if (clearBtn) clearBtn.hidden = !query;
   if (!query) {
-    cards.forEach((card) => { card.hidden = false; });
-    document.querySelectorAll('.listen-region').forEach((section) => { section.hidden = false; });
     if (status) status.hidden = true;
     if (noResults) noResults.hidden = true;
-    if (clearBtn) clearBtn.hidden = true;
     return;
   }
-  let visible = 0;
-  cards.forEach((card) => {
-    const station = RADIO_STATIONS.find((item) => item.id === card.dataset.stationId);
-    const match = station && searchFieldsScore([
-      station.name, station.region, station.frequency || '', station.language || '', station.description || '',
-    ], query) >= 0;
-    card.hidden = !match;
-    if (match) visible += 1;
-  });
-  document.querySelectorAll('.listen-region').forEach((section) => {
-    section.hidden = ![...section.querySelectorAll('.station-card')].some((card) => !card.hidden);
-  });
+  const visible = cards.filter((card) => !card.hidden).length;
   if (status) {
     status.textContent = `${visible} station${visible === 1 ? '' : 's'} match “${query}”`;
     status.hidden = false;
   }
   if (noResults) noResults.hidden = visible > 0;
-  if (clearBtn) clearBtn.hidden = false;
 }
 
 function isExternalPodcast(show) {
@@ -8283,6 +8304,7 @@ let addShowsTimer = null;
 let addShowsAbort = null;
 let podcastDirectoryTimer = null;
 let podcastDirectoryAbort = null;
+let podcastSearchTimer = null;
 
 function scheduleAddShowsSearch(term) {
   state.addShowsQuery = term;
@@ -8978,23 +9000,30 @@ function selectedPodcastShow() {
 
 function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
   const normalized = String(query || '').trim().toLowerCase();
+  const tokens = searchTokens(query);
   const grouped = new Map();
   for (const item of visiblePodcastShows()) {
     const group = podcastGroupFor(item);
     if (!grouped.has(group)) grouped.set(group, []);
     grouped.get(group).push(item);
   }
-  const tokens = searchTokens(query);
-  const episodeHit = (item) => tokens.length && (state.podcastEpisodeMap[item.id] || []).some((episode) => searchFieldsScore([episode.title, `${item.name} ${item.publisher || ''} ${item.hosts || ''}`, episode.description || ''], query) >= 0);
-  const matches = (item) => !tokens.length || podcastSearchScore(item, query) >= 0 || episodeHit(item);
+  const scoreCache = new Map();
+  const scoreFor = (item) => {
+    let score = scoreCache.get(item.id);
+    if (score === undefined) {
+      score = podcastSearchScore(item, query);
+      scoreCache.set(item.id, score);
+    }
+    return score;
+  };
+  const matches = (item) => !tokens.length || scoreFor(item) >= 0;
   const effectiveFilter = normalized ? 'all' : filter;
   const options = PODCAST_GROUPS.filter((group) => grouped.has(group) && (effectiveFilter === 'all' || group === effectiveFilter))
     .map((group) => {
       const items = [...grouped.get(group)].filter(matches).sort((left, right) => {
         if (tokens.length) {
-          const leftScore = Math.max(podcastSearchScore(left, query), 0);
-          const rightScore = Math.max(podcastSearchScore(right, query), 0);
-          if (rightScore !== leftScore) return rightScore - leftScore;
+          const diff = scoreFor(right) - scoreFor(left);
+          if (diff) return diff;
         }
         return left.name.localeCompare(right.name);
       });
@@ -9009,16 +9038,20 @@ function podcastOptionsMarkup(query = '', selectedId = '', filter = 'all') {
 function podcastSearchResultsMarkup(query = '') {
   const tokens = searchTokens(query);
   if (!tokens.length) return '';
-  const shows = visiblePodcastShows()
+  const allShows = visiblePodcastShows();
+  const shows = allShows
     .map((item) => ({ item, score: podcastSearchScore(item, query) }))
     .filter((entry) => entry.score >= 0)
     .sort((left, right) => right.score - left.score || left.item.name.localeCompare(right.item.name))
     .slice(0, 8)
     .map((entry) => entry.item);
   const scoredEpisodes = [];
-  for (const show of visiblePodcastShows()) {
-    for (const episode of state.podcastEpisodeMap[show.id] || []) {
-      const score = searchFieldsScore([episode.title, `${show.name} ${show.publisher || ''} ${show.hosts || ''}`, episode.description || ''], query);
+  for (const show of allShows) {
+    const episodesForShow = state.podcastEpisodeMap[show.id];
+    if (!episodesForShow?.length) continue;
+    const showMeta = `${show.name} ${show.publisher || ''} ${show.hosts || ''}`;
+    for (const episode of episodesForShow) {
+      const score = searchFieldsScore([episode.title, showMeta, episode.description || ''], query);
       if (score < 0) continue;
       scoredEpisodes.push({ show, episode, score });
     }
@@ -12205,14 +12238,6 @@ document.addEventListener('keydown', (event) => {
 });
 
 els.feedList.addEventListener('click', (event) => {
-  if (event.target.closest('[data-view-all-regions]')) {
-    event.preventDefault();
-    const scrollY = window.scrollY;
-    state.radioShowAll = true;
-    renderRadioView();
-    window.scrollTo(0, scrollY);
-    return;
-  }
   if (event.target.closest('[data-add-podcast]')) {
     event.preventDefault();
     addPodcastFromPrompt();
@@ -12396,9 +12421,9 @@ els.feedList.addEventListener('click', (event) => {
   const clearRadioSearch = event.target.closest('[data-clear-radio-search]');
   if (clearRadioSearch) {
     state.radioQuery = '';
+    renderRadioView();
     const input = document.getElementById('radioSearchInput');
     if (input) { input.value = ''; input.focus(); }
-    applyRadioFilter();
     return;
   }
   const clearPodcastSearch = event.target.closest('[data-clear-podcast-search]');
@@ -12581,38 +12606,39 @@ els.feedList.addEventListener('input', (event) => {
   const radioInput = event.target.closest('[data-radio-search]');
   if (radioInput) {
     state.radioQuery = radioInput.value;
-    if (String(radioInput.value || '').trim() && !state.radioShowAll) {
-      state.radioShowAll = true;
-      renderRadioView();
-      const freshInput = document.getElementById('radioSearchInput');
-      if (freshInput) {
-        freshInput.focus();
-        const end = freshInput.value.length;
-        try { freshInput.setSelectionRange(end, end); } catch { /* noop */ }
-      }
-      return;
+    renderRadioView();
+    const freshInput = document.getElementById('radioSearchInput');
+    if (freshInput) {
+      freshInput.focus();
+      const end = freshInput.value.length;
+      try { freshInput.setSelectionRange(end, end); } catch { /* noop */ }
     }
-    applyRadioFilter();
     return;
   }
   const input = event.target.closest('[data-podcast-search]');
   if (!input) return;
-  state.podcastQuery = input.value;
-  if (input.value) {
+  const value = input.value;
+  state.podcastQuery = value;
+  if (value) {
     state.podcastFilter = 'all';
     const groupSelect = document.getElementById('podcastGroupSelect');
     if (groupSelect) groupSelect.value = 'all';
   }
-  const select = document.getElementById('podcastShowSelect');
-  if (select) select.innerHTML = podcastOptionsMarkup(state.podcastQuery, selectedPodcastShow().id, state.podcastFilter);
   const clear = document.querySelector('[data-clear-podcast-search]');
-  if (clear) clear.hidden = !input.value;
-  const results = document.querySelector('[data-podcast-search-results]');
-  if (results) {
-    results.innerHTML = podcastSearchResultsMarkup(state.podcastQuery);
-    results.hidden = !state.podcastQuery;
+  if (clear) clear.hidden = !value;
+  clearTimeout(podcastSearchTimer);
+  const applySearch = () => {
+    if (state.podcastQuery !== value) return;
+    const select = document.getElementById('podcastShowSelect');
+    if (select) select.innerHTML = podcastOptionsMarkup(state.podcastQuery, selectedPodcastShow().id, state.podcastFilter);
+    refreshPodcastSearchResults();
+    schedulePodcastDirectorySearch(value);
+  };
+  if (!value) {
+    applySearch();
+    return;
   }
-  schedulePodcastDirectorySearch(input.value);
+  podcastSearchTimer = setTimeout(applySearch, 140);
 });
 
 els.feedList.addEventListener('keydown', (event) => {
@@ -12646,6 +12672,14 @@ els.feedList.addEventListener('keydown', (event) => {
 });
 
 els.feedList.addEventListener('change', (event) => {
+  const radioRegionSelect = event.target.closest('[data-radio-region]');
+  if (radioRegionSelect) {
+    state.radioRegion = radioRegionSelect.value;
+    state.radioQuery = '';
+    safeSet('newsreader_radio_region_v1', state.radioRegion);
+    renderRadioView();
+    return;
+  }
   const stashFile = event.target.closest('[data-stash-file]');
   if (stashFile && stashFile.files?.[0]) {
     const file = stashFile.files[0];

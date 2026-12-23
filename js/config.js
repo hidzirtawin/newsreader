@@ -11072,6 +11072,18 @@ export const PODCAST_SHOWS = [
     site: 'https://swotpal.com',
     description: 'Practical mental frameworks and thinking tools for strategy, prioritization and better decisions.',
   },
+  {
+    id: 'prosperity-question',
+    name: 'The Prosperity Question',
+    publisher: 'The Institute of Public Affairs',
+    hosts: 'Institute of Public Affairs',
+    region: 'Australia',
+    category: 'Markets & Forecasting',
+    group: 'Markets & Forecasting',
+    feedUrl: 'https://feed.podbean.com/TheProsperityQuestion/feed.xml',
+    site: 'https://TheProsperityQuestion.podbean.com',
+    description: 'Big questions on Australian prosperity, economic reform, productivity and public policy from the Institute of Public Affairs.',
+  },
 ];
 
 /* After Dark is a private shelf: it is hidden from every search bar and
