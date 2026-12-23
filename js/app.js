@@ -9124,17 +9124,19 @@ let podcastAiRunToken = 0;
 const podcastAiPipelinePromises = new Map();
 const podcastAiCache = new Map();
 const PODCAST_AI_MODELS = {
+  server: { id: '', label: 'Server Whisper Large', size: 'online' },
   tiny: { id: 'Xenova/whisper-tiny', label: 'Whisper Tiny', size: '~45 MB' },
   base: { id: 'Xenova/whisper-base', label: 'Whisper Base', size: '~80 MB' },
   small: { id: 'Xenova/whisper-small', label: 'Whisper Small', size: '~250 MB' },
 };
 function selectedPodcastAiModelKey(value) {
-  const key = value || safeGet('newsreader_podcast_ai_model_v1') || 'tiny';
-  return PODCAST_AI_MODELS[key] ? key : 'tiny';
+  const key = value || safeGet('newsreader_podcast_ai_model_v2') || 'server';
+  return PODCAST_AI_MODELS[key] ? key : 'server';
 }
 function loadPodcastAiTranscriber(modelKey = 'tiny') {
   const key = selectedPodcastAiModelKey(modelKey);
   const model = PODCAST_AI_MODELS[key];
+  if (!model?.id) throw new Error('server-model');
   if (!podcastAiPipelinePromises.has(key)) {
     const promise = (async () => {
       const mod = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5');
@@ -9148,6 +9150,32 @@ function loadPodcastAiTranscriber(modelKey = 'tiny') {
     podcastAiPipelinePromises.set(key, promise);
   }
   return podcastAiPipelinePromises.get(key);
+}
+
+async function checkPodcastAiServer() {
+  try {
+    const response = await fetch(`${REMOTE_DATA_BASE}/podcast-transcribe`, {
+      method: 'GET',
+      signal: AbortSignal.timeout(10000),
+    });
+    const data = await response.json().catch(() => null);
+    if (response.ok && data?.ok) return { ok: true };
+    return { ok: false, reason: data?.error || `http-${response.status}` };
+  } catch {
+    return { ok: false, reason: 'offline' };
+  }
+}
+
+async function transcribePodcastAiServerChunk(buffer, lang) {
+  const response = await fetch(`${REMOTE_DATA_BASE}/podcast-transcribe?lang=${encodeURIComponent(lang === 'malay' ? 'ms' : 'en')}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'audio/mpeg' },
+    body: buffer,
+    signal: AbortSignal.timeout(90000),
+  });
+  const data = await response.json().catch(() => null);
+  if (!response.ok || !data?.ok) throw new Error(`server-${data?.error || response.status}`);
+  return String(data.text || '');
 }
 
 function podcastAiModalElements() {
@@ -9530,8 +9558,8 @@ function summarizePodcastTranscript(text, language = 'english', context = '') {
 async function startPodcastAiForEpisode(episode, language = 'english', { force = false, modelKey = '' } = {}) {
   if (!episode) return;
   const lang = language === 'malay' ? 'malay' : 'english';
+  const malay = lang === 'malay';
   const modelChoice = selectedPodcastAiModelKey(modelKey);
-  const model = PODCAST_AI_MODELS[modelChoice];
   podcastAiEpisode = episode;
   podcastAiRunToken += 1;
   const token = podcastAiRunToken;
@@ -9539,18 +9567,30 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
   if (ui.language) ui.language.value = lang;
   if (ui.model) ui.model.value = modelChoice;
   safeSet('newsreader_podcast_ai_language_v1', lang);
-  safeSet('newsreader_podcast_ai_model_v1', modelChoice);
+  safeSet('newsreader_podcast_ai_model_v2', modelChoice);
   resetPodcastAiView(episode);
-  const cacheKey = `${episode.id}|${lang}|${modelChoice}`;
+  const cancelled = () => token !== podcastAiRunToken;
+  let useServer = false;
+  let serverFallback = '';
+  if (modelChoice === 'server') {
+    setPodcastAiStatus(malay ? 'Menyemak pelayan AI…' : 'Checking AI server…');
+    const check = await checkPodcastAiServer();
+    if (cancelled()) return;
+    if (check.ok) useServer = true;
+    else {
+      serverFallback = check.reason || 'unavailable';
+    }
+  }
+  const effectiveModelChoice = modelChoice === 'server' && !useServer ? 'base' : modelChoice;
+  const model = PODCAST_AI_MODELS[effectiveModelChoice];
+  const cacheKey = `${episode.id}|${lang}|${effectiveModelChoice}`;
   const cached = podcastAiCache.get(cacheKey);
   if (cached && !force) {
     renderPodcastAiResult(cached);
     setPodcastAiStatus(lang === 'malay' ? 'Dimuatkan daripada cache peranti ini.' : 'Loaded from this device’s cache.');
     return;
   }
-  const cancelled = () => token !== podcastAiRunToken;
   if (ui.run) ui.run.disabled = true;
-  const malay = lang === 'malay';
   let activeAudioCtx = null;
   try {
     setPodcastAiStatus(malay ? 'Menyemak audio…' : 'Checking audio…');
@@ -9640,16 +9680,37 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
       audioStart = totalBytes && endOfTag >= totalBytes ? 0 : endOfTag;
     }
     setPodcastAiProgress(0.05);
-    setPodcastAiStatus(malay
-      ? `Memuatkan ${model.label} (${model.size} — muat turun pertama)…`
-      : `Loading ${model.label} (${model.size} first download)…`);
-    const transcriber = await loadPodcastAiTranscriber(modelChoice);
-    if (cancelled()) return;
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if (!AudioCtx) throw new Error('audio-unsupported');
-    activeAudioCtx = new AudioCtx();
-    try { await activeAudioCtx.resume(); } catch { /* decode still works when suspended */ }
+    let transcriber = null;
+    if (useServer) {
+      setPodcastAiStatus(malay ? 'Menghantar audio ke pelayan AI (Whisper Large)…' : 'Sending audio to the AI server (Whisper Large)…');
+    } else {
+      const loadingLine = malay
+        ? `Memuatkan ${model.label} (${model.size} — muat turun pertama)…`
+        : `Loading ${model.label} (${model.size} first download)…`;
+      const fallbackLine = modelChoice === 'server'
+        ? (serverFallback === 'ai-not-configured'
+          ? (malay ? 'Pelayan AI belum dikonfigurasi — guna Whisper Base pada peranti.' : 'AI server not configured — using Whisper Base on device.')
+          : (malay ? 'Pelayan AI tidak tersedia — guna Whisper Base pada peranti.' : 'AI server unavailable — using Whisper Base on device.'))
+        : '';
+      setPodcastAiStatus(fallbackLine ? `${fallbackLine} ${loadingLine}` : loadingLine);
+      transcriber = await loadPodcastAiTranscriber(effectiveModelChoice);
+      if (cancelled()) return;
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) throw new Error('audio-unsupported');
+      activeAudioCtx = new AudioCtx();
+      try { await activeAudioCtx.resume(); } catch { /* decode still works when suspended */ }
+    }
     const parts = [];
+    const appendServerText = (rawText) => {
+      const raw = String(rawText || '');
+      const speech = filterPodcastAiSpeech(raw);
+      if (!speech) return;
+      const text = cleanPodcastAiTranscript(speech);
+      if (!text) return;
+      if (raw.length > 400 && text.length < raw.length * 0.22) return;
+      if (!/[a-zA-ZÀ-ÿ]{3,}/.test(text)) return;
+      parts.push(text);
+    };
     const CHUNK_BYTES = 1024 * 1024;
     const whisperWindow = 16000 * 30;
     const transcribeAudio = async (audio) => {
@@ -9701,9 +9762,12 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
         const fraction = totalBytes ? Math.min(1, offset / totalBytes) : 0;
         const percent = Math.round(fraction * 100);
         setPodcastAiProgress(0.06 + fraction * 0.86);
+        const modeLabel = useServer
+          ? (malay ? 'transkripsi pelayan' : 'cloud transcription')
+          : (malay ? 'memuat turun & menstranskripsi' : 'downloading & transcribing');
         setPodcastAiStatus(malay
-          ? `Bahagian ${chunkNumber}${totalChunks ? ` daripada ${totalChunks}` : ''}: memuat turun & menstranskripsi — ${percent}% audio`
-          : `Part ${chunkNumber}${totalChunks ? ` of ${totalChunks}` : ''}: downloading & transcribing — ${percent}% of audio`);
+          ? `Bahagian ${chunkNumber}${totalChunks ? ` daripada ${totalChunks}` : ''}: ${modeLabel} — ${percent}% audio`
+          : `Part ${chunkNumber}${totalChunks ? ` of ${totalChunks}` : ''}: ${modeLabel} — ${percent}% of audio`);
         const settled = await pendingChunks.get(offset);
         pendingChunks.delete(offset);
         if (settled?.error) {
@@ -9716,36 +9780,54 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
         }
         const buffer = settled?.buffer;
         if (!buffer || buffer.byteLength === 0) break;
-        let audio = null;
-        try {
-          audio = await decodePodcastAiMp3Chunk(buffer, activeAudioCtx);
-          failedChunks = 0;
-        } catch {
-          // A range can start/end mid-frame. Skip that boundary and keep going.
-          failedChunks += 1;
-          if (failedChunks >= 6 && !parts.length) throw new Error('decode-failed');
+        if (useServer) {
+          try {
+            const rawText = await transcribePodcastAiServerChunk(buffer, lang);
+            failedChunks = 0;
+            appendServerText(rawText);
+          } catch {
+            failedChunks += 1;
+            if (failedChunks >= 2) throw new Error('server-failed');
+          }
+        } else {
+          let audio = null;
+          try {
+            audio = await decodePodcastAiMp3Chunk(buffer, activeAudioCtx);
+            failedChunks = 0;
+          } catch {
+            // A range can start/end mid-frame. Skip that boundary and keep going.
+            failedChunks += 1;
+            if (failedChunks >= 6 && !parts.length) throw new Error('decode-failed');
+          }
+          if (audio && audio.length) await transcribeAudio(audio);
+          audio = null;
         }
-        if (audio && audio.length) await transcribeAudio(audio);
-        audio = null;
         if (cancelled()) return;
         offset = end + 1;
         if (!totalBytes && buffer.byteLength < CHUNK_BYTES) break;
       }
       pendingChunks.clear();
     } else {
-      // Small non-MP3 file: safe to decode in one go.
+      // Small non-MP3 file: send to server or decode in one go on device.
       if (!totalBytes) throw new Error('format-unsupported');
       setPodcastAiProgress(0.12);
       setPodcastAiStatus(malay ? 'Memuat turun audio…' : 'Downloading audio…');
       const full = await fetchPodcastAiRange(source, 0, totalBytes - 1);
       if (cancelled()) return;
-      setPodcastAiProgress(0.22);
-      setPodcastAiStatus(malay ? 'Menyahkod audio…' : 'Decoding audio…');
-      const audio = await decodePodcastAiAudio(full, activeAudioCtx);
-      if (cancelled()) return;
-      setPodcastAiProgress(0.3);
-      setPodcastAiStatus(malay ? 'Menstranskripsi…' : 'Transcribing…');
-      await transcribeAudio(audio);
+      if (useServer) {
+        setPodcastAiProgress(0.24);
+        setPodcastAiStatus(malay ? 'Menghantar audio ke pelayan AI…' : 'Sending audio to the AI server…');
+        const rawText = await transcribePodcastAiServerChunk(full, lang);
+        appendServerText(rawText);
+      } else {
+        setPodcastAiProgress(0.22);
+        setPodcastAiStatus(malay ? 'Menyahkod audio…' : 'Decoding audio…');
+        const audio = await decodePodcastAiAudio(full, activeAudioCtx);
+        if (cancelled()) return;
+        setPodcastAiProgress(0.3);
+        setPodcastAiStatus(malay ? 'Menstranskripsi…' : 'Transcribing…');
+        await transcribeAudio(audio);
+      }
     }
     const transcript = cleanPodcastAiTranscript(filterPodcastAiSpeech(parts.join('\n\n')));
     if (!transcript) throw new Error('empty-transcript');
@@ -9758,11 +9840,15 @@ async function startPodcastAiForEpisode(episode, language = 'english', { force =
     renderPodcastAiResult(result);
     setPodcastAiProgress(1);
     setPodcastAiStatus(malay
-      ? 'Selesai — transkrip dan ringkasan dijana pada peranti ini.'
-      : 'Done — transcript and summary generated on this device.');
+      ? `Selesai — transkrip dan ringkasan dijana${useServer ? ' melalui pelayan AI' : ' pada peranti ini'}.`
+      : `Done — transcript and summary generated${useServer ? ' via the AI server' : ' on this device'}.`);
   } catch (error) {
     if (cancelled()) return;
     const code = String(error?.message || error);
+    if (useServer && code === 'server-failed') {
+      startPodcastAiForEpisode(episode, lang, { force: true, modelKey: 'base' });
+      return;
+    }
     const friendly = code === 'format-too-large'
       ? (malay ? 'Format audio episod ini terlalu besar untuk diproses pada peranti ini.' : 'This episode’s audio format is too large to transcribe on this device.')
       : code === 'format-unsupported'
@@ -14731,7 +14817,7 @@ document.getElementById('podcastAiLanguage')?.addEventListener('change', (event)
 });
 document.getElementById('podcastAiModel')?.addEventListener('change', (event) => {
   const modelKey = selectedPodcastAiModelKey(event.target?.value);
-  safeSet('newsreader_podcast_ai_model_v1', modelKey);
+  safeSet('newsreader_podcast_ai_model_v2', modelKey);
   const language = document.getElementById('podcastAiLanguage')?.value === 'malay' ? 'malay' : 'english';
   if (podcastAiEpisode) startPodcastAiForEpisode(podcastAiEpisode, language, { modelKey });
 });

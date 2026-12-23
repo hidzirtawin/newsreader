@@ -2366,6 +2366,39 @@ export default {
       }
     }
 
+    if (url.pathname === '/podcast-transcribe') {
+      if (request.method === 'GET') {
+        if (!env.AI) return json({ ok: false, error: 'ai-not-configured' }, { status: 503, cache: 'no-store' });
+        return json({ ok: true, model: env.WHISPER_MODEL || '@cf/openai/whisper-large-v3-turbo' }, { cache: 'no-store' });
+      }
+      if (request.method !== 'POST') return json({ ok: false, error: 'method-not-allowed' }, { status: 405 });
+      if (!env.AI) return json({ ok: false, error: 'ai-not-configured' }, { status: 503 });
+      const length = Number(request.headers.get('content-length') || 0);
+      if (length > 15 * 1024 * 1024) return json({ ok: false, error: 'too-large' }, { status: 413 });
+      const langParam = String(url.searchParams.get('lang') || 'en').toLowerCase();
+      const language = langParam === 'ms' || langParam === 'malay' ? 'ms' : 'en';
+      try {
+        const audio = await request.arrayBuffer();
+        if (!audio.byteLength) return json({ ok: false, error: 'empty-audio' }, { status: 400 });
+        const bytes = new Uint8Array(audio);
+        let binary = '';
+        const chunkSize = 0x8000;
+        for (let i = 0; i < bytes.length; i += chunkSize) {
+          binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+        }
+        const result = await env.AI.run(env.WHISPER_MODEL || '@cf/openai/whisper-large-v3-turbo', {
+          audio: btoa(binary),
+          language,
+          task: 'transcribe',
+          vad_filter: true,
+        });
+        const text = String(result?.text || result?.result?.text || '').trim();
+        return json({ ok: true, text, language }, { cache: 'no-store' });
+      } catch (error) {
+        return json({ ok: false, error: 'transcribe-failed', detail: String(error?.message || error).slice(0, 200) }, { status: 502 });
+      }
+    }
+
     if (url.pathname === '/youtube-recent') {
       const channelId = String(url.searchParams.get('channelId') || '').trim();
       const playlistId = String(url.searchParams.get('playlistId') || '').trim();

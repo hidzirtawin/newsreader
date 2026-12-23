@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./css/styles.css?v=363">
+  <link rel="stylesheet" href="./css/styles.css?v=364">
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to headlines</a>
@@ -591,6 +591,7 @@
           <div class="podcast-picker">
             <label class="podcast-picker-label" for="podcastAiModel">Whisper model</label>
             <select id="podcastAiModel" class="podcast-select">
+              <option value="server">☁ Server — Whisper Large (online)</option>
               <option value="tiny">Fast — Tiny (~45 MB)</option>
               <option value="base">Better — Base (~80 MB)</option>
               <option value="small">Best — Small (~250 MB)</option>
@@ -608,7 +609,7 @@
           <h3 class="podcast-ai-section-title">Transcript / Transkrip</h3>
           <div id="podcastAiTranscript" class="podcast-ai-transcript"></div>
         </section>
-        <p class="podcast-ai-note">Pick the language spoken in the episode and the Whisper model: Tiny is fastest, Base is more accurate, Small is best but heavy (desktop). Ads and music are skipped automatically. / Pilih bahasa dan model Whisper: Tiny paling laju, Base lebih tepat, Small paling baik tetapi berat (desktop). Iklan dan muzik dilangkau secara automatik.</p>
+        <p class="podcast-ai-note">Pick the language and Whisper model. Server uses Whisper Large in the cloud when available, otherwise falls back to Whisper Base on this device. Tiny/Base/Small run fully on-device. Ads and music are skipped automatically. / Pilih bahasa dan model Whisper. Pelayan menggunakan Whisper Large di awan jika tersedia, jika tidak ia menggunakan Whisper Base pada peranti. Ads dan muzik dilangkau secara automatik.</p>
       </div>
     </div>
   </div>

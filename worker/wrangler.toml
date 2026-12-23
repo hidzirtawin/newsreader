@@ -9,3 +9,6 @@ crons = ["*/10 * * * *", "5,15,25,35,45,55 * * * *"]
 [[kv_namespaces]]
 binding = "NEWS"
 id = "792100cf7e934ba7bdb4b36304df1453"
+
+[ai]
+binding = "AI"
