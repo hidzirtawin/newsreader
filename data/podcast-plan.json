@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:11:41.154Z",
+  "updatedAt": "2026-12-23T05:38:22.863Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -3120,6 +3120,21 @@
       "id": "wealth-beyond-riches",
       "name": "Wealth Beyond Riches",
       "feedUrl": "https://rss.buzzsprout.com/2289075.rss"
+    },
+    {
+      "id": "your-prosperity",
+      "name": "Your Prosperity",
+      "feedUrl": "https://anchor.fm/s/8f924ad4/podcast/rss"
+    },
+    {
+      "id": "prosperity-project-nz",
+      "name": "The Prosperity Project",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/78642240-fd54-47cc-9949-b260001f5433/podcast.rss"
+    },
+    {
+      "id": "prosperity-podcast-nicole-bremner",
+      "name": "Prosperity Podcast with Nicole Bremner",
+      "feedUrl": "https://rss.buzzsprout.com/1375666.rss"
     }
   ]
 }
