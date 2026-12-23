@@ -7201,6 +7201,8 @@ body.has-audio-dock .reader-service-frame {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  width: 100%;
+  max-width: 100%;
   min-width: 0;
   padding: 0;
   border: 0;
@@ -7218,6 +7220,8 @@ body.has-audio-dock .reader-service-frame {
 
 .my-shows-art {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   aspect-ratio: 1;
   border-radius: 12px;
   object-fit: cover;
