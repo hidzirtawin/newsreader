@@ -1,772 +1,4 @@
 {
-  "CBMi-AFBVV95cUxOQ1N6eWZDbzBRQVh2VzNXaFBUMnFaVzdpS2N0T3U5NlFZYm1uZ0lNQnlwd0c2WEFldmFRdWtTb1dsZU5FUzRjcHpHV2JHQnpqU0lFNExUVGoyR1Zka0pJSlFMOWFoZ0hmSnUtalBvZWpiUFFEMzNjTWJhREJiZWlhSHNFU2tYVXB5N0xQNTZZc1lRZ1lLczJWbjJZVW1pdVFtbUlKMFNiR09QTXhyUjZXc3MtempiX1Q1azd0U2NBaHhSQ0pfb3lUbk1fdjdCRUdyYkxHVFJzTU9xSTZKMDFhYk9ZQlRkeE5ETnZlUGFoUkNVUDgyOU9PWg": {
-    "url": "https://www.theaustralian.com.au/business/aviation/no-choice-virgin-australia-ground-staff-walk-off-job-at-major-airports/news-story/cea2ced4272f65b85798694893062f5a",
-    "at": 1795789851230
-  },
-  "CBMivAFBVV95cUxNcHByb0VWZ1U5THlzUnR2Q3l3alZ2bXJ0MkE0STJoZGQ5OF9LY3ZNb0pDb181RmJ6SEo3UFFld1FlMzVvY1FMRnVxamNpU2h4T29wR2VXSmYzbXhKRjBMdjNaM0xpdmFmbkdwS2ZvUFdGelRKV205OXRjWXhiMEJOenhlYS00MVdzeUZIY2VubVd5eHBPXzZkVS1WbFBzNzlQUEZWazJISFF2bVlHRDlWS3VubVVLb0I0RzRXTA": {
-    "url": "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-    "at": 1795789851230
-  },
-  "CBMixAFBVV95cUxNVmRMbS1aMjBWRHN4Z1JiSE5aRVJkRm55Y0ZyTUJWTXBObnlfNVVRVk1Qd2dncXAzVEdqcTFlcVhHXzBmQjRuZzl2c01Oc01JOGkzX2hQOUJMUm9KNUpRckt6eVVXNHJycGd0UkJ2U1JEal9aVFRzNVdIVnZKbVhpUy1wb1p3aDItck10QW5xZFZEVlNjUEpYeGF2ZHdzZEo4V2VhRXVpdW1tSjdjR1JROGI2VHJGdWZFYzJvUkpkM0ptWTlv": {
-    "url": "https://www.reuters.com/business/aerospace-defense/mileis-south-atlantic-ambitions-test-argentinas-military-limits-2026-11-27/",
-    "at": 1795789851230
-  },
-  "CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw": {
-    "url": "https://www.reuters.com/business/retail-consumer/global-fashion-brands-shift-orders-bangladesh-india-amid-unrest-2026-11-27/",
-    "at": 1795789851230
-  },
-  "CBMigAFBVV95cUxNV0lhcXh4ekJ2TGdyNjFPektIS0dSSl9xQXRheWJNMlg2M1Z2OTBxNjBUOEpUYjRLSENQTWhqTUQyaGNoYk9tcHJtOElRM1JvVWxfcUI2X25mYVJKZ0hFOFN6WllWTk1NNGUzcVQta1FzaFFlTGx0dm9MdXJtN05kLQ": {
-    "url": "https://www.cnn.com/2026/11/27/travel/museum-kunstpalast-exercise-scli-intl",
-    "at": 1795789851230
-  },
-  "CBMiuAFBVV95cUxOWWJleDNqeFIxY19DeHdSdjNfMWJKYkxMMmtnTWJkZzZDYzFidEVrOXZ0Und0eTJldEx1c1llcnp6VmhSRnJWczVGOXNwbUM5RVZPbDNOUmFPaTRzbWp6YnRtTFM1Y3FxREs5WkFKaUZzeUh3d0hhci1rWlB0QlEwbFNxY1h6bEI0Mkp3NG55aXRBc2JzVmstZk5xeE0wMWg5TS1jVnE5T2U4UlBGR3Y3V0hHZzlfM3B3": {
-    "url": "https://www.reuters.com/world/europe/spains-sanchez-insists-he-will-defy-polls-election-campaign-wraps-up-2026-11-27/",
-    "at": 1795789851230
-  },
-  "CBMiogFBVV95cUxQSkRzWlZEd2lWWUE0Q2xUdlRCQ2ZDYTZEbVFoaXhDMzdUT3NWbGV4YnplemF6NmVaRlVuNG04MzNoaURzRWR5WldGOXFPMGlPeEdPXzk3YkdpenBPelEwV3l3Y3c1bk9QWl9NN00xLTk5RzVfR2NsaUxBV0dVUXc4d3ptVUhlNW9lY1hYc01DeVFHU0gwaGRHdjZYNHdCYjE4blE": {
-    "url": "https://edition.cnn.com/2026/11/27/americas/argentina-women-soccer-coach-harassment-allegations-intl",
-    "at": 1795789851230
-  },
-  "CBMi7wFBVV95cUxPSnAwRFBPaC1pZTVBSUN6SGhUaE4xVGNkc3NUMWROLTVlUjVST1hnb3lGT211WlFYZzlFVGs5MXJjZ3lOYzVjTkRXWkJoT2VzVGxoWkRuaXhFandmcG9qRjdldEpfd2ZldHlseUF1SGdpOFU0VjlHQUVnbFBYODhkN1JGZ0VfSzgyWUdjd1FaRU1MMUhERU8yMXpiWFFiT2FGWXY0VURFanUyZHh4ZUlxellMa2JjQVRnaDZURlVocVljZ1lzV2pwMzlRZDRsQnVXS3F4QUpQUTl1V3NVNnJwaDhkTkpoZExPeGhidHJkVQ": {
-    "url": "https://www.theaustralian.com.au/news/supermarket-staff-threatened-with-knives-and-bats-in-victorian-retail-crime-surge/video/f91b83e8d06d650c43cd36857f49993e",
-    "at": 1795789851230
-  },
-  "CBMiswFBVV95cUxQZWdDbFM3RXBJR1ZxSWk4VDZiZ1h0bF9mMUpJMWpkc2ZoOTZOV1hOeG9tNkhZa2NmdkNaNWRqd3pmYWFxMW5mYklRTlUyWXNDcS13cURHNGI2RVlpWUJhUWJyLXBpaVJtU2o1a0pMQ3dnTmpueXktVnViaWJ4M2hEd2dkMXBrbjV1bEI4Y1V2U0xrVDJrSFhlQXdZZVBpWWE3UzZYdEtOWFZQZmlaUm1GVlVZUQ": {
-    "url": "https://www.theaustralian.com.au/news/oakleigh-station-in-north-queensland/video/3c86cb4a2e56432b648c98aca167353d",
-    "at": 1795789851230
-  },
-  "CBMi4AFBVV95cUxPTWJ6cWh3NkRoWHZ1VmFDYmRSbFRJazlRYm5TZjA0c2c1MnQ3M19tT0VMRThBLWpxcGFybGFJYTF1SS0xdFpWM1VHSjVaNWQ0azlwdDNUQTl3dUlPMWg1UVg4Q3gzZnVydmFtU2Z2QWZPa18tZlpWU3VscFY5Z3NWVkZHcXU4YUhKTkFnUTlrQkx5bEpsampBcnp2V0JpTXZ1TDhidlNkd0pPTTZSOFd4aldFbjJVU3dXUXNrVy1XZDlHYlYwUEtESDlrSGh2bTVjTk9KYVVLUUtnZGZ1LVlYUg": {
-    "url": "https://www.theaustralian.com.au/commentary/letters/jess-wilson-in-a-state-of-readiness-for-cleanup-era/news-story/41aeac2b5cecfcc2671e2f65e547ac07",
-    "at": 1795789851230
-  },
-  "CBMiuwFBVV95cUxNdkktdk5mWjdmUC1BSlluaXNzRGhMV3ZRVGpLcktxTS1ubFlGenpmc3lQN0hoM1JHTF9KbWJMRFVvaTl0dThJUkNBcUZERVJIdU1RbS1xYThaN1h0U3dYakRvY3JVbWw4cm1jeHEyUlY4TzF5RFJ0Yko3b0hjejhleFE3U1NIUGw1U2dCWllKZzh6OFN1d29vSlRCWkdqWTRraWRzaE1VV1hsSGNBZTkyamdWOXV5emxvUnFv0gHAAUFVX3lxTE1US2FEeXIzZjhwMzFLNGJjVnozc0dSUGEweGE3RW9nVWJVRnJLWVVDaUx2S2V5TzVnWEhUYkMzWWV2Qmh2eXFVQzhRSGhJbEZpV2w5YWVsWlJodmRuNHhrWXZ5dmc4dmRYTnBLNjdlTk9VLUVKWGk2UzU2V0M4b252WEVIcmJ5eDVmaW9TZVZTbklwRWtGdHo4Y1gwVGNpRnlQc0xzb29VbzF3T3lzVW9BdkVGS1BqRlh4ME56dGxiVQ": {
-    "url": "https://www.khaosodenglish.com/featured/2026/11/23/seven-southern-thai-provinces-warned-of-landslides-and-flash-floods/",
-    "at": 1795789851230
-  },
-  "CBMimAFBVV95cUxNVi1fT0ZDck5aMmJlODlkY1cyNEJTRWI2bjJNY0VtY1hKa2k1SGVyYlRGcDdMeHQ5bGlla05BTGpwUHNHbjZLdGJDS0JqNmgtNVR3VXdyeHI4MDdmWWNQeHg4S0YxdmM2WHpRQVZoSk9PVTliSnFzT1oxdkVxVTNubWRBQW5ndTZQaE9Bdk5UOGZreloxNmZ6Zg": {
-    "url": "https://www.thetimes.com/uk/politics/article/dwp-department-for-work-pensions-cyber-n00fcn69z",
-    "at": 1795789851230
-  },
-  "CBMiwAFBVV95cUxNYVBLOXF6Tmg5N3puOTNjbGxvdF9fbTY1Um43bi1CVmYwVG90XzFKY21aSHlSdlExQ2pGc2k4bzRQOGJOTGRJUXZXTFNXZWZ6a2lQNVFBYnpuaEw2VUhyUGpmNGlfUnE5cGxVYW9XT25CbVFnWkp1SVRkYlEtVG0tejNzeHBldkVaOW1Sb3ZCQW9UR2ZhdHBiaVdfU3FoTzBFclFzb1UyWVRQYlFzWUFPN01PX1FqcnQtQnFld3VQRG0": {
-    "url": "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/",
-    "at": 1795789851230
-  },
-  "CBMikgFBVV95cUxNSnlSYWk1SFpSSENWYzdmQXNUY09jRTZkNVJqelN6eV9DMGQ5MU8wZEhZblA0dy1IVDR3R2k5TkQ4MlFUdHRqR3RoSldTSVhUZ0l2V2VnaDBKUElid0c2eGRXRmJrbGFpaWpqSnVodXQ1ZUxsQ05FLVhBSmhkYVdfNzl5NlpPNnI2MkRaOXhBTnNpZw": {
-    "url": "https://www.telegraph.co.uk/news/2026/11/27/department-work-and-pensions-cyber-incident/",
-    "at": 1795789851230
-  },
-  "CBMipgFBVV95cUxQOWFJd2xQclVfUDJjZEx0VzhCMUt1enA4TEkwQTRoTWo4WnhJcUJwUWVZNVFrdXJPQWRuVElLbTAzc3BBblF5aUxJZHRFbWhfbHpFMURCaTJvV2xXQ1JTamJOTmRXXzNPUmNCM0RMb0pwVUNldFh4VVFGRlc2NWhjNXVHVHRXMDkyYk05c0UwSEFwR2VVU1I0bWJSa2Y3b1FYQkNZWmln": {
-    "url": "https://www.washingtonpost.com/opinions/2026/11/25/missing-2026-gop-midterm-voters-are-not-whole-story/",
-    "at": 1795789851230
-  },
-  "CBMirAFBVV95cUxQSFdja01rcVllWUhRNUlTRXFFUU04dGd0cHBoMUFIdFQyenlSRFIyZ3A4dHdmeFV6cU40VlRLQmo4Q2JQem1QUVYtNTBRZVBPX05YN3lHbmtTZHhsejh0X24zTEkwSGR1VC1JYTJnS0lfU19hWEl5emlpZHNmMXZmSjlfYnhTVVVWeHRac0kxQ2dWRU14RlRBbkhzcUlDYm1tQ0dEMFpLTm54dUdi": {
-    "url": "https://www.independent.co.uk/news/uk/home-news/hospital-admissions-flu-england-covid-pandemic-b3092556.html",
-    "at": 1795789851230
-  },
-  "CBMinAFBVV95cUxNeXk0bXR2dWZBNWZVSG5GOVVYVzJ6dmFwTUR3RjByc0ZQV3EtRVQ2bTZEOU5HMV9zbzlhc3RyV19ydG1fZ0c0ODJjdUtaOGJmTmI1RGUtekRubEJXLXYxd210em1YVFZuSnJYUGJhMEpDQ1hJWUt2VVA1WGdJNU5KQmszOWpPQWhnTXB5eXBtUDE0YkZ2RnBtM3Vqczg": {
-    "url": "https://www.independent.co.uk/tech/lloyds-down-online-banking-app-not-working-bank-b3092687.html",
-    "at": 1795789851230
-  },
-  "CBMilAFBVV95cUxOZWR6QzAzX0NXMFZKR213REVzVkRiN3RPcjhBa0RQeXJJcWRPZDdfbjNoem9FclhsX21GdWlOWDJXcDdGX3o0MjI4OC1rUjAzemFxbzhjbkU4QmEwQVAxZjBCZ090QnZ4RTM1Z1dOLWZFTWFtaUlXWkdueW1reUtoLTZNcUFDYkpNRkJoSEdjNUFRWGhr": {
-    "url": "https://www.businessinsider.com/lived-new-york-city-short-term-decided-not-to-move-2026-11",
-    "at": 1795789851230
-  },
-  "CBMipgFBVV95cUxQMVZ2MFBNUUVRYzBBcDFyeWNIUHBUbVVkcEEyUmtFVkV4QlhlQ0JwVjFpbnpGWjRucURad3BHQUt2SkRtdk4zS0tQYlc5ZEJ5dm9YRVI2bzlRWGRlbUo0LUZFSWFXMWF6M2Nfa25wbWdXYXdOckczQUYybEZxSER4MUk0YTdPV2FEYUFWQnE0TjVTcGxpUjlmSUJVYUpYZ0NOYkpkQm9B": {
-    "url": "https://www.telegraph.co.uk/royal-family/2026/11/27/princess-of-wales-becomes-patron-of-cancer-charity/",
-    "at": 1795789851230
-  },
-  "CBMiYkFVX3lxTE1xdEE3bjZHNDVpMUUwd0hwenJZVHVnRklsR3FNVGtOREFfT1JzSVVQdjk0QV9nQVFhZWRnOFFTMDh5UjdxbGFuVEZqdXVqVEphMjFXX2ZaOUxXS0xxOWFHaDNn": {
-    "url": "https://www.globaltimes.cn/page/202611/1375128.shtml",
-    "at": 1795789851230
-  },
-  "CBMitwFBVV95cUxNd1ZQX0FzeDF6WEVUUlhjYTZBQU5jQW42eVhiRUpFemxBNENQMmZJQWJXYTlEbWZRZkRLTnQ2cWNheUE4ZmVvVElfcW5SdGUxTTVZWkxGb21UR3JmLTA2LUhBUnRPUzNRb2VZVHI5UUpmQnRlejdHN1ExbUZ3T2lFX0xMNUpFVjB3WXRmVlVtNFpZUEtrOVV3VWVVNE5VQm03V1pRMUpWUWdRT0k1WXdiUy1Dc2pGMms": {
-    "url": "https://www.theregister.com/offbeat/2026/11/27/royal-navy-orders-142m-in-minehunting-drones-from-us-supplier/5312291",
-    "at": 1795789851230
-  },
-  "CBMitAFBVV95cUxNbXpzOWpubXhuZjNaSHFzWlpOcFVGOGg1WFkwWFRRSXVvbWRyLVZBY1pYRnZpMmNuQkJDSVpWRy1IbkNZMXZLYlVEMjR5elk1X21wMWRBMXI3UDQwZy1UUFBHLVY4WWxaNWp1V0NKeTM2VG9vX1FlQ2xfN2I0SW9zcjhNa0dUMzE3cnRuWDUtWlVsdkdfNi1ndGkyOVJGOWdMQUF5THduWVlQZFJhQ1JJemNxVGg": {
-    "url": "https://theconversation.com/andy-burnhams-brussels-deal-throws-up-a-paradox-for-both-sides-in-the-eu-debate-297589",
-    "at": 1795789851230
-  },
-  "CBMitwFBVV95cUxPY1NKY08xbE0yMDQ0UTFIMnNjX0NuamNQYkg2SW9tVzNEVnhud29qZWtNd19aekg4UW9DQ09GbkZoaWJBajZPdkJwU2VaQlJ5M3JjNWtqd3BhV1hLLWlFVkNVTHM0U25hMExzYmxvSHFRU1ktV2NBdjFjdHdndV8zOGZicFJIRGtSbnJMZS1wTFZReTVOTXNTZjNBd2duZnBuQ1lFeUFUd3VpNjNQcnFZNkdSTkw2aXM": {
-    "url": "https://www.rfi.fr/en/sports/20261127-marseille-condemned-risk-uefa-punishment-after-violence-mars-europa-league-tie",
-    "at": 1795789851230
-  },
-  "CBMihwJBVV95cUxQNDZzTzZVNjNKNzJOSy1uT2ppaXowVVZrdG1fa0lFRXFnN3FfRTVjZ192QW91REdHUDdQSEJqSjdzdzZ4M2pSN09zWlV3Y3hFczFCRVl1amFXZXJ2Qi1fS09yako5RmlBbjBPZEg1MVpUQWMyeTNZRkpfUld2UHBzcF9EbUk2dVRqc1pPU0s2N3RHSU9hSXVWMGdra2ZSS004QVpfdlJEQ0pFZk13RVd0VC1BNnhBa1pmTFJpY3lJU0hJV3ZEVVpwS1dfM2RNRENCQmtrSjRmZWRXVXlBWVN2X19md2FOM2c4WTU1Um5UZ1RsRGczS3BXc1lhYnRDNWFXWWMzY29MNA": {
-    "url": "https://www.dailytelegraph.com.au/news/nsw/victoria-barracks-dumping-army-history-in-a-skip-bin-slammed-as-reprehensible-by-labor-mp/news-story/da64bb4bab0c7a15e3c3ff5cdd713ac5",
-    "at": 1795789851230
-  },
-  "CBMiXkFVX3lxTE1HbEU5RHBiYWo0bzd4TDh3Z3RXZUhaTW9UQTZlODczcVVzM0x6clR4cGFFZ1dpWV9FUHJKT1BoaHlCQXdWd1RjeWhkQ290THlzU1R2X3JaZ2NURG94eGc": {
-    "url": "https://www.healthline.com/nutrition/nac-benefits",
-    "at": 1795789851230
-  },
-  "CBMiqAFBVV95cUxNbnhsNktQb0lidmNQcWZrbk1YZnk0dmd1a1VzUHJjVmp3QWVRNUd2dmwyQWlFZUlKSlFPV0o5dGJXYUJQY1pkT2RmYnB1U2tBcjVKUlRCSjd5SUNoRVFXVDNPRld4UWhuYzBnYzh2SVdDQ195bzFlamotVFhtUGtzSWNQRVpMSThzSk5MNXk2MTdIbUo0WmtIVVVyZUhhQThDZW1XYU9ua1k": {
-    "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604939&tz=GMT%2B01%3A00&tzname=Africa%2FLagos",
-    "at": 1795789851230
-  },
-  "CBMigwFBVV95cUxNSWszVmt0T05YVFpVaFYyZWg5dW1ZQ0JXS1AxUXZEN1ZvckNHSFF4N3RHdlpoWUc2Ym1DYjZDLVNMNXJXWFN0TmJMNE1kTUY2aWp1Mk00WERUendJamRjYUZhVEh5cV9NbzE0N09nVG9qVGR1ZFdNY1AyMUZOY3VGQVQwUQ": {
-    "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-27-1987/",
-    "at": 1795789851230
-  },
-  "CBMimgFBVV95cUxNcndhTEE0RlhSVkYteEpLU1RuSDhLd2pXeW9haVd4aHl5Vjdtbm9seXJ5cEttU3d0Z1pUa0RsV2prXzNjN28zNWhjRlVndjdOMkdWYzRqY3BhcE8tY1dXbnh3ZkZreVo3RjdteEp3b0dVZGRUeWpWU2dfUFVDLWFFR0FZalVHWm95ODczb0pieEItM2pHRXQ4d2xB": {
-    "url": "https://www.geo.tv/latest/692192-bbc-show-pays-emotional-tribute-after-series-star-passes-away",
-    "at": 1795789851230
-  },
-  "CBMirgFBVV95cUxNcl91b0xGSU5FZFd6YWhHclJBcVF2YTNSdmlROUhmNEtneDF4ZXJCNzFhaHhMWGUtOE9vaVZoY29hVEFkOXpmZldqZy1JbGlJOXZkZlR0S2lhem9qU1hkZEVHWmRQQVFxUFM0YkRReGRvNW5xNUZHLVE4RzBSMDZ6N2l5dTVqU21SYkZHa1J3bENST1JoVHNRRUhYT2FYaDZtclZoOGNtWnJ5OWxjSHc": {
-    "url": "https://www.geo.tv/latest/692896-jennifer-lopez-has-emotional-reunion-with-kids-on-extra-special-thanksgiving",
-    "at": 1795789851230
-  },
-  "CBMiqwFBVV95cUxPdGNmeHRkOE1NUFVqZVIwME10X3ZZMGVKanBMUDdRRlBUOWtaaUFMcEgtQ3NTcFU2dF84Y1RUdW5CT3RwVnVfdUFmTVhBWEZDTFRXNzZzdGZTaFBpYmR3WnNQTHVMVUd3RXktRmkwLWgxRzVBQi1WUUYxM01HcE5NTGxCa0ZVZ3ByQ1dQRFFsZU8zQXhqaEVscUJpdG1CVmx0bTRPTTlnNDZvcTg": {
-    "url": "https://www.geo.tv/latest/692866-zayn-malik-identifies-himself-as-one-direction-singer-despite-leaving-band",
-    "at": 1795789851230
-  },
-  "CBMivwFBVV95cUxQbGExTEgxa3U2LXczRUl6eW1KZ0FUNWNkeU9pSmEyOEJOWFJyd1RZSlE2ekljVjhYaXBKOXRZOWNYd2w3T2gzTUlpajVoQlNDMF95SC1KdTdqdE5qNlFBcWY4LTRnbFl3a0JaQ3hFQmpUNnVHbjl3ei1NNXhpMDBoc1NiNDBNWEVwYWFRbnBPbE90aWJYcnphVlMzX3RXUjFiVktzNDVPY0VzckJVZE1IbmtvSXNJWGFWSDAxZGNlQQ": {
-    "url": "https://www.channelstv.com/2026/11/19/tinubu-moves-to-cut-transport-fares-as-yutong-sets-up-bus-assembly-plant-in-nigeria/",
-    "at": 1795789851230
-  },
-  "CBMiR0FVX3lxTE1uS05rdFpQMzYxSEJJTGxsZ0VfUlhRUVFCTEpLa2F6QmFoNjFTc2hPWnpPeDhSVU9JVXhUQmVlbGlSTnItNXBz": {
-    "url": "https://www.dailymaverick.co.za/",
-    "at": 1795789851230
-  },
-  "CBMiqwFBVV95cUxOSDJnSU5uLUp4VHRPOUR2SHlkUTlZUmZxdl91eFUySWd4YXpydmJOLW5QaXJJRzFzdDB2NXg4NnB4QjQ4U1B1MVBWeFpKQUw2dFduLTdGVllZV1FmT3ZyYnZDVXRwVThNb2xEejhoM0NBakJ6bEtBRG9pMlRBaHlVcnE4SV9wV2lDZzlMSHV4bmpHeGcwZjJkemlHaEo1dl8wR3RxTFhaT1BLMEU": {
-    "url": "https://iol.co.za/news/2026-11-27-caught-in-the-crossfire-one-in-four-children-grows-up-in-an-abusive-home/",
-    "at": 1795789851230
-  },
-  "CBMixgFBVV95cUxPR2x2ZDVDbTE5SmNkYUV6bHBPZ0pVT1FiOWJQaXREdXZZWDg3UmhjQVR0NzdQbFlTWkpndXVISl96MnA1VGNoUHlkMThYTHRGTXhiU1pSZm1EbHJfTmdfOFZqNTBEQkl6Z1B3UG80X3RsbDJRaXhVV05mVnIyUEU5cTRzemhra21SVkdEYV9WRWIwaTNaaENweFV4aXRRM0E3bVZkLWtUYmJPdGpKOFlZOW1OWFRyOWtGV0RXNy05R2ZteXF5Mmc": {
-    "url": "https://www.dailymaverick.co.za/article/2026-11-27-france-and-germany-want-deal-by-year-end-to-le-pen-proof-next-eu-budget-and/",
-    "at": 1795789851230
-  },
-  "CBMioAFBVV95cUxOTWRFMlFLWnBDbWkxWlJoZVFPb3Z0dFBkeHpuRlU1elYzTjlXYXU3eWZLbGlFVzQ2R1FoRFRpUXlNS1NMMS0zRmxEbEc5czh1UVExY1R3NENSSUc1RDVnVFFRWWd4YS1tR1AyaTFkVVdRX1BhTEVxTXk0cldqZHR4ODFHb1FveGpJMkV6TGtxVExXVGhZQTd0VXBxOUo2M3pN": {
-    "url": "https://hongkongfp.com/2026/11/21/trump-defends-fantastic-ties-with-xi-putin-after-summit-backlash/",
-    "at": 1795789851230
-  },
-  "CBMitAFBVV95cUxNQko5TWpnRlJmQk9LYklvRnBDVUk4dnFrLWZzS3dKQ3duUWdNdWI3eEpUX0pTaEJHQ1FBRkhJTmtUR3I5VEtidHhNQklEOXNic0Nyc1RrT3NJWDdRTkNBWGIwdkllRWhMcHlwNHdlT2tnUnRpZlIzV25wN09ZdTlnWTkyNkhUUWZ6Ym9mRlpIOGlLUXRlc0xUMGw4QWdaZ2lLOHFERFBTZHk4akJoR29LM2VKX00": {
-    "url": "https://travel.detik.com/travel-news/d-5321843/richard-muljadi-pesan-semua-kursi-pesawat-ke-bali-ini-kata-lion-air",
-    "at": 1795789851230
-  },
-  "CBMiP0FVX3lxTE5IV1VCM2x0UXlkcnZFMEdTRFNxWWhXdEptblJXRWx2Xy1KZ3NMR2xHOWM5UlU4NUtSRGxEeEJHcw": {
-    "url": "https://connect.detik.com/",
-    "at": 1795789851230
-  },
-  "CBMiX0FVX3lxTE5EMWJ4OF9JOHo4RXJEbjB0Vm9HX0tRV3g3NE91Xy1xQkRnc190aHd6T2R6bEN4RGktdGV3eFB0eVRrZlBEeUFaTS1IaW5sTjliWnViZTR2cEtkejAwdklr": {
-    "url": "https://www.detik.com/jogja/bisnis/sitemap_web.xml",
-    "at": 1795789851230
-  },
-  "CBMizwFBVV95cUxOb0RnVHd1M0FqeXNFUTVfTkRyTmVEaUFZcER1Zndjanh4UC1TcFJBQTJpdmhNelktQk9CY2Rsa1RnQkpjcWdZOXkzRWdBM3AtSUQtZVo0NTRsWWNsM0hXOWwyQWRiWlpESS1mNm1zTDE5cEhpVmV4TWxHWmRyNEVBZVYxS1JJY2NEa3lzMVFRS2tzSjdYdzZ6U0w1V0RfLUtoMXlJUjA3VWFqZTlmZWpiQUszT1pDQ3ZxakwwdEFQV1gyTGNaMTdfNlBVRURGbXM": {
-    "url": "https://iol.co.za/business/economy/2026-11-27-warning-bells-ring-for-south-africas-car-industry-as-manufacturers-demand-policy-action/",
-    "at": 1795789851230
-  },
-  "CBMi1gFBVV95cUxPTGhONV9FbnJSdF9tYlNzXzc3UWdyTnEycGdiaUkwVDNybFF2XzA1eFVkeHNTNzhORkdEdnFkbmhTUmNsalF2QllwYXhUeDFjV1lyVHBaVlBTbVNqemtQSTcwdk9aM0hIb09KNmdCQVNUVnhFTHZpZFJoVHNfbWNmWXBNOXNTR1BpV2NVTXNlcnpoTElMRGczT1k3blZ6ejdoalpDQlppeTlwa3JBQmNwVkl4WXpIc2hBZVh6Ykk5QmhNZDdybzRyNExhbXpLQm5uY2RCb3pn": {
-    "url": "https://iol.co.za/news/crime-and-courts/2026-11-27-isaac-plaatjies-r7m-luxury-cars-and-properties-to-go-under-the-hammer-in-fort-hare-case/",
-    "at": 1795789851230
-  },
-  "CBMiowFBVV95cUxNbEEyR01MdER4Y1YzOFl5dThWc3dmVFN5SERMZ0dsQVNDSC1Ca1czUFg3YXdiaTcwc2RGUDgyRExYU1pKM3FFYUYtSEZPdU9XaWpMd0NsWU5CVW95bGZUZmZoR0g3aS1YeWhCSWkydnJPOVhMMlNTWkhTZVN6UkRlZGhpaGxHb2RibmYwc1VxVHQ4MEZzTFJ4U0VnMERMLWJScTNJ": {
-    "url": "https://kyivindependent.com/large-scale-power-outage-hits-russian-occupied-crimea-disrupts-transport/",
-    "at": 1795789851230
-  },
-  "CBMi6gFBVV95cUxNWjNNWlI2SEp5YVdDYTNha2ZaMzBDRWxzdmg2VWplc0tjcmN1NzA3U256S2JscTNQTkFzd3F6NlRTUG9lNDl6Tkc3d21vemxPZjhvRFJOblF1dXB0dmR6MzJOdmpTUktOeWk2dDEyS1E4VVZsMGkyU18xWGVIY2xHVkpvd1gwcTVWVUZUS29ZU1Ytamo2RTRvODFjNUlKdDRSa010ZC1mWEdaVXA4ejRWeHNGbmtOOWRla216ZWN0SHF2aGx3NWdPbzcyQmNicnNHUDA2UmJhU19sQS1lRW41MnBtTWJuLTNsQnc": {
-    "url": "https://www.techradar.com/seasonal-sales/black-friday-iphone-deals-record-low-iphone-17-pro-prices-plus-free-airpods-with-the-iphone-18-pro-and-iphone-duo",
-    "at": 1795789851230
-  },
-  "CBMiwwFBVV95cUxPSGp1cml5alNybHBobWZKd1JFY29lUWc2SW5HbW5iZmMyUEhucGw2Y0VQVmVCeFdZU1l3djJFU0JKeVVNWUkyZkhCRHIwOXh1bGYxX0NwUEp6Qk1RcHI5V0JSbFliaHhYZnJza2g1UE1EWmJDTzc0YTB5dEdlc3MtUXhDOWdzbUhiRTRLTVRha3p6Z2prMW5FYlJYUlg1VUMwMGxkcy1TakEzWVEzNzJyaVo3bEtnQzNEcURGOENpbUZ6UnM": {
-    "url": "https://kyivindependent.com/why-bulgaria-czechia-hungary-and-slovakia-are-complicating-the-latest-eu-push-for-a-ukraine-loan/",
-    "at": 1795789851230
-  },
-  "CBMikwFBVV95cUxNeTBwVFYtVzRWWUgxSmFYZzBNMFBORndRMmJpTzVOT2ZRbFJua0RkeWJRQl9rajJFc0NJeUhwdUs0elVrOG90b1diVnJhM3lydzlXbndPdkZkSFVxTndLZkxVajZubGN3Ny1Xai1NVm5Uc2ZFdEsxZmVOTkozX29yNUVhTHQ4eVg4SGtaTFNwNWQwcms": {
-    "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-    "at": 1795789851230
-  },
-  "CBMipAFBVV95cUxPaEN2alVwendKNHh6RDE0QjhXN1d4LThyckJKeV9ZQWFIMUk5bXNQUWZQcThST0VjMGtSTWxiLXRYRjNzQlNUdllJUnBxOUFFYkRRczNjRXJtMmQ1M3V1X2oxcVJqd2IxTmlzQ081dUd6TVNyUWZYaHVGeGxBc2pMX2U0NEJkNmxyWVlaenJRM0hkRXgwcUNCbkNCTFlteDM4RU9saw": {
-    "url": "https://www.thestar.com.my/news/nation/2026/11/27/political-analyst-chandra-muzaffar-passes-away-at-79",
-    "at": 1795789851230
-  },
-  "CBMiqAFBVV95cUxQZmw2WllYSU1mOTQ2ZFBQWlkzT3pJenI3RnNQQmZQSWY2SjFtVzh3Z2x4YU1NS3RlNWY5VzlWdmk1Qi1YUGpGUWd5RFZOaE9nRVVnRmY3RmUtRTBoXzdjekE3c0FGaXJTSDdDQzFjUzR2RnJaTHBNTHA5UmxsUnV5alFuWDNvLVZEaURoNmJJVjFJNjRMcEZSdlFMOHFabUFUdHVndV9TWms": {
-    "url": "https://kyivindependent.com/the-controversial-ukrainian-website-deciding-who-counts-as-an-enemy-of-state/",
-    "at": 1795789851230
-  },
-  "CBMiiAFBVV95cUxQQjBGRzN5cjlIeGdLaXY4MDZUaXdfeDg2VGdxOWYtNExFUjBZWjFoQUNOYjkzNlE5LTZIdjhkajd1N3o1RGdXU0VCWW9xZ01CVTdCX0I3T1VTMnNrTEhaeEJpVlpVNUpJTXdOVmZIX2hrZHZIenNyOXU4UW1HYmQ1M3RjZ1dGTXZP": {
-    "url": "https://mexiconewsdaily.com/news/chapo-isidros-arrest-sinaloa-cartel-war-kingpin/",
-    "at": 1795789851230
-  },
-  "CBMihwJBVV95cUxNd3BTM1RBellkQzVSSjg1Vk4tNVFneUY1Y1dvNm9aeDhfSWxITzNSLUhsa2lkdG44QlZzV0U3LUpKc1VvOGI1bUVPU1UwMVY5QUhpejNxcVlRMlJjNUQ2ZkJ5Q3hYaEdPX0IyMU04LTd4cV9oWGpXVFJMRnM3TWdQY19BWmNTWnVZc3VzVWxxZ1hBRVlPR2VVT0FEcllrZUdYX2xUYThQc2lScFlPa01qMEw4d2kwM3ZEY3oyUFAwaDc3UlNHdzVSWEdSRlFyeEpwUXZ4STk5cTc3OWhVMW95RzlKV1NJZmY0Wk4tdXV2ekdlNGc2Z2RpN3dBS3hRZ3FGTFl5MU5hRQ": {
-    "url": "https://www.theaustralian.com.au/nation/politics/anthony-albanese-ally-paul-erickson-in-line-for-victorian-poll-postmortem-for-labor/news-story/a2118b8bb709f65327c2720aa833502b",
-    "at": 1795789851230
-  },
-  "CBMihgFBVV95cUxQa3N6THBQYlRYOXRlVnlyT24wSy1CVEZKVlJ4VC1xajdiR2YxUXc4M09LdGtlaDEtTEpvSkxNWi1IaWhhTFdjZjFOeE5pLVZvdW5hcXBhZUFkeWtxMk1EVXMzcmFPUDBzWEdKMU1FQUxoMjF6TnJHUDZycjVMemdVQXZyWExYQQ": {
-    "url": "https://www.politico.com/news/2026/11/27/elizabeth-warren-senate-power-01184222",
-    "at": 1795789851230
-  },
-  "CBMiXkFVX3lxTFBFRTE4aTQ3OG13SFRNWFNpTi1jbFU0b3JtaG44c3dOTHN5ZTFjdDNYaW00WC1tNXNDdThPd2FOQkxmMHV5QmN5WHBkSmpvYWYySnV4YVZIMWdJRDVRdnc": {
-    "url": "https://www.bbc.co.uk/news/articles/cw4gne8jp73qo",
-    "at": 1795789851230
-  },
-  "CBMi0gFBVV95cUxQM05zX1NXVldTRTcxVXkyczVaVEJxRDBIVm5HTEdMcno3U1BHSnplTk8xMXY0Vm85WjhvTkdMVVYwTGQ4ZFZ2ODRXbGxaT0h3LUFaMHUwcGpZb1RMNUJra0dnWVJfczZ0ams3OEI5S3ZXaFVrcmRCcXFKM0VsYlJndEtyTF9UR0RaaDlTeHUxc3Y2dkJIbjBWWWtiVXRtbWh0NFNWNVVrYjRtWTljT3BKcU4xT3Rnd0JiRVBiS29WblcwUF9JWHlSZ0dWQzAwZFRaWnc": {
-    "url": "https://www.ctvnews.ca/canada/article/multiple-soldiers-remain-in-critical-condition-as-health-officials-detail-cfb-wainwright-response/",
-    "at": 1795789851230
-  },
-  "CBMipwFBVV95cUxNd0JQdlYxZkhNTUxiV1dFVmw3QTNNdEN3OTFnRDA1cGVfT1V3X2dLYjdZQ29RbGU4MnFodmwzVDRPNGZpRFZNRmE3ZjZXeDJKbDF2cmMwVlpfTTZNZDlEc3pZWE1iMDNmbkZRTWp6RmNKODFuR2FRbThxbU52LVFMUHZxRE56S20tTy00YXg1Q0k3YklKN2VkQkl6Ui1CSXVqUVlwY2o0bw": {
-    "url": "https://www.theglobeandmail.com/canada/article-quebec-government-oath-to-king-premier-national-assembly/",
-    "at": 1795789851230
-  },
-  "CBMitgFBVV95cUxQZ3JpUk5WaWdsZnhNSTdoeTVLSTkzdUh4MkJ0NUd1UzdDNmxxbGYwLU5RN25SYnFBRjdnZlloM3IzS0FLRUw4NWZHUkg5UnA0Q2huNVJhZjN0a3pxVzVzVkd0N3JaaXNUSk9PVzYyZlM1TkhHdENHV1FrNURYWGR4NER3akQtYWl4OTFDRlkwbnlERmxXSEZGZm9Ic3M5WFRpN29CX2VQazZjMEpROTUzR2V6dlVXZw": {
-    "url": "https://www.cbsnews.com/chicago/news/maps-show-how-far-lead-dust-from-about-5-tons-of-iowa-explosives-could-spread/",
-    "at": 1795789851230
-  },
-  "CBMi1AFBVV95cUxQUmpRWDJaWWJkM1pXZ3BZX1NxWHV2U1VfWVhQb3djc3JMTGVoV0xLR1ZJMno1dWdGQ01GVDdyTm02Q284VVZCYWtMN2hQbmNOc1ZHaWRPWTM1QlowMzhVTndyR011NFlUV2FZOFcxb216bG9XdGZRVC1pdGxwd3VFRGRJT09fbmxCZVRCb0JUNTMzM2RkQ1ZselZZcTZFNVJiMnpLdVlfWTBDOUhDSmNNa2pCYmNkVGV6LUliY0ZhNTk4ekhMS1BqNExZLVpKVktUSUotRg": {
-    "url": "https://www.cricbuzz.com/cricket-news/141083/ipl-2027-rohit-in-line-for-mi-captaincy-as-pollard-shapes-leadership-pandya-trade-cricbuzzcom",
-    "at": 1795789851230
-  },
-  "CBMipgFBVV95cUxNMkR3N0t3ZmV1SDk5LWNGa3hCcXVleWpPVFpORzVUZnUtYUJoUXQ2eFEzN3ZrQjcxMHhCaXk0NzY4M2NkSFNic1Q2aGJYZlZoYnFlSG5iU0NQX1dUNWZzci1xTU10bm5UbGRYSWkzdno1c3dDRlpZWjVxNjRaWkF5ZzlJdGxsUlJpWUFTbDZCN0d4bFlqN3NNOG4xdy1zZy05TmxNZTlR": {
-    "url": "https://www.reuters.com/world/india/india-us-trade-deal-is-nearing-completion-minister-says-2026-11-27/",
-    "at": 1795789851230
-  },
-  "CBMijgJBVV95cUxPZC1Va082aEFBMHk1aWMwdkpWX29sOG1LRHdZdmJKcHZzNDNsRGEyallZM3F5eGs1ZjNBempiYW4yYjZ5X3JjWXluWVZMYXNqeldWQ0dPYTFMR1Jma3RiajFDcmh5WkRLdlluVGZTOVd2ZVl6RzFmX19lM2N1OXU0OUlOa21FcjNEeU5OS1MwN2JQRFB1YWFUaFl4ckdXbkxkWDR4cWNvUEhwMTVMUGJNMlRpeXlnd0lJRFFCOWFXbXJXSWI0cG5ESFF4TjNHdDh2SUxaNUJYaktLU2NJN3A3YV8xbUxFUDl1SzdBakIwR3ItR0NWa25hT09qRG1vQ2tpTmF0aThfeWJoNDZQcXc": {
-    "url": "https://www.nzherald.co.nz/business/media-insider/media-insider-rnz-podcasts-team-faces-cuts-as-interim-ceo-vents-about-leaks-in-new-leaked-email/premium/V6A62RT6B5CGLKB2C6PXIS2HKA/",
-    "at": 1795789851230
-  },
-  "CBMic0FVX3lxTFBQZjdfUWpyby15aklLaHY2aHo3T2RoTWNXanlsNk1mT0pndDRxZXppVzR0aWtmQlBpTFM4M2I4cmE1WXpYWXNfbVctUjFDeFQ0QW92V01xQTlmeEViNHlTYjlEQ044TXNLdzdOY01CdGVPNTQ": {
-    "url": "https://www.rte.ie/news/ireland/2026/1127/1600874-balogun-murder/",
-    "at": 1795789851230
-  },
-  "CBMizAFBVV95cUxNWEpWQUZSZ2ptUkp3T1dNaUNYcmpPNUdJMG15UW5fYXF5c2pIS044SXBKZ281Zm91UDg5VG03VlhMR0tma01IeFluVlpTM1F5c3cyX2NzUTVudERjUFVzZFNfSjhoVEdQYk1VMXhHVTI3WGFYWEhhdWtoUm93NnN4N0t6RTk3RFNOWUUxMlRtaEdrZTZVYWpZdENCa0dqdXBweUVOU2E4UUtnNXZFc2xqcjdnemJRSC14eXhhZm9mWEEyX0tLQ0VHMVBIYjI": {
-    "url": "https://www.deccanherald.com/india/amit-shah-may-have-amnesia-p-chidambaram-slams-home-minister-over-womens-reservation-bill-4233003",
-    "at": 1795789851230
-  },
-  "CBMif0FVX3lxTE9wYmlvZ1A5eXNqOUwwMXViM1U3UzBhUWlRa3pJZWhrZTJGcTZ6M2tvc2VfaDgzU3Y1R1Z5OFZ5T0JTN1pDR1Vma3lVb3lEQks1ck1uZ2xuZ2had19yVVQyZFZEYVBoWElkOHJEQ085cGVUMHNjZjRhTHUzSU9OaGM": {
-    "url": "https://www.thejournal.ie/trump-putin-military-aggression-7239672-Nov2026/",
-    "at": 1795789851230
-  },
-  "CBMi2wFBVV95cUxNZ3ExNDVmdW5rT0lWQ2lCZzZrR3h2ZWNuNU5JZjlUaW1USlZUTi02bDhzeUJuYXdsV1c4RVdjd0RzM0tDZkNsb2Z2dFFwR0ZaajB6V0dMNm00bnJwOTRnUFpkaFhwNXBYcENXN0VwR2JHYXgwTVNJdnhWa2YwSk9WS3d3TllPZjQtSkRJeDczSzNKVEtlcHBfZnVqQ3NoTzUwNHFWczhpXzM5VGY0VTBJV05fVy14TDFtdTV6eWNBTkV1bmNCVEZ4TUUyckgwR1lnT3NmbmJ2UzZ3ZWc": {
-    "url": "https://www.oecd.org/en/about/news/press-releases/2026/11/indonesia-needs-stronger-productivity-growth-to-reach-high-income-status-by-2045.html",
-    "at": 1795789851230
-  },
-  "CBMiW0FVX3lxTE1jTHRPaDhtd3hVZFpNY29IejBENXFfRXFIVDFUYkhuQ0R5NHh0b3JKTW80ay1LekctRzQ1ckpDSWlSWEVNUHZfUVoyaTE1cjljUGhUQzcxLURnamM": {
-    "url": "https://www.bbc.com/news/articles/cwg7l5yv2j73o",
-    "at": 1795789851230
-  },
-  "CBMihwJBVV95cUxPUTJUcHd2UlE2MzlVM0tiYkZZVFRDSXBEeEx2QkhsV1dRQWd2SjFTRWFqTUZBX2lUUWV4UGQwbE9rLWZLNWllVlo5VGNQVGtkWTRwUFI1YzVZMG9sUmhoNDFQalNwRnNtLWFuWU9pWEVKd3RxYVY2LUQtVVc4MkphNEFUZmxTWFZxQ1hvbU8yVEpmM2NHcVVQWkJ1cHVqeU1oSHNfNEdEUWt0OUJ5MGRiNUF0ODc4X0ZtQWJoYmdILTF4cUVKbG1xbWZ5bVpUTWprQjVtRVJZbk9WWWtpZVNCYnRzUlhmMmhBdFRuZ0ZpZXlCeGZpMGU2eHJqdjFLMG0wZ1Y2UzdRcw": {
-    "url": "https://www.theguardian.com/australia-news/2026/nov/27/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb",
-    "at": 1795789851230
-  },
-  "CBMif0FVX3lxTE1kZU9DOGRtTmRZUFZ4NmxicFY0X1JSX2JSakF1SzB3Z2tCRlpGYkw3T3ZEYXNjYjlXMC1fWUJnTWJKTWVKSzhOSDY2YXhRNjVtMEZtT3BUc0pUUE03cVpWX29yeGhKRmVkNHJ0V0RFS185ZG1Hai1nLWVucTRLWm8": {
-    "url": "https://www.thejournal.ie/crumlin-cash-in-transit-robbery-7239712-Nov2026/",
-    "at": 1795789851230
-  },
-  "CBMickFVX3lxTE56T19EQ2prUGYyS3hrYk5TZDBVWUx6U3JpMW5WX0tHZHM4T2RCT1ZTeFllTGp4ekxDcmdCZFlPMFZhdm81UVhCRnd5UERXS3NhVDVoeWdvYnFobkVDVDZZZEJEamg5MHNHdXc4RDgwLUNkQQ": {
-    "url": "https://mb.com.ph/2026/11/27/sandiganbayan-upholds-revillas-bail",
-    "at": 1795789851230
-  },
-  "CBMingFBVV95cUxQY3owWFc3Zjcxd1E4MHdWSUxjT1RzZXRUb095WWhEb0ptdlVISVdwOHpIVUxLd2QzbGVvQjg3TERzNTN5OFpLSlNmOC1Nd2g0NU05dEhzbmMyRGVRUXJJQmFsSS10cG05TEdYQnM3eXFKbENaekUzSGtNb0hWSjhpRGtGTWl3NVB1WnJuR0VUV0pRenJHQlNSa2UyTFFfUdIBowFBVV95cUxPVFFTUEphM0czazhscWlEVkVVOXM3QXlNcGpHRGh4Z0dHTjE3ZGtPcWVBMVZTZWZuQjNwTGJDNTBjSkdLcTh2a245eGxncVRSR3lOLU4xbnpDN0xfZlhwVDVtOTJmd3ZoTVRVT21BQ1JoOXg0bkI3emdvcWVtRktiSjVnSE5vZGxrVGh5YnhWZzFNbURVTG1EZFB3a050anp5ZDdV": {
-    "url": "https://newsinfo.inquirer.net/2348198/vp-duterte-prepared-for-verdict-of-senate-impeachment-court",
-    "at": 1795789851230
-  },
-  "CBMiqgFBVV95cUxPczlkZHVabW94M0tTOHMxRVF6dks5NVpkVjk4b0xFaXNNbzVjSzltTTk0NlE5TC02Znc2Nm1pdzRPcEM4VUlsN2x5TWVNak56TWZTVVM4dkc5MUVSU0ZwYWRFMU9yam1sNTVyVzB1UU8yb0ViVlBEVl9fd2l5WUUtaFJzMkZYclpIVTdQMVJLczA2S2FUVGFMMVJiWjk4anlkRlNsNlFCVlA0Zw": {
-    "url": "https://mb.com.ph/2026/11/27/lgus-to-be-barred-from-issuing-own-ppp-jv-codes-to-harmonize-rules-nationwide",
-    "at": 1795789851230
-  },
-  "CBMimAFBVV95cUxQVV9oUmVpdjJYMmNlT19xRGs4TWJoMVg4RXUzcThlUG9BMkZMX2h1ajctSGNDRjFya1pLdkc3OGthTG5lMmcxY2hydThoaTFBNTZ1RG1UVld6WVBqa0dRX1NCekJiVm1PNzktXzdwSldyREI1N3V0TF9fQlB6LWc0WUZVT1lINGJMOUQ5OTlsSHhla0pRSWNHUg": {
-    "url": "https://abbtakk.tv/interior-minister-reviews-medical-facilities-at-cda-hospital-in-islamabad/",
-    "at": 1795789851230
-  },
-  "CBMikwFBVV95cUxPUGFMWXhtZm9yMWFWZXd0WlVfMFRxaElFNldhSVBFcmVydkJ4SjNpOWVJSUVIWldPRmUyLUpfdlExNjhhaG96T0V3akdmM0VkWHM5dE1WX3ZibUtudXZPZTdjSHNNV1czeWtnZmpZeDRGRmlZSkxmbFpoWktHeThaZm9tZnVtWUxlVWNNYTJPdnhZNGPSAVZBVV95cUxOSzNnWGMtRDhES2ZnWnZ5NTRIRkcxQTZJa05yY2xpLUdiVU02aHFKVjJoQ1poekQ3TlhhZ0hWWThSQ1FqdkNFTFdyT1h3aEpTZ3p2RFhMdw": {
-    "url": "https://www.brecorder.com/news/40451031/adb-approves-468mn-to-boost-pakistans-agriculture",
-    "at": 1795789851230
-  },
-  "CBMipAFBVV95cUxQM3JrUmVYMExlMzNxaTY5VU1YWXctcThoZUJmU2FBN1lhbElJVGFrcTBnQWZUTVBtVUpaOTlKcUFwcUZkbTR4UHp1aS1mTUtZYUtmZjZFTGdRdzN3RXduVzZLZTJMLVlTc0tKMGRzTUM1UG9sMDF1dEZHZVZXak5HZnd2dFhkY1RxTFQyTVNpVTJnMU5Vd1NBOU9rYzNmbFlWUE1jQ9IBqgFBVV95cUxONkE1UFBtWXZSQnl0eGFwN2FHMFlrNzE5NEVGYW9ESWVoU2d0S3RUQUtBREdVMGxGOFdtd1hhN3FVVWlBaTYzS1RFLW9IcWZtMTIzdXJDZ2cybWkzWWpqemtqTG5QUFR0eU1pcFpnd2RsbkNldEFFNlo3QmFLc2JZZ21PbDZFaVdOanllUEZERk9IdDBHNjVNXzNKTGtmd0VyTHdfYXNFRzd0Zw": {
-    "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility",
-    "at": 1795789851230
-  },
-  "CBMinAFBVV95cUxQWEhDckFla0RnZE5MVnk1UENBQmg2QjlJMFdVQlVoelp1bWtkQzRkN3YwZ0pzbnduN3BPUThXTHJHTmJtNTA1bzRIbko1WGZYS2d2SHJfeUYyMUFJQkNnRHdVT1hzeHYzRGpRNEpDYUtoQ1pYU0VIajdjRHp1dk5KdGRMUHZneXdtd19RbVNJalRvUnBvdzJmUXFwdDI": {
-    "url": "https://www.radio.gov.pk/27-11-2026/pm-shehbaz-hanif-abbasi-discuss-railway-development-projects",
-    "at": 1795789851230
-  },
-  "CBMiiwFBVV95cUxQRGxXRVlBaXlXSm81MEx5QTN1ZnF2VFZVWkszbXN3ZXV4cHAzQmFPNXBEZWtFQ1JmN1RrVm5BeG9Kc0UzaVFtV0Z2WkhGRVYxUzJnczR0alV4cmpkM1FiODQxT1VZWVFMMjRBZWZpa2lzal9lQ3ctRF80ODR4cm9uT1lMRVpVMGxVZnVJ": {
-    "url": "https://thediplomaticinsight.com/pakistan-deepen-nuclear-security-cooperation-iaea/",
-    "at": 1795789851230
-  },
-  "CBMiSEFVX3lxTE5MTU1Cck9VMWhMUFVvQVc4QVRxVlpNSW4xN01Vd2hPTDBRRUNaNTZiclE1N2xvaVdEc2NyS0pQOVlZY2RxYXhfZg": {
-    "url": "https://www.dawn.com/news/2047036",
-    "at": 1795789851230
-  },
-  "CBMiW0FVX3lxTE5yVFpOdEpfS0czTEEtVUgwSDc1WXQzODlLNi1PQ2tmVXByd2xSNWJTd0xUUVJ6Vk9RUnNyU195SktVRlZlYWgwNnYzVjBQUWRUT0FKNTFQTFB4THM": {
-    "url": "https://www.bbc.com/news/articles/crx209ekq5xdo",
-    "at": 1795789851230
-  },
-  "CBMikgFBVV95cUxQTzRHYzNvazFQZWpveHJnSnR6ZjUtdEJPU3IzX3JQNzRYXzVkbUJMUThHX0FYcnZHNUc4aEY2dVJVd0l2STUwSkdodzZkQ0d6QklEQVFGM3RuUl9KLUIyV2ZUZEZ6bEUzVk5wYVY3NjVhd1pHdEcybDdXaVBnbkp4Y29PTDBtTTl4S3JOWXJPVlBkUQ": {
-    "url": "https://www.the-star.co.ke/news/2026-11-27-ruto-hosts-zimbabwes-mnangagwa-at-state-house",
-    "at": 1795789851230
-  },
-  "CBMirAFBVV95cUxNejlXV2pISXlWOUxENU8tZF85NHhETjZCYWJVSjdjaVh0bzBiS0VlVm9XeTRVYkE4QVQ0R2ozRDhRZ0R6WmJYTERtNkZ2WWdMbHBuLTdlOC1RLVhyVlkyTWFHTDI2WE1kV1Z6NG9MVFVpRmNxLWVOM2tMT3FFcXAweld5eGMtbjktU0tpTXBvU2poYmVqcXZYbzc4UDVwTTVDWFcyWHpCb0lYVUVG": {
-    "url": "https://educationnews.co.ke/news/civil-society-demands-urgent-education-reforms-end-to-illegal-school-levies",
-    "at": 1795789851230
-  },
-  "CBMiggFBVV95cUxNTjZyR01tN3BqS2JncndJSjNOOGVFbHlqWWJwd3J6Q1Vpb2prYTZDajQ5OE56UjdnblVIcHBZNVNPSVJlOG8yUGFhajZBczZ3Q1BWWVh1V1dqeWl2OGtvMExER2N6UlV0XzZFaWlGVmtXY2hacHZoMk1JanVNSlJvZ21R": {
-    "url": "https://tribune.com.pk/story/2642348/pakistan-russia-target-5b-trade-by-2030",
-    "at": 1795789851230
-  },
-  "CBMilgFBVV95cUxOSGpGRHlmcmJTaklRSndFSVctNDFWZm12b1ZTVXp4WkNmd1Jlc3Z2UEI1MGtSdVF3dFFOdExyeG5BOXQwZUdPdi10b01RdXNza1U2Mkc2dWVIamUtSW9OcGxKdFJUVGpTaHF2U19NalhuaC0tQ0Y2TzV5T21XZkRsX1Z1dzdNamRZYWprRTlHZ2xpdDdKSUHSAZQBQVVfeXFMUHJ6ZW5aalI5MTNhYXdBMlZlaGJCY3pDZGVyY2cxXzlfa3RMT3VjS21JNUp1MU5LS2xHUjNhY1BFOTRRSV9vMmVYZnZNaTZFNzZ0QVk0bEtJNGRyZG9WOWdBVXZDcTBYZ2VvTXc2bGsxWWJkYTd1N01LeE5idXY4em1FcW5WQlRlTmY3OUFJb2xfLW1RUA": {
-    "url": "https://www.modernghana.com/news/1548445/2027-budget-shifts-focus-to-growth-jobs-after.html",
-    "at": 1795789851230
-  },
-  "CBMilAFBVV95cUxNVXVXcWkxSjM5ZEd5VHFqTEhqUTRIeHpQWEM1MkV4a0cwdHlFdmQzYXpzMnFQR1NydjZVYW14LUo1d18wa3JPaWd0b2pmZ1pMU2hnN1RVQVljUXAyZGNCV2hDbEZwak1wd2ZBTTdDeVE2VDVMRlJtcDhqOUhrX1ZYdTFnMHNqVmxfMFRtdEhZWTZQWHlk": {
-    "url": "https://punchng.com/tinubu-initiated-eko-atlantic-after-obasanjo-rejected-appeals-fashola/",
-    "at": 1795789851230
-  },
-  "CBMitAFBVV95cUxOMDR5eHlHbF9kWGtPV0hVb0RnQzU4S29ZbGZfUXdpU2tUYms2M3lTNDJvVnlLdS1yVDc5bkwxRS1oaXlNeTFRSTBOTTVoYUxtSW9DdlpKT1FZMlhJVy13T1ZfNU9BN3FtWFVhUHZYaVVjR2pPRVlvU21RWXdHbHVTUUFLTHluSW9hOU9WNnhJYnRsXy1VdXoxUXFqZ2JyZm5yUGRRS3c5MEtUaGRYWlVIUGNJY2k": {
-    "url": "https://www.thecable.ng/politically-displaced-errand-boy-imo-apc-fires-back-at-wike-over-tinubu-re-election-offer/",
-    "at": 1795789851230
-  },
-  "CBMibkFVX3lxTE1ZLTR5dXJUVGdNbk5QWHI0U1JoNTdQQkhOT2FJd0o0Wmk5RkEyZ3EydnYtNEcwcmg3UEJwMXN2SzRBY3hDQkxOLXRhelByMnRhZFN0OHlZY283Zm9hLVVUQVlqUEhWQnVyQmViaWJ3": {
-    "url": "https://www.jpost.com/israel-news/defense-news/article-916264",
-    "at": 1795789851230
-  },
-  "CBMiowFBVV95cUxOR0lFcGRwaXJJcXROcjlZaWVycXVWXzE5SHRfVExFR2ZuYzNOOVNVbDJza3k3QnRCN3pVSHluRGxOY1AtMVBHX1ZydFBkWFROOTdRbEY3VzZjeWU1S1haVXJBMWVIZTJ4UWVJMnExaEV0TTFaZUE5V0NiUlVra2NNNVFuMlJ0aWtwQjFaUXZqZ1V6X0h6UjhsN2FscW5NWGFqOWRz": {
-    "url": "https://www.the-star.co.ke/counties/eastern/2026-11-27-call-for-collective-action-to-end-gbv-in-kitui",
-    "at": 1795789851230
-  },
-  "CBMidkFVX3lxTFA2Ul9LYm9PWW9ybzVBN2RZZWtBOEpJU2gtdGI2WDB3U3ZqdHBFQkpKSm5HWlZuWFFNUlJMc3M2NVhHX3VfS0ZURGRDUWtqWE1RaWg3Z3dUU1dFQ3p2clc4YUxCLXFfQkVHY3RZSG1fNFczVTB4QlE": {
-    "url": "https://www.jpost.com/environment-and-climate-change/article-916274",
-    "at": 1795789851230
-  },
-  "CBMiyAFBVV95cUxQOEtKSzlaSmtfdm9LM3NjNEJKMFhLbDAwQnMwVGJRWlJNRUVhYXBtRWl6R1BBd3F0WTBsUHVOVHpBaGt5ZmNlYm0zeXJjYUJnQ0ttd0tSYnRSaWxrdWpkSUNWVmdqQWNQNU96a1dvbzhUeldvY3dmMmRYb1dKTGx6RjM3VzVJZEFXNThGOEdQVXUyYlpqTlZPV2ZPX3luUGVMN3hpRm1KRGJJa2taQklBSEhwMUZRWnZwOFhkNGx2bXVHUFFKejU0aw": {
-    "url": "https://www.graphic.com.gh/news/general-news/ghana-news-zonda-tec-ghana-limited-presents-pickup-towards-national-farmers-day.html",
-    "at": 1795789851230
-  },
-  "CBMitgFBVV95cUxOdE1oMEIybFNqNVVvb2NieFVOejFaTm1NSU0za1lkV2xWLVViUl9aZ1QtTVZQLU1CWk1lSXZLTmVSSC12amxiSmR5VFVaaXhaTGFrN3ZUSjJVLW5fYm9EbkoxbC1FZmRTVjI5RHRtS0RjSkJvWXBrVDkwWHZqTVNqeU5WbVNVanZKTHlhTzlTcGpwMk1sWXUxX2FFa2JYOFpPTTJISUx1S1J3N3pISnctcWI2NHVJd9IBuwFBVV95cUxOWndUT1BQOFhYOWNaaGRWeS1nZnR3X2JnWlV2RmtJQlJ4aTJsTm5LSnVveFhmRFZ1Ty1YVHNMbm93QUFQa3ZhTTZubVFrRjVIUl9CNHprajdoQ1l6TXloX2Y5RHI5M0ZENGdWTllHb2hXN1R5UGVkNzd2elhSSDNPUHdBSGVqdmU3Tk82LVVkLVZPb2lzb1U1cUs0cXdVd2pTSzk5ZHNzNVI3WF9OMU1WQmhkOHRmZDd0b2ow": {
-    "url": "https://www.aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu",
-    "at": 1795789851230
-  },
-  "CBMiWkFVX3lxTE5XR0p5ZUhkRGMtV082MUZyQkIyMnNBTUJNR19hV0E2OE5JbFNMTmxJUEJ2YTVzeUJDZWZBNkVEa2xoT2JEZUItVHMtMVdhaEs1S3o5ZGJXelJrZw": {
-    "url": "https://www.israelnationalnews.com/news/437270",
-    "at": 1795789851230
-  },
-  "CBMivgFBVV95cUxOT1pMZmtGandLVjFyMUkxX0ZuNGtUbDc5aEJNY0RGckZMbk1PVFhHMDBzSzA2V1pXYUZRZ2lWa2pUNjg0VXVtd29ZYlh4T3M4RGM4ZDduMHgtSFR2Z1dSZEgxM1NVNnJUb29xX09tWlAtVXRMWFJQbi1qc0VCZW9raXZmNzVuN2pnTmFEYjhjT3NyQzI2ajdjVHUtbmUwRk40UlE2OGJkb0JtcWVlS2dwbm1HR2JURDNHMy1BeC1R": {
-    "url": "https://www.theafricareport.com/437442/in-kano-tinubu-has-the-machine-but-kwankwaso-has-the-crowd-ahead-of-nigeria-polls/",
-    "at": 1795789851230
-  },
-  "CBMimAFBVV95cUxOYmFfdzZSR1piWmtMMGtDR0VMTjB4UmFnb3czcGlLcXFLLTZfcTR1aGxMeXJVSW1XVl9GdkVGRURDazF3QmFkMUZJV0tXTDNvckM2WEhxeVVyUU0zUTljbVA5N3N3cmZ6Ulcwa0IyQUJLdF9QV0lpLTJXS3NOWGJUU21CLUgydjhCTFVVMmNzYmVzNHRRcGNWNQ": {
-    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-    "at": 1795796153816
-  },
-  "CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3": {
-    "url": "https://www.reuters.com/world/tesla-plans-acquire-german-manufacturing-systems-group-emag-2026-11-27/",
-    "at": 1795796153816
-  },
-  "CBMioAFBVV95cUxQNzE3Y1FKQUtPS3pDQ2ROU1BiV1pCc2o4bzRBQ2sxZVo5ekN3RE1lYUxBanJUX2QweGd4eXR4cFQ2d2lQd01tZ0R0R0kwV0d1TnBKMFZic0VFb0V6WXA5OHNVNXpFb0Y0WXlGMTFsUnV0WU1ERDBYZkhiNkxLajd4Z25DMUs4Smt3MlhneEY0MWJBQVRXanVIdTRDMG13bkRO": {
-    "url": "https://apnews.com/article/bears-lions-eagles-cowboys-bills-chiefs-48f0e1b13dab12e8ca898f305701732d",
-    "at": 1795796153816
-  },
-  "CBMiygFBVV95cUxNU01mTE9WSTJiZ1BHeUF0d0dad3VRUlBrb3djS01tLWk2U0R3VjhMUm9kM1AzSnN0bjR4NmwxaXY2cXJjUnA4X0dCV2c0eUs4bWw4aFI4VDEyQ0RhOHdHY3VQSGhJRkczR3hjRUV6R3FCRm9xMUx6aTdiQmRSM0Z1WXRfVTNWOTBrLWhEX2s3S04yMU5WaHdyNFozbkV0c0hVZUZVWVlRQnZDaE5GS016Q3BmbjRXd2hzRXFpUkVzdjh6N0gtZ3N2alNR": {
-    "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
-    "at": 1795796153816
-  },
-  "CBMivgFBVV95cUxOZjF6SXBzRmpCeHczaU9VZnNGczNjcWtlMXNCMUFrTUxfbUViN3cxUXpPbFU0YVRTQzU0aEY5MGdLY1hnU2I1R21jd2tYNnIyLVVLeEtoSEY2WjZKNTE0QkdLWWFzcmkySGFYUWE4Vmh3OVpzLWJ3V25LX18zSUJ4TS1TcExrVFFoUUVvOS13NmF1dUZJWVo1S2hLRlZaNmMzTWh1dDFsTHpXUzlzN2lWQ01sc1VVR0hOUzlZSTJ3": {
-    "url": "https://www.reuters.com/legal/litigation/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy-2026-11-27/",
-    "at": 1795796153816
-  },
-  "CBMisgFBVV95cUxQQUdQekp4NjBUbmppUl9DOFIwRlRwRWtRRFlsWEdHd0hHaXBaWnFuN1VHWmg0UGFpT2hTbE51Q1ZUME9rWU5aRWFJWUtPdkFIbTVyZnlPWjluekdRdTYzbHpFNDliSlowa0hONmY2VHExT0t5RUtFYkxRU29vZVh6THB6QzB1b1ZvYnZvcW1pYTNfcmxFaGplclFZcVFzUHZTRThLT0ktZ2c1RWJwVjB1RmVR0gG4AUFVX3lxTFBsUzBSc251cTJkQXNNU2xWbXZBWXRWaHhCMnlHOHlxT0VGRTNFLVlVUE5IbkxRUkVOTjAwUmY0SWZxS3laZmRZVWlhNHRvUE8xM2F3a2tXRjFCTWl6d01SUHlRNEFPbVFrbXRDZmVSd0d6bkRxc3B5MmRaRGxIM1U1M29Lb1BlVEFCdW5Qc3BPb3hBQjhDeWc1blhnMTFoM0w0RmNaZEFEbXpDLUtMLXl2VVFpenZXRW0": {
-    "url": "https://indianexpress.com/photos/lifestyle-gallery/briana-blaskos-spiritual-india-on-view-in-new-delhi-10980651/",
-    "at": 1795796153816
-  },
-  "CBMic0FVX3lxTE52SldvbzNqQ001WnJuMkxzQV9VRE1NWmNNaTJNM1BmNUY1RzZ6c2k0UGZjaXM0TGJCSmY2ZHRLV3V1SlRfb3ZEbjFSLWcteGtZZFlXWlUzaE5BX0szYVlULW0xMHlfd0dhNUJON0FBaDEya2s": {
-    "url": "https://www.cnn.com/2026/11/27/us/gardner-museum-art-heist-boston",
-    "at": 1795796153816
-  },
-  "CBMi6AFBVV95cUxONTJScjV5OHpZZXJnN2dpbFhUNWNwZ3RKYWY4TXJ2bHQ4S0FTWjVXWm9rRzg4SHBSNUVvODlLWE9aanpya3FpU3c2ZlFCdW55dWJzbl9JdTIwLWdDYmpuM2NLZ2lxVms2dVhEcGU2dVFLWWt1UnJ6UHREXzFydmJUV2VqbFk2NjNvVFJ6MEMxVEZ2OVRRSGRoOGVYakNRRFNrazNqb2xxeFcyR1ZRVGFHUFJDXzVjQXNPMjJER3I5M1lYclNmWWFkUHVxUjhqQmhDM0dUVWlwc1NYTHVFcFlSelJNVV9FVkpJ": {
-    "url": "https://www.theaustralian.com.au/nation/politics/imf-warns-australia-of-housing-drag-urges-spending-restraint/news-story/b96319315f5375efc306a038e8b06828",
-    "at": 1795796153816
-  },
-  "CBMiigJBVV95cUxPSV8xQkJEUk9BbmlLaTlBX2psbXJfMDZ4QkFTQkx2VFZlcENhS1ctUTNORFM3bE9xUE9wa3RzMVhORUNfSmVmVzQ2U1VYSk1KekhfRUM2U3FGVGxMeG1pZ2JZakphZkFjTTJmZU1yekZKR0pDTnlsb0c2RDliZkdlUW1ZYWpocTBuWDlZQ3NJUW1za0xLOU5VeXR5VlRzcUF6UjFad2xNY3lvdjVYdDM3ZDRZMVFUQmVPVkhTNjVzY2NtZk4wWUNZeWpDcHRqbTUzSWZSVDBGUnlLcXZqT1NYQlZzSGpuYWluVHRGcEp0RDA0bm8tUTQ0NW1lejlaclk4djhfNVlQbTFtQQ": {
-    "url": "https://www.theaustralian.com.au/nation/politics/angus-taylor-targets-migrant-vote-as-he-vows-to-maintain-permanent-immigration-intake/news-story/a721352e5da54b85a964404a3fb288bd",
-    "at": 1795796153816
-  },
-  "CBMiwAFBVV95cUxQTzF0VXlQazBtRmtLTzNxQWtZOHk3Zm42Ti1DWUwxcmhXTEFoU1ZsdUxQZzlJbmc1MV9tcEFUbXktdngyeHFtbjRqZEpEbDBOOVE4b05QNlRXM0N4QjhOT3RZOWpfLXZwSEZyYTNKbElTdFpqMmppaXZhblBaOEJKR05RNUdHUUFmb3RRMUJSbkwtdU1wLUdVcThUbHhkUURweXBnaXplNDNHN05QUlF0eEdiLV9Ca3EzR1lEVEwtUGU": {
-    "url": "https://www.washingtonpost.com/business/2026/11/26/parents-giving-money-adult-children-could-be-undermining-own-retirement/",
-    "at": 1795796153816
-  },
-  "CBMilgFBVV95cUxOS2s4eVNKSWRKYnRvcHA0QmREM0RtSFo5em5yLXlkTzZud3JLcFpCZ2FRbFhMR2pjTUd1b1BRcG9FQjE0WTdRMTluUVdKSURXS2o1Z3J5TzBmTkRJemR6SXo5NjFLN1Bxa1NMaXpWNkdkaVp6Tmg3TkpKYmUzcXU5UmlhQ1pycDlsVTA0TnZsOFJTVGs3amc": {
-    "url": "https://www.thetimes.com/uk/politics/article/amnesty-international-palestine-iran-hzght5w8v",
-    "at": 1795796153816
-  },
-  "CBMikgFBVV95cUxQV2VQbEFvMTU2RFp4Ny16SFZDWldJLUI1QWtwdm1JU1NaM3RmeXkxYTA4Tk5YWjY5LUV4SXJuZDExSXpDUktCMWdKd3dMM0Ryd0VxU3hsWkQ4YzJ3bDhSUlNRSmlmSFphak9PTnZXSlVjV191X3MwNEJmMEJIUWlJWDRGNmdiVm1qaFdYdTB2RmtyZw": {
-    "url": "https://www.thetimes.com/culture/film/article/roger-moores-son-relative-values-5rfnrnk8p",
-    "at": 1795796153816
-  },
-  "CBMingFBVV95cUxNMU5XUDZKOW9qSnVGR2lvSWFjaEFnTU8wTXgwa3lISEVDeGNsamVHdzlTZWt2cDVFcDFRM1AxQS1MS21GTkRualR0aURoMHZLbWVlcHpKd2FPXzdxLTV3WjJsM25mVXRPXzZPWGlCbTI4dVVOSVlJdmZuOWh0VTBpdGRkMWRONFVUMWhCb0dudGExakZDMUdfOWJzSUxoZw": {
-    "url": "https://www.thetimes.com/uk/defence/article/british-warships-russian-electronic-warfare-j3xmjxbrg",
-    "at": 1795796153816
-  },
-  "CBMikAFBVV95cUxPSmpTdFoxbmtpZHJTMzlMRHIzTGJKMEdTVC1oSEtQMTRyX1hZX25VTE5FSUljVDVXNU16TVF6NDdPYXlrcE45Rko2MlFrbDNUMUhZdDhBd2xPOVFjaTgtNmpGbktCNHp2LW5rUC1KVW1ySkg1UzFnUXVVcGVPSGMwTndHZWxoUmE4dU5iUmFQVkQ": {
-    "url": "https://www.telegraph.co.uk/news/2026/11/27/national-trust-ruining-disraelis-home-neon/",
-    "at": 1795796153816
-  },
-  "CBMimgFBVV95cUxPZUhQQm9sV2xoUDMyODQ5ekt3RmRxTmx4Sno2cFlMTlhtMXlBRlllZjY3S3UxTzRCb1pldUdsRzlLYjRaT3FJT3NEMExTenpxX3NqZVVFNTRiX1QyVDkyaDBXUHJmb25XVWJXUDNhMlRTYTFDd251NXYyNWx4eXItS196UEdGbnZWY0NUeWpNbGdIanc0Zy04UkVR": {
-    "url": "https://www.independent.co.uk/bulletin/news/trump-impeachment-nvidia-china-chips-b3092564.html",
-    "at": 1795796153816
-  },
-  "CBMimAFBVV95cUxPeFhLcXBGTVFDU3lzdDBwZlo0cXY5UkV0cWU4RkVvMHhOWUR5R0tUSU5jSUhRTWk5VlRfb2l6QjFHanZ5dWxKRG1xU1Nnejg0dV9DODlRY1daV1FjWENHclhrOXFlSGk1MWJKemR4NkN3Vm52OVVjNEh2ekRNeDUyempIOXFWZDJieHBOVXBTcm5TbUxMTjV1OQ": {
-    "url": "https://www.independent.co.uk/news/world/americas/us-air-force-hacked-cloud-one-b3092702.html",
-    "at": 1795796153816
-  },
-  "CBMilwFBVV95cUxPVFdVSzdaX0pMQmVoTVM3RE1TMHc0R2lfRndiTnFRazhZTS16c09JRDRlMW14aThmUHRDMklLYVpFaWN0OHlGRm9wd09kV1RZRkYxTlM1aUxRU3NPcGFwRHdSY2dNcGVRQXBNMW1YQUlMOGxic3R1RDY4MV9VRFlpLTNVcVZ2UDRURmRQcW0tUHVlZ080OUEw": {
-    "url": "https://www.theglobeandmail.com/world/article-gerard-depardieu-rape-trial-charlotte-arnould/",
-    "at": 1795796153816
-  },
-  "CBMiZEFVX3lxTFBtR2tJUndhbzBhZXdVQTNRTTh3V0VkX3ZQNFQ4VloxcUhrWm82dUtaVzF6azZSME5aYWZzc3Q0b0FGQ01IZlhuRm5jaEZfR29lb3NwSGZ4eWJra1cteGQtbEdSb18": {
-    "url": "https://en.people.cn/n3/2026/0513/c98649-20455762.html",
-    "at": 1795796153816
-  },
-  "CBMihwFBVV95cUxOT3ZJcnJrYzluWEpfd1NUWVI3Z25lWlNJU0c4S0JJNXBGeTBVQlcwNDFDaTliRVV6blZSSEFIYUd3MlBoX3dpT3BzSDdfSEg1MzIyTzZUdXNpd1p6cGxteTl5UzFiUXk4V19qQ3JkbWl6Y0NyOXM0cTZzTkJwVTVmeHEtdmJheWM": {
-    "url": "https://www.businessinsider.com/historian-openai-mystery-sketchbook-yale-2026-11",
-    "at": 1795796153816
-  },
-  "CBMiswFBVV95cUxPaS1Yb0hzTlZvbWtDYUZId20ydXRubnpoVVllaU8tWmhZYmd5WWVSamh5ZlNYemNMMTFtcG43ajZ1YkFZX3FlTGtlQmtwcjVRQ1J6OXVCbjdpdzR5UG5IRHI4Z1hiNFFVcFBUYUdadXgxRVB4bzZxSGZoSHI0Rl84UHdwd2txcGNjejd6cDgzU2wxWFVrcmllVnowTWdqZ1lOR2tFeGxaS1lfbGtPRUx0Nzh4WQ": {
-    "url": "https://www.mmafighting.com/gfl/523371/gfl-reveals-first-look-at-new-gloves-as-promotion-prepares-for-debut-event",
-    "at": 1795796153816
-  },
-  "CBMi-wFBVV95cUxQakFNbzFxY0lwMV94bE16U3B4a2FuRW9lUHFRam1QVXNRVno2T0FuZGhNNUFZRG9DUnVLQ2plT3U0MzUwT25NMUpRbHBIRnUyY3ZOYklJSnllVm95dkZsWUdWemR5cjhZR01GSTV6R3A5MEhrb05NcHlxSXhHYjN5YzlENk5SZDhycU1jMkVVRXcwM1lJWmsySHI2N3poRHE1SFBEZ2dLNVREakZfN3BaOGxGZGpxTjdnNEpqdHJGdWVtQ1RVVUxZM214c0NTT0E2NkVFOVlNWHF4b1ZoWWFZeDZFR2V1UXEzeEpCNDluYzA0UUNyN0FEd2RGRQ": {
-    "url": "https://www.codesports.com.au/golf/cameron-smith-targets-pga-tour-return-after-liv-golf-collapse-lifts-weight-off-shoulders/news-story/fa1b92d94d19c8ec06ad01e05b2aafdb",
-    "at": 1795796153816
-  },
-  "CBMiZEFVX3lxTE9zWTZ0NkRwTlZOQWpMbkw2TXhNRzNxZWZHU0dUN2Uxa3QwYmhmMjltMVV5VEh0UjVpWWg1TzVRb1J4RktkZTY1bkFvUTg0bzJPdl9PajBnRkdpNkFoVTl1NjZOazk": {
-    "url": "https://en.people.cn/n3/2026/1116/c90000-20519382.html",
-    "at": 1795796153816
-  },
-  "CBMifkFVX3lxTE1WekdzVi1ZVy1ZSVJydTIwUV9OU1pkUFVPOFp2Uld1V0VYS3IyaklYU2NrM2ctdFliNXlYbXpzS0ZRLXVueHZDQ1JzdlpXTElCbmlnOHpMbnNfTnhwT1RPMUFzUWtGampzcjAxdWJMaEhyLTZKaUJzdjJjcnlqdw": {
-    "url": "https://www.businessinsider.com/storm-east-coast-thanksgiving-day-2026-11",
-    "at": 1795796153816
-  },
-  "CBMikwFBVV95cUxPRmtsSXE0aHF1VDgxR3FOSXUxZ0o1MVZsclhEempYQmxGekJyTkdKTWJkZDB0NGc5NE9zMk5PeTBJYkNBMU51WVQ3ZWUwVHE0ckpKOHBxSUExQVhQQ1NhRDBIZkk4a25vblhWMkdOcDRrWHVPTkVXOS1XU1ozY0wxYVBPWjFVZ1g4NTdmS0piMU9Pdm_SAZgBQVVfeXFMTV91cXd0bE5hdmswd09HQjVlbVVlYXQySFRaTENWbTFkaFZERjJuTDJheXBjZ2dIMVZWQml1S1Fxcmd2WElfU201d2g0VVFWclNzaVJWZHZQbWRIaGplZExqS19XUTl5NG5Ia2czU2MybDNQdHNwdmdQZ0NlM0hMTS1yTVJLUHFwU2NWZ1B5eHRIa3Yzb1E4b1E": {
-    "url": "https://www.newsnationnow.com/us-news/northeast/karen-read-netflix-documentary-turtleboy/",
-    "at": 1795796153816
-  },
-  "CBMimwFBVV95cUxNNlVpTGdKX3hZS3doc3pEUlZtR2t0bjVEVXFfc29Qa3JTMDBBYmxUa1YyX0d0UHRqWkpFVkxUdGRxV2pFMXpnOGh2bDlIMThCVncwTWNudXNBQUYxM1BUYUJxMVdNUnhOc2R0U3NEeVY3di1CZ0dJYThBLXM1SVktTlFtRE50bk9lWXRVUFFWaVRLODJuWXlHdS0xMA": {
-    "url": "https://nypost.com/2026/11/27/sports/the-yankees-spencer-jones-center-field-decision-explained/",
-    "at": 1795796153816
-  },
-  "CBMicEFVX3lxTE52ZTdVT2JacXVCeW8zOFFJRkJZY2lKUUFFQkJ4c2VBSF9lbFY2MzVuM3VUR2hURzIzaHJRRzlQVzdRMlJ3ZFlUdGgxNUpQZ0lLVU1sd0JYRmRTenBYTFRKUUhrUjlGcS1sSUoyY0VKQlU": {
-    "url": "https://sg.news.yahoo.com/behind-trump-post-iraq-145936459.html",
-    "at": 1795796153816
-  },
-  "CBMiR0FVX3lxTE9ZU0I3Mlp0WHU1UG1oNmcxalZDOUplWWZEdkpLODFHaEtjNjVVOThPbDg4RHc0QlluRS0tSG94c3ZyQWZlY2dF": {
-    "url": "https://uk.news.yahoo.com/world/",
-    "at": 1795796153816
-  },
-  "CBMiekFVX3lxTE5Ceno2ekZ4OFNkaW9WdFJ0U1FqU285NkpudHZsV3RRNmRPdlc5dlBkTGxBN3RKamJncGlDRG8tM0hQd2J4ZGpibEVRS0c1NGJ1LWJrREFvTV8tc0NEU2lISDhzb2ppYmFtRGhyOXNJQ3cxejZBUWh0bURn": {
-    "url": "https://sg.news.yahoo.com/reporter-asks-jeff-bezos-ties-223129851.html",
-    "at": 1795796153816
-  },
-  "CBMizgFBVV95cUxNSjNsdTZUYmdXblVYY3ZLWVh2WGJ3cTV2ektkZ1R5cjI3cnZNZGYySVJqMk1pZVFsbTFCQ1RFOXpNRHV1N09hWjZyQ1NxcThDSHpsSTFvdVprVTBlM0k2eFBvODRHWkhablpSRGRUZXZiX3FFUXBMWHpnbVpVRTc0S3c2RnFBOFduaWM5Y056Sm9hWXl4ZDIxVDAzSERRY0xnMEkyTzcwNVByenVTMUU0R194bXpYb3Z0RWVISVlYYlJ1TExIZHI3QzN3SnAzdw": {
-    "url": "https://au.news.yahoo.com/rise-of-one-nation-20-as-pauline-hansons-party-on-brink-of-historic-breakthrough-in-victoria-080000870.html",
-    "at": 1795796153816
-  },
-  "CBMigwFBVV95cUxNeE0tcWgtNG92NUlpUmhDVC0wZU54REtxRE1tV1I0Nl9qUW9pQy1QM3doVjR4MlYxOXlBVURtVzRMbkFjS3VnN25ybGVrbU90Zm9EaVA4c0RHTWxHN0hOcWswaXlJc2RvVXV2MGJmcVpIMXltdXFQU1Utb2hOX1Rzek9xYw": {
-    "url": "https://www.zdnet.com/home-and-office/best-black-friday-streaming-deals-2026/",
-    "at": 1795796153816
-  },
-  "CBMitwFBVV95cUxOczFLbmRRa3JkQ2tONVpGaXFGMVRwSnpfTGpyVFdBaFQ4UHlUMXVVWTN2LU1WRi16WXI5U2hremZITjc2OTBFVllBd200WjVFejRTcHRGajlQdkVfdmJNSjhPTFEzd1lYZG1RVEV4d283VnVpSjRmUi1LdGZDXzhwWFNIWTJFTEJzZkNBUXQ4TDl2VU9VaTkyX1VtM0JYTFZnMktPakhUczR5dlZUX1M4QTI4dGR2dHM": {
-    "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
-    "at": 1795796153816
-  },
-  "CBMilAFBVV95cUxOVmdHWTY1Y1pmYzllMHJ5d0lPdmF6d3NvY0NsS1ZnX2xFYy1sbWd1b3dCeXJraUJfTkR0YWlkXzlrWEV1OUpDc19jR0RmNDlaZXdLSkdaQ0ZkNGNuSjNxU3VpM3FMWmNBeGRRcjRvUWtCTEtxOUlReXNSSHlta1Rfb3NycWRzeGVoandSYmY0dDdpYnk1": {
-    "url": "https://www.zdnet.com/home-and-office/nov-25-best-early-black-friday-streaming-deals-2026/",
-    "at": 1795796153816
-  },
-  "CBMilAFBVV95cUxNejByd1Q5VTZmWHlxY2xSUUdJN2NsaXhleW0wY3BDNXIzUm4zWU0yWDVQUG1fUzZkNkxBSWhpTnJxQmxaOHlNSjBXaEZtQjBkbk9hZm1BdGRrbkc0SXdYOHdBTnNjaWFuYkZNaVRTU0ZfU2NFSHJ2QVhWNTdaclJpa2lrbHU2Z1JwMnFPTXF3aGNfcHBU": {
-    "url": "https://www.benzinga.com/trading-ideas/technicals/26/11/63668961/sandisk-stock-death-cross",
-    "at": 1795796153816
-  },
-  "CBMiqAFBVV95cUxOTTMzTTN3WXRxcE9mTDU2Y1puYmJGUnFKbXk5TGdDdnFlN3BzYjRxajFONDdUeDFoUUQ0QktmMWdFWjBGbFV1RWNBY2xBUFVoaG9sN2hwNk9taHRSX2E2OVpHWmtCbGlVaGdOUHhwOW1Mb0MtS0ZiSldqNy1nb1RkNkJDQjR0VXNsSm82dk5oZW9wbVZ0UWJPbE8tNzVVSTg1cE1YR2o4b18": {
-    "url": "https://www.cnet.com/tech/services-and-software/outages-and-cyberattacks-everything-is-breaking-is-it-ai/",
-    "at": 1795796153816
-  },
-  "CBMigwFBVV95cUxPa3JUcHk0RDh1X01Dd2VzTDZMSGZMYVJ2dmgxWF9PSHQ5TU1pYlZlOWtSRWNxUExPUHZzV1I0Mk12a05VRkpXOGM4ZnFXNDZLaFp0SDdfWDVDLV9GbklKRThHX2pvTUZ2a25PWHk5bVdwNjdVenJONnVNbGRvaUdxQWxGbw": {
-    "url": "https://www.androidauthority.com/android-17-keep-audio-in-headphones-3739645/",
-    "at": 1795796153816
-  },
-  "CBMilgFBVV95cUxOSWk4cmlqdmdSbHoxM0hCbTVsUVRWSlp1Wng0UVI5TGc5NzdBUzVicXp3ZnQxMy13SDItZms4RzEzT2FIMlU3ejQ0UFFsQXFuQnRKZkVKeWpNRTY1djAwZmdFMVdMZ2hYOE9WbTVSdy1XcG53NkdZWXc0U29WNlM4LWtTdVg1NEdGZUVKbXJqWXdqVGVPWmc": {
-    "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-november-27-999/",
-    "at": 1795796153816
-  },
-  "CBMiuwFBVV95cUxPMXVldnVDaFcyaThGRllUOVRadFY3TzRyVUZtX0FpN2JYM1FZdzVaZjBUNkJTelJqN3p5c1lRaWdvbk9iNmFiWmNOdEd3TE5zVjR2MWgxOEF6cVRURWtVSVltTjd4ekY5aXpQVnpvYUNNVmZsRmIzMlN2S2dPMTNiTWZWaUd5UWZiZ0F6SG04bk9TaUc2eDBSRzR1eDVRbnhQT2d4LURwZWNKeS1UdnpGZFJUZWhBWWkxcHE0": {
-    "url": "https://www.sportingnews.com/us/nfl/news/eagles-complete-biggest-comeback-thanksgiving-cowboys/0dcbf31bc416b72273db1214",
-    "at": 1795796153816
-  },
-  "CBMijwFBVV95cUxNc2tBak9GbGducUhqek1hTEwzWU9Yd3ctRVdvamd6R2NJX0ZrZGhrUUMyVmVDeVhnNVlodzVFZFgyc1NKSGUyTkEzOHRTTTJQWGZTWnZhV245OG5JSGk5Y0JaWjNGUWhLLWxjUDlzRGRpZnNwbHM3MUhmWmtzVjR1RzBTTXlMZkdjSjRzalA3VQ": {
-    "url": "https://www.benzinga.com/markets/tech/26/11/63669344/why-is-micron-stock-jumping-today",
-    "at": 1795796153816
-  },
-  "CBMivAFBVV95cUxPODRQUUV6QU5sSkJ6WjhYaUpXTDNaWndwY0hjTW5FZ3pzUGFCR2lnZ21mdkVfQmV3S2x6Uzg5TU5mNVBWNklFWVJ3U2xEV2VfSWlfSUJGVE9yajhGb2pKcV9wbEVfQlRlVWhHNlE1NjI1LUg2SDhKSWJKbXV2T0llcWs4NGcxckhEeFdpT0NtZU12TW9nc2FtcF9IN2VsVFVnS2p4UkF4ajNWNlFYR1gtZ0xIVU8taXVKTFlEcw": {
-    "url": "https://www.benzinga.com/opinion/26/11/63664664/4-stocks-with-double-digit-earnings-growth-trading-below-20x-forward-p-e",
-    "at": 1795796153816
-  },
-  "CBMiqAFBVV95cUxQWWticWMyX2R0M3g3ZG5Id2E0YURKM0lpSXlsSElobnVQdFctSlc0a2ZicmhmVFVNQk1LNm4ycGoxc2JHYjIzTHZtcThpaGl5WEZaTTA4cnFJbE1QbDR4dldqY3cxSElLWXBFLUFjOUYxaEl3dVg3OWZQY2lBdlA3RGFyT3FWMV82YVBkdURIY0NzYlFRSjhIVVA3THBvMFpWYW1WNWo4UEY": {
-    "url": "https://www.investing.com/news/stock-market-news/why-history-suggests-a-sharp-rally-could-be-near-5053462",
-    "at": 1795796153816
-  },
-  "CBMiwAFBVV95cUxQMmw4RkZwZE9YNGR0WU5feGlHVzVVWGV0WXlCaWI1SF9FOW9qYlpNZ3dmYzVoUlI4Z1lMSDFRSHhKdHZmV3pWb2JnOWlOZV9Yc2dxM1huYVgzeFVENE9UbnJlZmFtX1NsSFRVbWFHN2d4cllZbldyaDluUjIyS2RaWTdsM0hvS1o0M3Jfd0hoZG5la0RnMWJSdHRSMVJBOGV3ek9iNW9tS0cxYzBRa2NHVHRZVWhMcWZYNkZkdkEyaVc": {
-    "url": "https://www.sportingnews.com/us/nfl/dallas-cowboys/news/miranda-lambert-choosin-texas-ella-langley/e8b7f80f98f80f47fc781a94",
-    "at": 1795796153816
-  },
-  "CBMi6wFBVV95cUxPdkFvRWFrTEJ3aklxTENvQzdYVDk2c3dKNkR1cE9JanFZc2o4ZjVqTWJ1cDFUdFgwMVVxWkxBcjdxRk1aU1lwZ1NqQS1nNVgydFBwb3R2NUZuNW9oMnl2SUpMSGM2M0ptSGhmeFRCdEhNM1NqNHNId0xhWGp1Rlh3cGxoSmNaS0RFZTctLVcweUtKMngxX28taUdWd1RFbFpNWWo3MHB0enkyNXhsREFTSWppazNKNW4zZURKOXh1a3VCOHlMSFY0ZlVEUnYtUjVHb1VOOUljM0lENUNfN1JTeTB3bU1qMjF4WDVZ": {
-    "url": "https://www.yardbarker.com/nfl/articles/bills_chiefs_takeaways_buffalo_thankful_for_kicker_tyler_bass_after_winning_ugly_defensive_battle/s1_13132_44624958",
-    "at": 1795796153816
-  },
-  "CBMiqwFBVV95cUxNa19MSWYtY0ZuZUlSS2V6bnJLR3pPYjJRd3QySnFPLXJheTJ0SkIwSGRqNDNIdGZHZ2dKRy1FOU9KcTRyRkkxcU1kS3FFVFdFeFd1ZTI1eVNoUXppUWxWVU5LVUxNMFU5MWJ1ek9vME05OE9pYWNWQnBmREVCNWpNQnpNZHNxRW4taW5raWc2UVp1WkFha0E2M3FaTFRDVlV2cFJvQy1sX2s5dXM": {
-    "url": "https://www.sportingnews.com/us/nfl/news/rashee-rice-overturned-catch-chiefs-bills/539a29b0f6fe91868bf17983",
-    "at": 1795796153816
-  },
-  "CBMinAFBVV95cUxNRmktT3ROeHhGeTJrcEpQTXFvbEp0M3JVclBaSjhmYUFsc2NCc25LRHNCX0RwMTgxbUw0b2xHVGwwR05vMWNpM1htekc3cTlEQ0dLQWljWF80djlsWG9tRzFOeG9ET2ZOR0tUZFNVeHRqTmFoQ202U0pNT2RYZXlvQ1p0SGlKb3YwRmFvX0RZWjl1bnZMczFrQzRicUU": {
-    "url": "https://www.sciencealert.com/driving-a-car-may-exert-a-hidden-effect-on-your-heart-study-reveals",
-    "at": 1795796153816
-  },
-  "CBMinwFBVV95cUxOTmRJcm8xdmVFNFIxSmU0bHNOOHZVMVE0ckNiQ3Y5UnQxVEN6T3J5MjVWTE90ekhBN1p6cURrXzRWOExqVEgyaXcwZElPcjlheUVjSUJfWDdrbWtxRHZVSmtLNmVQRlVIcUFwTGgwdy1rVFA1WlAxbkhjVHIweTFwci1Vbjh2dFRXYlNGRm1UanY4OG5uOGk5dHZOb0pMcjg": {
-    "url": "https://www.sciencealert.com/a-simple-chore-may-help-calm-your-mind-and-its-popular-with-zen-monks",
-    "at": 1795796153816
-  },
-  "CBMijAJBVV95cUxOaUhYRmdvb2FRMnpKVUR6c2FycnJKM2dJN3BZTXNGVWluZEFfTXJiTUx4eVlBb3Z1b3lxdTkwc1VHVkxQQlFRNTMzNTRWS2ZKQV9DbGdnQWhTaVgzeVRNekQyRkYwZTZPZ0NqMXQ1bmN2ZlVNU3pPMzFHQ3pJWk9NRmh2RmktSE9jdkRHSVJ5bWRTQXpQeG91WDZwSlhvWWFkRTFLYldpSE50MjhTZ0t0N2xfN2FPUkk1cjVCVUF1dDR2Y2luYjFxU3c3blVPTU5YX0E5SXI5TlZ2Q0RWNVFoeVp2SlFra25DTUVBcmJQR0o0UTcyamVzbmJBM3BzNjJVamYwVmlwN1FneHdX": {
-    "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-76ers-lebron-james-oldest-to-post-triple-double-rockets-kevin-durant-fifth-ever-to-score-33000-points-061556599.html",
-    "at": 1795796153816
-  },
-  "CBMi3AFBVV95cUxOVFJnSlZEaEdWV2FrTGVzQXpJdzUxM1I3RFA2UUdHTWZzWUphNllKeTV0WFp2al9RYUFfTzdyeThEVmFJVHREbDlBVEpnaEFUdllaY3lVckRJRGFuS2dFWmZFMEZTRlFFa1VhbGxYNjBUYkJ6UXA2ZElHTHJ2S3BUaDNsbXBoVnlzOW5lclpseXNwZjYzWnpxUXhkc1g4bTlDUmVISzlhay1xckJSUWJhYXJvOHdWS0NjSTNZX3lYVk1CYkxtb2dwSHpZbUNka2N4M3J1NHhnMzZxNFV0": {
-    "url": "https://www.earth.com/lifestyle/stopping-statins-after-70-looked-safe-at-two-years-but-heart-attacks-strokes-or-deaths-were-higher-by-year-four/",
-    "at": 1795796153816
-  },
-  "CBMijAFBVV95cUxQR0Z2T3AtRlZYd2xlblBzQUxXdEQ0cExQZnNac0l2YnBrVEVHSDBtN3FvZ1YtTGZoeDlQOXRXeGF3ZGlCV0hNRm43SVpqX0duYU9hVlN1bVJiSjAyM0UxOTNKZkJUYmpqWXRRUDRYNVMtSVVqUXBYVncwcmI0cVRwZWplaHl0eVRSX3lkRg": {
-    "url": "https://www.earth.com/space/what-does-space-radiation-do-to-the-brains-immune-cells/",
-    "at": 1795796153816
-  },
-  "CBMiSEFVX3lxTFBlOHV5cDJnNVhxVmpxMnVkNjhmU29lUk5zdDBYZW9RTHA2aHZVTlFreDZDalpocF9KX3hOb0c4a2c3akNWVE5TSw": {
-    "url": "https://www.dawn.com/news/2047476",
-    "at": 1795796153816
-  },
-  "CBMiSEFVX3lxTE96N09jdHNWekM0bWpnN2p3SFdaZHhod096TWxaOGlka0w3bEVfQmROenRqQ21IMGtDdnNiNkZrUC1YSUhjclJVTQ": {
-    "url": "https://www.dawn.com/news/2047440",
-    "at": 1795796153816
-  },
-  "CBMimwFBVV95cUxPVGF5bE5rY3BkQ0V6WTlYaGs4RU0zeVFJSFc0UmpwNTZJLTd4enlZVHkxb19YdEttVF9TdjhYQ01Qa2d0eTZUTzhqekFKemxRYXZPUDVPdDZSMml6U1BWbTZTc1lTOEdFNW9IVERKRlktcS16VTNURmUtbkNOc0ZrOXBSTHJUbWRrZ2QxQl9odUhZbjhTNjZ4SXMtUQ": {
-    "url": "https://www.geo.tv/latest/692599-britney-spears-sparks-buzz-about-return-to-music-with-new-move",
-    "at": 1795796153816
-  },
-  "CBMinAFBVV95cUxOVVRFTEtvOGFrUWhBMVpGTmJLWnIza1FoX091RUtrdkxFMjRqRV9JMzEwU2NrUVR5d05Yckttb0dHUDV0TnBTUGJWeExicm8wNnYtOC1BQmVneDlQSkQ5RlVzTWFQcmc1b0tSd3dmREJKN1c2cTMzTlRmZWtJQTIzRXEwelYzd251SVhxUzhvQ3NDNmg3aW51Y3dBUHrSAaQBQVVfeXFMTTE2eG1pdVEzVFRKNG1XMmViaEd2Sk1MNWhxWm5ldWxfNC05NXJLdWtrSFpWblF4MVlxeVludXNiX1ktWkFlTmJpYmNCd05IZ0h5WHFhQ2V5UFd5Yk45bUw5dEp5WXhyY2M4cm9fSEppSDJaNjlIdElfSHllNzlaRmw4Zk1FQUdPZC1LSHFsTndza0hxajdXTWdldWlRbDlLRGFENzE": {
-    "url": "https://tribune.com.pk/story/2642616/oil-on-track-to-snap-3-week-losing-streak-over-supply-fears",
-    "at": 1795796153816
-  },
-  "CBMikAFBVV95cUxONlNxblMzNmRhbi1fUktXVllaWnpCeTFhSHhnRXlLM2kwZ29peERQbi12dTMtendiN1Y3THZJN3didF9VUkNxMXN2S3Q2QVUxUEdEaDhjWkhQc3FDdUFIbkZDQ3JaU2dUc0kydTdkUDBVc2oxdGdFamQySS10M0taWm52TVctcXBSVzNaVTlPM1k": {
-    "url": "https://punchng.com/how-i-refused-to-join-ex-presidents-party-despite-pressure-fashola/",
-    "at": 1795796153816
-  },
-  "CBMiggFBVV95cUxQZ0NvR0hZUWtsTE92SzE2c1VheWR1YVhXVWZNZmhFUjJ6Q2IxYndiay1ndlo1OWtva1poa08yY3NDV2xKMnZ3WVZHZXFWSGhGSWhWc0ZuWUZkQnBickxJckhaVzh6NEczVDFteWlVdF9JSmltSjZEV2pGSEFobU54SVRn": {
-    "url": "https://punchng.com/real-madrids-diomande-warns-trolls-amid-age-controversy/",
-    "at": 1795796153816
-  },
-  "CBMi4gFBVV95cUxOSVVQT3VGSmx0Z2ZFRHlmTWVCbDBIUEJlQ2dXMXlTcDFTSGZiekRnbzNUV2RkWFNfS1o3cXYzdFA4UzBFeGpLZkhiOVBvTmFmVTZMLVhlemhDNmd4UXdFQ05seEZiSkY3Rzd3YlhJTXZ1VHBQMnhhSFJPcmg4VlU1U1lGNGVjVHA4QzMwOFM4TnZ5VkV5M2Y2NlFiV2xKRXpNNUszVHNhWWtnYmNyRGJYLU9kZVlfYlJYMldEWjNPNGVCQnhUaTV5dXhlRkQ2Y3JxZEJvRGwxOWdDRjVpN2tzaTBB0gHnAUFVX3lxTE9rME5MdFAtaklBTnBHRmtRSWs3UTI2aGhXdGx1NmFsak9lQl9IcjhYemhrOUV3ei1ZYzVOOFd2Rk9UYXFJYjgwd0djbS1EVjlBTnkwV3dzRFpVUVlvVFdsajF5VFRMc1dvVHFBMzl6OUI3TjR1SkN0bXVGYXZwdXlPc1RMZG5WeUhrQi1ET0hBd0htMDdSUk1zdmNtMUV1UXg0SzVjYUt5WFpHbjhEVGpha0hRY2JqcGxsNllNRlR4OVNVdndubWU5WHVRR3hoNUg1ZGJsWmhoSk9HcVlVNkp0NGcyN09JTQ": {
-    "url": "https://www.gmanetwork.com/news/topstories/nation/1010560/rodrigo-duterte-camp-opposes-sweeping-closed-sessions-for-icc-prosecution-witnesses/story/",
-    "at": 1795796153816
-  },
-  "CBMiwgFBVV95cUxQNHdKa2VURThzUzRaZ3BqN1lyc09rX25HYzdZaHZJNGJKWXhuMFFsa2xZWmJQcEJmUi1wbjBVQzZSa211ZC01OWtZNlhzZ0tMdmZJSDF3OTV1U0NXRWliSjZIT184XzExOXVsaTgybFViN19TVURGUW8tNkFyOHVBdmRfZzBzNWdPX3Uzc29wWlpjOXI4SzI1Rm1xWW5DSFJBbUk1U2ZEelphUFc1YjRLYnp5SGlUV0Q2NzJiODBUTkhnUQ": {
-    "url": "https://www.dailymaverick.co.za/article/2026-11-25-when-the-climate-breaks-women-pay-why-16-days-cannot-carry-the-other-349/",
-    "at": 1795796153816
-  },
-  "CBMidkFVX3lxTE9ySlVmSW53QU5KdmQzOHRFUFQ1QVUwQThydDlXMGtiMGxxblhMNGxJX1N5U003eWxETm5mSjVfNjBST005WWtEMVpjbHlORkl2eHFUM1FjXzREOU4wdHEzM3VnZGJkelFJSGh0R2ZqSnBRS1FULVE": {
-    "url": "https://www.thejournal.ie/tu-dublin-it-system-cost-7231103-Nov2026/",
-    "at": 1795796153816
-  },
-  "CBMipwFBVV95cUxQUTVsZEotUl95cGFTVl9sa3FiYmk3ekFDbzlzTFhVS2RfLTB2S1pNMjkwVUxJc1o3OW5kN0VpSHBGbVFqaWt0RWM4cUZnNmZvTWFpa0pLaTdzc2F4ZGdFaUxXeHp5M2FEZjFTdGpKaWdWTjVNcDZQeUZpWXQ5X0hUZ01UVTFCaGs4Mnk3VXdtbFRMcHBBTkU0aTRSTjhhQXhiSG02MjJaVQ": {
-    "url": "https://iol.co.za/news/south-africa/2026-11-27-severe-thunderstorms-and-extreme-heat-expected-on-friday/",
-    "at": 1795796153816
-  },
-  "CBMixAFBVV95cUxQb0pCN3ZTdWx4YXFLVDFvMU9fNlJDMTFsX2JIek5oc2E2VnBrWndhUjFpZjBPVkp4eC1GSHM5VEJ3YnZqb1B2NkY1LW1hczB5OVFIdmlIb3FfYkxwRVhrTnoxS0JxcDNuUFdKaGhSQy1NZzhwMHFRX04wQ1psQUhESzJwMGlqSFp4VU1oVF9waTlDNmxnenRCVThaaXZmaldkVk5mNDBLYjZHOGU0MXAwNWMxclNEa2hoRVBlQmxrMW5KbHN3": {
-    "url": "https://iol.co.za/news/politics/2026-11-26-naledi-pandor-calls-on-anc-to-rebuild-warns-coalitions-wont-deliver-transformation/",
-    "at": 1795796153816
-  },
-  "CBMiVEFVX3lxTFBLNXlOenBwNUY5Ym10MkZhd0FYYmd2NEh0S0wwRWFPekwwY0lEdjRWLUdld3h6LVd1Yk9PcVEzLW1NWWhod2RQYy1nOWVSS0VMSUFJYQ": {
-    "url": "https://www.nippon.com/en/articles/-/57521",
-    "at": 1795796153816
-  },
-  "CBMikAFBVV95cUxOWklLUm5mZG9vTUNpUmY0aWNOMmJmVGlVeFNwaHZtS1l6QnItd2FLa0VLc2phbTFkQmw3Sjl2bDduUkpEREtMRTJsUXdERFgwMzJVdkEyam5XM3JKRXRpcWI5dDNYM200bEJXaFpXTktpWG5rN3p2ek9IYUc2QkRvaEZva0stUFpsc3J0RTNXd08": {
-    "url": "https://www.dutchnews.nl/2026/10/police-name-serbian-suspects-in-tefaf-jewellery-heist/",
-    "at": 1795796153816
-  },
-  "CBMirgFBVV95cUxNUkVMQmdxUHNIQ0NFRDZYSHVnNjBRQnRyRDlkaEo3Qi1WTDkzVFFEcFdDWm54VVdvNlcyUExUZzFMYm9OV0tpcWdRM2pwUGxUTzhYcVVFczZUMzZYS3Rjc1U2SGVBZG9pd3U0WGNqR3pHVjNGSERHRzdDX0g1ajVCSEtlYXo4X0M5dHdkci1lckx5WHJYR08tSndvTnpnUWZFdU43NVpxTlNVLXp6OHc": {
-    "url": "https://www.stuff.co.nz/nz-news/361064447/single-hitchhiker-poisonous-cane-toad-caught-after-overnight-search",
-    "at": 1795796153816
-  },
-  "CBMijgFBVV95cUxOU3F0ZUd5R1c0d1JKLWZXSndRMVpaXzZYUWJXb0xlRFV1LUk0d21GMmZnU0wycmZLYUJmMzMyLXpjaGUyQ0g0dVZhYXlVVE1GRFdHYlVOR2IwOXFlQlRYcFE3QjBvQ2w1b3BfN1NBVUF0X2d3NENLWDhxVjZhNUdOU2FlVXhnYk1XdU5fTTV3": {
-    "url": "https://www.channelstv.com/2026/11/22/climate-talks-collapse-in-chaotic-end-to-cop31/",
-    "at": 1795796153816
-  },
-  "CBMiwAFBVV95cUxNekVmT0p6SG5mNXZaNnRfRXlQaHdWNE1ONC1vRkZ0NTVVZS1yeWJXS1l6bVVUaFhJLU9wcmpLdXFzUU9UeTYtUFBoWFpNUDBFX29jM1B6SzlBT0l5eXNxZi1taEpINkhJQTNTUjR6RFNrTE5OU3MxalRkZm5qS1g3d1JSNzMyMnkxZ0QzdWt4S3RtY1d4dmwzTTBINzBhQVFHdlVNRllaTGdkTVdaMUZMVUI2TkRCU3ZyU3hZWWRGc2M": {
-    "url": "https://kyivindependent.com/zelensky-says-he-holds-no-power-over-agencies-pressuring-ukraines-anti-corruption-institutions/",
-    "at": 1795796153816
-  },
-  "CBMikgFBVV95cUxPQlRYejV1eXhZMkZGb1psV0l5eGFzaXVDYXUyODI4NjBiV3FVYk9aSXRLR3A0T0FEYWVRRUlBQzl6UU9ZOWt1VFpkWTU4OEtucXFxbjZOZGFSN0JtWnptSWctS1BraFRJakJBeVhHa09ISjMzSGc1VUh1ZXo3VjZYSVgtV3k5M190RThKdmUxVHlUUQ": {
-    "url": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china",
-    "at": 1795796153816
-  },
-  "CBMipAFBVV95cUxQNWZIeGR4LTFxTk1SNnF1dk9yUFNoRU1qUUdHS2Yxd09mcW9qYTNZcnhxSnNlcHcyZmx2X1Y5NnZMTVhaOEt2MlFoUmZVVWp2QW5kbVdVSlU3Q3FYZTZQVUpBbVBEZWJiWVE5UnhzUG5OUHpIcWNfSzR2WlFaX2pKY2JzVHFFUjFLRExfY0FLMWVSTXZqWGl3NzdvWFhzajItSzladA": {
-    "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-sidelined-3-endgame-on-tubi-its-free",
-    "at": 1795796153816
-  },
-  "CBMijwFBVV95cUxPVkRTSTVqSkFsX1pFUzlUTU9MVWN6QzlRbV9UOGk5dFBfbklhcmtGcjg4dXRtVUdkMHRETUxlaGtIRkdNSEZ2Zm9ZRFlPRGRLd1lLM0tVOHBIVnhkSmZhSWZPVDR0VVpVYzhDQWpWNC1BeHFNZDJ1MHNNcVRZY3A0Z1NZRG9QRGYyOWUzdENkbw": {
-    "url": "https://www.cbsnews.com/news/judge-temporarily-blocks-fcc-from-reviewing-abc-licenses/",
-    "at": 1795796153816
-  },
-  "CBMizgFBVV95cUxNZHRYdEpjN3VnWGtMNlY1YVBEcVBfdWRqei1vSWhnMkRILWJ2aVNZYTF1QmdhTUhlX0Z3RDh4UjNkY3NkUG45WlVXRGlydjQxYUdoYXVteVItYUUwWjhmYjE2M1NyTnE3aGlwcElwUjUzRU90Ykh4eUVPQm1HS19XNmZZU2FCSHFMQnNNMGpTeHhsUFhycEpjS2V2d3RmeVVMNXE3aDlmZDM1Sy01U1lRZE1FREQ0WjdGNmszLWVyMTZiY2h2MWd2RUFrbUNTd9IB0wFBVV95cUxNczI0ZkpIZTZvRnVNREoyS1dXc1N6Rk1EcEMzNmo0YVBVTk1ZVUJrcFI3R2FVQWx4MDhXckc2SWJVdVcwUnBhSlo4dnZ1T1NnN0tBc2Z0MjFsdldpSzIwRktEeXZUQ0lZZGtoMkpWbHBPQ1c5d0s3MkEtbWk4QlBUNjN5Rno4eEh3cGxKZlhuOGZkTDRQUTNLblVpeEhpZy1GN0RaWHBkWmhzUGpFczk2d0lCRldDcUpvdm1WOG4yTmFNdGhKMXJvdlhOdTIweXEyaFdR": {
-    "url": "https://www.koreatimes.co.kr/southkorea/education/20261127/koreas-speed-finlands-lifelong-learning-could-build-human-skills-in-ai-age",
-    "at": 1795796153816
-  },
-  "CBMisgFBVV95cUxNMTdKUzdrX2NGeU1Zd1hNN2pjTzhOOF9zSU1rMV83ZmI0c09SS0kwbFd4bnd2YnpNbEl0U2lJaDZhVGlVYmJvY1dJTE5peW5sR2N6bGRpcHVYUmRub1Y2MmRjXzY5VThVR1F1QlNPMk5XWWZ4cThkY2V5VkJPZktudmUxN2xzSGhRN0dTb19TOWxSclNnRVY4S0FreU9lSERKeldQSmNqbTFWOEktQzJ1WmdR": {
-    "url": "https://investinglive.com/news/investinglive-european-session-wrap-post-thanksgiving-optimism-lifts-stocks-gold/",
-    "at": 1795796153816
-  },
-  "CBMid0FVX3lxTE83a0VURlhWUHc2UndTc1ZNYzcyNVNvbG1GOHN6alpHYjdGal9PSXlTQ3FZcnZneGxBYW9jUTJ5eHNBVmdfRmFKVnM0SGd0QzRPTTNpSGtfMHYzM01PTzNrMkl1MlFvQU4zT3dEel9jOWpxNjdMZnJv": {
-    "url": "https://www.cbsnews.com/news/kilmar-abrego-garcia-leaving-us-europe/",
-    "at": 1795796153816
-  },
-  "CBMingFBVV95cUxQNG1jekJ1WEFBd3psUTF4ZzF4OTVsSWx5RU1Qb0VSMWVWOUhjcXhTTzB2dkR4TjR0TEMyRkU0RjlnMWVuY1NXNy15Mnl6MWN0WTh2TTBYc2JwUEdnZVFVdUhqTUV3QjBSZ293MU9nTm8teXlPWnd5dlNJclV4ZWkwWVdiX3RuTW54MHZGWGVudGpCeWRId1RyZGlBVEtDUQ": {
-    "url": "https://www.cbsnews.com/philadelphia/news/delaware-police-murder-charge-shopping-center-shooting/",
-    "at": 1795796153816
-  },
-  "CBMijgFBVV95cUxPN0RvT3pTUTBWel9iTldWMFBNSHEtenQyWmtHZ1k3VWRVeG9pUGRySDNhR1N2V1dDbUJ2c2kzbmF0bkZfYXVEZWhyNk9SeDVsLTBISFg1WUg0bC1IUVBFbXRWZy1iQzl0U2pMRi1BejBOUV9DZ2RCTGlJaDk1VXVwWVZkTk1EMTlQOG1EajN3": {
-    "url": "https://www.malaysiakini.com/news/890036-veteran-activist-chandra-muzaffar-dies-at-79",
-    "at": 1795796153816
-  },
-  "CBMiwAFBVV95cUxPMWxic3haRE0yUmhRaE5kQlp1ZlhueE5kOWRRcHZyamNoNkEzXzdaN0lJOGN0aUlSWERDRUdtSGlEZ2hVb29Pa1ZwZWU1YjVrOVF2VFd5Z1dXUjhrdkJQVGRmYkl3Wnc2SkpoUWoyVGRMcXVUcmRaX2dGa09TdHVLSERxQnJ1Sjc2Z3YwaVVwMGVhaHdaNGF3NmR3S19lenNseVgwcG9jYnRTcVpVblV6WHJVeTB2eXlEVXZ6am81d2E": {
-    "url": "https://www.smh.com.au/national/nsw/after-the-lamarre-condon-guilty-verdict-all-eyes-are-on-nsw-police-20261127-p61hl2.html",
-    "at": 1795796153816
-  },
-  "CBMinAFBVV95cUxPbHZDcGNBblpnR2Zwdy1RRWhBTmhpOTAwRWhNdDJHS1BXNDBsSFVHQml1eHU5NEVrUUM4bVpJN2xBMFdUTXp0VFYtcU1PYTVHS0lBb2ZuOWw3OGZRaEdDSlN3d1o2bU56Q2NBaXlVSTFWaS13bnp4NnhFQ3hhNW4zVlBvRHNUc2VEX2haa1hnQl9xdm5aX1J4RDVhQUk": {
-    "url": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521",
-    "at": 1795796153816
-  },
-  "CBMiXkFVX3lxTE8xdVZqcTVwYi1uN2dONTJNajduN3hLQUFyd0xYVl9BOEZLT2JhSjl6SVZOcUFreHJqa2dqeHlXaV9RZHJFbl8ybDhTVkZkbkUyRXUtZEg4clhMQVBzUHc": {
-    "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo",
-    "at": 1795796153816
-  },
-  "CBMikwFBVV95cUxNYkFCZUpiTE9wNlZ4OVVPUThYRUYtbl9vXzlLZktsVGl6TTB5aHR4ck1BS0IyZllDVC1OcWxRdXdlamdGSm0zMVpuLUctX3ZzQ0Y4b0lzdDhCQURtV0lxNGdfSzlMNnVZbDI4YmdlcWpZUUc0Yy04RmQ3bXJlZlpsRndoNWVTU3dMNDNhZHVzalhiN1E": {
-    "url": "https://www.abc.net.au/news/2026-11-27/qld-robert-crawford-murder-trial-verdict/107430874",
-    "at": 1795796153816
-  },
-  "CBMitwFBVV95cUxNdDdxVC1ULW1WdW5sU25sYWYyWGJla1pETUJ4Z2hnV08yUVJmQkQxVHZuTHZlWWZOdnpnWko3SXZmM0FxSl9tWkE4aVFsMy1NOWlWT3p6enZ3eXlIZ2tMalB6N1VUV2NTYktmYmw3M3FDeUFFb0pmQ3V1TTM2M2pqTXJ4OVhxT1NfNzZnR0J3YmZibmtiVkw3SFFqU1p5YzIwRXdfUXJkTENBRlhFVXluZl9MQW9UaUE": {
-    "url": "https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates",
-    "at": 1795796153816
-  },
-  "CBMihwFBVV95cUxPS054SmdxUU9KNDBLelNDZHB4QWRZdzNYRnhtN3ljS1UtRlc5N3Vaa01QTklHOHF1cWlFd2kySFdRVU5LeEhudXQ1VFg2Zm5YV2ZvOEcyaGdvakpNVVp3a292c3ozd0ljTUExLXllUDN3Y1FUNTJ6eUZpYzl6ZzNrbUNLQjU5Z1U": {
-    "url": "https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html",
-    "at": 1795796153816
-  },
-  "CBMiW0FVX3lxTE5pbk10OGZnbm5iVTd3MDVlRzg3T050bUEwdTNtWUdFTkktLWpHMnBCTC1OQmRpMHFQX2U5MnlqMF9RTW5Lc2ZaYmw5ZzZZa2RWT1kwMkFVcTE0WUk": {
-    "url": "https://www.bbc.com/news/articles/ck62p4pzg4qyo",
-    "at": 1795796153816
-  },
-  "CBMiXkFVX3lxTE1ZVFZpcC1HY0hobG1aaEhXdUppaW1aQmVUXzlsaDZMTVlNeDdfZVRmbkRZNFBGdDNNM01pS2FkY3duN2R0TlBJeTJfRHR3enFSRjNkUWQ2aWwtWGpLRGc": {
-    "url": "https://www.bbc.co.uk/news/articles/c8wy5vnpggnpo",
-    "at": 1795796153816
-  },
-  "CBMioAFBVV95cUxOUE8zemlLTGdpbWdGMHBCWHBKbXRzd29JYk1ibVByam1iQkJDcXpMcjlOaW41WmkxbTdLZ1VNU1IweWRQeXR1SEpxb29QWDloa2NZY3dWU0xvMWdremhPeTNOM3JPVkJvZUJ4bGx4c2hPdlVVVExmcnY3TFYwMXJyTHNsbnljUmlCNHRCazFBdFdkSFRVR1FkU0U3Z01hcE5B": {
-    "url": "https://www.channelnewsasia.com/east-asia/taiwan-elections-taipei-mayor-puma-shen-kaohsiung-6587176",
-    "at": 1795796153816
-  },
-  "CBMimwFBVV95cUxNems3UWl1clhSeWZSQmtSTGpIMW42RXBTdkQtTnZOSlRrbHBQVVBkS0MxcDRWTVVNUC1kQ3hXeGNxTzYxSDVpdFpGRW5ybEhRRk1qTmE4UVBTQVBkZ3Rzd1FuZFFqaTI3MTJwWV9tNFVjZ3RudTBkcjhfVjRJX0h2NDZQZmtENS13cWYzUm5GSU5UZkF0UTlKd3VDaw": {
-    "url": "https://www.ctvnews.ca/toronto/article/one-dead-after-stabbing-on-board-ttc-bus-in-scarborough/",
-    "at": 1795796153816
-  },
-  "CBMi2AFBVV95cUxPN1BvV2djMHFFcl83TUZmaUVBTy1EcVFKWXA0MGNWaHU0NUxLdDBQX0JjcjVmX204SGdDbnNVbnhmcDVhd0NSUGVPYnk1eGxvQk5UMEJuYVY1NEJhZkduR3RqU3B1eHhVTWhCT3VqVEZEa0NXTG8yaldaVWJqblM1QnM0a3FlVlFxZkRkaVVOU0NOU2pmU0tCeUhXSW9hdllabFNRTUZBZ2FIaEN4azUwWXl1cmRiZFZPMjQwY01Yck95RDc2QkFHVHJtMkZadWJOcllub0hiVE8": {
-    "url": "https://www.straitstimes.com/singapore/courts-crime/volunteer-who-shed-extra-pounds-on-patrol-among-those-honoured-at-national-safersg-awards",
-    "at": 1795796153816
-  },
-  "CBMixAFBVV95cUxOUWdOanI2YklndF96RWRGRDR4bjdnVE1BSk4zai10bTZZdk5YZXpoTXpLcndzTzRUM1k4aUhXLWlQUWFWN1hWVHdFQk1OcHRZU2pxVlo3UUVaUGxFNkNnVnY2Q29YSGhhV0NpQVhHZTdxbVN6dElSX1VEenZqUE02aW81bVBWUkNQc2dkUFdNc2thenpacXV0TDlobGJrek05YUVpVVdIa0sxTlZhR0FxeG1sckt1RndTT29ud0JjR1o5THI20gHKAUFVX3lxTE1hZzBQOV96MHRuRG1ZclYxTGhOaEF4OWx3eGoxQ2hsaUZjSVZaQjdTVGtRNWxvM1pmY1lUUU0wYXZjRFF6ZnlWdC16Y2d6cE5IVDRBVVJiSWF1VUNnQzVXanVEMFR3VWctRzF4SHZEYkVWR19aQS1vNmRXbjFPREtCUXVhWWY3djBFYV9uaTZMMklqZS13MlVaM2wtbHZfRWdNX3RKN2lTTmd2MDRSNU1Fcm1FdzZ1eVZsNm1aclhlZXVOTkdZb1ZDUFE": {
-    "url": "https://english.alarabiya.net/News/middle-east/2026/11/27/israel-preparing-for-potential-iranlinked-attacks-on-its-soil-report",
-    "at": 1795796153816
-  },
-  "CBMisAFBVV95cUxNdWNlQ2QtSVNObHpVVGF6TWZiRi00bHpTRi1UTlpFVkV0MVVnLXd5YTNDdENKUTkxb2RWWVZ0RDI4THVCMXdESXFzZ3B6SjVPWFZ3VVFOMnh2OFo1bEdLQi11YmdNNGoxSHZMWVNKblExY0o2M0FISk1zd05iS1VEUWRxMUdZTEIweDlnR2RDMDM1cFJzY01pVmlpOU12YmxXMjB6bDVkeWZ1Z3dqZFp0Sg": {
-    "url": "https://www.channelnewsasia.com/asia/asian-economies-face-challenges-navigating-new-us-tariffs-analysts-6587336",
-    "at": 1795796153816
-  },
-  "CBMiswFBVV95cUxOaWhRMFgxZ1BnNXRfaUtLQU9vRDhYVEwzSXFHb180T3BGUkJXVDRIX05VNE5CWVg3NWw3X2RlYldtdmNKMTZJbUFITl9qVmxiS1RPYTdkMzVSZ1NTNWk5TzkzcWl2Tkw4RzBKeTAyUVlqNUotN2FyQjlPbUpJY3RjV28yejBMTUVwU0VPYmNIbjMxUnpDQ2ZXdmhkd040TDhta1MwSDJhS3VMT0t4WWpZeEE2aw": {
-    "url": "https://www.theglobeandmail.com/canada/article-quebec-doctors-burnt-out-depressed-controversial-law-survey-finds/",
-    "at": 1795796153816
-  },
-  "CBMi0wFBVV95cUxPWFp6dHByRE9UeExmSDdrZHNuZGs2Ti1BVDl2em9jUmpucUhxZGZLcFdmM1ZnWGhqTUxWb2poY0hweFJtV3FSY3lFRHFHaGp5czNFSDlMTFBaUWgwYnZDeWVERnAtdVFvSGEwbjhXSmlydnhtVk1UelVXdDFkWG5XQzNHU1dsblMzWjluemhhZ290NVFnQUZvbWFuR191bWloYUJkMUFGU3BEeThuWUx4Mms5dnlYNmJieDBsbmlLbTB2cGY2UkEyLXFKMGlrQXJaZzln": {
-    "url": "https://www.ctvnews.ca/w5/article/w5-exclusive-alleged-cult-leader-vows-to-continue-calling-canadians-child-abusers-despite-court-ruling/",
-    "at": 1795796153816
-  },
-  "CBMixAFBVV95cUxPVkQwWGQ0eU55VGtUejA3ZHVXa3NOTjNhcXF6NEJBRHl6MVhhVHJwQnBXVENTT25LSDludmhENHYxR1hNVmZNd09Gc0FodG9ua1pMUGtvUlVKVVVjVlEwR0xtV3VZYWtCTC10QWotZkNTTnZjYzNRaWJzSkI4ZUR6YnBzM0lMN0RJekVIQ0FDbzBDZkdCQTN3ZUk3YTBxWnlzckNDR3BreU9WV1dZRVp4R2JDTXl5VzlBd1BnMkJBVmJVa0Nu": {
-    "url": "https://www.ndtv.com/india-news/trinamool-rebel-ritabrata-banerjee-loses-leader-of-opposition-post-in-bengal-assembly-12384543",
-    "at": 1795796153816
-  },
-  "CBMi5gFBVV95cUxPNVcxc2NrM2UtOE5iRDRnY3JEa1Ywc3JzMVJLN1ZqMEEzQTZJd0RtT3h3eHZLQy0xcURNWE9xWC1mYndpZ1BCSnBKVGhUWHlZRVEwTTVtbDFKN3J1b3pYekRKQmJKY01VUm94eEJzV0F6dHlNVjl0VGdCdXZMcXlyRUpjTW5fUzcxVkEtaUI4Yk92dWJZcVVlMUVRWVlpeEM0YVhfZThwLUc1M21TUVBvb0ptWHZZZDZtcFgyVkgwem81d2hPQ1huTGFwNFMwdG4xa0FUaEtRNUtzd2twTjV1aVo0amI3UdIB8wFBVV95cUxONHBKQVM0X1ZoZmx0VjZvNWg5NWd3ZXkyN0FpUHVHektZSnNzNTl1UGxYb1JNOEtOTG9jcmpvcmwxX0ZzV2RQT2FORjdTbnNDSEo2eEc4em5qdXZNTTQ1dkJudjVsSklaWGctLXhTdkhSeUpzTDVlX1JpbGdYbEFHSEZRYnA4UklFaUtVeHlOSEwzYjRNNXYxWmVEaVBncTQ4TEs1VEt0cXZaUUFKZ1d6SzhiV0hvMHJiRFFTM0lEM3lkdFctbElIcENtdFZsdzB2ZTRYdW9yXzFINlBGWFZqYlhndXR3V191YVhrTnB5eFowTjA": {
-    "url": "https://www.newindianexpress.com/india/2026/Nov/27/mischievous-pm-hm-jodi-is-lying-special-session-aimed-at-delimitation-not-womens-quota-says-congress",
-    "at": 1795796153816
-  },
-  "CBMiygFBVV95cUxON1kxVjlLZEFYN3I2TWxYNlZyNDhYTFVqejFEQUlhclFWTjlxTDg2Z0lwbjNoMTN5LUxobjFvM2pIVmdfVU1ZU29uRXNjeWtVNUo4RzhsSURILWQyUFZUeXFoaTFDd2RJTGNpeTdkcmpaM0x2M2MtNHZYazdGc3M4cUlCS2pXRE5sbll6MlNYU3dxN3B4RVdTUjFWV2JMdTQ3WVlzbjQ4Q1JOTkM5S3hqZEc0Ri1EcHNycVZZTi0xZFl3Vy1XRC1VRVZR": {
-    "url": "https://www.thepost.co.nz/sport/361125410/all-blacks-forwards-handed-chance-atone-lineup-face-england-nations-championship-playoff",
-    "at": 1795796153816
-  },
-  "CBMi4gFBVV95cUxOU3lVSDRva2dnOXpxX3BranNjVnA1SHR2OVJQUFhITllET29LSzZoeFdsUVNiVTFBRE5YMGNWbUxhdEFDeVNITmJyYjF3S0JRTDFZLVprZEx6VVZzVHdTR0JmSlN0T0VIdlV1eUd6Wm1wVDhwRzlVaGVBcWhoaXRKdTFkV0RRVDZ4VDc5T3F3NGM4ckpnQUh5RVh3UFZUYXRnX3VoRk1iRjkwRkFpcVo5NElBeTYxd2JEakhna1JJb3pHd3o5UGNHZDl5U2h1VUVRd185MGFBRWlEMW45RUUzc09n0gHoAUFVX3lxTE9tZHV0TmliSjNuMzZWT3ZaNEtjTnhUaHdDS3NPMHlQaXVMQktvUGZHYmpOVkNmMnFvS2RDUVJraXJWNTdSQjc4TkUwcGtpM240dDFsTzg4dWw2UzUxQWhOdWRyLXgwVmM3ZWtUcUo5ZGd1SEh2MW9Mb2MtUzF0Y2lpSGFNYklUUl9DdHVGSzQ1XzFzY3J3OHVXY2N5QzBvN2FDbjJ0TlZ2RnFueTUxTnpNT1ZsamFnN0lTOVMzazJGa3liZ0hJNzZvNDJkb1hDeGNEMUpyc3Y3UnV3RWMzT291SmU0R3hpbW8": {
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-    "at": 1795796153816
-  },
-  "CBMiuAFBVV95cUxOS1p0MW9sWHZ4YnlJMGJiQ0hfSlZhcklrWkZhU0tmX1VLWGgzTkNMZDAyMXpDMG5mOElDTUJnYzlpTTItN2REZkFHZGxOdUxXOF9MU3ByZkQzeGVWdkVsQ0xWbmpCSGJZUTdobDhvM0xSRVp5WHBXdVZVUWwyNFJuT2hzUXJrTG1DUm1kd2l0ZFZJLXkxSGRFcGptcVp5N0hIU1JjLWctWF9VYm56MlpUVzk0dmRvZGlS": {
-    "url": "https://www.rnz.co.nz/news/environment/2814834/poisonous-invasive-cane-toad-size-of-a-guinea-pig-captured-in-tauranga",
-    "at": 1795796153816
-  },
-  "CBMibkFVX3lxTE5KYzZCZzNLY0VxUnFQdW5kN2d0VlVDN3RYUEpwbVBERjlXN2k1S0p3b09MeVVXNGxtQ1NEcVhtWXFRZFdUN2NmTk1SMUFMTzhBdHlBcmpYYlVwMXlqRktCQXdMYTZvZ0tzdk1fQnhn": {
-    "url": "https://www.irishexaminer.com/news/munster/arid-41943306.html",
-    "at": 1795796153816
-  },
-  "CBMid0FVX3lxTE5OaFNJOWc0d2k3d3dwSDdnamFDMGxHaGRqRllsckZDWVVGVE1OQkF2MjR5dTNCWXBDdTRKQjA1V0FGU3BoZ250dl9ESk5OalpGZEg0NWktRE52SlZtSEREeVBlYTVMcUhDdVZOZlg1U1RKcmh6bDRR": {
-    "url": "https://www.rte.ie/news/health/2026/1127/1600901-hse-board-reaction/",
-    "at": 1795796153816
-  },
-  "CBMiqgFBVV95cUxOMEZGZDZMVlFReUFfYlVlemdyRzNWekJuVmVUMnFNQ0dvLUVaUXpCNEFoNENUV0otWEo3eElqQU5VazJlbjBaRnVFNVhLNURTdDdXMk0yLTFoVE1mM3RpZFRESmM4RTdwNVQwb3JJSk9TdzR4RWs4MVluUTVQZ3Vhc3ZCYVlsVU13Q0lnRVhfTEMwRWNRZkwweGlxUTZPdHlITG1aYk1IVFJ2dw": {
-    "url": "https://www.newsweek.com/zelensky-rips-trump-over-putin-embrace-compares-it-to-befriending-hitler-12772292",
-    "at": 1795796153816
-  },
-  "CBMiwwFBVV95cUxOVFNTRXlnNGEwa0hDRk5ueXRYUHNHWXdsUXFkYmg0ZHljVkdERVpSWGl5WDhpOHVUMGVhRHU1SXB0dnVTNEx2ZEpCNDhXSUpSb2JSd3gxbFU5LUZkRUFUM0t1aW4tZlltcjNDd3k5VHFjc1RwcVFkUnBlUDN0d21MUVloRkxJUzRsZUVOY0N4NmJzQnM0NkppelE2WlNEbWpCeERWd3plYVJuSFYtNktoSDh3UkcyMjNFazJkUDBIeDBobnc": {
-    "url": "https://www.irishtimes.com/crime-law/courts/2026/11/27/rapper-26-charged-with-murder-of-qayyum-balogun-in-dublin-city-centre/",
-    "at": 1795796153816
-  },
-  "CBMitAFBVV95cUxQWmxxT0k2b19sbkR6OHZrRWcyVXotb1UtUU5qNE15MTBldEhDTWtLTDdlUVh0eHdTMjhfQnAyNzJBbnQxYm02YWhGakQwTHVCOEY1VFBHNG9IUzVZbW5fYmxTNTdIQUtZSnVKQVhjeUtyang3TzdpdW4yb3NyNWVFMDNueTJfbENXMl9xbm9UU3Zld082eXE0VTY5Z3NHbGFvQWZLelV3cUtKdFZ1VTdfRTdfVmk": {
-    "url": "https://www.rappler.com/sports/gilas-pilipinas/philippines-syria-fiba-world-cup-asian-qualifiers-november-27-2026/",
-    "at": 1795796153816
-  },
-  "CBMi0AFBVV95cUxPX2hRa0FFRlNEUzNrMll0SFpZak1RcUN4QTNDSkk3cTk4eUtfLTRlMU12NG9fOUt6T3JzY05pTi1MZzJ5NzNHQmNFbk5qbEJmaUVEajdRWGhVSTFyWkpGVHdSZ2ZOZnh5VXBpcmN0SWJnU19EdHlZTl9wczNqQ0d5dlpLU0h6MVJjMDlkcjFNOVRRZnZBN3V1NlRtSUZqYTJYakU2RENZLTdwRUZwS0hlZVlxOFh2N2Q1TmpodU1Ocldla3NaSDNlZmZpZFdkaDF5": {
-    "url": "https://www.irishtimes.com/crime-law/courts/2026/11/27/farmer-who-sold-405000-dairy-herd-behind-estranged-wifes-back-has-assets-frozen/",
-    "at": 1795796153816
-  },
-  "CBMisgFBVV95cUxPUHNTUHM0N2s1NmV5WW5TZzJNSHhTdG5jeHQ4bFRkWnZ2OVIxRFRlV01GSzVYY2FBdzBDZENNMUowZFh6aFp2VWlvZkJkdVJPR05pVWlEZThjMXlYeldBaHlNbV9SRl9lWUxTSnhYR0lFcnhEQXNZOFhPN20teUJjOGZuRk5XbzZKX0pMVVJPZzRmaTczV2xudmNYYUUtenUxYlo4eUJvTHlkeWhzU0pycUtR": {
-    "url": "https://news.bloombergtax.com/financial-accounting/singapore-talking-to-us-to-keep-ai-chip-access-deputy-pm-says",
-    "at": 1795796153816
-  },
-  "CBMimAFBVV95cUxQdThWMXRSQy1QbnJXM2hiWDZUU3JoNlNkcGhOdVQwMUdseldrNU9WbUlvRXZPZEd5OWlTQzBUR0QtYi1HRzhSZFZPNGxCWEFab0tSLWhQZHZBS2YtekFHMEdObUVHN05oWmJHai1Ec0ZIcGRYSzB0YXFhU3NFLWFnZDVlNTk2TUlMTTY3al9FZ1Y5aTY1d1VPbNIBpgFBVV95cUxPdDYzbjhEWGxTelNHNTRBemtGR3plRVZKOUVZZll1SXFyUl92ZXJoanB1ckdWdTMyN0plS2xwVmlPSVo1YjhUVVQ2NmxvbG9XLUNLa2JGVFlPZG5kaVFKd3gyeTZKcWZyQ1FSN3hJY3FrNTd4QVd1b1JMSWNOdko5a3dMeFhPQ2JURmVaZEdjMzhCT05SNmlqbXVETmZzTVhjOWJGcTlR": {
-    "url": "https://www.sunstar.com.ph/manila/pnp-calls-for-vigilance-vs-fake-ph-peso-amid-holiday-season",
-    "at": 1795796153816
-  },
-  "CBMilAFBVV95cUxNeEh1Q3MzRUlhcTctT29aOHpJN29EWXRCTU8wVUkzWDBWYXA2OXZBMmdycW1Fci1UQkpGbDIwU2JsZGUzVHM2NWFsRlhzYmZmVXZaVVFSZU4tQm1UNURkZVNibXBzSlN5YWp0VmNHeUNwMW01TzdPWFZZS2JWU1lKTmRIRmRORWtmMnhySEtCekV0bnZZ": {
-    "url": "https://www.uniindia.com/sports/sports-racing-marc-marquez-retire-after-valencia-gp/259268",
-    "at": 1795796153816
-  },
-  "CBMilAFBVV95cUxNOEttcm9iS2xWN2pTYmhDNmdfc2o2OFlEOFgyOGV5dEN5SjBEV3dYTG41NDFjVlJCWFBqeHVRSVVON2cycW9ZQlNidFUyekkxWTFjVXlRSUg3RHRXWGF0RHMwY2ZPeGtXU0tWamFrbzhUVW9sOVVDWWJmSTl0eXZSUTdFV0lUOVBHUFJaWW1SSUcyaDhL": {
-    "url": "https://www.pna.gov.ph/article/pcg-clears-sual-fish-cages-probes-alleged-foreign-ownership",
-    "at": 1795796153816
-  },
-  "CBMihAFBVV95cUxNYlU0LWFlOHl0b3JSa3N6YUg1Rzg3Vmtad0FjQjJUWUNmSG1ndkNMTkVickpjUG9RdTFhNnQyRGRveExJUnVoUkVzQ3NrTldWUUdLalZXYldEQklNX2xoTXdtUF9ha1dzcVlGQUJ1MHc0ZlV1a3ZqTzVobUctdjZteWMwSTA": {
-    "url": "https://www.midwestradio.ie/news/expansion-to-galway-clinic-officially-opened/",
-    "at": 1795796153816
-  },
-  "CBMingFBVV95cUxOR3g3SFZTSFFhUWJQX09QYjNSaUoyNmZXV1A0RVJYVkpLekRDaS1sUXN4dXgxUlNUX3lmLWRETDFMZEw1Ym1ZOEVqSThiUTRCVHhUZmdibmtRMVl4Sk5fMjgtRlMycUhvZTJLY1d2MFQySDZoM3dSR1E5blZsOVJpNTJTaTFZaXByQmdaOVJ2QXZsaGtzeUc3R3YxbjA1QQ": {
-    "url": "https://www.dawn.com/news/2047472/pakistan-seeks-deeper-cooperation-with-iaea-on-nuclear-security",
-    "at": 1795796153816
-  },
-  "CBMiwgFBVV95cUxOTGtRUTZQaGdkcEtSUXNYM0o4SFRZRndIOE92RnlEOGVYdGtUTVNlMTU0U1ktSVRvcUgxRmlxM0FMZXI5LTVQSTE0WUM0SFhBWVFZcmFuaWpJYld4U2pCQTBkMXRLTXJWSDVDUFZVQWh1QnZqY0R1Y0kyQ2I4NTJWYlY0UXdyTXU5QVBNbGJYVjJGbWc5QXl6TUFJNTFhLTBxZndiSkE0NHdvRzhCRE1WZzF3MU9RVVVva05POVBTdGNwdw": {
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-pakistan-t%C3%BCrkiye-open-makkah-defense-pact-talks-in-islamabad-3014266",
-    "at": 1795796153816
-  },
-  "CBMirgFBVV95cUxPRG1fdHY0ZlhPQUdmemNzMWhtMHhoX3lCdVFzdkcwdzItTDlKXzBkYmoyYXdSM1RBSDJlRF9sSEtOTEY3UTc0cTRsQzcxeWMyQWVSc2NpSGJpbnExeERlTFlkR1dXZWVtQlJibkNxOUk5SnVJNUkwZll0aHNQNUhfRGFYb0pQN3JxcWtEXzJ2VW1OUEI4cUh5LWh4Q21sdTFWaU1hbXR4RExhZGhfRHc": {
-    "url": "https://www.radio.gov.pk/27-11-2026/interior-minister-reviews-medical-facilities-at-cda-hospital-in-islamabad",
-    "at": 1795796153816
-  },
   "CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc": {
     "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
     "at": 1795801730250
@@ -90998,5 +90230,497 @@
   "CBMi4AFBVV95cUxPaks3RE5kcDJwRFZONVl3YXFCSWN4V1ZhMnczZE43eG9USVl6WlpDUk5DTlJOVTRPZGpKd3hjM05fSTA4OTZFZlRPamhjdW1KUXNza0VVc2VDbGxYSG5hUnpqSmhJZVFzdGp5eDY2NTcyS0piNndRNHdQTHk5Ni1tWlFqSlB4dFNXS2lOb0NBbXZhMXQ0MHdCZHdQYmpPdHY0amJrak8tczZQdHBPNWl1ekNtUjFpUkN1bENQM3VTU0FoZ2gtb2hZTnlOVExva3dqQ2pCOE1peEZjUUdnUEJDQQ": {
     "url": "https://www.dispatch.com/picture-gallery/entertainment/dining/2026/12/27/columbus-restaurants-and-bars-that-closed-permanently-in-2026/93345951007/",
     "at": 1798378831457
+  },
+  "CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg": {
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "at": 1798389229866
+  },
+  "CBMikwFBVV95cUxNYkZ2VXVwTlc4RjE3WkhTd0taTlI1OWZ5UTNtTzljbWQtb2FDcDhESTNXMGFYN1piQXd6N2ppR0gzdURwWFpocjUtejRkblNwSnNnX05faVlIdGpRRThTa0lIY3B4NXAxR0owZGhINDEzQUpHN1poWWMyUW5HdlNmUEtUazdrY2pZSEE4ZHFaMjk3NGs": {
+    "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+    "at": 1798389229866
+  },
+  "CBMizgFBVV95cUxPcDlUTndEN3ZTR295WjFCak1keUZjWk9ldWg3eUNwNmlKclR3eUxvLVF3eC1XT3ZoQjFCM3Q2VFlsd2h1YXYydlZrWVo5dVBrRFZaODRJNWFTSGFidEJaRDdJY1dVUnZiQmd3Y1JvVU81Z204Sl9hYzdEaU5ITTVUZG9JbHhPOGVoYmtmaVZsYjRRUUlkZ241aXNKV0tuMlV5YmM3b28wczZvOFNJQjB2QzRSTWVrVXhBRFE4bUxoSDY4WGhLcWVHUnNESEIyQQ": {
+    "url": "https://www.mstar.com.my/spotlight/hiburan/2026/12/27/fify-azmi-selamat-diijabkabulkan-dengan-sekali-lafaz-majlis-dihadiri-100-tetamu",
+    "at": 1798389229866
+  },
+  "CBMibkFVX3lxTE9xNlVzSlRyMjdkN0Z5V3RXZnNNY1JkTGlLZ3h3UVF6SUhkc2J3a1Z2d3JuTVQ5M005Sk9Oekp0YTVoWWZsTmk0R0RWTmtqVHFSV3U0Ty1lS0Z4M191WmNFSWpDVDFuMm9LTDhrZ1lR": {
+    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+    "at": 1798389229866
+  },
+  "CBMi1gFBVV95cUxNODRuRWU0YjNpVDRUdlBTRHRYREVjN2Z2d0phU1JjYXBVSXdmM21MVEU5X1VsTUlnREFYUTdFRXp5WnotUEtYM3B2RERpMXhDV2cxYlFIWUFmVWZZVFVIbVBWYkJYZW9lNU5yQmFzUk9sZ0RQTkJVMGFtdnhWMFhDNlZMQWVGXzZSbmFuOVFCWFVBZktDeXpRaldMaXp1RXlzdkZaZHN6SGxMUy1vdXlkZ1lfcXVEandwbkZqWHFxaW1RVHdCdUw4Zm5jYWx2RDlJcl9kWkhR0gHcAUFVX3lxTE9QVkdZaXJVZ19NOVNReDU1UzNHNGFXU1RYYnpCalpxN3NmeWs5U0dEdEgxODVPZi1xcFQyZ0pXMUJGT1RuYS1xZHBRUnpMSklJLWtjMTZLM1NJd1doN1FHMGlUQjNtQkNhZTl4UEtBS3ZwMWpWZG94REl5Z2p4MlZheEZuQVFxa09PY19sY0t1R0tjYUJEVE81Nnota0xUbzBFaF9VUzRPclBCbEdNMG92aE12ZWJDYmFlRWFHdlpRT3RTMnV5U2xGTXFhTmhjcFlteXNMb0E5d1V2bmY": {
+    "url": "https://indianexpress.com/article/cities/kolkata/sheikh-hasina-return-bangladesh-awami-league-hasan-mahmud-kolkata-petrapole-plan-11022890/",
+    "at": 1798389229866
+  },
+  "CBMi_AFBVV95cUxOUDVHb2Z4andjTW5vdHM3SXFrNXZWeVNtY1FSSHpaQ2E2Zm52UGdXbk9wVm9qeHUwR1Y4Rjg5THhjMV9kMS0xRFB6RzQzQ0p5RlhsR244MVRjNnZMMktpeHc3T1BmdldmUnFqandTLUFxNzRmMnpGNGNnYTFKblpqVTlxLTJvUHdhM2ZyMW5GbS1FUkZ2emxyX2RINjl4OUo5ekcyTDgzSWFrN1RWRklZQXRwQXR0ZmU0NmJjNWFseTJTQUM2SkR6VVdSN05rN09HUmFYb0w4clE5dEdSaUxtYXlkcHVnTFRSYURJdFBicGl1MGRsREZDdnVGQWs": {
+    "url": "https://www.mstar.com.my/lokal/viral/2026/12/27/momen-5-minit-kenangan-sampai-cucu---sultan-pahang-singgah-majlis-nikah-selamba-langkah-lopak-air-demi-santuni-pengantin",
+    "at": 1798389229866
+  },
+  "CBMiuAFBVV95cUxNTFB2Rkc2RVM3VUdtNFJWc181UzBsZ2NLSkpNME1CZ0xRZmVJbVMtdEQtc3JwaHVFWWxMVktaREN3cllyc3VBSlBaUUZhSWpmZE1WQVRJZk1WRDF5MzA1TlVzRGNYVV9ydFlIU1Zfem15c1BLRGsxQk0wUERVamxEOFp3c2Z3NVNITy1IS1phUWk3Zk5saEdDS0wzNkt1X3BFdzdxdmdyaGZLMzhNQXV2bW45OV92bWt00gFcQVVfeXFMTVp1eTlZRTdac0JQOUlkc21nVnRKOHBaVUlyNHpQTUlwYTQwODVsM3R1Q2d3OVNUVW00WE5mUmVzZ2J5bUVQYXZYbmUxRGlaYXZSSGQ0NW1UNC1qeVM": {
+    "url": "https://www.sinarharian.com.my/article/810199/berita/politik/dua-ahli-parlimen-bn-sabah-sokong-anwar-kekal-sebagai-pm",
+    "at": 1798389229866
+  },
+  "CBMixAFBVV95cUxQVkNVRWgxLWk2WUt1RWxHZ2NVUjZxcE1tMjR4Sm8yR0QtS2pKQ0VKb2o4Uzh0a1NBeEhiZzRUZk1QMU9TR1RGWE9jVzluQktXM2NkM2VBNjBTSnNOdTJJVlY5T3ZKam14UHo2d0xnVUVUSWRBNWdwTmtZb25fcXg1aHZ6VmtnZlA2SWY4eG1rUzFzOG53OFVWckpVRGQyMG5jWUtQOHgySkUzaEt4bXZVa0MwUThPTEx1ejFiR0tjVnVESDli": {
+    "url": "https://www.mstar.com.my/spotlight/hiburan/2026/12/27/tiada-penyingkiran-minggu-kelapan-gvf-zahid-tangga-teratas-mawi-tercorot",
+    "at": 1798389229866
+  },
+  "CBMixAFBVV95cUxNVzdnenNPajhySEFwYmRoNEU1Vl9ROUxYMWFVb09qb2pPZUdQaFFpYjBEMTAtcHcyWV8zQUdNaEUyRmF6X1E1RXA1ME9tdDlvZlo2X2FmVmdvQ0I2b3E4RC1GYnljQkNYX1ltMDZQalA1NE9wbVlwdXY4NTd3WUpSUFoza0hEZHBtYWFWZlFFaERmSzF3RWozTjZMX3dYdnNnNFdNN3M0Z09vVUVDaU0tc19CVnpBMTNZTVFkWS1HQ3VvcldU": {
+    "url": "https://www.astroawani.com/berita-dunia/lima-anggota-kru-syarikat-penerbangan-positif-dadah-di-lapangan-terbang-soekarno-hatta",
+    "at": 1798389229866
+  },
+  "CBMiU0FVX3lxTFBPcEdIZjJUdnA0RFYxWEtMRWZ3VGxtZ1FDM3E5dWpnNGtGVDVSYnJOM3JWbXNjd2dvS3dLNDhXQWo3TWRoZU1EcHQzSHhhXzlZYlFz": {
+    "url": "https://www.bernama.com/bm/am/?id=2652452",
+    "at": 1798389229866
+  },
+  "CBMicEFVX3lxTE1VNmk3Q0w3LWwzSmQ1MjNXUmxvZUVSS09ONFpZeVZ3V01Od2dxRUl3OXhTRUJoUEMzb05ybGNXVmZWZGZ6cXpnZUtEaDJXRVFiVE5WNjB0SjZoRVdpZ0FrSU5qc1ZmdHk1dTlQT2dOOGI": {
+    "url": "https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2652440",
+    "at": 1798389229866
+  },
+  "CBMiWkFVX3lxTE1SSGg4Um1IbWV6dV8yby0tcHdkUFpIczBqeGZTeHlRakV2MjZUV1FZRVdyWGRCNzBnLV9od2t1SzZtRlU1NXAySUpKSkFueS1DcFh3cUJFQWZIQQ": {
+    "url": "https://www.bernama.com/bm/news.php?id=2652439",
+    "at": 1798389229866
+  },
+  "CBMiWkFVX3lxTE50TmxrbGZuR3Z5dVdlQ1M2a2QtWFpRVjkwZ0sxNmtLVVh5YkJ2djhlbUl6NDZCNURmU0dNU2dXUTMwdTNMcWVDMmpHSWlrRk15bUNRak9XTU5qQQ": {
+    "url": "https://www.bernama.com/bm/news.php?id=2652452",
+    "at": 1798389229866
+  },
+  "CBMiWkFVX3lxTE5aT1JWcFlzU2VxOTNTZXpIRFQ4d0l4S3RSOXRYckRVZVYxSjFfV1JzRjFHQ2VTZ0lsQWhLc1VDQmozR2xoVmlUb1I4c1Q2ZUxqdmRsc1dTaFhEdw": {
+    "url": "https://www.bernama.com/bm/news.php?id=2652450",
+    "at": 1798389229866
+  },
+  "CBMimwFBVV95cUxPQTBMQXVFMG15eEZ4QlpmcnI1MTRaSklxWWk3akVlVmVBUjFCX2NFdGJoNGN1WFZtSFZxWmVlSDJHYjJSWVZUNWVqckdnUm0xb2JOZnpGemNnV3dxSjJ0bl85UVExa1pxd20xVVBtSVJ6THAtbGE0ZXdFTVpRU0JBV3Q2cWF6RjlRSE54MThQamV0WWFac2otLWplRQ": {
+    "url": "https://www.thestar.com.my/news/nation/2026/12/27/pkr-questions-zahids-remarks-on-ge16-timeline",
+    "at": 1798389229866
+  },
+  "CBMipAFBVV95cUxNZlhsLTNvQlgtV19kNjFvOGMtSDVITDBHY1p4WE9zd05sZk5xNmNIT3JJZGc5T1ZzZDkyMVczTnB2RnpxZF95MEQxZktVTUY4VzhxMGEwZTJCdDVZUjdyU2dEY0dHSFpnaGoxdjk3czk2R1RPc0NmU01xSnU3TEtzaDJOWW05XzVkVG5OTlhUSHhRU2daUDBtbnZKV1FVYmw2c3lZeQ": {
+    "url": "https://www.malaysiakini.com/news/917258-zahid-menteri-dan-timbalan-menteri-bn-kembali-sertai-kerajaan",
+    "at": 1798389229866
+  },
+  "CBMisAFBVV95cUxNQkxxZWc5ek5MUmVvci1jR0JUQXZpVS1DVlhWZVdYRVBCWTVNLVdjQVpJUEdHTmJ4cWMwSmJpVFFrTWZCMXNjSHZpVmthYUVreVN3TlpLbmEzSGV0bmxFSUViaEQ1QnpLVnFsR1RRZjlCRmFZYUZ2NW9GNWhLTHZmUlk0cEpEOFBodkxEMHk5aE9NYWs0SGN3QVJKOUM4UGNPVWdSREVDRXdlYUpISmNwLQ": {
+    "url": "https://www.thestar.com.my/news/nation/2026/12/27/floods-hit-kelantan-three-relief-centres-opened-in-kuala-krai",
+    "at": 1798389229866
+  },
+  "CBMiZkFVX3lxTE96MU15SVpiUnp0X095TlVOSlpwM0hOX2tPVG95a0dVZGJjeksxZVZmTHZKdDhCNFVsTWRNLS1wQlU5S0RTWnBkQUd2VHZPWWJfMTVsTy1ZNTNOb2RiSFZ4RTdGeUdkUQ": {
+    "url": "https://www.bernama.com/bm/jenayah_mahkamah/?id=2652361",
+    "at": 1798389229866
+  },
+  "CBMiugFBVV95cUxPT0hHZEZzX0N1LVFCRm9WSlh4YWlGU0ZsbWxVU1AwY3liZFcwSmllRGVUVV9raVF4Y0g3OGpHSWNCbVNjYjhnZk5IemlxQlg1bVo5UlY2SnhBT2h5SnNrLTdQTURxVHlnd0dqdXhJbGJ3U2w2ZXZlLUtTMEZfNEc2VDAzTUp3ZlJkZllmY25iRXB1bkF2SUJOUm9qdC1nUnJ6V0RjVXRVQW50MkhiZTU2SUVQM2NSTXBFV2c": {
+    "url": "https://www.thestar.com.my/news/2026/12/27/rare-first-edition-of-039the-hobbit039-found-in-oxfam-shop-sells-for-rm2700",
+    "at": 1798389229866
+  },
+  "CBMiWkFVX3lxTE05QVplMFNmcGZ4bHVoak5fZDQ0b2pSU2N1NkhYZ2Q2dmtLMjg3MzA5and1Mm1sWlRMSGl2Tkh1V18zR0F5eEt6SkQ2RHFlNWVQNmtIYUVya3JNZw": {
+    "url": "https://www.bernama.com/bm/news.php?id=2652443",
+    "at": 1798389229866
+  },
+  "CBMiWkFVX3lxTFBQalVBeWNlSzJWRGdPeVV2R2xZSU5JVGpERV91WXpGLXRjVFc0S2hvRUdZSUlyNkhJV2FBYkdISGZ1UVdQUmkxSUJiMk12TG9JWV8wVTdkcXZ4dw": {
+    "url": "https://www.bernama.com/bm/news.php?id=2652451",
+    "at": 1798389229866
+  },
+  "CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA": {
+    "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT": {
+    "url": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ": {
+    "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw": {
+    "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3": {
+    "url": "https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4": {
+    "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU": {
+    "url": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c",
+    "at": 1798389229866
+  },
+  "CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ": {
+    "url": "https://www.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl",
+    "at": 1798389229866
+  },
+  "CBMilgFBVV95cUxNSG5oTnhHR19MLUg3aF9GM2VBd2hqbDhCMDJsRmg5MGxFSWJNWmRqSHR4YkZRMGdfVVd5VjZETTNWZDhoN3Y1T0VNV2xhbWNHbHBnYUYtMnM4d3ZNWEpVNXFlS1ZBemxocm5XOWdyQTY4c0Z6NEIwVlIxU0YzdFp1T0Q2V1RBQkdaLUNDQVpWX0NvSXlVZnc": {
+    "url": "https://edition.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk?cid=ios_app",
+    "at": 1798389229866
+  },
+  "CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS": {
+    "url": "https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/",
+    "at": 1798389229866
+  },
+  "CBMiugFBVV95cUxOWk1RX0IzQ1IzMkxfOHFlWFVFMzQyR0dxYlRFaEhnVHptRTFhVlUxUjNrQVd6ZVBwa3pkVm9pbzVSMFBJaG9yS05tUE9DUUc4WGctdVMxNVEtelNMRUl4S09sNjdqNHBFQjRNMTNsRVVxSGxWNzRFSkVsbGh6TzZDYXowM1BEcFU2TFpGdjdPOGdSbUpFTlpkZEZjVTZvam5TUFFHcE9nZ3JLVEhuekY2dERhTkdxZUdXYXc": {
+    "url": "https://www.independent.co.uk/arts-entertainment/tv/news/harry-potter-series-new-voldemort-ashley-bagley-b3108805.html",
+    "at": 1798389229866
+  },
+  "CBMi_wFBVV95cUxPWFV3SHBYd1g3ZU1BZlBEMEtXOFY0dHZRSjB1XzVrdXBzZVhWUTI5S0dJZUxYNWFYc2dDVWFjMllfeEtYN0JEZzRWWjkySjdJeENlZi1PaXJxZXZ1ampaTmkzbHM4dEFvOTcxY21vdEd0bmcwYTJiVnprRlFkdDhIYWJIMkt4SS14RjVpUks0ZTdBN2NWVV9vWWdIOE44YkhlWmxSSVhobVpVblRRU2YyZDBTSmFyMG1Mc3hhLTNEbVVYUndNcXVWTjdUYTB4XzJrTHdOWGFPUy1oQUdrb09FVkg4YUp4S0FGSXYwLXlPaUFtOG1QNURsNnVjZm1WYkk": {
+    "url": "https://www.theaustralian.com.au/nation/politics/former-liberal-candidate-scott-yung-charged-with-accepting-unlawful-donations/news-story/2cb47f3de63a91728811315fb93a14dd",
+    "at": 1798389229866
+  },
+  "CBMitgFBVV95cUxORm85VVp0ZDNwLXQ3T3hGYi1oMnhMX3JLSnlKdERrNFdnUllsS0RaUy03c2t1N2tvLUNpYWdsaUtSTGRCaWMzZUxxMGhlVjdBdWVRNkJoeWQxTHFvbFl4cG5JVENsMmdvTG1CcnFjNmdya0l0SVhKSWQ3VG9mZV9pUDZuN29XaWRUUmFyOVQyN3JHR09JamVSakxjNklqMFJ6UmhmQnk3TlFJNzZzcEtqX0FzMGJPUdIBvAFBVV95cUxOM1JPd1FBajNDZERkWHA5aFZLaGVMcGI0TG9ZMXpaQW5QYm9WZnBWcGZsWHdIZWlOU2R0dDdIekJISjNtekxEWGdFY3VZenMwZW9Ea3NOcTdZaVplLS1DTkh2N2I5cG1qYjFkTU1Oc3N6cDFDeTJkU0ZadS0xeXN3SzJseHUzZzFPR2QtMm9Da1owY3ZTd1p4YV9yTmVkX0YwNXUtOGN0ZzBuQXZqOXUzYU85OE1BSnYzdFVEXw": {
+    "url": "https://indianexpress.com/article/cities/jaipur/us-couple-shoots-obscene-scenes-with-minors-jaipur-arrest-11022166/",
+    "at": 1798389229866
+  },
+  "CBMirgFBVV95cUxQZnZ0aVR4ZklkZ0pRYkE1UzdxRXc0NXJGSTdfMW12NmVLVHh5eGgyRFlyNVNDSWowMUlKbnUtMS1wa05kX080OFlRQ1VrcmxRYmo5bU82NlQwRVRzZTd4WWhHbnNpSDE0ZHNLNTdnNkNrS0NfVlUxUkN3YWxBcnNmVG42anI3WnBtN3hYNXJQdXJCUVFidXZSbEdMSERvMFkxTmJrQkZDZUNVRFYtbkE": {
+    "url": "https://www.independent.co.uk/sport/football/arsenal-mikel-arteta-jamie-carragher-transfer-news-b3108809.html",
+    "at": 1798389229866
+  },
+  "CBMiYkFVX3lxTE9YTDJ2ZTc1YXYybVg2a3p5X2d3SThTLUY4UEhjblhtVWpKM1BUdXYyX1VNYm9OM3BqWW9ha1RMSm42aGdBSHRwXzE1X0ZObHFSV3FnVTFKVktKWHpZcTQyWjZ3": {
+    "url": "https://www.globaltimes.cn/page/202612/1376972.shtml",
+    "at": 1798389229866
+  },
+  "CBMiqwFBVV95cUxQVmlvQzRSQkQ5U3AxUEh2dlNzVzU3TFJzRUw1QTdXM3lWd3YyVzROZ202STJJM3ktclhIQ09pTTRtTmxEbm9hUUhOaXRubkZZdzBSODhuOUZrQ3NZeGtpWVF3U3lsUWFQN2g5SnppSjRNZXFSV1pIZ2VDRkJjOFRxbldLTjNKUE5BS2xiYmFqcjRyWlYyalpUNldlU1ZEdVBsRkh0NjVmOFM1amc": {
+    "url": "https://www.independent.co.uk/news/uk/home-news/christmas-day-murder-hartlepool-charge-police-b3108776.html",
+    "at": 1798389229866
+  },
+  "CBMi-AFBVV95cUxQT0JfUjJrOC1USmw3eFJUaU1zdmZMeGJsM1JjQ3FvQnFxSDk5LWxUd3YzM1RIRFZIUFZFRU9qQk4wM2hTMkMxb2lUS0NVbWFaOXRZU1lZNzFKVTk4d3A5WjRXVGo0U3otbjJnYWktLURuOFVGVkdpLUhJcDlXR05VZVp1djhyY0N5TUhXVXZBRnQ5UE9RdUI4X0R3YkZqT29XaTRtZnFIemU3aGZzdElnenlHS3lodFpfVXhvS2ZjSF9lZENfOHR2ajlCOEh0c2FLcjd3a09HWkY5cFQ2cjFiUGp2NU5XNjZ1WHNkaE9HbWJqU0NlY0JLOA": {
+    "url": "https://www.goal.com/en/news/savaged-by-the-press-maresca-runs-out-of-patience-error-prone-gianluigi-donnarumma-set-to-lose-manchester-city-place/blt3bbd6374f8f69ac7",
+    "at": 1798389229866
+  },
+  "CBMimwFBVV95cUxPRlBjUHlXd1U2TlRaRzVLTk5mNDhFOW1peDZWSXNjRDYxNTlkVUIyZWZtcEZVYmVPVjd3QmFVNGhZQVhVVk5LTmJzNHNaS191YW9qME9WUGZacHNmSUdqTWc4d2V4dGJCeXBXdG9XWFU1eWYwX3I3N0lUWkVkWkZkTmRIZ2NlSU9sYTBlMWo1c3lnd1JyM0RtZmRzMA": {
+    "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-january-transfers-gunners/blt327ec00ca3ba83d4",
+    "at": 1798389229866
+  },
+  "CBMikAFBVV95cUxPQ29hb0pPc0V2MU9mX1IxMzJFUzVxb1VBSFZhOVRCSTR6RmZySWh2ZDJ0VXZXQnAtOGxySks2S3VwOFRPcks0Y19vZUR3YnlseldjTW1ha3BfYmQxenRGWkxIZnQ2VG4xQXJRcnB3a0RMeXVwVmRyTS0zLTFQQm1OZUpicURxRVV3eG9sTUtkaVI": {
+    "url": "https://www.independent.co.uk/tech/vodafone-data-breach-cyber-attack-hack-b3108830.html",
+    "at": 1798389229866
+  },
+  "CBMieEFVX3lxTE9iSzVjMDNsZEd4ZUZ0NVNId1dpTmw2S19Yd1l5eDYweWtnYUdKMjR3SDBLZWFULVVuc2FselFNM1IzU3RKN2VkWDlUUHowWHB6SEZTQWV0aUhRWGVDNkhmQVZFN3J0dDJROGNNRVRkNkpFczM1OWhubg": {
+    "url": "https://www.aol.com/articles/brad-pitts-once-upon-time-120725000.html",
+    "at": 1798389229866
+  },
+  "CBMi0AFBVV95cUxPclJtYWVDQ1g0YzJsMlJvM0lVaWpyWDVKWWlTV3FnQ1dTcUgzSEthdG83V0p3c3IxRGphTTdudkU4WUxxOVNiWlg5ckZzSVVQWkhWenF5cWd6LXBBNTdnVHg3RFZqdWxZN2xfNWI4YXpSS240TmRsQXFJWHhCd3lLTGNqbFlWTG1XM0ZjVFA0SHpIajBCOG9xTnl4a1ljLTViTlpkSzVRVHR3WTVoOGRaZjFDMG5wZTFnSXhZZHJwVW13VWdmZjBEZzBzRjFOeFlY": {
+    "url": "https://www.standard.co.uk/showbiz/celebrity-news/alan-carr-alexandra-burke-jonathan-ross-michelle-collins-stacey-solomon-b1310296.html",
+    "at": 1798389229866
+  },
+  "CBMioAFBVV95cUxNTUhEX3ZSWkphNERKN1dUSFhYSFI0QS03QlR5R0d5VVQtb0loYVphaXpQZWNmWURrM0x1NmtESUg4Z2pWS0lBYV9YOGtyVllxWEQtbWR4U1p6Y3ZaOTdxWllQR1JVSnhsTm1odTZBUVRlQ2hqWU42RkRYWHhSQ081aXpWMmJxSFdXYmlzamItaktQa09wRVpDY0tVN19BZ0dm": {
+    "url": "https://www.goal.com/en/news/rashford-s-future-could-united-spoil-bayern-s-plan/blt40d60d6fd6132d65",
+    "at": 1798389229866
+  },
+  "CBMivAFBVV95cUxOelQtcWxWaDBod1E1VnFwM0xSMTVGaGNpajc5RUhGa3RRR1JQMHNjb25kR3ZQYWRjaEduZVFXcHFISnJnbjNYNGhKemNwdlRFYnRwS2ZucTlYUlNoa1l3dnp3RWxCN2tEbTJSTmRia1FfNWtqYW9iZUMxaXNSYWN1djhSS20wTEJMTWh5eU9UbXB2VkdYQUdpdVBmY05kczdkNjRkdlJFVlVmLWpsY3RFS1JsWVZrY21BV1BzYg": {
+    "url": "https://www.standard.co.uk/showbiz/celebrity-news/kate-garraway-derek-draper-gmb-labour-party-andy-burnham-b1310300.html",
+    "at": 1798389229866
+  },
+  "CBMifkFVX3lxTFBfWEZ0TVBHWTR0YklGZnBhc0ZLb1AybDhDeDJ0eHZUTkZac1F5UjZfemwtbVY0WXJoUW9KblQ5SV9meEJzbDNqRXprTE9jMzJ2c044M3pscHFxR0FaZl93TE0wYzMxYlc0SmludHNPanZLMllVMktFdXJEdVdkQQ": {
+    "url": "https://www.outdoorlife.com/survival/trapper-dogsled-frozen-river-rescue/",
+    "at": 1798389229866
+  },
+  "CBMicEFVX3lxTE9rWHdWOXVKczdlTGtEcUVRT2hOU1VoOFUtb2Rxa1FqaVVSczMyZnZrVnExYmFsZDRhVVVjVHZESmJGeUpSQUZsLUROMFEtalZNMVd0NUg0dUdQS1RWclpqMThIZmJPU0tJWFB4anFaeE4": {
+    "url": "https://www.worldathletics.org/en/news/series/2026-review-jumps",
+    "at": 1798389229866
+  },
+  "CBMidkFVX3lxTE9jZWpuRURXclp4SzlYa0tvamxPaTNHWl85TjhvQnAzYjQtQjl5X19iV2NORVZpVTdiTzdvZ2gwQWdROHJOVmNOMkFEN1IzUHEwN1pBZC1sOG82WUFOeFdJb19GOFc2SDlxUlYzV0hyZWM0WHJ1VWc": {
+    "url": "https://www.hotnewhiphop.com/1018975-frank-ocean-new-song-instagram",
+    "at": 1798389229866
+  },
+  "CBMiogFBVV95cUxPT1ZZQ0hucUpuYVlEZVdBVS1lM1FONGJaTHhaR3dHS2JrN081Z2tTeFNRUmJma2tBUHFncDdRSUotcG1sa2ZTeDl3Tk9lbjBhQl9VS2pzQTRkR1RlUGdsaFlqeE1YNUZWbzhRTlBYSGE1RVZGT3hIVmdRaFAwRmo1dm55OHEwd09UYVJ2b3M0Zng3OUZleVBLQTE2VzlKQTlZOHc": {
+    "url": "https://www.newsweek.com/how-us-military-buildup-near-cuba-compares-to-venezuela-operations-12876605",
+    "at": 1798389229866
+  },
+  "CBMilgFBVV95cUxNOG5od2J0YlRYR2Z6Y3J1eHNyQWxuTXhUV2xWd09FWndGTGJUd2dmeXNCS0NpTEU1NHJ6VTdncHNNbEQxYmJYM18yZkZEUTd5N0w5NGNmWEg2Ny1TWXpqeGxPcEhsZ1lWOTJqRHd4V2M5Qi1WSFZETGVzM0Q5N253LUZrNVpiSkNYX3V5eldKdjRmbEh0Vnc": {
+    "url": "https://www.newsweek.com/doj-wants-judge-trump-called-crazed-lunatic-projects-case-12876650",
+    "at": 1798389229866
+  },
+  "CBMibEFVX3lxTFBfTnA0MGZPMHZibUVmMlBzVDZYdXlnV185UEV1T2pNNmZCZDZoa2NGWGpmTG53ZGJLMkFNTnUyUWlJM3Q5X2lWcE9Ibjl6MTZhMUh1T09TMTBlVVZKczRJUlNwWmhlYmZBTUliTw": {
+    "url": "https://www.muscleandstrength.com/comment/reply/3797/1597647",
+    "at": 1798389229866
+  },
+  "CBMikAFBVV95cUxOQlBVZm1IcGdRcm5UQlVXbklaZkFxU0FhYjk5ZW1mbGJHLW9Fa1VwRk5KWk1rQTk1ZGN6cnRJTU0zcWFSVDdEUkF1X0Ridk1UbGJFQ1ZMV3lsazA0V21RM2YxQU9aUUx4U29RN3V6MGlzNFR4WGM4LVZDempsWDVXNmNZNXBVbzVqa1dNUFVJZDg": {
+    "url": "https://www.newsweek.com/afghanistan-is-not-what-the-west-thinks-it-is-opinion-12860273",
+    "at": 1798389229866
+  },
+  "CBMinAFBVV95cUxPNEltU1VWVnhiNWVBOU9zeGMtak1QcnllbkstV3FUUERQUy1pb3RtSmZIT3hUV0t5TldUSXFKRzVlWHdINkNPcm5mNGstazZZel9ELWtzZmNWaGRBYi1NUGhpMzhsaDRYYVgzUW8tRGxnUWhrLXdBeUQtcl91bTFmU1BKd3VhSWN6d0p6cmZ4VDRqU2taeDdvZmZFNEg": {
+    "url": "https://www.newsweek.com/woman-and-three-children-stabbed-to-death-in-florida-apartment-12876552",
+    "at": 1798389229866
+  },
+  "CBMilgFBVV95cUxPQzFodkd4NFFhNmUtRl9qUEdlWlZXbUduVVNHb0N3VWFNNWJoRzJaeERvNlg4OGJFTkI4czZ6NUhwem9fb1hVQ25lNTQ2ejdHWnh2aDJYajN1MVp2QVYwdVRSRk9hOHQ3ZTVWZ3FocXBZejB5WU9uSXVzNWl0cUliRzRjVmpPNEt2N3F0dmt2WFgtem5NSmc": {
+    "url": "https://www.theatlantic.com/newsletters/2026/12/15-of-our-most-read-stories-of-2026/689952/",
+    "at": 1798389229866
+  },
+  "CBMikgFBVV95cUxNbWVvaEszNlMwdm9DQWdJbUQyUXpRdjNYQTFJY0R2T0JSbW8yZzJnNnZINlRfdVpRSzRQcm83djMtSDlNWGFsZklzS1lyTTZBb1ZtQWJlRXpjS3J4SkNkSVQybFZYUWxEWFY5NEtvdGlVc1NiNmNtNlJDbXRXUVhPamZ5MmU4aFhzem1hQUJoN0NkUQ": {
+    "url": "https://larchmontchronicle.com/the-life-lessons-of-skateboarding-one-kickflip-at-a-time/",
+    "at": 1798389229866
+  },
+  "CBMiygFBVV95cUxNS1JORkwxQ0VQeUUxZTN6bnBRUDltVlBHOHFFbkNHWmF2LXZBdnNBTjdlRGVFS1ZyaUt4MTRVSXlTZ1BJRlZJOHEyZWM4V3NNTTVMWDZaQ3lvSHVTQzhNTERRTG5HbU56TjhmZHlCN0VXNEMxM0cwZW5uUkw1cUo2OU91OWlQbU15Y1ZuVTBlR2xNMG5vdXg0NEE5UW96ZFhYV2dpa1BMTldueUxucmlabUlFQVdYQ1hoX3A4VkJKckJ3OWgxSHl4Y3ln0gHPAUFVX3lxTE50UzhBNU9iWm9aLW9uZGM0dU0zM0xCdnpuN0VtY3d3WEZpZFNjVEJkMEE2bHQ3Wk5oSWppLWVoRFRUY2tpUWZqMGctTkM0cE1lZ2swekRZUDN2RGZNZGs1QUxDZFBzY1czR0ZOUmh1UURZVmJSVVdTU1ZWSXFWVVptUlh3WUJBcHdpbGJwUFNjU3pDSUZBeFNZQld5anBxaGdTQ1JzWl9xcWw4LVVwb25OdUh2QVFIaVdqX0tDNW9reWkwTlA5UG1iSnlIbFdxOA": {
+    "url": "https://trinidadexpress.com/features/local/from-shy-tobago-boy-to-hollywood-star/article_ccd403a6-9cbb-477b-b5d5-56cfea6cc2c8.html",
+    "at": 1798389229866
+  },
+  "CBMijgFBVV95cUxQejhIU1hyM29DZEJBOWRlRS0zOFphTkN5Q2lta0t0Y2ZWZU5LLXpQaWJWak8yWEd2N0RTM1lwckxwNm9mVFlONlJ2cENFdldLSHBzMEx4azV3bGoxZnZ6WWxiNU1SMDFMNl9XVV9udnRNTnpqMkdXeXRkd2p3bU11dDNkTEd0eFllVFFuUGx3": {
+    "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/",
+    "at": 1798389229866
+  },
+  "CBMirgFBVV95cUxNSVpqSHRlQ1ZIbTNwTGFKS1lLVkZQYWoxT0NDajVsMUtncWEyZ1BrMnpqWlEwRF9CcTNXdkIzZzBPd1U3MjJKSXBfdUFfQng2bXVIRHl0US04aUNUNEZrUnRxSnVmVUVJX0FyanczWTdaaEpKQUVFMG4zTjNpMjFIRTFrR3ZNRVZoVWRVUGttZmhydmRwM1J5WFlna3drWF9vZDBnbDZQWWMtQUFObFE": {
+    "url": "https://www.fragrantica.com/perfume/Goldfield-Banks-Australia/Pacific-Rock-Moss-Collector-Edition-151095.html",
+    "at": 1798389229866
+  },
+  "CBMikAFBVV95cUxNemR2aW0zbUhhN2ZjN2RmQTRVRlFZSV92T0JwTktwX3F6aVA2QVp2d1QzX3VVMWNUV0s1elpFM1RBS2pVTFU3bXF2VDlXcGVOdWE4cjJPYmNmQXB1TUpEVGV2Q2t6d2JCckFWbHlFbmZNYUd3T3BPcGxrQlRwZU5nSFlHWmlTV2ZKLVlSMzN2djA": {
+    "url": "https://stupiddope.com/2026/12/the-vault-independent-watchmakers-auction-december-2026/",
+    "at": 1798389229866
+  },
+  "CBMikgFBVV95cUxPbnNHckthMUJyZ2laal9SdDhFNndENm9JSGQtQWpyeFltTXl0MFlBZzJpVFRTc1g4a3Z3SHdscXRLc2w2VEtaZmpmeC1IYmJkN2x6YUFYeVh2ME9EanlGMHU1X0FZZ1ZyVXZKRnNuZ1k2WFE0OE9MZEVhdzdQMTYwek5BQ01DM2EwNmVyWGdEYl80UQ": {
+    "url": "https://www.hotnewhiphop.com/1018950-keefe-d-new-attorney-appeal-tupac-murder-conviction",
+    "at": 1798389229866
+  },
+  "CBMigwFBVV95cUxQTno5MHMyQ2VDV2Q4aldLSlVPZXlrQUhYR2R0Z08xUm5naUxjblVRWUFiVVZBaWpZQ2k3SmNYQ1RaWW5fQ2w1WHkxZzFVLWl3SmZFTkpYd0Y4LWhmOUNsOTdYaWtkOUVRNHlnU3BnV0RwZDlGUkxGT2xDbGpxenBqYmdfbw": {
+    "url": "https://www.hellomagazine.com/film/942567/90s-twins-hollywood-billion-empire/",
+    "at": 1798389229866
+  },
+  "CBMipgFBVV95cUxNczlYZlVEZjNFaUlpX2dxbDFlTm9ZdTRrMFJEMmRVZi1HWTdRdWtIcGVieXAtdF9vUjlSZFVBdDFRSE84a05iQTBpcFdVamV2UEpVUXp1QV9ZZ2xYVmdnTkJRUkdJdlJYYWpSNTFOQUN4UnNnUFJ3T1FPWnlCLUpBU0lUa1NBeFFGX2pVVUw0ejRwNmRpUm1fN0hzM0trdGJPSVVFTXVn": {
+    "url": "https://www.local10.com/news/local/2026/12/27/detectives-investigate-fatal-downtown-hollywood-shooting/",
+    "at": 1798389229866
+  },
+  "CBMixwFBVV95cUxPdHkzOHJBMUdJNFEtMUJVSnVqWEtxWS1PX0lYNW9Vb19uOVNRVXFDZ1dhb2V5LVE4Uk5RSUdhMXVuVk9kS0RZNVdIUkhfRENIZXR2MXN4RldVRGIyRDVNeVNhQlZET21va28ycVJacnZkaFlhbEQtNURkOHJxZ0hYdjlBMHdnY28wNWNKNVJxWFk5WlpXOFNyUnpYU3k4S2kzengyZmEzczZyTXVNcHVrbDY4NFZUVGw4bHhIRno0UFRjcXRIQ0lN": {
+    "url": "https://www.realtor.com/news/celebrity-real-estate/hollywood-biggest-real-estate-legal-battles-of-2026-inside-property-lawsuits/",
+    "at": 1798389229866
+  },
+  "CBMi3wFBVV95cUxOaGJER0lZRTNPU1REc1FiRWxiNU5aV1gxS3pqdkFGODNQRlZPb0tjVWhjR2p5QXZWenh3MnNVeWFoN2g2UERSUEllMWFmQ2pNN3FEMUtRVWN6dFM2TXFueW96V3ZXbW1RTEFkYS1xcmVZeHdHZzh1YkRDY3llbUxCVDhOLUk0cHp2QWltaU1PbTN3RmNIbUQ4eVo0V2VuTXg0a1FhNF9yZG9WeWVIckFBNHk1b3p5MU9IZWN2dkFCV2lvQkNKR1NJUG92NGFNZU9tSjl5RnR6X2NpYndoSVpR": {
+    "url": "https://www.disneyfoodblog.com/2026/12/27/ive-eaten-at-every-fast-food-restaurant-in-hollywood-studios-and-this-is-the-one-thing-to-order-at-each/",
+    "at": 1798389229866
+  },
+  "CBMirwFBVV95cUxPNExoYlN2QzBhcHFPb0tDbk85aFVvc25sRWNnMlF1SHV0clEweUxoMEdqOGpHUDlyeGdKYjVrV1p1dmotS0xZV3hXWk9xNGlXX0d4VlR1M3BrYUJoajByWWJadnlGc2QzS21zS0FFYnIybVRyTjJmeTRObFZud0czY0lKNFB2cG5CSF9TcC1PZTV3ckl6Um9GOG1rc3hGZmdFT2FrSVdUcHl0dmN6ZFB3": {
+    "url": "https://people.com/delta-burke-says-john-ritter-almost-cast-in-designing-women-instead-gerald-mcraney-12403276",
+    "at": 1798389229866
+  },
+  "CBMiogFBVV95cUxNenZKUk1tOG44ei15eWtTMnhCSVZ1WlFtbERfNjhkT3pFWkFvQWh5ek83TVhfX2RCeGNmWU96YkxfY0dRVnNKRHEydHFQR3dBSFROdm80MmhRWlR1bGtqSzljWWtUczNsZGRPSkc5ZVFuemZzd3g5T0ZWaDZBT29MX3h5eFN3cVQyYzVJZWVJT0J2TldMVXhrV1hsbTR1NkczSVE": {
+    "url": "https://people.com/the-secret-world-of-alex-mack-darris-love-reflects-on-role-and-cast-bond-12194953",
+    "at": 1798389229866
+  },
+  "CBMiowFBVV95cUxOY2RFbDg5S2Nlc0tOWEJrVGplLWJ2YjhTZTFSenM2cFFlbnZRUVcxMVpXQ3RuQ3k2NzhNUFFSVTJXNkRHNHA4dUZ4Vi1tQ0czM1p2V000Vi0wUVZpVThPUGFNTV9icWZXeGVQV3YyLUk1QVhrRXBBMkdLNjJqRmhDU3ZyX2pJVHdva1ZFbmY5ejVpeDI5RUdqTk1DcmhFR2lKVUxR": {
+    "url": "https://people.com/sports-star-announces-divorce-from-husband-in-christmas-social-media-post-12417570",
+    "at": 1798389229866
+  },
+  "CBMikgFBVV95cUxQbWhGZWQzOS1YOVRyc3lweC0yZ2VWOGx2QVItS3Z2dEdRakFWVk92SThwcU5Qc3VSXzJuU0lFWUlqNTNQZUtoamdyX2p5LXFDRzJkM2FaZHp6Zkg2VjZFbG02MjF4UGo1WFNMa2FhNG9KY2FfaEZYSUtQYVdRUHFRcWFFbzIyN3ZmRm1tME94SkFzUQ": {
+    "url": "https://people.com/couple-still-uses-87-year-old-frigidaire-every-day-exclusive-12403390",
+    "at": 1798389229866
+  },
+  "CBMijAFBVV95cUxNWkVrZWszZ0VucGZiSnBXeUIwQnhuXzJ6VUhJdGVsZmUtLUg2WDNYYjZQa0FfWTdVTzRBdGV3Y25uQ3Zzb2RJempMSlBrTmF2dHVsVThQc0llMTlRT3FaTncycnhWaWc5Nzc0QWFNWG03di1ZOUgxTzNGVi1CTTUwT2dyTHVHeDhmX2lWUA": {
+    "url": "https://people.com/lamorne-morris-opens-up-about-regret-over-dad-2023-death-12407619",
+    "at": 1798389229866
+  },
+  "CBMijgFBVV95cUxQUjN4NFRQeVl6SEFqd1F5UFQyN1hGamE2ZlJrdkJkOTh5dTNCY3pwTEpRTjZPWnBMNUhZQXdGXzJzZnBNeDR5TnZodk1aNWNzemRFbVdualRwejdaU2xmN0pfVThxTWVIY0swOWwzT0wxckhYVlF3UzZJSTRSNGFjS1EzRF9kV3hqeDZNdWNn": {
+    "url": "https://www.mirror.co.uk/3am/celebrity-news/corries-rowan-star-emrhys-cooper-38015743",
+    "at": 1798389229866
+  },
+  "CBMiigFBVV95cUxQV2JMODIwbVM4bHpyVkJ2VmpvY3FlMkR4YW92Z1RRcVg3Z0xoWDE4ei0zSklQQ3Z3YzFZeHpLY3JxeHE1Zi1BT0xfWlRVQXpjSm9jT2lwbzVUUzN0dkwtb1VwOUxHUWhqRE01cXFjbDlORURFaTJvaGxnaEE3a1dOdURObHhENG9qSnfSAY8BQVVfeXFMUFBiaDlOckZLb2JaRGRBd01Mb2ozMnFhUVZSSU9tNGlvTzQwTXg2bTE0TVo0X0dGbElhZXNrTmp1RVFZWnd5SEw3dWZqeGpIejJhN3gtVG16Q3FYNGdhMG1sT21pNmhxVmxWYXdYblJXZGRFYVBaS2wxVmFYQ2JHbFdYbnA2VVRIVURRaGhpR2s": {
+    "url": "https://www.express.co.uk/celebrity-news/2275466/naga-munchetty-bbc-salary-exposed",
+    "at": 1798389229866
+  },
+  "CBMiigFBVV95cUxPQ1hVdFBuZlpnVE5oNUJTV1BZOF95RDYzMndKTXVKNHNLOEZxTjE4NU42eFRVakpKak5TSDZPcmpudzhGWEZJdTJGS3o2UnhQTUNlWTJ0TlVQZTBiWVpFWkkxWXB1amxXTGJvYXJCR1RTMWZHbHpPTmk0UmZoTzhETnMwbkM3bnBkc3c": {
+    "url": "https://www.aol.co.uk/articles/robert-pattinson-laughs-off-stealing-033536000.html",
+    "at": 1798389229866
+  },
+  "CBMifkFVX3lxTE10dldhMFJXaDZGcjhZS0tVMmtMck1JY0N1QlAxRXJXSzBFSFdYYXZRWXQ5dlNYR2NGWHhjU0s4eURET295cGhzWGxuVVpCM21xdVYyTVA2dUpVTlJJWHNoRk1ZRDRuakQybDJBNVZweF9PTjR2Ymd2WWI0cnItZw": {
+    "url": "https://www.standard.co.uk/showbiz/beckham-2026-family-feud-b1308702.html",
+    "at": 1798389229866
+  },
+  "CBMiigFBVV95cUxNRmhoXzY0RW9VT0V3b1JLMk9jZkJZcFA4cGxGZG13QWhZYmc2UUtESU8xRklsNW5UZlQ3RGlpR1Z1cFV6Uk9SdFdkTUJNOXFxNHpESERhVEEzM2xCWnJtVEo2Vm1lZGxJQWE4amlsM0VIOGQyX2FGUkJKTUJEem9QZTlHbG1fbmEzQWfSAY8BQVVfeXFMTkl0RDJ4VUltUlAyRFI0Z3h0TDVjV2h1by1kNXdXcGlNa1VLQ0RJYjhsdGVMalZYN1ktU21rTEFCNFIzZlFMN1RQeVZUQ3M4TGdlcXk3VWN2T005V1ZFbHRxeHI5eTNUb3BFWmVfQ0syejVxclUzUHJ3OTFWSjlTaV9UX0IxUnRzYzk3R0E4aTQ": {
+    "url": "https://www.mirror.co.uk/3am/celebrity-news/lily-allen-home-split-husband-38015401",
+    "at": 1798389229866
+  },
+  "CBMijwFBVV95cUxPc2pCdHBKZHdBM1k1TzhGbGc5VU9yVzBQck9LUUszRUJuc1JsUFlPdjVGbC1sTVU2UFhMQmhlV0V6Z2c1QkNyX3JoZlU0VkNmdmUwdGU2MkQ3ekU3TnBPdnd1SjRFQm1IdnVhcVlaUlNVX3VXcFBkeUo0bl95YTBqQzVzMTJSVmwyd05nZlpqNA": {
+    "url": "https://www.mirror.co.uk/3am/celebrity-news/michael-bolton-73-extremely-frail-38015872",
+    "at": 1798389229866
+  },
+  "CBMixAFBVV95cUxPcUFXWVhNcEhJY2xtZDktSGwyU3M3ZXBqLUlhejliTHhIZ1c2YVByTGVxb29pbmRya0cxV25LUUxTNHNNTG5XYkdyUVlZVVpTNHUxVjdSZzdZdUF5eEdBaWZKLVBlYzRUZHBRSEltM1UxNmRDTWszdUtJM3JSSloxZWhwLUszNnpVaXV2bmNEdkxVVEwtdGc4Y3Z4eG1vRERMeUdhUE1BSk9WRmJYUE82YlVkRC1yZXNjT0RucFZTYUU5VUtK": {
+    "url": "https://www.standard.co.uk/culture/tvfilm/most-watched-tv-uk-christmas-king-charles-speech-harry-potter-strictly-b1310257.html",
+    "at": 1798389229866
+  },
+  "CBMiYEFVX3lxTE9oTE9BQXpiUk85RmJMUUpnRDRGSFRNZlIzRVVnVmtud3h0d2s3eHd3alljY3V6SFlwTFQtX3lSY2xzV3JXdThCa2JYNmIwZlVSZ0tZQk91NWhPUTZkTVgzNQ": {
+    "url": "https://www.perthnow.com.au/sport/basketball?page=1",
+    "at": 1798389229866
+  },
+  "CBMiggJBVV95cUxOWWVGVHRNaXVJeUxSOUhPUWdMUXBvOTQyaFdOTXVSRFlzb04zWHN6NEw3MXp0SDZSYzE2eDJ2TE1yMm1vWW5XZ0h5b09wSDlab1VPN3d3eC1qaTJQaU93c0FEUUVkWDY5RksydTh1dXVtZ0VNWWFpVWViSXUzdHcwR3pjb0xHVUZJMlJmdnpYdmtPb2VwT2JtRlNBNVJPN0R3UVFwTVFRUFJTV2VCTHg4QnMtYm9KTmxmWlQ1akluWFJnY1QtakJzOGlVb1YtbFlfckVsb09KXzBidGFFZHBRTFY2NUk4LVlaUDVZbWtEYUxRT3F2YjVLVUF5bERvanZyS2fSAYcCQVVfeXFMTUYtR0ZBeTFzdVZRZ3hfTU0wQ1A0eThaTUJseklOeU9zeDV1cHh5dE5Cb0lkNDNUSkM4TUJ0R3ctVjhtdVVMTGgxWmJaX0xsZmV4LTVHQ2doZ2pyZXVnVTRtMFhEWUZaczkwSFF4Z3VTZU4za3RLd3g2QjV4UGMwaVM5TzFaSTd5dGFGYTF6NjdhNXR1SnUzWFRRS1JEYlMzWU5jZ2NBZVJIdzR0MnRSTUF4UWpMVVotYVgxSXBBSWNBVExCTFJPbzJ1aEVzWTQzOWV1dGY5MzZKUVJkdzNfT3lFc041WUo4RG5ZelBmeVJYUG1PWmwxa2RsaGFCbWFWMk5ZUmFuUzg": {
+    "url": "https://www.news.com.au/entertainment/music/music-festivals/grim-announcement-as-beyond-the-valley-music-festival-cancels-events/news-story/afb54a420f124883ef117a98616714a8",
+    "at": 1798389229866
+  },
+  "CBMisgFBVV95cUxOMGlqYzhPRWVrNldmMmxwSXM3NVN0WEhVcmU3SVA2VjNCSVItZGN4UmljZ3F2NHF0RDVhUEJNM2lyM0RMWkhpeUN4eWxaM3NPcmFROEE1aFdjTkRWdlhVcm1GV0NuN0xwZ0J6UmUxWHJGdnBBdkVFNXR1NXQtTlpnQ2N6QUlvbmllMkV0enVpd2ptRDhzT1hWVkFBa2UwYzRQeXMzY2NBZ1NCa05PTDdDLW1B": {
+    "url": "https://people.com/gordon-ramsay-daughter-holly-ramsay-celebrates-baby-daughters-first-christmas-photos-12420308",
+    "at": 1798389229866
+  },
+  "CBMiowFBVV95cUxOZEMtVFFnZTZHUVo2ZUw0c2xMcXJHSUxha0xMZy1fU0NlZEpBQWNIOFRTRWhzZzVjMktLcVlOWWRFVVJXWGJvdjQ1bFBnNkF1SURFZ1dwS2lhNTdZN01obzZPbEZxN3FHQXRkLTczOGtvdHhfNWk4c0hXSUJmR0YwM2sxbjJacmtxZ1RoeUVjWTNtOExoTGxXYlZrT0lNTjFrRmNV0gFaQVVfeXFMTVpBbmMxOWZrUUpJVVNLUE03UHB1NmNyd2VVQ0hvUkhjVlp0cWhJTko3el9zaER3VHhHRGw2UGU5dUQ4a0pFY0xqbFlVTUt6bzhuX0FSUER5SDlR": {
+    "url": "https://www.omanobserver.om/article/1201695/features/filmstv/ai-actor-tilly-norwood-awaits-film-debut",
+    "at": 1798389229866
+  },
+  "CBMic0FVX3lxTE0zQUF3REE0aHUyMW13Sl8yQlo5TEtxWWNwOE9pZU9VczFwMEdvdFh6aTd4NHJTY041Rk94VkJlWHkyazNpYWptU2Q0TVRFRGJVMENnbU45QW1CTGktLWlPMEJmMEk5QjV2dk9nU1RJNmNpdDQ": {
+    "url": "https://peradaban.id/en/hemsworth-pataky-hospital-christmas-visit",
+    "at": 1798389229866
+  },
+  "CBMirgFBVV95cUxOblNmdUVpRHNXdkJuTDRCY1p1Y0NzamcwdElHUmRqWFFNajdWazJNLW1VVEFiZW5xUU1hUGk3eng5T3NnQmdZbkxDSHhIX2owQXNma2w2bVBLQkJTMy1nR0RVTHBJUlpCTVpfcno5UDZFZm5kU2RkOU9BT2lZUTVLQklkdm10Vnp6S0hBaXA4emhiSXRsckNhN2p0c3VqWWRVTTlyUWNBRVkxQklnWnc": {
+    "url": "https://hoodline.com/2026/12/exposition-park-transforms-into-dallas-hotspot-with-atletico-dallas-fine-dining/",
+    "at": 1798389229866
+  },
+  "CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB": {
+    "url": "https://www.forbes.com/sites/emilyprice/2026/12/27/11-of-the-worlds-best-whiskies-of-2026-according-to-multiple-international-competitions/",
+    "at": 1798389229866
+  },
+  "CBMihAFBVV95cUxPTzItSHg2M0hlbkJfUjBuYTJOX18xTkhPVjZESEg3RGREekV4Yy1BV2FOZjJzM2pLZWVTb0VJbFcxQ2FnZzM1NFg4b2dPSmpjSjVCNFJTREp5NFRfYXgyZHRMOHNlZEFQRE9uY1dEeUFreDRjQ2d3akVDZHVlWnhxVU5BVjc": {
+    "url": "https://aboutboulder.com/blog/boulders-11-michelin-guide-restaurants-for-2026/",
+    "at": 1798389229866
+  },
+  "CBMifEFVX3lxTFBWOTBpaDhaaHhJcjQ0dFBoSzhTMkRsV25hLWJiYktNTExZUEFKM19hMm1Lb19GQ0c2TFVDbERrYVhzd2E0THk3NWFOVnVYTVJ4Y3puQVExcFZpZ2lVMTV3YzIwMmIwNEpmaVc3bm1NS09OZ18tQnZDcE05RHY": {
+    "url": "https://www.straight.com/living/2026-in-review-straights-favourite-meals",
+    "at": 1798389229866
+  },
+  "CBMiqAFBVV95cUxOSHk3bGRCclhBenBvM1BpVGhBaEZQWHRWREwwMXBkVFU3d3dhSFVyeHAyN182WV85QXZibGluUmJ2YUlZMDZPSVVsRkRZZjdOajIwWkE0Y3BCWlRza1RsUGlqX3hvMlhVWU9xbnVzVDBNT3ZvU3RBNXM3MkthVjZHT2otR0xMWFJ0Z1dHYmxwTGp4SVBleUpwY1RxNkpjVTI2OGtIR3Z4M1A": {
+    "url": "https://people.com/gordon-ramsay-daughter-holly-ramsay-adam-peaty-mark-first-wedding-anniversary-12420483",
+    "at": 1798389229866
+  },
+  "CBMiYEFVX3lxTE92Wi0zS2F6RE5CdmxLSV96dmg2VnNZcDRnbDlxc0x2bnFBdXRQSE5OSUVpclMzMmV5WVJOSEhkeXVBVDlzbWNVaHEydXU1YThJZzdjN2FpajItMzZmLTZnRA": {
+    "url": "https://www.ynetnews.com/travel/article/s1crlic11xl",
+    "at": 1798389229866
+  },
+  "CBMi3AFBVV95cUxNczBYZjFBdDdNYWNmVW9sQzNrT2tCNjJuTGRlNWNFdHlHZVVwTklZcWtzaWFCQ2VtbFNobFRRUW84TXlaLUNqRjBlbjlBNDQ3ZUtuVDZpN0ZTOFZHZ2steEVXZDNTT2ZhMWVEVGVYa0xmS08zaTBEaHlaTDNxLTFkQlRYLTJncWNUbklPOVlKbHp3TG9FYnlfa25sTm5pN1Z3Zks3XzBVbjdhTXROZ2lrOVJ0R0MwQnZCMFpEV1FaUVVFSllsRVo2bkRPaXNWR0VCZ2NGQlBjYzluakpp": {
+    "url": "https://www.belfasttelegraph.co.uk/entertainment/news/always-by-your-side-holly-and-adam-ramsay-peaty-mark-one-year-of-marriage/a/166773210.html",
+    "at": 1798389229866
+  },
+  "CBMijgFBVV95cUxOWmpwWElCcll5VDNVOENaRE12ZkpsYnVhVDR2SXc1Y2ljN0cxdVRsMG5NVmhFMTRvd3BONjh2YW9JdWdOSmhiS3c0Q2dIaDF6UWh3YTh1UUVtb2RicW9VMUxBeTIxTnZ0SC1yTFM4S0R2SWlyblZoRktZbFRFSTFkY3I3QnNTa0lYQ01QS1ZR": {
+    "url": "https://www.gazette-news.co.uk/news/26848841.jamie-olivers-picturesque-essex-village/",
+    "at": 1798389229866
+  },
+  "CBMizAFBVV95cUxOckE2VmNDODhDZlRYTHJaUWZxVmpTeV9HWHNCYWlfN0xMM3B5M0Y5c196MDdYZzhEamctQ2tfX0RpUGh3dUU2Skt5ckxBTE84Z0pLajlqZHdQb052TnJaMnNKWkJBYzYwb3lYZzFaQXktX0w4TzBNZVNLdjBhR1pCSzgzQWw5TkRZMl95SHVIVG9FcF9neHlsN0NXTVk0N1dBZTV3MFlsODZ2TjN5QTVHZUZwSlRyQWpkeGltQlQ2a2VqTkFhUURacDZSMTI": {
+    "url": "https://www.hollandsentinel.com/story/shopping/kitchen/meal-kits/2026/12/27/gordon-tilly-ramsay-home-chef-meal-kit-deal/93334158007/",
+    "at": 1798389229866
+  },
+  "CBMimwFBVV95cUxQLVY0RVhGdTJqS3l2ZTBGbWJ1TmwxbVFZVkpVUGh1bVM5UzBqVFFHeVNnQUJmZk9ZWkc3c1psVFJidkthdzYwUEdGNEFIQzg1QTM0TElsQ2Rvd1FXS0E1eTgwcE53ZERjTkNnRGVOeHY4SFlhYWdJREloaFdUbVRjNnpKdV9QaEkxQVVlTTRwaElNRUVRUThyeDJ0UQ": {
+    "url": "https://globalnews.ca/news/12201511/recipe-new-years-eve-lobster-summer-rolls-caviar-nuoc-cham/",
+    "at": 1798389229866
+  },
+  "CBMinAFBVV95cUxQXzFzZl9aekZweTBJZVJhOGlhWTQ2Q1ZmeVNDdUJOMTgzc1BleWptNnQ0eVBRejN6dXdxYktoaHEyMFpJM3d6VFhoS0NfbEZQNEU3Ry15ZFAzSmVCYU5KNjdhUk8yd01zelh2UVZsdzgtdmlsYU9TTVd5VDZKMVRFd2FMdk8tNUFaU3RqUmpWTUthRW02TGRqLTRPRXo": {
+    "url": "https://www.theverge.com/tech/1061679/a-deep-dive-into-the-big-changes-to-my-favorite-recipe-app",
+    "at": 1798389229866
+  },
+  "CBMiygFBVV95cUxPQlRYNE5kUzZwQlJQUWNpbE1BQjRPMU1GdmJuQlBGcVViak5rWXhCNDhUSk5MTlRwaE9CeHBEcEhNNHdmSkdBNHplQTAwYWlrTEhsWnBCcWtSd1J2dF9jSXFhSjlFa0FIOGgyUG1sX2luQm5lNWJHUWJvWnlqX3BqS3lzUWduMEM3aEtWYU45bld6TVZRRm1WWmhvSDlZRVRtY3ExYk5Ma3JJMlp3OWxVNXhQUENseUN0WG05U1paWXU3REEyRENLMDl3": {
+    "url": "https://www.newsbreak.com/at-the-immigrant-s-table-331581443/5093532568100-the-19-recipes-our-readers-couldn-t-stop-making-in-2026",
+    "at": 1798389229866
+  },
+  "CBMilAFBVV95cUxNZDRMeUNyU3hUWmNlSzZKdDRFYzJyQXZtVTBJVW4weHJwaldsZkpaUHVod3BhU3pEUUYtNk5jUW42NDBZeXpEWXZ2QXpjWGRuQlVudExNTkNJN1lMd0VFdVB3SXhOVGk1TjFOT1FtbTBMUmpjSE5HSGVkQTJ3SkoyOVRWYlgxY0JjM3V4andobHBSeHVt": {
+    "url": "https://www.yahoo.com/lifestyle/videos/chicken-tinola-tinolang-manok-recipe-140000557.html",
+    "at": 1798389229866
+  },
+  "CBMilAFBVV95cUxOQWRHb2V0SG5BMUw0blBNTVdwbDRfSzRLallQODNNejVxXzJtRDh4SGN5WGFYQWFLREVIdHY5T045X19LblNxbFMwclIyRmxCZEY4YlU3anVIVlVUSVgyd1Rzc2M5ZC14ZE9qLTdCeTl5MElWN2ZuT2QyRHpkN2FLWTZQbHRDUG5Ic1E2TmRsMVFBY2hS": {
+    "url": "https://www.yahoo.com/lifestyle/videos/monster-sized-monster-cookies-recipe-120000200.html",
+    "at": 1798389229866
+  },
+  "CBMieEFVX3lxTE1FbEN2R3o3c1E2LWJHRWUzNW84eTRfN200Q2Z1Z0M1Vjl5ZHBXRTNsTF93VnU0cW40MjlVMEY2UEY0Q3NjRG5uTzRMdGxVT29IT3lleFZ0N2tsVWl3eTY4T3JsZFNINk5hYllFTThicVZtSjhIMVl4UQ": {
+    "url": "https://www.mashed.com/2353148/air-fryer-results-convection-oven-tip/",
+    "at": 1798389229866
+  },
+  "CBMixAFBVV95cUxObWV1NkNfVGFRblhDbFgyRDBCSXZFbEdoZ0I3emprZjBYRng0blZVU05WRFJ5NU9XTzQwck9iaTJ0QldLdnNldUtnUDhZa3V6RGhLaExDRVdGSDVXOV9VaUdFaV9UZUg3OHFHb1pLRWFnLXN6blR2UVpQMUc4cDk5bldMNU1Gd2ZKRFU2X3Z1bVVHVVFZR05mU1Y2bnUzNkxhUENGamdTVWkyNE01a1dMd1ZBVnlTdW9YQnFPTnkyNkxtRmQt0gHEAUFVX3lxTE5tZXU2Q19UYVFuWENsWDJEMEJJdkVsR2hnQjd6amtmMFhGeDRuVlVTTlZEUnk1T1dPNDByT2JpMnRCV0t2c2V1S2dQOFlrdXpEaEtoTENFV0ZINVc5X1VpR0VpX1RlSDc4cUdvWktFYWctc3puVHZRWlAxRzhwOTluV0w1TUZ3ZkpEVTZfdnVtVUdVUVlHTmZTVjZudTM2TGFQQ0ZqZ1NVaTI0TTVrV0x3VkFWeVN1b1hCcU9OeTI2TG1GZC0": {
+    "url": "https://www.slurrp.com/web-stories/crowd-pleasing-aglio-e-olio-recipe-silky-lemon-herb-and-parmesan-pasta-for-festive-hosting/",
+    "at": 1798389229866
+  },
+  "CBMiigFBVV95cUxObWwwYU1kd21BZ0l0NFYwYnVKQW9TUExTN2hQaGM3Z2RsYUhHOE1JYzBBZm0xaDEwdElsVHJuT2t1aXotbmtOb0RJWVFabnpvX3d0SFFGeGo0MUk5dExIZDVFS19iVkZXRkdwbFA1QjFUcGlyck53TnZ5WTFiUmF0Mm5HNjVsVl9hU2c": {
+    "url": "https://www.mashed.com/2349088/add-packet-gravy-seasoning-roast-chicken-drippings/",
+    "at": 1798389229866
+  },
+  "CBMie0FVX3lxTE5lQXJ6MW12cjF1Rk9JZ1VfUVEzOGxSUXg5SmVxM0VLUnJENHBpdUtmeUdaakMtc0JwcUdtT2dGdWV5MjJoeTZpbWdKcnVNemtiNXVldTVzb2Nad2ZQdTMteUhXSXJRMjZNQmdHRXB4cTZUX0dZUWFwdEw1dw": {
+    "url": "https://www.mashed.com/2350121/butter-olive-oil-substitute-frying-eggs/",
+    "at": 1798389229866
+  },
+  "CBMiVEFVX3lxTE9jMUdrMUV2TW9sR0g4YmNacVhEUlZaenlHd2twNTJsd3dDeXJDYnlJSHR6di1qVGJlcVdzdDdTLTB3Wi1mbEdlRW8yVUtENGM5bXR1dA": {
+    "url": "https://www.mashed.com/author/julialauzon/",
+    "at": 1798389229866
+  },
+  "CBMiiAFBVV95cUxNei0tNEVQSWZpcnNkbjU5eHZQREhWSDBCLTN5X1I1MWFNcUpfRy1pUjlBVmJDVlRjUnlObHZJNHczWlgzVWllWHNJczJhdnJwOFBidXJVaFUzVVdCM1c2cUduQm9tNUtWSkdmOUptWEM5Q3RtS19hU1pBc0lLamswM1lSb2RyY2do": {
+    "url": "https://www.foodandwine.com/chef-pet-peeves-kitchen-habits-to-avoid-2027-12385861",
+    "at": 1798389229866
+  },
+  "CBMidEFVX3lxTE0xOW5HU3dKdy03MG1IbEhnMldMVjFmYkwtWUszTEJEVFBMeG82d195bWdHemVEeDJJWldQdm44bTVqbmRWdUNvbmJFMTY0c2g4NEl2NHp1RTdIR0dNemRsMUMzX2tMN1dWRjdVdnNRbmsxcjVG": {
+    "url": "https://sandiegobeer.news/cbs-8-brewing-local-new-english-brewing/",
+    "at": 1798389229866
+  },
+  "CBMiggFBVV95cUxOZkh2SDdaeDBuUVdSQ2lybWIwUzNfbzllaFd3bXgwdzF4ajJoWmVOeWRRNjJjWUplbUtXTWhQd1UwSGVTbHVPVzZvREp1ZHZPME5hcE1DcUVzQ1VfWEp1bmRxUkhMMmZ0MlhGbG84ek1TUjlkYVNxX19hdlVUeHJaWm1B": {
+    "url": "https://rock929rocks.com/2026/12/27/competitive-jigsaw-puzzles-are-electric/",
+    "at": 1798389229866
+  },
+  "CBMijAFBVV95cUxQeElnMkhtYTl2YVhYNFd4b25fbzNMWmM3QlhJcGtqWWFDbkFZWVVOdFRqaTBwUVotVVotU2h3ck1sNGcwZTZQU2xsZUpfWTZMakQtMTYyc0VEckJoLThDU2VoejJubVlXWF9VYTFOR1VFZ2pETGN0cXJCQ0MxZDQ5RU5Va05ELWllYktFUg": {
+    "url": "https://www.baltimoresun.com/2026/12/27/maryland-grocery-store-beer-wine-sales-2027/",
+    "at": 1798389229866
+  },
+  "CBMidEFVX3lxTFBoUkpCeU1MVnlMOFAxNmhXN1UxSlhuU0J3VnpyQXR5RGxJSVFaU29tNVlxT2Y3Nm5rOURwaFJmMzBwODVoenhra2pTd3BCcDRmNVRzNEoxNW5xN01uNzB2azR4UG1lY0R3ZkcwS1d4YkZiLW92": {
+    "url": "https://www.foodandwine.com/our-favorite-features-of-2026-12411356",
+    "at": 1798389229866
+  },
+  "CBMidkFVX3lxTE1YQjVsTTRtRkc4U3hlS0hVNFp6dWJKX09xU1lXeFZEN0JoRmNmdDlXekVwWlJuakx1Q0lXbERzUFItV2I0ZDBPLVhwV1hjekdYSExpOHAxQ0JUZGkxZHhhVWlRb0F5RWZwMzN3Y2RoSnVYV01XMGc": {
+    "url": "https://www.wine-searcher.com/m/2026/12/the-most-read-lists-of-2026",
+    "at": 1798389229866
+  },
+  "CBMi4gFBVV95cUxQUEFtYmJMVzJleWpRQmFuT21tYjVVWGdNVGJBRVRiOVp2MGhQNEF2QWNZd0thSDZVMmhvRlRPbVd2NmluM3Fva1BHR3VsREhISFZnZVRESjJ2MHdmenNWSjFZNGlQTVREd2xYbVBYRkxTcEU4RGs0U1h5ZktsSGZKcUpnT2w3TVVLSTU3YnllVkN2enZPMWpEclI1WXZtTllqVnR4OHdXSms3RURDVVZjeXRHc0V5dXJQNmVnQWJqQ21iUlYyZ21meVc0SDFkd3lMX3Q4eGVaN3g0TlhNeEJ4NGJ3": {
+    "url": "https://www.wwltv.com/video/life/holidays/chef-dee-puts-a-new-orleans-twist-on-a-festive-christmas-cocktail/289-ae7a878a-8060-43d0-a4b5-4f7cb44024fa",
+    "at": 1798389229866
+  },
+  "CBMivwFBVV95cUxNejRJb0k5X24wa1A0SldkTk1PNEYxMXhpN2tFeXpZQ3daMHdnWjdCQndpSnlUYm0xNHItck13MGdXQ0RYTGRZRkFYX0U0N3ZWc1p5bG81Q0ZOajhWT2JVMjlGbUJwMlBCSTVJY3hVSDlZbGI3MWxRc3BSZTVjTnVsbG5IbHZ1cldxczRkdm1qa2I0TnNuZ0IzUmNrMHFUQ2tybVJ5WGRVY2ZGVTZGM2otV2ZnU2xiVDR0MXNJV25DWdIB0wFBVV95cUxPWmNORnluUHVqN0RfM0hFRXoyT0gzNzh4T2VKWEg5eEN2cmtnUjBKWDRUcGRqTldJV3pQb21tNWNyVUR3SHdOck1DNktfXzJXR1l6S2k2YnRTSWc5UEEwRDRia3ZocW90OUZOM2xfMFlvY2haYnRKMjQ5RkpUT3NubnUyaDhVVXVfcVFFTTRKbWVzYTUtVHk5c3RudW9fNHJyZGxHVDNUTkxwajRnVU9vNUI0QTQtM0FLSzdwVjhoRjNyZkNLZl9rXzRURjd5S3gyTFBV": {
+    "url": "https://www.al.com/news/2026/12/birmingham-wine-bar-closing-its-doors-on-new-years-day-a-new-chapter-will-be-starting.html",
+    "at": 1798389229866
+  },
+  "CBMibEFVX3lxTFA1Wm81Z0hhQ3NLdUh2cV9BN3NZdlF0N1ltRFFVVXl0c2dQV3RFSGFBaU5qSFZCU09NRC14Y1I4dGZnbmJIbGJfSmdLVXc4VU8xQS1BNnloOWlLNGoyRWFfV2lOX3djUFdTTTh1Xw": {
+    "url": "https://www.tastingtable.com/2352850/chocolate-beers-ranked/",
+    "at": 1798389229866
+  },
+  "CBMisAFBVV95cUxNc1RBekhWUXRGVGRuUnBaOGUtZTVjbHE1NlEzcnNoelVRSXBzOFdiSFRUandFM1dDZTk4ZXNrOTZlNnNyWnhmZkxETTRDdkRKVEZVSkxOR2U1elRkVkRZWDB2aUk3d1lwaHIwTlJ3ZElDYzMyeVpzLUw3ZmZ3TkxvVmZZeDdJSmJHcmpoZHR4UmsxX1lub2lXU2RHQTk1NzdYaHlkd251VENsSWlfM1FrOA": {
+    "url": "https://www.dailyrepublic.com/news/a-beer-for-a-butterfly-yes/article_4057e0a3-d738-43ac-980b-458a5d9b5cc9.html",
+    "at": 1798389229866
+  },
+  "CBMie0FVX3lxTE50bC1xS1pSdFJvMHNUYjdzMFV0WnRBQ184R1N4d2E2MHN1NVV1dGhHUFJfb2VibllzdFB6RWlwdW5sSlpKaFZWZWhjNG5JbEkwTjVKdGYyRmg2WFJ5NDBRbVFmX2dLa2M3Tk5ERHQwaG4xVy1wWFQzTnJnSQ": {
+    "url": "https://www.eatthis.com/restaurant-chains-beer-battered-fish-and-chips/",
+    "at": 1798389229866
+  },
+  "CBMitAFBVV95cUxOWEs2N1E0aDR0elRTd2FzQXJYNndkOWZ2Ymh3QUFsRDJuYjdxcGRIQ2VjUmdrZ0d4cW0zdDhiWm9odXFXUEVhYnJVZHZMMFk1b2dpQ3p4NVJnSTFQc2s3aEhhUmdMUWphbkxyMlM3V2NzUjN1WnkwUVYwVUpqd2lYN25fODZHb1pCV3F3N3Zlc0pmVmM1VmxpcFhBWGVIWllEUVdHX3ZPQWpNMXhGSkVNdEhNeUE": {
+    "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
+    "at": 1798389229866
+  },
+  "CBMiogFBVV95cUxOdlJSY1JLSkd3LXVpMGFaaDFvdGR5Wm1yUlhrUGEtS0JhUHhlWW1TSUVFcUFDSzhZUGVPaEtmbk0yX2o4cFBHWEc3VmNzMHpVbm9FZ1h4ZVJ5NE16TDlickZoWUF3WmVpOVUyZE8tbU1GbDhlRi11MlRldHFYdDd6MUcyTzh4RzQ4aDFtNmEzbkN0cGk3ZGZjRjRoSmJlNEMweEE": {
+    "url": "https://www.telegraph.co.uk/news/2026/12/27/tolkien-lived-off-toast-beer-and-whisky-in-final-months/",
+    "at": 1798389229866
+  },
+  "CBMiakFVX3lxTE5nMUR3N3BGM01WMjdXMHBrUGJIU0JTQXQ2SnU2UUlrZ241a2FqZFBHRGNqblFhc2R1eVVsZllOVFIwTTNZMjlQeXNmU3ctZWdaNk1kSjd0eGptYVVJNjNDWHQ1Mi1GbHVLR0E": {
+    "url": "https://sfstandard.com/2026/12/27/stir-crazy-cocktail-bar/",
+    "at": 1798389229866
+  },
+  "CBMibkFVX3lxTE8tYzdWN3VSTjhhby1HdldHbmZ6azFEMXp1ZE1GTldZZjIxN0ttck56eHplWjhlTk9sZEVERllYSzZmRURFd2dCUUE0TDRIa1YtSS1hTWQ3OW9sQk1YVnVvVXJ5SzgtaHJ4R09HOVRn": {
+    "url": "https://www.slantmagazine.com/giveaways/soda-pop-joe-blu-ray/",
+    "at": 1798389229866
+  },
+  "CBMi0wFBVV95cUxQczBWWDlqYzc5My1WUmhOYmhrQV9sVEZ4SEpzS294bXU4RVcwblpfRU1YTFBfT2haNVZfRmZyMEl1SkFKVDdfMkRTMVhLcUJRbUMxZnJ1bmV3YkMtZUdEQW0zejg0WENCUVZXTjJXMjd4REk4QmxJNi14ZmdBcVdPLVdsWTE1QmlwVVBQR3d5WHRMTTd6bW9naHBzZlZ0VFlFaWlmLXNFSVNkY2c4c3pyalQ1NEtmNlVYTUt2REVvNHNUWGp3Q3FUdGJUTjQ0VDkzdHFJ": {
+    "url": "https://www.newsbreak.com/the-coconut-mama-317784482/5093505750321-connecticut-brewery-ending-beer-production-as-taproom-becomes-a-tavern",
+    "at": 1798389229866
+  },
+  "CBMickFVX3lxTE04Tlg3MzBocEMxUEh5R2FBSk0yaFpKZXktSHNSbVVDWktiSkFOZEF3SVVvTzdXYXUxQzhfU1hWMDRBM1psTFpuRHNWbzJ4UHl4VzI4cnl4X1pCTFZ0M1lWeHJHZU9Qc2ZTRUxVa2hoWUNRdw": {
+    "url": "https://thisisreno.com/2026/12/black-sheep-spirits-lounge-opens/",
+    "at": 1798389229866
+  },
+  "CBMiigFBVV95cUxOS0NVc0Ywd1RRWlR5RzhRR2FkNFZHTnhxcUxycFFSTEd5WHZBOUxzRm53c1RRcWx6NUFndFZ6TFdOaWhia19wWVphcmsyNTl0bnpSVXJpMy1fUXNfMjhRblpFSk9zZEpjSlZHcXppVDNKcmtpZEh3ajVreVNtcUhqd2VOcVZ6MmpSREE": {
+    "url": "https://wgan.com/news/074470-biddeford-cocktail-lounge-lost-in-christmas-day-fire/",
+    "at": 1798389229866
+  },
+  "CBMijwFBVV95cUxOcEhUN3hHZmJjUnExREc3SUFxUXdaRjBNQnBqaUVjNzVLZTlsb081YURrU05CMDZpUnhNb0ctZVlfZllzbXFoeUNnWG03aGF4YURKdExvb19RVVlkWEFPOW1sbnc3cEstN2Z0aUp0ZVIweWh5aURIRGRjNGtocXNqY2xUMVhjMUhndmZfbTdyTQ": {
+    "url": "https://sacobaynews.com/christmas-day-fire-damages-downtown-biddeford-cocktail-bar.htm",
+    "at": 1798389229866
+  },
+  "CBMiugFBVV95cUxQNjV0X3BLU19tZVZGT2NmbUE4eXI0WC0xbkduU211dWExQzR6WG96ZVc4ZnhicHJNUmVpMmdOM2hQWXZoc3NpUnFkZEJveFU3bkhJY3JOYmR1Q09VbUgxZW4ySzF6aXZja2FiV2lsOEdrOFQwcmgtcmRYQ2N4czBBQmwwVHpFUVByUVdJeXJSV1NodU9CUkVacGtOdGduR2dWZGJyMlprS3VuNjByT2hvR1FGQ1JtaTNSMGc": {
+    "url": "https://wgme.com/newsletter-daily/women-owned-cocktail-bar-apero-severely-damaged-in-christmas-night-fire-in-biddeford",
+    "at": 1798389229866
+  },
+  "CBMirwFBVV95cUxNdXdZN3Q4NWg3VjQ5UkRvY3hlcHh6RGRBY2ZEa0FyZms3QWVoUDM5cFlBZDc2NFk4c2pfYWFoZW1HMDJQSTA5SVNQUklnSFE4d2t4d1JOVFphYTQxaTRVWEdLU2dTVk5WS1AxRXhDcTVfX21scWhld2JGcUk4c0ExNWcxVW1pcHdiZGxLTGpWQU1VNklaMVZNTmxISDJBZ2ZLOE5fUEVkZ19KNmp6ZkM0": {
+    "url": "https://www.startribune.com/the-10-best-dressed-new-restaurants-and-cocktail-dens-in-the-twin-cities/601903531",
+    "at": 1798389229866
+  },
+  "CBMivAFBVV95cUxOcXd2aGNkOC1VNUstRXFDZkE4RDN2b193VkxqMElLdkY3dk55TFZ6UlE4S3FUXzJ0aEJxOFQ3anZfTXlDUU43ai1memI5bm1ITHJ1OVYteWRnRTdGSjQtX3llck5mQkZYZThodDZ4Zm80OUtwZ05EbXlZeWg1OXN2M3g2QTVnc1NseXlheVFWOHFsUXhJMlE5SDJGUzJFMGJsak9DOGVFbVRKUDUxQjVya296UFY5bWQ1Wi1vRdIBwgFBVV95cUxNVUEzOWlqZTQyTUFIRUNoNE5mYU1QRWcwSUlkQWNGWVptZTZkaUY0WHBEdEdXdU5XaTBGbGVwcy1MZEFJdGtjMlVxdE1LcnRmU0tFbGlsek9WMHcxcXBrOU1FVlVkRWdBY1FCanhLeEJVS3FmeTJoOTEwcF9vYUU4dnFTYjdVeHZjNGZHcHJmTUV2QTM5bmZXelV1bVdTa24xVDE1QkNmVGM2QkxZaDc2dEMwaWhYZmhmNXBkcVpwa29Wdw": {
+    "url": "https://www.vinetur.com/en/20261227114146/argentine-court-upholds-mandatory-winery-payments-to-wine-promotion-group.html",
+    "at": 1798389229866
+  },
+  "CBMilgJBVV95cUxQMWp5WGZfNE9uY0FTWnRIbmI3WVNWT3BBbVRZdk43dlZtU2V3YTNfd3RoSkREb3daUGhSaTl4dG9mOV9CQ2JxQkl0U2dhYXRudnZBQVpaaW1qaUptaFdwMURQWFhSd3hxaWZ2c056cUR4MkhCQjhNdWlCcG1hMzBnR1hRM3NSMVE1VmNhYi1fVnJVYllTUzlDYzFFZUpma3ZWZ1c3ZFFDVnlURVBRazlsZEYtaVZEd21oM1lFYTItbGY2ZUtXQ3VXUTEwcWFmdFMzZ0QxYmVVN1EyQWNMNzJXVF9iZnNtSzJWLTUtZHZxM2RZZlBKQ0Y5V2VyemFLMGJuUTB5dThXblkxUXhmb0pXQXE4ajI4QQ": {
+    "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5093596054213-a-man-handed-his-mom-a-90-perfume-to-smell-at-a-new-york-luxury-store-then-says-an-associate-told-him-to-lighten-up",
+    "at": 1798389229866
+  },
+  "CBMi1gFBVV95cUxOVl9JNnd2S0N6ZEktWGROMW1CQzd5bmJIOUdfR2NfUHJUc2RRZnNvOU9vcVUzSHM3bElreXF4VnFleW5RRTJvNTFjT2JNZzRvUzNYSVJmN05tSVBKQkotUUVyR0JicUExQ19neWU2WVJPaFo4YlFEbVprUzBSRl9CbDFFUTBJUm1GMXhwTVFLMU9sVHZyUmtGcVpDa0NDTUNNa0N2UXF5TXVWQ2pOXzRNRVdwTFRmSnhTZjJwUV9TNDVFcW5COWVZYkg2Vl9KVkFlV3dEVUpn": {
+    "url": "https://www.newsbreak.com/the-coconut-mama-317784482/5093463286940-florida-restaurant-and-wine-bar-closes-after-nearly-10-years-in-business",
+    "at": 1798389229866
   }
 }
