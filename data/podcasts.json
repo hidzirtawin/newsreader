@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:05:55.693Z",
+  "updatedAt": "2026-12-27T13:43:13.617Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -458,6 +458,18 @@
       "description": "The biggest stories of the day, explained by the journalists reporting them.",
       "episodes": [
         {
+          "id": "art-4767771f5994",
+          "showId": "the-daily",
+          "showName": "The Daily",
+          "title": "Play This Episode",
+          "description": "For the last Sunday of the year, we invited three Times games makers to join our host Rachel Abrams for an interactive episode filled with puzzles that you can play. Joining us today are Wyna Liu, the Connections editor, and Sam Ezersky, the Spelling Bee editor, from our Games team, along with Tracy Mumford, host of The Times’s daily podcast “The Headlines” and creator of their weekly news quiz. A tip for the most co",
+          "pubDate": "2026-12-27T11:00:00.000Z",
+          "duration": 2427,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1f5aee9d-7dc2-407e-ba64-8b19726a2d51/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1f5aee9d-7dc2-407e-ba64-8b19726a2d51&feed=Sl5CSM3S",
+          "imageUrl": "https://image.simplecastcdn.com/images/714441b5-259b-42b1-94dc-f65b26d04843/90aefa25-4312-40fe-ad86-55f8a0b28815/3000x3000/sunday_daily_series_games_02.png?aid=rss_feed",
+          "link": "https://www.nytimes.com/the-daily"
+        },
+        {
           "id": "art-f95e0a4d61a3",
           "showId": "the-daily",
           "showName": "The Daily",
@@ -875,18 +887,6 @@
           "duration": 1630,
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e9be6c30-1f6e-47f5-97a7-f83a5375e154/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e9be6c30-1f6e-47f5-97a7-f83a5375e154&feed=Sl5CSM3S",
           "imageUrl": "https://image.simplecastcdn.com/images/12d3db32-0c1e-4c49-b672-cf6fe68edf5d/9473a1e0-6942-4314-b329-6f89427000e2/3000x3000/24thedaily_applespotify.jpg?aid=rss_feed",
-          "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "art-a84a1951b71c",
-          "showId": "the-daily",
-          "showName": "The Daily",
-          "title": "For Mother’s Day, Classic Mom-isms",
-          "description": "For Mother’s Day, we asked you about your “Mom mantras”: the oft-repeated mottos or go-to expressions that your moms have said over the years. In partnership with the Well desk , we received thousands of submissions, full of sayings that ranged from wise to funny to profound. In today’s episode of “The Sunday Daily,” we feature your “Mom mantras,” and the host Rachel Abrams calls her mother to ask about hers. On Toda",
-          "pubDate": "2026-05-10T10:00:00.000Z",
-          "duration": 1799,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a2c28723-543f-4794-be84-b46ab6007e2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a2c28723-543f-4794-be84-b46ab6007e2e&feed=Sl5CSM3S",
-          "imageUrl": "https://image.simplecastcdn.com/images/b8eb8df8-42ff-4c4a-ae8b-29af83f5fd23/4915b10b-e4ce-4ad3-868c-892a166c8059/3000x3000/10thedailysunday_applespotify.jpg?aid=rss_feed",
           "link": "https://www.nytimes.com/the-daily"
         }
       ]
@@ -1348,6 +1348,18 @@
       "description": "The top business and markets stories in a short daily briefing.",
       "episodes": [
         {
+          "id": "art-0f8208ecdb90",
+          "showId": "wsj-whats-news",
+          "showName": "WSJ What's News",
+          "title": "The Stock Market Winners and Losers of 2026",
+          "description": "Which stocks were the market’s best-performing this year… and which trailed the S&P 500? In this episode of WSJ’s Take On the Week podcast, hosts Miriam Gottfried and Telis Demos discuss the year in markets, alongside investing columnist Spencer Jakab and Heard on the Street editor Aaron Back. They also get into their best predictions for what the market has in store for 2027. Further Reading Great Investing Expectat",
+          "pubDate": "2026-12-27T11:00:00.000Z",
+          "duration": 2031,
+          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/58be0c1c-b11e-4879-855e-ff67f9b20bd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=58be0c1c-b11e-4879-855e-ff67f9b20bd0&feed=BA5QWI2p",
+          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
           "id": "art-c7e5a2c93d41",
           "showId": "wsj-whats-news",
           "showName": "WSJ What's News",
@@ -1764,18 +1776,6 @@
           "pubDate": "2026-12-04T21:58:00.000Z",
           "duration": 714,
           "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/0dbc8964-a08c-4ada-8b10-b1cf0a89eb8a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=0dbc8964-a08c-4ada-8b10-b1cf0a89eb8a&feed=BA5QWI2p",
-          "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
-          "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "art-a1aaddf8b009",
-          "showId": "wsj-whats-news",
-          "showName": "WSJ What's News",
-          "title": "The State Going All-In on Data Centers",
-          "description": "A.M. Edition for Dec. 4. Tech jitters return as OpenAI’s revenue falls short of its targets ahead of a potential IPO, derailing its plans to catch up with Anthropic. Plus, as Louisiana goes all in on data-center development , reporter Rachel Wolfe visits the locals on the receiving end of that push. And associate editor Brian P. Kelly from WSJ Arts in Review rounds up the best TV, movie and music picks from the week.",
-          "pubDate": "2026-12-04T10:38:00.000Z",
-          "duration": 870,
-          "audioUrl": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9&feed=BA5QWI2p",
           "imageUrl": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
           "link": "https://www.wsj.com/podcasts/whats-news"
         }
@@ -3573,6 +3573,18 @@
       "description": "The three stories you need to start your day.",
       "episodes": [
         {
+          "id": "art-cefd9a37c63f",
+          "showId": "up-first",
+          "showName": "Up First",
+          "title": "Why trying an old goal may be the secret to success",
+          "description": "Out with the new, in with the old. Instead of making fresh goals for this new year, what about trying something again? This week on The Sunday Story , Marielle Segarra, host of NPR’s Life Kit , brings practical advice to turn past failures into future successes. And Ayesha puts it to the test. You can listen to Life Kit’s \"Try Again\" series wherever you get your podcasts or go to npr.org/tryagain to subscribe to thei",
+          "pubDate": "2026-12-27T08:00:00.000Z",
+          "duration": 1488,
+          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/e211d0f7-3485-4711-ba54-7121f2b2898d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=e211d0f7-3485-4711-ba54-7121f2b2898d&feed=HMwRVgVt&t=podcast&e=nx-s1-6090060&p=510318&d=1488&size=23822506",
+          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2F2f%2F650a0e844b77ae4c379d1ee48d91%2Fb391dba5-3037-420c-9f14-ff98e826c279.jpg",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6090060/why-revisiting-old-goals-works-better-than-new-years-resolutions"
+        },
+        {
           "id": "art-437e2d0df276",
           "showId": "up-first",
           "showName": "Up First",
@@ -3991,18 +4003,6 @@
           "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5ed55f35-ad34-4ac9-9417-564dcf9d6f12/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5ed55f35-ad34-4ac9-9417-564dcf9d6f12&feed=HMwRVgVt&t=podcast&e=nx-s1-6050781&p=510318&d=831&size=13299923",
           "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2F7a%2Ffe9d16a44fbf9dd2d9932ffe799b%2F510318.png",
           "link": "https://www.npr.org/2026/11/23/nx-s1-6050781/ai-impact-on-economy-russia-ukraine-war-spills-into-poland-no-deal-at-cop31"
-        },
-        {
-          "id": "art-96db063e777a",
-          "showId": "up-first",
-          "showName": "Up First",
-          "title": "The booming cash advance industry trapping America’s small businesses",
-          "description": "What would you do if a financial deal you believed was a lifeline blew up your life? When a California entrepreneur landed in the world of merchant cash advances, he found America’s fastest-growing — and least regulated — source of funding for small businesses. Its daily payments and broken promises left him a changed man, back in his teenage bedroom, over $5 million in debt. NPR business correspondent Alina Selyukh ",
-          "pubDate": "2026-11-22T08:00:00.000Z",
-          "duration": 2199,
-          "audioUrl": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/babf6e5c-0668-400e-9daf-98fb2d1eacb0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=babf6e5c-0668-400e-9daf-98fb2d1eacb0&feed=HMwRVgVt&t=podcast&e=nx-s1-6048657&p=510318&d=2199&size=35193483",
-          "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3371x3371+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F44%2F0a1d09fa4dfbb68e444aa8663b60%2F3773b112-be73-4557-b025-36b8d55b3383.jpeg",
-          "link": "https://www.npr.org/2026/11/22/nx-s1-6048657/the-booming-cash-advance-industry-trapping-americas-small-businesses"
         }
       ]
     },
@@ -10693,6 +10693,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the amharic-speaking community.",
       "episodes": [
         {
+          "id": "art-529627372ec6",
+          "showId": "sbs-amharic",
+          "showName": "SBS Amharic",
+          "title": "የኢትዮጵያ ቀን በሜልበርን - አውስትራሊያ",
+          "description": "ዓመታዊው የኢትዮጵያ ቀን ከ30ኛው የኢትዮጵያውያን እግር ኳስ ውድድር ጋር ተቀናጅቶ ቅዳሜ ታኅሳስ 17 በሜበርን - አውስትራሊያ በድምቀት ተከብሮ ውሏል። የበዓሉን ፋይዳና አስፈላጊነት አስመልክቶም ታዳሚ የኢትዮጵያ ማኅበረሰብ አባላት አተያዮቻቸውን አጋርተዋል። #sbsaudiopodcast",
+          "pubDate": "2026-12-27T11:18:00.000Z",
+          "duration": 526,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261227221845_450496-amharic-271226-ethiopia-day.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a2-b6e8-dd90-a9a2-b7fab41f0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261227221848_014489-sbs-podcasts-sbsamharic-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/amharic/am/podcast-episode/celebration-of-ethiopia-day-in-melbourne/8twjf5k9s"
+        },
+        {
           "id": "art-ddf844910827",
           "showId": "sbs-amharic",
           "showName": "SBS Amharic",
@@ -11111,18 +11123,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261130094033_616251-amharic-301126-wudad-salim-fgm.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a2-296c-d1fc-adb6-3b6c62970000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261130094128_694813-sbs-podcasts-sbsamharic-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/amharic/am/podcast-episode/wudad-salim-womens-health/djowm5ec7"
-        },
-        {
-          "id": "art-444b98bcb24c",
-          "showId": "sbs-amharic",
-          "showName": "SBS Amharic",
-          "title": "\"የኢትዮጵያውያን ማኅበረሰብ በቪክቶሪያ የሴት ፕሬዚደንት በቅርቡ ማየት እንችላለን ብዬ ተስፋ አለኝ፤ ተገቢም ነው።\" ዶ/ር ተስፋዬ ይግዛው",
-          "description": "ዶ/ር ተስፋዬ ይግዛው፤ የኢትዮጵያውያን ማኅበር በቪክቶሪያ ፕሬዚደንት፤ አንኳር ያሏቸውን የማኅበሩን የሶስት ዓመታት አገልግሎት አበርክቶዎችና ስለ መጪው የሥራ አመራር ኮሚቴ አባላት ምርጫ ይናገራሉ። #sbsaudiopodcast",
-          "pubDate": "2026-11-28T12:06:00.000Z",
-          "duration": 1743,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-amharic/20261128230704_967023-amharic-281126-ecav-ii.mp3?awCollectionId=sbs-amharic&awGenre=News&awEpisodeId=000001a2-214d-de32-aba2-715f7e9d0000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-amharic/20261128230819_802534-sbs-podcasts-sbsamharic-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/amharic/am/podcast-episode/dr-tesfaye-yigzaw-community/c9g00bgks"
         }
       ]
     },
@@ -19148,6 +19148,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
         {
+          "id": "art-d1dff7a91b61",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "Top News: Over 100 government online services closed for Christmas, New Year amid cyber fears",
+          "description": "Listen to the Top News of 27/12/2026 in Hindi.",
+          "pubDate": "2026-12-27T06:13:00.000Z",
+          "duration": 255,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261227171342_452764-hindi-42e0224d-a8a1-4e44-9619-a0f048fc5216.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-b619-db6e-a9a7-beff05970000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261227171344_817202-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/top-news-over-100-government-online-services-closed-for-christmas-new-year-amid-cyber-fears/hcuq48m16"
+        },
+        {
           "id": "art-ee019ecf380e",
           "showId": "sbs-hindi",
           "showName": "SBS Hindi",
@@ -19566,18 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261218121552_518707-hindi-821964df-adf5-43b4-ae0a-a91d81ab7607.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-7845-d73b-abea-f94d894d0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261221164558_969808-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/first-indian-origin-mayor-in-victorias-greater-bendigo-abhishek-awasthi-outlines-his-agenda/gqe4wlw7l"
-        },
-        {
-          "id": "art-50c7b61fe08b",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "Who will lead the United Nations after Antonio Guterres? Global divisions complicate the race",
-          "description": "As Antonio Guterres' term nears its end, geopolitical tensions are shaping the race to lead the United Nations. We examine the leading candidates, diplomatic deadlock and questions about the organisation's future. #sbsaudiopodcast",
-          "pubDate": "2026-12-17T06:31:00.000Z",
-          "duration": 520,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261217173122_255812-hindi-43bd33a4-05a2-4442-a3f8-05729052f35d.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-8294-d8c8-adb3-beb5c9e00000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261217173124_534372-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/who-will-lead-the-united-nations-after-antonio-guterres-global-divisions-complicate-the-race/tdnzvceht"
         }
       ]
     },
@@ -20483,6 +20483,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the japanese-speaking community.",
       "episodes": [
         {
+          "id": "art-db801e71fe9d",
+          "showId": "sbs-japanese",
+          "showName": "SBS Japanese",
+          "title": "Australian edition of Japanese toilet calendar makes learning fun (From our archives) - オーストラリア版日本語トイレカレンダー、楽しく学べる機会に（お勧めアーカイブ）",
+          "description": "“Bris Bentaro” is a toilet calendar designed for Japanese language learners. It was created by Takeaki Nakamura, principal of Brisbane International Japanese School, a Japanese community language school in Brisbane. Takeaki previously worked as a consultant in Japan. So what inspired him to create a Japanese language toilet calendar in Australia? Originally broadcast on Sep 23, 2025. - 日本語学習者向けのトイレカレンダー「ブリス便太郎（ぶりす・べん",
+          "pubDate": "2026-12-27T08:00:00.000Z",
+          "duration": 803,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261227190115_135670-japanese-50f41c47-3284-41d2-9a8e-6d05d1efee37.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-abb7-d035-a5e3-aff72b000000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261227190118_917367-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/australian-edition-of-japanese-toilet-calendar-makes-learning-fun-from-our-archives/siavors26"
+        },
+        {
           "id": "art-685961d52bdb",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
@@ -20901,18 +20913,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261216170305_582893-japanese-9d75370f-cb6e-46d9-bd20-f5e98090b7ef.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-7d57-d0ea-aba3-7ff765660000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261216170307_972030-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/sbs-japanese-newsflash-wednessday-16-december/5io2elump"
-        },
-        {
-          "id": "art-9ae96cf9bf70",
-          "showId": "sbs-japanese",
-          "showName": "SBS Japanese",
-          "title": "Have we reached the tipping point for Australians' privacy? - SBS Examines: スマートグラス、岐路に立つオーストラリアのプライバシー意識",
-          "description": "Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - CCTVカメラやスマートグラス、情報の漏洩など、誰かに見られていると感じたことはありますか。専門家によるとオーストラリア人はこれまで、自分のプライバシーをどう守るかについてあまり気にしてきませんでした。しかし、一見撮影しているかどうかわからない新しいデジタル機器が普及し始めると、状況が変わってきました。 #sbsaudiopodcast #sbsexamines - ",
-          "pubDate": "2026-12-16T03:00:00.000Z",
-          "duration": 645,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-japanese/20261216140042_676466-japanese-9d7062d7-0782-4207-aec3-123c8d8a9e44.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-7238-d15b-a1ab-777863020000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-japanese/20261216140046_190660-japanese-1.jpg",
-          "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/smart-glasses-data-breaches-tipping-point-for-australians-privacy/s9ksuysd6"
         }
       ]
     },
@@ -22319,7 +22319,7 @@
           "pubDate": "2026-12-25T22:00:00.000Z",
           "duration": 746,
           "audioUrl": "https://sbs-podcast.streamguys1.com/culturtainment/20261226090141_278574-korean-406e12ac-891c-4641-81f5-4cf79af974dc.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-95df-d8c9-adbf-d5ff2af30000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261226090143_760963-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/culturtainment/20261227223233_346831-sbs-podcasts-culturtainment-3000x3000px-ltr.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/k-art-lee-jucks-first-sydney-concert/e02356h5o"
         },
         {
@@ -25378,6 +25378,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-ea06ff9702f2",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "Summer English: Festive moments | Sharing family culture through food (Med) - 【SBS学英语】夏日特别系列之节庆时光 | 享用美食 分享家庭文化",
+          "description": "Let's learn how to share and describe food that is special to your family and culture. - 通过本期播客，学习如何用英语分享和介绍那些对你的家庭和文化具有特殊意义的美食。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish",
+          "pubDate": "2026-12-27T07:00:00.000Z",
+          "duration": 1100,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-xue-ying-yu/20261227180114_851542-mandarin-b7d7cc63-e842-40a3-ac61-e2f866a07e30.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-8359-da18-abf7-db5d322f0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-xue-ying-yu/20261227180117_007841-learn-english-in-mandarin-3000-x-3000.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/summer-english-festive-moments-sharing-family-culture-thorough-food-med/fatnm5ytq"
+        },
+        {
           "id": "art-36b4f98f2f34",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25796,18 +25808,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222115130_568160-mandarin-b06c273c-6fa5-4b71-9785-270e6fb67e6a.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b2c-d786-a9ee-ff3fa92f0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222115438_261507-mandarin-podcast-tile.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sydney-fireworks-season-is-here-again-what-should-you-keep-in-mind-when-watching-from-the-water/20reiq8n4"
-        },
-        {
-          "id": "art-47a36d369dfa",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "60澳元就能挽救岩钓者的生命",
-          "description": "新南威尔士州警方呼吁岩钓者在夏季采取额外防范措施。 点击音频收听详细报道 #sbsaudiopodcast",
-          "pubDate": "2026-12-22T00:15:00.000Z",
-          "duration": 243,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222111611_317024-mandarin-c3839b69-baad-43b1-ab0d-3cfad94503d6.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b10-d8c9-adbf-dbbd51c50000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222111614_482365-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/a-simple-solution-to-saving-rock-fisher-lives/0zw35o6pk"
         }
       ]
     },
@@ -36503,6 +36503,42 @@
       "description": "Independent SBS Audio news and stories from Australia and the vietnamese-speaking community.",
       "episodes": [
         {
+          "id": "art-a1d18be229e7",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bản tin tối 27-12-2026",
+          "description": "Một người đàn ông thiệt mạng sau khi lái xe lao xuống biển tại cầu tàu ở Darwin. Kêu gọi tăng cường tiêu chuẩn an toàn tại Brazil sau vụ hỏa hoạn ở viện dưỡng lão vào ngày Giáng sinh. Và tôm hùm Việt Nam cạnh tranh mạnh với tôm hùm Úc tại Trung Quốc. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T09:24:00.000Z",
+          "duration": 512,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261227202452_901731-vietnamese-fb8555dd-a4e0-4d80-8e53-54514d7cb279.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-b6c1-df79-a7bb-bfef58c20000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261227202456_568619-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/ban-tin-toi-27-12-2026/wog6qlwfx"
+        },
+        {
+          "id": "art-7ee172590d34",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Chuyện cuối năm 2026: Châu Á một năm nhìn lại",
+          "description": "Năm 2026 khép lại với nhiều biến động sâu sắc tại châu Á: từ cú sốc địa chính trị, đứt gãy năng lượng tại vùng Vịnh, làn sóng thuế quan Mỹ – Trung, đến bài toán \"tự chủ chiến lược\" của các nước khu vực. Chương trình hôm nay, Xuân Ngọc và Nguyễn Tuân cùng nhìn lại bức tranh toàn cảnh ấy và phác thảo những cột mốc định hình năm 2027. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T07:09:00.000Z",
+          "duration": 1173,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/a-chau-ngay-nay/20261227180955_128713-vietnamese-18c22b67-b22a-4563-9c5d-34eccddf66cb.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-b628-dce6-a9a7-febffa220000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/a-chau-ngay-nay/20261227180958_292604-sbs-vietnamese-a-chau-ngay-nay-3000x3000px-v3.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/chuyen-cuoi-nam-2026-chau-a-mot-nam-nhin-lai/mx5nff2ud"
+        },
+        {
+          "id": "art-cd1b6d985e81",
+          "showId": "sbs-vietnamese",
+          "showName": "SBS Vietnamese",
+          "title": "Bão Owen đe dọa Queensland, nhiều nơi ở Úc đối mặt nắng nóng khắc nghiệt",
+          "description": "Nhiều khu vực tại Úc đang đối mặt với thời tiết khắc nghiệt trong dịp cuối năm, từ bão nhiệt đới và lũ lụt ở miền đông đến nắng nóng gay gắt và nguy cơ cháy rừng tại Victoria. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T06:11:00.000Z",
+          "duration": 214,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261227171127_272545-vietnamese-extreme-weather-2712-mp3.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-b56f-dd90-a9a2-b5ff39850000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261227211100_025793-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/bao-owen-de-%C4%91oa-queensland-nhieu-noi-khac-doi-mat-nang-nong-khac-nghiet/vrk3gcgiu"
+        },
+        {
           "id": "art-fcf1f77fffcb",
           "showId": "sbs-vietnamese",
           "showName": "SBS Vietnamese",
@@ -36897,42 +36933,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261222171507_584482-vietnamese-64015221-7a2c-403c-b13b-00e3b5968591.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-9c5b-d5ed-a3bf-dc7fd3910000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261224112732_686921-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/muoi-hai-qua-nho-hay-do-lot-mau-do-cach-the-gioi-don-mung-dem-giao-thua/a38ikgx20"
-        },
-        {
-          "id": "art-5f49b713cc04",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Dunesday khơi dậy hy vọng về những tác phẩm điện ảnh có doanh thu lớn lao",
-          "description": "Lời cáo chung cho các rạp chiếu phim đã được viết ra, ngay từ ngày các dịch vụ phát trực tuyến ra đời; thế nhưng, với việc hai trong số những bộ phim được mong đợi nhất năm, cùng khởi chiếu vào một cuối tuần, các rạp chiếu phim lại trở nên đông đúc và thổi một luồng sinh khí mới vào một ngành công nghiệp, mà nhiều người từng nghĩ là, đã hoàn toàn lụi tàn. #sbsaudiopodcast",
-          "pubDate": "2026-12-22T06:04:00.000Z",
-          "duration": 502,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261222170430_761276-vietnamese-a47ad61f-ef9a-4ab1-b9da-128aa18fdcd1.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-9c51-dce6-a9a7-fedfc55b0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261224113354_570904-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/dunesday-khoi-day-hy-vong-ve-nhung-tac-pham-dien-anh-co-doanh-thu-lon-lao/w3hi6mnq4"
-        },
-        {
-          "id": "art-bd8b7e20f65e",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Những điều rút ra từ các kết luận của Ủy ban Điều tra Hoàng gia về nạn bài Do Thái",
-          "description": "Phúc trình cuối cùng từ Ủy ban Hoàng gia Úc về ‘Chủ nghĩa bài Do Thái và Sự gắn kết xã hội’ đã được công bố vào tuần qua, dưới sự giám sát của cựu thẩm phán Tòa án Tối cao, Ủy viên Virginia Bell, với 74 khuyến nghị. #sbsaudiopodcast",
-          "pubDate": "2026-12-22T05:53:00.000Z",
-          "duration": 853,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261222165318_644907-vietnamese-5a92ad1d-3536-461c-b3c4-bd613423e8f6.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-9c47-d839-abff-9cc70fb50000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261224113906_379133-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/nhung-dieu-rut-ra-tu-cac-ket-luan-cua-uy-ban-dieu-tra-hoang-gia-ve-nan-bai-do-thai/fun2kqul3"
-        },
-        {
-          "id": "art-bcc30bd60f2a",
-          "showId": "sbs-vietnamese",
-          "showName": "SBS Vietnamese",
-          "title": "Nội các quốc gia họp khẩn sau khi cả trăm vụ tấn công mạng xảy ra tại Úc trong tháng qua",
-          "description": "Người dân Úc được cảnh báo hãy chuẩn bị tinh thần cho các sự cố gián đoạn dịch vụ có thể tiếp diễn, trong bối cảnh số lượng các vụ tấn công mạng đã gia tăng đột biến trong tháng qua. Các tin tặc cơ hội từ nước ngoài – có liên hệ với các tổ chức tội phạm – được cho là thủ phạm đứng sau các vụ việc này, thay vì các tác nhân do nhà nước bảo trợ. #sbsaudiopodcast",
-          "pubDate": "2026-12-22T05:26:00.000Z",
-          "duration": 534,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Vietnamese/20261222162654_192708-nat-cab-2212-rtb-radio.mp3?awCollectionId=sbs-vietnamese&awGenre=News&awEpisodeId=000001a2-9c2c-d8f6-abee-ddaec7f90000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Vietnamese/20261222163814_124820-sbs-podcasts-sbsvietnamese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/vietnamese/vi/podcast-episode/noi-cac-quoc-gia-hop-khan-sau-khi-hang-chuc-vu-tan-cong-mang-xay-ra-tai-uc-trong-thang-qua/309vnz63m"
         }
       ]
     },
@@ -49123,7 +49123,7 @@
           "id": "art-6bd701a66e67",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Child Psychologist: Are You Raising Kids Who Will Be Too Fragile For Adulthood?",
+          "title": "Are You Raising Kids Who Will Be Too Fragile For Adulthood? | Dr. Becky Kennedy",
           "description": "Why does optimizing for your child's happiness actually set them up for adult anxiety? Clinical psychologist Dr Becky Kennedy shares the emotional frameworks for raising resilient kids and becoming the parent you want to be. Dr Becky Kennedy is a clinical psychologist who spent years in private practice challenging traditional behavioral parenting models built on punishment and fear. Her work equips parents with prac",
           "pubDate": "2026-12-24T06:00:00.000Z",
           "duration": 7484,
@@ -49135,7 +49135,7 @@
           "id": "art-8f054d2e13e9",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
+          "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
           "description": "Is the traditional 9 to 5 path officially broken? Serial entrepreneurs Daniel Priestley and Chris Koerner reveal the exact step by step process for how to start a business and become an entrepreneur in 2027, using AI and zero risk validation to turn simple ideas into 7 figure empires. Daniel Priestley is a renowned entrepreneur and bestselling author of seven books, including Key Person of Influence, who has built se",
           "pubDate": "2026-12-21T06:00:00.000Z",
           "duration": 9934,
@@ -49171,7 +49171,7 @@
           "id": "art-c8129957c667",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
+          "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
           "description": "Can you scientifically prove the existence of Jesus without ever opening the Bible? Dr Jeremiah Johnston breaks down the physical evidence for Jesus, the resurrection, and the Shroud of Turin to show why even the fiercest skeptics are rethinking the historical record. Dr Jeremiah Johnston is an Oxford-trained historical Jesus scholar, an elected member of the Society of New Testament Studies, and a former researcher ",
           "pubDate": "2026-12-14T06:00:00.000Z",
           "duration": 8235,
@@ -77061,6 +77061,18 @@
       "description": "Daily Cold War history — the Warsaw Pact, Berlin, crises and the spy behind each one.",
       "episodes": [
         {
+          "id": "art-a7af0210b174",
+          "showId": "cold-war-spies-nukes",
+          "showName": "The Cold War: Spies, Nukes & Superpowers",
+          "title": "The Baltic Way: A Chain of Two Million Hands",
+          "description": "Two million hands linked across 600 kilometers to defy a superpower. This peaceful chain changed everything. ☕ Love TimeWise? Every episode is free, kept going by listeners like you. Support the show: buymeacoffee.com/timewisehistory (or scan the QR code on the episode art). In this episode: • Two million people joined hands in one day • A chain spanning three Baltic nations • August 20 third, 1989 • Non-violent resi",
+          "pubDate": "2026-12-27T11:42:23.000Z",
+          "duration": 430,
+          "audioUrl": "https://podcasts.ai999x.com/shows/TW-F-06/S01/E019/cbf62d01-adc2-5f26-84f3-1b2824e915ea.mp3",
+          "imageUrl": "https://podcasts.ai999x.com/shows/TW-F-06/art/21d18895-ep-1400.jpg",
+          "link": "https://www.timewisehistory.com/podcast/cold-war/"
+        },
+        {
           "id": "art-8a34ebe91e90",
           "showId": "cold-war-spies-nukes",
           "showName": "The Cold War: Spies, Nukes & Superpowers",
@@ -84267,6 +84279,18 @@
       "description": "Fr. Mike Schmitz reads through the Bible with daily context and commentary.",
       "episodes": [
         {
+          "id": "art-0a11a7ba0c63",
+          "showId": "bible-in-a-year",
+          "showName": "The Bible in a Year",
+          "title": "Day 361: Judgment and Repentance (2026)",
+          "description": "Fr. Mike summarizes and contextualizes the book of Philemon, addressing the tension of slavery addressed in the Bible. He provides an explanation on the continued destruction depicted in Revelation as the visions of the apostle John, holding it up to the light of the Gospel. Today’s readings are Revelation 8-11, Philemon, and Proverbs 31:16-18. For the complete reading plan, visit ascensionpress.com/bibleinayear. Ple",
+          "pubDate": "2026-12-27T08:15:00.000Z",
+          "duration": 1511,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/b79bdc0a-0761-47b0-be00-2bce2b941b6e.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
+          "link": "https://bibleinayear.fireside.fm/day-361-2026"
+        },
+        {
           "id": "art-d132fd5326e5",
           "showId": "bible-in-a-year",
           "showName": "The Bible in a Year",
@@ -84685,18 +84709,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/414a9e20-6da9-4c23-a9e8-2cb58da94cdc.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
           "link": "https://bibleinayear.fireside.fm/day-329-2026"
-        },
-        {
-          "id": "art-de246148279a",
-          "showId": "bible-in-a-year",
-          "showName": "The Bible in a Year",
-          "title": "Day 328: Stephen Is Martyred (2026)",
-          "description": "Fr. Mike reflects on Stephen's heroic martyrdom and points out how those around him refused to hear him and hardened their hearts, something we too can do with the Word of God. In the book of Romans, Fr. Mike also highlights the importance of offering our bodies as a living sacrifice, responding to the call to love and to not be conformed to this world, and remembering that Christians have been grafted onto the tree ",
-          "pubDate": "2026-11-24T08:15:00.000Z",
-          "duration": 1486,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/c6354d0d-bd10-4eed-b811-1bb569d46efd/9c51cd08-df2c-4ee9-b624-67ff69f0e789.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/c6354d0d-bd10-4eed-b811-1bb569d46efd/cover.jpg?v=3",
-          "link": "https://bibleinayear.fireside.fm/day-328-2026"
         }
       ]
     },
@@ -84711,6 +84723,18 @@
       "site": "https://ascensionpress.com",
       "description": "A daily walk through the Catholic Catechism with Fr. Mike Schmitz.",
       "episodes": [
+        {
+          "id": "art-462779f7a5a3",
+          "showId": "catechism-in-a-year",
+          "showName": "The Catechism in a Year",
+          "title": "Day 361: The Kingdom and Will of God (2026)",
+          "description": "When we pray for God’s Kingdom to come and God’s will to be done, we are asking for the final coming of the reign of God and for his plan of salvation to come to fruition. This petition is most powerfully expressed in the Mass. Fr. Mike reminds us that anticipating Christ’s return should inflame our hearts to continue our mission here on earth and to carry out God’s will with perseverance. Today’s readings are Catech",
+          "pubDate": "2026-12-27T08:15:00.000Z",
+          "duration": 1312,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/07873994-6854-4c69-a12d-1d14259cb9a0.mp3",
+          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
+          "link": "https://catechisminayear.fireside.fm/day-361-2026"
+        },
         {
           "id": "art-061c2eb8cb8b",
           "showId": "catechism-in-a-year",
@@ -85130,18 +85154,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/0f5bd268-7590-44a8-9630-55c44e83b636.mp3",
           "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
           "link": "https://catechisminayear.fireside.fm/day-326-2026"
-        },
-        {
-          "id": "art-cb69a5710526",
-          "showId": "catechism-in-a-year",
-          "showName": "The Catechism in a Year",
-          "title": "Day 325: Battling for Purity (2026)",
-          "description": "As Fr. Mike suggests, the battle for purity is never more difficult than in our own day. With God’s grace, we can prevail and find freedom from our temptations. Fr. Mike explains that we win this battle through chastity, purity of intention, purity of vision, and prayerful reliance on the Lord. He tells us how to pray for a pure gaze that allows us to see our brothers and sisters as God sees them. Today’s readings ar",
-          "pubDate": "2026-11-21T08:15:00.000Z",
-          "duration": 1353,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/aphid.fireside.fm/d/1437767933/cdfbae20-3944-4880-bb6c-5860a901b00a/7a7974c3-0ab9-4b88-891e-5d57949dfd67.mp3",
-          "imageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/c/cdfbae20-3944-4880-bb6c-5860a901b00a/cover.jpg?v=1",
-          "link": "https://catechisminayear.fireside.fm/day-325-2026"
         }
       ]
     },
@@ -87358,6 +87370,30 @@
       "description": "Lectures and reminders on faith, justice and the life of the Prophet.",
       "episodes": [
         {
+          "id": "art-d1415bf85e7b",
+          "showId": "omar-suleiman",
+          "showName": "Omar Suleiman",
+          "title": "Earn On-Going Rewards | Donate",
+          "description": "Support Muslim Central:https://muslimcentral.com/donate/ Imagine your scale of good deeds continuing to grow — not only through your own actions, but through every person who benefits from the content you helped keep online and free for the Ummah. Why support us? Help millions access Quran, lectures, reminders, and Islamic learning worldwide Keep Muslim Central 100% free and ad-free for everyone Earn ongoing reward (",
+          "pubDate": "2026-12-27T07:39:29.000Z",
+          "duration": 60,
+          "audioUrl": "https://podcasts.muslimcentral.com/muslim-central-mufti-menk-donation-appeal.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
+          "link": "https://muslimcentral.com/muslim-central-appeal"
+        },
+        {
+          "id": "art-e662f85fefd0",
+          "showId": "omar-suleiman",
+          "showName": "Omar Suleiman",
+          "title": "Do What No One Else Wants To Do",
+          "description": "",
+          "pubDate": "2026-12-26T05:28:01.000Z",
+          "duration": 1611,
+          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-do-what-no-one-else-wants-to-do-2026-12-26.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
+          "link": "https://muslimcentral.com/omar-suleiman-do-what-no-one-else-wants-to-do"
+        },
+        {
           "id": "art-84000161c68d",
           "showId": "omar-suleiman",
           "showName": "Omar Suleiman",
@@ -87476,18 +87512,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-signs-of-the-hour-28-when-should-a-muslim-make-hijrah-2026-12-01.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
           "link": "https://muslimcentral.com/omar-suleiman-signs-of-the-hour-28-when-should-a-muslim-make-hijrah"
-        },
-        {
-          "id": "art-d1415bf85e7b",
-          "showId": "omar-suleiman",
-          "showName": "Omar Suleiman",
-          "title": "Earn On-Going Rewards | Donate",
-          "description": "Support Muslim Central:https://muslimcentral.com/donate/ Imagine your scale of good deeds continuing to grow — not only through your own actions, but through every person who benefits from the content you helped keep online and free for the Ummah. Why support us? Help millions access Quran, lectures, reminders, and Islamic learning worldwide Keep Muslim Central 100% free and ad-free for everyone Earn ongoing reward (",
-          "pubDate": "2026-11-27T05:36:31.000Z",
-          "duration": 60,
-          "audioUrl": "https://podcasts.muslimcentral.com/muslim-central-mufti-menk-donation-appeal.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
-          "link": "https://muslimcentral.com/muslim-central-appeal"
         },
         {
           "id": "art-f76003e47137",
@@ -87776,18 +87800,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-the-firsts-rafi-ra-and-rifaa-ra-healed-with-the-prophets-saliva-2026-10-19.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
           "link": "https://muslimcentral.com/omar-suleiman-the-firsts-rafi-ra-and-rifaa-ra-healed-with-the-prophets-saliva"
-        },
-        {
-          "id": "art-3cbf6cb6e42a",
-          "showId": "omar-suleiman",
-          "showName": "Omar Suleiman",
-          "title": "Quran Recitation Tips & Tricks - Page 26",
-          "description": "",
-          "pubDate": "2026-10-14T02:17:19.000Z",
-          "duration": 980,
-          "audioUrl": "https://podcasts.muslimcentral.com/omar-suleiman/omar-suleiman-muslimcentral.com-quran-recitation-tips-tricks-page-26-2026-10-14.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/omar-suleiman.jpg",
-          "link": "https://muslimcentral.com/omar-suleiman-quran-recitation-tips-tricks-page-26"
         }
       ]
     },
@@ -91808,6 +91820,18 @@
       "description": "Islamic teaching, family and community with Shaykh Navaid Aziz.",
       "episodes": [
         {
+          "id": "art-1fb3af49cd07",
+          "showId": "navaid-aziz",
+          "showName": "Navaid Aziz",
+          "title": "Contemporary Challenges facing Muslim Families",
+          "description": "",
+          "pubDate": "2026-12-27T05:28:00.000Z",
+          "duration": 5603,
+          "audioUrl": "https://podcasts.muslimcentral.com/navaid-aziz/navaid-aziz-muslimcentral.com-contemporary-challenges-facing-muslim-families-2026-12-27.mp3",
+          "imageUrl": "https://artwork.muslimcentral.com/navaid-aziz.jpg",
+          "link": "https://muslimcentral.com/navaid-aziz-contemporary-challenges-facing-muslim-families"
+        },
+        {
           "id": "art-ff53833b4779",
           "showId": "navaid-aziz",
           "showName": "Navaid Aziz",
@@ -92226,18 +92250,6 @@
           "audioUrl": "https://podcasts.muslimcentral.com/navaid-aziz/navaid-aziz-muslimcentral.com-an-introduction-to-prophetic-emotional-intelligence-2024-07-19.mp3",
           "imageUrl": "https://artwork.muslimcentral.com/navaid-aziz.jpg",
           "link": "https://muslimcentral.com/navaid-aziz-an-introduction-to-prophetic-emotional-intelligence"
-        },
-        {
-          "id": "art-bfba64cccc4a",
-          "showId": "navaid-aziz",
-          "showName": "Navaid Aziz",
-          "title": "Living A Life Of Optimism",
-          "description": "",
-          "pubDate": "2024-07-16T12:52:53.000Z",
-          "duration": 1066,
-          "audioUrl": "https://podcasts.muslimcentral.com/navaid-aziz/navaid-aziz-muslimcentral.com-living-a-life-of-optimism-2024-07-16.mp3",
-          "imageUrl": "https://artwork.muslimcentral.com/navaid-aziz.jpg",
-          "link": "https://muslimcentral.com/navaid-aziz-living-a-life-of-optimism"
         }
       ]
     },
@@ -94478,6 +94490,78 @@
       "description": "Quran, Seerah and Islamic sciences from the Qalam Institute.",
       "episodes": [
         {
+          "id": "art-5a4c7722f1e8",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "Exploring the Qur’an – EP 2",
+          "description": "Exploring the Qur’an – EP 2 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Exploring the Qur’an – EP 2 appeared f",
+          "pubDate": "2026-12-24T20:32:29.000Z",
+          "duration": 2330,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/exploring_2.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/exploring-the-quran-ep-2/"
+        },
+        {
+          "id": "art-d4c093d5c80f",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "Exploring the Qur’an – EP 1",
+          "description": "Exploring the Qur’an – EP 1 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Exploring the Qur’an – EP 1 appeared f",
+          "pubDate": "2026-12-24T20:24:57.000Z",
+          "duration": 2648,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/exploring_1.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/exploring-the-quran-ep-1/"
+        },
+        {
+          "id": "art-dd53a2d90f5b",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "Divine Ethics – Tafsir of Surah Hujarat",
+          "description": "Divine Ethics – Tafsir of Surah Hujarat 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Divine Ethics – Tafsir of ",
+          "pubDate": "2026-12-24T20:13:10.000Z",
+          "duration": 7274,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/divine_ethics_1.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/divine-ethics-tafsir-of-surah-hujarat/"
+        },
+        {
+          "id": "art-e21b6c825217",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "Khutbah: Lessons from the Milwaukee tragedy",
+          "description": "Khutbah: Lessons from the Milwaukee tragedy 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Khutbah: Lessons from ",
+          "pubDate": "2026-12-21T22:12:07.000Z",
+          "duration": 1543,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/khutbah_12_18_26.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/khutbah-lessons-from-the-milwaukee-tragedy/"
+        },
+        {
+          "id": "art-bcb9ad7a8093",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "The Names : EP 53 – Al Musta’an",
+          "description": "The Names : EP 53 – Al Musta’an 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post The Names : EP 53 – Al Musta’an ap",
+          "pubDate": "2026-12-21T21:34:04.000Z",
+          "duration": 3216,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/The_names_53.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/the-names-ep-53-al-mustaan/"
+        },
+        {
+          "id": "art-1f05cb339c74",
+          "showId": "qalam-institute",
+          "showName": "Qalam Institute Podcast",
+          "title": "The Tafsīr Podcast: EP 133 – Surah Al-Baqarah (Ayah 269)",
+          "description": "The Tafsīr Podcast: EP 133 – Surah Al-Baqarah (Ayah 269) 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post The Tafsī",
+          "pubDate": "2026-12-21T21:18:03.000Z",
+          "duration": 1878,
+          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/baqarah_133.mp3",
+          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
+          "link": "https://www.qalaminstitute.org/2026/12/the-tafsir-podcast-ep-133-surah-al-baqarah-ayah-269/"
+        },
+        {
           "id": "art-cc2cdd665fb7",
           "showId": "qalam-institute",
           "showName": "Qalam Institute Podcast",
@@ -94836,78 +94920,6 @@
           "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/Islamic_manners_aa_6.mp3",
           "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
           "link": "https://www.qalaminstitute.org/2026/10/islamic-manners-ep-6-the-ones-who-remember-allah-all-day/"
-        },
-        {
-          "id": "art-56ef2e3ebf67",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "The Names : EP 45 – Al Warith",
-          "description": "The Names : EP 45 – Al Warith 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post The Names : EP 45 – Al Warith appear",
-          "pubDate": "2026-10-27T21:00:25.000Z",
-          "duration": 3217,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/The_names_45.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/the-names-ep-45-al-warith/"
-        },
-        {
-          "id": "art-f6fb3074cf6b",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "The Tafsīr Podcast: EP 125 – Surah Al-Baqarah (Ayah 260)",
-          "description": "The Tafsīr Podcast: EP 125 – Surah Al-Baqarah (Ayah 260) 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post The Tafsī",
-          "pubDate": "2026-10-27T19:48:11.000Z",
-          "duration": 1836,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/baqarah_125.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/the-tafsir-podcast-ep-125-surah-al-baqarah-ayah-260/"
-        },
-        {
-          "id": "art-277de557ad02",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "Khutbah: When life breaks you, turn to Salah",
-          "description": "Khutbah: When life breaks you, turn to Salah 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Khutbah: When life br",
-          "pubDate": "2026-10-27T19:37:03.000Z",
-          "duration": 103860,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/khutbah_10_09_26.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/khutbah-when-life-breaks-you-turn-to-salah/"
-        },
-        {
-          "id": "art-e4cf3426b969",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "Islamic Manners: EP 5 – Even In Your Own Home, This Is Off Limits.",
-          "description": "Islamic Manners: EP 5 – Even In Your Own Home, This Is Off Limits. 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post",
-          "pubDate": "2026-10-22T19:17:32.000Z",
-          "duration": 114900,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/Islamic_manners_aa_5.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/islamic-manners-ep-5-even-in-your-own-home-this-is-off-limits/"
-        },
-        {
-          "id": "art-b99ee723c7ac",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "The Tafsīr Podcast: EP 124 – Surah Al-Baqarah (Ayah 259)",
-          "description": "The Tafsīr Podcast: EP 124 – Surah Al-Baqarah (Ayah 259) 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post The Tafsī",
-          "pubDate": "2026-10-16T18:36:19.000Z",
-          "duration": 1962,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/baqarah_124.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/the-tafsir-podcast-ep-124-surah-al-baqarah-ayah-259/"
-        },
-        {
-          "id": "art-fef876a8a9fb",
-          "showId": "qalam-institute",
-          "showName": "Qalam Institute Podcast",
-          "title": "Khutbah: Gratitude in blessings and difficulty",
-          "description": "Khutbah: Gratitude in blessings and difficulty 100% of your donations today goes towards the means of providing accessible Islamic knowledge to people around the world: supportqalam.com. Like us on Facebook: facebook.com/qalaminstitute Follow us on Twitter: twitter.com/qalaminstitute Follow us on Instagram: instagram.com/qalaminstitute Subscribe on Youtube: youtube.com/user/qalaminstitute The post Khutbah: Gratitude ",
-          "pubDate": "2026-10-06T07:10:12.000Z",
-          "duration": 1578,
-          "audioUrl": "https://media.blubrry.com/qalam_institute/media.blubrry.com/qalam_institute/ins.blubrry.com/qalam_institute/khutbah_10_03_26.mp3",
-          "imageUrl": "http://www.qalaminstitute.org/wp-content/uploads/powerpress/Qalam-pod-02.png",
-          "link": "https://www.qalaminstitute.org/2026/10/khutbah-gratitude-in-blessings-and-difficulty/"
         }
       ]
     },
@@ -101780,6 +101792,18 @@
       "description": "Yoga, mysticism and inner transformation with Sadhguru.",
       "episodes": [
         {
+          "id": "art-34dee5cc46d8",
+          "showId": "sadhguru",
+          "showName": "The Sadhguru Podcast",
+          "title": "This is Why You're Fearful #DailyWisdom",
+          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠",
+          "pubDate": "2026-12-27T12:30:00.000Z",
+          "duration": 153,
+          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC6644373035.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/ec0f0f6a-01d6-11f2-86e8-f703b3a53df1/image/2a16c574cd022caa57ff27869ddc280a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/ec0f0f6a-01d6-11f2-86e8-f703b3a53df1"
+        },
+        {
           "id": "art-31d606393145",
           "showId": "sadhguru",
           "showName": "The Sadhguru Podcast",
@@ -102198,18 +102222,6 @@
           "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC7473128796.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/524c7faa-ee64-11f1-b958-2338fda39586/image/37d3427786e801cc0b7b9ca87d797d41.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/524c7faa-ee64-11f1-b958-2338fda39586"
-        },
-        {
-          "id": "art-02de808fb148",
-          "showId": "sadhguru",
-          "showName": "The Sadhguru Podcast",
-          "title": "3 Ways To Make Sadhana Work #DailyWisdom",
-          "description": "Set the context for a joyful, exuberant day with a short, powerful message from Sadhguru. Explore a range of subjects with Sadhguru, discover how every aspect of life can be a stepping stone, and learn to make the most of the potential that a human being embodies. Conscious Planet: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.consciousplanet.org⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠",
-          "pubDate": "2026-12-02T12:30:00.000Z",
-          "duration": 220,
-          "audioUrl": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC4054925009.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/92f59de0-ed9a-11f1-9ec8-23556a4dad87/image/e35428f4b8f495f01507eac4f8cbd331.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/92f59de0-ed9a-11f1-9ec8-23556a4dad87"
         }
       ]
     },
@@ -197355,6 +197367,18 @@
       "description": "College basketball betting podcast — lines, picks and value.",
       "episodes": [
         {
+          "id": "art-cee3b5e6b134",
+          "showId": "bet-coast-to-coast-hoops",
+          "showName": "Coast to Coast Hoops",
+          "title": "12/27/26-Coast To Coast Hoops",
+          "description": "Today on Coast To Coast Hoops Greg talks to Curtis Rogers of 710 Seattle Sports about landscape of the Mountain West & Pac-12, & how UCLA & USC will perform in the Big Ten in conference play. My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KOlM/edit?usp=sharing This podcast is now powered by The Sharps, who are getting yo",
+          "pubDate": "2026-12-27T08:00:00.000Z",
+          "duration": 1775,
+          "audioUrl": "https://traffic.megaphone.fm/BRCM6502574315.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/b13be076-01ad-11f2-9ba9-3367b09711ee"
+        },
+        {
           "id": "art-6a6b8a5034a5",
           "showId": "bet-coast-to-coast-hoops",
           "showName": "Coast to Coast Hoops",
@@ -197773,18 +197797,6 @@
           "audioUrl": "https://traffic.megaphone.fm/BRCM7825635224.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/a80b7040-e63f-11f1-a48b-d7d168fd8d64"
-        },
-        {
-          "id": "art-78c3b161670d",
-          "showId": "bet-coast-to-coast-hoops",
-          "showName": "Coast to Coast Hoops",
-          "title": "11/21/26-Coast To Coast Hoops",
-          "description": "Today on Coast To Coast Hoops Greg recaps Friday's results, talks to Colby Marchio of Covers and Action Network about his early season takeaways, how to look at shooting regression, & the types of teams lending value right now, & Greg picks & analyzes EVERY Saturday game! My email: gregpetersonradio@gmail.com My Daily Handicapped Lines: https://docs.google.com/spreadsheets/d/1WcpH4nYnwXRLEWz8VCgVsVkzu2Y4-wueb1zGZf1KO",
-          "pubDate": "2026-11-21T08:00:00.000Z",
-          "duration": 8765,
-          "audioUrl": "https://traffic.megaphone.fm/BRCM7686293503.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/a767d1ea-b135-11f1-b8ea-ffc47ecdc86f/image/d898bf9912f3ea7798c7b77000dfc204.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/4fdcb734-e57d-11f1-b4ff-b3c06cd642fa"
         }
       ]
     },
@@ -206402,18 +206414,6 @@
       "site": "https://podcasters.spotify.com/pod/show/professor-zest",
       "description": "Straightforward classroom management systems and behaviour strategies for teachers.",
       "episodes": [
-        {
-          "id": "art-880db8931f14",
-          "showId": "classroom-management-guy",
-          "showName": "The Classroom Management Guy Podcast",
-          "title": "The Harsh Reality of Being a First-Year Teacher at 20 | Joseph Van Alstine",
-          "description": "If you need additional resources or support, visit my website at: 👉 www.theclassroommanagementguy.com 📧 Email: gabrielvigil@theclassroommanagementguy.com 🎯 NOTHING CAN TRULY PREPARE YOU FOR YOUR FIRST YEAR OF TEACHING! Imagine being just 20 years old, starting your first teaching job two months into the school year, and suddenly finding yourself responsible for managing a middle school classroom. That's exactly wh",
-          "pubDate": "2026-12-26T23:00:00.000Z",
-          "duration": 3931,
-          "audioUrl": "https://anchor.fm/s/1124e53a0/podcast/play/130689093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438420584-44100-2-2c50309672e82.m4a",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45920904/45920904-1778104284120-a0652f8a0e3f3.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/professor-zest/episodes/The-Harsh-Reality-of-Being-a-First-Year-Teacher-at-20--Joseph-Van-Alstine-e3tiqk5"
-        },
         {
           "id": "art-9d873f2571b8",
           "showId": "classroom-management-guy",
@@ -217775,6 +217775,18 @@
       "description": "Oral history interviews with older Singaporeans about kampongs, trades, schools and everyday life.",
       "episodes": [
         {
+          "id": "art-858d8e1b1af2",
+          "showId": "chronicles-old-singapore",
+          "showName": "Chronicles of Old Singapore",
+          "title": "Lee Ka Meng – From Naval Base to Maritime Command Part 1",
+          "description": "Welcome to Chronicles of Old Singapore. Lee Ka Meng grew up in the Canberra Road quarters in the Naval Base. His father was a fitter in the dockyard, and his mother ran a mess for the dockyard workers. Ka Meng attended several schools in the area: 西山 (a Chinese school in Chong Pang Village), West Hill and Naval Base. But his young life was jolted when his parents divorced, leaving his mother to raise him and 10 sibli",
+          "pubDate": "2026-12-27T05:18:57.000Z",
+          "duration": 2359,
+          "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/132322831/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F4d9f86ad-8979-c0ab-80d4-da884be614bd.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1798348725862-c3a7400edec18.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Lee-Ka-Meng--From-Naval-Base-to-Maritime-Command-Part-1--Chronicles-of-Old-Singapore-e3v4m2f"
+        },
+        {
           "id": "art-f33a85eb4071",
           "showId": "chronicles-old-singapore",
           "showName": "Chronicles of Old Singapore",
@@ -218193,18 +218205,6 @@
           "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/124600402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-23%2F068b6228-00c1-a8fe-b76d-d2e978b9cc85.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1787454354950-81a220d665f29.jpg",
           "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Sukhdev-Singh-Gill--Sikhs--Jagas--Policemen-Part-1--Chronicles-of-Old-Singapore-e3np0ki"
-        },
-        {
-          "id": "art-04264634f285",
-          "showId": "chronicles-old-singapore",
-          "showName": "Chronicles of Old Singapore",
-          "title": "Matthew Lui – SJI Boy to Harbour Pilot Part 2",
-          "description": "Welcome to Chronicles of Old Singapore. Upon graduating from SJI in 1964, Matthew Lui joined the newly formed Port of Singapore Authority (PSA) as a harbour pilot. Close to the dawn of Singapore’s independence, he was among a pioneer group of local pilots being trained to take over from the departing British pilots. As a young cadet and later as a certified pilot, he sailed on Dutch and other ships to ports around th",
-          "pubDate": "2026-08-19T02:22:52.000Z",
-          "duration": 2378,
-          "audioUrl": "https://anchor.fm/s/f8688974/podcast/play/124416997/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-19%2F771ac763-bf83-88ee-4a35-ff9d53f31e31.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41576005/41576005-1787106099587-b83f9ecd5daba.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/loh-ks/episodes/Matthew-Lui--SJI-Boy-to-Harbour-Pilot-Part-2--Chronicles-of-Old-Singapore-e3njdh5"
         }
       ]
     },
@@ -251612,6 +251612,18 @@
       "description": "Discussions with policymakers and legal experts at the intersection of national security, law and defense policy.",
       "episodes": [
         {
+          "id": "art-b0ace1b65e3d",
+          "showId": "lawfare-podcast",
+          "showName": "The Lawfare Podcast",
+          "title": "Lawfare Archive: Can Chinese Cyber Operations Be Deterred, with Dakota Cary",
+          "description": "From November 5, 2024: Dakota Cary, Strategic Advisory Consultant at SentinelOne, joins Lawfare Senior Editor Eugenia Lostri, to discuss his article on U.S. attempts to deter Chinese hacking group Volt Typhoon. They talk about why Volt Typhoon won’t stop its intrusions against critical infrastructure, whether other hacking groups can be deterred, and where we should focus our attention to counter malicious activity. ",
+          "pubDate": "2026-12-27T10:00:00.000Z",
+          "duration": 2606,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/60518a52f69aa815d2dba41c/e/6b297a60844ab430ce04236a/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/60518a52f69aa815d2dba41c/1713733058272-bcd7ae96f1d1bd6b44800b014a4087b2.jpeg",
+          "link": "https://shows.acast.com/lawfare/episodes/lawfare-archive-can-chinese-cyber-operations-be-deterred-wit"
+        },
+        {
           "id": "art-995dd7165080",
           "showId": "lawfare-podcast",
           "showName": "The Lawfare Podcast",
@@ -252030,18 +252042,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/60518a52f69aa815d2dba41c/e/6b00b81da94212ad7c48a3b1/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/60518a52f69aa815d2dba41c/1713733058272-bcd7ae96f1d1bd6b44800b014a4087b2.jpeg",
           "link": "https://shows.acast.com/lawfare/episodes/lawfare-archive-how-to-report-on-hacks-and-disinformation"
-        },
-        {
-          "id": "art-aca11cd766e8",
-          "showId": "lawfare-podcast",
-          "showName": "The Lawfare Podcast",
-          "title": "Lawfare Live: The Return of Jensen Huang and the Questions That Remain",
-          "description": "On Tuesday, Nov. 24, at 10 a.m. ET, Lawfare Editor in Chief Benjamin Wittes sat down on Lawfare Live with Senior Editor Michael Feinberg and Public Service Fellow Julia Curlee to discuss Nvidia's decision to reinstate Jensen Huang as President, CEO, and board member less than two weeks after he resigned amid allegations involving a suspected Chinese spy. To receive ad-free podcasts, become a Lawfare Material Supporte",
-          "pubDate": "2026-11-25T10:00:00.000Z",
-          "duration": 2879,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/60518a52f69aa815d2dba41c/e/6b05f5cba1933fc90617bfb6/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/60518a52f69aa815d2dba41c/1795552706864-667a09d2-de0a-4ba2-ab4c-9917b23b2e43.jpeg",
-          "link": "https://shows.acast.com/lawfare/episodes/lawfare-live-the-return-of-jensen-huang-and-the-questions-th"
         }
       ]
     },
