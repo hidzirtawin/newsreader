@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:43:13.617Z",
+  "updatedAt": "2026-12-27T22:31:46.315Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -2683,6 +2683,18 @@
       "description": "The day’s top stories from BBC correspondents around the world.",
       "episodes": [
         {
+          "id": "art-8ff2bfc1c765",
+          "showId": "bbc-global-news",
+          "showName": "Global News Podcast",
+          "title": "The Global Story: The politics of time",
+          "description": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US government, or politicians globally, have experimented with whether to change the clocks or not. So what happens when time becomes a political issue? Asma speaks to Dr David Prerau, who",
+          "pubDate": "2026-12-27T20:00:00.000Z",
+          "duration": 1633,
+          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3",
+          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pty2jp.jpg",
+          "link": "http://www.bbc.co.uk/programmes/p0pvysvl"
+        },
+        {
           "id": "art-3cd41c763e93",
           "showId": "bbc-global-news",
           "showName": "Global News Podcast",
@@ -3101,18 +3113,6 @@
           "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
           "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0psbqjh.jpg",
           "link": "http://www.bbc.co.uk/programmes/p0psbqfn"
-        },
-        {
-          "id": "art-c901898ff477",
-          "showId": "bbc-global-news",
-          "showName": "Global News Podcast",
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scand",
-          "pubDate": "2026-12-09T05:34:00.000Z",
-          "duration": 1710,
-          "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
-          "imageUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0ps76x8.jpg",
-          "link": "http://www.bbc.co.uk/programmes/p0ps76x2"
         }
       ]
     },
@@ -4018,6 +4018,18 @@
       "description": "One big Australian story each morning, with the reporters who know it best.",
       "episodes": [
         {
+          "id": "art-c396231061c4",
+          "showId": "abc-news-daily",
+          "showName": "ABC News Daily",
+          "title": "2026 Picks: How China Shock 2.0 will reshape the world",
+          "description": "In the 2000s, a wave of cheap Chinese goods that flooded global markets and wiped out manufacturing jobs became known as the China Shock. Now it's sequel, China Shock 2.0 has arrived. But this time, China isn't just exporting cheap goods. It's taking on the world in cutting-edge technology, from AI to electric vehicles and robotics. Today, economist David Autor, who helped coin the phrase 'China Shock' and is one of ",
+          "pubDate": "2026-12-27T15:00:00.000Z",
+          "duration": 949,
+          "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/rg/Z/65.mp3",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/90b9f5b871b80c82846801aff6e35e28.jpg?src",
+          "link": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-how-china-shock-2-0-will-reshape-the-world/107407800"
+        },
+        {
           "id": "art-9ae04850be99",
           "showId": "abc-news-daily",
           "showName": "ABC News Daily",
@@ -4436,18 +4448,6 @@
           "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/q8/Z/lb.mp3",
           "imageUrl": "https://live-production.wcms.abc-cdn.net.au/47283c8504231677b645e927573dbfbe.jpg?src",
           "link": "https://www.abc.net.au/listen/programs/abc-news-daily/will-stephen-miller-make-trump-trumpier/107365040"
-        },
-        {
-          "id": "art-a49acb8b2897",
-          "showId": "abc-news-daily",
-          "showName": "ABC News Daily",
-          "title": "Will AI bring an age of abundance?",
-          "description": "Lately, we've heard a lot about the ways AI could destroy humanity. But what if there's also a case for hope? Could AI usher in an age of abundance, making us richer, healthier and improving our quality of life? Today, Andrew McAfee, MIT research scientist and technology optimist, on why he believes AI could make our lives better, without taking our jobs. Featured: Andrew McAfee, research scientist at MIT and co-foun",
-          "pubDate": "2026-11-08T15:00:00.000Z",
-          "duration": 921,
-          "audioUrl": "https://mediacore-live-production.akamaized.net/audio/02/q6/Z/3a.mp3",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/70f546cd6ae4d9fb346d8af92973c2e8.png?src",
-          "link": "https://www.abc.net.au/listen/programs/abc-news-daily/will-ai-bring-an-age-of-abundance/107355268"
         }
       ]
     },
@@ -4908,6 +4908,18 @@
       "description": "Singapore and world headlines from The Straits Times newsroom.",
       "episodes": [
         {
+          "id": "art-fbaea4030fdf",
+          "showId": "straits-times-headlines",
+          "showName": "ST News Headlines",
+          "title": "MONEYFM - 6:02am NEWS HEADLINES",
+          "description": "2026-12-28 06:02 Latest News Headlines See omnystudio.com/listener for privacy information.",
+          "pubDate": "2026-12-27T22:25:06.000Z",
+          "duration": 198,
+          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/7f7ae571-f425-4949-9b34-b52d01714ac8/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
+          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-6-02am-news-headlines"
+        },
+        {
           "id": "art-c51edf5fc8a0",
           "showId": "straits-times-headlines",
           "showName": "ST News Headlines",
@@ -5326,18 +5338,6 @@
           "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/ed49d773-0509-4540-a9b0-b527000e74fc/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
           "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
           "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-8-31am-news-headlines-3"
-        },
-        {
-          "id": "art-739d08532c5b",
-          "showId": "straits-times-headlines",
-          "showName": "ST News Headlines",
-          "title": "MONEYFM - 8:01am NEWS HEADLINES",
-          "description": "2026-12-21 08:01 Latest News Headlines See omnystudio.com/listener for privacy information.",
-          "pubDate": "2026-12-21T00:23:01.000Z",
-          "duration": 213,
-          "audioUrl": "https://traffic.omny.fm/d/clips/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/2682c817-cd32-4a43-bd38-b52700063be5/audio.mp3?utm_source=Podcast&in_playlist=a86dfcac-e7b5-4438-b84b-adcf004aff3b",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/4e188010-01ce-44a9-bf38-adcf004a366a/a86dfcac-e7b5-4438-b84b-adcf004aff3b/image.jpg?t=1635395658&size=Large",
-          "link": "https://omny.fm/shows/stnews-presented-by-moneyfm/moneyfm-8-01am-news-headlines-1"
         }
       ]
     },
@@ -6688,6 +6688,18 @@
       "description": "Australian and global news, made for a younger generation.",
       "episodes": [
         {
+          "id": "art-944b4cb1d355",
+          "showId": "the-daily-aus",
+          "showName": "The Daily Aus",
+          "title": "Summer Series: Why peptides are taking over TikTok",
+          "description": "Welcome to TDA’s Summer Series, where over the holiday break we’re going to be playing some of our favourite deep dives of 2026. If you've spent any time on social media lately, chances are you have come across peptides. They’re the new injectable wellness craze that influencers say are the secret to getting fitter, looking better, and living longer. On today’s podcast, I spoke to an expert to figure out what peptide",
+          "pubDate": "2026-12-27T18:00:00.000Z",
+          "duration": 1057,
+          "audioUrl": "https://traffic.megaphone.fm/DAH6674494807.mp3",
+          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/4a42a1b0-fa79-11f1-a362-6b7187b310dd/image/e809dffd92e15bbf9858eb6447e95a1a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "link": "https://feeds.megaphone.fm/4a42a1b0-fa79-11f1-a362-6b7187b310dd"
+        },
+        {
           "id": "art-444d17054e53",
           "showId": "the-daily-aus",
           "showName": "The Daily Aus",
@@ -7106,18 +7118,6 @@
           "audioUrl": "https://traffic.megaphone.fm/DAH5867890217.mp3",
           "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/0cec7ec8-c787-11f1-8cf4-6b78745bddc6/image/e1a9e6ed3f2b4544c5f44d8fbb6be54f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
           "link": "https://feeds.megaphone.fm/36fa2450-ed4c-11f1-8f31-139f6df2bb59"
-        },
-        {
-          "id": "art-694790838c96",
-          "showId": "the-daily-aus",
-          "showName": "The Daily Aus",
-          "title": "Will the housing crash lower rents?",
-          "description": "Australian home values have recorded their biggest downturn in at least 40 years, falling 8.5% from their peak in April, according to Corelogic’s latest monthly Home Value Index, released this morning. That decline translates to about $81,000 wiped off the value of the typical Aussie home. So rents should be falling too, right? Well… not quite. Today we’re unpacking the latest on the housing market and finding out wh",
-          "pubDate": "2026-11-30T18:00:00.000Z",
-          "duration": 1346,
-          "audioUrl": "https://traffic.megaphone.fm/DAH9707225777.mp3",
-          "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/8f8715da-ec82-11f1-9226-c3b8e627a49e/image/8d20e451f0eadf502e19a25963ecb024.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-          "link": "https://feeds.megaphone.fm/8f8715da-ec82-11f1-9226-c3b8e627a49e"
         }
       ]
     },
@@ -11138,6 +11138,30 @@
       "description": "Independent SBS Audio news and stories from Australia and the arabic-speaking community.",
       "episodes": [
         {
+          "id": "art-cb6575a11c55",
+          "showId": "sbs-arabic",
+          "showName": "SBS Arabic",
+          "title": "إطراء غير متوقع من طالبة لرئيس الوزراء العراقي يشعل مواقع التواصل.. ماذا قالت؟",
+          "description": "نقدم لكم فقرة المنوعات من برنامج Good Morning Australia التي تحمل إليكم بعض الأخبار والمواضيع الخفيفة. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T22:18:00.000Z",
+          "duration": 309,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261228091817_389857-sbs-arabic24-internet-2026-12-28-08-54-15.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-b986-d786-a9ee-ff9791b50000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261228091820_581203-sbs-arabic-arabic-3000px-2026-update.jpg",
+          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/an-unexpected-compliment-from-a-student-to-the-iraqi-prime-minister-sets-social-media-ablaze-what-did-she-say/y0a3wfvah"
+        },
+        {
+          "id": "art-dd09f3f03a9e",
+          "showId": "sbs-arabic",
+          "showName": "SBS Arabic",
+          "title": "نشرة أخبار الصباح 28/12/2026",
+          "description": "في هذه النشرة: تشييع قيادي عسكري بارز في حزب الله قتل بغارة إسرائيلية قرب بيروت -إعصار مداري يقترب من سواحل كوينزلاند وتحذيرات من حرائق كارثية في فيكتوريا وجنوب أستراليا -اعتقالات ومواجهات خلال احتجاجات في تل أبيب -قتلى وجرحى جراء غارات إسرائيلية على قطاع غزة -تحذيرات أممية من نزوح آلاف المدنيين في شرق السودان -هجمات تستهدف منشآت صحية في الكونغو الديمقراطية وسط تفشي فيروس إيبولا -ضربات روسية وأوكرانية متبادلة تسفر عن",
+          "pubDate": "2026-12-27T21:00:00.000Z",
+          "duration": 598,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261228080140_199396-arabic-30bb2a9b-a06f-4be6-82c6-973d6f4262bf.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-b900-d035-a5e3-bd73aff10000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261228082341_730778-sbs-arabic-arabic-3000px-2026-update.jpg",
+          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/morning-news-28-12-2026/4yd5x8j84"
+        },
+        {
           "id": "art-866dac24da8d",
           "showId": "sbs-arabic",
           "showName": "SBS Arabic",
@@ -11544,30 +11568,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/arabic-newsflash/20261222090033_173525-arabic-4d55292b-2a16-4325-8afb-ea37a4f06238.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-9a50-df79-a7bb-9f7e32b00000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/arabic-newsflash/20261222090035_263916-news-in-arabic-3000x3000px-rtl.png",
           "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/arabic-morning-news-22-12-2026/gvssa0hjr"
-        },
-        {
-          "id": "art-afcd016c11f3",
-          "showId": "sbs-arabic",
-          "showName": "SBS Arabic",
-          "title": "نشرة أخبار المساء 21/12/2026",
-          "description": "الحكومة الفيدرالية تعلن احراز تقدم في الوفاء بتعهدها ببناء الاف المساكن الميسورة التكلفة بحلول منتصف عام 2029. - تظاهرة حاشدة أمام برلمان فيكتوريا احتجاجا عل خطط حكومة الولاية لالغاء المعاهدة التاريخية مع السكان الاصليين. #sbsaudiopodcast",
-          "pubDate": "2026-12-21T21:31:00.000Z",
-          "duration": 740,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/arabic-newsflash/20261222083125_658033-arabic-fc78b701-db9a-4995-bcce-dad9692b1403.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-9a76-d8c9-adbf-daffa0f80000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/arabic-newsflash/20261222083128_303982-news-in-arabic-3000x3000px-rtl.png",
-          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/evening-news-21-12-2026/7lozs17cs"
-        },
-        {
-          "id": "art-53e900b8574c",
-          "showId": "sbs-arabic",
-          "showName": "SBS Arabic",
-          "title": "ثغرة في قوانين الخصوصية الأسترالية تثير المخاوف بشأن أمن البيانات",
-          "description": "شهد الأسبوعان الماضيان تقارير عديدة عن هجمات سيبرانية واختراقات للبيانات، لكن هناك مخاوف من وجود حالات أخرى كثيرة لم يُعلن عنها. #sbsaudiopodcast",
-          "pubDate": "2026-12-21T02:47:00.000Z",
-          "duration": 845,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-arabic24/20261221134740_761030-arabic-d628a55f-aba4-43a5-9a9f-809698e0449c.mp3?awCollectionId=sbs-arabic24&awGenre=NEWS&awEpisodeId=000001a2-967c-d368-a5f6-be7e30ce0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-arabic24/20261221135438_086937-sbs-arabic-arabic-3000px-2026-update.jpg",
-          "link": "https://www.sbs.com.au/language/arabic/ar/podcast-episode/the-iceberg-of-data-breaches-australians-dont-know-about/xakqnqhor"
         }
       ]
     },
@@ -12473,6 +12473,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the bangla-speaking community.",
       "episodes": [
         {
+          "id": "art-a1010706f777",
+          "showId": "sbs-bangla",
+          "showName": "SBS Bangla",
+          "title": "রেস্টুরেন্ট কর্মীদের অধিকার, বৈষম্য ও কর্মপরিবেশ: ফেয়ার ওয়ার্কের গুরুত্বপূর্ণ পরামর্শ",
+          "description": "রেস্টুরেন্ট বা হসপিটালিটি খাতে কাজ করা কর্মীরা যদি বৈষম্য, বুলিং, হয়রানি, অন্যায্য আচরণ বা বেতনসংক্রান্ত সমস্যার মুখোমুখি হন, তাহলে তাদের জন্য কী ধরনের আইনি সুরক্ষা রয়েছে? ফেয়ার ওয়ার্ক ওম্বাডসম্যানের মুখপাত্রী সাবরিন ফারুকী এসবিএস বাংলাকে দেওয়া সাক্ষাৎকারের পঞ্চম (শেষ) পর্বে ব্যাখ্যা করেছেন কর্মীদের অধিকার, অভিযোগের পথ এবং নিয়োগকর্তা ও কর্মচারী উভয়ের দায়িত্ব সম্পর্কে। Listen to SBS Bangla live every Monday and Thursd",
+          "pubDate": "2026-12-27T22:00:00.000Z",
+          "duration": 499,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-bangla/20261228090020_046347-bangla-2d50be71-85f2-4f54-bf0a-491b18cf74d1.mp3?awCollectionId=sbs-bangla&awGenre=News&awEpisodeId=000001a2-a5fe-d839-abff-bdfe09d40000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-bangla/20261228090022_244903-sbs-podcasts-sbsbangla-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/bangla/bn/podcast-episode/fair-work-ombudsman-spokesperson-sabrin-farooqui-part-5/n3n2afl5m"
+        },
+        {
           "id": "art-86a2e4f6d50e",
           "showId": "sbs-bangla",
           "showName": "SBS Bangla",
@@ -12891,18 +12903,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-examines-bangla/20261209113011_464296-bangla-4c10672b-6611-494d-9c3d-3a63e975ec37.mp3?awCollectionId=sbs-bangla&awGenre=News&awEpisodeId=000001a2-534e-d703-afe6-f37fb4a00000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-examines-bangla/20261209113014_488570-bangla.jpg",
           "link": "https://www.sbs.com.au/language/bangla/bn/podcast-episode/after-bondi-how-the-tragedy-brought-out-the-best-of-australia/6cbcodwt4"
-        },
-        {
-          "id": "art-6810a0280c25",
-          "showId": "sbs-bangla",
-          "showName": "SBS Bangla",
-          "title": "এসবিএস বাংলা শীর্ষ খবর: আরবিএ সুদের হার ৪.৮৫ শতাংশে অপরিবর্তিত রাখল",
-          "description": "অস্ট্রেলিয়ার জাতীয় ও আন্তর্জাতিক সংবাদের জন্য আজ মঙ্গলবার ৮ ডিসেম্বর, ২০২৬-এর এসবিএস বাংলা শীর্ষ খবর শুনতে উপরের অডিও-প্লেয়ারটিতে ক্লিক করুন। #sbsaudiopodcast",
-          "pubDate": "2026-12-08T04:16:00.000Z",
-          "duration": 376,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-bangla/20261208151711_260184-bangla-9931ce05-d5c9-4e6d-91b4-4aa990a3920d.mp3?awCollectionId=sbs-bangla&awGenre=News&awEpisodeId=000001a2-53d2-dc9d-abfa-57f31e450000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-bangla/20261208151713_739560-sbs-podcasts-sbsbangla-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/bangla/bn/podcast-episode/sbs-bangla-newsflash-8-december-2026/svfumes2z"
         }
       ]
     },
@@ -14477,7 +14477,7 @@
           "pubDate": "2026-12-23T22:00:00.000Z",
           "duration": 817,
           "audioUrl": "https://sbs-podcast.streamguys1.com/global-finance/20261224090051_769179-cantonese-ad793bcd-940c-4227-981c-cc4cb1cf53c4.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-529e-de8e-a3ea-569e4e220000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261224140351_029985-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/global-finance/20261228084033_276071-huan_yu_jin_rong_finance_podcast_image_3000x3000_0.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-broker-explainer-bank-of-mum-and-dad-home-deposit-gift-or-loan/s01bhmyl9"
         },
         {
@@ -19148,6 +19148,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the hindi-speaking community.",
       "episodes": [
         {
+          "id": "art-c993c8538dc4",
+          "showId": "sbs-hindi",
+          "showName": "SBS Hindi",
+          "title": "How Indian migrants with nowhere to play cricket changed the game in Alice Springs",
+          "description": "What began as festival matches between friends is now one of the most diverse cricket clubs in Alice Springs. Meet the Alice Tigers, where Indian migrants and First Nations players share a home ground. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T22:00:00.000Z",
+          "duration": 377,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261228090039_095094-hindi-87d8542a-5c2c-423c-bd06-0b6bf11d4d07.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-a6b9-d8f6-abee-efbf3f8b0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261228090041_131707-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
+          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/how-indian-migrants-with-nowhere-to-play-cricket-changed-the-game-in-alice-springs/1n2y4w2r3"
+        },
+        {
           "id": "art-d1dff7a91b61",
           "showId": "sbs-hindi",
           "showName": "SBS Hindi",
@@ -19566,18 +19578,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261218123823_971386-hindi-eaa22fea-dd99-448b-a318-5fc69db61c0d.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-82ef-d73b-abea-83ef24280000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261218123826_699707-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
           "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/australias-growing-food-insecurity-crisis-why-even-working-households-are-seeking-food-assistance/7tukwvxqv"
-        },
-        {
-          "id": "art-4b4eb9ad83cc",
-          "showId": "sbs-hindi",
-          "showName": "SBS Hindi",
-          "title": "First Indian-origin mayor in Victoria's Greater Bendigo: Abhishek Awasthi outlines his agenda",
-          "description": "Newly elected Greater Bendigo Mayor Abhishek Awasthi outlines his priorities for 2026–2027, including affordable living, community safety and economic growth. He shares his vision for a more inclusive and connected city. #sbsaudiopodcast",
-          "pubDate": "2026-12-18T01:15:00.000Z",
-          "duration": 851,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-hindi/20261218121552_518707-hindi-821964df-adf5-43b4-ae0a-a91d81ab7607.mp3?awCollectionId=sbs-hindi&awGenre=News&awEpisodeId=000001a2-7845-d73b-abea-f94d894d0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-hindi/20261221164558_969808-sbs-podcasts-sbshindi-3000x3000px-v2.jpg",
-          "link": "https://www.sbs.com.au/language/hindi/en/podcast-episode/first-indian-origin-mayor-in-victorias-greater-bendigo-abhishek-awasthi-outlines-his-agenda/gqe4wlw7l"
         }
       ]
     },
@@ -20486,12 +20486,12 @@
           "id": "art-db801e71fe9d",
           "showId": "sbs-japanese",
           "showName": "SBS Japanese",
-          "title": "Australian edition of Japanese toilet calendar makes learning fun (From our archives) - オーストラリア版日本語トイレカレンダー、楽しく学べる機会に（お勧めアーカイブ）",
+          "title": "Australian edition of Japanese toilet calendar makes learning fun (From our archives) - オーストラリアで日本語トイレカレンダー、楽しく学べる機会に（お勧めアーカイブ）",
           "description": "“Bris Bentaro” is a toilet calendar designed for Japanese language learners. It was created by Takeaki Nakamura, principal of Brisbane International Japanese School, a Japanese community language school in Brisbane. Takeaki previously worked as a consultant in Japan. So what inspired him to create a Japanese language toilet calendar in Australia? Originally broadcast on Sep 23, 2025. - 日本語学習者向けのトイレカレンダー「ブリス便太郎（ぶりす・べん",
           "pubDate": "2026-12-27T08:00:00.000Z",
           "duration": 803,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-japanese/20261227190115_135670-japanese-50f41c47-3284-41d2-9a8e-6d05d1efee37.mp3?awCollectionId=sbs-japanese&awGenre=News&awEpisodeId=000001a2-abb7-d035-a5e3-aff72b000000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261227190118_917367-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-japanese/20261228085014_237149-sbs-podcasts-sbsjapanese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/japanese/ja/podcast-episode/australian-edition-of-japanese-toilet-calendar-makes-learning-fun-from-our-archives/siavors26"
         },
         {
@@ -22283,7 +22283,7 @@
           "pubDate": "2026-12-26T22:00:00.000Z",
           "duration": 614,
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-korean/20261227090045_237591-korean-05a75757-8cc2-4634-b39c-d371a7d8e001.mp3?awCollectionId=sbs-korean&awGenre=NEWS&awEpisodeId=000001a2-9c2e-d035-a5e3-9c7fceb40000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261227090047_081635-sbs-podcasts-sbskorean-3000x3000px.jpg",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-korean/20261228075806_162193-sbs-podcasts-sbskorean-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/korean/ko/podcast-episode/easy-consular-information-koreas-f-4-visa-explained/h5x5wnxpm"
         },
         {
@@ -25378,6 +25378,54 @@
       "description": "Independent SBS Audio news and stories from Australia and the mandarin-speaking community.",
       "episodes": [
         {
+          "id": "art-d127ca5f31c4",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "年末找工作是好时机吗？职场教练来支招",
+          "description": "圣诞节到新年这段时间，到底是不是找工作的好时机？ 如果现在就开始投简历，雇主是不是会在1月份恢复上班之后，陆续处理这些申请？ 澳洲职场教练Diana刘认为，这要根据求职者和雇佣方的具体情况来具体分析。 点击音频收听详细采访 #sbsaudiopodcast",
+          "pubDate": "2026-12-27T22:21:00.000Z",
+          "duration": 709,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261228092116_159422-mandarin-090ac654-4b44-4dbe-a561-d005b0807bed.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-a187-d035-a5e3-a5f7e4930000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261228092119_279502-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/is-the-end-of-the-year-a-good-time-to-look-for-a-job-a-career-coach-offers-advice/opol2y5rw"
+        },
+        {
+          "id": "art-622c34ae73c0",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "【SBS早新闻】伊莱克斯及Bunnings客户数据疑遭泄露",
+          "description": "热带气旋影响昆州北部；伊莱克斯及Bunnings客户数据疑遭泄露；《汉密尔顿》中国巡演计划受阻。 #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
+          "pubDate": "2026-12-27T21:21:00.000Z",
+          "duration": 711,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/mandarin-news-flash/20261228082209_518832-mandarin-295388f9-47dd-440a-8500-51137dbd08dd.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-b95b-dce6-a9a7-fbdf87f00000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/mandarin-news-flash/20261228082212_661834-sbs-podcasts-mandarin-news-flash-3000x3000px-ltr.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/morning-news-12-28/iwvkzb6es"
+        },
+        {
+          "id": "art-01494c075448",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "【澳洲福利】澳洲高中毕业后还能领哪些政府补助？青年津贴 升学援助一次讲清",
+          "description": "高中毕业不代表政府补助就此结束！上大学、读TAFE、参加学徒培训或找工作，分别可以申请什么经济援助？考试成绩出来前能不能申请？如果要搬到外地读书，还有哪些额外支持？ #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
+          "pubDate": "2026-12-27T21:18:00.000Z",
+          "duration": 458,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261228081848_777501-mandarin-e526bcc5-dfeb-4ed7-a53f-443ebceaa26b.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-b93c-dd90-a9a2-bdbe020d0000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261228081850_792777-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/finished-high-school-in-australia-dont-miss-these-government-payments/jh49a3fnp"
+        },
+        {
+          "id": "art-b84ff405fdb7",
+          "showId": "sbs-mandarin",
+          "showName": "SBS Mandarin",
+          "title": "电影院能被《复仇者联盟》和《沙丘3》救活吗？",
+          "description": "流媒体服务问世的那一天，电影院似乎就已经被宣判了死刑。然而，本年度最受期待的两部电影恰好在同一个周末上映，影院再次座无虚席，也让这个曾被许多人认为已经日薄西山的行业重新焕发了生机。 #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
+          "pubDate": "2026-12-27T20:50:00.000Z",
+          "duration": 486,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261228075041_579701-mandarin-91f9b6c8-9678-42ad-a7af-840be4c8bbff.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9adb-db6e-a9a7-9aff987c0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261228075044_898775-mandarin-podcast-tile.jpg",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/can-movie-theaters-be-saved-by-the-avengers-and-dune-3/i5cnjwzvm"
+        },
+        {
           "id": "art-ea06ff9702f2",
           "showId": "sbs-mandarin",
           "showName": "SBS Mandarin",
@@ -25760,54 +25808,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222130753_471543-mandarin-221226-fishing.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b57-dd71-a1ae-fbff1f160000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222131053_669925-mandarin-podcast-tile.jpg",
           "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sea-fishing-safety-in-focus-ahead-of-christmas-and-new-year/rp0pkk95u"
-        },
-        {
-          "id": "art-61c56d667796",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "一张餐桌里的东方美学：设计师武巍的木作人生",
-          "description": "一张三米长的黑胡桃木餐桌，设计灵感却来自中国传统建筑中的屋檐、立柱和斗拱。 设计师武巍近年来在澳大利亚持续探索如何将东方美学融入当代家具设计。他的作品不仅获得澳大利亚木工行业奖项，也让不同文化背景的人们有机会通过家具，感受造物文化的魅力。（点击上方收听音频） #sbsaudiopodcast #sbsmandarin #sbschinese #mandarin",
-          "pubDate": "2026-12-22T02:00:00.000Z",
-          "duration": 874,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222130135_368272-mandarin-14b0f061-c382-4c82-90e5-9e33e0467a79.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b0f-d368-a5f6-bf0fc1e50000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222130137_859672-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/maker-of-the-year-furniture-designer/m7wtiuhwq"
-        },
-        {
-          "id": "art-4f551d6a68c0",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "【SBS新闻快报】国家内阁召开紧急会议 应对一系列网络攻击事件",
-          "description": "2026年12月22日中午：联邦政府否认外界有关政府未能采取足够措施阻止近期一系列网络攻击的指责。在过去几周，多家大型企业和政府机构接连遭到利用人工智能技术发动的网络攻击。国家内阁今天将召开紧急会议，讨论这一问题（收听播客，了解详情）。 #sbsaudiopodcast #sbsmandarin #mandarin",
-          "pubDate": "2026-12-22T01:30:00.000Z",
-          "duration": 315,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/mandarin-news-flash/20261222123017_304810-mandarin-25c4789b-7ed7-4f7c-b6f0-5a8b08339042.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b27-d339-adf3-bb3701480000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/mandarin-news-flash/20261222123019_437064-sbs-podcasts-mandarin-news-flash-3000x3000px-ltr.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/emergency-national-cabinet-to-target-cyberattacks/nx1vzqjqw"
-        },
-        {
-          "id": "art-81f01c2a223d",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "澳洲多地迎来热浪 “灾难级”火灾风险引担忧",
-          "description": "受高温气团影响，澳大利亚多个州将经历连续两天两夜的酷热天气，热浪于今天达到顶峰。 #sbsaudiopodcast#sbsmandarin #mandarin",
-          "pubDate": "2026-12-22T01:11:00.000Z",
-          "duration": 185,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222121115_527403-mandarin-ae8abf93-c2c1-45ef-9633-184d0bf6f847.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b41-d368-a5f6-bf43e4e80000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222121156_917227-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/catastrophic-fire-threats-among-concerns-for-australian-heatwave/ue80p1rdc"
-        },
-        {
-          "id": "art-4baf762e3637",
-          "showId": "sbs-mandarin",
-          "showName": "SBS Mandarin",
-          "title": "又是一年悉尼烟花时 在海上观看要注意什么？",
-          "description": "12月31日晚，悉尼船长Aaron周将带着客人，在两次参加过悉尼到霍巴特帆船赛的Tribal Warrior号上看悉尼港新年烟花表演。 他介绍了当晚对航行船只的特别要求。 点击音频收听详细采访 #sbsaudiopodcast",
-          "pubDate": "2026-12-22T00:51:00.000Z",
-          "duration": 637,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-mandarin/20261222115130_568160-mandarin-b06c273c-6fa5-4b71-9785-270e6fb67e6a.mp3?awCollectionId=sbs-mandarin&awGenre=News&awEpisodeId=000001a2-9b2c-d786-a9ee-ff3fa92f0000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-mandarin/20261222115438_261507-mandarin-podcast-tile.jpg",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/sydney-fireworks-season-is-here-again-what-should-you-keep-in-mind-when-watching-from-the-water/20reiq8n4"
         }
       ]
     },
@@ -28493,6 +28493,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the portuguese-speaking community.",
       "episodes": [
         {
+          "id": "art-b4d20eec1a26",
+          "showId": "sbs-portuguese",
+          "showName": "SBS Portuguese",
+          "title": "Retrospectiva 2026: 'A crise está criando terreno fértil para a tensão social na Austrália'",
+          "description": "Conversamos com o professor brasileiro Alexandre Fleck Brandão, da Faculdade de Direito da UNSW, especialista em estudos sociojurídicos e movimentos sociais. Ele afirma que a Austrália vive uma ambiguidade na questão da coesão social: é referência em sociedade multicultural, mas há sinais claros de erosão desta estrutura. E a crise atual abre espaço para a ascensão de discursos de extrema-direita, que colocam a multi",
+          "pubDate": "2026-12-27T20:00:00.000Z",
+          "duration": 926,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-portuguese/20261228070017_818838-portuguese-c008cb83-4704-4156-99bb-2c677b017884.mp3?awCollectionId=sbs-portuguese&awGenre=News&awEpisodeId=000001a2-96e6-dd71-a1ae-fffee5be0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-portuguese/20261228070021_048031-sbs-podcasts-sbsportuguese-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/portuguese/pt/podcast-episode/retrospectiva-2026-a-crise-esta-criando-terreno-fertil-para-a-tensao-social-na-australia/91jlvnakb"
+        },
+        {
           "id": "art-63f78ed95c84",
           "showId": "sbs-portuguese",
           "showName": "SBS Portuguese",
@@ -28911,18 +28923,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-portuguese/20261204104622_430210-portuguese-04122026-noticiario.mp3?awCollectionId=sbs-portuguese&awGenre=News&awEpisodeId=000001a2-3e35-df90-a3ba-7ff70ea60000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-portuguese/20261204104625_279507-sbs-podcasts-sbsportuguese-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/portuguese/pt/podcast-episode/operacao-reforca-seguranca-no-hanukkah-um-ano-apos-ataque-em-bondi-noticias-4-de-dezembro/ws6mjzeli"
-        },
-        {
-          "id": "art-1f3b55cf4f13",
-          "showId": "sbs-portuguese",
-          "showName": "SBS Portuguese",
-          "title": "'As pessoas vão pensar duas vezes': a nova taxa de visto de A$ 1.500 na Austrália",
-          "description": "O governo federal instituiu mais uma taxa sobre vistos. Desta vez, quem solicita o de graduado temporário (Temporary Graduate) vai pagar A$ 1.500 a mais. Especialistas de imigração questionam a estratégia e dizem que esta torna um inferno a vida de quem está no país com a família tentando a residência permanente, além de priorizar, na prática, quem tem boas condições financeiras. Siga a SBS em Português no Facebook ,",
-          "pubDate": "2026-12-03T02:17:00.000Z",
-          "duration": 572,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-portuguese/20261203131749_372553-portuguese-3b1007ce-d8f9-4940-ac1f-15b0cdc6a018.mp3?awCollectionId=sbs-portuguese&awGenre=News&awEpisodeId=000001a2-3980-de32-aba2-79d2cf140000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-portuguese/20261203132638_323386-sbs-podcasts-sbsportuguese-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/portuguese/pt/podcast-episode/as-pessoas-vao-pensar-duas-vezes-a-nova-taxa-de-visto-de-a-1-500-na-australia/77oyvdq7z"
         }
       ]
     },
@@ -28937,6 +28937,18 @@
       "site": "https://www.sbs.com.au/language/punjabi/pa/podcast/sbs-punjabi",
       "description": "Independent SBS Audio news and stories from Australia and the punjabi-speaking community.",
       "episodes": [
+        {
+          "id": "art-d864d57c76ee",
+          "showId": "sbs-punjabi",
+          "showName": "SBS Punjabi",
+          "title": "ਅਲਵਿਦਾ 2026: ਖੇਡ ਦੇ ਮੈਦਾਨ ਤੋਂ ਲੈ ਕੇ ਵੱਡੇ ਪਰਦੇ ਤੱਕ, ਇਨ੍ਹਾਂ ਮਸ਼ਹੂਰ ਹਸਤੀਆਂ ਨੇ ਸਾਂਝੇ ਕੀਤੇ ਅਣਸੁਣੇ ਕਿੱਸੇ",
+          "description": "ਸਾਲ 2026 ਦੌਰਾਨ ਐਸ ਬੀ ਐਸ ਪੰਜਾਬੀ ਨੇ ਖੇਡ, ਸਿਨੇਮਾ ਅਤੇ ਸੰਗੀਤ ਜਗਤ ਦੀਆਂ ਕਈ ਨਾਮਵਰ ਹਸਤੀਆਂ ਨਾਲ ਖ਼ਾਸ ਮੁਲਾਕਾਤਾਂ ਕੀਤੀਆਂ ਸਨ। ਇਸ ਵਿਸ਼ੇਸ਼ 'ਰੈਪ-ਅੱਪ' ਪੌਡਕਾਸਟ ਵਿੱਚ ਅਸੀਂ ਸਾਬਕਾ ਭਾਰਤੀ ਹਾਕੀ ਕਪਤਾਨਾਂ ਰਾਣੀ ਰਾਮਪਾਲ ਅਤੇ ਸੰਦੀਪ ਸਿੰਘ ਸਮੇਤ ਕ੍ਰਿਕਟ ਦੇ ਦਿੱਗਜਾਂ ਰਿੱਕੀ ਪੌਂਟਿੰਗ ਅਤੇ ਡੇਵਿਡ ਵਾਰਨਰ ਨਾਲ ਹੋਈਆਂ ਦਿਲਚਸਪ ਗੱਲਾਂ-ਬਾਤਾਂ ਦੇ ਖ਼ਾਸ ਅੰਸ਼ ਸ਼ਾਮਲ ਕੀਤੇ ਹਨ। #sbsaudiopodcast",
+          "pubDate": "2026-12-27T21:00:00.000Z",
+          "duration": 724,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261228080115_169148-punjabi-1bf33a62-1053-4d80-8057-a458da22f49a.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-9b04-d786-a9ee-ff17c9ec0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261228080117_544166-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/farewell-2026-interviews-from-cricket-legends-to-bollywood-icons/rdtxjghoc"
+        },
         {
           "id": "art-c88260e7fda2",
           "showId": "sbs-punjabi",
@@ -29356,18 +29368,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261216080030_673748-punjabi-93cf249c-46a4-48c8-b5dc-09e24f8207cf.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-6377-da98-a1ef-7b77e9020000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261216080033_017905-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/australias-rising-food-insecurity/nif5v0a6m"
-        },
-        {
-          "id": "art-e0faf042b771",
-          "showId": "sbs-punjabi",
-          "showName": "SBS Punjabi",
-          "title": "ਮਹਾਰਾਣੀ ਜਿੰਦ ਕੌਰ ਦੀ ਕਹਾਣੀ ਨੂੰ ਮੰਚ ਤੱਕ ਲਿਆਉਣ ਵਾਲੀ ਥੀਏਟਰ ਕਲਾਕਾਰ ਅਤੇ ਅਧਿਆਪਕਾ ਰਮਾ ਸੇਖੋਂ",
-          "description": "ਰੰਗਮੰਚ ਕਲਾਕਾਰ ਅਤੇ ਅਧਿਆਪਕਾ ਰਮਾ ਸੇਖੋਂ ਪਿਛਲੇ ਕਈ ਸਾਲਾਂ ਤੋਂ ਥੀਏਟਰ ਨਾਲ ਜੁੜੇ ਹੋਏ ਹਨ। ਆਪਣੀ ਅਕੈਡਮੀ ‘ਰੰਗ ਮੰਚ ਕਾਰੀ’ ਰਾਹੀਂ ਉਹ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ ਪੰਜਾਬੀ ਰੰਗਮੰਚ ਨੂੰ ਉਤਸ਼ਾਹਿਤ ਕਰ ਰਹੇ ਹਨ। ਇਸ ਸਾਲ ਉਨ੍ਹਾਂ ਨੇ ਮਹਾਰਾਣੀ ਜਿੰਦ ਕੌਰ ਦੇ ਜੀਵਨ ’ਤੇ ਆਧਾਰਿਤ ਇਤਿਹਾਸਕ ਨਾਟਕ ਦੀ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਵੱਖ-ਵੱਖ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਪੇਸ਼ਕਾਰੀ ਕਰਕੇ ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਨੂੰ ਮੰਚ ਰਾਹੀਂ ਦਰਸ਼ਕਾਂ ਤੱਕ ਪਹੁੰਚਾਇਆ। ਇਸ ਖ਼ਾਸ ਇੰਟਰਵਿਊ ਵਿੱਚ ਸੁਣੋ ਉਨ੍ਹਾਂ ਦੇ ਕਲਾਤਮਕ ਸਫ਼ਰ, ਇਤਿਹਾਸਕ ਕਿਰਦਾਰਾਂ ਨੂੰ ਮੰਚ ’ਤੇ ਪੇਸ਼ ਕ",
-          "pubDate": "2026-12-15T06:00:00.000Z",
-          "duration": 977,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-punjabi/20261215170054_968350-punjabi-6ee3244f-00fe-4f1f-bec8-8eea2842f35b.mp3?awCollectionId=sbs-punjabi&awGenre=News&awEpisodeId=000001a2-3540-d76c-abe2-7579e5b90000&dur_cat=3",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-punjabi/20261215170057_323575-sbs-podcasts-sbs-new-punjabi-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/punjabi/pa/podcast-episode/identity-and-future-of-punjabi-theatre-in-australia-in-conversation-with-theatre-artist-and-educator-rma-sekhon/rt29uasd4"
         }
       ]
     },
@@ -30718,6 +30718,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the sinhala-speaking community.",
       "episodes": [
         {
+          "id": "art-8f49a1fafda4",
+          "showId": "sbs-sinhala",
+          "showName": "SBS Sinhala",
+          "title": "ඇඩිලේඩ් නුවර සුප්‍රකට ශාන්ත පීතර ආසන දෙව්මැදුර ගැන මේ තොරතුරු දැනගෙන හිටියා ද?",
+          "description": "දීර්ඝ ඉතිහාසයක් ඇති ඇඩිලේඩ් නුවර ශාන්ත පීතර ආසන දෙව්මැදුර ගැන මේ තොරතුරු වලට සවන් දෙන්න. #sbsaudiopodcast",
+          "pubDate": "2026-12-27T20:58:00.000Z",
+          "duration": 266,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261228075823_736997-sinhala-e8fa3bb6-3f91-47a4-becb-b5a083edf786.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-4d9f-d4d6-a5bb-cf9fb5e20000&dur_cat=2",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261228075827_292256-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
+          "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/did-you-know-these-facts-about-the-famous-st-peters-cathedral-in-adelaide/za7wbvcxf"
+        },
+        {
           "id": "art-5c942d76d2ff",
           "showId": "sbs-sinhala",
           "showName": "SBS Sinhala",
@@ -31136,18 +31148,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261216152101_779510-sinhala-44ba858b-9d8a-41da-af79-91788b81f913.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-7d0e-d8c8-adb3-fd3f0c2a0000&dur_cat=2",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261216152104_138259-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
           "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/new-points-system-for-immigration-03-important-dates-for-applicants/ne2t6d1ex"
-        },
-        {
-          "id": "art-4384ef1b02d7",
-          "showId": "sbs-sinhala",
-          "showName": "SBS Sinhala",
-          "title": "SBS සිංහල පුවත්: G20 සමුළුවේ දී අගමැති ඇල්බනීසිගෙන් AI භාවිතය පිළිබඳ ප්‍රකාශයක්",
-          "description": "ඕස්ට්‍රේලියාවේ පුවත් සිංහලෙන් දැන ගන්න, දෙසැම්බර් මස 16වන දා SBS සිංහල පුවත්වලට සවන් දෙන්න. #sbsaudiopodcast",
-          "pubDate": "2026-12-16T00:15:00.000Z",
-          "duration": 374,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-Sinhalese/20261216111558_203810-sinhala-89fc7c41-7711-4997-aecb-a5925ed17c83.mp3?awCollectionId=sbs-sinhalese&awGenre=News&awEpisodeId=000001a2-7c2c-d339-adf3-7c3e90640000&dur_cat=2",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-Sinhalese/20261216111601_495716-sbs-podcasts-sbssinhala-3000x3000px-1.jpg",
-          "link": "https://www.sbs.com.au/language/sinhala/si/podcast-episode/prime-minister-albanese-on-the-use-of-ai-at-the-g20-summit/venwua7eq"
         }
       ]
     },
@@ -34723,6 +34723,18 @@
       "description": "Independent SBS Audio news and stories from Australia and the tigrinya-speaking community.",
       "episodes": [
         {
+          "id": "art-b14422863b5a",
+          "showId": "sbs-tigrinya",
+          "showName": "SBS Tigrinya",
+          "title": "\"ኢትዮጵያ ኣብ ቀርኒ ኣፍሪቃ ዘሎ ወጥሪ ብፖሊሲታታ ባዕላ ትድርኾ ኣላ።\" ሚኒስተር ዜና ኤርትራ፡ (ጸብጻብ)",
+          "description": "ሚኒስተር ዜና ኤርትራ፡ ኢትዮጵያ ኣብ ቀርኒ ኣፍሪቃ ዘሎ ወጥሪ ብፖሊሲታታ ባዕላ ትድርኾ ኣላ ክብል ነቒፉ። ኩነታት ኣብ ሱዳን ንዝርከቡ ስደተኛታት ትግራይ ከም ዘተሓሳሰቦ ህወሓት ገሊፁ። ሱዳን ንኢትዮጵያ “ወራር ዝፈጸመት ሃገር” ብምባል ሕቡራት ሃገራትን ሕብረት ኣፍሪቃን ስጉምቲ ክወስዱ ጸዊዓ። ኢትዮጵያ ብወገና RSF ካብ መሬታ ፈጺምዎ ዝተብሃለ መጥቃዕቲ ነጺጋ ኣመሪካ፡ መጥቃዕቲ ዳዕመ-ሰሪዕ ዶብ ጎረቤት ዝተበገሰ ምዃኑ ብምጥቃስ ንጎረባብቲ ሱዳን ኣጠንቂቓ ። ሕብረት ኣውሮጳ ብወገኑ፡ “መሬት ኢትዮጵያ ንሱዳን ንምጥቃዕ ከምዘይውዕል ዝተዋህበ መረጋገፂ ክኽበር ኣለዎ” ክብል ኣተሓሳሲቡ ቤት ምኽሪ ፀጥታ ውድብ ሕብራት ሃገራት ኣብ ጉዳይ ኢትዮጵያን ሱዳንን ዝዝቲ ",
+          "pubDate": "2026-12-27T22:01:00.000Z",
+          "duration": 606,
+          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261228090150_818001-tigrinya-28122026-homeland-report.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a2-b980-d8f6-abee-fda628ae0000&dur_cat=3",
+          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261228090153_081447-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
+          "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/homeland-report/35z2e0z9o"
+        },
+        {
           "id": "art-9527f699104d",
           "showId": "sbs-tigrinya",
           "showName": "SBS Tigrinya",
@@ -35141,18 +35153,6 @@
           "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261203163014_594000-tigrinya-daily-news-sbs-tigrinya-03122026.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a2-38d2-d4c3-a5fe-bcfb377d0000&dur_cat=3",
           "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261203163017_635463-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
           "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/sbs-tigrinya-daily-news-03122026/6nzkwgj2x"
-        },
-        {
-          "id": "art-5904a95aa9c8",
-          "showId": "sbs-tigrinya",
-          "showName": "SBS Tigrinya",
-          "title": "ቀጥታ ምሉእ ትሕዝቶ ፈነወ ኤስቢኤስ ትግርኛ (03 ታሕሳስ 2026)",
-          "description": "ምሉእ ትሕዝቶ መደብ ኤስቢኤስ ትግርኛ (ሓሙስ 3 ታሕሳስ 2026) ዜናታት ኤስቢኤስ ትግርኛ፣ * ተኸታተልቲ መጥቃዕታት ሩስያ ኣብ ልዕሊ ዩክረይን፣ ኣብ መላእ ክዪቭን ካርኪቭን፣ ብውሑዱ 17 ምቑታሎም ተጸብጺቡ፣ * ቅልጡፍ ወሰኽ ኣብ’ቶም በዚ ገበን ዝኽሰሱ ህጻናት ኣብ ዝተራእየሉ፣ ግብረሽበራ (ቴረሪዝም) ኣብ ሕጊ ቀሪቡ ዝምርመረሉ ኣገባብ ዳግማይ ክሕሰበሉ መጸዋዕታ ቀሪቡ፣ * ፓፑዋ ኒው ጊኒ ኣንጻር'ቲ ደሴት ቦጋንቪል ነጻ ክትከውን ተካይዶ ዘላ ጻዕሪ ኣድሚጻ፣ * ንቀዳማይ ሚኒስተር ነበር በንያሚን ነታንያሁ ዘግልል ሓደ ሓድሽ ፖለቲካዊ ልፍንቲ ንምምስራት ኣብ መወዳእትኡ ኣብ ስምምዕ ተበጺሑ፣ ጸብጻባት ዜና፣ * ኤምባሲ ኣውስትራሊያ፡ ኣብ ኢትዮጵያ ፆታዊ ዓመጽ ",
-          "pubDate": "2026-12-03T03:30:00.000Z",
-          "duration": 3418,
-          "audioUrl": "https://sbs-podcast.streamguys1.com/sbs-tigrinya/20261203143129_400253-tigrinya-03122026-full-program-podcast.mp3?awCollectionId=sbs-tigrinya&awGenre=NEWS&awEpisodeId=000001a2-3905-d80b-a7b2-3f8d94170000&dur_cat=4",
-          "imageUrl": "https://sbs-rss.streamguys1.com/sbs-tigrinya/20261203143134_011546-sbs-podcasts-sbstigrinya-3000x3000px.jpg",
-          "link": "https://www.sbs.com.au/language/tigrinya/ti/podcast-episode/sbs-tigrinya-full-program-podcast-03122026/bacnd1tkv"
         }
       ]
     },
@@ -49123,7 +49123,7 @@
           "id": "art-6bd701a66e67",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Are You Raising Kids Who Will Be Too Fragile For Adulthood? | Dr. Becky Kennedy",
+          "title": "Child Psychologist Dr Becky Kennedy: Are We Raising a Generation That's Too Soft?",
           "description": "Why does optimizing for your child's happiness actually set them up for adult anxiety? Clinical psychologist Dr Becky Kennedy shares the emotional frameworks for raising resilient kids and becoming the parent you want to be. Dr Becky Kennedy is a clinical psychologist who spent years in private practice challenging traditional behavioral parenting models built on punishment and fear. Her work equips parents with prac",
           "pubDate": "2026-12-24T06:00:00.000Z",
           "duration": 7484,
@@ -49135,7 +49135,7 @@
           "id": "art-8f054d2e13e9",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+          "title": "Daniel Priestley and Chris Koerner: $1M One-Person Business Ideas",
           "description": "Is the traditional 9 to 5 path officially broken? Serial entrepreneurs Daniel Priestley and Chris Koerner reveal the exact step by step process for how to start a business and become an entrepreneur in 2027, using AI and zero risk validation to turn simple ideas into 7 figure empires. Daniel Priestley is a renowned entrepreneur and bestselling author of seven books, including Key Person of Influence, who has built se",
           "pubDate": "2026-12-21T06:00:00.000Z",
           "duration": 9934,
@@ -49171,7 +49171,7 @@
           "id": "art-c8129957c667",
           "showId": "diary-of-a-ceo",
           "showName": "The Diary Of A CEO",
-          "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+          "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
           "description": "Can you scientifically prove the existence of Jesus without ever opening the Bible? Dr Jeremiah Johnston breaks down the physical evidence for Jesus, the resurrection, and the Shroud of Turin to show why even the fiercest skeptics are rethinking the historical record. Dr Jeremiah Johnston is an Oxford-trained historical Jesus scholar, an elected member of the Society of New Testament Studies, and a former researcher ",
           "pubDate": "2026-12-14T06:00:00.000Z",
           "duration": 8235,
@@ -52670,6 +52670,18 @@
       "description": "Direct, practical leadership lessons for executives and people managers.",
       "episodes": [
         {
+          "id": "art-d891e687c7f6",
+          "showId": "no-bullshit-leadership",
+          "showName": "No Bullsh!t Leadership",
+          "title": "Short-Term Focus Kills Long-Term Performance | Moment 205",
+          "description": "The average CEO is only in their role for five years. So why would they invest time, money, and effort into things they won’t be there to reap the benefit of? In this Moment, I look at how leaders make today’s results look great by kicking the can down the road for someone else to deal with. If you want to take a deeper dive into how you can lead for the long term, have a listen to Ep.102: Leaving a Legacy - The Curs",
+          "pubDate": "2026-12-27T19:25:00.000Z",
+          "duration": 316,
+          "audioUrl": "https://sphinx.acast.com/p/acast/s/no-bullsht-leadership/e/6b303d2a5079f14a4f7e732f/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/6176cca5b67d9bb6fcf7eeff/1752521954089-a1e9edad-3b2b-4968-83cd-a6fe817bf283.jpeg",
+          "link": "https://shows.acast.com/no-bullsht-leadership/episodes/short-term-focus-kills-long-term-performance-moment-205"
+        },
+        {
           "id": "art-6e104b20f5a9",
           "showId": "no-bullshit-leadership",
           "showName": "No Bullsh!t Leadership",
@@ -53088,18 +53100,6 @@
           "audioUrl": "https://sphinx.acast.com/p/acast/s/no-bullsht-leadership/e/6a990763be98057961d49df3/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/6176cca5b67d9bb6fcf7eeff/1788413715235-3141e746-de18-4b88-a9bc-676a6dea66bc.jpeg",
           "link": "https://www.yourceomentor.com/episode421"
-        },
-        {
-          "id": "art-329af0fb195c",
-          "showId": "no-bullshit-leadership",
-          "showName": "No Bullsh!t Leadership",
-          "title": "How to Stop Doing Your Team's Job: 6 Signs You're in the Weeds",
-          "description": "When you rewrite one of your people's reports at 9pm, you're not just compensating for their weakness. You're reinforcing it. That report was their chance to learn how to do it properly. You took it on because you wanted it done right. This is Day 3 of a 7-part series, recut from a live workshop I ran called Stop Rescuing Your Underperformers . I'm looking at one leadership blind spot each day. There's a person on yo",
-          "pubDate": "2026-09-03T19:25:00.000Z",
-          "duration": 707,
-          "audioUrl": "https://sphinx.acast.com/p/acast/s/no-bullsht-leadership/e/6a98de49809ae7c2f41058cb/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/6176cca5b67d9bb6fcf7eeff/1788403197854-df8211a8-edc8-499e-b66e-51f3d651f49e.jpeg",
-          "link": "https://www.yourceomentor.com/episode420"
         }
       ]
     },
@@ -80433,6 +80433,18 @@
       "description": "The psychology of espionage — intimacy, betrayal, and how Russian intelligence exploited SolarWinds.",
       "episodes": [
         {
+          "id": "art-c6576dfc89e3",
+          "showId": "spy-craft-circle",
+          "showName": "Spy Craft",
+          "title": "Narco-Soccer: How Cartel Money Shaped Colombia's Golden Generation",
+          "description": "Colombia's stunning 5–0 win over Argentina in 1993 made the team a World Cup favorite, but behind the celebrations, cartel money and violence were never far away. In this episode, we follow the rise of Colombian soccer during the age of Pablo Escobar and the dangerous web of drug lords, gamblers and power brokers surrounding the game. We look at how the collapse of Escobar's empire created a vacuum of violence, and h",
+          "pubDate": "2026-12-27T17:30:02.000Z",
+          "duration": 779,
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77236287/podcast_1781027722.mp3",
+          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5169d5b333efbe95b88e5476e53c7401.jpg",
+          "link": "https://www.spreaker.com/episode/narco-soccer-how-cartel-money-shaped-colombia-s-golden-generation--77236287"
+        },
+        {
           "id": "art-3c08da4a6b1d",
           "showId": "spy-craft-circle",
           "showName": "Spy Craft",
@@ -80851,18 +80863,6 @@
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76256642/podcast_1794197227.mp3",
           "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5169d5b333efbe95b88e5476e53c7401.jpg",
           "link": "https://www.spreaker.com/episode/the-spy-the-ceo-and-the-ai-chip-war-inside-the-alleged-chinese-intelligence-operation-against-nvidia--76256642"
-        },
-        {
-          "id": "art-fb48fcb5c52b",
-          "showId": "spy-craft-circle",
-          "showName": "Spy Craft",
-          "title": "The Illegal Who Infiltrated the CIA: Karel Koecher’s American Double Life",
-          "description": "In 1965, a young Czechoslovak immigrant arrived in the United States with his wife, presenting himself as an intellectual seeking a new life in America. Behind that seemingly ordinary identity was Karel Koecher, an intelligence operative who would eventually obtain work as a CIA translator while secretly maintaining connections to communist intelligence services. This episode examines how a deep-cover operative penet",
-          "pubDate": "2026-11-08T16:45:02.000Z",
-          "duration": 189,
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76213786/podcast_1793982666.mp3",
-          "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5169d5b333efbe95b88e5476e53c7401.jpg",
-          "link": "https://www.spreaker.com/episode/the-illegal-who-infiltrated-the-cia-karel-koecher-s-american-double-life--76213786"
         }
       ]
     },
@@ -82942,6 +82942,18 @@
       "description": "Navy SEAL Mike Ritland with unfiltered conversations on service and sacrifice.",
       "episodes": [
         {
+          "id": "art-ab9f8f4ff7ff",
+          "showId": "mike-drop",
+          "showName": "Mike Drop",
+          "title": "Iran-Backed Militia Threatens U.S. Embassy in Iraq | Mike Drop Newsroom",
+          "description": "An Iran-backed militia told people living near the U.S. Embassy in Baghdad to clear out, and Iraq put its forces on highest alert. MIKE DROP NEWSROOM | 27 DECEMBER 2026 Kataib Hezbollah, Iran's most powerful militia partner in Iraq, warned residents to move at least 250 meters away from the U.S. Embassy in Baghdad, two days after claiming a Christmas Eve drone attack on a U.S. base in Kuwait. The threat came after Ir",
+          "pubDate": "2026-12-27T18:45:08.000Z",
+          "duration": 662,
+          "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/efa86897-00d0-43fa-936a-8a7b0b6a1eb0/stream.mp3",
+          "imageUrl": "https://media.redcircle.com/images/2026/12/27/18/4a6acd42-f996-4082-9ab6-abcf93829ddc_12.27_audio_newsroom_thumbnails.jpg",
+          "link": "https://www.mike-drop.com/"
+        },
+        {
           "id": "art-fb0e8c0ecf84",
           "showId": "mike-drop",
           "showName": "Mike Drop",
@@ -83359,18 +83371,6 @@
           "duration": 1400,
           "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/363c6588-b425-4d78-a12b-4dc9e2ac3a89/stream.mp3",
           "imageUrl": "https://media.redcircle.com/images/2026/11/5/15/b5dd9246-fd9a-4c89-adef-3d3d0396f0fc_audio_newsroom_thumbnails__4_.jpg",
-          "link": "https://www.mike-drop.com/"
-        },
-        {
-          "id": "art-8b36c1d5e13e",
-          "showId": "mike-drop",
-          "showName": "Mike Drop",
-          "title": "Israel Warns of Iranian Chemical Weapons, NATO Warns Poland, and the New Congress | Mike Drop Newsroom",
-          "description": "Democrats won control of Congress, putting war funding for the Iran conflict on the table, while Israel warns that Iran is weighing chemical weapons. MIKE DROP NEWSROOM | 4 NOVEMBER 2026 Democrats won control of both the House and Senate on Tuesday. Current government funding runs out December 11, and the new Congress is sworn in January 3, with Democrats promising bills to end the Iran war. Meanwhile, Israel has tol",
-          "pubDate": "2026-11-04T15:41:32.000Z",
-          "duration": 1275,
-          "audioUrl": "https://pscrb.fm/rss/p/clrtpod.com/m/audio3.redcircle.com/episodes/3b9434e7-c1f5-4143-88de-9336c7c04792/stream.mp3",
-          "imageUrl": "https://media.redcircle.com/images/2026/11/4/15/9c0555ba-b8ca-48ca-8847-d4194c3bf271_audio_newsroom_thumbnails__3_.jpg",
           "link": "https://www.mike-drop.com/"
         }
       ]
@@ -109803,6 +109803,18 @@
       "description": "A new idea every weekday from the world’s best TED talks.",
       "episodes": [
         {
+          "id": "art-fa66887ca21e",
+          "showId": "ted-talks-daily",
+          "showName": "TED Talks Daily",
+          "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+          "description": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world without burning fossil fuels. He breaks down how energy from the sun became the best option on Earth — and why this narrow window of time may be our last real shot at",
+          "pubDate": "2026-12-27T16:00:00.000Z",
+          "duration": 2202,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/1797527192158-0e300502-769e-4d32-b79e-0f6898eadf36.jpeg",
+          "link": "http://go.ted.com/billmckibben"
+        },
+        {
           "id": "art-9bed2d3ae54c",
           "showId": "ted-talks-daily",
           "showName": "TED Talks Daily",
@@ -110221,18 +110233,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
           "link": "http://go.ted.com/AnujGupta"
-        },
-        {
-          "id": "art-be1d1248c4dc",
-          "showId": "ted-talks-daily",
-          "showName": "TED Talks Daily",
-          "title": "Can AI show us how language works? | Jennifer Hu",
-          "description": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where machines succeed, where they stumble — and what those results reveal about our own minds. Hosted on Acast. See acast.com/privacy for more information.",
-          "pubDate": "2026-11-25T09:00:00.000Z",
-          "duration": 982,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b04888bf5587e011de1fed1/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
-          "link": "http://go.ted.com/JenniferHu"
         }
       ]
     },
@@ -129840,6 +129840,18 @@
       "description": "Evidence-based investing, market expectations and interviews with top fund managers.",
       "episodes": [
         {
+          "id": "art-aa25249c5447",
+          "showId": "excess-returns",
+          "showName": "Excess Returns",
+          "title": "Show Us Your Portfolio | Adam Butler and Corey Hoffstein",
+          "description": "Corey Hoffstein and Adam Butler build funds together, but they invest their own money very differently. Corey starts with stocks and bonds and adds other strategies on top. Adam keeps nearly all of his personal investment account in cash. His stake in the business already gives him plenty of exposure to financial markets. On this episode of Show Us Your Portfolio, Cullen Roche asks both managers to walk through what ",
+          "pubDate": "2026-12-27T21:57:46.000Z",
+          "duration": 4734,
+          "audioUrl": "https://traffic.megaphone.fm/APO3266493081.mp3",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Show-Us-Your-Portfolio--Adam-Butler-and-Corey-Hoffstein-e3v6bsa"
+        },
+        {
           "id": "art-be7433d5ea22",
           "showId": "excess-returns",
           "showName": "Excess Returns",
@@ -130258,18 +130270,6 @@
           "audioUrl": "https://traffic.megaphone.fm/APO8206453454.mp3",
           "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
           "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Seven-Stocks-Are-41-of-the-SP--John-Davi-on-Building-Portfolios-Beyond-the-Mag-7-Bet-e3rlnsj"
-        },
-        {
-          "id": "art-71e79fdff48b",
-          "showId": "excess-returns",
-          "showName": "Excess Returns",
-          "title": "Chip Stocks Look Cheap. AI Spending Is Surging. So Why Is Cameron Dawson Watching for Peak Earnings?",
-          "description": "Cameron Dawson and Dave Nadig join Matt Zeigler to examine what could break the market's resilience, from AI earnings expectations to the wealth effect supporting consumer spending. A healthy economy and continued data center investment may not be enough to keep stock prices rising if profit margins and investor expectations reset. In this episode of Click Beta, Matt, Cameron and Dave debate what the two-year Treasur",
-          "pubDate": "2026-11-02T11:52:43.000Z",
-          "duration": 3091,
-          "audioUrl": "https://traffic.megaphone.fm/APO7703903565.mp3",
-          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/1516035/1516035-1743436234284-87994a171a4a2.jpg",
-          "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Chip-Stocks-Look-Cheap--AI-Spending-Is-Surging--So-Why-Is-Cameron-Dawson-Watching-for-Peak-Earnings-e3rjbs4"
         }
       ]
     },
@@ -168258,6 +168258,18 @@
       "description": "Jewish mysticism, Kabbalah and the inner meaning of Torah for everyday life.",
       "episodes": [
         {
+          "id": "art-3b91d9d510ac",
+          "showId": "kabbalah-for-everyone",
+          "showName": "Kabbalah for Everyone",
+          "title": "Kabbalah for Everyone – Lesson 29 – Yesod: When What You Feel Becomes a Bond",
+          "description": "Send us Fan Mail What's the difference between caring about someone and being someone they can count on? In this lesson, Rabbi Yisroel Bernath explores Yesod , the sixth emotional Sefirah and the spiritual faculty of bonding, connection and transmission. Drawing on the teachings of the Alter Rebbe, we discover how Yesod gathers the preceding emotional faculties and transforms them into meaningful, life-giving connect",
+          "pubDate": "2026-12-27T20:00:00.000Z",
+          "duration": 3477,
+          "audioUrl": "https://www.buzzsprout.com/2186518/episodes/20319743-kabbalah-for-everyone-lesson-29-yesod-when-what-you-feel-becomes-a-bond.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/flchfwxn64bq25wumen28bnojaz3?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-20319743"
+        },
+        {
           "id": "art-56f8358b3103",
           "showId": "kabbalah-for-everyone",
           "showName": "Kabbalah for Everyone",
@@ -168676,18 +168688,6 @@
           "audioUrl": "https://www.buzzsprout.com/2186518/episodes/19097041-the-courage-to-soften-entering-the-week-of-hod.mp3",
           "imageUrl": "https://storage.buzzsprout.com/flchfwxn64bq25wumen28bnojaz3?.jpg",
           "link": "https://rss.buzzsprout.com/Buzzsprout-19097041"
-        },
-        {
-          "id": "art-8ac798d4fc15",
-          "showId": "kabbalah-for-everyone",
-          "showName": "Kabbalah for Everyone",
-          "title": "The Strength to Keep Going, Even When You Don’t Feel Like It: Entering the Week of Netzach",
-          "description": "Send us Fan Mail What drives you to keep pushing forward and when does that drive begin to drain you? In this class, Rabbi Yisroel Bernath explores the Sefirah of Netzach , the inner power of endurance, ambition, and resilience. Through a blend of Kabbalah and Chassidic insight and real-life application, we uncover the difference between healthy perseverance and destructive overdrive. This session invites you to reth",
-          "pubDate": "2026-04-22T14:00:00.000Z",
-          "duration": 2916,
-          "audioUrl": "https://www.buzzsprout.com/2186518/episodes/19059417-the-strength-to-keep-going-even-when-you-don-t-feel-like-it-entering-the-week-of-netzach.mp3",
-          "imageUrl": "https://storage.buzzsprout.com/flchfwxn64bq25wumen28bnojaz3?.jpg",
-          "link": "https://rss.buzzsprout.com/Buzzsprout-19059417"
         }
       ]
     },
@@ -168702,6 +168702,18 @@
       "site": "https://kabbalahmedia.info",
       "description": "Daily study of authentic Kabbalah from the Bnei Baruch tradition.",
       "episodes": [
+        {
+          "id": "art-bcead37aa582",
+          "showId": "daily-kabbalah",
+          "showName": "Daily Kabbalah Lesson",
+          "title": "27 Dec 26 16:05 UTC; Baal HaSulam. Introduction to The Study of the Ten Sefirot",
+          "description": "Baal HaSulam. Introduction to The Study of the Ten Sefirot",
+          "pubDate": "2026-12-27T16:05:00.000Z",
+          "duration": 5371,
+          "audioUrl": "https://cdn.kabbalahmedia.info/l0nH19NT.mp3",
+          "imageUrl": "https://old.kabbalahmedia.info/cover_podcast.jpg",
+          "link": "https://cdn.kabbalahmedia.info/l0nH19NT.mp3"
+        },
         {
           "id": "art-2a9634a94f44",
           "showId": "daily-kabbalah",
@@ -168929,18 +168941,6 @@
           "audioUrl": "https://cdn.kabbalahmedia.info/Ry0t3CKC.mp3",
           "imageUrl": "https://old.kabbalahmedia.info/cover_podcast.jpg",
           "link": "https://cdn.kabbalahmedia.info/Ry0t3CKC.mp3"
-        },
-        {
-          "id": "art-ff266231ae6c",
-          "showId": "daily-kabbalah",
-          "showName": "Daily Kabbalah Lesson",
-          "title": "23 Dec 26 02:41 UTC; Rabash. Letter 37 (27.07.2003)",
-          "description": "Rabash. Letter 37 (27.07.2003)",
-          "pubDate": "2026-12-23T02:41:00.000Z",
-          "duration": 5097,
-          "audioUrl": "https://cdn.kabbalahmedia.info/HmFMvRQt.mp3",
-          "imageUrl": "https://old.kabbalahmedia.info/cover_podcast.jpg",
-          "link": "https://cdn.kabbalahmedia.info/HmFMvRQt.mp3"
         }
       ]
     },
@@ -177450,6 +177450,18 @@
       "description": "Premier League analysis, interviews and reaction from Sky Sports.",
       "episodes": [
         {
+          "id": "art-2b30929b9923",
+          "showId": "sky-sports-premier-league",
+          "showName": "Sky Sports Premier League Podcast",
+          "title": "Arsenal Stumble at Selhurst Park as Premier League Lead Is Cut to Four Points",
+          "description": "Kelly Cates is joined by Roy Keane and Ian Wright to reflect on Arsenal’s frustrating draw with Crystal Palace and what it means for the Premier League title race. We hear first from late goalscorer Axel Disasi, who reflects on a hard-fought game, before in-form Dean Henderson shares his satisfaction at coming away with a point. Next, we hear from David Raya, who talks of controlling the first half but a disappointin",
+          "pubDate": "2026-12-27T21:50:00.000Z",
+          "duration": 2015,
+          "audioUrl": "https://episodes.captivate.fm/episode/396dd0e2-bd51-43b3-9ffd-bb43de987e84.mp3?aw_0_1st.showid=2fb9921b-40d6-4413-8939-2e1533ca3b87&aw_0_1st.episodeid=396dd0e2-bd51-43b3-9ffd-bb43de987e84",
+          "imageUrl": "https://artwork.captivate.fm/91310c12-2659-4913-a548-f0144e6b6ef2/thumb.jpg",
+          "link": "https://www.skysports.com/podcasts/36578/11933957/the-sky-sports-football-podcast"
+        },
+        {
           "id": "art-46da53ca35eb",
           "showId": "sky-sports-premier-league",
           "showName": "Sky Sports Premier League Podcast",
@@ -177868,18 +177880,6 @@
           "audioUrl": "https://episodes.captivate.fm/episode/dabd6672-3519-46b7-9b9c-d26a8399b3e0.mp3?aw_0_1st.showid=2fb9921b-40d6-4413-8939-2e1533ca3b87&aw_0_1st.episodeid=dabd6672-3519-46b7-9b9c-d26a8399b3e0",
           "imageUrl": "https://artwork.captivate.fm/7763b91d-cead-4afb-bfcc-fd465aa96454/Coventry-4-1-Newcastle-MNF-pod-thumb-v2.jpg",
           "link": "https://www.skysports.com/podcasts/36578/11933957/the-sky-sports-football-podcast"
-        },
-        {
-          "id": "art-21920df3a860",
-          "showId": "sky-sports-premier-league",
-          "showName": "Sky Sports Premier League Podcast",
-          "title": "Man City hit Liverpool for three after Gravenberch sees red",
-          "description": "Mark Chapman, Micah Richards, Daniel Sturridge and Roy Keane bring you all the reaction and biggest talking points from Liverpool v Manchester City. We hear from Player of the Match Elliot Anderson and Erling Haaland, who reflect on the team’s togetherness and character in the face of a hostile atmosphere at Anfield. Meanwhile, Micah and Daniel question Gravenberch’s second yellow card, which left Liverpool down to t",
-          "pubDate": "2026-10-11T18:40:00.000Z",
-          "duration": 3134,
-          "audioUrl": "https://episodes.captivate.fm/episode/a7666a1c-d9a7-46ef-b998-e5a70eaad5f8.mp3?aw_0_1st.showid=2fb9921b-40d6-4413-8939-2e1533ca3b87&aw_0_1st.episodeid=a7666a1c-d9a7-46ef-b998-e5a70eaad5f8",
-          "imageUrl": "https://artwork.captivate.fm/a17bdb07-4967-4f6e-9616-4070ef5785f4/11-Oct-Liverpool-vs-City-Super-Sunday-resized.jpg",
-          "link": "https://www.skysports.com/podcasts/36578/11933957/the-sky-sports-football-podcast"
         }
       ]
     },
@@ -177894,6 +177894,18 @@
       "site": "https://www.skysports.com/football",
       "description": "Gary Neville’s weekly Premier League analysis and tactical breakdowns.",
       "episodes": [
+        {
+          "id": "art-292e93f04d9a",
+          "showId": "gary-neville-podcast",
+          "showName": "The Gary Neville Podcast",
+          "title": "Gary Neville on importance of Rashford & Man Utd's transfer priorities after win against Forest",
+          "description": "Gary Neville reacts to Manchester United's 2-0 win over Nottingham Forest. He discusses Marcus Rashford's future at the club and discusses their priorities in the January transfer window. Away from Man Utd, he looks at the rise of Aston Villa and Brighton and the pressure David Moyes finds himself under at Everton. •You can watch the Premier League action live on Sky Sports. If you're not already a Sky customer, you ",
+          "pubDate": "2026-12-27T19:35:00.000Z",
+          "duration": 2034,
+          "audioUrl": "https://episodes.captivate.fm/episode/5e9811df-b0ad-4ce9-8849-2fcec9faa918.mp3?aw_0_1st.showid=ef770407-0b53-4752-bb32-9ad3f31da036&aw_0_1st.episodeid=5e9811df-b0ad-4ce9-8849-2fcec9faa918",
+          "imageUrl": "https://artwork.captivate.fm/c2aad4b7-cde4-48f5-8ea5-6d3c5bba3731/c5f7f7d7fd7ac8fed0b7f0f01bd92000.jpg",
+          "link": "https://the-gary-neville-podcast.captivate.fm/"
+        },
         {
           "id": "art-19f36fd800b9",
           "showId": "gary-neville-podcast",
@@ -178312,18 +178324,6 @@
           "duration": 1098,
           "audioUrl": "https://episodes.captivate.fm/episode/74164d9d-0cff-410a-9e9f-dd9ce1044721.mp3?aw_0_1st.showid=ef770407-0b53-4752-bb32-9ad3f31da036&aw_0_1st.episodeid=74164d9d-0cff-410a-9e9f-dd9ce1044721",
           "imageUrl": "https://artwork.captivate.fm/0e65cb23-ae8e-4f08-a328-dc7beb84da5c/c5f7f7d7fd7ac8fed0b7f0f01bd92000.jpg",
-          "link": "https://the-gary-neville-podcast.captivate.fm/"
-        },
-        {
-          "id": "art-b27d4820a052",
-          "showId": "gary-neville-podcast",
-          "showName": "The Gary Neville Podcast",
-          "title": "'There was a lot to admire' | Arsenal spurn chance to go eight clear as Liverpool battle to draw",
-          "description": "Gary Neville is joined by Peter Drury as Arsenal spurned a chance to go eight clear as Liverpool battle to goalless draw. Gary shares his thoughts on Chelsea's appointment of Liam Rosenior, Man City dropping points against Brighton, Kevin Keegan, Newcastle's late late win and Man Utd's draw against Burnley. The Gary Neville Podcast is a Sky Sports podcast. Listen to every episode here: skysports.com/the-gary-neville-",
-          "pubDate": "2026-01-08T23:27:12.000Z",
-          "duration": 1282,
-          "audioUrl": "https://episodes.captivate.fm/episode/2b71c6e3-04fe-4f41-918a-ff07c29b9b6b.mp3?aw_0_1st.showid=ef770407-0b53-4752-bb32-9ad3f31da036&aw_0_1st.episodeid=2b71c6e3-04fe-4f41-918a-ff07c29b9b6b",
-          "imageUrl": "https://artwork.captivate.fm/acb5db04-cc9c-4b39-8299-7f66c2ad4e3f/c5f7f7d7fd7ac8fed0b7f0f01bd92000.jpg",
           "link": "https://the-gary-neville-podcast.captivate.fm/"
         }
       ]
@@ -188987,6 +188987,18 @@
       "description": "A daily dose of the TED Talks you need to hear.",
       "episodes": [
         {
+          "id": "art-fa66887ca21e",
+          "showId": "ted-talks-daily",
+          "showName": "TED Talks Daily",
+          "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+          "description": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world without burning fossil fuels. He breaks down how energy from the sun became the best option on Earth — and why this narrow window of time may be our last real shot at",
+          "pubDate": "2026-12-27T16:00:00.000Z",
+          "duration": 2202,
+          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
+          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/1797527192158-0e300502-769e-4d32-b79e-0f6898eadf36.jpeg",
+          "link": "http://go.ted.com/billmckibben"
+        },
+        {
           "id": "art-9bed2d3ae54c",
           "showId": "ted-talks-daily",
           "showName": "TED Talks Daily",
@@ -189405,18 +189417,6 @@
           "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3",
           "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
           "link": "http://go.ted.com/AnujGupta"
-        },
-        {
-          "id": "art-be1d1248c4dc",
-          "showId": "ted-talks-daily",
-          "showName": "TED Talks Daily",
-          "title": "Can AI show us how language works? | Jennifer Hu",
-          "description": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where machines succeed, where they stumble — and what those results reveal about our own minds. Hosted on Acast. See acast.com/privacy for more information.",
-          "pubDate": "2026-11-25T09:00:00.000Z",
-          "duration": 982,
-          "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b04888bf5587e011de1fed1/media.mp3",
-          "imageUrl": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png",
-          "link": "http://go.ted.com/JenniferHu"
         }
       ]
     },
@@ -197813,6 +197813,78 @@
       "description": "VSiN’s Best Bets — daily sports betting show across the major leagues.",
       "episodes": [
         {
+          "id": "art-b74ca0f50088",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "Live Bet Sunday | December 27, 2026 | Hour 2",
+          "description": "In this hour of Live Bet Sunday, hosts Stormy Buonantony and Jonathan Von Tobel talk about NFL Week 16 first half results. Steve Fezzik and Dr. David Chao join the show and go into the VSiN injury analysis and what second half lines they would bet for the second half of the games. The hosts wrap up the hour with their best live bets for the games. Start today for just $9.99—or save 50% with a VSiN Pro annual subscrip",
+          "pubDate": "2026-12-27T20:20:23.000Z",
+          "duration": 2699,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/2360f81a-3882-40d0-933d-76157465072d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=2360f81a-3882-40d0-933d-76157465072d&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-03990fcb71bf",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "Live Bet Sunday | December 27, 2026 | Hour 1",
+          "description": "In this hour of Live Bet Sunday, hosts Stormy Buonantony and Jonathan Von Tobel talk about the most bet NFL sides as the games get underway and update the live NFL games as they go down. JVT and Stormy talk about their picks for the morning window and wrap up the hour with live bets for NFL Week 16. Start today for just $9.99—or save 50% with a VSiN Pro annual subscription. Sign up now at VSiN.com/subscribe Get full ",
+          "pubDate": "2026-12-27T19:12:28.000Z",
+          "duration": 2700,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/67aa9460-346d-47f4-aa39-8368c6207848/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=67aa9460-346d-47f4-aa39-8368c6207848&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-c6061cebee6f",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "VSiN Countdown to Kickoff | December 27, 2026",
+          "description": "In this hour of VSiN Countdown to Kickoff, hosts Stormy Buonantony and Jonathan Von Tobel talk about the biggest matchups they like in Week 16 of the NFL. The hosts go over actives and inactives for the day in the NFL. Chris Macero joins the show to give his picks just before NFL Sunday kickoff. The hosts wrap up the show with the best bets of the day. Start today for just $9.99—or save 50% with a VSiN Pro annual sub",
+          "pubDate": "2026-12-27T18:14:28.000Z",
+          "duration": 2700,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/4efaf714-34a1-4b95-9eb7-96b571de811e/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=4efaf714-34a1-4b95-9eb7-96b571de811e&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-121ea9085035",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "VSiN Pro Football Tailgate Show | December 27, 2026 | Hour 3",
+          "description": "In this hour of the VSiN Pro Football Tailgate Show, hosts Mitch Moss and Pauly Howard talk about NFL Week 16 and what matches they are looking forward to. Paul Bovi joins Mitch and Pauly to discuss the upcoming slate of games. Dr David Chao joins the show and helps talk about Week 16 injuries in the NFL and what you should look for in the upcoming games. The hosts wrap up the show with their best bets for NFL Sunday",
+          "pubDate": "2026-12-27T17:17:52.000Z",
+          "duration": 2701,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/13143ac9-5345-4733-b2e8-fd6254c03c25/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=13143ac9-5345-4733-b2e8-fd6254c03c25&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-c1d4e4692d54",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "VSiN Pro Football Tailgate Show | December 27, 2026 | Hour 2",
+          "description": "In this hour of the VSiN Pro Football Tailgate Show, hosts Mitch Moss and Pauly Howard talk about NFL Week 16 and what matches they are looking forward to. The Guru, John Hansen, joins the show and gives the best props for Sunday. The hosts wrap up the hour with the best bets of the day. Start today for just $9.99—or save 50% with a VSiN Pro annual subscription. Sign up now at VSiN.com/subscribe Get full VSiN Pro acc",
+          "pubDate": "2026-12-27T16:08:34.000Z",
+          "duration": 2699,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/f8ee9f5b-a3cd-4a7b-aef3-941e66d3a4d1/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=f8ee9f5b-a3cd-4a7b-aef3-941e66d3a4d1&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
+          "id": "art-5cdfb650ca6c",
+          "showId": "bet-vsin-best-bets",
+          "showName": "VSiN Best Bets",
+          "title": "VSiN Pro Football Tailgate Show | December 27, 2026 | Hour 1",
+          "description": "In this hour of the VSiN Pro Football Tailgate Show, hosts Mitch Moss and Pauly Howard talk about NFL Week 16 and what matches they are looking forward to. The hosts go into the Week 16 lineup of games, looking at the spreads and breaking the games down. Jeff Petch joins the show to help the hosts go into the Sunday slate of NFL games. The hosts wrap up the hour with their best bets for the day. Start today for just ",
+          "pubDate": "2026-12-27T15:17:36.000Z",
+          "duration": 2701,
+          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/23fbf594-6839-4e44-9d77-9d4e165ff372/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=23fbf594-6839-4e44-9d77-9d4e165ff372&feed=iXBZFZCf",
+          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
+          "link": "https://www.vsin.com/about/podcasts-welcome/"
+        },
+        {
           "id": "art-040f290013f4",
           "showId": "bet-vsin-best-bets",
           "showName": "VSiN Best Bets",
@@ -198169,78 +198241,6 @@
           "pubDate": "2026-12-25T17:13:44.000Z",
           "duration": 2691,
           "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/7a09fd05-8128-461e-a8f1-6f28f9c8c3a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=7a09fd05-8128-461e-a8f1-6f28f9c8c3a2&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-11f74458f035",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "A Numbers Game | December 25, 2026 | Hour 1",
-          "description": "In this hour of A Numbers Game, hosts Gill Alexander and Wyatt Tomchek recap last night's Thursday Night Football game before previewing today's Christmas Day slate. Also on the show, Shoulda Bet More podcast and VSiN host Will Hill hops on with his favorite NFL and college football plays. Betr: Betr Rips — get the thrill of opening a pack of real, physical trading cards right on your phone: pick a pack, see the pote",
-          "pubDate": "2026-12-25T16:15:04.000Z",
-          "duration": 2693,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/aef7c073-ea57-4bba-bdd5-45573119b1fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=aef7c073-ea57-4bba-bdd5-45573119b1fc&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-0caaebb2a7cd",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "VSiN By The Books | December 25, 2026 | Hour 3",
-          "description": "In this hour of VSiN By The Books, hosts Dave Ross and Jensen Lewis preview NFL Week 16 before Jensen reviews his DFS lineups for Christmas Day and the weekend in Bet The Build. Also on the show, favorite anytime touchdown scorers for Week 16 and a recap of today's best bets. Edge Boost: New users, sign up with promo code VSiN, make a minimum $100 deposit into your EDGE Boost account, and EDGE Boost will match your d",
-          "pubDate": "2026-12-25T15:16:13.000Z",
-          "duration": 2692,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/5bd50d9f-0a2d-4826-a162-57b55bf50a2f/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=5bd50d9f-0a2d-4826-a162-57b55bf50a2f&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-b9fb16e332df",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "VSiN By The Books | December 25, 2026 | Hour 2",
-          "description": "In this hour of VSiN By The Books, hosts Dave Ross and Jensen Lewis chat today's Highlights & Headlines before VSiN contributor Lou Finocchiaro joins the show with his favorite three-team NFL parlay. Also on the show, previewing NFL Week 16 and today's college football bowl games. Edge Boost: New users, sign up with promo code VSiN, make a minimum $100 deposit into your EDGE Boost account, and EDGE Boost will match y",
-          "pubDate": "2026-12-25T14:25:37.000Z",
-          "duration": 2692,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/003d21cb-defe-4ccb-92c7-4cc2d13c8afc/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=003d21cb-defe-4ccb-92c7-4cc2d13c8afc&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-38cd35d0e1d1",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "VSiN By The Books | December 25, 2026 | Hour 1",
-          "description": "In this hour of VSiN By The Books, hosts Dave Ross and Jensen Lewis chat today's Highlights & Headlines before recapping the Texans edging out the Eagles on Thursday Night Football. Also on the show, previewing today's Christmas Day games in the NFL and NBA. Edge Boost: New users, sign up with promo code VSiN, make a minimum $100 deposit into your EDGE Boost account, and EDGE Boost will match your deposit up to $100 ",
-          "pubDate": "2026-12-25T14:00:11.000Z",
-          "duration": 2693,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/bf24592c-f1b1-4563-b7f5-3db093a11cf8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=bf24592c-f1b1-4563-b7f5-3db093a11cf8&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-f344d1920421",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "Cashing Out | December 23, 2026 | Hour 3",
-          "description": "In this episode of Cashing Out, Scott Seidenberg previews Christmas in the NFL & NBA, and gives an early lookahead to the rest of the Week 16 NFL card. Na Hoku: Looking for the perfect holiday gift? Give the spirit of Hawai‘i with Na Hoku — Hawai‘i’s Finest Jewelers Since 1924. From island-inspired classics to modern fine jewelry, Na Hoku creates pieces they’ll treasure long after the holidays. https://www.nahoku.com",
-          "pubDate": "2026-12-25T07:02:20.000Z",
-          "duration": 2680,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/34ec6c7c-9a7c-424e-b4c6-d403091d75c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=34ec6c7c-9a7c-424e-b4c6-d403091d75c0&feed=iXBZFZCf",
-          "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
-          "link": "https://www.vsin.com/about/podcasts-welcome/"
-        },
-        {
-          "id": "art-f58caa0f71d6",
-          "showId": "bet-vsin-best-bets",
-          "showName": "VSiN Best Bets",
-          "title": "Cashing Out | December 23, 2026 | Hour 2",
-          "description": "In this episode of Cashing Out, Scott Seidenberg previews Christmas in the NFL & NBA, and gives an early lookahead to the rest of the Week 16 NFL card. Na Hoku: Looking for the perfect holiday gift? Give the spirit of Hawai‘i with Na Hoku — Hawai‘i’s Finest Jewelers Since 1924. From island-inspired classics to modern fine jewelry, Na Hoku creates pieces they’ll treasure long after the holidays. https://www.nahoku.com",
-          "pubDate": "2026-12-25T06:16:32.000Z",
-          "duration": 2704,
-          "audioUrl": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/498af546-30d6-4fbc-ba67-770b6891960e/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=498af546-30d6-4fbc-ba67-770b6891960e&feed=iXBZFZCf",
           "imageUrl": "https://image.simplecastcdn.com/images/47760055-8ac9-4fa2-b2a0-125863a63682/aa08486a-6240-49a6-bc1f-37ebf756b444/3000x3000/vsin-best-bets.jpg?aid=rss_feed",
           "link": "https://www.vsin.com/about/podcasts-welcome/"
         }
@@ -206414,6 +206414,18 @@
       "site": "https://podcasters.spotify.com/pod/show/professor-zest",
       "description": "Straightforward classroom management systems and behaviour strategies for teachers.",
       "episodes": [
+        {
+          "id": "art-880db8931f14",
+          "showId": "classroom-management-guy",
+          "showName": "The Classroom Management Guy Podcast",
+          "title": "The Harsh Reality of Being a First-Year Teacher at 20 | Joseph Van Alstine",
+          "description": "If you need additional resources or support, visit my website at: 👉 www.theclassroommanagementguy.com 📧 Email: gabrielvigil@theclassroommanagementguy.com 🎯 NOTHING CAN TRULY PREPARE YOU FOR YOUR FIRST YEAR OF TEACHING! Imagine being just 20 years old, starting your first teaching job two months into the school year, and suddenly finding yourself responsible for managing a middle school classroom. That's exactly wh",
+          "pubDate": "2026-12-26T23:00:00.000Z",
+          "duration": 3931,
+          "audioUrl": "https://anchor.fm/s/1124e53a0/podcast/play/130689093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438420584-44100-2-2c50309672e82.m4a",
+          "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45920904/45920904-1778104284120-a0652f8a0e3f3.jpg",
+          "link": "https://podcasters.spotify.com/pod/show/professor-zest/episodes/The-Harsh-Reality-of-Being-a-First-Year-Teacher-at-20--Joseph-Van-Alstine-e3tiqk5"
+        },
         {
           "id": "art-9d873f2571b8",
           "showId": "classroom-management-guy",
@@ -219244,6 +219256,18 @@
       "description": "A narrative history of Malaysia from early trade routes and colonial rule to independence and modern nationhood.",
       "episodes": [
         {
+          "id": "art-58a2ad3ead95",
+          "showId": "story-of-malaysia",
+          "showName": "The Story of Malaysia",
+          "title": "The Rise of the Orang Laut: Sea Nomads of the Straits",
+          "description": "Before the stone walls of Melaka rose from the jungle, the waters of the Malacca Strait belonged to the Orang Laut. This episode explores the lives of these sea nomads who controlled the flow of trade long before European empires arrived. We trace their origins as descendants of Srivijaya’s navy, their role as enforcers of the Undang-Undang Laut Melaka, and how they navigated the shifting tides of power under the Por",
+          "pubDate": "2026-12-27T15:12:17.000Z",
+          "duration": 378,
+          "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0336.mp3",
+          "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
+          "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0336"
+        },
+        {
           "id": "art-f3a25fcad315",
           "showId": "story-of-malaysia",
           "showName": "The Story of Malaysia",
@@ -219662,18 +219686,6 @@
           "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0301.mp3",
           "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
           "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0301"
-        },
-        {
-          "id": "art-db8b0bf84617",
-          "showId": "story-of-malaysia",
-          "showName": "The Story of Malaysia",
-          "title": "Malaysia's Forgotten Glassmakers: Melaka's Ceramic Legacy",
-          "description": "Episode 300 of The Story of Malaysia takes us back to the bustling ports of the Malacca Sultanate, focusing on a trade that defined its economic independence before colonial arrival. We explore how Chinese porcelain and local ceramics fueled the Nusantara trade network, connecting Melaka to Ming Dynasty China and beyond. Lucas traces the journey of merchant Wang Ta-yuan, whose records reveal the sheer volume of celad",
-          "pubDate": "2026-11-21T14:28:14.000Z",
-          "duration": 467,
-          "audioUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/episode-0300.mp3",
-          "imageUrl": "https://audio.fexingo.com/history/the-story-of-malaysia/cover_qr.png",
-          "link": "https://feeds.fexingo.com/history/the-story-of-malaysia/episode-0300"
         }
       ]
     },
@@ -249382,6 +249394,18 @@
       "description": "Personal combat experiences and post-service transition stories shared directly by US military veterans.",
       "episodes": [
         {
+          "id": "art-a7b3a954ded3",
+          "showId": "urban-valor",
+          "showName": "Urban Valor: the podcast",
+          "title": "Marine Survives Iraq Only to Be Betrayed by the Brother He Trusted Most",
+          "description": "Marine Corps combat veteran Christian Moreno survived two deployments to Iraq, but one of the most devastating experiences of his life came from someone he considered a brother. The two Marines met before boot camp, became infantry riflemen, and eventually served as the best men at each other's weddings. More than 13 years into their friendship, Christian says he discovered his wife had been having a two-year affair ",
+          "pubDate": "2026-12-27T20:00:00.000Z",
+          "duration": 4469,
+          "audioUrl": "https://www.buzzsprout.com/1895619/episodes/20326762-marine-survives-iraq-only-to-be-betrayed-by-the-brother-he-trusted-most.mp3",
+          "imageUrl": "https://storage.buzzsprout.com/2z4pnnql63wkfebspe5bs5rd977h?.jpg",
+          "link": "https://rss.buzzsprout.com/Buzzsprout-20326762"
+        },
+        {
           "id": "art-4ea20695bcde",
           "showId": "urban-valor",
           "showName": "Urban Valor: the podcast",
@@ -249798,18 +249822,6 @@
           "pubDate": "2026-04-27T12:00:00.000Z",
           "duration": 6780,
           "audioUrl": "https://www.buzzsprout.com/1895619/episodes/19080649-this-army-officer-s-green-beret-father-did-the-unthinkable-to-her.mp3",
-          "imageUrl": "https://storage.buzzsprout.com/2z4pnnql63wkfebspe5bs5rd977h?.jpg",
-          "link": "https://urbanvalor.com/"
-        },
-        {
-          "id": "art-cff99eb34573",
-          "showId": "urban-valor",
-          "showName": "Urban Valor: the podcast",
-          "title": "Marine Thought His Team Was Still Alive...Until He Looked Around!",
-          "description": "Joshua Shores served in the United States Marine Corps from 2004 to 2008 and deployed to Ramadi during some of the deadliest fighting of the Iraq War. In this interview, Joshua shares what it was like going from a small-town upbringing in Wisconsin to becoming an infantry Marine, attending recon training, joining 1st Battalion 5th Marines, deploying to Iraq, combat in Ramadi, serving with the first MARSOC Bravo Comia",
-          "pubDate": "2026-04-20T12:00:00.000Z",
-          "duration": 6749,
-          "audioUrl": "https://www.buzzsprout.com/1895619/episodes/19041891-marine-thought-his-team-was-still-alive-until-he-looked-around.mp3",
           "imageUrl": "https://storage.buzzsprout.com/2z4pnnql63wkfebspe5bs5rd977h?.jpg",
           "link": "https://urbanvalor.com/"
         }
@@ -255688,6 +255700,18 @@
       "description": "Chris Martenson on the economy, energy, markets and preparing for a resilient, prosperous future.",
       "episodes": [
         {
+          "id": "art-9fb5f16e2d6b",
+          "showId": "peak-prosperity",
+          "showName": "Peak Prosperity",
+          "title": "Daily Digest Dec 27: Rocket Launchers and Ships: US and Cuba Position Forces - LA Burglaries Jump 17% in a Single Month",
+          "description": "Today's Digest covers Guantanamo buildup, Hezbollah strike, LA burglary trends, 5% holiday spending, 2027 market risks, deportation rent effects, diesel shortfalls, and extreme-cold hen keeping. Click Here for Peak Prosperity",
+          "pubDate": "2026-12-27T14:05:58.000Z",
+          "duration": 388,
+          "audioUrl": "https://media.blubrry.com/1469494/content.blubrry.com/1469494/261227-rocket-launchers-and-ships-us-and-cuba-position-forces-la-burglaries-jump-17-in-public.mp3",
+          "imageUrl": "https://assets.blubrry.com/coverart/episode/1469494/orig/156757576-1798380366.jpg",
+          "link": "https://peakprosperity.com/rocket-launchers-and-ships-us-and-cuba-position-forces-la-burglaries-jump-17-in-a-single-month/?utm_source=BluBrry&utm_medium=podcast&utm_campaign=daily-digest"
+        },
+        {
           "id": "art-664fea94ff29",
           "showId": "peak-prosperity",
           "showName": "Peak Prosperity",
@@ -256106,18 +256130,6 @@
           "audioUrl": "https://media.blubrry.com/1469494/content.blubrry.com/1469494/261128-eu-makes-covid-emergency-powers-permanent-hackers-breach-air-force-cloud-one-public.mp3",
           "imageUrl": "https://assets.blubrry.com/coverart/episode/1469494/orig/156161814-1795875678.jpg",
           "link": "https://peakprosperity.com/eu-makes-covid-emergency-powers-permanent-hackers-breach-air-force-cloud-one/?utm_source=BluBrry&utm_medium=podcast&utm_campaign=daily-digest"
-        },
-        {
-          "id": "art-37b842be247b",
-          "showId": "peak-prosperity",
-          "showName": "Peak Prosperity",
-          "title": "Daily Digest Nov 27: Good News Friday: Mike Adams Launches Offline Encyclopedia, Judge Orders $225M Property Tax Refund",
-          "description": "Today's Digest covers the BrightKB release, mainstream European preparedness, a Missouri property tax settlement, an Idaho COVID vaccine injury claim, Alberta's Sovereignty Act push, Signal's AI privacy update, new microreactors, and US-China AI military guardrails. Click Here for Peak Prosperity",
-          "pubDate": "2026-11-27T13:09:56.000Z",
-          "duration": 392,
-          "audioUrl": "https://media.blubrry.com/1469494/content.blubrry.com/1469494/261127-good-news-friday-mike-adams-launches-offline-encyclopedia-judge-orders-225m-prop-public.mp3",
-          "imageUrl": "https://assets.blubrry.com/coverart/episode/1469494/orig/156153731-1795785004.jpg",
-          "link": "https://peakprosperity.com/good-news-friday-mike-adams-launches-offline-encyclopedia-judge-orders-225m-property-tax-refund/?utm_source=BluBrry&utm_medium=podcast&utm_campaign=daily-digest"
         }
       ]
     },
@@ -258934,6 +258946,18 @@
       "description": "Weekly personal finance interviews hosted by Nadine Higgins, talking to experts about the biggest money issues.",
       "episodes": [
         {
+          "id": "art-408e7016d2c2",
+          "showId": "prosperity-project-nz",
+          "showName": "The Prosperity Project",
+          "title": "REISSUE: Are EVs worth it in NZ? Running costs, battery life and price comparisons",
+          "description": "While we&rsquo;re on a summer break, here&rsquo;s one of our favourite episodes of 2026. This episode was originally published on March 30, 2026. Now, more than ever, it might seem like a good idea to invest in an electric vehicle, but does it make sense financially? Johnathan Sergel, the AA&rsquo;s chief mobility officer, joins Nadine to dive into the costs involved with owning and running an EV, and how those costs",
+          "pubDate": "2026-12-27T15:55:00.000Z",
+          "duration": 1884,
+          "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/3372f4c4-c885-472d-a537-b52300155480/audio.mp3?utm_source=Podcast&in_playlist=78642240-fd54-47cc-9949-b260001f5433",
+          "imageUrl": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/78642240-fd54-47cc-9949-b260001f5433/image.jpg?t=1779331501&size=Large",
+          "link": "https://omny.fm/shows/the-prosperity-project/reissue-are-evs-worth-it-in-nz-running-costs-battery-life-and-price-comparisons"
+        },
+        {
           "id": "art-b85baeb35442",
           "showId": "prosperity-project-nz",
           "showName": "The Prosperity Project",
@@ -259352,18 +259376,6 @@
           "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/d3edbaeb-cefb-46c3-94f7-b43f00565959/audio.mp3?utm_source=Podcast&in_playlist=78642240-fd54-47cc-9949-b260001f5433",
           "imageUrl": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/78642240-fd54-47cc-9949-b260001f5433/image.jpg?t=1779331501&size=Large",
           "link": "https://omny.fm/shows/the-prosperity-project/if-your-money-could-talk-to-you-what-would-it-say"
-        },
-        {
-          "id": "art-c30edff2ccf9",
-          "showId": "prosperity-project-nz",
-          "showName": "The Prosperity Project",
-          "title": "The risk in helping your kids financially",
-          "description": "Helping your kids get ahead financially sounds simple, but get it wrong and things unravel fast. Wealth and succession lawyer Andrew Clements has seen what happens when it goes wrong, from family disputes to parents losing their homes. He joins Nadine Higgins to talk about why undocumented support can become a legal minefield, his one firm rule against guarantees, and why even advice from banks can put families at ri",
-          "pubDate": "2026-04-26T16:50:00.000Z",
-          "duration": 1967,
-          "audioUrl": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/140736e5-8063-4a3a-b92d-b43500410c59/audio.mp3?utm_source=Podcast&in_playlist=78642240-fd54-47cc-9949-b260001f5433",
-          "imageUrl": "https://www.omnycontent.com/d/playlist/7784f840-c291-422a-924b-ad9000bbad71/d018bb05-f6d0-47bd-96d7-b260001f5319/78642240-fd54-47cc-9949-b260001f5433/image.jpg?t=1779331501&size=Large",
-          "link": "https://omny.fm/shows/the-prosperity-project/the-risk-in-helping-your-kids-financially"
         }
       ]
     },
