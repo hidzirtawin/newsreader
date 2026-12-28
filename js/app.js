@@ -7582,7 +7582,6 @@ function renderLiveTvView() {
       <p>${esc(channel.region)} · Official broadcaster stream</p>
     </div>
     <div class="live-tv-grid">${cards}</div>
-    <p class="live-tv-note">Official YouTube streams. When a channel is not live, its latest bulletin plays automatically. Availability depends on the broadcaster.</p>
   </div>`;
 }
 
@@ -8292,7 +8291,6 @@ function suggestedShowsMarkup() {
   return `<section class="my-shows suggested-shows">
     <div class="my-shows-head"><h3 class="my-shows-title">Suggested for you</h3></div>
     <div class="suggested-row">${cards}</div>
-    <p class="my-shows-note">From the categories of shows you follow. Computed on your device; nobody sees your list.</p>
   </section>`;
 }
 
@@ -9180,7 +9178,6 @@ function renderPodcastsView() {
         ? `<div class="podcast-spotify-episodes">
             <h3 class="podcast-spotify-episodes-title">Recent episodes</h3>
             <div class="podcast-list">${recentEpisodes.map(episodeCard).join('')}</div>
-            <p class="podcast-external-note">Recent episodes from the show’s RSS feed — playable here and downloadable for offline listening. Full catalogue on ${esc(platform)}.</p>
           </div>`
         : externalStatus === 'loading'
           ? '<p class="podcast-external-note">Finding recent episodes…</p>'
@@ -9209,7 +9206,6 @@ function renderPodcastsView() {
                 </span>
               </button>`;
             }).join('')}</div>
-            <p class="podcast-external-note">Latest videos from the channel feed — tap one to play it above. Full catalogue on ${esc(platform)}.</p>
           </div>`
         : youtubeStatus === 'loading'
           ? '<p class="podcast-external-note">Finding recent videos…</p>'
@@ -9222,7 +9218,6 @@ function renderPodcastsView() {
         ${openUrl ? `<a href="${esc(openUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>` : ''}
       </div>
       ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
-      <p class="podcast-external-note">This show is hosted on ${esc(platform)}. ${platformNote}</p>
       ${rssRecentMarkup}
       ${youtubeRecentMarkup}
     </div>`;
@@ -9254,7 +9249,6 @@ function renderPodcastsView() {
     <div class="listen-hero podcast-hero">
       <span class="listen-hero-kicker">Podcast · ${esc(show.category || show.region || 'Global')}</span>
       <h2>${esc(show.name)}</h2>
-      <p>${esc(show.description || 'Latest episodes from this podcast.')}</p>
       <div class="podcast-search-box">
         <button type="button" class="podcast-search-btn" data-podcast-search-focus aria-label="Search podcasts">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
@@ -10406,7 +10400,6 @@ async function renderMagazineRack(topic, { token = state.fetchToken, forceLive =
     <div class="listen-hero podcast-hero">
       <span class="listen-hero-kicker">Magazines · Latest issues</span>
       <h2>MAGAZINES</h2>
-      <p>The rack — latest stories grouped by title. Tap any headline to read it${updatedAt ? ` · updated ${formatRelativeTime(updatedAt)}` : ''}.</p>
       <div class="podcast-actions-row"><button type="button" class="form-btn" data-mag-refresh>↻ Refresh rack</button></div>
     </div>
     <div class="mag-grid">${cards}</div>
@@ -10427,7 +10420,6 @@ function renderLessonsView() {
     els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
       <span class="listen-hero-kicker">Lessons</span>
       <h2>LESSONS</h2>
-      <p>Bite-size book lessons in minutes — read here, or press Listen in the reader to hear them.</p>
       <div class="listen-empty">Loading lessons…</div>
     </div></div>`;
     loadLessonsData().then(() => { if (state.listenMode === 'lessons') renderLessonsView(); });
@@ -10497,9 +10489,8 @@ function renderLessonsView() {
 
   els.feedList.innerHTML = `<div class="listen-view">
     <div class="listen-hero podcast-hero">
-      <span class="listen-hero-kicker">Lessons · Book ideas in minutes</span>
+      <span class="listen-hero-kicker">Lessons</span>
       <h2>LESSONS</h2>
-      <p>Bite-size book summaries from Deepstash. Tap a lesson to read it here — or press Listen in the reader and hear it read aloud.</p>
       <div class="podcast-search-box">
         <label class="visually-hidden" for="lessonSearchInput">Search lessons</label>
         <input id="lessonSearchInput" type="search" class="podcast-search-input" data-lesson-search placeholder="Search lessons by title or author…" value="${esc(state.lessonQuery || '')}" autocomplete="off">
@@ -10601,7 +10592,6 @@ function renderAudiobooksView() {
     els.feedList.innerHTML = `<div class="listen-view"><div class="listen-hero podcast-hero">
       <span class="listen-hero-kicker">Audiobooks</span>
       <h2>AUDIOBOOKS</h2>
-      <p>Free public-domain audiobooks, read by volunteers and streamed online.</p>
       <div class="listen-empty">Loading audiobooks…</div>
     </div></div>`;
     if (!state.audiobookLoading) loadAudiobooksData().then(() => { if (state.listenMode === 'audiobooks') renderAudiobooksView(); });
@@ -10661,9 +10651,8 @@ function renderAudiobooksView() {
 
   els.feedList.innerHTML = `<div class="listen-view">
     <div class="listen-hero podcast-hero">
-      <span class="listen-hero-kicker">Audiobooks · Free public-domain recordings</span>
+      <span class="listen-hero-kicker">Audiobooks</span>
       <h2>AUDIOBOOKS</h2>
-      <p>Stream complete audiobooks from LibriVox. Your chapter and position are saved automatically, and you can bookmark any moment.</p>
       <div class="podcast-picker">
         <label class="podcast-picker-label" for="audiobookSelect">Choose an audiobook</label>
         <select id="audiobookSelect" class="podcast-select" data-audiobook-select aria-label="Choose an audiobook">
