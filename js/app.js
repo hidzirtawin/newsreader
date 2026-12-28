@@ -7735,7 +7735,6 @@ function renderRadioView() {
     <div class="listen-hero">
       <span class="listen-hero-kicker"><span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span> Live audio</span>
       <h2>News radio, live</h2>
-      <p>${RADIO_STATIONS.length} live stations — news and talk, plus artist radios for the classics, alt-rock, punk and ska, reggae and dancehall, EDM, classical, movie soundtracks (Bond, Godfather) and spoken-word poetry. Search it, star favourites, and keep listening hands-free with Drive mode, voice commands, lock-screen controls and a sleep timer.</p>
       <div class="podcast-search-box radio-search-box">
         <label class="visually-hidden" for="radioSearchInput">Search stations</label>
         <input id="radioSearchInput" type="search" class="podcast-search-input" data-radio-search placeholder="Search ${RADIO_STATIONS.length} stations — artist, genre, city, country…" value="${esc(state.radioQuery || '')}" autocomplete="off">
