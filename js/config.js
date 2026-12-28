@@ -3315,6 +3315,8 @@ export const RADIO_STATIONS = [
 
   { id: 'er-harrystyles', name: 'Harry Styles Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Harry Styles songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/harrystyles/icecast.audio' },
 
+  { id: 'er-direstraits', name: 'Dire Straits Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dire Straits songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/direstraits/icecast.audio' },
+
   { id: 'er-maroon5', name: 'Maroon 5 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Maroon 5 songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=maroon5.com&sz=128', stream: 'https://streaming.exclusive.radio/er/maroon5/icecast.audio' },
 
   { id: 'er-onerepublic', name: 'OneRepublic Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All OneRepublic songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/onerepublic/icecast.audio' },
