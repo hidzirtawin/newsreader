@@ -3317,6 +3317,18 @@ export const RADIO_STATIONS = [
 
   { id: 'er-direstraits', name: 'Dire Straits Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Dire Straits songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/direstraits/icecast.audio' },
 
+
+
+  { id: 'er-selinagomez', name: 'Selena Gomez Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Selena Gomez songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=selenagomez.com&sz=128', stream: 'https://streaming.exclusive.radio/er/selinagomez/icecast.audio' },
+
+  { id: 'er-sabrinacarpenter', name: 'Sabrina Carpenter Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Sabrina Carpenter songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=sabrinacarpenter.com&sz=128', stream: 'https://streaming.exclusive.radio/er/sabrinacarperpenter/icecast.audio' },
+
+  { id: 'er-billieeilish', name: 'Billie Eilish Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Billie Eilish songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=billieeilish.com&sz=128', stream: 'https://streaming.exclusive.radio/er/billyeilish/icecast.audio' },
+
+
+
+  { id: 'sean-paul-radio', name: 'Sean Paul Radio', region: 'Artist Radio', frequency: 'Playlist', language: 'English', description: 'Sean Paul greatest hits — official music videos played from YouTube', playlistId: 'PLkPpHbfCe7Vkd6jJiIDS1-KlwnKkO1-1P' },
+
   { id: 'er-maroon5', name: 'Maroon 5 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Maroon 5 songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=maroon5.com&sz=128', stream: 'https://streaming.exclusive.radio/er/maroon5/icecast.audio' },
 
   { id: 'er-onerepublic', name: 'OneRepublic Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All OneRepublic songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/onerepublic/icecast.audio' },
