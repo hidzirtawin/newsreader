@@ -11288,6 +11288,18 @@ export const PODCAST_SHOWS = [
     site: 'https://www.youtube.com/@ZarulUmbrellaOfficial',
     description: 'Malaysian cabin crew and aviation podcast by Zarul Umbrella — new episodes every week.',
   },
+  {
+    id: 'zarul-umbrella',
+    name: 'Zarul Umbrella',
+    publisher: 'Zarul Husin',
+    hosts: 'Zarul Umbrella',
+    region: 'Malaysia',
+    category: 'Society & Culture',
+    group: 'Society & Culture',
+    feedUrl: 'https://anchor.fm/s/6b36f130/podcast/rss',
+    site: 'https://podcasters.spotify.com/pod/show/zarul-husin',
+    description: 'Bincang macam macam benda pasal penerbangan, artis, dunia hiburan, politik, sejarah, jenayah, seram dan isu semasa.',
+  },
 ];
 
 /* After Dark is a private shelf: it is hidden from every search bar and
