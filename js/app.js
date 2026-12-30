@@ -3888,7 +3888,9 @@ function startListening(article, { autoNext = state.listeningAutoNext } = {}) {
   state.listeningArticleId = target.id;
   readerFollow = true;
   podcastWantPlaying = false;
+  radioWantPlaying = false;
   clearPodcastStallTimer();
+  clearRadioResumeTimer();
   els.audioPlayer.pause();
   state.player.playing = false;
   updateDockControls();
@@ -10777,7 +10779,10 @@ function showDock() {
 
 function closeAudioDock() {
   podcastWantPlaying = false;
+  radioWantPlaying = false;
   clearPodcastStallTimer();
+  clearRadioResumeTimer();
+  radioResumeAttempts = 0;
   setPodcastReconnecting(null);
   podcastResumeAttempts = 0;
   clearRadioStallTimer();
@@ -11282,6 +11287,8 @@ function restorePodcastSession() {
     artwork: entry.imageUrl || '',
   };
   podcastWantPlaying = false;
+  radioWantPlaying = false;
+  clearRadioResumeTimer();
   state.podcastSwitchUntil = Date.now() + 2000;
   state.pendingPodcastSeek = position;
   const usedHlsRestore = setAudioSource(entry.audioUrl);
@@ -11310,6 +11317,10 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   const switchingPodcast = type === 'podcast' && state.player.type === 'podcast' && state.player.id !== id;
   if (state.player.type === 'podcast' && state.player.id && state.player.id !== id) savePodcastPosition(true);
   if (switchingPodcast) state.podcastSwitchUntil = Date.now() + 1500;
+  podcastWantPlaying = false;
+  radioWantPlaying = false;
+  clearPodcastStallTimer();
+  clearRadioResumeTimer();
   suppressAudioError = true;
   els.audioPlayer.pause();
   suppressAudioError = false;
@@ -11320,6 +11331,8 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
   state.player = { type, id, showId, title, kicker, playing: true, artwork, stream: type === 'radio' ? source : '' };
   clearRadioTrack();
   podcastWantPlaying = type === 'podcast';
+  radioWantPlaying = type === 'radio';
+  radioResumeAttempts = 0;
   podcastResumeAttempts = 0;
   podcastStallSince = 0;
   setPodcastReconnecting(null);
@@ -11372,6 +11385,7 @@ function startPlayback({ type, id, title, kicker, source, artwork = '', startAt 
       return;
     }
     podcastWantPlaying = false;
+    if (type === 'radio') radioWantPlaying = false;
     state.player.playing = false;
     updateDockControls();
     showToast('This audio stream could not be played. Please try another station.');
@@ -11389,6 +11403,10 @@ function togglePlayback() {
       podcastWantPlaying = true;
       podcastResumeAttempts = 0;
     }
+    if (state.player.type === 'radio') {
+      radioWantPlaying = true;
+      radioResumeAttempts = 0;
+    }
     els.audioPlayer.play().catch((error) => {
       if (state.player.type === 'podcast' && podcastWantPlaying && error?.name !== 'NotAllowedError') {
         podcastPlayFailedAt = Date.now();
@@ -11401,9 +11419,9 @@ function togglePlayback() {
     });
   } else {
     podcastWantPlaying = false;
+    radioWantPlaying = false;
     clearPodcastStallTimer();
-    podcastWantPlaying = false;
-    clearPodcastStallTimer();
+    clearRadioResumeTimer();
     els.audioPlayer.pause();
     if (state.player.type === 'podcast') savePodcastPosition(true);
   }
@@ -11612,6 +11630,10 @@ function setupMediaSessionHandlers() {
       return;
     }
     if (state.player.type === 'podcast') podcastWantPlaying = true;
+    if (state.player.type === 'radio') {
+      radioWantPlaying = true;
+      radioResumeAttempts = 0;
+    }
     if (els.audioPlayer.src) els.audioPlayer.play().catch(() => {});
   });
   set('pause', () => {
@@ -11624,6 +11646,10 @@ function setupMediaSessionHandlers() {
     if (state.player.type === 'podcast') {
       podcastWantPlaying = false;
       clearPodcastStallTimer();
+    }
+    if (state.player.type === 'radio') {
+      radioWantPlaying = false;
+      clearRadioResumeTimer();
     }
     els.audioPlayer.pause();
     if (state.player.type === 'podcast') savePodcastPosition(true);
@@ -11646,7 +11672,9 @@ function setupMediaSessionHandlers() {
     if (state.listeningActive) stopReaderSpeech();
     else {
       podcastWantPlaying = false;
+      radioWantPlaying = false;
       clearPodcastStallTimer();
+      clearRadioResumeTimer();
       els.audioPlayer.pause();
       if (state.player.type === 'podcast') savePodcastPosition(true);
     }
@@ -11686,6 +11714,54 @@ let radioStallTimer = null;
 let radioReconnectAttempts = 0;
 let radioSrcSetAt = 0;
 const RADIO_MAX_RECONNECT_ATTEMPTS = 3;
+
+/* Radio background resume: like podcasts, a live station should keep
+ * playing when the screen locks or the app is minimised. If the OS pauses
+ * the audio element, gently restart it instead of leaving it silent. */
+let radioWantPlaying = false;
+let radioResumeTimer = null;
+let radioResumeAttempts = 0;
+const RADIO_MAX_RESUME_ATTEMPTS = 5;
+function clearRadioResumeTimer() {
+  if (radioResumeTimer) {
+    clearTimeout(radioResumeTimer);
+    radioResumeTimer = null;
+  }
+}
+function scheduleRadioResume(delayMs = 600) {
+  if (state.player.type !== 'radio' || !radioWantPlaying) return;
+  clearRadioResumeTimer();
+  const forId = state.player.id;
+  radioResumeTimer = setTimeout(() => {
+    radioResumeTimer = null;
+    resumeRadioBackground(forId);
+  }, delayMs);
+}
+function resumeRadioBackground(forId) {
+  if (state.player.type !== 'radio' || !radioWantPlaying || state.player.id !== forId) return;
+  const audio = els.audioPlayer;
+  if (!audio.paused && audio.readyState >= 2) {
+    radioResumeAttempts = 0;
+    setPodcastReconnecting(null);
+    return;
+  }
+  if (radioResumeAttempts >= RADIO_MAX_RESUME_ATTEMPTS) {
+    radioResumeAttempts = 0;
+    state.player.playing = true;
+    scheduleRadioReconnect(1200);
+    return;
+  }
+  radioResumeAttempts += 1;
+  audio.play().then(() => {
+    radioResumeAttempts = 0;
+    setPodcastReconnecting(null);
+  }).catch(() => {
+    if (radioWantPlaying && state.player.type === 'radio' && state.player.id === forId) {
+      scheduleRadioResume(1200);
+    }
+  });
+  scheduleRadioResume(1800);
+}
 function clearRadioStallTimer() {
   if (radioStallTimer) {
     clearTimeout(radioStallTimer);
@@ -11744,6 +11820,8 @@ function resumeRadioStall(forId) {
   }
   if (radioReconnectAttempts >= RADIO_MAX_RECONNECT_ATTEMPTS) {
     setPodcastReconnecting(null);
+    radioWantPlaying = false;
+    clearRadioResumeTimer();
     state.player.playing = false;
     updateDockControls();
     updateMediaSessionPlayback('paused');
@@ -11878,6 +11956,7 @@ els.piperAudio?.addEventListener('loadedmetadata', updatePiperMediaPosition);
 
 els.audioPlayer.addEventListener('play', () => {
   if (state.player.type === 'podcast') podcastWantPlaying = true;
+  if (state.player.type === 'radio') radioWantPlaying = true;
   clearPodcastStallTimer();
   podcastResumeAttempts = 0;
   podcastStallSince = 0;
@@ -11904,6 +11983,10 @@ els.audioPlayer.addEventListener('pause', () => {
     schedulePodcastResume(600);
     return;
   }
+  if (state.player.type === 'radio' && radioWantPlaying && !els.audioPlayer.ended) {
+    scheduleRadioResume(600);
+    return;
+  }
   setPodcastReconnecting(null);
   clearRadioStallTimer();
   state.player.playing = false;
@@ -11919,7 +12002,9 @@ els.audioPlayer.addEventListener('pause', () => {
 
 els.audioPlayer.addEventListener('ended', () => {
   podcastWantPlaying = false;
+  radioWantPlaying = false;
   clearPodcastStallTimer();
+  clearRadioResumeTimer();
   state.player.playing = false;
   if (state.player.type === 'podcast') clearPodcastProgress(state.player.id);
   els.dockSeek.value = '0';
@@ -12176,10 +12261,12 @@ window.addEventListener('pagehide', () => {
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
     if (state.player.type === 'podcast' && podcastWantPlaying && els.audioPlayer.paused) schedulePodcastResume(400);
+    if (state.player.type === 'radio' && radioWantPlaying && els.audioPlayer.paused) scheduleRadioResume(400);
     return;
   }
   if (state.player.playing) savePodcastPosition(true);
   if (state.player.type === 'podcast' && podcastWantPlaying && els.audioPlayer.paused) schedulePodcastResume(400);
+  if (state.player.type === 'radio' && radioWantPlaying && els.audioPlayer.paused) scheduleRadioResume(400);
   // Re-assert playback after a lock/blackout so iOS keeps narration alive.
   if (state.listeningActive || state.player.playing) configureAudioSession();
 });
