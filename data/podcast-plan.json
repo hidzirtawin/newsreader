@@ -1,10 +1,35 @@
 {
-  "updatedAt": "2026-12-29T20:14:59.662Z",
+  "updatedAt": "2026-12-30T02:38:20.167Z",
   "shows": [
     {
       "id": "keluar-sekejap",
       "name": "Keluar Sekejap",
       "feedUrl": "https://anchor.fm/s/de2f4d90/podcast/rss"
+    },
+    {
+      "id": "subtext-with-shahril-hamdan",
+      "name": "Subtext with Shahril Hamdan",
+      "feedUrl": "https://anchor.fm/s/fe3bab88/podcast/rss"
+    },
+    {
+      "id": "keris-and-silicon",
+      "name": "Keris & Silicon",
+      "feedUrl": "https://anchor.fm/s/1130436e8/podcast/rss"
+    },
+    {
+      "id": "do-more-take-charge",
+      "name": "Do More - Take Charge of Your Life",
+      "feedUrl": "https://feed.podbean.com/domoreasia/feed.xml"
+    },
+    {
+      "id": "southeast-asia-radio",
+      "name": "Southeast Asia Radio",
+      "feedUrl": "https://feeds.megaphone.fm/southeastasiaradio"
+    },
+    {
+      "id": "dialogues-at-fulcrum",
+      "name": "Dialogues at Fulcrum",
+      "feedUrl": "https://anchor.fm/s/6927f948/podcast/rss"
     },
     {
       "id": "the-daily",
@@ -3135,6 +3160,26 @@
       "id": "prosperity-podcast-nicole-bremner",
       "name": "Prosperity Podcast with Nicole Bremner",
       "feedUrl": "https://rss.buzzsprout.com/1375666.rss"
+    },
+    {
+      "id": "zarul-umbrella",
+      "name": "Zarul Umbrella",
+      "feedUrl": "https://anchor.fm/s/6b36f130/podcast/rss"
+    },
+    {
+      "id": "rotten-mango",
+      "name": "Rotten Mango",
+      "feedUrl": "https://feeds.simplecast.com/6Qp23t6h"
+    },
+    {
+      "id": "segment-markas-puaka",
+      "name": "The Segment Podcast - Markas Puaka",
+      "feedUrl": "https://anchor.fm/s/66a0f940/podcast/rss"
+    },
+    {
+      "id": "studio-sembang",
+      "name": "Studio Sembang",
+      "feedUrl": "https://rss.buzzsprout.com/2058759.rss"
     }
   ]
 }
