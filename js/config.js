@@ -3329,6 +3329,14 @@ export const RADIO_STATIONS = [
 
   { id: 'sean-paul-radio', name: 'Sean Paul Radio', region: 'Artist Radio', frequency: 'Playlist', language: 'English', description: 'Sean Paul greatest hits — official music videos played from YouTube', playlistId: 'PLkPpHbfCe7Vkd6jJiIDS1-KlwnKkO1-1P' },
 
+  { id: 'er-travisscott', name: 'Travis Scott Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Travis Scott songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=travisscott.com&sz=128', stream: 'https://streaming.exclusive.radio/er/travisscott/icecast.audio' },
+
+  { id: 'er-juicewrld', name: 'Juice WRLD Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Juice WRLD songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=juicewrld999.com&sz=128', stream: 'https://streaming.exclusive.radio/er/juicewrld/icecast.audio' },
+
+  { id: 'er-50cent', name: '50 Cent Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All 50 Cent songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=50cent.com&sz=128', stream: 'https://streaming.exclusive.radio/er/50cent/icecast.audio' },
+
+  { id: 'central-cee-radio', name: 'Central Cee Radio', region: 'Artist Radio', frequency: 'Playlist', language: 'English', description: 'Central Cee — official music videos and tracks played from YouTube', playlistId: 'UUV_CsAy5CNBX_uwDQ7RMe1Q' },
+
   { id: 'er-maroon5', name: 'Maroon 5 Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All Maroon 5 songs nonstop (Exclusive Radio)', logo: 'https://www.google.com/s2/favicons?domain=maroon5.com&sz=128', stream: 'https://streaming.exclusive.radio/er/maroon5/icecast.audio' },
 
   { id: 'er-onerepublic', name: 'OneRepublic Radio', region: 'Artist Radio', frequency: 'Artist radio', language: 'English', description: 'All OneRepublic songs nonstop (Exclusive Radio)', stream: 'https://streaming.exclusive.radio/er/onerepublic/icecast.audio' },
@@ -11265,6 +11273,20 @@ export const PODCAST_SHOWS = [
     feedUrl: 'https://rss.buzzsprout.com/1375666.rss',
     site: 'http://www.nicolebremner.com/podcasts',
     description: 'Finance and investing conversations for ambitious entrepreneurs and professionals who want control of their money.',
+  },
+  {
+    id: 'borak-dalam-galley',
+    name: 'Borak Dalam Galley',
+    publisher: 'Zarul Umbrella',
+    hosts: 'Zarul Umbrella',
+    region: 'Malaysia',
+    category: 'Society & Culture',
+    group: 'Society & Culture',
+    sourceType: 'youtube',
+    embedUrl: 'https://www.youtube.com/embed/videoseries?list=UUP_66KQgwIDg8vACicgMe9Q',
+    externalUrl: 'https://www.youtube.com/channel/UCP_66KQgwIDg8vACicgMe9Q',
+    site: 'https://www.youtube.com/@ZarulUmbrellaOfficial',
+    description: 'Malaysian cabin crew and aviation podcast by Zarul Umbrella — new episodes every week.',
   },
 ];
 
