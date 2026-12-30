@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:25:51.362Z",
+  "updatedAt": "2026-12-30T03:27:39.882Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -75,6 +75,16 @@
       "id": "bbc-global-news",
       "name": "Global News Podcast",
       "feedUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss"
+    },
+    {
+      "id": "the-outlook-podcast-archive",
+      "name": "The Outlook Podcast Archive",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p0bzgj55.rss"
+    },
+    {
+      "id": "lives-less-ordinary",
+      "name": "Lives Less Ordinary",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p02s5rx7.rss"
     },
     {
       "id": "the-news-agents",
