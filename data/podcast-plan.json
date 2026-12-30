@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:38:20.167Z",
+  "updatedAt": "2026-12-30T03:25:51.362Z",
   "shows": [
     {
       "id": "keluar-sekejap",
@@ -30,6 +30,21 @@
       "id": "dialogues-at-fulcrum",
       "name": "Dialogues at Fulcrum",
       "feedUrl": "https://anchor.fm/s/6927f948/podcast/rss"
+    },
+    {
+      "id": "moats-with-george-galloway",
+      "name": "MOATS with George Galloway",
+      "feedUrl": "https://feed.podbean.com/moatswithgeorgegalloway/feed.xml"
+    },
+    {
+      "id": "that-interview-with-bassem-youssef",
+      "name": "THAT INTERVIEW Podcast With Bassem Youssef",
+      "feedUrl": "https://feed.podbean.com/thatinterview/feed.xml"
+    },
+    {
+      "id": "remade-in-america-with-bassem-youssef",
+      "name": "Remade in America with Bassem Youssef",
+      "feedUrl": "https://rss.art19.com/remade-in-america-with-bassem-youssef"
     },
     {
       "id": "the-daily",
