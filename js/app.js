@@ -640,6 +640,117 @@ function openOa(url, title = 'Free full text') {
   openModal(els.oaModal);
 }
 
+let youtubeWantPlaying = false;
+let youtubeMediaTitle = '';
+let youtubeMediaArtwork = '';
+let youtubeNudgeTimer = null;
+
+function youTubeEmbedUrl(src) {
+  try {
+    const url = new URL(src, location.href);
+    if (!/youtube(?:-nocookie)?\.com\/embed\//i.test(url.href)) return src;
+    url.searchParams.set('enablejsapi', '1');
+    url.searchParams.set('playsinline', '1');
+    url.searchParams.set('rel', '0');
+    if (!url.searchParams.has('origin')) url.searchParams.set('origin', location.origin);
+    return url.toString();
+  } catch { return src; }
+}
+
+function youTubeFrames() {
+  const frames = [];
+  if (els.videoModal && !els.videoModal.hidden && els.videoFrame) frames.push(els.videoFrame);
+  document.querySelectorAll('iframe.podcast-embed, iframe#liveTvFrame').forEach((frame) => frames.push(frame));
+  return frames.filter((frame) => /youtube(?:-nocookie)?\.com\/embed\//i.test(frame?.src || ''));
+}
+
+function youTubeCommand(frame, func, args = '') {
+  try {
+    frame.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
+  } catch { /* cross-origin player unavailable */ }
+}
+
+function youTubeAttachFrame(frame) {
+  if (!frame || !/youtube(?:-nocookie)?\.com\/embed\//i.test(frame.src || '')) return;
+  if (!frame.id) frame.id = `yt-frame-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
+  try {
+    frame.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: frame.id, channel: 'widget' }), '*');
+  } catch { /* optional */ }
+}
+
+function updateYouTubeMediaSession() {
+  if (!mediaSessionReady()) return;
+  if (youtubeMediaTitle) {
+    setMediaMetadata({
+      title: youtubeMediaTitle,
+      artist: 'YouTube video',
+      album: 'Tawin Newsreader',
+      artwork: youtubeMediaArtwork,
+    });
+  }
+  updateMediaSessionPlayback(youtubeWantPlaying ? 'playing' : 'paused');
+}
+
+function youTubeNudgePlayback(attempt = 0) {
+  if (!youtubeWantPlaying) return;
+  const frames = youTubeFrames();
+  if (!frames.length) return;
+  frames.forEach((frame) => youTubeCommand(frame, 'playVideo'));
+  updateYouTubeMediaSession();
+  if (attempt < 2) {
+    clearTimeout(youtubeNudgeTimer);
+    youtubeNudgeTimer = setTimeout(() => {
+      youtubeNudgeTimer = null;
+      if (youtubeWantPlaying && document.hidden) youTubeNudgePlayback(attempt + 1);
+    }, 700 + attempt * 600);
+  }
+}
+
+window.addEventListener('message', (event) => {
+  if (!/^https:\/\/www\.youtube(?:-nocookie)?\.com$/i.test(event.origin || '')) return;
+  let data = event.data;
+  if (typeof data === 'string') {
+    try { data = JSON.parse(data); } catch { return; }
+  }
+  if (!data || typeof data !== 'object') return;
+  let state = null;
+  if (data.event === 'onStateChange') state = data.info;
+  else if (data.event === 'infoDelivery' && data.info && typeof data.info.playerState === 'number') state = data.info.playerState;
+  if (state === 1) {
+    youtubeWantPlaying = true;
+    updateYouTubeMediaSession();
+  } else if (state === 2) {
+    if (document.hidden && youtubeWantPlaying) {
+      // The OS/player paused us on hide — ask it to keep the audio going.
+      youTubeNudgePlayback();
+    } else {
+      youtubeWantPlaying = false;
+      updateYouTubeMediaSession();
+    }
+  } else if (state === 0) {
+    youtubeWantPlaying = false;
+    updateYouTubeMediaSession();
+  }
+});
+
+document.addEventListener('load', (event) => {
+  if (event.target?.tagName === 'IFRAME') youTubeAttachFrame(event.target);
+}, true);
+
+window.addEventListener('blur', () => {
+  const active = document.activeElement;
+  if (active?.tagName === 'IFRAME' && /youtube(?:-nocookie)?\.com\/embed\//i.test(active.src || '')) {
+    youtubeWantPlaying = true;
+    updateYouTubeMediaSession();
+  }
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (!youtubeWantPlaying) return;
+  configureAudioSession();
+  youTubeNudgePlayback();
+});
+
 function openVideo(article) {
   if (!els.videoModal || !els.videoFrame) {
     openArticle(article);
@@ -652,17 +763,22 @@ function openVideo(article) {
     openArticle(article);
     return;
   }
-  const src = playlistId
+  const rawSrc = playlistId
     ? `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlistId)}&autoplay=1&rel=0&playsinline=1`
     : liveChannel
       ? `https://www.youtube-nocookie.com/embed/live_stream?channel=${encodeURIComponent(liveChannel)}&autoplay=1`
       : `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
-  els.videoFrame.src = src;
+  els.videoFrame.src = youTubeEmbedUrl(rawSrc);
   els.videoKicker.textContent = article.source || 'Video';
   els.videoTitle.textContent = article.title || '';
   els.videoModal.hidden = false;
   document.body.classList.add('video-open');
   state.videoOpen = true;
+  youtubeWantPlaying = true;
+  youtubeMediaTitle = article.title || '';
+  youtubeMediaArtwork = article.imageUrl || '';
+  updateYouTubeMediaSession();
+  configureAudioSession();
   els.videoCloseBtn?.focus();
 }
 
@@ -682,7 +798,14 @@ function closeVideo() {
     return;
   }
   els.videoModal.hidden = true;
-  if (els.videoFrame) els.videoFrame.src = 'about:blank';
+  if (els.videoFrame) {
+    youTubeCommand(els.videoFrame, 'pauseVideo');
+    els.videoFrame.src = 'about:blank';
+  }
+  youtubeWantPlaying = false;
+  clearTimeout(youtubeNudgeTimer);
+  youtubeNudgeTimer = null;
+  updateYouTubeMediaSession();
   document.body.classList.remove('video-open');
   state.videoOpen = false;
   state.playlistStationId = '';
@@ -7545,7 +7668,7 @@ function renderLiveTvView() {
   const showLatest = Boolean(info?.videoId);
   const videoId = isLive || showLatest ? info.videoId : '';
   const playerSrc = videoId
-    ? `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1`
+    ? youTubeEmbedUrl(`https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1`)
     : '';
   let playerMarkup = '';
   let metaLabel = '';
@@ -9199,7 +9322,7 @@ function renderPodcastsView() {
                 ? ''
                 : /^\d+$/.test(String(video.views)) ? `${Number(video.views).toLocaleString()} views` : String(video.views);
               const meta = [video.published ? podcastDate(video.published) : '', video.publishedText || '', viewsLabel, video.length || ''].filter(Boolean).join(' · ');
-              return `<button type="button" class="recent-video-card" data-play-recent-video="${esc(video.videoId)}" data-embed-url="https://www.youtube-nocookie.com/embed/${esc(video.videoId)}?autoplay=1&rel=0&playsinline=1" aria-label="Play ${esc(video.title)}">
+              return `<button type="button" class="recent-video-card" data-play-recent-video="${esc(video.videoId)}" data-embed-url="${esc(youTubeEmbedUrl(`https://www.youtube-nocookie.com/embed/${video.videoId}?autoplay=1&rel=0&playsinline=1`))}" data-video-title="${esc(video.title || show.name)}" data-video-art="${esc(video.imageUrl || '')}" aria-label="Play ${esc(video.title)}">
                 <span class="recent-video-thumb">${video.imageUrl ? `<img src="${esc(video.imageUrl)}" alt="" loading="lazy" decoding="async">` : ''}<span class="recent-video-play" aria-hidden="true">\u25B6</span></span>
                 <span class="recent-video-body">
                   <span class="recent-video-title">${esc(video.title)}</span>
@@ -9219,7 +9342,7 @@ function renderPodcastsView() {
         <span>Listen on ${esc(platform)}</span>
         ${openUrl ? `<a href="${esc(openUrl)}" target="_blank" rel="noopener noreferrer">Open in ${esc(platform)}</a>` : ''}
       </div>
-      ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
+      ${show.embedUrl ? `<iframe class="podcast-embed ${embedClass}" src="${esc(isVideoPlatform ? youTubeEmbedUrl(show.embedUrl) : show.embedUrl)}" title="${esc(show.name)} on ${esc(platform)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : ''}
       ${rssRecentMarkup}
       ${youtubeRecentMarkup}
     </div>`;
@@ -11629,6 +11752,11 @@ function setupMediaSessionHandlers() {
       if (state.listeningPaused) toggleListeningPause();
       return;
     }
+    if (youtubeWantPlaying || (youTubeFrames().length && !state.player.playing)) {
+      youtubeWantPlaying = true;
+      youTubeNudgePlayback();
+      return;
+    }
     if (state.player.type === 'podcast') podcastWantPlaying = true;
     if (state.player.type === 'radio') {
       radioWantPlaying = true;
@@ -11639,6 +11767,14 @@ function setupMediaSessionHandlers() {
   set('pause', () => {
     if (state.listeningActive && state.readerSpeaking) {
       if (!state.listeningPaused) toggleListeningPause();
+      return;
+    }
+    if (youtubeWantPlaying || youTubeFrames().length) {
+      youtubeWantPlaying = false;
+      clearTimeout(youtubeNudgeTimer);
+      youtubeNudgeTimer = null;
+      youTubeFrames().forEach((frame) => youTubeCommand(frame, 'pauseVideo'));
+      updateYouTubeMediaSession();
       return;
     }
     // A lock-screen/headset pause is a deliberate user action: never
@@ -11671,6 +11807,11 @@ function setupMediaSessionHandlers() {
   set('stop', () => {
     if (state.listeningActive) stopReaderSpeech();
     else {
+      youtubeWantPlaying = false;
+      clearTimeout(youtubeNudgeTimer);
+      youtubeNudgeTimer = null;
+      youTubeFrames().forEach((frame) => youTubeCommand(frame, 'pauseVideo'));
+      updateYouTubeMediaSession();
       podcastWantPlaying = false;
       radioWantPlaying = false;
       clearPodcastStallTimer();
@@ -12614,6 +12755,11 @@ els.feedList.addEventListener('click', (event) => {
       frame.src = recentVideoBtn.dataset.embedUrl;
       frame.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
+    youtubeWantPlaying = true;
+    youtubeMediaTitle = recentVideoBtn.dataset.videoTitle || '';
+    youtubeMediaArtwork = recentVideoBtn.dataset.videoArt || '';
+    updateYouTubeMediaSession();
+    configureAudioSession();
     wrap?.querySelectorAll('.recent-video-card.active').forEach((card) => card.classList.remove('active'));
     recentVideoBtn.classList.add('active');
     return;
