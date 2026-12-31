@@ -1,308 +1,308 @@
 {
   "sky-news": {
     "id": "sky-news",
-    "videoId": "53SxFKpbKDE",
+    "videoId": "Q-lKFLmTrAI",
     "isLive": true,
-    "at": "2026-12-30T22:57:21.966Z"
+    "at": "2026-12-31T03:15:59.657Z"
   },
   "al-jazeera": {
     "id": "al-jazeera",
-    "videoId": "IZYfQiNR2sg",
+    "videoId": "CB_v935laSk",
     "isLive": true,
-    "at": "2026-12-30T22:57:22.094Z"
+    "at": "2026-12-31T03:15:59.651Z"
   },
   "dw-news": {
     "id": "dw-news",
-    "videoId": "CB_v935laSk",
+    "videoId": "Q-lKFLmTrAI",
     "isLive": true,
-    "at": "2026-12-30T22:57:21.798Z"
+    "at": "2026-12-31T03:15:59.605Z"
   },
   "france-24": {
     "id": "france-24",
-    "videoId": "4gs9XHNlLRk",
+    "videoId": "qcg8KTPtHGE",
     "isLive": true,
-    "at": "2026-12-30T22:57:21.828Z"
+    "at": "2026-12-31T03:15:59.696Z"
   },
   "abc-news": {
     "id": "abc-news",
     "videoId": "KQhNZQ_Uag8",
     "isLive": true,
-    "at": "2026-12-30T22:57:22.574Z"
+    "at": "2026-12-31T03:16:00.205Z"
   },
   "nbc-news": {
     "id": "nbc-news",
-    "videoId": "ql2DcH9hRqg",
+    "videoId": "Q-lKFLmTrAI",
     "isLive": true,
-    "at": "2026-12-30T22:57:22.350Z"
+    "at": "2026-12-31T03:16:00.133Z"
   },
   "cbs-news": {
     "id": "cbs-news",
     "videoId": "pa0kUoyafq8",
     "isLive": false,
-    "at": "2026-12-30T22:57:22.175Z"
+    "at": "2026-12-31T03:15:59.922Z"
   },
   "cnn": {
     "id": "cnn",
     "videoId": "GotlA1KKWoo",
     "isLive": true,
-    "at": "2026-12-30T22:57:22.661Z"
+    "at": "2026-12-31T03:16:00.186Z"
   },
   "fox-news": {
     "id": "fox-news",
-    "videoId": "FcXLgoJAL1E",
+    "videoId": "wmzQUvrJSMw",
     "isLive": true,
-    "at": "2026-12-30T22:57:22.787Z"
+    "at": "2026-12-31T03:16:00.496Z"
   },
   "cnbc": {
     "id": "cnbc",
-    "videoId": "__rs-XJYnAg",
+    "videoId": "X03G0IzRiNA",
     "isLive": true,
-    "at": "2026-12-30T22:57:23.647Z"
+    "at": "2026-12-31T03:16:00.705Z"
   },
   "bloomberg": {
     "id": "bloomberg",
-    "videoId": "4UMcgKQIqaM",
+    "videoId": "JhrjXSh-F4A",
     "isLive": true,
-    "at": "2026-12-30T22:57:23.214Z"
+    "at": "2026-12-31T03:16:00.759Z"
   },
   "bbc-news": {
     "id": "bbc-news",
-    "videoId": "ar_dXHlxbR8",
+    "videoId": "IY7L60bvC7w",
     "isLive": true,
-    "at": "2026-12-30T22:57:23.186Z"
+    "at": "2026-12-31T03:16:00.737Z"
   },
   "reuters": {
     "id": "reuters",
     "videoId": "WoUyftSw590",
     "isLive": false,
-    "at": "2026-12-30T22:57:22.986Z"
+    "at": "2026-12-31T03:16:00.694Z"
   },
   "pbs": {
     "id": "pbs",
     "videoId": "wqPQnDh2_bo",
-    "isLive": true,
-    "at": "2026-12-30T22:57:23.554Z"
+    "isLive": false,
+    "at": "2026-12-31T03:16:00.921Z"
   },
   "astro-awani": {
     "id": "astro-awani",
-    "videoId": "4UMcgKQIqaM",
+    "videoId": "EWBiBGEH6Uc",
     "isLive": true,
-    "at": "2026-12-30T22:57:23.753Z"
+    "at": "2026-12-31T03:16:01.249Z"
   },
   "tv3-malaysia": {
     "id": "tv3-malaysia",
     "videoId": "V989ezo-HFM",
     "isLive": false,
-    "at": "2026-12-30T22:57:23.480Z"
+    "at": "2026-12-31T03:16:01.097Z"
   },
   "tv9-malaysia": {
     "id": "tv9-malaysia",
     "videoId": "YkfAIpW3HuY",
     "isLive": false,
-    "at": "2026-12-30T22:57:23.770Z"
+    "at": "2026-12-31T03:16:01.010Z"
   },
   "berita-rtm": {
     "id": "berita-rtm",
-    "videoId": "SuqJCdCaghQ",
+    "videoId": "G2Lnvk4SX3c",
     "isLive": true,
-    "at": "2026-12-30T22:57:24.133Z"
+    "at": "2026-12-31T03:16:01.494Z"
   },
   "rtm-tv": {
     "id": "rtm-tv",
     "videoId": "AkyJcCLgj3Q",
     "isLive": false,
-    "at": "2026-12-30T22:57:23.874Z"
+    "at": "2026-12-31T03:16:01.286Z"
   },
   "tv2-live": {
     "id": "tv2-live",
-    "videoId": "zMRLOMBL3_s",
-    "isLive": false,
-    "at": "2026-12-30T22:57:23.994Z"
+    "videoId": "X03G0IzRiNA",
+    "isLive": true,
+    "at": "2026-12-31T03:16:01.666Z"
   },
   "bernama-tv": {
     "id": "bernama-tv",
-    "videoId": "o7Jx_cwXQ8A",
+    "videoId": "tAigMXXt3W0",
     "isLive": true,
-    "at": "2026-12-30T22:57:24.383Z"
+    "at": "2026-12-31T03:16:01.802Z"
   },
   "tv-alhijrah": {
     "id": "tv-alhijrah",
     "videoId": "qLL2kbSg1aw",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.091Z"
+    "at": "2026-12-31T03:16:01.522Z"
   },
   "buletin-tv3": {
     "id": "buletin-tv3",
-    "videoId": "BKKZjOieuRw",
+    "videoId": "kGrQDOb9k5w",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.211Z"
+    "at": "2026-12-31T03:16:01.756Z"
   },
   "sinar-harian-tv": {
     "id": "sinar-harian-tv",
     "videoId": "It02My-lSuA",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.393Z"
+    "at": "2026-12-31T03:16:01.799Z"
   },
   "malaysia-gazette": {
     "id": "malaysia-gazette",
     "videoId": "RhgjTgF_U7E",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.405Z"
+    "at": "2026-12-31T03:16:01.912Z"
   },
   "kompas-tv": {
     "id": "kompas-tv",
-    "videoId": "MhqUkrFbP9U",
+    "videoId": "pF0sRAJ1v2I",
     "isLive": true,
-    "at": "2026-12-30T22:57:24.858Z"
+    "at": "2026-12-31T03:16:02.364Z"
   },
   "metro-tv": {
     "id": "metro-tv",
     "videoId": "NxM6CJns7SA",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.500Z"
+    "at": "2026-12-31T03:16:02.005Z"
   },
   "tvone-news": {
     "id": "tvone-news",
-    "videoId": "MhqUkrFbP9U",
+    "videoId": "x9SpRO-3t7M",
     "isLive": true,
-    "at": "2026-12-30T22:57:25.108Z"
+    "at": "2026-12-31T03:16:02.830Z"
   },
   "abc-news-au-tv": {
     "id": "abc-news-au-tv",
-    "videoId": "zI9P8NY8Mxc",
+    "videoId": "eFMf1BvGI70",
     "isLive": true,
-    "at": "2026-12-30T22:57:25.000Z"
+    "at": "2026-12-31T03:16:02.484Z"
   },
   "nine-news-au": {
     "id": "nine-news-au",
     "videoId": "RrpFgSqL_tA",
     "isLive": false,
-    "at": "2026-12-30T22:57:24.855Z"
+    "at": "2026-12-31T03:16:02.253Z"
   },
   "seven-news-au": {
     "id": "seven-news-au",
-    "videoId": "zI9P8NY8Mxc",
+    "videoId": "Q1_J4FkRUaU",
     "isLive": true,
-    "at": "2026-12-30T22:57:25.606Z"
+    "at": "2026-12-31T03:16:02.846Z"
   },
   "sbs-news-tv": {
     "id": "sbs-news-tv",
     "videoId": "sk-8Mfp9_Qg",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.105Z"
+    "at": "2026-12-31T03:16:02.654Z"
   },
   "ten-news-au": {
     "id": "ten-news-au",
     "videoId": "wgBdzMgiL78",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.280Z"
+    "at": "2026-12-31T03:16:02.874Z"
   },
   "a-current-affair": {
     "id": "a-current-affair",
     "videoId": "ZCT8Fq610ZI",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.658Z"
+    "at": "2026-12-31T03:16:03.121Z"
   },
   "the-project-au": {
     "id": "the-project-au",
     "videoId": "cW3ZM6yyekg",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.295Z"
+    "at": "2026-12-31T03:16:03.072Z"
   },
   "huda-tv": {
     "id": "huda-tv",
     "videoId": "Z6cg1sH4vZ8",
     "isLive": true,
-    "at": "2026-12-30T22:57:26.001Z"
+    "at": "2026-12-31T03:16:03.444Z"
   },
   "iqraa-english": {
     "id": "iqraa-english",
     "videoId": "OWJhgw_LtH4",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.497Z"
+    "at": "2026-12-31T03:16:03.054Z"
   },
   "peace-tv-english": {
     "id": "peace-tv-english",
     "videoId": "SmZ14_8uICo",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.718Z"
+    "at": "2026-12-31T03:16:03.308Z"
   },
   "islam-channel": {
     "id": "islam-channel",
     "videoId": "e-3opiKmyow",
     "isLive": false,
-    "at": "2026-12-30T22:57:26.149Z"
+    "at": "2026-12-31T03:16:03.417Z"
   },
   "eman-channel": {
     "id": "eman-channel",
     "videoId": "wriqnR_vEq8",
     "isLive": false,
-    "at": "2026-12-30T22:57:25.886Z"
+    "at": "2026-12-31T03:16:03.327Z"
   },
   "ahlul-bayt-tv": {
     "id": "ahlul-bayt-tv",
     "videoId": "uWt7nqV1iRw",
     "isLive": false,
-    "at": "2026-12-30T22:57:26.015Z"
+    "at": "2026-12-31T03:16:03.683Z"
   },
   "deen-tv": {
     "id": "deen-tv",
     "videoId": "f5286YNAGgo",
     "isLive": false,
-    "at": "2026-12-30T22:57:26.224Z"
+    "at": "2026-12-31T03:16:03.713Z"
   },
   "al-quran-al-kareem": {
     "id": "al-quran-al-kareem",
-    "videoId": "srECtNjxoFk",
+    "videoId": "O4aca0NttoA",
     "isLive": true,
-    "at": "2026-12-30T22:57:26.671Z"
+    "at": "2026-12-31T03:16:03.950Z"
   },
   "iqraa-quran": {
     "id": "iqraa-quran",
-    "videoId": "qeJ13wXZ_Go",
+    "videoId": "srECtNjxoFk",
     "isLive": true,
-    "at": "2026-12-30T22:57:26.461Z"
+    "at": "2026-12-31T03:16:03.998Z"
   },
   "al-sunnah-al-nabawiyah": {
     "id": "al-sunnah-al-nabawiyah",
-    "videoId": "srECtNjxoFk",
+    "videoId": "EeD0YIuoqNM",
     "isLive": true,
-    "at": "2026-12-30T22:57:26.694Z"
+    "at": "2026-12-31T03:16:04.357Z"
   },
   "al-saudiya": {
     "id": "al-saudiya",
     "videoId": "Z_cvJt07VlI",
     "isLive": false,
-    "at": "2026-12-30T22:57:26.502Z"
+    "at": "2026-12-31T03:16:04.058Z"
   },
   "bahrain-quran": {
     "id": "bahrain-quran",
     "videoId": "NOhtcAgdiRY",
     "isLive": false,
-    "at": "2026-12-30T22:57:26.674Z"
+    "at": "2026-12-31T03:16:04.216Z"
   },
   "al-jazeera-arabic": {
     "id": "al-jazeera-arabic",
-    "videoId": "PWgN60faxgA",
+    "videoId": "x3XaX8vIHUM",
     "isLive": true,
-    "at": "2026-12-30T22:57:27.163Z"
+    "at": "2026-12-31T03:16:04.647Z"
   },
   "sky-news-arabia": {
     "id": "sky-news-arabia",
-    "videoId": "91REhP3u52w",
+    "videoId": "CZwTif7Fhbk",
     "isLive": true,
-    "at": "2026-12-30T22:57:27.292Z"
+    "at": "2026-12-31T03:16:04.606Z"
   },
   "al-arabiya": {
     "id": "al-arabiya",
-    "videoId": "PWgN60faxgA",
+    "videoId": "x3XaX8vIHUM",
     "isLive": true,
-    "at": "2026-12-30T22:57:27.280Z"
+    "at": "2026-12-31T03:16:04.778Z"
   },
   "euronews": {
     "id": "euronews",
-    "videoId": "rANHw0VyES4",
+    "videoId": "S1rhCQ6Hdzc",
     "isLive": true,
-    "at": "2026-12-30T22:57:27.251Z"
+    "at": "2026-12-31T03:16:05.069Z"
   }
 }
